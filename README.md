@@ -32,6 +32,10 @@ Se probaron 16 casos, las 38 acciones del catálogo y 80 secuencias de 90 accion
 | Pacto privado cumplido | 12 | 2 | Elvira debe un viaje a Sol |
 | Silencio | 3 | 7 | Martín propone reparar más adelante |
 
+![El puesto de Inés al alba tras el pacto privado](Docs/Capturas/08_Alba_privada.jpg)
+
+[Ver la queja pública](Docs/Capturas/07_Alba_publica.jpg) · [Ver el silencio](Docs/Capturas/09_Alba_silencio.jpg)
+
 El trazado utiliza ETRS89 / UTM 30N, EPSG:25830. El origen local es E 437250, N 4572050 y cota 900 m. La escala de trabajo es métrica. Quedan por verificar en campo los alzados, peldaños, descansillos, pasos y elementos urbanos. Las escenas del horno y del molino son decorados de ficción.
 
 Material para pruebas internas. Mantener separados los datos originales, las fuentes con restricciones de uso y las obras derivadas.

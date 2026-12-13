@@ -1,0 +1,15 @@
+{
+  "semilla": 1300,
+  "partidas": 80,
+  "pasosPorPartida": 90,
+  "acciones": 7200,
+  "recargas": 1431,
+  "maxOpciones": 6,
+  "maxLongitud": 192,
+  "contactosConTransmision": 26,
+  "finales": {
+    "silencio": 78,
+    "privada": 2
+  },
+  "alcance": "Reglas JS y relectura JSON, sin motor gráfico ni navegación"
+}

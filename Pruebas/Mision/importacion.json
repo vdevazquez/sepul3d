@@ -1,0 +1,114 @@
+{
+  "navegador": "156.0.8078.79",
+  "vista": "1280 x 720",
+  "modo": "qa con reloj detenido",
+  "prueba": "Ajustes, Importar JSON, comparación completa del estado y dibujo de un cuadro por partida",
+  "errores": [],
+  "resultados": [
+    {
+      "partida": "01_Antes_de_la_queja.json",
+      "estado": "abierta",
+      "dia": 1,
+      "vecinos": [
+        "lope"
+      ],
+      "pan": 5,
+      "cola": 3,
+      "accion_probada": "Hacer pública la deuda",
+      "resultado": "queja"
+    },
+    {
+      "partida": "02_Antes_del_pacto.json",
+      "estado": "abierta",
+      "dia": 1,
+      "vecinos": [
+        "sol"
+      ],
+      "pan": 5,
+      "cola": 3,
+      "accion_probada": "Firmar · Deber un viaje",
+      "resultado": "pacto"
+    },
+    {
+      "partida": "03_Tras_acusar_por_el_aro.json",
+      "estado": "abierta",
+      "dia": 1,
+      "vecinos": [
+        "lope"
+      ],
+      "pan": 5,
+      "cola": 3,
+      "accion_probada": "Callar hasta mañana",
+      "resultado": "callar"
+    },
+    {
+      "partida": "04_Uno_entregado.json",
+      "estado": "abierta",
+      "dia": 1,
+      "vecinos": [
+        "ines",
+        "mula"
+      ],
+      "pan": 5,
+      "cola": 3
+    },
+    {
+      "partida": "05_Camino_del_Trigo.json",
+      "estado": "abierta",
+      "dia": 1,
+      "vecinos": [
+        "mula",
+        "corral"
+      ],
+      "pan": 5,
+      "cola": 3
+    },
+    {
+      "partida": "06_Ultima_entrega.json",
+      "estado": "abierta",
+      "dia": 1,
+      "vecinos": [
+        "ines",
+        "mula"
+      ],
+      "pan": 5,
+      "cola": 3,
+      "accion_probada": "Entregar el saco de la derecha",
+      "resultado": "descargarS2"
+    },
+    {
+      "partida": "07_Alba_publica.json",
+      "estado": "publica",
+      "dia": 2,
+      "vecinos": [
+        "ines"
+      ],
+      "pan": 14,
+      "cola": 1,
+      "hogazas_visibles": 14
+    },
+    {
+      "partida": "08_Alba_privada.json",
+      "estado": "privada",
+      "dia": 2,
+      "vecinos": [
+        "ines",
+        "mula"
+      ],
+      "pan": 12,
+      "cola": 2,
+      "hogazas_visibles": 12
+    },
+    {
+      "partida": "09_Alba_silencio.json",
+      "estado": "silencio",
+      "dia": 2,
+      "vecinos": [
+        "ines"
+      ],
+      "pan": 3,
+      "cola": 7,
+      "hogazas_visibles": 3
+    }
+  ]
+}
