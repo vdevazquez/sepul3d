@@ -4,6 +4,25 @@
 
 Elvira, arriera, llega al Trigo. Ocho sacos salieron del horno y solo seis llegaron al molino. El alcalde ya encontró el molino sin aro. Para saber qué ocurrió con el porte habrá que seguir otra pista.
 
+## Hito 02 · Jugar en el navegador
+
+**[Descargar Sepulveda.zip](Jugar/Sepulveda.zip)** · [Controles y ayuda](PrototipoWeb/JUGAR.txt) · [Prueba del ZIP](Pruebas/Web/Hito02/prueba.json) · [Fuentes y licencias](Docs/Fuentes.md)
+
+1. Pulsa **Download raw file** en GitHub. Extrae el ZIP y abre **Jugar.html** en Chrome o Edge de escritorio con WebGL 2. El juego incluye los recursos y trabaja sin conexión.
+2. Usa **WASD** para andar, **Mayús** para correr y arrastra el ratón para mirar. **E** sirve para hablar y examinar, **R** para el ramal, **J** para el cuaderno y **M** para el mapa. **V** cambia la vista y **U** oculta la interfaz.
+3. En **H → Importar JSON**, elige la partida **06** para probar la última entrega sin recorrer la misión entera. Acércate a Inés y pulsa **E**. Mientras sostienes el saco puedes cancelar con **Esc**. La importación sustituye el autoguardado. Guarda una copia manual antes de cambiar de partida.
+4. En **H → Ensayos de movimiento**, prueba la Subida El Salvador a pie. El ensayo conserva tu partida en pausa. En **M** puedes comparar las capas de terreno y edificación.
+
+![Elvira y su mula por Barbacana](Docs/Capturas/Barbacana.jpg)
+
+[Ver la Puerta del Azogue](Docs/Capturas/Azogue.jpg) · [Ver la Subida El Salvador](Docs/Capturas/Subida.jpg) · [Ver la descarga en el Trigo](Docs/Capturas/Descarga.jpg)
+
+### Alcance de la prueba
+
+La versión jugable utiliza Three.js. El relieve central parte del LiDAR de 2025 y conserva lagunas interpoladas. Las fachadas modeladas son estudios de alzado. La abertura bajo el Azogue sigue pendiente de medición. La subida tiene pendiente y firme provisionales, con los peldaños por levantar. La opción de volúmenes iniciales permite reproducir el corte de la ruta a la altura de la parte 0591.
+
+Se ejecutaron dos recorridos con simulación a 60 Hz en Chromium. También se ensayaron la cancelación, la entrega del segundo saco, el paso al segundo día y la recarga. Los 60 Hz indican el ritmo del cálculo del movimiento. El rendimiento de dibujo se mide aparte. El proyecto de Unreal Engine 5 está en desarrollo y queda pendiente su compilación en el motor.
+
 ## Hito 01 · Los dos sacos
 
 La primera entrega contiene las reglas del caso, sus diálogos, pruebas reproducibles y nueve partidas de control. El prototipo se ejecuta en Three.js. El proyecto de destino es Unreal Engine 5. Los resultados del navegador y del núcleo portátil se documentan por separado de las pruebas que requieren el editor.

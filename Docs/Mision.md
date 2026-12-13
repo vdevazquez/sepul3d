@@ -17,7 +17,7 @@ Elvira puede dejar marchar a la mula. En la Plaza del Trigo queda el puesto de I
 
 El carro de Martín y el depósito del Azogue son dos puntos distintos. La orden sitúa la prenda junto a la puerta. La lona del depósito es mobiliario de ficción.
 
-**El paso del Azogue necesita comprobación.** En la maqueta de referencia, la parte 0591 cierra la ruta al museo. Activa el vano de ensayo para pasar en el recorrido probado. Este hueco provisional no acredita las dimensiones de la puerta real. La vía privada por la marca y la confesión se puede completar sin cruzarlo.
+**El paso del Azogue necesita comprobación.** En la maqueta de referencia, la parte 0591 cierra la ruta al museo. El juego empieza con el paso provisional habilitado en el terreno de ensayo. En M puedes conmutarlo lejos del arco. Este hueco provisional no acredita las dimensiones de la puerta real. La vía privada por la marca y la confesión se puede completar sin cruzarlo.
 
 El horno y el molino se consultan como escenas del relato a través de los testimonios. Al salir vuelves al mismo punto. La cuenta de seis y la pieza retirada se pueden revisar aunque Domingo esté ausente.
 
@@ -36,6 +36,8 @@ En `Jugar.html`, abre **Ajustes** con **H** y guarda una copia manual si quieres
 | 07, 08 y 09 · Albas | Compara el mismo puesto tras la queja, el pacto y el silencio. Pregunta por el trabajo y mira la fila. |
 
 El archivo `partidas.json` situado fuera de esa carpeta contiene estados de pruebas unitarias. El importador del juego necesita las copias individuales con posición y cámara.
+
+Durante el movimiento de un saco, pulsa **Esc** para cancelar o **E** para terminar. El registro de su posición cambia una sola vez, al concluir la maniobra. Cerrar la página a mitad del porte conserva el estado anterior en una partida guardada. La cámara de carga es provisional. En **H** se puede desactivar esta animación.
 
 ## Soluciones y consecuencias
 
@@ -109,12 +111,12 @@ Cada recorrido usa el mismo controlador `World.step` a 60 pasos de simulación p
 | Partida | Distancia en planta | Tiempo simulado | Acciones | Condición |
 |---|---:|---:|---:|---|
 | Privada, sin Sancha | 853,58 m | 9 min 00,47 s | 12 | Maqueta de referencia. Dos viajes y recarga entre sacos. 277,03 m con carga. |
-| Pública, sin confesión | 849,61 m | 9 min 04,52 s | 17 | Vano de ensayo. Corral antes de Inés. Regreso desde las ovejas. Incluye la espera del alcalde. |
+| Pública, sin confesión | 848,20 m | 9 min 03,50 s | 17 | Vano de ensayo. Corral antes de Inés. Regreso desde las ovejas. Incluye la espera del alcalde. |
 | Silencio tras acusar por el aro | 335,83 m | 3 min 24,37 s | 4 | Vano de ensayo. Vuelta al puesto al alba. |
-| Investigación completa y ronda de la mañana siguiente | 1.659,97 m | 17 min 33,20 s | 30 | Vano de ensayo. Todas las pistas, dos escenas, dos viajes y las voces de los siete vecinos tras la entrega. |
+| Investigación completa y ronda de la mañana siguiente | 1.657,04 m | 17 min 31,33 s | 30 | Vano de ensayo. Todas las pistas, dos escenas, dos viajes y las voces de los siete vecinos tras la entrega. |
 | Control de la referencia | 154,15 m | 1 min 35,42 s | 0 | Colisión esperada al intentar ir al museo por la parte 0591. |
 
-La segunda entrega de la investigación completa ocurre a los 13 min 06,45 s. Los últimos 4 min 26,75 s corresponden a la vuelta por los siete vecinos. La duración objetivo de 15–25 minutos necesita contraste con personas que jueguen por primera vez. Las decisiones rápidas pueden cerrar el asunto mucho antes.
+La segunda entrega de la investigación completa ocurre a los 13 min 05,57 s. Los últimos 4 min 25,76 s corresponden a la vuelta por los siete vecinos. La duración objetivo de 15–25 minutos necesita contraste con personas que jueguen por primera vez. Las decisiones rápidas pueden cerrar el asunto mucho antes.
 
 Las posiciones de `recorridos.json` están en metros locales. El origen ETRS89 / UTM 30N es E 437250, N 4572050, cota 900 m. La geometría provisional y las aproximaciones a los personajes no validan el estado actual de accesos, fachadas ni peldaños. La prueba termina la tarea de las ovejas en el primer tramo de la subida. La ida y vuelta por toda la cuesta se evalúa por separado.
 

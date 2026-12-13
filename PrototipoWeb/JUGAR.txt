@@ -1,0 +1,84 @@
+SEPÚLVEDA — EL PESO DEL AGUA
+Sepúlveda de hoy. Una historia de 1300.
+
+LOS DOS SACOS
+Prueba de la primera misión en Three.js para ordenador.
+Los diálogos, las personas y los objetos de oficio son ficción. Los Fueros
+documentan la falta del aro. No prueban el destino de los sacos.
+
+ARRANQUE
+1. Extrae el ZIP en una carpeta nueva.
+2. Abre Jugar.html en Chrome o Edge de escritorio con WebGL 2 y sonido.
+3. Puedes andar desde el primer momento. El sonido empieza al pulsar una tecla.
+   Si el navegador bloquea el guardado local, usa H para exportar una copia.
+
+Si el navegador limita los HTML locales, y tienes Python 3, abre una terminal
+en la carpeta de Jugar.html, ejecuta
+    python -m http.server 8240 --bind 127.0.0.1
+y visita http://127.0.0.1:8240/Jugar.html
+En sistemas que usen python3, sustituye el nombre de la orden.
+Para salir de ese servidor pulsa Ctrl+C en la terminal. No hace falta Internet.
+
+CONTROLES
+  WASD              Andar
+  Mayús             Correr
+  Arrastrar         Mirar con el ratón pulsado
+  Rueda / flechas   Acercar o alejar / girar la cámara
+  E                 Hablar, examinar o elegir
+  R                 Tomar y soltar el ramal, junto a la mula
+  M                 Mapa, ortofoto, capas y recorridos de prueba
+  J                 Cuaderno de Elvira
+  T                 Descanso, espera y ayuda con la mula
+  H                 Guardado, copias, reasignación, texto, cámara y rendimiento
+  V                 Alternar vista a 1,65 m y tercera persona
+  U                 Ocultar o recuperar la interfaz en la calle
+  E / Esc           Durante la carga, completar o cancelar el traslado
+  1–9 / clic        Elegir la opción que muestra ese número
+  Esc               Cerrar, interrumpir marcha o salir del ensayo
+
+Mando estándar previsto. Palanca izquierda para andar y derecha para mirar.
+Gatillo derecho para correr. A para hablar, B para volver, X para el ramal,
+Y para el mapa y cruceta para elegir. Prueba física de mando pendiente.
+
+PRIMER PASEO
+Mira el grano en la calle. La mula llega desde Los Fueros. Si la dejas,
+se reúne en el entorno del puesto. Al volver hacia la plaza, busca a Martín
+junto al carro. En Barbacana, pregunta por separado por el porte y la reparación.
+La marcha asistida solo se ofrece cerca del eje correspondiente. Pulsa una
+tecla de movimiento para salir del recorrido y seguir por tu cuenta.
+En H > Ensayos de movimiento puedes probar la subida sin dar por hecho el
+número real de peldaños. La prueba deja tu partida en pausa. Esc o H te
+permiten recuperarla. Suelta el ramal antes de una escalera.
+
+PROBAR TRES MAÑANAS
+H > Guardar copia manual conserva tu progreso antes de importar.
+H > Importar JSON permite elegir un archivo de Partidas. Al hacerlo se cambia
+el autoguardado. Puedes desactivar la animación de carga y descarga en H.
+Las nueve copias proceden de recorridos simulados.
+  01  Habla con Lope para decidir si presentar la queja.
+  02  Escucha el precio que pide Sol y decide si firmas.
+  03  Tras la acusación fallida, insiste en investigar o calla hasta mañana.
+  04  La mula ya entregó un saco. Vuelve al corral del Azogue por el segundo.
+  05  Lleva el segundo saco al puesto.
+  06  Pulsa E junto a Inés y entrega el saco de la derecha. Vuelve a hablar
+      con ella y abre J. Recarga la página para comprobar qué ha cambiado.
+  07, 08 y 09  Compara las tres mañanas desde la misma posición.
+Más detalles y soluciones en Mision.md. En el proyecto las partidas se guardan
+en Pruebas/Mision/Partidas y las instrucciones en Docs/Mision.md.
+
+QUÉ REPRESENTA EL LUGAR
+Se trabaja en metros, en ETRS89 / UTM 30N. El escenario inicial de ensayo
+incluye modelos experimentales y un paso bajo el Azogue aún sin medición.
+En M puedes recuperar los volúmenes del Catastro y, de forma independiente,
+recargar el relieve del MDT05 original. En la versión original la parte 0591
+cierra la ruta al museo. M también alterna los coches aparcados y las copas
+aparentes del vuelo de julio de 2023 cuando la arquitectura de ensayo está activa.
+El terreno central usa la nube de septiembre de 2025, con interpolaciones
+en las zonas sin apoyos. Los paramentos lisos esperan restitución. No se
+han verificado todos los frentes, pavimentos, escaleras ni accesos. La
+presentación de las figuras, materiales y sonido es provisional.
+
+Esta prueba se ejecuta en el navegador. El proyecto de Unreal Engine 5 está
+en la entrega de fuentes. No se dispone de una compilación del motor aquí.
+Con un equipo lento prueba en H bajar Resolución y desactivar Sombras solares.
+Créditos, procedencia de datos y condiciones en Fuentes.md y THREE-LICENSE.txt.

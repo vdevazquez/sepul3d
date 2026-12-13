@@ -1,0 +1,92 @@
+[
+  {
+    "archivo": "Azogue_ensayo.glb",
+    "original": 1427776,
+    "comprimido": 214315,
+    "sha256": "7d7bb9da7ab0f9f156d1ce87baeab3ad53089ad6888c57863bcdc3234d8f83be"
+  },
+  {
+    "archivo": "Barbacana_ensayo.glb",
+    "original": 4856768,
+    "comprimido": 420860,
+    "sha256": "9ac44c698e0b4f84ae30888c243174f27ab15568492bfb6cb394758b07cb610c"
+  },
+  {
+    "archivo": "Carcel_ensayo.glb",
+    "original": 4087120,
+    "comprimido": 397653,
+    "sha256": "5621bece8bfd937067dba5708ebd8dca6be983d0a47dfee3337b95937d2ab8f9"
+  },
+  {
+    "archivo": "Casco_2025.glb",
+    "original": 2180696,
+    "comprimido": 442459,
+    "sha256": "b06f39723057009565c7015963fd4adb1d6128a816f547da729e85b2b73cb00a"
+  },
+  {
+    "archivo": "Castillo_ensayo.glb",
+    "original": 4357936,
+    "comprimido": 611612,
+    "sha256": "1086332e1b25afde500c6b3ca21036ae04a44808cdf18d469f531a8654ed4710"
+  },
+  {
+    "archivo": "Codo_ensayo.glb",
+    "original": 4346152,
+    "comprimido": 730867,
+    "sha256": "46a9d0ff932289d4ab1b03af1df6467454b87315c8e82e6dd22a45f6dc399327"
+  },
+  {
+    "archivo": "Esquina25_ensayo.glb",
+    "original": 895080,
+    "comprimido": 126517,
+    "sha256": "ab9be798a0c3389b21d52070729c0d01ca685a1fe887bb7093cd8a95d8df30e8"
+  },
+  {
+    "archivo": "Museo_ensayo.glb",
+    "original": 2414760,
+    "comprimido": 347037,
+    "sha256": "6df9edb665a0200e2921c29feb18921417c5100e1748b444fd7ff81fc3b8053e"
+  },
+  {
+    "archivo": "Norte_ensayo.glb",
+    "original": 1727696,
+    "comprimido": 238436,
+    "sha256": "48ca9e91aa83f7144b76a5cec376a538ecadee3e4e4f12ab00d478222e9c0ba3"
+  },
+  {
+    "archivo": "Plaza821_ensayo.glb",
+    "original": 1127400,
+    "comprimido": 115953,
+    "sha256": "e7d9b149a6b9024f80121a19c889443e25cce4d5fa750c247af0a9c510f60741"
+  },
+  {
+    "archivo": "Plaza834_ensayo.glb",
+    "original": 2064656,
+    "comprimido": 238814,
+    "sha256": "e714bfe7dac0a53a9140c6257dfcf2a6bf407c19518b242d4f85b867e8a02d57"
+  },
+  {
+    "archivo": "Salvador_ensayo.glb",
+    "original": 4718212,
+    "comprimido": 616902,
+    "sha256": "59187d3a4c4b2b86ecc898c200239bd4c0508b2b70f95e7dceff0efc220e8956"
+  },
+  {
+    "archivo": "Sur19_ensayo.glb",
+    "original": 1347928,
+    "comprimido": 195666,
+    "sha256": "fd34ed82d87588672688c7ed462d3331e919fbc315839bf96797c545384cabb6"
+  },
+  {
+    "archivo": "Sur24_ensayo.glb",
+    "original": 3682032,
+    "comprimido": 413093,
+    "sha256": "064453b467c1f740a17885b4b74d98f42b89ae2eae3eb554a28c8a55ea1d9fc7"
+  },
+  {
+    "archivo": "Trigo_ensayo.glb",
+    "original": 2727092,
+    "comprimido": 400660,
+    "sha256": "6d426ba0f873b4b9812f802baaf6a2219935b134d2573b5181802cf19648f4ee"
+  }
+]

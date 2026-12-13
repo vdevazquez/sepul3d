@@ -56,7 +56,7 @@
       },
       "domingo": {
         "origen": "lope",
-        "cuando": 626.0021666667133
+        "cuando": 629.0023333333816
       }
     },
     "visitaNocturna": [],
@@ -120,16 +120,16 @@
       },
       {
         "dia": 1,
-        "minuto": 626.0021666667133,
-        "id": "lope",
-        "accion": "rumor",
-        "a": "domingo"
-      },
-      {
-        "dia": 1,
         "minuto": 628.2190000000478,
         "id": "yusuf",
         "accion": "reparacion"
+      },
+      {
+        "dia": 1,
+        "minuto": 629.0023333333816,
+        "id": "lope",
+        "accion": "rumor",
+        "a": "domingo"
       },
       {
         "dia": 1,
@@ -175,7 +175,7 @@
       },
       {
         "dia": 1,
-        "minuto": 755.6830000001169,
+        "minuto": 755.2051666667833,
         "id": "lope",
         "accion": "queja"
       }
@@ -193,10 +193,10 @@
     31,
     -36.8
   ],
-  "ma": 0.7562753948537239,
+  "ma": 0.7570139249775771,
   "entry": -1,
   "lab": true,
-  "t": 544.5166666665001,
+  "t": 543.4999999998344,
   "trail": [],
   "sceneTime": 0
 }
