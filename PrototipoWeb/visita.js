@@ -170,17 +170,20 @@ export function comenzar(stage,salir=null){
   }else if(k==='Ir'){
    info.innerHTML=cruce+'<h2>Lugares</h2><input id="avBuscar" type="search" autocomplete="off" placeholder="Buscar lugar, calle o parte catastral" aria-label="Buscar un lugar o número de parte"><div class="avLista" id="avLista"></div><small id="avPista"></small>'
    const t=id('Buscar'),lista=id('Lista')
+   // Las marcas separan calle y detalle con un punto medio. Se puede
+   // buscar el nombre con espacios, coma, guion o sin puntuación.
+   const termino=s=>norm(s).replace(/[·,\s–—-]+/g,' ').trim()
    function buscar(){
-    const q=norm(t.value)
+    const q=termino(t.value)
     lista.replaceChildren()
     const entrada=(txt,f,n)=>{
      const boton=document.createElement('button')
      if(n>=0&&n<=9){const s=document.createElement('span');s.textContent=n;boton.append(s)}
      boton.append(txt);boton.onclick=f;lista.append(boton)
     }
-    sitios.forEach(([s],n)=>{if(norm(s).includes(q))entrada(s,()=>elegir(n),n)})
+    sitios.forEach(([s],n)=>{if(termino(s).includes(q))entrada(s,()=>elegir(n),n)})
     if(q){
-     for(const a of calles)if(norm(a.nombre).includes(q)&&!sitios.some(([s])=>s===a.nombre))entrada(a.nombre,()=>acercar(a.centro))
+     for(const a of calles)if(termino(a.nombre).includes(q)&&!sitios.some(([s])=>s===a.nombre))entrada(a.nombre,()=>acercar(a.centro))
      const num=q.match(/^(?:parte[ _]*)?(\d{1,4})$/)
      const b=num&&carta.bloques[Number(num[1])]
      if(b)entrada(b.parte,()=>{
@@ -266,7 +269,7 @@ export function comenzar(stage,salir=null){
    boton.setAttribute('aria-current',String(i===e.lugar))
    boton.hidden=true
    if(!conTexto)continue
-   const h=i===8||i===10?13:i===9?12:i===15?21:i===14?9:i===5?7:i===6?8:i===19||i===20?10:1
+   const h=i===8||i===10?13:i===9?12:i===15?21:i===14?9:i===5?7:i===6?8:i===19||i===20?10:i===22||i===25||i===26||i===27?9:1
    const q=m.proyectar(p,e.capa==='foto'?0:h)
    if(!q||q[2]<0)continue
    const [x,y]=q,w=nombre.length*(ancho<710?3.05:3.74)+25
@@ -298,8 +301,9 @@ export function comenzar(stage,salir=null){
   id('Luz').hidden=e.capa==='foto'
   id('Hora').textContent=hora(e.hora)
   id('Aguja').setAttribute('transform','rotate('+(-e.rumbo/D)+')')
-  id('Zona').textContent=!pie&&e.lugar>=0?sitios[e.lugar][0]:zonaVisita(p)
-  id('Cota').textContent=(pie?'A pie':e.vertical?'Cenital':'En vuelo')+' · Suelo a '+fmt(900+height(p),1)+' m'
+  id('Zona').textContent=!pie&&e.lugar>=0?sitios[e.lugar][0]:zonaVisita(p,pie?e.apoyo:null)
+  const sobrePaso=pie&&e.apoyo?.id
+  id('Cota').textContent=(pie?'A pie':e.vertical?'Cenital':'En vuelo')+(sobrePaso?' · Paso a ':' · Suelo a ')+fmt(900+(sobrePaso?e.apoyo.z:height(p)),1)+' m'
   if(!pie){
    const a=m.mirar(innerWidth*.5-40,innerHeight*.5),b=m.mirar(innerWidth*.5+40,innerHeight*.5)
    const k=a&&b&&dist(a,b)/80

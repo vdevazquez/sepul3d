@@ -606,6 +606,62 @@
     ],
     "vertices": 29510
   },
+  "Ortigales_ensayo": {
+    "canales": [
+      "Teja · Ortigales_ensayo",
+      "Revoco · Ortigales_ensayo",
+      "Metal · Ortigales_ensayo",
+      "Cristal · Ortigales_ensayo",
+      "Piedra · Ortigales_ensayo",
+      "Madera · Ortigales_ensayo",
+      "Adoquín de Campo · Ortigales_ensayo",
+      "Mampostería · Ortigales_ensayo",
+      "Cal de pretil · Ortigales_ensayo",
+      "Árido lavado · Ortigales_ensayo",
+      "Mampostería clara · Ortigales_ensayo",
+      "Firme claro · Ortigales_ensayo"
+    ],
+    "limite_m": 0.85,
+    "metodo": "Local al modelo. Hemisferio coseno, giro áureo, sin luz direccional. Aproximación de material.",
+    "rayos": 24,
+    "sha256": "4f5ec2e137ccd13efb5a052a30df16d290452e4cec5f6174191bc293fd34ab5e",
+    "transmision_p10_mediana_p90": [
+      0.4,
+      0.4784,
+      1.0
+    ],
+    "vertices": 95510
+  },
+  "Pares_ensayo": {
+    "canales": [
+      "Teja · Pares_ensayo",
+      "Mampostería clara · Pares_ensayo",
+      "Enlucido de nave · Pares_ensayo",
+      "Piedra · Pares_ensayo",
+      "Cristal · Pares_ensayo",
+      "Metal · Pares_ensayo",
+      "Madera · Pares_ensayo",
+      "Revoco · Pares_ensayo",
+      "Sillería fina · Pares_ensayo",
+      "Peto de patio · Pares_ensayo",
+      "Mampostería · Pares_ensayo",
+      "Adoquín de Campo · Pares_ensayo",
+      "Árido lavado · Pares_ensayo",
+      "Firme claro · Pares_ensayo",
+      "Asfalto · Pares_ensayo",
+      "Parterre · Pares_ensayo"
+    ],
+    "limite_m": 0.85,
+    "metodo": "Local al modelo. Hemisferio coseno, giro áureo, sin luz direccional. Aproximación de material.",
+    "rayos": 24,
+    "sha256": "b1b93f33d9aaa5bc6d647ffb499dd534ca9fef7342365ee4c49354dd1f8e1be6",
+    "transmision_p10_mediana_p90": [
+      0.4,
+      0.949,
+      1.0
+    ],
+    "vertices": 96791
+  },
   "Peana_ensayo": {
     "canales": [
       "Piedra · Peana_ensayo"

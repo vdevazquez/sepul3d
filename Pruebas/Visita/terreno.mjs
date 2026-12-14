@@ -4,7 +4,7 @@ import {resolve}from 'node:path'
 import {createHash}from 'node:crypto'
 import {height,wall,move,fixedObstacles,path,roads,dist,cuadricula,extendida} from '../../PrototipoWeb/geo.js'
 import {visitaLibre,cartografia} from '../../PrototipoWeb/territorio.js'
-import {alturasVilla,ampliacion,alturaVilla,radio}from '../../PrototipoWeb/region.js'
+import {alturasVilla,anteriores,faldones,ampliacion,alturaVilla,radio}from '../../PrototipoWeb/region.js'
 import {caras,cortes,recorte} from '../../PrototipoWeb/niveles.js'
 import {strict as exigir}from 'node:assert'
 const dst=resolve(process.argv[2]||fileURLToPath(new URL('./Superficie',import.meta.url)))
@@ -15,9 +15,13 @@ const terreno=json('Exterior/Terreno.json'),ini=json('Exterior/Claves.json')
 const bytes=Buffer.from(alturasVilla.buffer)
 const sha=createHash('sha256').update(bytes).digest('hex')
 exigir.equal(sha,terreno.sha256_cm)
-exigir.deepEqual([...ampliacion.keys()],ini)
+exigir.deepEqual([...anteriores.keys()],ini)
+const adicionales=json('Faldones/Indices.json')
+exigir.deepEqual([...faldones.keys()],adicionales)
+exigir.deepEqual([...ampliacion.keys()],[...new Set([...ini,...adicionales])])
+for(const [id,p] of ampliacion)exigir.equal(faldones.get(id)||anteriores.get(id),p)
 const carta=cartografia(),v=visitaLibre(carta)
-const base={visita:extendida,sha256_cm:sha,originales:ini.length,recuperados:ampliacion.size}
+const base={visita:extendida,sha256_cm:sha,originales:ini.length,recuperados:ampliacion.size,con_planos:faldones.size}
 let junta=0
 for(const x of [-152.5,152.5])for(let i=-610;i<=610;i++){
  for(const [a,b]of [[x,i*.25],[i*.25,x]])junta=Math.max(junta,Math.abs(alturaVilla(a,b)-cuadricula([a,b])))

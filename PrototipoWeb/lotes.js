@@ -41,7 +41,9 @@ import lote38 from "../Arte/Trigo/Oeste_ensayo.glb"
 import lote39 from "../Arte/Trigo/Sur_ensayo.glb"
 import lote40 from "../Arte/Villa/Castron_ensayo.glb"
 import lote41 from "../Arte/Villa/Figon_ensayo.glb"
-import lote42 from "../Arte/Villa/Pena_ensayo.glb"
+import lote42 from "../Arte/Villa/Ortigales_ensayo.glb"
+import lote43 from "../Arte/Villa/Pares_ensayo.glb"
+import lote44 from "../Arte/Villa/Pena_ensayo.glb"
 export const lotes=[{id:"Ala537", glb:lote0, partes:[537], sobre:[]},
 {id:"Alfonso", glb:lote1, partes:[556], sobre:[]},
 {id:"Bajada", glb:lote2, partes:[491], sobre:[492,493]},
@@ -84,4 +86,6 @@ export const lotes=[{id:"Ala537", glb:lote0, partes:[537], sobre:[]},
 {id:"Sur", glb:lote39, partes:[549,550,552], sobre:[]},
 {id:"Castron", glb:lote40, partes:[434,435,436,437], sobre:[]},
 {id:"Figon", glb:lote41, partes:[1019,1020,1021,1022], sobre:[]},
-{id:"Pena", glb:lote42, partes:[428,429,430,431,432,433], sobre:[]}]
+{id:"Ortigales", glb:lote42, partes:[836,837,838], sobre:[]},
+{id:"Pares", glb:lote43, partes:[579,580,581,787], sobre:[]},
+{id:"Pena", glb:lote44, partes:[428,429,430,431,432,433], sobre:[]}]

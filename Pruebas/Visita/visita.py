@@ -49,6 +49,19 @@ with tempfile.TemporaryDirectory() as tmp,zipfile.ZipFile(archivo) as z,sync_pla
         territorio=json.loads(z.read('Territorio.json'))
         informe['texturas']=territorio['sha256']
         exige(a.evaluate("100*visita.m.resolucion")==territorio['ortofoto_cm'],'Resolución de ortofoto y teselas')
+        if 'canales' in territorio:
+            valores=a.evaluate('window.acabadosVilla')
+            informe['acabados']={}
+            for origen,clave,grupos in [('canales','canales','modelos'),('casco','orientaciones',None)]:
+                meta=territorio[clave];datos=valores[origen]
+                esperado=meta[grupos]if grupos else territorio['casco']['sectores']
+                exige(len(datos)==esperado,'Mallas de '+clave+' en el navegador')
+                sumas={k:sum(d[k]for d in datos)for k in datos[0]}
+                informe['acabados'][origen]=sumas
+                if origen=='canales':
+                    exige(all(meta[n]==sumas[n]for n in sumas),'Recuento de paños, triángulos con teja y uniones sin deformar el patrón')
+                else:
+                    exige(not sumas['dobles'] and all(meta[k]==sumas[j]for k,j in [('partes','piezas'),('cara_cubierta','cubiertas'),('caras_teja','teja'),('planos','planos')]),'Orden y completo de los sectores del casco')
         completos=a.evaluate('visita.stats.triangles')
         barrido=a.evaluate("()=>[visita.m.dibujar(true),visita.m.dibujar(false)]")
         informe['cambio_de_detalle']=barrido
@@ -132,6 +145,10 @@ with tempfile.TemporaryDirectory() as tmp,zipfile.ZipFile(archivo) as z,sync_pla
     if 'Territorio.json'in z.namelist()and 'vegetacion'in territorio:
         exige(not a.evaluate("visita.stats.dosel"),'Inventario de frentes sin oclusión vegetal')
         exige(all(a.evaluate('ids=>ids.every(n=>visita.carta.bloques[n].cima>0)',q['partes'])for q in territorio['alzados']),'Cubiertas manuales en la ficha')
+        if 'faldones' in territorio:
+            ids=json.loads((Path(__file__).resolve().parents[2]/'Arte/Villa/Faldones/Indices.json').read_text(encoding='utf-8'))
+            exige(len(set(ids))==territorio['faldones']['piezas'],'Partes únicas con planos de cubierta')
+            exige(a.evaluate('ids=>ids.every(n=>visita.carta.bloques[n].estado>=1)',ids),'Planos de cubierta en las fichas del mapa')
     exige(anterior==(r['centro'],r['picada'],r['rumbo'],r['radio']) and r['capa']=='avance','Comparación desde el mismo encuadre')
     a.locator('[data-capa=foto]').click();key('1');r=foto('Villa')
     exige(r['capa']=='foto' and r['vertical'] and r['rumbo']==0 and r['utm'][:2]==[437250,4572050],'Cenital sin giro en el origen UTM')
@@ -219,6 +236,82 @@ with tempfile.TemporaryDirectory() as tmp,zipfile.ZipFile(archivo) as z,sync_pla
                 exige(not datos()['activo'],'Volver a la calle desde el mapa del Castrón')
                 for i,q in [(19,'portales 1'),(20,'portales 2')]:
                     sitio(q,i,'Castron'+str(i))
+            if 'ortigales' in territorio:
+                def avance_pie(p,metros,tecla):
+                    # En el regreso caminar en vez de correr. A 4,2 m/s sólo la
+                    # frenada (a=9,6 m/s²) supera 90 cm antes de soltar Mayús.
+                    carrera=tecla=='w'
+                    if carrera:a.keyboard.down('Shift')
+                    a.keyboard.down(tecla)
+                    try:
+                        a.wait_for_function('t=>Math.hypot(visita.e.pie[0]-t[0],visita.e.pie[1]-t[1])>=t[2]',
+                                arg=[*p['pie'],metros],timeout=130000)
+                    finally:
+                        a.keyboard.up(tecla)
+                        if carrera:a.keyboard.up('Shift')
+                    a.wait_for_function('()=>visita.lista&&Math.hypot(...visita.e.velocidad)<.00001',timeout=20000)
+                exige(len(territorio['ortigales']['pasos'])==11,'Once tableros en el paquete entregado')
+                for i,q in [(21,'plaza de ortigales'),(22,'pasarelas'),(23,'paso inferior'),(24,'ortigales rampa'),
+                            (25,'acceso 23'),(26,'acceso 7'),(27,'acceso 3'),(28,'el vado')]:
+                    n='Ortigales'+str(i)
+                    p=sitio(q,i,n)
+                    if i==23:
+                        avance_pie(p,9.1,'w')
+                        s=foto(n+'Inferior')
+                        exige(s['zona']=='Ortigales'and not s['apoyo']['id']and abs(s['utm'][2]-p['utm'][2])<.17,
+                              'Pasar por debajo de dos accesos sin saltar de rasante')
+                    if i==24:
+                        avance_pie(p,7.2,'w')
+                        s=foto(n+'Rampa')
+                        exige(not s['apoyo']['id']and s['utm'][2]>p['utm'][2]+.57,'Rampa de Ortigales en ascenso')
+                    if i in (25,26,27):
+                        punto={25:('AV23',3.24),26:('AV07',2.62),27:('AV03',7.23)}[i]
+                        avance_pie(p,punto[1],'w')
+                        s=foto(n+'Pasarela')
+                        exige(s['apoyo']['id']==punto[0] and abs(s['apoyo']['z']+900-s['utm'][2])<.00001
+                              and 'paso a' in a.locator('#avCota').inner_text().lower() and 'Acceso'in s['zona'],
+                              'Cota y nombre correctos sobre '+q)
+                        key('m');t=registro()
+                        exige(datos()['activo']and t['pie']==s['pie']and t['apoyo']==s['apoyo'],'Mapa sin cambiar la altura de '+q)
+                        key('Escape');espera()
+                        key('v');t=registro()
+                        exige(t['modo']=='aire'and not t['apoyo'] and math.dist(t['centro'],s['pie'])<.001,'Volar desde '+q)
+                        key('v');t=registro()
+                        exige(t['modo']=='pie'and t['pie']==s['pie']and t['apoyo']==s['apoyo'],'Volver al mismo paso en '+q)
+                        avance_pie(s,math.dist(p['pie'],s['pie'])-.148,'s')
+                        r=registro()
+                        print('Fin del regreso',q,r['apoyo'],math.dist(r['pie'],p['pie']),flush=True)
+                        exige(not r['apoyo']['id']and math.dist(r['pie'],p['pie'])<.8,'Retroceder a la vía sin atravesar el tablero en '+q)
+                if 'pares' in territorio:
+                    exige(territorio['pares']['cierres']==92 and territorio['casco']['retirados']==[580,581,787],
+                          'Colisiones del frente par y cubiertas sustituidas')
+                    cotas={str(k):l['cimas'][str(k)]for l in territorio['alzados']for k in l['partes']}
+                    exige(a.evaluate('d=>Object.entries(d).every(([i,c])=>visita.carta.bloques[i].cima===c)',cotas),
+                          'El contorno de selección usa la cota de cubierta de cada parte')
+                    for i,q in [(29,'arcos'),(30,'vi 4 escalera'),(31,'taller'),(32,'acceso 4'),(33,'porton 6'),
+                                (34,'costado'),(35,'vi 2 garaje')]:
+                        n='Alfonso'+str(i)
+                        p=sitio(q,i,n)
+                        if i<32:continue
+                        avance_pie(p,{32:3.72,33:2.791,34:6.183,35:4.2}[i],'w')
+                        s=foto(n+'Acceso')
+                        exige(abs(s['apoyo']['z']+900-s['utm'][2])<.00001 and math.dist(s['pie'],p['pie'])>2.65,
+                              'Cambio de cota coherente en '+q)
+                        if i==32:
+                            exige(s['apoyo']['id']=='AV04'and s['utm'][2]>p['utm'][2]+.266 and s['zona']=='Alfonso VI · Acceso 4'
+                                  and 'paso a' in a.locator('#avCota').inner_text().lower(),'Subir al 4 por encima del patio')
+                        else:
+                            exige(not s['apoyo']['id'] and 'Alfonso VI'in s['zona'],'Pisar el terreno en '+q)
+                        key('m');t=registro()
+                        exige(datos()['activo']and t['pie']==s['pie']and t['apoyo']==s['apoyo'],'Mapa sin cambiar de posición en '+q)
+                        key('Escape');espera()
+                        key('v');t=registro()
+                        exige(t['modo']=='aire'and not t['apoyo'] and math.dist(t['centro'],s['pie'])<.001,'Volar desde '+q)
+                        key('v');t=registro()
+                        exige(t['modo']=='pie'and t['pie']==s['pie']and t['apoyo']==s['apoyo'],'Volver al mismo punto de '+q)
+                        avance_pie(s,math.dist(p['pie'],s['pie'])-.148,'s')
+                        r=registro()
+                        exige(not r['apoyo']['id']and math.dist(r['pie'],p['pie'])<.8,'Volver desde '+q)
     key('0');lista()
     a.locator('#avLuz').click();a.locator('#avReloj').focus();key('End');a.locator('#avCoches').uncheck();key('Escape')
     r=foto('Tarde')

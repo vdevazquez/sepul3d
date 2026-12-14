@@ -118,11 +118,13 @@ def ejecutar(cmd):
 def verificar_villa(cfg):
     sys.path.insert(0,str(B/'Herramientas'))
     from ediciones import ediciones, empaquetar
-    p=Path('Pruebas/Visita/H06')
+    p=Path('Pruebas/Visita/H'+cfg.hito)
+    actual=cfg.hito=='07'
+    total=172 if actual else 92
     z=ediciones(B)
     a,b=z['Visitar'],z['Jugar']
-    informe={'hito':'06','entregas':{f:firma('Jugar/'+f) for f in ['Visitar.zip','Sepulveda.zip']}}
-    for n,key,num in [('Visitar','Visita',92),('Jugar','Juego',17)]:
+    informe={'hito':cfg.hito,'entregas':{f:firma('Jugar/'+f) for f in ['Visitar.zip','Sepulveda.zip']}}
+    for n,key,num in [('Visitar','Visita',total),('Jugar','Juego',17)]:
         k=n+'.html'
         h=firma('PrototipoWeb/'+k)
         reg=leer(p/(key+'.json'))
@@ -134,7 +136,7 @@ def verificar_villa(cfg):
     exigir(a['capas-visita.json']==b['capas.json'],'Capas distintas en juego y visita')
     modelos=json.loads(a['geometria-visita.json'])
     capas=json.loads(a['capas-visita.json'])
-    exigir(len(modelos)==len(set(f['archivo']for f in modelos))==53,'Inventario de modelos')
+    exigir(len(modelos)==len(set(f['archivo']for f in modelos))==(55 if actual else 53),'Inventario de modelos')
     archivos={}
     for f in (B/'Arte').rglob('*.glb'):archivos.setdefault(f.name,[]).append(f)
     for f in modelos:
@@ -149,12 +151,43 @@ def verificar_villa(cfg):
         prefijo='Arte/Referencias/IGN/'+(''if name.startswith('PNOA_')else 'Villa/')
         exigir(firma(prefijo+name)==h,name)
     informe['ortofotos']=list(q['sha256'])
+    if actual:
+        visita=leer(p/'Visita.json')
+        exigir(visita['texturas']==q['sha256'],'Ortofotos distintas entre ficha y visor')
+        for nombre,fich in [('casco','Casco/Casco_2025.glb'),('faldones','Faldones/Capa.json'),
+                            ('canales','Canales/Canales.json'),('orientaciones','Casco/Tonos.json')]:
+            exigir(firma('Arte/Villa/'+fich)==q[nombre]['sha256'],fich)
+        exigir(q['casco']['sha256']==q['orientaciones']['geometria'],'Malla usada para orientar la teja')
+        exigir(q['casco']['sha256_origen']==firma('Arte/Geometria/Techos/Casco_2025.glb'),'Copia del casco original')
+        exigir(q['faldones']['piezas']==397 and q['faldones']['planos']==911,'Faldones exteriores')
+        exigir(q['canales']['con_trama']==35 and q['canales']['paños']==248,'Ejes de la teja')
+        a1=visita['acabados']
+        exigir(all(a1['canales'][k]==q['canales'][k] for k in ('paños','orientados','solo_color','triangulos')),'Taller sin texturas')
+        exigir(a1['casco']['dobles']==0 and a1['casco']['piezas']==q['casco']['partes']==95 and
+               a1['casco']['teja']==q['orientaciones']['caras_teja'] and
+               a1['casco']['planos']==q['orientaciones']['planos'],'Tejados del casco')
+        exigir(visita['inventario']['porEstado']==[398,623,102,0] and visita['inventario']['frentes']==[2729,173,0],'Capa de avance')
+        informe.update(estado=visita['inventario'],acabados=a1,faldones=q['faldones']['piezas'])
+        ap=leer(p/'Apertura.json')
+        exigir(not ap['fallos'] and not ap['externas'] and len(ap['entradas'])==3 and len(ap['rechazados'])==3 and
+               all(h==informe['Visitar']['sha256'] for _,h in ap['entradas']),'Entrada desde terreno o visita anterior')
+        informe['mediciones']={}
+        for alto,ancho in ((720,1280),(1080,1920)):
+            t=leer(p/(str(alto)+'.json'))
+            exigir(t['sha256']==informe['Visitar']['sha256'] and t['dimensiones']==[ancho,alto] and not t['errores'],'Edición medida')
+            exigir(len(set(f['lugar'] for f in t['casos']))==len(t['casos'])==21,'Vistas medidas')
+            fps=[]
+            for c in t['casos']:
+                serie=[s[0] for s in c['muestras_ms_triangulos_llamadas_ancho_alto_sombra']]
+                exigir(len(serie)==c['ms']['n']==26 and min(serie)>0 and abs(26000/sum(serie)-c['fps'])<0.00051,'Tiempos de '+c['lugar'])
+                fps.append(c['fps'])
+            informe['mediciones'][alto]=dict(minimo_fps=min(fps),maximo_fps=max(fps),lugares=len(fps),motor=t['datos']['renderer'])
     m=leer(p/'Montaje.json')
     f=leer('Arte/Villa/Estudio_Villa.json')
     censo=leer('Arte/Villa/Exterior/Puente.json')['censo']
     s=leer('Arte/Villa/Exterior/Lienzo.json')
     exigir(censo['partes']==censo['de_estudio']+censo['cubiertas']+censo['volumenes']==1123,'Partes catastrales')
-    exigir(m['sha256']==f['sha256'] and len(m['bibliotecas'])==4 and len(m['referencias'])==75 and len(m['estaciones'])==42,'Registro de reapertura')
+    exigir(m['sha256']==f['sha256'] and tuple(len(m[k])for k in ('bibliotecas','referencias','estaciones'))==((6,119,72)if actual else (4,75,42)),'Registro de reapertura')
     exigir(s['fisica']['interiores_sin_pareja']==0 and s['fisica']['desfase_maximo_m']==0,'Junta de terreno')
     if cfg.blender:
         comparar={'Estudio_Villa.blend':f['sha256'],**f['fuentes']}
@@ -172,7 +205,7 @@ def verificar_villa(cfg):
     informe['terreno']=s['fisica']['triangulos']
     informe['camaras']=len(m['estaciones'])
     d=leer(p/'Detalle.json')
-    exigir(d['sha256']==informe['Visitar']['sha256'] and len(d['casos'])==21 and not d['errores'],'Ensayo de detalle')
+    exigir(d['sha256']==informe['Visitar']['sha256'] and set(d['casos'])==set(map(str,range(36 if actual else 21))) and not d['errores'],'Ensayo de detalle')
     exigir(all(c['huellas'][0]==c['huellas'][2] and c['error_reposo']==0 for c in d['casos'].values()),'Recuperación de detalle')
     informe['reposo']=len(d['casos'])
     ampliacion=leer(p/'Ampliacion.json')
@@ -182,12 +215,15 @@ def verificar_villa(cfg):
         exigir(len(ampliacion[enlace])==2 and all(r[1]==informe[tipo]['sha256'] for r in ampliacion[enlace]),enlace)
     exigir(not ampliacion['fallos'] and not ampliacion['conexiones'],'Reconstrucción sin conexión')
     ligera=leer(p/'Ligera.json')
-    exigir(ligera['sha256']==informe['entregas']['Visitar.zip'] and not ligera['fallos'] and len(ligera['pruebas'])==92,'Pruebas de visita ligera')
+    exigir(ligera['sha256']==informe['entregas']['Visitar.zip'] and not ligera['fallos'] and len(ligera['pruebas'])==total,'Pruebas de visita ligera')
+    if actual:
+        exigir(ligera['inventario']==visita['inventario'] and ligera['acabados']==visita['acabados'],'Diferencias en la edición ligera')
     informe['ligera']=len(ligera['pruebas'])
     if cfg.logica:
         informe['node']=subprocess.check_output(['node','--version'],text=True).strip()
         with tempfile.TemporaryDirectory()as d:
-            informe['pruebas_node']={k:ejecutar(['node','--no-warnings',f'Pruebas/Visita/{k}.mjs',str(Path(d)/k)]) for k in ('terreno','picota','campo','castron','ramas')}
+            informe['pruebas_node']={k:ejecutar(['node','--no-warnings',f'Pruebas/Visita/{k}.mjs',str(Path(d)/k)]) for k in (
+                ('terreno','picota','campo','castron','ramas')+(('faldones','sectores','canales','ortigales','pares')if actual else ()) )}
     if cfg.nativo:
         ue=leer('Unreal/huellas.json')
         partes=leer('Unreal/Sepulveda_UE5.zip.json')
@@ -218,20 +254,20 @@ def verificar_villa(cfg):
 
 def main():
     a=argparse.ArgumentParser(description=__doc__)
-    a.add_argument('--hito',default='06')
-    a.add_argument('--blender',action='store_true',help='Abre y comprueba el montaje completo del hito 06')
+    a.add_argument('--hito',default='07')
+    a.add_argument('--blender',action='store_true',help='Abre y comprueba el montaje completo de la entrega')
     for k in ('logica','nativo','navegador','guardar'):a.add_argument('--'+k,action='store_true')
     cfg=a.parse_args()
     if not cfg.hito.isascii() or not cfg.hito.isdigit() or len(cfg.hito)!=2:a.error('Usa dos cifras para el hito')
     if not __debug__:a.error('Para estas pruebas no se debe usar Python con -O')
-    informe=verificar_villa(cfg) if cfg.hito=='06' else verificar(cfg.hito)
-    if cfg.hito!='06' and cfg.logica:
+    informe=verificar_villa(cfg) if cfg.hito in ('06','07') else verificar(cfg.hito)
+    if cfg.hito not in ('06','07') and cfg.logica:
         informe['node']=subprocess.check_output(['node','--version'],text=True).strip()
         informe['pruebas_node']={p:ejecutar(['node','Pruebas/'+p+'.mjs','--sin-escribir']) for p in REGLAS}
         informe['pruebas_node']['balcon']=ejecutar(['node','Pruebas/cruces.mjs','--balcon'])
-    if cfg.hito!='06' and cfg.nativo:
+    if cfg.hito not in ('06','07') and cfg.nativo:
         informe['C++_sin_motor']={p:ejecutar(['bash',p]) for p in ['Herramientas/portatil.sh','Pruebas/UE/portatil_extendido.sh']}
-    if cfg.hito!='06' and cfg.navegador:
+    if cfg.hito not in ('06','07') and cfg.navegador:
         with tempfile.TemporaryDirectory() as tmp:
             ejecutar([sys.executable,'Pruebas/entrega.py','Jugar/Sepulveda.zip',tmp])
             d=json.loads((Path(tmp)/'prueba.json').read_text(encoding='utf-8'))

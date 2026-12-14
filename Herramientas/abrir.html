@@ -1,0 +1,89 @@
+<h1>Visita libre <span>Alta resolución</span></h1>
+<p id="pista">Elige o arrastra <b>/*BASE*/</b>. Si ya guardaste una visita HD compatible, también puedes usar su <b>Visitar_HD.html</b>.</p>
+<input type="file" id="archivo" accept=".zip,.dat,.html" hidden>
+<div id="carga">
+<button id="elegir">Elegir archivo</button>
+<a id="jugar" target="_blank" rel="noopener" hidden>Entrar en Sepúlveda<svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" style="margin-left:9px"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+<a id="guardar" download="Visitar_HD.html" hidden>Guardar Visitar_HD.html</a>
+</div>
+<div role="status" id="estado" aria-live="polite">Se procesa en tu equipo, sin enviar archivos.</div>
+<small>Plano del Catastro y © OpenStreetMap, ODbL 1.0. Ortofoto del IGN y SCNE. Los vuelos y las fotografías son de distintas fechas. Las reconstrucciones siguen en revisión.</small>
+</main>
+<script>
+const datos=/*DATOS*/
+const adjunto='/*NUEVOS*/'
+const id=s=>document.getElementById(s)
+const boton=id('elegir'),fichero=id('archivo'),enlace=id('guardar'),aviso=id('estado')
+const incompatible='Elige /*BASE*/, su archivo Terreno.dat o el Visitar_HD.html de Ortigales o de una visita HD compatible.'
+const texto=new TextEncoder()
+const binario=s=>{
+ if(Uint8Array.fromBase64)return Uint8Array.fromBase64(s)
+ const b=atob(s),r=new Uint8Array(b.length)
+ for(let i=0;i<r.length;i++)r[i]=b.charCodeAt(i)
+ return r
+}
+function ascii(a){
+ if(a.toBase64)return a.toBase64()
+ const r=[]
+ for(let i=0;i<a.length;i+=24576)r.push(String.fromCharCode(...a.subarray(i,i+24576)))
+ return btoa(r.join(''))
+}
+async function firma(a){
+ const r=await crypto.subtle.digest('SHA-256',a)
+ return [...new Uint8Array(r)].map(i=>i.toString(16).padStart(2,'0')).join('')
+}
+async function origen(a){
+ const serie=datos.ref
+ const h=await firma(a)
+ if(h===datos.zip)a=a.subarray(datos.offset,datos.offset+datos.longitud)
+ if(a.length===datos.longitud&&await firma(a)===datos.dat){
+   const r=[];let t=0
+   for(const [n]of serie){r.push(ascii(a.subarray(t,t+n)));t+=n}
+   return r
+ }
+ // No abrir ni ejecutar una página anterior. Solo se toman los ocho
+ // bloques de imagen, terreno y luz que coinciden por SHA-256.
+ if(a.length<datos.longitud*4/3)throw Error(incompatible)
+ const anterior=new TextDecoder('latin1').decode(a)
+ const refs=new Map(serie.map(([n,h],j)=>[Math.ceil(n/3)*4,[h,j]]))
+ const r=[]
+ for(const m of anterior.matchAll(/[a-zA-Z0-9+/=]{2000,}/g)){
+   const v=refs.get(m[0].length)
+   if(v&&await firma(texto.encode(m[0]))===v[0])r[v[1]]=m[0]
+ }
+ if(serie.some((_,i)=>!r[i]))throw Error(incompatible)
+ return r
+}
+async function procesar(f){
+ if(boton.disabled||!f)return
+ boton.disabled=true;aviso.textContent='Comprobando los datos…';aviso.className=''
+ try{
+  if(!globalThis.crypto?.subtle||!window.DecompressionStream)throw Error('Abre este archivo con una versión actual de Chrome o Edge.')
+  if(f.size>96*1024*1024)throw Error(incompatible)
+  const refs=await origen(new Uint8Array(await f.arrayBuffer()))
+  aviso.textContent='Preparando el pueblo, la ortofoto y los controles…'
+  const r=new Blob([binario(adjunto)]).stream().pipeThrough(new DecompressionStream('gzip'))
+  const cambian=new Uint8Array(await new Response(r).arrayBuffer())
+  const html=new Uint8Array(datos.n)
+  let x=0,y=0
+  for(const [j,n]of datos.tramos){
+    if(j<0){html.set(cambian.subarray(y,y+n),x);y+=n}
+    else html.set(texto.encode(refs[j]),x)
+    x+=n
+  }
+  if(x!==datos.n||y!==cambian.length||await firma(html)!==datos.sha)throw Error('La visita no coincide. Vuelve a descargar la actualización.')
+  enlace.href=URL.createObjectURL(new Blob([html],{type:'text/html;charset=utf-8'}))
+  id('jugar').href=enlace.href;id('jugar').hidden=false;enlace.hidden=false;boton.hidden=true
+  id('pista').innerHTML='Pulsa <b>1</b> para ver el pueblo, <b>L</b> para buscar y <b>V</b> para caminar. Guarda la visita si quieres abrirla directamente en otra ocasión.'
+  aviso.textContent='Versión HD verificada. Puedes usarla sin conexión.'
+ }catch(e){
+  boton.disabled=false;aviso.textContent=e.message;aviso.className='error';fichero.value=''
+ }
+}
+boton.onclick=()=>fichero.click()
+fichero.onchange=()=>procesar(fichero.files[0])
+const principal=document.querySelector('main')
+document.ondragover=e=>{e.preventDefault();if(!boton.disabled)principal.classList.add('arrastra')}
+document.ondragleave=()=>principal.classList.remove('arrastra')
+document.ondrop=e=>{e.preventDefault();principal.classList.remove('arrastra');procesar(e.dataTransfer.files[0])}
+</script></body></html>

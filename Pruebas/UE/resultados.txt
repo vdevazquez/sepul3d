@@ -1,4 +1,6 @@
 g++ (Debian 14.2.0-19) 14.2.0
+SanBartolome/Limites.json 1 144
+LaPena/Obstaculos.json 18 1628
 Paridad · 131 estados en 9 guiones del módulo web. Dos distancias de la mula, 17 sitios, 38 acciones.
    Franja lateral de El Salvador · 1120 controles JS de velocidad y orientación.
 149 OK  Viraje · 84 series y 19293 pasos. Error absoluto máximo C++ frente a Three.js 1.279e-13.
@@ -13,7 +15,7 @@ Llegada 60 Hz, caso 2 · 19 controles y 6 depósitos.
 111 OK  Socorro · 26 peticiones sin traslado, 139 reuniones, 3 rechazos por espacio.
    Portal · 3612 tangencias a 1 mm y 532 solapes de testera anteriores.
 109 OK  Portal 19 · 4923 guardados del plano 6 con ramal y 615 sin él. Ocupados ambos apoyos en 1484 casos, solo Elvira en 1723 y solo la mula en 1716.
-155 OK  BOR1 de marcha · 2533 celdas, 5267 vértices y 9340 caras con igual material, vértices y orientación. Dos posiciones del soportal de España 18.
+155 OK  BOR1 de marcha · 10673 celdas, 12489 vértices y 22400 caras con igual material, vértices y orientación. Dos posiciones del soportal de España 18.
 117 OK  Guardados de Levante · 20651 casos sintéticos distribuidos en 646, 1659, 6991, 6115, 24, 24, 24, 24, 2924, 2220.
    Fernán González 12 · 15 lados DGC y 36 posteriores. 1044 y 1023 destinos contrastados.
    Plano 9 · 3611 posiciones con el resultado de referencia, 9 grupos.
@@ -21,6 +23,7 @@ Llegada 60 Hz, caso 2 · 19 controles y 6 depósitos.
    Margen · 43 huellas, 25 anillos previos. 1032 y 571 destinos.
    Curva · 14 huellas, 4 anillos previos. 708 y 708 destinos.
    Peana · 1 huellas, 8 anillos previos. 151 y 132 destinos.
+   Cotas de referencia en Alfonso VI · 106 apoyos sobre la malla nueva. Diferencia máxima con el terreno anterior 6.936235483536279 mm.
    Plano 10 · 9420 guardados con resultado de referencia, 14 grupos.
 122 OK  Conmutación · 5043 escenas de prueba junto al pórtico con ambas posiciones, la cuerda y el volumen de la mula.
 152 OK  Dos mangas y dos manos de carga · 1824 vértices y 3584 triángulos. Patrón invariable en nueve posturas.
@@ -82,9 +85,9 @@ J01 · las 65.536 muestras RGB y de altura coinciden con el material web del jar
 64 OK  Adoquín · P01 y P05 sobre 390.875 m², 2938 vértices. Desvío UV máximo 0.00465887 mm y angular 0.0112965 µrad.
 71 OK  Atlas T01 · 27418 vértices. Desvío UV máximo 0.00302404 mm y angular 0.0371461 µrad. Atributo FP16 4.34735 mm directo y 0.00106624 mm con UV1 + UV2.
 82 OK  Ramaje de la Subida · 51792 y 174564 triángulos, seis grupos sin colisión. 36 combinaciones de capa y ortofoto.
-78 OK  UV de piedra · la conversión simulada a FP16 sobre todos los vértices tiene máximos de 24.717 mm en un canal y 0.00852992 mm con UV1 + UV2.
-40 OK  Mampostería · 7074 tangentes unitarias y ortogonales, 2366 orientaciones invertidas y 98 bases auxiliares por UV degeneradas. 6720 vértices enrasados. Periodo de 3 m.
-9 OK  VIS1 308 secciones, 2811170 vértices, 1524155 triángulos. Límites NEU en cm y atributos de los estudios GLB verificados.
+78 OK  UV de piedra · la conversión simulada a FP16 sobre todos los vértices tiene máximos de 24.8026 mm en un canal y 0.00852992 mm con UV1 + UV2.
+40 OK  Mampostería · 16877 tangentes unitarias y ortogonales, 2366 orientaciones invertidas y 98 bases auxiliares por UV degeneradas. 9685 vértices enrasados. Periodo de 3 m.
+9 OK  VIS1 365 secciones, 3372718 vértices, 1804535 triángulos. Límites NEU en cm y atributos de los estudios GLB verificados.
 10 OK  FIG1 32 figuras y objetos, 127564 triángulos. Frente local +X.
 32 OK  HIL1 · 71329 muestras textiles, 23 figuras, 96 caras de transición.
    ANM1 Lope altura 179.28 cm, 27 cuadros, 55 grupos, error máximo ancla 0.000167902 mm. Suela mínima 0 cm, máxima 12.6492 cm. Apoyo z<7 mm, 285 pares, |dx| medio 0.25132 mm y máximo 5.15933 mm por 1/240 de ciclo en plano.
@@ -94,7 +97,7 @@ J01 · las 65.536 muestras RGB y de altura coinciden con el material web del jar
    ANM1 Vecina altura 163.634 cm, 29 cuadros, 55 grupos, error máximo ancla 0.000178219 mm. Suela mínima 0 cm, máxima 11.6707 cm. Apoyo z<7 mm, 287 pares, |dx| medio 0.224627 mm y máximo 4.07855 mm por 1/240 de ciclo en plano.
 28 OK  REC1 · 942 caras conservadas en la colisión, 105 caras exteriores en pantalla, 3.36751 m², error máximo frente al plano fuente 0.0233756 mm.
 87 OK  Barbacana · 324 caras sin desplazamiento y 186 proyecciones. Error UV máximo FP16 0.00263215 mm. Incluido el paso a BOR1, 0.00484443 mm frente a Three.js.
-   BOR1 · 2533 celdas retiradas y 9340 triángulos añadidos (8608/690/42). 748474 caras del ensayo con Barbacana, Los Fueros, pies de 0583, 0584, 0591, 0530, 0551, 0817, 0571 y 0556, desembarco, lateral y pretil de El Salvador.
+   BOR1 · 10673 celdas retiradas y 22400 triángulos añadidos (21668/690/42). 745254 caras del ensayo con Barbacana, Los Fueros, pies de 0583, 0584, 0591, 0530, 0551, 0817, 0571, 0556, 0762, desembarco, lateral y pretil de El Salvador, Ortigales y ambas aceras de Alfonso VI.
    TAB1 · 10057 apoyos de ES01 y desajuste global 0.00150765 cm.
    Firmes · 171116 vértices y centros, diferencia máxima respecto al margen gráfico de 0,5, 4 o 10 mm de 0.0150765 mm. Sin alterar la colisión.
 11 OK  LDR1 373321 vértices, 744200 triángulos. Paso 50 cm, caras hacia arriba, parche original 62 × 62 vértices.
@@ -111,12 +114,12 @@ J01 · las 65.536 muestras RGB y de altura coinciden con el material web del jar
 13 OK  percentiles sobre cinco intervalos sintéticos. Rendimiento real UE sin medir.
    Cotas · 9 copas con apoyo LiDAR, 3 estimadas y 3 turismos con alzado interpretativo.
 14 OK  38 acciones, 7 personas, 17 posiciones, 17 ejes. JSON de misión y lugares coincidentes entre web y UE.
-5f6159e37c38415b6024a9ca81e02c995e6526e254813afafd29673e9f42f7ee Borde.spl
+06deb25e39fdf6bf0c14760ce074ad0ffa188e46049eada9ca0eea7ad417ca3c Borde.spl
 d45a50247d8006f233374c69a85b64f4ce57d0f4b04b58b4a3069129f8170365 Camaras.spl
 1c14a7970f3ff39d6dd08f219c0657a028cac26ee046ac950e01547f946a13d0 Creditos.txt
 16ae326ea508cfba94f16acc2c7c8258d84c2cd2ec94adb1bb8c0da9406ed89b EjesOSM.json
-a6f4973461319249286c9709ab3717f35639ce82ad0f6a45ab1d58ebefec270e Ensayos.json
-f7fb00f469f3aeddd8b34643ec35c7200935f4bca0fffb52e304f16bb085629d Ensayos.spl
+263a05161cb162853dbfbed47163b836b568b90f8d4faa1092d3b59046b04d7e Ensayos.json
+b61d59146d45ee95fad6db6ad8071f466a4f970193a18d7a07b34209965e908c Ensayos.spl
 15b20ee3a99573df48c4fb5b922828536f2a35b553a0bd3afd68cfb8ebd71482 Fauna.spl
 38749f790c44697e7e693937ddb18b84dc701be4e2bc2154acc80bb0d7987ae1 Figuras.json
 688597678924b365f982bfe8121c1200f7eb8b8626da70ae77f675e85e24553f Figuras.spl
@@ -129,13 +132,13 @@ f813f00b22ef176e5fe355e3ddee0acf6c6de1278563bc5a9fc0bd5ad47e902c Puntos.json
 c10a7fdd2d7aeb01cab30d75308cd2c4af4c16092e7b135224c75a0f922bb35f Puntos.spl
 f12615d158b12aabad60d159b6a306994e9f7d5748bdf6b43419fccae4d72b3b Recorte.spl
 64d1bbae661881ab9fded8973fd3c4f307c2d57133ed9c46ac4f2e50a1d440d9 Suelo2025.spl
-693b8f0d752a044e920d4699e1d5dbaa141440a83998b3db432ffc28ea703d16 Sustituidas.json
+93f1eb3163311861214c78904986dd27764149e13ea40b9dcf15d823f7da4144 Sustituidas.json
 7d200b88ce5fa1c72390d9550c545dae02c72cff913a44ab89eb73c00afd906c control.json
 43569fb70dea3fe58c0795526551a3bd2210b0d5d3489e63a5bc136fdd5623a3 cotasVuelo.json
 a8db477cb9eb3000af800bd8a84e874bd3d5cd40aef1894a7c38ec5f86a483e6 firmes.json
 c79d57b42add4fe0ba094097399e407eda04b785fcfeca9f1c3e4c5672157c16 lugares.json
 0f207b711af142cfdec4bbb17afc1f3ff857fb27f26d70bee83823dfe0279610 mision.json
-ae7585f1d49612d98c217de198b5b69ae5cd51136e87a0a349f4da0668257863 mobiliario_lotes.json
+0e9ba488f3f8a930bce91ec7c107901d2c9cc1d433409f708b9330b73ffa4c35 mobiliario_lotes.json
 2aa00a6f25e37eee4325a5c25f6f2eab81b4077776a1da141ac6dc3f65325cc4 mobiliario_museo.json
 c70b7aa51e9342e1904dc3cc90c8e7846ec61f803f89dc71120f7ab686a7d380 mobiliario_trigo.json
 e8ccf25f204d9c830c57adff6303d805bb3a83ea95797e97dc6f50d7fd958513 objetos_pnoa.json
@@ -149,7 +152,7 @@ Tejidos · 23 GLB cotejados, 71329 coordenadas, cuatro canales de máscara linea
 75 OK  Enrasada · 768 × 768 píxeles periódicos, 1024 × 1024 para mipmaps. Normal derivada de 8 mm, color ×1.12 y 3 m de periodo.
 86 OK  Muro · paño continuo 88/3 × 44/3 m, 2048 × 1024 píxeles periódicos. Relieve 58 mm para la normal, sin cambiar la cota.
 147 OK  Coordenadas idénticas a glTF en la sillería del Regidor y los torreones · 11532 y 51100 vértices.
-79 OK  UV de glTF a VIS1 sin cambios. Junta profunda en 3 secciones y 354 vértices. Enrasada en 7 secciones y 6720 vértices. Muro continuo en 1008 vértices del remate y los merlones.
+79 OK  UV de glTF a VIS1 sin cambios. Junta profunda en 7 secciones y 7192 vértices. Enrasada en 9 secciones y 9685 vértices. Muro continuo en 1008 vértices del remate y los merlones.
 76 OK  Mampostería · 75636 normales antes de comprimir. Máximos de 1.3803° en la profunda y 0.3276° en la enrasada. Error máximo de color lineal 0.002196.
 88 OK  Barbacana · 73592 muestras con repetición. Error angular 0.5663° y de color 0.000000. Se verificaron ambos mapas RGBA y su orientación de lectura.
 63 OK  Plaza · 1024 × 1024 muestras, color y rugosidad conservados. 75636 direcciones XY de 8 bits con error máximo de 0.3532° antes de comprimir en motor.
@@ -177,7 +180,7 @@ Copas.glb: 109868 vértices, 98176 triángulos, 12 secciones.
 Ramaje_UE.glb: 142336 vértices, 51792 triángulos, 3 secciones.
 RamajeMargen_UE.glb: 330504 vértices, 174564 triángulos, 3 secciones.
 Vehiculos.glb: 18600 vértices, 12468 triángulos, 3 secciones.
-Casco_2025.glb: 48933 vértices, 28516 triángulos, 30 secciones.
+Casco_2025.glb: 46890 vértices, 27324 triángulos, 28 secciones.
 Norte_ensayo.glb: 36927 vértices, 18700 triángulos, 6 secciones.
 Ala537_ensayo.glb: 15089 vértices, 6696 triángulos, 3 secciones.
 Alfonso_ensayo.glb: 79057 vértices, 42580 triángulos, 6 secciones.
@@ -219,6 +222,11 @@ Pretil_ensayo.glb: 27738 vértices, 15440 triángulos, 1 secciones.
 Teatro_ensayo.glb: 7124 vértices, 3876 triángulos, 6 secciones.
 Oeste_ensayo.glb: 29510 vértices, 13404 triángulos, 7 secciones.
 Sur_ensayo.glb: 19800 vértices, 10336 triángulos, 5 secciones.
+Castron_ensayo.glb: 132883 vértices, 67888 triángulos, 11 secciones.
+Figon_ensayo.glb: 49918 vértices, 26100 triángulos, 7 secciones.
+Ortigales_ensayo.glb: 95510 vértices, 48324 triángulos, 12 secciones.
+Pares_ensayo.glb: 96791 vértices, 43344 triángulos, 16 secciones.
+Pena_ensayo.glb: 188489 vértices, 95916 triángulos, 13 secciones.
 adoquin_plaza: 1 elementos, 3038 triángulos.
 losa_clara: 1 elementos, 4889 triángulos.
 losa_clara: 1 elementos, 233 triángulos.
@@ -245,13 +253,13 @@ tono_intermedio: 1 elementos, 5580 triángulos.
 calzada: 1 elementos, 14836 triángulos.
 tono_intermedio: 1 elementos, 1891 triángulos.
 cierre_inferior: 36 elementos, 572 triángulos.
-Fichas con contornos de estudio · 41 GLB, 453 obstáculos. Total de sustituciones visuales sin contar 0591: 180.
+Fichas con contornos de estudio · 46 GLB, 512 obstáculos. Total de sustituciones visuales sin contar 0591: 198.
 suelo2025.json · SHA-256 6e27eab72dc4c88cae7b9d4fc13fa7200ec1d586fee14f4e99e6b6c73fb74138
 Figuras: 32 modelos, 127564 triángulos, 12 ciclos animados.
 Voces · 9 clips, 194136 muestras, 24 kHz mono PCM16.
 CAM1 · 111 vistas de a pie, contraste con Camaras.csv y Opticas.json, conversión máxima XYZ 0.003766 mm.
 Puntos de control · 9 recorridos, 88 órdenes conservadas.
-Borde · 2533 celdas excluidas, 5267 vértices y 9340 triángulos.
+Borde · 10673 celdas excluidas, 12489 vértices y 22400 triángulos.
 REC1 · 942 caras conservadas en la colisión, 105 cortes de presentación.
 TAB1 · cinco tramos de presentación, 5.002 caras de suelo y 220 verticales sobre 121 celdas.
 Suelo2025 · 611 × 611 cotas, paso de 0,5 m, origen local a 900 m.
@@ -277,7 +285,7 @@ subida_OSM_integra · 1858 estaciones, holgura de planta -0.155 m en 10451.
 subida_control_anterior · 1851 estaciones, holgura de planta -0.097 m en 10451.
 subida_objetivos_marcha · 1858 estaciones, holgura de planta +0.008 m en 10454.
 subida_desde_apoyo · 1858 estaciones, holgura de planta +0.008 m en 10454.
-BOR1 · {'celdas': 2533, 'caras': 9340, 'vertices': 5267, 'aristas_coincidentes': 1166, 'area_horizontal_m2': 633.2499999999999, 'caras_relieve_total': 748474}
+BOR1 · {'celdas': 10673, 'caras': 22400, 'vertices': 12489, 'euler': -38, 'aristas_coincidentes': 2654, 'area_horizontal_m2': 2668.25, 'caras_relieve_total': 745254}
 Gálibo vertical SPL1–LDR1 · {'metodo': 'Intersección en planta de las caras del dintel SPL1 con cada triángulo de la rasante LDR1 bajo él. Extremos de la distancia vertical entre planos en los vértices de cada intersección. Dintel y terreno interpolados, sin comprobación sobre el terreno.', 'superficie_m2': 11.39862, 'celdas': 66, 'caras_suelo': 128, 'caras_dintel': 2, 'cota_dintel_local_m': 80.48, 'minimo_m': 2.3864, 'maximo_m': 3.2215, 'punto_minimo_ENU_local_m': [-3.725, 74.3034, 78.0936], 'margen_capsula_Elvira_170_m': 0.6864, 'margen_barrido_mula_188_m': 0.5064}
 18 OK  32 cajas de referencia calculadas en FIG1 y coincidentes con GLB. Escala y apoyos de figuras humanas y mula en reposo.
    Cuatro cadencias. Cancelación a mitad del traslado, pérdida de acceso, cambio de turno y guardado entre los dos sacos. Pacto y deuda al día siguiente.
@@ -394,7 +402,7 @@ C114 · eje 3.85804 m, muestra vecina 3.85271 m, superficie 7126
 150 OK  C110 a C113 · T02 y Barbacana. C114 · bajo el soporte de España 18.
 137 OK  95 ejes de Blender frente al cliente. C19 con copas, C107 entre las frondas y diez vistas de firmes con cota de presentación distinta. Al aislar estas diferencias la mayor desviación axial es 0.5113 mm.
 138 OK  C99, hastial de Alfonso VI. C100 a C102, frente del Reloj desde tres posiciones de la plaza.
-140 OK  C103 a C107 · 23732 reproyecciones sobre el pretil, la peana y el murete. Salida máxima del volumen 4.9091 mm.
+140 OK  C103 a C107 · 23727 reproyecciones sobre el pretil, la peana y el murete. Salida máxima del volumen 4.9091 mm.
 141 OK  C107 · Cara 722 con alfa cero. Eulogio a 32,928 m. C108 y C109 · portada y placa del Castillo.
 131 OK  C94 a C98. Centros y diez muestras de Fernán González 12, Vado, El Salvador y tres rasantes.
 121 OK  C90 a C92 · Ladera. C93 · 4614 muestras del acceso este contra los 6 prismas. Máximo 5.669 mm fuera del volumen.
@@ -403,13 +411,13 @@ C114 · eje 3.85804 m, muestra vecina 3.85271 m, superficie 7126
 67 OK  C78 a C80 en Eulogio y Fernán González. En C81 y C82 se contrastan las superficies P02, P01, el banco E3 y P05 con sus contornos.
 Vistas · C01–C16 a 1,65 m, discrepancia máxima frente a las cotas redondeadas de Blender 0.048 mm. Sin comprobación de campo.
 68 OK  Control de capturas · 222 fichas y PNG sintéticos. Se rechazaron 7 errores de índice y 8 de imagen. Sin capturas del motor.
-23 OK  Inventario cotejado. 54 GLB, 180 sustituciones visuales más 0591, 25 firmes y 36 cierres visibles.
+23 OK  Inventario cotejado. 59 GLB, 198 sustituciones visuales más 0591, 25 firmes y 36 cierres visibles.
 60 OK  T01 · 263 losas en 85.1868 de 88.8025 m², 33 con ambos extremos observados. Color por cara, separación y área por pieza con desviación numérica máxima 1.877 mm².
 66 OK  Pie de 0583 · 9 tramos completos y 13 cotas interiores. Mínimo local 76.31401 m. La falda alcanza 76.16 m y queda enterrada al menos 0.1540 m en el ensayo.
 85 OK  A01 · 61.52661 m² de paño con juntas en su textura. En la luz visual de 18.29652 m² faltaban 6.89763 m². Residuo absoluto tras VIS1 0.060 cm² y solape en los apoyos 0.072 cm². Pie 0591, 40 caras, nueve nodos interiores entre -1.53643 y -0.03508 m. Sin cambio en el corredor de colisión.
    Portal · distancia mínima 84.52 cm, holgura de testera 0.000450964 cm, desplazamiento máximo 46.0977 cm. Variantes 0, diferencia máxima 1.35206e-11 cm. Problemas 0.
 110 OK  España 19 · 9682 parejas, 3612 tangencias y 532 solapes heredados, 531 giros necesarios. Segunda apertura estable.
-118 OK  Capa inactiva · 370788 nodos sin reemplazo, 9340 centros de triángulos y 10240 sondas interiores. 390368 contrastes, error máximo 4.36557e-10 mm.
+118 OK  Capa inactiva · 362648 nodos sin reemplazo, 22400 centros de triángulos y 10240 sondas interiores. 395288 contrastes, error máximo 4.36557e-10 mm.
    Pórtico · diferencias de conmutación respecto a Three.js 0.
 123 OK  Activación en planta · 3365 pares libres y 1678 intersecciones. 191 detectadas solo por la reserva, la cuerda o las cápsulas de la mula. 596 puntos libres rechazados antes por las cajas de 65 cm.
    Levante · distancia mínima 85.7029 cm, holgura de las tres cápsulas -0.0448539 cm, desplazamiento máximo 450.887 cm. Variantes 0, diferencias máximas 6.82121e-12 cm y 9.56923e-12 rad.
@@ -421,7 +429,7 @@ Vistas · C01–C16 a 1,65 m, discrepancia máxima frente a las cotas redondeada
    Plano 10 · 9420 guardados. 7051 reajustados, 2599 con ramal. Solo cuerda 1, solo perfil 877.
    3302 destinos, máximo error de cota 0.00360838 mm en bancos y 0.00366211 mm en guardados. Desplazamiento máximo 2.63107 m.
    Referencia web · 0 diferencias, 0 segundos ajustes. Desvío 0 mm y 4.44089e-15 rad.
-   Tiempo total de prueba local de carga y segunda pasada 0.336042 s. Sin ejecutar UE.
+   Tiempo total de prueba local de carga y segunda pasada 0.356506 s. Sin ejecutar UE.
    Cola · error de ancla 0.000220814 mm, bota 3.97205e-14 mm, ajuste 1.81899e-11 mm, giro 3.83693e-13°, gesto mayor 8.74089 cm, radio exterior 36.4733 cm.
 126 OK  Puesto de Inés · 7 personas diferentes, 25139 vértices, 39500 triángulos. 285 tramos, 840 claves y 840 poses intermedias. 14 botas y 24 rumbos en pendiente.
 127 OK  Reloj de espera · 12 combinaciones de distancia y cadencia. 30, 15 y 6 actualizaciones por segundo, congelación desde 33,5 m y al ocultar la figura.
@@ -560,7 +568,7 @@ Retorno Azogue 120 Hz · 109.617 s · 161.974 m · holgura pie 42.709 cm en D817
 24 OK  Ejes y entrega S2 en planta con obstáculos, dos viandantes y Lope. Sin integración física en altura, sin Chaos ni motor.
 135 OK  Ramal · 100 maniobras de 24 a 144 Hz. 10288 poses sujetas y 11544 libres, caída y retoma antes de 0,36 s. Mayor desviación local en tramo suelto 2.9191 cm.
 136 OK  Ramal sobre rasante · 27 secuencias y 80695 poses. Anclajes y finitud. Altura mínima 2.0740 cm, muestras bajo el umbral de 12 mm 0, segmentos a menos de 12 mm de un lindero 0, tramo máximo 63.5662 cm.
-38 OK  Prismas de cámara · 460 contornos, 5524 caras, 370 pares de cotas absolutas. 4440 barridos horizontales y 740 verticales en aislamiento.
+38 OK  Prismas de cámara · 519 contornos, 6128 caras, 429 pares de cotas absolutas. 5070 barridos horizontales y 858 verticales en aislamiento.
    Cuenta, 97,50 s · distancia de Elvira 11.5494 m. Alto y medio · código 5591 a 2.82566 m · código 5591 a 2.82237 m
 81 OK  Dos anclajes · 1317 pares desde la lente, 76 con obstáculo, 0 en un solo rayo. 131 despejados a ≤2,65 m, 27 de Cuenta. 2 transiciones interpoladas con una sola visual libre. Geometría fija del ensayo sin vehículos.
 Apoyos de la marcha · 41 de Elvira y 42 cascos de la mula.

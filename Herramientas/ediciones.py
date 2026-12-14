@@ -23,9 +23,40 @@ def leer(path):
         cotejar(partes,z.read('CONTENIDO.sha256'))
     return partes
 
+def expandir(codigo):
+    # H06 registra listas. H07 guarda longitud y desplazamiento en enteros
+    # variables. Ambos describen el mismo par de fuentes, sin rutas de disco.
+    if isinstance(codigo,list):return codigo
+    if not isinstance(codigo,str):raise ValueError('Formato de índice incorrecto')
+    datos=gzip.decompress(base64.b64decode(codigo,validate=True))
+    if len(datos)>8388608:raise ValueError('Índice demasiado grande')
+    i=u=v=0
+    def entero():
+        nonlocal i
+        n=0
+        for pos in range(0,35,7):
+            if i>=len(datos):raise ValueError('Índice truncado')
+            octeto=datos[i];i+=1
+            n|=(octeto&127)<<pos
+            if octeto<128:return n
+        raise ValueError('Desplazamiento fuera del formato')
+    pasos=[]
+    while i<len(datos):
+        num=entero();n=num//2
+        if not n:raise ValueError('Tramo sin bytes')
+        if num&1:
+            pasos.append((1,v,n))
+            v+=n
+        else:
+            delta=entero()
+            p=u+((delta>>1)^-(delta&1))
+            pasos.append((0,p,n))
+            u=p+n
+    return pasos
+
 def juntar(datos,pasos):
     salida=bytearray()
-    for k,i,n in pasos:
+    for k,i,n in expandir(pasos):
         if k not in (0,1) or i<0 or n<1 or i+n>len(datos[k]) or len(salida)+n>100_000_000:
             raise ValueError('Desplazamiento o longitud inválidos')
         salida.extend(datos[k][i:i+n])
@@ -64,8 +95,11 @@ def ediciones(base=BASE):
 def empaquetar(destino,base=BASE):
     destino.mkdir(parents=True,exist_ok=True)
     rutas=[]
-    for nombre,archivos in ediciones(base).items():
-        dst=destino/f'Sepulveda_{nombre}_06.zip'
+    edicion=ediciones(base)
+    territorio=json.loads(edicion['Visitar']['Territorio.json'])
+    hito='07' if 'canales' in territorio else '06'
+    for nombre,archivos in edicion.items():
+        dst=destino/f'Sepulveda_{nombre}_{hito}.zip'
         with ZipFile(dst,'x') as z:
             for k,v in archivos.items():
                 zi=ZipInfo(k,(2026,12,14,0,0,0));zi.create_system=3;zi.external_attr=0o100644<<16

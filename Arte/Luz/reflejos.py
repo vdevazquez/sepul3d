@@ -55,10 +55,10 @@ from sys import path as dirs
 dirs.insert(0,str(root))
 from vigentes import mallas
 for f in mallas():procesar(f)
-procesar(root.parent/'Geometria/Techos/Casco_2025.glb')
+procesar(root.parent/'Villa/Casco/Casco_2025.glb')
 # Partes que conservan las caras verticales originales, siguiendo catalogo.mjs.
 lotes=repo/'PrototipoWeb/lotes.js'
-reemplazadas=set(leer(root.parent/'Geometria/Techos/partes.json'))
+reemplazadas=set(leer(root.parent/'Villa/Casco/partes.json'))
 reemplazadas.update([540,551,817,819,591,394,395,396,821,834,586])
 for c in re.findall(r'partes:(\[[0-9,]*\])',lotes.read_text()):reemplazadas.update(json.loads(c))
 vol=repo/'BaseOriginal/Base_Sepulveda/Volumenes_Catastro.json'

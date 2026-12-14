@@ -2,6 +2,63 @@
   "licencia": "Patrones originales. Los espesores texturales y colores son aproximaciones sin valor de levantamiento.",
   "espacio": "RGB lineal multiplicativo. R altura, G rugosidad, B oclusión en el segundo mapa. UV en metros. Valores de color sin irradiación.",
   "muestras": {
+    "Enlucido de nave": {
+      "n": 768,
+      "x": 5.84,
+      "y": 5.84,
+      "distancia": 0.029,
+      "media": 0.738,
+      "color": {
+        "archivo": "Enlucido de nave_color.png",
+        "bytes": 1077812,
+        "sha256": "161ffa74f2ac82aa3d99db944c626cddedd8de7aaa55b0a760fe39043b3ce0b5",
+        "pixeles_rgba": "f0210a8757d6b5b3c98a308ad1c6467ee281b2dae113cf43795ed669cd86d330"
+      },
+      "relieve": {
+        "archivo": "Enlucido de nave_relieve.png",
+        "bytes": 1022941,
+        "sha256": "e7eb421846ec71b692d4db72f2cb6cacd8f8e5457201e4ca0f75f8ee5f7bec2b",
+        "pixeles_rgba": "8e70580aa64aca7e62528b7b4081cb6410e5157bda348c34e41ed4b6bb4093ae"
+      }
+    },
+    "Asfalto": {
+      "n": 768,
+      "x": 3.54,
+      "y": 3.54,
+      "distancia": 0.0084,
+      "media": 0.646,
+      "color": {
+        "archivo": "Asfalto_color.png",
+        "bytes": 1479105,
+        "sha256": "22e71090801c5a6a3d85afdc33d1346f472ea68df553bdac6224c0344cea8407",
+        "pixeles_rgba": "dfaf821918d3e49eaf60221903f73c89c7bb259a37f74a4ae9df603613aaaa2c"
+      },
+      "relieve": {
+        "archivo": "Asfalto_relieve.png",
+        "bytes": 1267207,
+        "sha256": "63f3dc590fa36cfca59f99e43cb0e38f89315b6503207db492f0c00acfd11350",
+        "pixeles_rgba": "c042bb5c0a351ae4f939b044ebe2280dd1e5dd7cacbf2e443e5a54f843c75cd1"
+      }
+    },
+    "Peto de patio": {
+      "n": 768,
+      "x": 3.73,
+      "y": 3.73,
+      "distancia": 0.024,
+      "media": 0.543,
+      "color": {
+        "archivo": "Peto de patio_color.png",
+        "bytes": 1494453,
+        "sha256": "15f8d4ff28cd41e336be802b2d9bd29cdcb87c655f141ac58c28173090c9550c",
+        "pixeles_rgba": "15fbea4eb8d18f04b86ee933dfc21afb780d49a243921af10599dd6f186f9580"
+      },
+      "relieve": {
+        "archivo": "Peto de patio_relieve.png",
+        "bytes": 1220781,
+        "sha256": "c89647249858eabbccf98e3c797615e4378535f096a2332a52bbab7f14cf8a89",
+        "pixeles_rgba": "98f50e62d891ef86b2e48f6f700877c92725c126fac2f117d79d168f6610f036"
+      }
+    },
     "Revoco": {
       "n": 768,
       "x": 3.54,
@@ -38,6 +95,63 @@
         "bytes": 869390,
         "sha256": "1aee0c18d84de3ce63e9963a8721c8e3d0eee8444dc3bc6b2d65327e3565faa4",
         "pixeles_rgba": "5ffcf51e6756424838b82bade07dd1fe4c7fd2b51bb01a50eee3d918d1c8cd52"
+      }
+    },
+    "Escarpe": {
+      "n": 768,
+      "x": 5.75,
+      "y": 4.52,
+      "distancia": 0.184,
+      "media": 0.491,
+      "color": {
+        "archivo": "Escarpe_color.png",
+        "bytes": 1093330,
+        "sha256": "b00e67fecc2e90412ee75165ebacedb6d88c4aaf382ca700e50c05fc83b7b2df",
+        "pixeles_rgba": "f7b3f613684b068f2cbc7690b64ac8acc0ceed55063db5209fef63946317fa8b"
+      },
+      "relieve": {
+        "archivo": "Escarpe_relieve.png",
+        "bytes": 1071775,
+        "sha256": "ec9723e0c486a71870bc57ff213dc87a915454d46f18a178d4e636669f19a9fc",
+        "pixeles_rgba": "9f285a162fb7f14dec276e1072b108193cdb7cefa8f2481e906a4b7f2e848413"
+      }
+    },
+    "Árido lavado": {
+      "n": 768,
+      "x": 1.28,
+      "y": 1.28,
+      "distancia": 0.0048,
+      "media": 0.527,
+      "color": {
+        "archivo": "Árido lavado_color.png",
+        "bytes": 1201523,
+        "sha256": "7a5db22e01c1c3af693d1c6b2a75a5cdd4b9ba1af572e3ecca68561fe2db6320",
+        "pixeles_rgba": "945aa7720fca03a9faa5adb56c4ddf0ece250cbcb792cf859b6fcfd83586b599"
+      },
+      "relieve": {
+        "archivo": "Árido lavado_relieve.png",
+        "bytes": 1096839,
+        "sha256": "2fb6683e1a8c286fc6ea9b781fc6e38e6ea06221beb7f7052f48063d14771ada",
+        "pixeles_rgba": "2fbc05794b998fe8e8de0097a9d96d2e3b8b9e84cdee620834c261067d04dc57"
+      }
+    },
+    "Cal de pretil": {
+      "n": 768,
+      "x": 5.51,
+      "y": 1.56,
+      "distancia": 0.017,
+      "media": 0.766,
+      "color": {
+        "archivo": "Cal de pretil_color.png",
+        "bytes": 1077895,
+        "sha256": "a7dfa5dbe763f9307a9615bdb458954eb235a73f8901ddf72dd886917a0241ed",
+        "pixeles_rgba": "47c3dcef15b72321851a38e02975afb7f0d0dcbac3f7932ad7807585c60b2810"
+      },
+      "relieve": {
+        "archivo": "Cal de pretil_relieve.png",
+        "bytes": 1091953,
+        "sha256": "bdec807f1908ddeb66610d26f876b2d9d96d45a9fecf7669607e85b8651a0834",
+        "pixeles_rgba": "58fa37b20525b3b68213913683071b590b1bf2af291b8256fbdfb119f20e0aaf"
       }
     },
     "Firme claro": {

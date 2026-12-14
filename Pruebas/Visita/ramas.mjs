@@ -16,7 +16,14 @@ exigir.equal(sha,info.hash)
 exigir.equal(p.length,info.grupos)
 const salida=ejemplares(),ajustes=salida.filter(o=>!o.pie||o.x!==o.pie[0]||o.y!==o.pie[1])
 exigir.equal(salida.length,p.length+1)
-exigir.equal(ajustes.filter(o=>!o.pie).length,2)
+const R=JSON.parse(leer(raiz+'../Ortigales/Ramaje.json','utf8')).grupos
+exigir.equal(ajustes.filter(o=>!o.pie).length,2+R.filter(g=>!g.envolvente.pie).length)
+for(const g of R){
+ const grupo=salida.filter(o=>o.medicion?.[0]===g.x&&o.medicion[1]===g.y)
+ exigir.equal(grupo.length,1)
+ exigir.equal(grupo[0].z,g.envolvente.z)
+ exigir(g.grupos>=15)
+}
 const veto=[],formas=[],viales=[]
 const lineas=roads.filter(a=>!a[4]).flatMap(([via,clase,r])=>r.slice(1).map((b,i)=>{
   const a=r[i];return {via,a,b,clase,

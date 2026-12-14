@@ -1,4 +1,5 @@
-import {superficieVilla} from './superficieVilla.js'
+import {canales,vestir} from './canales.js'
+import {superficieVilla,tejido} from './superficieVilla.js'
 import alzados from '../Arte/Villa/Exterior/Alzados.json' with {type:'json'}
 const nuevos=new Set(alzados.map(q=>q.lote))
 // Grano de acabado del ensayo. La lectura de juntas, huecos y materiales procede de cada glTF.
@@ -58,6 +59,7 @@ function detail(kind){
 export function superficie(m){
  const mat=m.material,key=mat.name,kind=key.split(' · ')[0],attr=m.geometry.attributes
  if(!baked[key]||!attr.color)return
+ const barro=kind==='Teja'?canales(m):null
  const factor=atob(baked[key]),rgb=attr.color
  if(factor.length!==rgb.count){console.warn('Oclusión antigua para '+key);return}
  for(let i=0;i<rgb.count;i++){
@@ -66,7 +68,7 @@ export function superficie(m){
  }
  rgb.needsUpdate=true;m.userData.ao=factor.length
  const fuera=nuevos.has(key.split(' · ')[1])
- if(fuera&&['Adoquín de Campo','Patio del ábside','Firme claro','Parterre','Bordillo claro','Borde de cruz','Cruz de la plaza'].includes(kind)){
+ if(fuera&&['Asfalto','Árido lavado','Adoquín de Campo','Patio del ábside','Firme claro','Parterre','Bordillo claro','Borde de cruz','Cruz de la plaza'].includes(kind)){
    m.userData.fija='firme';m.castShadow=false
    if(kind==='Cruz de la plaza'||kind==='Borde de cruz'||kind==='Bordillo claro'){
       mat.polygonOffset=true;mat.polygonOffsetFactor=-1
@@ -85,6 +87,7 @@ export function superficie(m){
  if(!(fuera&&attr.uv&&superficieVilla(mat,kind))&&attr.uv&&['Piedra','Teja','Madera','Tela','Lona','Residuo de altura'].includes(kind)){
   const [col,h]=detail(kind)
   mat.map=col;mat.bumpMap=h;mat.bumpScale=kind==='Piedra'?.016:.006
+  if(barro?.paños)vestir(mat,tejido('Teja'))
   mat.roughness=kind==='Madera'?.71:.88
  }
  const roca=kind==='Mampostería'||kind==='Mampostería clara'

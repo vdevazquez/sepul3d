@@ -62,11 +62,39 @@ tabla('Lote','Lotes',tablas)
 guardar('Source/Sepulveda/Nucleo/Muretes.inl',lineas.join('\n')+'\n')
 const casos=process.env.MURETES_PRUEBAS?JSON.parse(readFileSync(process.env.MURETES_PRUEBAS)):leer('Arte/Subida/Ladera/Partidas.json')
 const grupos=new Set(),datos=[String(casos.length)]
+// La referencia del plano 10 conserva las cotas de la cuadrícula anterior
+// a los dos ajustes de Alfonso VI. Reproducir primero esa cota y guardar
+// por separado la diferencia. Las posiciones en planta, decisiones y
+// orientaciones de referencia permanecen fijas. Las demás zonas conservan Z.
+const informe={fuente:sha('Arte/Subida/Ladera/Partidas.json'),unidades:'ENZ locales en metros, cota respecto de 900 m. Filas desde cero.',casos:casos.length,
+  cambios:[],extension:{},maximo_m:0}
+const piso=new Map()
+for(const zona of ['Ortigales','Pares']){
+ const ruta='Arte/Villa/'+zona+'/Calzada.json'
+ const {celdas}=leer(ruta)
+ informe.extension[zona]={celdas:celdas.length,sha256:sha(ruta)}
+ for(const [i,j]of celdas){assert(!piso.has(i*1000+j));piso.set(i*1000+j,zona)}
+}
+function cotejar(q,antigua,k){
+ const [e,n]=q,zona=piso.get(Math.floor((152.5-n)*2)*1000+Math.floor((152.5+e)*2))
+ if(!zona)return antigua
+ const nueva=G.height(q),desfase=Math.abs(nueva-antigua)
+ if(desfase<=1e-8)return antigua
+ assert(Math.abs(G.cuadricula(q)-antigua)<1e-8,'El apoyo anterior no pertenece a la cuadrícula')
+ informe.cambios.push({fila:datos.length-1,apoyo:k,zona,e,n,antigua,nueva})
+ informe.maximo_m=Math.max(informe.maximo_m,desfase)
+ return nueva
+}
 for(const {grupo,ramal,p,m,ma,z,tras}of casos){
  grupos.add(grupo)
- const d=[+ramal,+tras.ajuste,ma,tras.ma,...[p,m,tras.p,tras.m].flatMap(([e,n])=>[100*n,100*e]),...z.map(k=>k*100)]
+ const d=[+ramal,+tras.ajuste,ma,tras.ma,...[p,m,tras.p,tras.m].flatMap(([e,n])=>[100*n,100*e]),...z.map((h,k)=>cotejar(k?m:p,h,k)*100)]
  assert(d.length===14&&d.every(Number.isFinite))
  datos.push(d.join(' '))
+}
+if(!process.env.MURETES_PRUEBAS){
+ assert(informe.cambios.length>0&&informe.maximo_m<.007)
+ guardar('Pruebas/UE/CotasMuretes.json',JSON.stringify(informe,null,2)+'\n')
+ console.log('   Cotas de referencia en Alfonso VI ·',informe.cambios.length,'apoyos sobre la malla nueva. Diferencia máxima con el terreno anterior',informe.maximo_m*1000,'mm.')
 }
 assert(casos.length>=7000&&grupos.size>=6)
 guardar('Pruebas/UE/muretes.txt',datos.join('\n')+'\n')

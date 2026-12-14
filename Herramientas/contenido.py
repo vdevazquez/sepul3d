@@ -4,7 +4,7 @@ from recursos import BASE as B,lista,permitido,ruta
 from reunir import digest
 import re,json,collections,sys
 texto={'.md','.py','.cs','.sh','.js','.mjs','.html','.json','.plantilla','.tmpl','.ini','.csv','.txt','.geojson','.cpp','.h','.ps1','.bat','.cmd','.in','.prj','.jgw','.svg','.uproject','.diff','.glsl','.xml','.hlsl'}
-texto.update(('.inc','.inl','.ush','.htm','.sha256','.patch','.vtt'))
+texto.update(('.css','.inc','.inl','.ush','.htm','.sha256','.patch','.vtt'))
 binarios={'.pdf','.bin','.jpg','.png'}
 secretos=re.compile(r'-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9]{32,}|github_pat_[a-zA-Z0-9_]{42,}|AKIA[A-Z0-9]{16}|sk-(?:proj-)?[A-Za-z0-9_-]{32,}')
 def datos():

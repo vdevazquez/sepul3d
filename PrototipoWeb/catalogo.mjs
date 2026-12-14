@@ -6,7 +6,7 @@ import {fileURLToPath} from 'node:url'
 const here=fileURLToPath(new URL('.',import.meta.url)),arte=join(here,'../Arte')
 const json=f=>JSON.parse(readFileSync(f,'utf8'))
 const manual=['Carcel','Norte','Castillo','Azogue','Museo','Trigo','Plaza821','Plaza834','Salvador']
-const occupied=new Set([...json(join(arte,'Geometria/Techos/partes.json')),551,817,819,591,540,586,821,394,395,396])
+const occupied=new Set([...json(join(arte,'Villa/Casco/partes.json')),551,817,819,591,540,586,821,394,395,396])
 const imports=[],catalog=[],collision=[]
 const paths=readdirSync(arte,{withFileTypes:true}).filter(x=>x.isDirectory()).map(x=>join(arte,x.name)).flatMap(p=>readdirSync(p).filter(n=>n.endsWith('_ensayo.glb')).map(n=>join(p,n))).sort()
 for(const path of paths){

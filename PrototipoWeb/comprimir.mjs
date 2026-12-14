@@ -39,17 +39,28 @@ export const capas=[]
 export function transformarCapa(path){
  const src=readFileSync(path),sha256=digest(src),contenido=JSON.parse(src)
  const oclusion=path.endsWith('Oclusion.json'),info={}
- let bytes,cuenta
+ let lista,cuenta
  if(oclusion){
-  const indices=[],lista=[]
+  // La iluminación es local a cada GLB. El lote inicial engloba hasta el
+  // Figón. A partir de ahí, una edición de la villa no debe invalidar los
+  // datos comprimidos de las fachadas que conservan sus muestras.
+  const agregados=new Set(JSON.parse(readFileSync(new URL('../Arte/Villa/Exterior/Alzados.json',import.meta.url)))
+    .map(q=>q.lote).filter(k=>k!=='Figon_ensayo'))
+  const grupos=new Map([['Casco',[]]])
+  const indices=[]
   for(const [clave,valor] of Object.entries(contenido)){
    const r=Buffer.from(valor,'base64')
-   indices.push([clave,r.byteLength]);lista.push(r)
+   const lote=clave.split(' · ').at(-1)
+   const k=agregados.has(lote)?lote:'Casco'
+   if(!grupos.has(k))grupos.set(k,[])
+   const a=grupos.get(k)
+   indices.push([clave,r.byteLength,[...grupos.keys()].indexOf(k)]);a.push(r)
   }
-  info.indices=indices;bytes=Buffer.concat(lista);cuenta=bytes.length
+  info.indices=indices;lista=Array.from(grupos.values(),a=>Buffer.concat(a))
+  cuenta=lista.reduce((s,t)=>s+t.length,0)
  }else{
    const f=contenido.length,c=contenido[0].length,k=path.endsWith('MDT05.json')?1:100,n=c*f
-   bytes=new Uint8Array(2*n);cuenta=n
+   const bytes=new Uint8Array(2*n);cuenta=n;lista=[bytes]
    const altura=(y,x)=>x<0||y<0?0:Math.round(contenido[y][x]*k)
    for(let j=0,i=0;j<f;j++)for(let x=0;x<c;x++,i++){
     const v=altura(j,x)
@@ -61,13 +72,18 @@ export function transformarCapa(path){
    }
    Object.assign(info,{f,c,k})
  }
- const key=new URL(sha256+'-'+digest(bytes)+'-'+nivel+'.zst',cache)
- const hit=existsSync(key),payload=hit?readFileSync(key):zstdCompressSync(bytes,{params:{[constants.ZSTD_c_compressionLevel]:nivel}})
- info.s=payload.toString('base64')
+ let total=0
+ const tramos=lista.map(bytes=>{
+    const key=new URL('capa-'+digest(bytes)+'-'+nivel+'.zst',cache)
+    const hit=existsSync(key),payload=hit?readFileSync(key):zstdCompressSync(bytes,{params:{[constants.ZSTD_c_compressionLevel]:nivel}})
+    if(!hit)writeFileSync(key,payload)
+    total+=payload.length
+    return payload.toString('base64')
+ })
+ info.s=oclusion?tramos:tramos[0]
  const control=oclusion?recuperarOclusion:recuperarCotas
  if(JSON.stringify(control(info))!==JSON.stringify(contenido))throw Error('Capa distinta al recuperar '+path)
- if(!hit)writeFileSync(key,payload)
- capas.push({archivo:basename(path),original:src.length,comprimido:payload.length,algoritmo:'Zstandard '+nivel,sha256,elementos:cuenta,control:digest(JSON.stringify(contenido))})
+ capas.push({archivo:basename(path),original:src.length,comprimido:total,algoritmo:'Zstandard '+nivel,sha256,elementos:cuenta,control:digest(JSON.stringify(contenido))})
  const nombre=oclusion?'recuperarOclusion':'recuperarCotas'
  const firma="if(new URLSearchParams(location.search).has('verificar'))(window.controlesCapa??={})["+JSON.stringify(basename(path))+"]=capa;"
  return {loader:'js',contents:"import {"+nombre+"} from './gradientes.js';const capa="+nombre+"("+JSON.stringify(info)+");"+firma+"export default capa",resolveDir:dirname(fileURLToPath(import.meta.url))}

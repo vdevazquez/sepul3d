@@ -2,6 +2,8 @@
 import json,sys,tempfile,hashlib,zipfile,os
 from pathlib import Path
 from playwright.sync_api import sync_playwright
+directo='--archivo'in sys.argv
+if directo:sys.argv.remove('--archivo')
 juego=Path(sys.argv[5]) if len(sys.argv)>5 else None
 salida=Path(sys.argv[4])
 salida.mkdir(exist_ok=True,parents=True)
@@ -23,17 +25,21 @@ with tempfile.TemporaryDirectory()as tmp,sync_playwright()as pw:
  a.on('pageerror',lambda e:prueba['fallos'].append(str(e)))
  a.on('console',lambda msg:prueba['fallos'].append(msg.text[:240])if msg.type=='error'else None)
  conexiones=[]
- base='http://127.0.0.1:8397/'
+ base=root.resolve().as_uri()+'/' if directo else 'http://127.0.0.1:8397/'
  def local(route):
     url=route.request.url.split('?')[0]
     if url in [base+'Ampliar.html',base+'Visitar_HD.html'] and route.request.resource_type=='document':
+        if directo:return route.continue_()
         route.fulfill(status=200,content_type='text/html;charset=utf-8',body=(root/url.split('/')[-1]).read_bytes())
     else:
         conexiones.append(url[:120]);route.abort()
  a.route('**/*',local)
  prueba['entorno']='Chromium con los dos documentos servidos en memoria en un origen local de prueba. Peticiones adicionales denegadas. No se ha comprobado file://.'
+ if directo:prueba['entorno']='Chromium de escritorio, protocolo file, HTML de los ZIP extraídos en un directorio temporal. Se deniegan solicitudes externas.'
+ prueba['navegador']=b.version
  a.set_default_timeout(120000)
  a.goto(base+'Ampliar.html')
+ if directo:assert a.evaluate("location.protocol==='file:'&&isSecureContext")
  a.screenshot(path=salida/'Ampliar.jpg',quality=92)
  a.locator('#archivo').set_input_files(paquete)
  a.wait_for_selector('#estado.error')
@@ -73,6 +79,7 @@ with tempfile.TemporaryDirectory()as tmp,sync_playwright()as pw:
  prueba['vista']=a.evaluate('visita.registro()')
  a.keyboard.press('m')
  assert a.locator('#plPlano').is_visible()
+ if directo:assert a.evaluate("location.protocol==='file:'&&isSecureContext")
  assert not conexiones,conexiones
  prueba['conexiones']=conexiones
  b.close()

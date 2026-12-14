@@ -1,7 +1,7 @@
 SEPÚLVEDA · VISITA LIBRE
 Ensayo de la villa, diciembre de 2026
 
-Abre Visitar.html en un navegador de escritorio con WebGL 2. Es un archivo
+Abre Visitar.html o Visitar_HD.html en un navegador de escritorio con WebGL 2. Es un archivo
 autónomo. Lee las texturas y mallas incluidas, sin conexión ni instalación.
 No hay personajes ni misión en esta copia. No lee ni cambia partidas.
 
@@ -51,6 +51,29 @@ PLAZA DEL CASTRÓN
   El firme, los jardines, los bordillos y el aspecto de las fachadas se
   han aproximado con dos fotos del Catastro y vuelos de 2017 y 2025.
   Quedan por contrastar los testeros y las traseras.
+
+ORTIGALES Y EL VADO
+  Pulsa L, escribe «Pasarelas» y confirma con Intro para ver la hilera
+  desde el aire. Con V te situarás al comienzo de la acera de Alfonso VI.
+  Busca «Acceso 23», «Acceso 7» o «Acceso 3» y pulsa V. Con W cruzas
+  hasta el portal y con S retrocedes. Si pulsas V dos veces sin desplazar
+  el centro de la cámara, volverás a la misma altura sobre la pasarela.
+  La cota del paso es distinta de la de la vía que queda debajo.
+  Busca «Paso inferior» o «Ortigales · Rampa». Pulsa V y avanza con W.
+  Las pendientes se han separado por niveles con datos del vuelo de
+  2025. Los escalones dibujados y los anchos requieren revisión de campo.
+  Para ver la puerta doble busca «El Vado · Testero» y pulsa V.
+
+ALFONSO VI · ACERA DE LOS PARES
+  En 3D, pulsa L, escribe «Acceso 4» y pulsa Intro y V. Avanza con W
+  hasta la escalera. Comprueba el cambio de cota al pasar sobre el patio.
+  Baja con S. Al volar y volver a pie en vertical conservas el punto
+  de apoyo si sigue libre, también en una acera o ante una puerta.
+  Busca «Arcos» para mirar el 2 y «Garaje» para recorrer el vado.
+  «Taller», «Portón 6» y «Costado» muestran los lados de la nave.
+  El paso curvo y la cuesta contigua están separados por un muro.
+  El replanteo del portón, el cableado, las rodadas y la vegetación baja
+  son hipótesis de trabajo. La visita virtual no acredita paso público.
 
 MAPA
   M o pulsar el radar                  Abrir el mapa. M regresa al 3D
@@ -106,12 +129,19 @@ Los aleros pueden estar desplazados en la toma. La fotografía conserva sus
 propias sombras, coches y árboles aunque se desactiven los objetos 3D.
 Las tejas, piedra, revocos, madera y pavimentos son materiales de ensayo.
 
-Avance clasifica partes catastrales. Una vivienda puede tener varias. Basta un tramo de fachada
-aproximado para teñir una parte de ámbar. El recuento procede del inventario
-de 2.902 tramos y 1.123 partes. Se estudian 98 cubiertas en el lote
-Casco_2025 y otras 346 con el vuelo de septiembre de 2025. Los números de
-parte son internos al proyecto. Las cubiertas manuales pueden sustituir
-a las automáticas. Territorio.json lista los cambios de la villa exterior.
+Avance clasifica partes catastrales. Una vivienda puede tener varias. Basta
+un tramo de fachada aproximado para teñir una parte de ámbar. El inventario
+abarca 2.902 tramos y 1.123 partes. De las 98 partes del primer estudio del
+casco quedan 95 activas. Tres se han sustituido al modelar los portales de
+Alfonso VI. En el resto de la villa se ensayaron 550 cubiertas, 397 de ellas
+con faldones diferenciados. Las mallas trabajadas en Blender tienen prioridad
+sobre las automáticas. Territorio.json incluye los recuentos y la procedencia.
+
+En los tejados del centro el patrón sigue la pendiente de los planos de
+estudio. En 35 modelos se ha orientado en 248 faldones. Además, 80 de las
+95 partes del casco tienen indicios de teja en el vuelo. A veces se usa el
+color de la vertiente contigua por las sombras de la foto o por falta de
+muestras. El material y el estado actual de cada cubierta están por comprobar.
 
 El análisis del vuelo de 2025 sitúa 13.903 grupos de copas. En el Castrón
 se añade una copa estudiada por separado y se agrupan varios apoyos.
@@ -124,7 +154,8 @@ en el menú del sol. La ortofoto mantiene las sombras del vuelo.
 En el recorte central de 305 m hay una malla de 50 cm y ajustes locales.
 En el resto del recorrido hay una malla de 1,25 m combinada con el MDT05.
 En San Bartolomé y La Peña se han separado niveles del terreno.
-En el Castrón se han ajustado cuatro accesos. La rasante aún
+En el Castrón se han ajustado cuatro accesos y en Alfonso VI se han
+modelado once pasos y una rampa. La rasante aún
 puede cortar muros o techos. El LiDAR recoge superficies visibles y los
 puntos de suelo se completan por interpolación. Hay oclusiones en la vía.
 No hay ninguna fachada con verificación de campo completa.

@@ -175,7 +175,7 @@ bool FSepCapa::RunTest(const FString& Parameters)
     SepGeo::Parche B;
     if (!TestTrue(TEXT("BOR1"),Abrir(TEXT("Borde.spl")) &&
         SepGeo::LeerBorde(Bytes.GetData(),Bytes.Num(),Mascara.GetData(),Mascara.Num(),B))) return false;
-    TestEqual(TEXT("Celdas ajustadas en la villa"),B.Celdas,2533u);
+    TestEqual(TEXT("Celdas ajustadas en la villa"),B.Celdas,10673u);
     // El índice conserva vistas a los bytes también al abrir la cuadrícula de cotas.
     const TArray<uint8> DatosBorde=MoveTemp(Bytes);
     TestTrue(TEXT("Datos de BOR1 retenidos"),DatosBorde.Num()>0);
@@ -196,7 +196,7 @@ bool FSepCapa::RunTest(const FString& Parameters)
         SepGeo::Interpolar(Bytes.GetData(),Bytes.Num(),[&](SepGeo::Posicion P){ Sonda.Anotar(P); ++Vertices; },
             [&](int,int,int){ ++Caras; },Mascara.GetData()));
     TestEqual(TEXT("Muestras del parche"),Vertices,611*611);
-    TestEqual(TEXT("Superficie con el cambio de borde"),Caras,748070);
+    TestEqual(TEXT("Superficie con el cambio de borde"),Caras,745254);
     const auto Cota=[&](SepGeo::Posicion P)
     {
         double Z=0.;

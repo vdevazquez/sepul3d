@@ -1,10 +1,10 @@
 # SEPÚLVEDA — EL PESO DEL AGUA
 
-**Hito 06 · Sepúlveda desde el aire y a pie**
+**Hito 07 · Las dos alturas de Alfonso VI y los tejados de la villa**
 
-**[Descargar la visita libre · 11,50 MB](Jugar/Visitar.zip)**  ·   [Ampliación HD · 10,94 MB](Jugar/Sepulveda.zip)  ·   [Controles](PrototipoWeb/VISITAR.txt)  ·   [Estado del modelo](Docs/Villa.md)
+**[Descargar la visita libre · 12,58 MB](Jugar/Visitar.zip)**  ·   [Ampliación HD · 11,66 MB](Jugar/Sepulveda.zip)  ·   [Controles](PrototipoWeb/VISITAR.txt)  ·   [Estado del modelo](Docs/Villa.md)
 
-![El casco de Sepúlveda al abrir la visita libre de Three.js](Docs/Capturas/Villa/Casco.jpg)
+![El Castillo, la Barbacana y las pasarelas de Alfonso VI con los tejados orientados por pendiente](Docs/Capturas/Villa/BarbacanaAire.jpg)
 
 ## Primera visita
 
@@ -14,10 +14,11 @@ En GitHub, abre [Visitar.zip](Jugar/Visitar.zip) y pulsa **Download raw file**. 
 2. Pulsa **2** y después **V**. Estás en la Plaza del Trigo. Arrastra para mirar, usa **WASD** para caminar y **Mayús** para acelerar.
 3. Pulsa **V** otra vez para elevarte sobre ese punto. Gira con el botón derecho y mueve la rueda para acercarte.
 4. Abre **L**, escribe **castron** y pulsa **Intro**. Con **V** y **W** recorrerás la plaza entre las dos hileras de casas. Prueba también **La Peña**, **Figón** y **Campo de la Virgen**.
+5. Busca **Paso inferior**. Con **V** y **W** pasas bajo las pasarelas de Alfonso VI. Vuelve a **L**, busca **Acceso 7** y repite para subir por una de ellas. Con **S** regresas. Para cambiar de acera, busca **Acceso 4**.
 
-| En el paseo de La Peña | Plano de la villa |
+| Desde la calle de Alfonso VI | Desde el nivel inferior |
 |---|---|
-| ![Entrada y galería desde el paseo](Docs/Capturas/Villa/Paseo.jpg) | ![Mapa de la visita](Docs/Capturas/Villa/Mapa.jpg) |
+| ![Vista de las pasarelas de Alfonso VI en la visita](Docs/Capturas/Villa/Ortigales22Vuelo.jpg) | ![Desde Ortigales en el navegador](Docs/Capturas/Villa/Ortigales23Inferior.jpg) |
 
 **Para mayor resolución**, descarga también [Sepulveda.zip](Jugar/Sepulveda.zip). Extrae este segundo archivo, abre **Ampliar.html** en Chrome o Edge de escritorio y elige el primer ZIP, **Visitar.zip**, o el **Visitar.html** que contiene. Guarda **Visitar_HD.html**. En adelante basta con abrirlo. La ampliación comprueba las huellas SHA-256 en tu equipo. Los dos ZIP deben corresponder al mismo hito.
 
@@ -35,7 +36,7 @@ En GitHub, abre [Visitar.zip](Jugar/Visitar.zip) y pulsa **Download raw file**. 
 | Consultar el modelo | Haz clic en un punto en vuelo. Cambia entre modelo, avance y ortofoto |
 | Interfaz y luz | **U** etiquetas · **X** imagen limpia · **H** ayuda · icono del sol para luz, árboles, coches y paisaje |
 
-![Entre las casas de la plaza del Castrón](Docs/Capturas/Villa/CastronPie.jpg)
+![Plano de Sepúlveda en la visita libre](Docs/Capturas/Villa/Mapa.jpg)
 
 ## Qué reproduce la maqueta
 
@@ -50,10 +51,14 @@ El ámbito de detalle mide unos 1,5 km de lado. Alrededor continúa el relieve h
 | [Subida El Salvador](Docs/Capturas/Villa/Subida.jpg) | Eje de 92,83 m con un desnivel estimado de 20,89 m | Recuento de los 46 peldaños indicados por OSM y medición de cantos y descansillos |
 | [San Bartolomé](Docs/Capturas/Villa/Figon.jpg) | Dos niveles de calle, pretil, Figón y giro hacia La Picota | Sur de la manzana, colores recientes y accesos |
 | [La Peña](Docs/Capturas/Villa/EscaleraPie.jpg) y [Castrón](Docs/Capturas/Villa/CastronVuelo.jpg) | Galería, campanario, cubiertas, cruz del paseo, escalera, rampa y cuatro portales | Testeros, traseras, acabados, cambios recientes y cotas de los peldaños |
+| [Plaza de Ortigales](Docs/Capturas/Villa/Ortigales21Pie.jpg) y [El Vado](Docs/Capturas/Villa/Ortigales28Pie.jpg) | Calle inferior, rampa, once pasos elevados, farolas y arbolado | Medir la anchura libre de los pasos, contar los escalones y confirmar el acabado de los portales |
+| [Alfonso VI 2, 4 y 6](Docs/Capturas/Villa/Alfonso29Pie.jpg) | Piedra y arcos, escalera sobre el patio, pretil y taller en la cuesta | Traseras de la Barbacana, desagües y sección real del portón |
 
-**La reproducción edificio a edificio sigue en curso.** El registro de la visita distingue 157 tramos de fachada aproximados y 2.745 pendientes. Ninguno está validado por completo en calle. Un tramo de fachada puede cubrir solo parte de una casa. En zonas sin referencias se mantienen volúmenes provisionales. El mapa de avance ayuda a localizarlos.
+**La reproducción edificio a edificio sigue en curso.** El registro de la visita distingue 173 tramos de fachada aproximados y 2.729 pendientes. Ninguno está validado por completo en calle. Un tramo de fachada puede cubrir solo parte de una casa. En zonas sin referencias se mantienen volúmenes provisionales. El mapa de avance ayuda a localizarlos.
 
-[Registro de pruebas del hito 06](Docs/Villa.md) · [Contraste geométrico del centro](Docs/Geometria.md) · [Fuentes](Docs/Fuentes.md) · [Visor de la nube](Datos/Inspeccion.zip) · [Cuaderno de El Salvador](Arte/Subida/Campo.pdf)
+El modelo incluye [397 cubiertas exteriores con faldones diferenciados](Arte/Villa/Faldones/Resumen.json) y [248 paños con la teja orientada en 35 modelos del centro](Arte/Villa/Canales/Estudio.json). La comparación entre vuelos y la prueba de caminar por cada nivel se detallan en [el informe](Docs/Villa.md).
+
+[Registro de pruebas del hito 07](Docs/Villa.md) · [Contraste geométrico del centro](Docs/Geometria.md) · [Fuentes](Docs/Fuentes.md) · [Visor de la nube](Datos/Inspeccion.zip) · [Cuaderno de El Salvador](Arte/Subida/Campo.pdf)
 
 ## Abrir el proyecto
 
@@ -67,10 +72,10 @@ Descarga y extrae el repositorio completo. Conserva los nombres de las carpetas 
 | Todas las fuentes y evidencias | `python Herramientas/restaurar.py --todo` y después `python Herramientas/restaurar.py --todo --verificar`. Los visores de taller necesitan sus imágenes contiguas |
 | Verificación | `python Pruebas/hito.py` tras restaurar el grupo web. Hay [opciones para repetir las pruebas](Docs/Villa.md) de movimiento, recompilación, Blender, navegador y C++ |
 
-![El montaje territorial abierto en Blender con las bibliotecas del centro, la Peña, el Castrón y el Figón](Docs/Capturas/Villa/V00.png)
+![Ortigales y la calle alta en el montaje de Blender](Docs/Capturas/Villa/V22.png)
 
-La versión jugable de estas imágenes se ejecuta en Three.js. El proyecto de **Unreal Engine 5.5** incluye C++, datos, controles de entrada y scripts para preparar el editor. Se comprobaron los 355 archivos de origen del paquete y se ejecutaron pruebas del núcleo portátil. La ampliación territorial y la vista libre están más avanzadas en el navegador y en Blender. Faltan la compilación con el editor, la creación de mapas y Blueprints, las pruebas de iluminación, colisiones y rendimiento en GPU y el empaquetado para Windows.
+La versión jugable de estas imágenes se ejecuta en Three.js. El proyecto de **Unreal Engine 5.5** incluye C++, datos, controles de entrada y scripts para preparar el editor. El lote incorpora la geometría de ambas aceras, La Peña, el Castrón y el Figón. Se comprobaron sus fuentes y se ejecutaron pruebas del núcleo portátil. La ampliación territorial y la vista libre están más avanzadas en el navegador y en Blender. Faltan la compilación con el editor, la creación de mapas y Blueprints, las pruebas de iluminación, colisiones y rendimiento en GPU y el empaquetado para Windows.
 
-[Recursos](Datos/Recursos.json) · [Entorno](Docs/Entorno.md) · [Controles nativos](Pruebas/UE/resultados.txt) · [Licencias y atribución](LICENCIAS.md) · [Prioridades](SIGUIENTE.md) · [Hito 05](https://github.com/vdevazquez/sepul3d/tree/74e47cbfce227f9ff6b97aae701e9efa92e003ba)
+[Recursos](Datos/Recursos.json) · [Entorno](Docs/Entorno.md) · [Controles nativos](Pruebas/UE/resultados.txt) · [Licencias y atribución](LICENCIAS.md) · [Prioridades](SIGUIENTE.md) · [Hito 06](https://github.com/vdevazquez/sepul3d/tree/cdfcbd14d125938a50245ea5b9e246bd6ad7b2a7) · [Hito 05](https://github.com/vdevazquez/sepul3d/tree/74e47cbfce227f9ff6b97aae701e9efa92e003ba)
 
 Obra derivada de productos del IGN y del SCNE, PNOA, LiDAR, MDT05 y MDT25 bajo CC BY 4.0. © Junta de Castilla y León / ITACyL. Cartografía disponible gratuitamente en www.jcyl.es. Dirección General del Catastro, datos transformados sin carácter oficial. © [Colaboradores de OpenStreetMap](https://www.openstreetmap.org/copyright), ODbL 1.0. Fotografías, autores, fechas y condiciones individuales en el [registro](Arte/Referencias/Fotografias.csv).

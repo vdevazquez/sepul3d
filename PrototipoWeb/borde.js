@@ -17,9 +17,19 @@ import esquinaAzogue from '../Arte/Precision/PieAzogue/Pie0583.json' with {type:
 import terraza from '../Arte/Precision/Terraza/Pie0817.json' with {type:'json'}
 import pretil from '../Arte/Subida/PiePretil.json' with {type:'json'}
 import raw from '../Arte/Nube/Borde.json' with {type:'json'}
+import surAlfonso from '../Arte/Villa/Pares/Topografia.json' with {type:'json'}
+import superficie from '../Arte/Villa/Ortigales/Topografia.json' with {type:'json'}
+import {decompress} from 'fzstd'
 export const usarNube=typeof location==='undefined'||!new URLSearchParams(location.search).has('mdt05')
 export const usarTabicas=usarNube&&(typeof location==='undefined'||!new URLSearchParams(location.search).has('perfilContinuo'))
 const piezas=[raw,pie,codo,desembarco,terraza,pretil,consistorio,superior,esquinaAzogue,jamba,fueros,levante,encaje,pretilFernan,umbralCorral,bajo18]
+export const ortigales=usarNube&&(typeof location==='undefined'||!/(?:^|[?&])(?:entorno05|sinOrtigales)(?:[=&]|$)/.test(location.search))
+if(ortigales)for(const {lienzo:s}of [superficie,surAlfonso]){
+ const q=Uint8Array.fromBase64?Uint8Array.fromBase64(s):Uint8Array.from(atob(s),x=>x.charCodeAt(0))
+ const datos=JSON.parse(new TextDecoder().decode(decompress(q)))
+ if(datos.triangulos.length!==datos.franjas.length)throw Error('Falta una sección de Ortigales')
+ piezas.push(datos)
+}
 export const bordeCells=new Set(usarNube?piezas.flatMap(p=>p.celdas.map(([i,j])=>i*1000+j)):[])
 if(usarNube&&bordeCells.size!==piezas.reduce((n,z)=>n+z.celdas.length,0))throw Error('Se solapan dos superficies de suelo')
 function agrupar(zonas){

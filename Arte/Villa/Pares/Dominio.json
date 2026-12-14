@@ -1,0 +1,11 @@
+{
+  "m2": 952.0000000000081,
+  "celdas": 3808,
+  "puntos": 4028,
+  "triangulos": 7564,
+  "junta": 490,
+  "area_minima": 0.004751984957000057,
+  "columnas": 29,
+  "estaciones": 122,
+  "sha256": "4d4062555fc0e736821a235a2cb015ce6a016c722202005b70d1fc951e8b6fa9"
+}

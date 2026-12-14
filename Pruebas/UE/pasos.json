@@ -1,12 +1,13 @@
 {
   "metodo": "Ensayo por el eje en planta cada 5 cm o menos. Incluye huellas, pies provisionales del Azogue, mueble experimental, coches y troncos. Excluye personas, desniveles, tiempo de respuesta y obstáculos móviles. Mínimos muestreados, sin certificación de paso. 10000+ son muebles y 20000+ corresponden al vuelo PNOA.",
   "borde": {
-    "celdas": 2533,
-    "caras": 9340,
-    "vertices": 5267,
-    "aristas_coincidentes": 1166,
-    "area_horizontal_m2": 633.2499999999999,
-    "caras_relieve_total": 748474
+    "celdas": 10673,
+    "caras": 22400,
+    "vertices": 12489,
+    "euler": -38,
+    "aristas_coincidentes": 2654,
+    "area_horizontal_m2": 2668.25,
+    "caras_relieve_total": 745254
   },
   "galibo": {
     "metodo": "Intersección en planta de las caras del dintel SPL1 con cada triángulo de la rasante LDR1 bajo él. Extremos de la distancia vertical entre planos en los vértices de cada intersección. Dintel y terreno interpolados, sin comprobación sobre el terreno.",

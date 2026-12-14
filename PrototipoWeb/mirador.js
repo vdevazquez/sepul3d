@@ -2,7 +2,8 @@ import {miradaEscalera} from './parches.js'
 import {aDistancia,reunirSuelo,nivelMovil} from './detalleVuelo.js'
 import {horizonte,campo} from './horizonte.js'
 import {pintar,relieve,paramentos} from './acabadoVilla.js'
-import {ampliacion} from './region.js'
+import {tejido} from './superficieVilla.js'
+import {ampliacion,usarPlanos} from './region.js'
 import * as T from 'three'
 import {photo,world} from './paisaje.js'
 import {height,clamp,heights,extendida} from './geo.js'
@@ -74,13 +75,24 @@ function cartografiar(carta){
     side:progreso?T.DoubleSide:T.FrontSide
   })
   if(progreso&&!estados)estados=huellas(carta)
+  const tejado=uso==='masa'&&usarPlanos?tejido('Teja'):null
+  if(tejado){mat.bumpMap=tejado.relieve;mat.bumpScale=.057}
   mat.customProgramCacheKey=()=>key
   mat.onBeforeCompile=obj=>{
     planos.forEach((value,i)=>obj.uniforms['foto'+i]={value})
     obj.uniforms.casco={value:photo}
     obj.uniforms.campoFoto={value:campo}
-    if(uso==='masa'||uso==='suelo')pintar(obj)
+    if(uso==='masa'||uso==='suelo')pintar(obj,uso==='suelo')
     if(progreso)obj.uniforms.progreso={value:estados}
+    if(tejado){
+      obj.uniforms.barroVilla={value:tejado.map}
+      obj.vertexShader='attribute vec3 tejaUV;varying vec3 canalVilla;\n'+obj.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\n canalVilla=tejaUV;')
+      obj.fragmentShader='uniform sampler2D barroVilla;varying vec3 canalVilla;\n'+obj.fragmentShader.replace('#include <normal_fragment_maps>',`
+       #ifdef USE_BUMPMAP
+        normal=perturbNormalArb(-vViewPosition,normal,pasoVilla,faceDirection);
+       #endif
+      `)
+    }
     obj.vertexShader='varying vec3 enVilla,normalRoca;\n'+obj.vertexShader.replace('#include <project_vertex>',`
      normalRoca=mat3(modelMatrix)*normal;
      enVilla=(modelMatrix*vec4(transformed,1.)).xyz;
@@ -170,7 +182,7 @@ export function mirador(stage,visita,carta){
   const p=e.modo==='pie'?e.pie:e.centro
   camara=e.modo==='pie'?cam:e.vertical?plano:vuelo
   if(camara===cam){
-   cam.aspect=ratio;cam.position.set(p[0],(extendida?miradaEscalera(p,height):height(p))+1.65,-p[1])
+   cam.aspect=ratio;cam.position.set(p[0],(e.apoyo?.id?e.apoyo.z:extendida?miradaEscalera(p,height):height(p))+1.65,-p[1])
    cam.rotation.set(e.inclinacion,-e.rumbo,0,'YXZ')
   }else if(camara===plano){
    const h=e.radio/2/Math.min(1,ratio)
@@ -234,9 +246,19 @@ export function mirador(stage,visita,carta){
    const nivel=movil&&!pie&&!orto?(e.radio>=215?3:e.radio>=90?2:e.radio>=54?1:0):0
    const tmp=[],ocultar=[],index=[],antes=scene.background,niebla=scene.fog.density
    const c=sol.shadow.camera
+   const esfera=cielo.position.clone(),orden=cielo.renderOrder,tinte=scene.fog.color.clone()
    if(!pie){
      scene.background=new T.Color(fondo);scene.fog.density=orto?0:Math.min(.00076, .12/e.radio)
-     cielo.visible=false
+     // Mantener el horizonte atmosférico cuando el campo de visión
+     // alcanza el límite del terreno. La cartografía sigue recortada.
+     cielo.visible=!e.vertical&&e.capa==='modelo'&&e.panorama
+     if(cielo.visible){
+       cielo.position.copy(camara.position)
+       cielo.renderOrder=-9999
+       const horizonte=1.-T.MathUtils.smoothstep(e.picada,.42,.715)
+       scene.fog.density=T.MathUtils.lerp(scene.fog.density,Math.min(.000965,.43/e.radio),horizonte)
+       scene.fog.color.lerp(cielo.material.uniforms.base.value,horizonte*.93)
+     }
      if(!orto&&!e.vertical&&(!e.panorama||avance))scene.add(lado)
      if(sol.castShadow){
       const ext=clamp(.72*e.radio,29,650)
@@ -289,6 +311,7 @@ export function mirador(stage,visita,carta){
     for(const [m,a]of tmp)m.material=a
     for(const m of ocultar)m.visible=true
     scene.background=antes;scene.fog.density=niebla;cielo.visible=true
+    cielo.position.copy(esfera);cielo.renderOrder=orden;scene.fog.color.copy(tinte)
     if(lado.parent)scene.remove(lado)
     if(entorno.parent)scene.remove(entorno)
     if(marco?.parent)scene.remove(marco)

@@ -16,14 +16,14 @@ export function recuperarCotas({s,f,c,k}){
  return a
 }
 export function recuperarOclusion({s,indices}){
- const datos=leer(s),a={}
- let pos=0
- for(const [clave,cuenta] of indices){
-   const b=datos.subarray(pos,pos+cuenta)
+ const grupos=(Array.isArray(s)?s:[s]).map(leer),a={}
+ const pos=grupos.map(()=>0)
+ for(const [clave,cuenta,i=0] of indices){
+   const b=grupos[i].subarray(pos[i],pos[i]+cuenta)
    let txt=''
    for(let j=0;j<b.length;j+=8192)txt+=String.fromCharCode(...b.subarray(j,j+8192))
-   a[clave]=btoa(txt);pos+=cuenta
+   a[clave]=btoa(txt);pos[i]+=cuenta
  }
- if(pos!==datos.length)throw Error('Número incorrecto de vértices iluminados')
+ if(grupos.some((q,i)=>q.length!==pos[i]))throw Error('Número incorrecto de vértices iluminados')
  return a
 }

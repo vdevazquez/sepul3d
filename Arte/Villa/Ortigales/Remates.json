@@ -1,0 +1,184 @@
+{
+  "farolas": [
+    {
+      "pie_px": [
+        206,
+        436
+      ],
+      "remate_y_px": 45,
+      "uvz": [
+        65.39852,
+        -14.27099,
+        74.16656
+      ],
+      "alto": 3.14822,
+      "desplazamiento_px": [
+        -0.2,
+        -0.75
+      ]
+    },
+    {
+      "pie_px": [
+        678,
+        339
+      ],
+      "remate_y_px": 164,
+      "uvz": [
+        55.81305,
+        -15.86021,
+        73.42495
+      ],
+      "alto": 3.28614,
+      "desplazamiento_px": [
+        -0.51,
+        -1.03
+      ]
+    },
+    {
+      "pie_px": [
+        755,
+        298
+      ],
+      "remate_y_px": 210,
+      "uvz": [
+        43.325,
+        -15.71864,
+        72.50788
+      ],
+      "alto": 3.09305,
+      "desplazamiento_px": [
+        0.33,
+        0.81
+      ]
+    }
+  ],
+  "chimeneas": [
+    {
+      "cuerpo": "Ort4",
+      "u": 62.06,
+      "v": -6.69,
+      "cima": 80.34,
+      "ancho": 0.78,
+      "fondo": 1.19,
+      "grupos": 1,
+      "apoyo": 79.04229,
+      "ecos2025": {
+        "n": 8,
+        "mediana_de_altura": 80.297
+      },
+      "ecos2018": {
+        "n": 2,
+        "mediana_de_altura": 80.27
+      }
+    },
+    {
+      "cuerpo": "Ort4",
+      "u": 50.84,
+      "v": -6.85,
+      "cima": 80.36,
+      "ancho": 1.49,
+      "fondo": 1.26,
+      "grupos": 2,
+      "apoyo": 78.99811,
+      "ecos2025": {
+        "n": 15,
+        "mediana_de_altura": 80.243
+      },
+      "ecos2018": {
+        "n": 2,
+        "mediana_de_altura": 80.365
+      }
+    },
+    {
+      "cuerpo": "Ort3",
+      "u": 39.48,
+      "v": -6.72,
+      "cima": 79.98,
+      "ancho": 0.83,
+      "fondo": 1.18,
+      "grupos": 1,
+      "apoyo": 78.62457,
+      "ecos2025": {
+        "n": 6,
+        "mediana_de_altura": 79.8885
+      },
+      "ecos2018": {
+        "n": 1,
+        "mediana_de_altura": 79.76
+      }
+    },
+    {
+      "cuerpo": "Ort2",
+      "u": 35.0,
+      "v": -7.19,
+      "cima": 77.69,
+      "ancho": 0.75,
+      "fondo": 1.18,
+      "grupos": 1,
+      "apoyo": 76.24313,
+      "ecos2025": {
+        "n": 7,
+        "mediana_de_altura": 77.681
+      },
+      "ecos2018": {
+        "n": 4,
+        "mediana_de_altura": 77.765
+      }
+    },
+    {
+      "cuerpo": "Ort2",
+      "u": 23.68,
+      "v": -7.29,
+      "cima": 77.72,
+      "ancho": 1.27,
+      "fondo": 1.12,
+      "grupos": 2,
+      "apoyo": 76.25092,
+      "ecos2025": {
+        "n": 12,
+        "mediana_de_altura": 77.675
+      },
+      "ecos2018": {
+        "n": 3,
+        "mediana_de_altura": 77.72
+      }
+    },
+    {
+      "cuerpo": "Ort1",
+      "u": 11.68,
+      "v": -7.07,
+      "cima": 77.42,
+      "ancho": 1.28,
+      "fondo": 1.22,
+      "grupos": 2,
+      "apoyo": 75.78963,
+      "ecos2025": {
+        "n": 12,
+        "mediana_de_altura": 77.3985
+      },
+      "ecos2018": {
+        "n": 6,
+        "mediana_de_altura": 77.375
+      }
+    },
+    {
+      "cuerpo": "Ort1",
+      "u": 0.29,
+      "v": -6.99,
+      "cima": 77.33,
+      "ancho": 0.75,
+      "fondo": 1.15,
+      "grupos": 1,
+      "apoyo": 75.85028,
+      "ecos2025": {
+        "n": 8,
+        "mediana_de_altura": 77.3045
+      },
+      "ecos2018": {
+        "n": 2,
+        "mediana_de_altura": 77.085
+      }
+    }
+  ],
+  "caracter": "Farolas de la vista del Catastro con base interpretada. Los remates de cubierta se apoyan en la nube y la foto. Medidas y detalles provisionales."
+}

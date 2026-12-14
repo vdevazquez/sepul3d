@@ -2,6 +2,9 @@
 # Reconstruir las copias de ejecución después de cambios en GLB, controles o fuentes compartidas.
 set -euo pipefail
 cd "$(dirname "$0")/../.."
+if command -v node >/dev/null && node -e 'process.exit(typeof require("node:module").registerHooks === "function" ? 0 : 1)' && [ -d PrototipoWeb/node_modules/fzstd ]; then
+    node --no-warnings Pruebas/UE/prismas_villa.mjs
+fi
 for parte in integrar recinto levante cordon caliza adoquin panos jardin calzadas manuscrito rutas implantacion pasos recursos inventario ; do
     python3 "Pruebas/UE/$parte.py"
 done

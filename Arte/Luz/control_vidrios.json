@@ -1,5 +1,5 @@
 {
-  "sha256": "038a7c681ad4188ffaa3abc496c50ae1e8098b2aa3d47e63ff253cd99d555cd0",
+  "sha256": "885a4a58adee8719974df994f24981b4719be8218562f2c870a92570add26a52",
   "origenes_sha256": {
     "Ala537_ensayo.glb": "da07f50ec026be49ff7d583e58ca6b2517edcb59389a9e045f463aaff7b0b73c",
     "Alfonso_ensayo.glb": "dfb48e5dcaae46e859780b20003c5aeb79664282cc8e1627adb4df9515c5104a",
@@ -52,13 +52,15 @@
     "Sur_ensayo.glb": "30a3af72dc943ef1560f3c357f218ef1e7680e778b736172dc6fa463e2c5afb1",
     "Castron_ensayo.glb": "532677c23874bac73cb1231b3c77c4255db7a19f4039ac2b6104a183a5adcf7c",
     "Figon_ensayo.glb": "a2a5847cee5d869278e716e62520162b771857eb441790402f812c4cf7cb2527",
+    "Ortigales_ensayo.glb": "4f5ec2e137ccd13efb5a052a30df16d290452e4cec5f6174191bc293fd34ab5e",
+    "Pares_ensayo.glb": "b1b93f33d9aaa5bc6d647ffb499dd534ca9fef7342365ee4c49354dd1f8e1be6",
     "Pena_ensayo.glb": "d8500456b908a912d5cc98fe51e5328925074780f6b83453ef44036727cb1c73",
-    "Casco_2025.glb": "cd0b4107eafc5795fbedf6d1d589e161c45d65b4bd3b82556f18f74b4b6faa06",
-    "lotes.js": "463ffd94b7fb18816d0537d0376d14fdccdeb6072602b3fbb471537fce24c0da",
+    "Casco_2025.glb": "eee238666f54d9ccf510be379a9d0453f6f3a3d154362e890eb23b8909e42a72",
+    "lotes.js": "2338c5be088c7de98ccedd57e4b7590a800c8ee74fe566801968a8c08d3c93b4",
     "Volumenes_Catastro.json": "f43bcfed8adc9ec4446bc8bda77bdafb8c71d5df9b41f6b69d8c591f14a9df01",
     "volumenes.json": "039f209ee9d56d832eeb23815b61850c1bf3c90d3bdd58b58a6a9cb649b3c3ad",
     "suelo2025.json": "6e27eab72dc4c88cae7b9d4fc13fa7200ec1d586fee14f4e99e6b6c73fb74138",
-    "Oclusion.json": "4a54fb342639625ff39093df2b257385b09969d6543c30958339e6d42ce4e676"
+    "Oclusion.json": "163c920c4a6075937611258c236ec4cb8df4adc016b51408753b71165cab2c06"
   },
   "materiales": {
     "Cristal · Alfonso_ensayo": {
@@ -241,21 +243,31 @@
       "vertices": 1344,
       "asignados": 280
     },
+    "Cristal · Ortigales_ensayo": {
+      "sondas": 54,
+      "vertices": 1854,
+      "asignados": 416
+    },
+    "Cristal · Pares_ensayo": {
+      "sondas": 9,
+      "vertices": 420,
+      "asignados": 104
+    },
     "Cristal · Pena_ensayo": {
       "sondas": 6,
       "vertices": 240,
       "asignados": 28
     }
   },
-  "sondas": 604,
+  "sondas": 667,
   "malla": [
     48,
     26
   ],
   "extension_m": 102,
-  "triangulos": 2043636,
-  "rayos": 753792,
-  "aciertos": 587990,
-  "texeles_rg8": 758784,
+  "triangulos": 2134068,
+  "rayos": 832416,
+  "aciertos": 658264,
+  "texeles_rg8": 838656,
   "uso": "Solo reflexión aproximada de arquitectura, luminancia de COLOR_0 y profundidad. Sin fotografías, sin actores, sin vegetación y sin caras interiores. Cámara y colisión intactas."
 }

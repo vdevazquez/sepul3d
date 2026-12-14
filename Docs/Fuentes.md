@@ -2,6 +2,14 @@
 
 Consultas del 13 y 14 de diciembre de 2026. **Sepúlveda de hoy. Una historia de 1300.** Una descarga reciente puede contener imágenes antiguas. Los datos se sitúan en ETRS89 / UTM 30N, EPSG:25830. La escena de trabajo utiliza metros respecto de E 437250, N 4572050 y cota 900 m. La reconstrucción mantiene separadas la fuente de partida, la corrección ensayada y la acción ficticia.
 
+## Hito 07 · Calles a dos niveles y orientación de las cubiertas
+
+La planimetría de los estudios procede de las partes catastrales de la maqueta. Se ha comprobado la identificación de las calles con Edificios y Direcciones del municipio 40227. Se ha ajustado la cámara sobre dos vistas del entorno de [Ortigales y el Vado](../Arte/Villa/Ortigales/Camaras.json) y tres de [Alfonso VI 2, 4 y 6](../Arte/Villa/Pares/Camaras.json). Se consultaron en la Dirección General del Catastro el 14 de diciembre de 2026. La fecha de cada toma está por determinar. Se registran procedencia, huella, dimensiones y observaciones geométricas. Se excluyen las fotos de esta distribución y de las texturas. La imagen en perspectiva ayuda a leer huecos y perfiles. La proyección de la cámara es aproximada.
+
+Los colores de las cubiertas combinan ortofoto, retornos LiDAR con color y ajustes de material. La ortofoto puede contener desplazamientos, sombras y objetos temporales. En los [faldones exteriores](../Arte/Villa/Faldones/Cotejo.json) la segunda cobertura participa en la admisión de dos grupos. El [ajuste de las pasarelas](../Arte/Villa/Ortigales/Apoyos.json) y el [control de cota de los pares](../Arte/Villa/Pares/Control.json) distinguen la calle de los planos de acceso. Se mantienen las referencias sin cambiar y los ensayos de superficie por separado.
+
+La [malla de trabajo del casco](../Arte/Villa/Casco/Control.json) deriva de la primera malla de 98 partes. En 95 partes se estudia la orientación de cada plano. Se contrastan también las direcciones de la teja en [las mallas del taller](../Arte/Villa/Canales/Estudio.json). Las texturas se construyen con los materiales del proyecto. Las muestras de contacto en las rasantes, los perfiles de los tejados y los recuentos de los peldaños necesitan medición de campo.
+
 ## Créditos que se deben conservar
 
 | Producto | Procedencia, fechas y licencia | Transformación y limitación |

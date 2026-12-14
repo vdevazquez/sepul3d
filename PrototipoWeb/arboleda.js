@@ -189,7 +189,7 @@ export function plantacion(){
  const copasM=new Float32Array(16*cantidad),troncosM=new Float32Array(16*cantidad),tintes=new Float32Array(3*cantidad)
  const parcelas=new Map(),esferas=[]
  for(let i=0;i<cantidad;i++){
-   const o=lista[i],p=height([o.x,o.y]),h=o.z-p,H=h*(1-o.base)
+   const o=lista[i],p=height([o.x,o.y]),h=o.z-p,H=o.espesor??h*(1-o.base)
    const {a,b,bordes}=o,u=cos(o.giro),v=sin(o.giro)
    d.set(a*u,0,b*v,o.x,0,h,0,p,-a*v,0,b*u,-o.y,0,0,0,1)
    if(o.pie){
@@ -198,7 +198,15 @@ export function plantacion(){
      const [x,y]=o.pie
      const z=x===o.x&&y===o.y?p:height(o.pie)
      d.elements[12]=x;d.elements[13]=z;d.elements[14]=-y;d.elements[5]=o.z-z
+     if(o.eje_inclinado){
+        const [ancho,pendiente,largo]=o.eje_inclinado
+        d.elements[0]*=ancho;d.elements[2]*=ancho
+        d.elements[8]*=ancho;d.elements[10]*=ancho
+        d.elements[5]*=largo
+        d.elements[4]=(o.x-x)*pendiente;d.elements[6]=(y-o.y)*pendiente
+     }
      d.toArray(troncosM,i*16)
+     if(o.eje_inclinado)d.set(a*u,0,b*v,o.x,0,h,0,p,-a*v,0,b*u,-o.y,0,0,0,1)
      d.elements[12]=o.x;d.elements[14]=-o.y
    }
    d.elements[5]=H;d.elements[13]=o.z-H

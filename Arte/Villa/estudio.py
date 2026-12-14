@@ -31,7 +31,7 @@ for k,h in {**puente['archivos'],**control['archivos']}.items():assert sha(d/k)=
 bpy.ops.wm.read_factory_settings(use_empty=True)
 bpy.context.preferences.filepaths.save_version=0
 s=bpy.context.scene
-s.name='05 · Sepúlveda · visita territorial'
+s.name='07 · Sepúlveda · visita territorial'
 s.unit_settings.system='METRIC';s.unit_settings.scale_length=1
 s['UTM']='ETRS89 / UTM 30N · EPSG 25830 · local = UTM − (437250, 4572050, 900) m'
 s['Avance']='Envolventes sin verificación de campo. Las colecciones de estudios permanecen vinculadas a sus archivos de trabajo.'
@@ -49,18 +49,68 @@ modelo=coleccion('04 · Modelos de arquitectura y pavimentos')
 vegetacion=coleccion('05 · Vegetación interpretada')
 visita=coleccion('06 · Puntos de vista')
 luz=coleccion('07 · Octubre y hora solar')
+def orientar_biblioteca(co):
+    import leer_canales,re
+    tabla,previo=leer_canales.cargar()
+    assert not len(co.children)
+    conjunto=coleccion('03 · Estudios fotográficos · textura por vertiente',modelo)
+    # Conservar la colección vinculada sin dibujar dos modelos superpuestos.
+    # Solo se hacen copias locales de las mallas que requieren una trama.
+    conjunto['fuente']=co
+    base=tintes.cubierta(True);base.name='Canales · teja de los estudios del casco'
+    base['procedencia']='Orientación y pendiente por la malla de estudio. Tinte aproximado de PNOA y retornos en la superficie. No acredita la antigüedad ni las medidas de la teja.'
+    encuentro=tintes.Material('Canales · encuentro de dos aguas',(.364,.242,.182))
+    capa=encuentro.crear('VertexColor','Tono de continuidad en cumbreras',-500,400)
+    capa.layer_name='Cubierta'
+    encuentro.valor(encuentro.s.inputs['Base Color'],capa.outputs[0])
+    encuentro.valor(encuentro.s.inputs['Roughness'],.87)
+    vistos=set();locales=0;nt=0;nc=0
+    for o in co.objects:
+        t=re.sub(r'\.\d{3}$','',o.data.materials[0].name)if o.type=='MESH'else None
+        if t not in tabla:
+            assert not(t or '').startswith('Teja · '),t
+            conjunto.objects.link(o)
+            continue
+        assert t not in vistos and not o.parent and not len(o.modifiers)
+        ficha=tabla[t];vistos.add(t)
+        tipos,uv,tonos=leer_canales.proyectar(o,ficha,previo['modelos_origen'][t])
+        if not np.any(tipos):
+            conjunto.objects.link(o)
+            continue
+        pieza=o.copy();m=pieza.data=o.data.copy()
+        m.materials.append(base)
+        m.materials.append(encuentro.mat)
+        m.polygons.foreach_set('material_index',(tipos>0).astype('<i4')+(tipos>128).astype('<i4'))
+        m.uv_layers[0].data.foreach_set('uv',uv.ravel())
+        cub=m.color_attributes.new(name='Cubierta',type='FLOAT_COLOR',domain='CORNER')
+        cub.data.foreach_set('color',tonos.ravel())
+        m.color_attributes.active_color=m.color_attributes['Color']
+        m.update()
+        pieza['lote_fuente']=t
+        pieza['original_vinculado']=o
+        pieza['canales']=int(sum((tipos>0)&(tipos<128)))
+        pieza['solo_color']=int(sum(tipos>=128))
+        nc+=pieza['solo_color']
+        pieza['vertientes']=len(ficha[3])
+        conjunto.objects.link(pieza)
+        locales+=1;nt+=pieza['canales']
+    assert vistos==set(tabla) and locales==previo['con_trama'] and nt==previo['orientados'] and nc==previo['solo_color']
+    assert len(conjunto.objects)==len(co.objects)
+    info['canales']={k:v for k,v in previo.items()if k!='modelos_origen'}
+    avance('Teja en los estudios',info['canales'])
 def vincular(f,prefijos,c):
     with bpy.data.libraries.load(str(f),link=True) as (origen,copia):
         nombres=[n for n in origen.collections if n.startswith(prefijos)]
         assert len(nombres)==len(prefijos),(nombres,prefijos)
         copia.collections=nombres
     for co in copia.collections:
-        c.children.link(co)
+        if co.name=='03 · Estudios fotográficos':orientar_biblioteca(co)
+        else:c.children.link(co)
         info['lotes'].append(dict(archivo=f.name,coleccion=co.name,objetos=len(co.all_objects),
              triangulos=sum(len(o.data.loop_triangles)for o in co.all_objects if o.type=='MESH')))
     info['fuentes'][f.name]=sha(f)
     avance('Biblioteca',f.name)
-vincular(geom/'Estudio_Sepulveda.blend',('03 · Estudios fotográficos','04 · Cubiertas de ensayo 2025','06 · Firmes provisionales','Ramaje Margen','Ramaje'),modelo)
+vincular(geom/'Estudio_Sepulveda.blend',('03 · Estudios fotográficos','06 · Firmes provisionales','Ramaje Margen','Ramaje'),modelo)
 for x in leer(aqui/'Exterior/Alzados.json'):
     co=coleccion(x['lote'].replace('_ensayo',''),modelo)
     co['partes']=x['partes']
@@ -113,8 +163,11 @@ def suelo():
     avance('Superficie',len(v),len(f))
 suelo()
 paredes=tintes.paredes()
+ortotecho=tintes.cubierta()
+barro=tintes.cubierta(True)
 def edificios():
     res={};tabla=leer(d/'Edificios.json')
+    resultado=dict(partes=0,planos=0,indicacion_teja=0,caras_teja=0,medianeras=0)
     for entrada in tabla:
         id=entrada['id']
         a=entrada['v'];n=len(a);base=entrada['suelo']
@@ -123,7 +176,11 @@ def edificios():
         etiqueta='color' in entrada
         paredes_base={}
         pts=list(a);caras=list(entrada['t'])
-        indices=[1]*len(caras)
+        ntecho=len(caras)
+        indices=[1]*ntecho
+        divisiones=entrada.get('muros',[])
+        caras.extend(divisiones)
+        indices.extend([0]*len(divisiones))
         for k,r in entrada['l']:
             for j in [k,r]:
                 if j not in paredes_base:
@@ -140,15 +197,75 @@ def edificios():
         uv=np.stack([np.where(horizontal[:,None],va[:,:,0],va[:,:,1]),va[:,:,2]],axis=2)/3.54
         uv[:len(entrada['t'])]=va[:len(entrada['t']),:,:2]/3.54
         rgb=tono(['d6cabb','e1d6c6','cac1b6','ded1bb','d8cebc'][(id*31)%5])[:3]
-        o=pieza(parte,automaticas if etiqueta else com,v-pivot,f,[paredes,proyeccion],indices,uv=uv,color=rgb,validar=True)
+        nt=0
+        if 'planos' in entrada:
+            for j,k in enumerate(entrada['faldones']):
+                a1,b1,peso=entrada['planos'][k]
+                pendiente=math.hypot(a1,b1)
+                if peso<=.12 or pendiente<.01:continue
+                indices[j]=2;nt+=1
+                xx,yy=va[j,:,:2].T
+                # File PNG del generador en filas ascendentes, Blender lee desde abajo.
+                uv[j,:,0]=(xx*b1-yy*a1)/pendiente/2.926
+                uv[j,:,1]=-(xx*a1+yy*b1)*math.hypot(1.,pendiente)/pendiente/2.696
+        o=pieza(parte,automaticas if etiqueta else com,v-pivot,f,[paredes,ortotecho,barro],indices,uv=uv,color=rgb,validar=True)
+        if nt:
+            atributo=o.data.color_attributes.new(name='Cubierta',type='BYTE_COLOR',domain='POINT')
+            tinte=np.ones((len(v),4),dtype=np.float32)
+            tinte[:,:3]=np.clip((np.array(entrada['color'])/255.)**2.2,.085,.73)
+            atributo.data.foreach_set('color',tinte.ravel())
+            o.data.color_attributes.active_color=o.data.color_attributes['Tinte']
+        o['planos']=len(entrada.get('planos',[]));o['teja']=nt;o['medianeras']=len(divisiones)
+        resultado['partes']+=int(o['planos']>0)
+        resultado['planos']+=o['planos']
+        resultado['indicacion_teja']+=int(nt>0)
+        resultado['caras_teja']+=nt
+        resultado['medianeras']+=len(divisiones)
         o.location=pivot
         o['parte']=id;o['cota_inferior']=base+900
         o['fuente']='Cubierta del vuelo de 2025' if etiqueta else 'Volumen catastral de altura estimada'
-        o['estado']='Sin detalle de fachada propio. La imagen de cubierta usa proyección aérea del IGN.'
+        o['estado']='Sin detalle de fachada propio. Teja según orientación y color de los vuelos, pendiente de inspección.' if nt else 'Sin detalle de fachada propio. La cubierta usa proyección aérea del IGN.'
         res[id]=[len(a),len(caras),etiqueta]
+    info['cubiertas']=resultado
     info['volumenes']=dict(objetos=len(res),triangulos=sum(k[1]for k in res.values()),cubiertas=sum(k[2]for k in res.values()))
     avance('Partes',info['volumenes'])
 edificios()
+# Cargar el derivado sin superponer los cuerpos retirados del ensayo
+# de 98 partes. La biblioteca de referencia se mantiene inalterada.
+def incorporar_casco():
+    import leer_casco
+    colec=coleccion('08 · Cubiertas del casco · 2025')
+    r=dict(partes=0,planos=0,indicacion_teja=0,caras_teja=0,triangulos=0)
+    vistos=set()
+    for i,tri,(tipo,uv),rgb,npan in leer_casco.caras():
+        assert i not in vistos;vistos.add(i)
+        p,idx=np.unique(tri.reshape(-1,3),axis=0,return_inverse=True)
+        f=idx.reshape(-1,3);nt=int(sum(tipo==2))
+        color=tono(['d6cabb','e1d6c6','cac1b6','ded1bb','d8cebc'][(i*31)%5])[:3]
+        parte='Parte_%04d'%i
+        # Pivote entero local. La suma restaura las coordenadas del GLB.
+        pivote=np.trunc(p.mean(axis=0));pivote[2]=np.floor(np.min(p[:,2]))
+        o=pieza(parte,colec,p-pivote,f,[paredes,ortotecho,barro],tipo,uv=uv,color=color,validar=True)
+        if nt:
+            atr=o.data.color_attributes.new(name='Cubierta',type='BYTE_COLOR',domain='POINT')
+            tinte=np.ones((len(p),4),dtype=np.float32)
+            tinte[:,:3]=np.clip((np.array(rgb)/255.)**2.2,.085,.73)
+            atr.data.foreach_set('color',tinte.ravel())
+            o.data.color_attributes.active_color=o.data.color_attributes['Tinte']
+        o.location=pivote
+        o['parte']=i;o['casco']=True;o['cota_inferior']=float(np.min(p[:,2]))+900
+        o['teja']=nt;o['planos']=npan
+        o['fuente']='Estudio de la tercera cobertura LiDAR PNOA. Hecho a partir de Casco_2025.glb y los límites del Catastro.'
+        o['estado']='Volumen y fachada en estudio. La textura se orienta solo en paños compatibles por color y pendiente.'
+        r['partes']+=1;r['planos']+=npan;r['indicacion_teja']+=int(nt>0)
+        r['caras_teja']+=nt;r['triangulos']+=len(f)
+    informe=leer_casco.leer('Orientaciones')
+    actual=leer_casco.leer('Control')
+    assert r['triangulos']==actual['triangulos'] and len(vistos)==actual['partes']
+    r['geometria']=actual['sha256'];r['tonos']=informe['sha256']
+    assert not (vistos & {t for x in leer(aqui/'Exterior/Alzados.json')for t in x['partes']})
+    info['casco']=r;avance('Casco',r)
+incorporar_casco()
 def arboles():
     plantacion=np.fromfile(d/'Arbolado.f32','<f4').reshape(-1,36)
     assert len(plantacion)==puente['vegetacion']['copas']
@@ -315,4 +432,3 @@ bpy.ops.wm.save_as_mainfile(filepath=str(archivo),compress=True,relative_remap=F
 info['sha256']=sha(archivo)
 (dest/'Estudio_Villa.json').write_text(json.dumps(info,ensure_ascii=False,indent=2,allow_nan=False)+'\n',encoding='utf-8')
 avance('Guardado',archivo,archivo.stat().st_size,info['sha256'])
-

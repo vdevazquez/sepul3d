@@ -78,24 +78,58 @@ class Material:
         self.valor(self.s.inputs['Normal'],n.outputs[0])
         if rough is not None:self.valor(self.s.inputs['Roughness'],rough)
 def georreferencia():
-    m=Material('PNOA · terrenos y tejados de control',(.392,.331,.24))
+    m=Material('PNOA · suelo y escarpes',(.392,.331,.24))
     plano=m.atlas()
-    pos=m.crear('NewGeometry','Calcarenita interpretada',-447,985)
-    z=m.crear('SeparateXYZ','Normal vertical',-90,976,pos.outputs['Normal']).outputs[2]
-    rocas=m.rango(.805,.341,z,'En los cortados',158,890)
-    veta=m.crear('VectorMath','Variación por cota',-154,671,pos.outputs['Position'],(.344,.344,3.8))
-    veta.operation='MULTIPLY'
-    ruido=m.crear('TexNoise','Estratos',71,629)
-    m.valor(ruido.inputs['Vector'],veta.outputs[0]);ruido.inputs['Scale'].default_value=1.36
-    ruido.inputs['Detail'].default_value=4.5
-    k=m.crear('ValToRGB','Gamones y caliza',319,632,ruido.outputs['Fac'])
-    k.color_ramp.elements[0].position=.185;k.color_ramp.elements[0].color=(.093,.078,.061,1)
-    k.color_ramp.elements[1].position=.788;k.color_ramp.elements[1].color=(.448,.371,.282,1)
-    parcial=m.mezcla('MIX','Color de ladera',plano,.62,k.outputs[0],544,507)
-    r=m.mezcla('MIX','Borde del escarpe',plano,rocas,parcial,737,372)
-    m.valor(m.s.inputs['Base Color'],r)
-    m.relieve(ruido.outputs['Fac'],rocas,.041)
-    m.mat['procedencia']='Ortofotos IGN / SCNE. Con proyección vertical y material mixto interpretativo en las pendientes fuertes.'
+    pos=m.crear('NewGeometry','Afloramiento · E,N,Z',-1856,1621)
+    eje=m.crear('SeparateXYZ','Suavizado',-1585,1484,pos.outputs['Normal'])
+    planoN=m.crear('SeparateXYZ','Triángulo',-1585,1210,pos.outputs['True Normal'])
+    coord=m.crear('SeparateXYZ','Coordenada en metros',-1571,1884,pos.outputs['Position'])
+    zrel=m.calc('ABSOLUTE',-1328,1521,eje.outputs[2])
+    zreal=m.calc('ABSOLUTE',-1328,1254,planoN.outputs[2])
+    z=m.calc('MINIMUM',-1096,1456,zrel,m.calc('ADD',-1150,1232,zreal,.135))
+    r=m.rango(.422,.813,z,'Paso de roca a pasto',-878,1301)
+    roca=m.calc('SUBTRACT',-566,1226,1.,r)
+    u=m.rango(.226,.912,m.calc('ABSOLUTE',-1226,1656,eje.outputs[0]),'Orientación',-931,1634)
+    variacion=m.crear('TexNoise','Veladuras de mayor escala',-994,1023)
+    m.valor(variacion.inputs['Vector'],pos.outputs['Position'])
+    variacion.inputs['Scale'].default_value=.117
+    variacion.inputs['Detail'].default_value=4.5
+    variacion.inputs['Distortion'].default_value=.28
+    def muestra(i,X,Y,xx,yy,col='color'):
+        uv=m.crear('CombineXYZ','Horizontal, cota',xx,yy,coord.outputs[i],coord.outputs[2],0.)
+        q=m.crear('VectorMath','Escala de los estratos',xx+181,yy,uv.outputs[0],(1/X,-1/Y,0.))
+        q.operation='MULTIPLY'
+        return m.foto(aqui/'Texturas'/('Escarpe_'+col+'.png'),q.outputs[0],xx+379,yy,False).outputs[0]
+    a=m.mezcla('MIX','Dos orientaciones',muestra(0,5.75,4.52,-491,2354),u,muestra(1,5.75,4.52,-491,2010),180,2197)
+    b=m.mezcla('MIX','Trama oblicua',muestra(0,-11.8,9.9,-491,1635),u,muestra(1,9.35,7.75,-491,1314),180,1470)
+    color=m.mezcla('MIX','Escarpes',a,variacion.outputs['Fac'],b,421,1770)
+    tinte=m.escalar(color,.686,643,1621)
+    final=m.mezcla('MIX','Afloramiento',plano,roca,tinte,916,625)
+    altura=m.mezcla('MIX','Desgaste',muestra(0,5.75,4.52,-101,1082,'relieve'),u,muestra(1,5.75,4.52,-101,761,'relieve'),571,1083)
+    h=m.crear('SeparateColor','Canales',770,928,altura)
+    m.valor(m.s.inputs['Base Color'],final)
+    m.relieve(h.outputs[0],m.calc('MULTIPLY',447,621,roca,.493),.184)
+    m.mat['procedencia']='Ortofotos IGN / SCNE. Textura interpretativa de roca en superficies muy inclinadas. La geometría no se desplaza.'
+    return m.mat
+def cubierta(a_teja=False):
+    if not a_teja:
+        m=Material('Ortofoto · cubierta por identificar',(.47,.35,.28))
+        m.valor(m.s.inputs['Base Color'],m.atlas())
+        return m.mat
+    m=Material('Cubierta · indicio de teja',(.535,.316,.231))
+    p=json.loads((aqui/'Texturas/Materiales.json').read_bytes())['muestras']['Teja']
+    uv=m.crear('TexCoord','Dirección de pendiente',-939,310).outputs['UV']
+    def cargar(k,y):
+        return m.foto(aqui/'Texturas'/p[k]['archivo'],uv,-673,y,False).outputs[0]
+    c,h=cargar('color',265),cargar('relieve',-153)
+    tinta=m.crear('VertexColor','Tinta de cubierta y confianza',-601,646)
+    tinta.layer_name='Cubierta'
+    mezcla=m.mezcla('MULTIPLY','Orientación por faldón',tinta.outputs[0],1.,c,-264,340)
+    tono=m.escalar(mezcla,1./p['media'],45,325)
+    m.valor(m.s.inputs['Base Color'],tono)
+    q=m.crear('SeparateColor','Canales',57,-200,h)
+    m.relieve(q.outputs[0],.67,p['distancia'],q.outputs[1])
+    m.mat['procedencia']='Dirección y pendiente según los planos de LiDAR. Patrón métrico orientativo y tinte derivado de vuelos. Material pendiente de inspección.'
     return m.mat
 def paredes():
     mm=Material('Volumen pendiente · mortero provisional',(.556,.476,.384))
@@ -127,4 +161,3 @@ def hoja(follaje):
         m.s.inputs['Emission Strength'].default_value=.144
     else:m.relieve(p.outputs[0],.45,.006)
     return m.mat
-

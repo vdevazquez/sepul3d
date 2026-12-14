@@ -1,6 +1,6 @@
 // node Arte/Villa/Texturas/exportar.mjs [directorio] [lado]. Datos lineales RGB8 sin gamma.
 import {caliza} from '../../../PrototipoWeb/caliza.js'
-import {barro,revoco,silleria,loseta,empedrado,rodadura,pradera} from './muestras.mjs'
+import {enlucido,asfalto,peto,pretil,arido,escarpe,barro,revoco,silleria,loseta,empedrado,rodadura,pradera} from './muestras.mjs'
 import {writeFileSync,mkdirSync} from 'node:fs'
 import {fileURLToPath} from 'node:url'
 import {join} from 'node:path'
@@ -48,7 +48,7 @@ function cal(n,clara=false){
  }
  return {...t,x:t.periodo,y:t.periodo,distancia:t.escalaRelieve,media:1/(clara?1.12:1.34)}
 }
-for(const [nombre,f]of Object.entries({Revoco:revoco,Teja:barro,'Firme claro':rodadura,'Parterre':pradera,'Sillería':silleria,'Adoquín de Campo':loseta,'Patio del ábside':empedrado,'Mampostería':cal,'Mampostería clara':n=>cal(n,true)})){
+for(const [nombre,f]of Object.entries({'Enlucido de nave':enlucido,Asfalto:asfalto,'Peto de patio':peto,Revoco:revoco,Teja:barro,Escarpe:escarpe,'Árido lavado':arido,'Cal de pretil':pretil,'Firme claro':rodadura,'Parterre':pradera,'Sillería':silleria,'Adoquín de Campo':loseta,'Patio del ábside':empedrado,'Mampostería':cal,'Mampostería clara':n=>cal(n,true)})){
  const m=f(n)
  const registrar=canal=>{
    const archivo=nombre+'_'+canal+'.png',p=png(m[canal])

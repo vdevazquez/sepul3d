@@ -10,12 +10,12 @@
   },
   {
     "archivo": "Oclusion.json",
-    "original": 3274511,
-    "comprimido": 990987,
+    "original": 3531872,
+    "comprimido": 1048412,
     "algoritmo": "Zstandard 17",
-    "sha256": "4a54fb342639625ff39093df2b257385b09969d6543c30958339e6d42ce4e676",
-    "elementos": 2449924,
-    "control": "4a54fb342639625ff39093df2b257385b09969d6543c30958339e6d42ce4e676"
+    "sha256": "163c920c4a6075937611258c236ec4cb8df4adc016b51408753b71165cab2c06",
+    "elementos": 2642225,
+    "control": "163c920c4a6075937611258c236ec4cb8df4adc016b51408753b71165cab2c06"
   },
   {
     "archivo": "suelo2025.json",

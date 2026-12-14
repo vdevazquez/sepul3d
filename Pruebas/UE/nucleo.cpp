@@ -692,7 +692,7 @@ static void Relieve()
         if (Mat==0) assert(Z>0);
     }
     std::cout<<"   BOR1 · "<<Parche.Celdas<<" celdas retiradas y "<<Parche.Tri<<" triángulos añadidos ("<<Grupos[0]<<"/"<<Grupos[1]<<"/"<<Grupos[2]<<"). "
-             <<(Rejilla+Parche.Tri)<<" caras del ensayo con Barbacana, Los Fueros, pies de 0583, 0584, 0591, 0530, 0551, 0817, 0571 y 0556, desembarco, lateral y pretil de El Salvador.\n";
+             <<(Rejilla+Parche.Tri)<<" caras del ensayo con Barbacana, Los Fueros, pies de 0583, 0584, 0591, 0530, 0551, 0817, 0571, 0556, 0762, desembarco, lateral y pretil de El Salvador, Ortigales y ambas aceras de Alfonso VI.\n";
     // Control independiente de la altura de juntas y piezas sobre sus triángulos de suelo.
     std::ifstream G("Content/Datos/Ensayos.spl",std::ios::binary);
     std::vector<std::uint8_t> Bfirmes(std::istreambuf_iterator<char>(G),{});

@@ -1,4 +1,4 @@
-"""Una vuelta en vuelo y dos recorridos de visita libre sin capturar imágenes.
+"""Recorridos en vuelo y a pie en la visita libre sin capturar imágenes.
 Ejecutar con MESA=1 LP_NUM_THREADS=2 para usar la ruta de CPU de Chromium.
 """
 import math,sys,hashlib,time,statistics,platform,json,os
@@ -37,8 +37,13 @@ def preparar(file,carpeta,n=26,w=1280,h=720):
         }""")
         print('Carga',out['carga_s'],out['datos'],flush=True)
         casos=[(0,'ArrowRight','Casco'),(1,'KeyW','Cenital'),(2,'KeyW','Trigo'),(7,'KeyW','Subida')]
+        if '--principal' in sys.argv:casos.extend([(3,'KeyW','España'),(4,'KeyW','Barbacana'),(5,'KeyW','Azogue'),(6,'KeyW','Museo')])
         if '--pena' in sys.argv:casos.extend([(10,'KeyW','Paseo'),(16,'KeyW','Escalera'),(17,'KeyW','Rampa')])
         if '--castron' in sys.argv:casos.append((18,'KeyW','Castrón'))
+        if '--ortigales' in sys.argv:
+            casos.extend([(21,'KeyW','Ortigales'),(22,'KeyW','Pasarelas'),(23,'KeyW','Paso inferior'),
+                          (24,'KeyW','Cuesta de Ortigales'),(26,'KeyW','Acceso 7'),(29,'KeyW','Arcos'),
+                          (32,'KeyW','Acceso 4'),(33,'KeyW','Taller · portón'),(35,'KeyW','Garaje')])
         for ref,tecla,nombre in casos:
             if '--vuelo' in sys.argv and ref>1:continue
             if '--pie' in sys.argv and ref<2:continue

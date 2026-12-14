@@ -43,10 +43,10 @@
   },
   {
     "archivo": "Casco_2025.glb",
-    "original": 2141356,
-    "comprimido": 324561,
+    "original": 2051032,
+    "comprimido": 311326,
     "algoritmo": "Zstandard 17",
-    "sha256": "cd0b4107eafc5795fbedf6d1d589e161c45d65b4bd3b82556f18f74b4b6faa06"
+    "sha256": "eee238666f54d9ccf510be379a9d0453f6f3a3d154362e890eb23b8909e42a72"
   },
   {
     "archivo": "Castillo_ensayo.glb",
@@ -229,6 +229,20 @@
     "comprimido": 100678,
     "algoritmo": "Zstandard 17",
     "sha256": "62a90c3678ba972ec228f2ab9a0b77b3c638144f2782301729d348f47b8115a1"
+  },
+  {
+    "archivo": "Ortigales_ensayo.glb",
+    "original": 4511496,
+    "comprimido": 228147,
+    "algoritmo": "Zstandard 17",
+    "sha256": "4f5ec2e137ccd13efb5a052a30df16d290452e4cec5f6174191bc293fd34ab5e"
+  },
+  {
+    "archivo": "Pares_ensayo.glb",
+    "original": 4543572,
+    "comprimido": 546052,
+    "algoritmo": "Zstandard 17",
+    "sha256": "b1b93f33d9aaa5bc6d647ffb499dd534ca9fef7342365ee4c49354dd1f8e1be6"
   },
   {
     "archivo": "Peana_ensayo.glb",

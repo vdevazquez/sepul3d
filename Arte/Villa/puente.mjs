@@ -93,7 +93,7 @@ volcar('Exterior',e)
 volcar('Cuenca',cuenca())
 // Los estudios superpuestos (p. ej. zócalos) requieren que el bloque de
 // debajo siga presente. Solo las sustituciones expresas retiran un volumen.
-const ocupados=new Set([...JSON.parse(leer(raiz+'/Arte/Geometria/Techos/partes.json')),551,591,586,540,821,817,819,394,395,396])
+const ocupados=new Set([...JSON.parse(leer(raiz+'/Arte/Villa/Casco/partes.json')),551,591,586,540,821,817,819,394,395,396])
 for(const [,r]of leer(raiz+'/PrototipoWeb/lotes.js','utf8').matchAll(/ partes:(\[.*?\])/g))
  for(const id of JSON.parse(r))ocupados.add(id)
 const catalogo=new Set([...iniciales,...alzados.flatMap(q=>q.partes)])
@@ -170,4 +170,3 @@ resumen.vegetacion={copas:cantidad,fustes:lista.filter(p=>p.pie).length,
 resumen.archivos=hashes
 guardar(destino+'/Puente.json',JSON.stringify(resumen,null,2)+'\n')
 console.log(resumen.censo,resumen.vegetacion.copas)
-

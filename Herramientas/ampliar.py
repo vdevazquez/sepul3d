@@ -137,6 +137,45 @@ def crear(origen,fin,destino,revision=False,compacto=False,juego=None):
     plantilla=(raiz/'Herramientas/ampliar.html').read_text(encoding='utf8')
     foto=raiz/'Arte/Referencias/IGN/Villa/Campo750.jpg'
     if compacto:
+        # Diferenciales en bytes sobre el origen. Los tramos nuevos son siempre contiguos.
+        def comprimir(m):
+            out=bytearray()
+            def var(n):
+                assert n>=0
+                while n>127:
+                    out.append((n&127)|128)
+                    n>>=7
+                out.append(n)
+            u=v=0
+            for k,p,n in m['tramos']:
+                var(2*n+k)
+                if k:
+                    assert p==v
+                    v+=n
+                else:
+                    d=p-u
+                    var(2*abs(d)-(d<0))
+                    u=p+n
+            m['tramos']=b64(gzip.compress(out,9,mtime=0))
+        comprimir(cabecera)
+        if juego:comprimir(cabecera['juego'])
+        plantilla=plantilla.replace('const origen=',"""async function expandir(lineas){
+ const r=await descomprimir(Uint8Array.from(atob(lineas),c=>c.charCodeAt(0)),'gzip')
+ let i=0,u=0,v=0
+ function tomar(){
+   let num=0,w=1
+   while(i<r.length){const b=r[i++];num+=(b&127)*w;if(b<128)return num;w*=128}
+   throw Error('Índice truncado')
+ }
+ const m=[]
+ while(i<r.length){
+   const h=tomar(),n=Math.floor(h/2)
+   if(h&1){m.push([1,v,n]);v+=n}
+   else{const delta=tomar(),p=u+(delta&1?-(delta+1)/2:delta/2);m.push([0,p,n]);u=p+n}
+ }
+ return m
+}
+const origen=""").replace('of origen.tramos)', 'of await expandir(origen.tramos))')
         mapa,largo,corto=separar(nuevos)
         plantilla=plantilla.replace('/*PAISAJE*/','').replace('/*NUEVOS*/',corto)
         plantilla=plantilla.replace('const origen=',"const tramos="+mapa+",literal='"+largo+"'\nconst origen=")
@@ -163,6 +202,7 @@ def crear(origen,fin,destino,revision=False,compacto=False,juego=None):
  document.getElementById('guardarJuego').href=URL.createObjectURL(new Blob([copia],{type:'text/html;charset=utf-8'}))
  document.getElementById('alternativa').hidden=false
  enlace.href=""")
+    if compacto:plantilla=plantilla.replace('of juego.tramos)','of await expandir(juego.tramos))')
     html=(plantilla.replace('/*EDICION*/',nombre).replace('/*CABECERA*/',json.dumps(cabecera,separators=(',',':')))
      .replace('/*NUEVOS*/',b64(gzip.compress(nuevos,compresslevel=9,mtime=0)))
      .replace('/*PAISAJE*/',b64(foto.read_bytes())))

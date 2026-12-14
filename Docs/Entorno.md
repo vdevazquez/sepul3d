@@ -17,6 +17,8 @@ Se inspeccionó el paquete original los días 13 y 14 de diciembre de 2026. La c
 
 ## Reunión de los archivos
 
+Para la visita basta con descomprimir `Jugar/Visitar.zip`. Las instrucciones de la [visita libre](Villa.md) describen el montaje opcional en alta resolución y las mediciones sobre CPU. Para trabajar con todas las fuentes, en la prueba del hito 07 el árbol descargado ocupó 1,90 GB y el árbol con los recursos reunidos ocupó 4,10 GB antes de instalar dependencias, sin incluir la carpeta de Git. Conviene reservar espacio adicional para el archivo descargado y los temporales de extracción. `Herramientas/restaurar.py` libera cada ZIP temporal en cuanto termina de leerlo.
+
 En Linux se instaló temporalmente PowerShell 7.4.19 y se ejecutó el código de ambos Reunir.cmd y de Montar_Villa.cmd desde carpetas de prueba con espacios y acentos. Se rechazaron una parte dañada y un ZIP modificado. También se ensayó la sustitución de una ortofoto del montaje territorial. La segunda ejecución en un proyecto abierto conservó los cambios locales. Quedan por probar el doble clic en Windows y el intérprete cmd.exe. [Registro de la prueba](../Pruebas/Ensamblaje.json).
 
 Las pruebas de juego se realizaron con el contenido descomprimido en memoria en el origen de bucle local de Chromium. No se pudo evaluar el origen file en este navegador administrado. Los navegadores de otros equipos pueden separar los guardados por origen. El menú H permite transferir una partida mediante JSON.

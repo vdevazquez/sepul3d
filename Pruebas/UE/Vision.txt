@@ -1,13 +1,13 @@
 aab69892fffa4e09b97ce54bd2a54ce885627dd64513d728d72a119850b560e7  Content/Datos/Maqueta.spl
 64d1bbae661881ab9fded8973fd3c4f307c2d57133ed9c46ac4f2e50a1d440d9  Content/Datos/Suelo2025.spl
-5f6159e37c38415b6024a9ca81e02c995e6526e254813afafd29673e9f42f7ee  Content/Datos/Borde.spl
-f7fb00f469f3aeddd8b34643ec35c7200935f4bca0fffb52e304f16bb085629d  Content/Datos/Ensayos.spl
-a41875185699c36b98151de8a6c1a9bfe014bd721ab6273982949f6a33c78a47  Pruebas/UE/prismas.txt
+06deb25e39fdf6bf0c14760ce074ad0ffa188e46049eada9ca0eea7ad417ca3c  Content/Datos/Borde.spl
+b61d59146d45ee95fad6db6ad8071f466a4f970193a18d7a07b34209965e908c  Content/Datos/Ensayos.spl
+c422aab4e7d634e1a0f8e6f451c6dbea37460299fa0115334d51c5cf97a24e42  Pruebas/UE/prismas.txt
 688597678924b365f982bfe8121c1200f7eb8b8626da70ae77f675e85e24553f  Content/Datos/Figuras.spl
 ec8c84dcba32509f3a6f18c0bd6e7606596cf8b49d5856503ce48e468d9949c8  Content/Datos/Movimientos.spl
 c10a7fdd2d7aeb01cab30d75308cd2c4af4c16092e7b135224c75a0f922bb35f  Content/Datos/Puntos.spl
 016543dd2ac7b80eb6cb7bce0a3efd0a5bd6edd62ff958c1b7177e135c3a553f  Trayectorias temporales
-38 OK  Prismas de cámara · 460 contornos, 5524 caras, 370 pares de cotas absolutas. 4440 barridos horizontales y 740 verticales en aislamiento.
+38 OK  Prismas de cámara · 519 contornos, 6128 caras, 429 pares de cotas absolutas. 5070 barridos horizontales y 858 verticales en aislamiento.
 Sonda de 14 cm. Prueba geométrica, sin UE ni renderizado.
 Se incluyen SPL1, LDR1, BOR1 y los prismas de mobiliario. Se compara con VIS1 de arquitectura, sin coches, árboles, firmes ni cierres enterrados.
 El giro y la velocidad provienen de la marcha en planta. Todos los recorridos con mula incluyen su cápsula móvil. Se omiten los demás cuerpos, el retardo del brazo y la respuesta del controlador.

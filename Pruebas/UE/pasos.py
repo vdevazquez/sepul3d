@@ -40,12 +40,16 @@ def analizar_borde():
     assert set(reales.values())=={1,2}
     assert math.isclose(area,len(celdas)*.25,abs_tol=1e-5)
     assert len({tuple(sorted(t[:3])) for t in tri})==len(tri)
-    # Catorce componentes con España 18, el Vado, Fernán González 12 y los dos sectores del acceso este. 0583 y 0584 comparten únicamente la esquina
-    # (4, 64.5, 76.26). El pretil, desembarco y perfil lateral están unidos.
-    assert len(v)-len(reales)+len(tri)==14 and len(exteriores)==1166
-    assert n==2533 and nv==5267 and nt==9340 and partes=={0:8608,1:690,2:42}
+    # Varias bandas de Ortigales y el frente par se unen por una esquina.
+    # También hay celdas intercaladas que permanecen en el terreno original.
+    # Medir V − E + F en la máscara discreta y en la malla a resolución real.
+    soporte={p for arista in previstas for p in arista}
+    euler=len(soporte)-len(previstas)+len(celdas)
+    assert len(v)-len(reales)+len(tri)==euler==-38
+    assert len(exteriores)==2654 and len(set(v))==len(v)
+    assert n==10673 and nv==12489 and nt==22400 and partes=={0:21668,1:690,2:42}
     contorno=[(a[:2],b[:2]) for a,b in exteriores]
-    return dict(celdas=n,caras=nt,vertices=nv,aristas_coincidentes=len(exteriores),
+    return dict(celdas=n,caras=nt,vertices=nv,euler=euler,aristas_coincidentes=len(exteriores),
                 area_horizontal_m2=area,caras_relieve_total=744200-2*n+nt),contorno
 
 def comprobar_galibo():

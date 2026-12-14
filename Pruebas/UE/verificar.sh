@@ -8,6 +8,7 @@ COMPILADOR="${CXX:-g++}"
 "$COMPILADOR" -std=c++20 -O2 -Wall -Wextra -Wshadow -Werror -pedantic -fno-exceptions -fno-rtti \
     -ISource/Sepulveda Pruebas/UE/nucleo.cpp -o "$BIN"
 if command -v node >/dev/null && node -e 'process.exit(typeof require("node:module").registerHooks === "function" ? 0 : 1)' ; then
+    if [ -d PrototipoWeb/node_modules/fzstd ]; then node --no-warnings Pruebas/UE/prismas_villa.mjs --comprobar; fi
     node Pruebas/UE/paridad.mjs --comprobar
     node Pruebas/UE/lateral.mjs --comprobar
     bash Pruebas/UE/viraje.sh --comprobar

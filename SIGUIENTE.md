@@ -1,14 +1,14 @@
-# Próximo objetivo después del sexto hito
+# Próximo objetivo después del séptimo hito
 
 **Completar el pueblo como escenario visitable autónomo.** Los edificios y el terreno se comparten entre los modos. Se aplaza el desarrollo de personajes, diálogos y trama.
 
 ## Geometría y materiales de la villa
 
-1. **Fachadas y cubiertas.** Revisar las manzanas pendientes siguiendo los ejes de paseo desde las plazas. Mantener el identificador de cada parte, el vuelo, la fecha de cada alzado y las fuentes de color. En zonas sin referencia suficiente, distinguir los paños neutros de los huecos documentados.
-2. **Cortados.** Comparar orientación de los estratos, textura y silueta de la hoz con vistas desde La Peña, el Castrón y la ribera. Revisar la deformación vertical de la ortofoto en las dos representaciones y los puntos con mayor error de altura junto al borde.
+1. **Traseras de la Barbacana vistas desde Alfonso VI.** Replantear la cara noreste de 0810 y su encuentro con 0811 y 0579. Cotejar la foto oblicua tomada frente al 2, las otras vistas disponibles y los retornos LiDAR. Mantener el frente de la Barbacana y el garaje. En el acceso 7, revisar el brillo del fondo sin hoja visible. Comprobar marcha, oclusión y reapertura de las vistas 26, 29 y 35. Reservar en el inventario los huecos no observados.
+2. **Continuidad de los tejados y de la hoz.** Examinar el extremo de la parte 0134 y los demás errores espaciales superiores a un metro. Clasificar las cubiertas pendientes por falta de datos, cuerpos solapados y vegetación. Comparar orientación de los estratos, textura y silueta de las paredes de la hoz con imágenes actuales.
 3. **San Bartolomé, La Peña y Castrón.** Verificar los extremos de los pretiles, la alineación de los troncos, los encuentros con el terreno y las cotas independientes de cada entrada. Revisar las medianeras y traseras.
 4. **Rendimiento.** Medir el tiempo hasta el primer fotograma, las pausas de cámara y los percentiles de tiempos al caminar y al volar, en particular en las vistas de mucha vegetación.
-5. **Unreal.** Incorporar el terreno ampliado y sus materiales en una escena de visita separada. Repetir los puntos de cámara de la visita y las pruebas de paso.
+5. **Unreal.** Incorporar el suelo exterior de 1,25 m, dar apoyo propio a cada paso elevado y hacer posible la visita sin partida. Probar en el editor las mallas trasladadas de las dos aceras. Conservar las entradas por coordenadas y el sistema en centímetros. Medir con GPU real.
 
 ## Trabajo de campo del recorrido principal
 

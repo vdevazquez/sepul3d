@@ -268,3 +268,195 @@ export function pradera(n=768){
  }
  return m
 }
+
+// Interpretación periódica del color, las oquedades y la fragmentación de
+// la caliza. Se conserva la superficie topográfica. No simula bloques medidos.
+export function escarpe(n=768){
+ const {r,ruido}=campo(46612779)
+ const m=datos(n,5.75,4.52,.184,.491),c=m.color,h=m.relieve
+ for(let j=0,k=0;j<n;j++)for(let i=0;i<n;i++,k+=4){
+   const u=(i+.5)/n,v=(j+.5)/n
+   const veta=ruido(u+.66,v,4,8),pardo=ruido(u,v+.115,4)
+   const grano=ruido(u,v,128)+.69*ruido(u,v,256)+.57*(r()-.5)
+   const detalle=ruido(u,v,32,64)+.53*ruido(u,v,64,128)+.42*grano
+   const fuerza=ruido(u+.55,v+.29,8)+.82*ruido(u,v+.45,16)+.74*ruido(u,v+.31,32)+.41*detalle
+   const vr=ruido(u+.2,v,16,16)+.76*ruido(u,v,32)+.45*detalle
+   const x=u+ruido(u,v,4)*.034+.016*ruido(u,v,16)+.009*vr+.004*grano
+   const y=v+.043*ruido(u+.14,v+.17,4,2)+.016*ruido(u,v,8)+.009*ruido(u,v,16,32)+.0065*detalle+.002*grano
+   const t=ruido(x,y+.172,4,16)
+   const plano=ruido(x+.81,y,16,32)
+   // Dos familias de juntas parcialmente disgregadas, sin una retícula regular.
+   const a=ruido(x-y+.741,y,16,4)+.48*ruido(x-y,y,8,2)+.1*detalle
+   const b=ruido(x,y+u,4,16)+.48*ruido(x+.21,y+.27,4,8)+.071*detalle
+   const fisura=(1-paso(.008,.066,Math.abs(a)))*paso(-.18,.27,t+fuerza*.34)
+   const rotura=(1-paso(.009,.051,Math.abs(b)))*paso(-.13,.37,plano+.39*vr)
+   const union=ruido(x,y,2,8)+.44*ruido(x,y+.061,4,16)
+   const junta=(1-paso(.012,.065,Math.abs(union+.045*detalle)))*paso(-.33,.16,t+.27*fuerza)
+   const tramo=.114*paso(-.043,.05,a)+.076*paso(-.013,.028,b)+.162*paso(-.031,.057,union)
+   const costra=paso(.098,.47,-pardo+.31*veta+.17*vr+.13*grano)
+   const mancha=paso(.131,.47,ruido(u+.066,v,16,2)+.37*veta+.24*vr+.18*grano+.16*fuerza)
+   const ocre=paso(.048,.48,pardo+.42*veta+.26*detalle)
+   const erosion=.31*fisura+.33*rotura+.51*junta+.27*paso(.37,.69,-fuerza-.38*plano-.25*grano)
+   const relieve=.334+tramo+.157*plano+.103*fuerza+.085*detalle+.047*grano-.393*erosion
+   const claro=(.441+tramo*.51+.127*detalle+.102*grano+.148*fuerza+.011*plano)
+   const luz=Math.max(0,claro*(1.-erosion)*(.99-.29*costra-.28*mancha))
+   c[k]=255*luz*(1.105+.185*ocre-.097*mancha)
+   c[k+1]=255*luz*(.958+.02*costra-.056*ocre)
+   c[k+2]=255*luz*(.781-.25*ocre+.114*costra+.046*mancha)
+   h[k]=255*relieve;h[k+1]=255*(.851+.133*grano-.048*tramo)
+   h[k+2]=255*(1.-erosion)
+   c[k+3]=h[k+3]=255
+ }
+ return m
+}
+// Árido menudo visto en las dos bandas de paso de Alfonso VI. El mortero
+// rodea las inclusiones claras, pizarrosas y ocres. Ciclo de 1.28 m.
+export function arido(n=768){
+ const {r,ruido}=campo(40227836)
+ const m=datos(n,1.28,1.28,.0048,.527)
+ const c=m.color,h=m.relieve
+ const filas=80,mask=filas*filas
+ const centros=new Float32Array(mask*5)
+ for(let i=0;i<centros.length;i+=5){
+   centros[i]=.05+r()*.9;centros[i+1]=.05+r()*.9
+   centros[i+2]=.142+r()**1.5*.37
+   centros[i+3]=r();centros[i+4]=r()
+ }
+ for(let y=0,k=0;y<n;y++)for(let x=0;x<n;x++,k+=4){
+   const u=x/n,v=y/n
+   const polvo=ruido(u,v,8)+.53*ruido(u,v,32)+.44*ruido(u,v,64)+.24*ruido(u,v,128)
+   const grano=.37*ruido(u,v,256)+.56*ruido(u,v,512)+.58*(r()-.5)
+   const t=filas*u+.09*ruido(u,v,128)+.154*grano,s=filas*v+.132*ruido(u,v,256)+.153*grano
+   let d=10,l=0
+   const X=Math.floor(t),Y=Math.floor(s)
+   for(let j=Y-1;j<=Y+1;j++)for(let i=X-1;i<=X+1;i++){
+      const k0=5*(((j+filas)%filas)*filas+(i+filas)%filas)
+      const dx=t-i-centros[k0],dy=s-j-centros[k0+1]
+      const e=centros[k0+4],r0=centros[k0+2]
+      const f=((dx+dy*(e-.5))**2+(dy*(.91+.585*e))**2)/(r0*r0)
+      if(f<d){d=f;l=k0}
+   }
+   const piedra=1-paso(.36,1.18,d),A=centros[l+3]
+   const junta=paso(.72,1.04,d)*(1-paso(1.04,1.78,d))
+   const gr=(A>.65?.345:A>.31?-.15:-.307)+centros[l+4]*.155
+   const tono=(.532+.16*polvo+.19*grano+piedra*gr-.076*junta)
+   const ocre=paso(.19,.81,ruido(u,v,4)+.48*polvo)+piedra*(A<.5?.7:.16)
+   c[k]=255*tono*(1.025+.075*ocre);c[k+1]=255*tono;c[k+2]=255*tono*(.978-.149*ocre)
+   h[k]=255*(.4+.22*piedra-.127*junta+.131*grano+.058*polvo)
+   h[k+1]=255*(.925-.132*piedra+.116*grano);h[k+2]=255*(1.-.24*junta)
+   c[k+3]=h[k+3]=255
+ }
+ return m
+}
+
+// Cal sobre murete bajo. El eje V sigue la franja entre suelo y albardilla.
+// Se conserva una banda de margen en la parte enterrada para que los mips
+// no mezclen el encuentro inferior con el superior.
+export function pretil(n=768){
+ const m=datos(n,5.51,1.56,.017,.766)
+ const c=m.color,d=m.relieve
+ const {r,ruido}=campo(4022707)
+ for(let j=0,k=0;j<n;j++)for(let i=0;i<n;i++,k+=4){
+    const u=(i+.5)/n,v=(j+.5)/n,z=(1-v)*1.56-.30
+    const gr=.34*ruido(u,v,256,128)+.25*ruido(u,v,512,256)+.27*(r()-.5)
+    const mancha=ruido(u,v,8,2)+.55*ruido(u,v,16,4)+.46*ruido(u+.32,v,32,8)+.24*ruido(u+.53,v,128,32)+gr
+    const corte=ruido(u,v,128,32)+.41*ruido(u+.72,v,256,64)+gr+.316*mancha
+    const mota=ruido(u,v,256,128)+ruido(u,v,512,128)+gr
+    const escurre=ruido(u+.001*mancha+.003*corte,v,128,4)+.523*ruido(u,v,256,8)+.33*ruido(u,v,512,16)
+    const charco=paso(.107,.355,.195-z+.19*mancha+.04*corte)
+    const baja=1-paso(-.035,.243,z-.107*mancha-.077*corte)
+    const sube=paso(.793,1.042,z+.066*mancha+.199*escurre+.013*mota)
+    const hilo=paso(.079,.321,escurre+.238*gr)*paso(.442,1.003,z+mancha*.209)
+    const descama=paso(.536,.62,mancha+.304*corte+.08*gr+.096*mota+.314*baja)
+    const poro=paso(.612,.808,mota+.148*mancha+.16*corte)
+    const sombra=.243*baja+.306*charco+.261*sube+.098*hilo+.127*descama+.297*poro
+    const cal=Math.max(0,.881+.128*mancha+.048*corte+.245*gr-sombra)
+    const verdin=paso(.14,.66,baja+mancha*.48+charco+.41*sube)
+    c[k]=255*cal*(1.-.065*verdin-.031*sube)
+    c[k+1]=255*cal*(1.-.006*verdin-.021*sube)
+    c[k+2]=255*cal*(1.-.074*verdin+.193*descama+.109*sube)
+    d[k]=255*(.572-.41*descama-.22*poro+.079*mancha+.136*gr+.133*corte)
+    d[k+1]=255*(.914+.154*gr-.132*charco-.148*poro)
+    d[k+2]=255*(.994-.146*charco-.333*poro-.138*descama)
+    c[k+3]=d[k+3]=255
+ }
+ return m
+}
+
+// Calzada de Alfonso VI. El grano cambia con el betún, los áridos claros
+// y los parches de rodadura, sin introducir marcas de carril ficticias.
+export function asfalto(n=768){
+ const {r,ruido}=campo(40227579),m=datos(n,3.54,3.54,.0084,.646)
+ const c=m.color,d=m.relieve
+ for(let j=0,k=0;j<n;j++)for(let i=0;i<n;i++,k+=4){
+    const u=i/n,v=j/n
+    const fondo=ruido(u,v,4)+.47*ruido(u,v,8)+.22*ruido(u,v,32)
+    const surco=ruido(u+.135,v,4,128)+.24*ruido(u,v,8,256)
+    const fino=ruido(u,v,512)+.41*ruido(u,v,256)+.795*(r()-.5)
+    const grava=ruido(u+.33,v,128)+.34*ruido(u,v,64)+.55*fino
+    const brillo=paso(.45,.817,grava)-paso(.58,.858,-grava)
+    const t=ruido(u+.02,v,8)+.156*ruido(u,v,32)+.054*grava
+    const grieta=(1-paso(.002,.035,Math.abs(t)))*paso(.05,.42,fondo)
+    const tono=.645+.083*fondo+.068*surco+.233*fino+.143*grava+.136*brillo-.219*grieta
+    c[k]=255*tono*(1+.029*grava);c[k+1]=255*tono;c[k+2]=255*tono*(.981-.087*grava)
+    d[k]=255*(.489+.202*fino+.17*grava-.28*grieta+.083*brillo)
+    d[k+1]=255*(.85+.149*fino-.116*surco-.114*brillo)
+    d[k+2]=255*(1.-.234*grieta+.071*grava);c[k+3]=d[k+3]=255
+ }
+ return m
+}
+// Peto de los patios excavados. La V se mide desde el canto superior
+// y deja margen a ambos lados para que la costura no caiga en la vista.
+export function peto(n=768){
+ const {r,ruido}=campo(40227581),m=datos(n,3.73,3.73,.024,.543)
+ const c=m.color,d=m.relieve
+ for(let j=0,k=0;j<n;j++)for(let i=0;i<n;i++,k+=4){
+    const u=(i+.5)/n,v=(j+.5)/n
+    const ancho=ruido(u+.26,v,4)+.44*ruido(u,v,8)+.41*ruido(u,v,16)
+    const medio=ruido(u,v,32)+.55*ruido(u,v,64)+.317*ruido(u,v,256)
+    const gota=ruido(u,v,64,16)+.28*ruido(u,v,128,64)
+    const fino=ruido(u,v,128)+.63*ruido(u,v,256)+.73*ruido(u,v,512)+.96*(r()-.5)
+    const z=3.73*v-.276+.036*gota
+    const lavado=1-paso(.041,.125,z)
+    const huella=1-paso(.102,.271,z)
+    const liquen=paso(.105,.514,.64*ancho+.51*medio+.281*gota+.159*fino+.217*huella-.143*lavado)
+    const blanco=paso(.24,.681,.553*medio-.381*ancho+.564*fino-.093*gota+.247*lavado)
+    const poro=paso(.367,.898,-fino-.19*medio)
+    const viejo=paso(.347,.68,ancho+.45*medio+.127*fino)
+    const l=.603+.125*ancho+.263*medio+.22*fino-.358*liquen+.314*blanco-.18*poro-.238*viejo-.23*huella+.235*lavado
+    c[k]=255*l*(1.015-.066*liquen);c[k+1]=255*l;c[k+2]=255*l*(.931-.21*liquen+.039*blanco)
+    d[k]=255*(.472+.153*medio+.146*fino-.101*liquen-.158*poro-.164*viejo)
+    d[k+1]=255*(.913-.031*liquen+.13*fino);d[k+2]=255*(1.-.241*poro-.129*viejo)
+    c[k+3]=d[k+3]=255
+ }
+ return m
+}
+
+// El zócalo de la nave tiene una banda de enlucido perdido y lavado
+// bajo la teja. La coordenada vertical se registra en la propia fachada.
+export function enlucido(n=768){
+ const {r,ruido}=campo(40227787),m=datos(n,5.84,5.84,.029,.738)
+ const c=m.color,d=m.relieve
+ for(let j=0,k=0;j<n;j++)for(let i=0;i<n;i++,k+=4){
+    const u=(i+.5)/n,v=(j+.5)/n
+    const base=ruido(u,v,4)+.48*ruido(u,v,8)+.39*ruido(u,v,16)
+    const polvo=ruido(u,v,64)+ruido(u,v,128)*.72+.41*ruido(u,v,256)+.274*ruido(u,v,512)
+    const grano=(r()-.5)+.46*ruido(u+.49,v,256)
+    const colada=ruido(u,v,64,8)+.49*ruido(u,v,128,16)+.41*ruido(u,v,256,32)
+    const zona=ruido(u,v,16,8)+.367*ruido(u,v,32,8)
+    const y=1-v
+    const alto=paso(.814,.917,y+.079*zona+.021*colada+.014*polvo)
+    const pie=1-paso(.131,.283,y+.092*base+.087*zona+.067*polvo+.045*colada)
+    const sombra=paso(.221,.664,colada+.27*polvo-.29*base)*paso(.49,.812,y+.178*zona)
+    const humedo=paso(.037,.439,-zona+.36*colada-.37*polvo)*(.136+.864*Math.max(alto,pie))
+    const desconchado=paso(.25,.36,.723*base+.36*zona+.277*polvo-.13*grano+.351*pie+.263*alto)
+    const grieta=paso(.201,.58,ruido(u+.173,v,8,2)+.27*polvo+.62*pie)*(1-paso(.002,.039,Math.abs(ruido(u,v,8,4)+.086*polvo+.143*zona)))
+    const l=.882+.137*base+.153*polvo+.088*grano-.189*humedo-.256*pie-.184*alto-.32*sombra-.142*desconchado-.298*grieta
+    const g=clamp(desconchado+.758*pie+.876*humedo)
+    c[k]=255*l*(1.027-.17*g);c[k+1]=255*l*(1.013-.054*g);c[k+2]=255*l*(1.007+.163*g)
+    d[k]=255*(.52+.134*polvo+.12*grano-.29*desconchado-.29*grieta)
+    d[k+1]=255*(.88+.113*polvo-.064*humedo);d[k+2]=255*(1.-.274*desconchado-.175*grieta)
+    c[k+3]=d[k+3]=255
+ }
+ return m
+}

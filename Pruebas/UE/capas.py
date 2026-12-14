@@ -203,7 +203,8 @@ def ajustes(arte):
             arte/'Subida'/'Frentes'/'Bordes'/'Pavimento'/'AccesoEste'/'Encaje_estudio.json',
             arte/'Referencias'/'Fernan'/'Pie0571.json',
             arte/'Geometria'/'Portales'/'Corral'/'Pie0556.json',
-            arte/'Referencias'/'Sur18'/'Pie0762.json']
+            arte/'Referencias'/'Sur18'/'Pie0762.json',
+            arte/'Villa'/'Ortigales'/'Calzada.json',arte/'Villa'/'Pares'/'Calzada.json']
 
 def rasante(arte,visible=False):
     """Superficie de control o de presentación para el recorte de pavimentos."""

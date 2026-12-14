@@ -37,10 +37,15 @@ def describir():
     numero=10000
     for codigo,ruta in enumerate(ajustes(raiz/'Arte'),2000):
         assert codigo<3000
-        nombres[codigo]=zonas[ruta.stem]
+        if ruta.stem=='Calzada':
+            nombres[codigo]={'Ortigales':'Galería de Ortigales','Pares':'Acera de Alfonso VI'}[ruta.parent.name]
+        else:nombres[codigo]=zonas[ruta.stem]
         for cara in leer(ruta)['triangulos']:
-            superficies[numero]=codigo
-            if ruta.stem=='Borde' and cara[3] in (1,2):materiales[numero]=6
+            # El tramo 30000–47999 se usa para muros, superficies y materiales.
+            id_cara=numero if numero<30000 else numero+18000
+            assert id_cara<=65535 and id_cara not in superficies
+            superficies[id_cara]=codigo
+            if ruta.stem=='Borde' and cara[3] in (1,2):materiales[id_cara]=6
             numero+=1
     assert numero-10000 == struct.unpack_from('<I',(datos/'Borde.spl').read_bytes(),12)[0]
     numero=40000
@@ -55,6 +60,7 @@ def describir():
             superficies[numero]=codigo
             numero+=1
     equivalencias={
+        'Castron':'Castrón','Figon':'El Figón','Pena':'La Peña','Pares':'Alfonso VI, números pares','Ortigales':'Plaza de Ortigales',
         'Fondo':'Cubiertas al sur','Ladera':'Ladera de Los Fueros','Levante':'Apoyo oriental del pórtico',
         'Casco_2025':'Cubiertas de 2025','Trigo':'Casa consistorial','Norte':'Frente norte',
         'Carcel':'Antigua cárcel','Castillo':'Castillo','Salvador_H06':'El Salvador','Teatro':'Teatro Bretón',
@@ -85,6 +91,7 @@ def describir():
             piedra=nombre.split(' · ')[0]
             if piedra not in ('Mampostería','Mampostería clara'):continue
             base=30000 if piedra=='Mampostería clara' else 35000
+            assert base+f['parte'] not in superficies
             superficies[base+f['parte']]=5000+f['parte']
             materiales[base+f['parte']]=5 if base==30000 else 6 if clave in ('Merlones','Remate') else 1
     return nombres,superficies,materiales

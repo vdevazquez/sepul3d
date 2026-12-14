@@ -1,0 +1,8612 @@
+{
+  "sha256": "6bc6df92c828d31009c61b2e8dd432d99756352384aaea314bd5f2c1bd4373f1",
+  "opcion": "clasificar",
+  "casos": {
+    "0": {
+      "antes": {
+        "coste": [
+          57.8,
+          4494.4
+        ],
+        "stats": {
+          "triangles": 2419030,
+          "calls": 1015,
+          "dosel": {
+            "grupos": 2376,
+            "niveles": [
+              0,
+              2376,
+              0,
+              0,
+              0
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          97.8,
+          1112
+        ],
+        "stats": {
+          "triangles": 905776,
+          "calls": 553,
+          "dosel": {
+            "grupos": 2376,
+            "niveles": [
+              0,
+              2376,
+              0,
+              0,
+              0
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          19.7,
+          2099.9
+        ],
+        "stats": {
+          "triangles": 2419030,
+          "calls": 1015,
+          "dosel": {
+            "grupos": 2376,
+            "niveles": [
+              0,
+              2376,
+              0,
+              0,
+              0
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            39.4,
+            758.9
+          ],
+          "stats": {
+            "triangles": 905776,
+            "calls": 553,
+            "dosel": {
+              "grupos": 2376,
+              "niveles": [
+                0,
+                2376,
+                0,
+                0,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            21.5,
+            1175.1
+          ],
+          "stats": {
+            "triangles": 905776,
+            "calls": 553,
+            "dosel": {
+              "grupos": 2376,
+              "niveles": [
+                0,
+                2376,
+                0,
+                0,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            17.6,
+            858.3
+          ],
+          "stats": {
+            "triangles": 905776,
+            "calls": 553,
+            "dosel": {
+              "grupos": 2376,
+              "niveles": [
+                0,
+                2376,
+                0,
+                0,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            11.9,
+            758.5
+          ],
+          "stats": {
+            "triangles": 905776,
+            "calls": 553,
+            "dosel": {
+              "grupos": 2376,
+              "niveles": [
+                0,
+                2376,
+                0,
+                0,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            16.9,
+            882.6
+          ],
+          "stats": {
+            "triangles": 905776,
+            "calls": 553,
+            "dosel": {
+              "grupos": 2376,
+              "niveles": [
+                0,
+                2376,
+                0,
+                0,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            14.2,
+            717.6
+          ],
+          "stats": {
+            "triangles": 905776,
+            "calls": 553,
+            "dosel": {
+              "grupos": 2376,
+              "niveles": [
+                0,
+                2376,
+                0,
+                0,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        17.25,
+        808.6
+      ],
+      "huellas": [
+        "e1d9265a4c38d37a9b7b1b76044529ca247c87f73ece503e2faf2ca1dfb668ec",
+        "7158a141a371b9cb222280615e8d3421fd520ed45cbe4c29d10d4b7ea7e16f98",
+        "e1d9265a4c38d37a9b7b1b76044529ca247c87f73ece503e2faf2ca1dfb668ec"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 2.805675745010376,
+      "p95": 15.0,
+      "pixeles_20": 23670
+    },
+    "1": {
+      "antes": {
+        "coste": [
+          17.7,
+          2362.8
+        ],
+        "stats": {
+          "triangles": 2680183,
+          "calls": 1383,
+          "dosel": {
+            "grupos": 13904,
+            "niveles": [
+              13904,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "sol": false,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          45.8,
+          617.6
+        ],
+        "stats": {
+          "triangles": 1154407,
+          "calls": 867,
+          "dosel": {
+            "grupos": 13904,
+            "niveles": [
+              13904,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "sol": false,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          20.4,
+          1076.9
+        ],
+        "stats": {
+          "triangles": 2680183,
+          "calls": 1383,
+          "dosel": {
+            "grupos": 13904,
+            "niveles": [
+              13904,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "sol": false,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            13.4,
+            594.1
+          ],
+          "stats": {
+            "triangles": 1154407,
+            "calls": 867,
+            "dosel": {
+              "grupos": 13904,
+              "niveles": [
+                13904,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "sol": false,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            15,
+            894.8
+          ],
+          "stats": {
+            "triangles": 1154407,
+            "calls": 867,
+            "dosel": {
+              "grupos": 13904,
+              "niveles": [
+                13904,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "sol": false,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            11.4,
+            456.5
+          ],
+          "stats": {
+            "triangles": 1154407,
+            "calls": 867,
+            "dosel": {
+              "grupos": 13904,
+              "niveles": [
+                13904,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "sol": false,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            8.4,
+            539.6
+          ],
+          "stats": {
+            "triangles": 1154407,
+            "calls": 867,
+            "dosel": {
+              "grupos": 13904,
+              "niveles": [
+                13904,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "sol": false,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            30.3,
+            596.3
+          ],
+          "stats": {
+            "triangles": 1154407,
+            "calls": 867,
+            "dosel": {
+              "grupos": 13904,
+              "niveles": [
+                13904,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "sol": false,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            15.1,
+            608.5
+          ],
+          "stats": {
+            "triangles": 1154407,
+            "calls": 867,
+            "dosel": {
+              "grupos": 13904,
+              "niveles": [
+                13904,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "sol": false,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        14.2,
+        595.2
+      ],
+      "huellas": [
+        "65ab6fe546e3835ca199dfed12214f2e7bfa692b52b009b52048a29b77f68b55",
+        "fc8e2d0d78db688998948dac8514ba8d7648628e1d77fd2284c10d97c12b3b52",
+        "65ab6fe546e3835ca199dfed12214f2e7bfa692b52b009b52048a29b77f68b55"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.03556976839900017,
+      "p95": 0.0,
+      "pixeles_20": 266
+    },
+    "2": {
+      "antes": {
+        "coste": [
+          1343.1,
+          1708.9
+        ],
+        "stats": {
+          "triangles": 610169,
+          "calls": 398,
+          "dosel": {
+            "grupos": 3084,
+            "niveles": [
+              0,
+              2619,
+              448,
+              9,
+              8
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          33.7,
+          397
+        ],
+        "stats": {
+          "triangles": 465989,
+          "calls": 324,
+          "dosel": {
+            "grupos": 3084,
+            "niveles": [
+              0,
+              2869,
+              198,
+              9,
+              8
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          27.6,
+          529.5
+        ],
+        "stats": {
+          "triangles": 610169,
+          "calls": 398,
+          "dosel": {
+            "grupos": 3084,
+            "niveles": [
+              0,
+              2619,
+              448,
+              9,
+              8
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            20.8,
+            427.8
+          ],
+          "stats": {
+            "triangles": 465989,
+            "calls": 324,
+            "dosel": {
+              "grupos": 3084,
+              "niveles": [
+                0,
+                2869,
+                198,
+                9,
+                8
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            13.9,
+            580.7
+          ],
+          "stats": {
+            "triangles": 465989,
+            "calls": 324,
+            "dosel": {
+              "grupos": 3084,
+              "niveles": [
+                0,
+                2869,
+                198,
+                9,
+                8
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            34.6,
+            492.5
+          ],
+          "stats": {
+            "triangles": 465989,
+            "calls": 324,
+            "dosel": {
+              "grupos": 3084,
+              "niveles": [
+                0,
+                2869,
+                198,
+                9,
+                8
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            13.9,
+            418.4
+          ],
+          "stats": {
+            "triangles": 465989,
+            "calls": 324,
+            "dosel": {
+              "grupos": 3084,
+              "niveles": [
+                0,
+                2869,
+                198,
+                9,
+                8
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            234.3,
+            627.9
+          ],
+          "stats": {
+            "triangles": 465989,
+            "calls": 324,
+            "dosel": {
+              "grupos": 3084,
+              "niveles": [
+                0,
+                2869,
+                198,
+                9,
+                8
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            10.6,
+            445.7
+          ],
+          "stats": {
+            "triangles": 465989,
+            "calls": 324,
+            "dosel": {
+              "grupos": 3084,
+              "niveles": [
+                0,
+                2869,
+                198,
+                9,
+                8
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        17.35,
+        469.1
+      ],
+      "huellas": [
+        "f6adce26114878a466a329197b052b6c8134e0da61468823ea4ca886dee4b314",
+        "f6adce26114878a466a329197b052b6c8134e0da61468823ea4ca886dee4b314",
+        "f6adce26114878a466a329197b052b6c8134e0da61468823ea4ca886dee4b314"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.0,
+      "p95": 0.0,
+      "pixeles_20": 0
+    },
+    "3": {
+      "antes": {
+        "coste": [
+          622.5,
+          1037.5
+        ],
+        "stats": {
+          "triangles": 591358,
+          "calls": 282,
+          "dosel": {
+            "grupos": 1875,
+            "niveles": [
+              0,
+              1556,
+              318,
+              1,
+              0
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          35.3,
+          586.7
+        ],
+        "stats": {
+          "triangles": 475328,
+          "calls": 244,
+          "dosel": {
+            "grupos": 1875,
+            "niveles": [
+              0,
+              1720,
+              154,
+              1,
+              0
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          33.5,
+          547.1
+        ],
+        "stats": {
+          "triangles": 591358,
+          "calls": 282,
+          "dosel": {
+            "grupos": 1875,
+            "niveles": [
+              0,
+              1556,
+              318,
+              1,
+              0
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            39.5,
+            435.9
+          ],
+          "stats": {
+            "triangles": 475328,
+            "calls": 244,
+            "dosel": {
+              "grupos": 1875,
+              "niveles": [
+                0,
+                1720,
+                154,
+                1,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            16.8,
+            414.9
+          ],
+          "stats": {
+            "triangles": 475328,
+            "calls": 244,
+            "dosel": {
+              "grupos": 1875,
+              "niveles": [
+                0,
+                1720,
+                154,
+                1,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            23.6,
+            474
+          ],
+          "stats": {
+            "triangles": 475328,
+            "calls": 244,
+            "dosel": {
+              "grupos": 1875,
+              "niveles": [
+                0,
+                1720,
+                154,
+                1,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            11.3,
+            517.4
+          ],
+          "stats": {
+            "triangles": 475328,
+            "calls": 244,
+            "dosel": {
+              "grupos": 1875,
+              "niveles": [
+                0,
+                1720,
+                154,
+                1,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            18.2,
+            410.7
+          ],
+          "stats": {
+            "triangles": 475328,
+            "calls": 244,
+            "dosel": {
+              "grupos": 1875,
+              "niveles": [
+                0,
+                1720,
+                154,
+                1,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            20.7,
+            447.8
+          ],
+          "stats": {
+            "triangles": 475328,
+            "calls": 244,
+            "dosel": {
+              "grupos": 1875,
+              "niveles": [
+                0,
+                1720,
+                154,
+                1,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        19.45,
+        441.85
+      ],
+      "huellas": [
+        "a28504d5d335622fc4472d8d918de730cb273f312720489bf22ad94ae24b7ffe",
+        "59042b48e9a7ad7eb95f4f1fb60ece2c423aafba3eab9c0261f2d6a510b87843",
+        "a28504d5d335622fc4472d8d918de730cb273f312720489bf22ad94ae24b7ffe"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.0037540090270340443,
+      "p95": 0.0,
+      "pixeles_20": 25
+    },
+    "4": {
+      "antes": {
+        "coste": [
+          658.4,
+          1231.3
+        ],
+        "stats": {
+          "triangles": 578870,
+          "calls": 371,
+          "dosel": {
+            "grupos": 2743,
+            "niveles": [
+              0,
+              2494,
+              233,
+              15,
+              1
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          25.2,
+          756.1
+        ],
+        "stats": {
+          "triangles": 482620,
+          "calls": 311,
+          "dosel": {
+            "grupos": 2743,
+            "niveles": [
+              0,
+              2572,
+              155,
+              15,
+              1
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          112.6,
+          655.7
+        ],
+        "stats": {
+          "triangles": 578870,
+          "calls": 371,
+          "dosel": {
+            "grupos": 2743,
+            "niveles": [
+              0,
+              2494,
+              233,
+              15,
+              1
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            11.5,
+            507.1
+          ],
+          "stats": {
+            "triangles": 482620,
+            "calls": 311,
+            "dosel": {
+              "grupos": 2743,
+              "niveles": [
+                0,
+                2572,
+                155,
+                15,
+                1
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            23.3,
+            908.8
+          ],
+          "stats": {
+            "triangles": 482620,
+            "calls": 311,
+            "dosel": {
+              "grupos": 2743,
+              "niveles": [
+                0,
+                2572,
+                155,
+                15,
+                1
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            14.1,
+            652
+          ],
+          "stats": {
+            "triangles": 482620,
+            "calls": 311,
+            "dosel": {
+              "grupos": 2743,
+              "niveles": [
+                0,
+                2572,
+                155,
+                15,
+                1
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            24,
+            631.5
+          ],
+          "stats": {
+            "triangles": 482620,
+            "calls": 311,
+            "dosel": {
+              "grupos": 2743,
+              "niveles": [
+                0,
+                2572,
+                155,
+                15,
+                1
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            53.4,
+            819.2
+          ],
+          "stats": {
+            "triangles": 482620,
+            "calls": 311,
+            "dosel": {
+              "grupos": 2743,
+              "niveles": [
+                0,
+                2572,
+                155,
+                15,
+                1
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            41.7,
+            623.4
+          ],
+          "stats": {
+            "triangles": 482620,
+            "calls": 311,
+            "dosel": {
+              "grupos": 2743,
+              "niveles": [
+                0,
+                2572,
+                155,
+                15,
+                1
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        23.65,
+        641.75
+      ],
+      "huellas": [
+        "f5f68d118e020ebad184162ccce4220ab4455d51d14d9934981fa88dde5c45f8",
+        "5ab203b81963852c25a649d2e259b8b0a2cf90b7234fcdcb66787885274acce9",
+        "f5f68d118e020ebad184162ccce4220ab4455d51d14d9934981fa88dde5c45f8"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.000482246745377779,
+      "p95": 0.0,
+      "pixeles_20": 2
+    },
+    "5": {
+      "antes": {
+        "coste": [
+          855.3,
+          1354.5
+        ],
+        "stats": {
+          "triangles": 609210,
+          "calls": 307,
+          "dosel": {
+            "grupos": 2172,
+            "niveles": [
+              0,
+              1985,
+              133,
+              47,
+              7
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          27.5,
+          515.2
+        ],
+        "stats": {
+          "triangles": 415662,
+          "calls": 264,
+          "dosel": {
+            "grupos": 2172,
+            "niveles": [
+              0,
+              2035,
+              83,
+              47,
+              7
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          13.9,
+          796.7
+        ],
+        "stats": {
+          "triangles": 609210,
+          "calls": 307,
+          "dosel": {
+            "grupos": 2172,
+            "niveles": [
+              0,
+              1985,
+              133,
+              47,
+              7
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            16.5,
+            490.4
+          ],
+          "stats": {
+            "triangles": 415662,
+            "calls": 264,
+            "dosel": {
+              "grupos": 2172,
+              "niveles": [
+                0,
+                2035,
+                83,
+                47,
+                7
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            11.1,
+            647.6
+          ],
+          "stats": {
+            "triangles": 415662,
+            "calls": 264,
+            "dosel": {
+              "grupos": 2172,
+              "niveles": [
+                0,
+                2035,
+                83,
+                47,
+                7
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            12,
+            543.6
+          ],
+          "stats": {
+            "triangles": 415662,
+            "calls": 264,
+            "dosel": {
+              "grupos": 2172,
+              "niveles": [
+                0,
+                2035,
+                83,
+                47,
+                7
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            16.4,
+            568
+          ],
+          "stats": {
+            "triangles": 415662,
+            "calls": 264,
+            "dosel": {
+              "grupos": 2172,
+              "niveles": [
+                0,
+                2035,
+                83,
+                47,
+                7
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            17.5,
+            707.3
+          ],
+          "stats": {
+            "triangles": 415662,
+            "calls": 264,
+            "dosel": {
+              "grupos": 2172,
+              "niveles": [
+                0,
+                2035,
+                83,
+                47,
+                7
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            13.7,
+            592.9
+          ],
+          "stats": {
+            "triangles": 415662,
+            "calls": 264,
+            "dosel": {
+              "grupos": 2172,
+              "niveles": [
+                0,
+                2035,
+                83,
+                47,
+                7
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        15.05,
+        580.45
+      ],
+      "huellas": [
+        "a101042d683a5dac71b091cd7c191e3475f9d7aef5b84aba4e3e89f3e19518b5",
+        "a101042d683a5dac71b091cd7c191e3475f9d7aef5b84aba4e3e89f3e19518b5",
+        "a101042d683a5dac71b091cd7c191e3475f9d7aef5b84aba4e3e89f3e19518b5"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.0,
+      "p95": 0.0,
+      "pixeles_20": 0
+    },
+    "6": {
+      "antes": {
+        "coste": [
+          637.3,
+          994.1
+        ],
+        "stats": {
+          "triangles": 319589,
+          "calls": 143,
+          "dosel": {
+            "grupos": 2626,
+            "niveles": [
+              0,
+              2193,
+              386,
+              39,
+              8
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          9.5,
+          315.2
+        ],
+        "stats": {
+          "triangles": 279193,
+          "calls": 136,
+          "dosel": {
+            "grupos": 2626,
+            "niveles": [
+              0,
+              2406,
+              173,
+              39,
+              8
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          52.1,
+          376.9
+        ],
+        "stats": {
+          "triangles": 319589,
+          "calls": 143,
+          "dosel": {
+            "grupos": 2626,
+            "niveles": [
+              0,
+              2193,
+              386,
+              39,
+              8
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            8.4,
+            313
+          ],
+          "stats": {
+            "triangles": 279193,
+            "calls": 136,
+            "dosel": {
+              "grupos": 2626,
+              "niveles": [
+                0,
+                2406,
+                173,
+                39,
+                8
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            30.9,
+            290.8
+          ],
+          "stats": {
+            "triangles": 279193,
+            "calls": 136,
+            "dosel": {
+              "grupos": 2626,
+              "niveles": [
+                0,
+                2406,
+                173,
+                39,
+                8
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            6,
+            279.5
+          ],
+          "stats": {
+            "triangles": 279193,
+            "calls": 136,
+            "dosel": {
+              "grupos": 2626,
+              "niveles": [
+                0,
+                2406,
+                173,
+                39,
+                8
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            11.8,
+            288.1
+          ],
+          "stats": {
+            "triangles": 279193,
+            "calls": 136,
+            "dosel": {
+              "grupos": 2626,
+              "niveles": [
+                0,
+                2406,
+                173,
+                39,
+                8
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            6.7,
+            339.1
+          ],
+          "stats": {
+            "triangles": 279193,
+            "calls": 136,
+            "dosel": {
+              "grupos": 2626,
+              "niveles": [
+                0,
+                2406,
+                173,
+                39,
+                8
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            29.6,
+            295.7
+          ],
+          "stats": {
+            "triangles": 279193,
+            "calls": 136,
+            "dosel": {
+              "grupos": 2626,
+              "niveles": [
+                0,
+                2406,
+                173,
+                39,
+                8
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        10.1,
+        293.25
+      ],
+      "huellas": [
+        "5aae6d6e3011d6522a4c458ba3d6f7ba65c6348bfc6807468ca99f1cbd168c66",
+        "5aae6d6e3011d6522a4c458ba3d6f7ba65c6348bfc6807468ca99f1cbd168c66",
+        "5aae6d6e3011d6522a4c458ba3d6f7ba65c6348bfc6807468ca99f1cbd168c66"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.0,
+      "p95": 0.0,
+      "pixeles_20": 0
+    },
+    "7": {
+      "antes": {
+        "coste": [
+          715.1,
+          1311.2
+        ],
+        "stats": {
+          "triangles": 677698,
+          "calls": 345,
+          "dosel": {
+            "grupos": 2211,
+            "niveles": [
+              0,
+              2013,
+              170,
+              26,
+              2
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          21.9,
+          502.4
+        ],
+        "stats": {
+          "triangles": 503204,
+          "calls": 271,
+          "dosel": {
+            "grupos": 2211,
+            "niveles": [
+              0,
+              2072,
+              111,
+              26,
+              2
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          16.2,
+          665.4
+        ],
+        "stats": {
+          "triangles": 677698,
+          "calls": 345,
+          "dosel": {
+            "grupos": 2211,
+            "niveles": [
+              0,
+              2013,
+              170,
+              26,
+              2
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            34,
+            637.6
+          ],
+          "stats": {
+            "triangles": 503204,
+            "calls": 271,
+            "dosel": {
+              "grupos": 2211,
+              "niveles": [
+                0,
+                2072,
+                111,
+                26,
+                2
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            16.9,
+            526.8
+          ],
+          "stats": {
+            "triangles": 503204,
+            "calls": 271,
+            "dosel": {
+              "grupos": 2211,
+              "niveles": [
+                0,
+                2072,
+                111,
+                26,
+                2
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            19,
+            622.3
+          ],
+          "stats": {
+            "triangles": 503204,
+            "calls": 271,
+            "dosel": {
+              "grupos": 2211,
+              "niveles": [
+                0,
+                2072,
+                111,
+                26,
+                2
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            61,
+            484.4
+          ],
+          "stats": {
+            "triangles": 503204,
+            "calls": 271,
+            "dosel": {
+              "grupos": 2211,
+              "niveles": [
+                0,
+                2072,
+                111,
+                26,
+                2
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            18.9,
+            505.4
+          ],
+          "stats": {
+            "triangles": 503204,
+            "calls": 271,
+            "dosel": {
+              "grupos": 2211,
+              "niveles": [
+                0,
+                2072,
+                111,
+                26,
+                2
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            8.1,
+            498.7
+          ],
+          "stats": {
+            "triangles": 503204,
+            "calls": 271,
+            "dosel": {
+              "grupos": 2211,
+              "niveles": [
+                0,
+                2072,
+                111,
+                26,
+                2
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        18.95,
+        516.1
+      ],
+      "huellas": [
+        "b6434113f62436eacf194315bdfec53434f72c2c644f5ce6faf650efd164eabf",
+        "b6434113f62436eacf194315bdfec53434f72c2c644f5ce6faf650efd164eabf",
+        "b6434113f62436eacf194315bdfec53434f72c2c644f5ce6faf650efd164eabf"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.0,
+      "p95": 0.0,
+      "pixeles_20": 0
+    },
+    "8": {
+      "antes": {
+        "coste": [
+          1231.6,
+          1905
+        ],
+        "stats": {
+          "triangles": 600143,
+          "calls": 195,
+          "dosel": {
+            "grupos": 1909,
+            "niveles": [
+              0,
+              1818,
+              42,
+              39,
+              10
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          8.6,
+          637.1
+        ],
+        "stats": {
+          "triangles": 392443,
+          "calls": 160,
+          "dosel": {
+            "grupos": 1909,
+            "niveles": [
+              0,
+              1832,
+              28,
+              39,
+              10
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          14.2,
+          585.5
+        ],
+        "stats": {
+          "triangles": 600143,
+          "calls": 195,
+          "dosel": {
+            "grupos": 1909,
+            "niveles": [
+              0,
+              1818,
+              42,
+              39,
+              10
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            5.2,
+            453.4
+          ],
+          "stats": {
+            "triangles": 392443,
+            "calls": 160,
+            "dosel": {
+              "grupos": 1909,
+              "niveles": [
+                0,
+                1832,
+                28,
+                39,
+                10
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            7.8,
+            521.1
+          ],
+          "stats": {
+            "triangles": 392443,
+            "calls": 160,
+            "dosel": {
+              "grupos": 1909,
+              "niveles": [
+                0,
+                1832,
+                28,
+                39,
+                10
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            5.4,
+            389.4
+          ],
+          "stats": {
+            "triangles": 392443,
+            "calls": 160,
+            "dosel": {
+              "grupos": 1909,
+              "niveles": [
+                0,
+                1832,
+                28,
+                39,
+                10
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            8.7,
+            513.1
+          ],
+          "stats": {
+            "triangles": 392443,
+            "calls": 160,
+            "dosel": {
+              "grupos": 1909,
+              "niveles": [
+                0,
+                1832,
+                28,
+                39,
+                10
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            16.1,
+            337.7
+          ],
+          "stats": {
+            "triangles": 392443,
+            "calls": 160,
+            "dosel": {
+              "grupos": 1909,
+              "niveles": [
+                0,
+                1832,
+                28,
+                39,
+                10
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            7.3,
+            364.7
+          ],
+          "stats": {
+            "triangles": 392443,
+            "calls": 160,
+            "dosel": {
+              "grupos": 1909,
+              "niveles": [
+                0,
+                1832,
+                28,
+                39,
+                10
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        7.55,
+        421.4
+      ],
+      "huellas": [
+        "13e1596267ad441be8fa013248a7cafebf416ad23050cf4b44be2871fa634a3e",
+        "a141b8c005975647e4720ee83c8f28777fe8e9f951d526c9097c5bc9f28be6e8",
+        "13e1596267ad441be8fa013248a7cafebf416ad23050cf4b44be2871fa634a3e"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.0005072985077276826,
+      "p95": 0.0,
+      "pixeles_20": 0
+    },
+    "9": {
+      "antes": {
+        "coste": [
+          727,
+          1484.2
+        ],
+        "stats": {
+          "triangles": 570269,
+          "calls": 451,
+          "dosel": {
+            "grupos": 2778,
+            "niveles": [
+              0,
+              2582,
+              194,
+              1,
+              1
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          18.1,
+          629.8
+        ],
+        "stats": {
+          "triangles": 572171,
+          "calls": 365,
+          "dosel": {
+            "grupos": 2778,
+            "niveles": [
+              0,
+              2660,
+              116,
+              1,
+              1
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          52,
+          769.5
+        ],
+        "stats": {
+          "triangles": 570269,
+          "calls": 451,
+          "dosel": {
+            "grupos": 2778,
+            "niveles": [
+              0,
+              2582,
+              194,
+              1,
+              1
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            19.7,
+            506.9
+          ],
+          "stats": {
+            "triangles": 572171,
+            "calls": 365,
+            "dosel": {
+              "grupos": 2778,
+              "niveles": [
+                0,
+                2660,
+                116,
+                1,
+                1
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            32.7,
+            460.7
+          ],
+          "stats": {
+            "triangles": 572171,
+            "calls": 365,
+            "dosel": {
+              "grupos": 2778,
+              "niveles": [
+                0,
+                2660,
+                116,
+                1,
+                1
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            20.9,
+            879
+          ],
+          "stats": {
+            "triangles": 572171,
+            "calls": 365,
+            "dosel": {
+              "grupos": 2778,
+              "niveles": [
+                0,
+                2660,
+                116,
+                1,
+                1
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            14.7,
+            596.4
+          ],
+          "stats": {
+            "triangles": 572171,
+            "calls": 365,
+            "dosel": {
+              "grupos": 2778,
+              "niveles": [
+                0,
+                2660,
+                116,
+                1,
+                1
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            15.6,
+            598.3
+          ],
+          "stats": {
+            "triangles": 572171,
+            "calls": 365,
+            "dosel": {
+              "grupos": 2778,
+              "niveles": [
+                0,
+                2660,
+                116,
+                1,
+                1
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            19.1,
+            762.2
+          ],
+          "stats": {
+            "triangles": 572171,
+            "calls": 365,
+            "dosel": {
+              "grupos": 2778,
+              "niveles": [
+                0,
+                2660,
+                116,
+                1,
+                1
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        19.4,
+        597.35
+      ],
+      "huellas": [
+        "7d8ae7221e363cbeccaaeee0b256120bc7842e49a0e57078ee8f5bd1052c42bd",
+        "7d8ae7221e363cbeccaaeee0b256120bc7842e49a0e57078ee8f5bd1052c42bd",
+        "7d8ae7221e363cbeccaaeee0b256120bc7842e49a0e57078ee8f5bd1052c42bd"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.0,
+      "p95": 0.0,
+      "pixeles_20": 0
+    },
+    "10": {
+      "antes": {
+        "coste": [
+          679.8,
+          1339.2
+        ],
+        "stats": {
+          "triangles": 414923,
+          "calls": 85,
+          "dosel": {
+            "grupos": 843,
+            "niveles": [
+              0,
+              265,
+              496,
+              67,
+              15
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          11.8,
+          750.6
+        ],
+        "stats": {
+          "triangles": 297751,
+          "calls": 85,
+          "dosel": {
+            "grupos": 843,
+            "niveles": [
+              0,
+              542,
+              219,
+              67,
+              15
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          11.3,
+          602
+        ],
+        "stats": {
+          "triangles": 414923,
+          "calls": 85,
+          "dosel": {
+            "grupos": 843,
+            "niveles": [
+              0,
+              265,
+              496,
+              67,
+              15
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            7.1,
+            357.9
+          ],
+          "stats": {
+            "triangles": 297751,
+            "calls": 85,
+            "dosel": {
+              "grupos": 843,
+              "niveles": [
+                0,
+                542,
+                219,
+                67,
+                15
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            10.2,
+            415.8
+          ],
+          "stats": {
+            "triangles": 297751,
+            "calls": 85,
+            "dosel": {
+              "grupos": 843,
+              "niveles": [
+                0,
+                542,
+                219,
+                67,
+                15
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            28,
+            396.8
+          ],
+          "stats": {
+            "triangles": 297751,
+            "calls": 85,
+            "dosel": {
+              "grupos": 843,
+              "niveles": [
+                0,
+                542,
+                219,
+                67,
+                15
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            5.5,
+            366
+          ],
+          "stats": {
+            "triangles": 297751,
+            "calls": 85,
+            "dosel": {
+              "grupos": 843,
+              "niveles": [
+                0,
+                542,
+                219,
+                67,
+                15
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            4.9,
+            606.4
+          ],
+          "stats": {
+            "triangles": 297751,
+            "calls": 85,
+            "dosel": {
+              "grupos": 843,
+              "niveles": [
+                0,
+                542,
+                219,
+                67,
+                15
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            11.7,
+            418.5
+          ],
+          "stats": {
+            "triangles": 297751,
+            "calls": 85,
+            "dosel": {
+              "grupos": 843,
+              "niveles": [
+                0,
+                542,
+                219,
+                67,
+                15
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        8.65,
+        406.3
+      ],
+      "huellas": [
+        "898eea6df4b686eedb3902d5e011c5190b5a6901920f9d6d7cc96116876d8b8b",
+        "3a793c7c4a3d7940f90a55eea98c338a2120eef04aeb32c330ab287567d3e110",
+        "898eea6df4b686eedb3902d5e011c5190b5a6901920f9d6d7cc96116876d8b8b"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.019397592172026634,
+      "p95": 0.0,
+      "pixeles_20": 56
+    },
+    "11": {
+      "antes": {
+        "coste": [
+          346.4,
+          699.3
+        ],
+        "stats": {
+          "triangles": 204910,
+          "calls": 39,
+          "dosel": {
+            "grupos": 366,
+            "niveles": [
+              0,
+              2,
+              325,
+              19,
+              20
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          4.2,
+          148.5
+        ],
+        "stats": {
+          "triangles": 164356,
+          "calls": 39,
+          "dosel": {
+            "grupos": 366,
+            "niveles": [
+              0,
+              68,
+              259,
+              19,
+              20
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          8.3,
+          276.4
+        ],
+        "stats": {
+          "triangles": 204910,
+          "calls": 39,
+          "dosel": {
+            "grupos": 366,
+            "niveles": [
+              0,
+              2,
+              325,
+              19,
+              20
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            5.4,
+            166.8
+          ],
+          "stats": {
+            "triangles": 164356,
+            "calls": 39,
+            "dosel": {
+              "grupos": 366,
+              "niveles": [
+                0,
+                68,
+                259,
+                19,
+                20
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            5.3,
+            195
+          ],
+          "stats": {
+            "triangles": 164356,
+            "calls": 39,
+            "dosel": {
+              "grupos": 366,
+              "niveles": [
+                0,
+                68,
+                259,
+                19,
+                20
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            10.1,
+            159.9
+          ],
+          "stats": {
+            "triangles": 164356,
+            "calls": 39,
+            "dosel": {
+              "grupos": 366,
+              "niveles": [
+                0,
+                68,
+                259,
+                19,
+                20
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            244.5,
+            441.5
+          ],
+          "stats": {
+            "triangles": 164356,
+            "calls": 39,
+            "dosel": {
+              "grupos": 366,
+              "niveles": [
+                0,
+                68,
+                259,
+                19,
+                20
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            10.3,
+            193.9
+          ],
+          "stats": {
+            "triangles": 164356,
+            "calls": 39,
+            "dosel": {
+              "grupos": 366,
+              "niveles": [
+                0,
+                68,
+                259,
+                19,
+                20
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            11.1,
+            146
+          ],
+          "stats": {
+            "triangles": 164356,
+            "calls": 39,
+            "dosel": {
+              "grupos": 366,
+              "niveles": [
+                0,
+                68,
+                259,
+                19,
+                20
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        10.2,
+        180.35
+      ],
+      "huellas": [
+        "f441276bdc5d88d727f43d8d0e4dc106818afed02bb4d8343f47cbbfb5312cfe",
+        "71170b95cdc29abeaab4ca46f3c1251a96c5348fcabe5d28010ec058fdd48ec4",
+        "f441276bdc5d88d727f43d8d0e4dc106818afed02bb4d8343f47cbbfb5312cfe"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.025255324319005013,
+      "p95": 0.0,
+      "pixeles_20": 162
+    },
+    "12": {
+      "antes": {
+        "coste": [
+          394.1,
+          748.4
+        ],
+        "stats": {
+          "triangles": 289489,
+          "calls": 94,
+          "dosel": {
+            "grupos": 4145,
+            "niveles": [
+              0,
+              3891,
+              227,
+              18,
+              9
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          38,
+          348.5
+        ],
+        "stats": {
+          "triangles": 377001,
+          "calls": 87,
+          "dosel": {
+            "grupos": 4145,
+            "niveles": [
+              0,
+              4022,
+              96,
+              18,
+              9
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          13.1,
+          861.2
+        ],
+        "stats": {
+          "triangles": 289489,
+          "calls": 94,
+          "dosel": {
+            "grupos": 4145,
+            "niveles": [
+              0,
+              3891,
+              227,
+              18,
+              9
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            15.8,
+            367.5
+          ],
+          "stats": {
+            "triangles": 377001,
+            "calls": 87,
+            "dosel": {
+              "grupos": 4145,
+              "niveles": [
+                0,
+                4022,
+                96,
+                18,
+                9
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            11.6,
+            448.1
+          ],
+          "stats": {
+            "triangles": 377001,
+            "calls": 87,
+            "dosel": {
+              "grupos": 4145,
+              "niveles": [
+                0,
+                4022,
+                96,
+                18,
+                9
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            160.5,
+            591.2
+          ],
+          "stats": {
+            "triangles": 377001,
+            "calls": 87,
+            "dosel": {
+              "grupos": 4145,
+              "niveles": [
+                0,
+                4022,
+                96,
+                18,
+                9
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            8.1,
+            382.4
+          ],
+          "stats": {
+            "triangles": 377001,
+            "calls": 87,
+            "dosel": {
+              "grupos": 4145,
+              "niveles": [
+                0,
+                4022,
+                96,
+                18,
+                9
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            7,
+            501.8
+          ],
+          "stats": {
+            "triangles": 377001,
+            "calls": 87,
+            "dosel": {
+              "grupos": 4145,
+              "niveles": [
+                0,
+                4022,
+                96,
+                18,
+                9
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            9.1,
+            511
+          ],
+          "stats": {
+            "triangles": 377001,
+            "calls": 87,
+            "dosel": {
+              "grupos": 4145,
+              "niveles": [
+                0,
+                4022,
+                96,
+                18,
+                9
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        10.35,
+        474.95
+      ],
+      "huellas": [
+        "ad9ba40697c23f760c61829609b8a1a6215a8919dc4a7e3a0b247ae3c806b209",
+        "ad9ba40697c23f760c61829609b8a1a6215a8919dc4a7e3a0b247ae3c806b209",
+        "ad9ba40697c23f760c61829609b8a1a6215a8919dc4a7e3a0b247ae3c806b209"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.0,
+      "p95": 0.0,
+      "pixeles_20": 0
+    },
+    "13": {
+      "antes": {
+        "coste": [
+          1262.6,
+          2400.4
+        ],
+        "stats": {
+          "triangles": 1440950,
+          "calls": 1212,
+          "dosel": {
+            "grupos": 3049,
+            "niveles": [
+              0,
+              2808,
+              217,
+              17,
+              7
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          25.5,
+          637
+        ],
+        "stats": {
+          "triangles": 990522,
+          "calls": 568,
+          "dosel": {
+            "grupos": 3049,
+            "niveles": [
+              0,
+              2945,
+              80,
+              17,
+              7
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          78.7,
+          1234
+        ],
+        "stats": {
+          "triangles": 1440950,
+          "calls": 1212,
+          "dosel": {
+            "grupos": 3049,
+            "niveles": [
+              0,
+              2808,
+              217,
+              17,
+              7
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            17.4,
+            553.8
+          ],
+          "stats": {
+            "triangles": 990522,
+            "calls": 568,
+            "dosel": {
+              "grupos": 3049,
+              "niveles": [
+                0,
+                2945,
+                80,
+                17,
+                7
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            16.4,
+            944
+          ],
+          "stats": {
+            "triangles": 990522,
+            "calls": 568,
+            "dosel": {
+              "grupos": 3049,
+              "niveles": [
+                0,
+                2945,
+                80,
+                17,
+                7
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            33.6,
+            708.5
+          ],
+          "stats": {
+            "triangles": 990522,
+            "calls": 568,
+            "dosel": {
+              "grupos": 3049,
+              "niveles": [
+                0,
+                2945,
+                80,
+                17,
+                7
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            19.9,
+            751.9
+          ],
+          "stats": {
+            "triangles": 990522,
+            "calls": 568,
+            "dosel": {
+              "grupos": 3049,
+              "niveles": [
+                0,
+                2945,
+                80,
+                17,
+                7
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            14.9,
+            942.8
+          ],
+          "stats": {
+            "triangles": 990522,
+            "calls": 568,
+            "dosel": {
+              "grupos": 3049,
+              "niveles": [
+                0,
+                2945,
+                80,
+                17,
+                7
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            18.5,
+            721.1
+          ],
+          "stats": {
+            "triangles": 990522,
+            "calls": 568,
+            "dosel": {
+              "grupos": 3049,
+              "niveles": [
+                0,
+                2945,
+                80,
+                17,
+                7
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        17.95,
+        736.5
+      ],
+      "huellas": [
+        "998b18eed96f410b654215f5215328465887f4702b64dbebe1a4170c44d9d6fd",
+        "349a4484e49219a2f2f20396332e9e42d1cd17b47ad9bf580ec5a3133f66c47d",
+        "998b18eed96f410b654215f5215328465887f4702b64dbebe1a4170c44d9d6fd"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.11641937494277954,
+      "p95": 0.0,
+      "pixeles_20": 1016
+    },
+    "14": {
+      "antes": {
+        "coste": [
+          628.4,
+          1531.3
+        ],
+        "stats": {
+          "triangles": 388757,
+          "calls": 91,
+          "dosel": {
+            "grupos": 1601,
+            "niveles": [
+              0,
+              1260,
+              284,
+              56,
+              1
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          19.5,
+          898.5
+        ],
+        "stats": {
+          "triangles": 227385,
+          "calls": 91,
+          "dosel": {
+            "grupos": 1601,
+            "niveles": [
+              0,
+              1318,
+              226,
+              56,
+              1
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          14.1,
+          801.3
+        ],
+        "stats": {
+          "triangles": 388757,
+          "calls": 91,
+          "dosel": {
+            "grupos": 1601,
+            "niveles": [
+              0,
+              1260,
+              284,
+              56,
+              1
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            5.8,
+            485.1
+          ],
+          "stats": {
+            "triangles": 227385,
+            "calls": 91,
+            "dosel": {
+              "grupos": 1601,
+              "niveles": [
+                0,
+                1318,
+                226,
+                56,
+                1
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            11.8,
+            711.4
+          ],
+          "stats": {
+            "triangles": 227385,
+            "calls": 91,
+            "dosel": {
+              "grupos": 1601,
+              "niveles": [
+                0,
+                1318,
+                226,
+                56,
+                1
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            11.9,
+            812.8
+          ],
+          "stats": {
+            "triangles": 227385,
+            "calls": 91,
+            "dosel": {
+              "grupos": 1601,
+              "niveles": [
+                0,
+                1318,
+                226,
+                56,
+                1
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            7.8,
+            474.1
+          ],
+          "stats": {
+            "triangles": 227385,
+            "calls": 91,
+            "dosel": {
+              "grupos": 1601,
+              "niveles": [
+                0,
+                1318,
+                226,
+                56,
+                1
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            6.2,
+            893
+          ],
+          "stats": {
+            "triangles": 227385,
+            "calls": 91,
+            "dosel": {
+              "grupos": 1601,
+              "niveles": [
+                0,
+                1318,
+                226,
+                56,
+                1
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            79.3,
+            505
+          ],
+          "stats": {
+            "triangles": 227385,
+            "calls": 91,
+            "dosel": {
+              "grupos": 1601,
+              "niveles": [
+                0,
+                1318,
+                226,
+                56,
+                1
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        9.8,
+        608.2
+      ],
+      "huellas": [
+        "ea8ce16c3a5d67ce16628e050458f1309446fb9964a31575b51fba6dbfefd71d",
+        "2589342c37e608e78b96295d65332f9601d7b814545b1451366948959c40576b",
+        "ea8ce16c3a5d67ce16628e050458f1309446fb9964a31575b51fba6dbfefd71d"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.001384737086482346,
+      "p95": 0.0,
+      "pixeles_20": 29
+    },
+    "15": {
+      "antes": {
+        "coste": [
+          1305.4,
+          1987
+        ],
+        "stats": {
+          "triangles": 383951,
+          "calls": 192,
+          "dosel": {
+            "grupos": 3273,
+            "niveles": [
+              0,
+              3035,
+              180,
+              32,
+              26
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          10.1,
+          504.6
+        ],
+        "stats": {
+          "triangles": 312627,
+          "calls": 193,
+          "dosel": {
+            "grupos": 3273,
+            "niveles": [
+              0,
+              3130,
+              85,
+              32,
+              26
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          40.6,
+          630.7
+        ],
+        "stats": {
+          "triangles": 383951,
+          "calls": 192,
+          "dosel": {
+            "grupos": 3273,
+            "niveles": [
+              0,
+              3035,
+              180,
+              32,
+              26
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            12.1,
+            574.2
+          ],
+          "stats": {
+            "triangles": 312627,
+            "calls": 193,
+            "dosel": {
+              "grupos": 3273,
+              "niveles": [
+                0,
+                3130,
+                85,
+                32,
+                26
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            31.3,
+            644
+          ],
+          "stats": {
+            "triangles": 312627,
+            "calls": 193,
+            "dosel": {
+              "grupos": 3273,
+              "niveles": [
+                0,
+                3130,
+                85,
+                32,
+                26
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            15.9,
+            684.7
+          ],
+          "stats": {
+            "triangles": 312627,
+            "calls": 193,
+            "dosel": {
+              "grupos": 3273,
+              "niveles": [
+                0,
+                3130,
+                85,
+                32,
+                26
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            18.3,
+            447.5
+          ],
+          "stats": {
+            "triangles": 312627,
+            "calls": 193,
+            "dosel": {
+              "grupos": 3273,
+              "niveles": [
+                0,
+                3130,
+                85,
+                32,
+                26
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            8,
+            700.3
+          ],
+          "stats": {
+            "triangles": 312627,
+            "calls": 193,
+            "dosel": {
+              "grupos": 3273,
+              "niveles": [
+                0,
+                3130,
+                85,
+                32,
+                26
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            9.1,
+            421.2
+          ],
+          "stats": {
+            "triangles": 312627,
+            "calls": 193,
+            "dosel": {
+              "grupos": 3273,
+              "niveles": [
+                0,
+                3130,
+                85,
+                32,
+                26
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        14.0,
+        609.1
+      ],
+      "huellas": [
+        "d6234ff797df5d9dcf6b1663734b8bcedcd666bc26e9ecb04232e21d51b1cc86",
+        "d2f7f1c3db70caa4af1bf4878073604edcb24b9e80deeecc1eed2d4870f98811",
+        "d6234ff797df5d9dcf6b1663734b8bcedcd666bc26e9ecb04232e21d51b1cc86"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.0005905957077629864,
+      "p95": 0.0,
+      "pixeles_20": 3
+    },
+    "16": {
+      "antes": {
+        "coste": [
+          682,
+          1235.4
+        ],
+        "stats": {
+          "triangles": 453878,
+          "calls": 127,
+          "dosel": {
+            "grupos": 2000,
+            "niveles": [
+              0,
+              1420,
+              505,
+              66,
+              9
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          6.8,
+          458.5
+        ],
+        "stats": {
+          "triangles": 302266,
+          "calls": 127,
+          "dosel": {
+            "grupos": 2000,
+            "niveles": [
+              0,
+              1611,
+              314,
+              66,
+              9
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          21.4,
+          573.6
+        ],
+        "stats": {
+          "triangles": 453878,
+          "calls": 127,
+          "dosel": {
+            "grupos": 2000,
+            "niveles": [
+              0,
+              1420,
+              505,
+              66,
+              9
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            6.9,
+            616.9
+          ],
+          "stats": {
+            "triangles": 302266,
+            "calls": 127,
+            "dosel": {
+              "grupos": 2000,
+              "niveles": [
+                0,
+                1611,
+                314,
+                66,
+                9
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            43.1,
+            639.6
+          ],
+          "stats": {
+            "triangles": 302266,
+            "calls": 127,
+            "dosel": {
+              "grupos": 2000,
+              "niveles": [
+                0,
+                1611,
+                314,
+                66,
+                9
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            10.9,
+            391.9
+          ],
+          "stats": {
+            "triangles": 302266,
+            "calls": 127,
+            "dosel": {
+              "grupos": 2000,
+              "niveles": [
+                0,
+                1611,
+                314,
+                66,
+                9
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            12,
+            499.7
+          ],
+          "stats": {
+            "triangles": 302266,
+            "calls": 127,
+            "dosel": {
+              "grupos": 2000,
+              "niveles": [
+                0,
+                1611,
+                314,
+                66,
+                9
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            12.5,
+            795.5
+          ],
+          "stats": {
+            "triangles": 302266,
+            "calls": 127,
+            "dosel": {
+              "grupos": 2000,
+              "niveles": [
+                0,
+                1611,
+                314,
+                66,
+                9
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            18.3,
+            451.6
+          ],
+          "stats": {
+            "triangles": 302266,
+            "calls": 127,
+            "dosel": {
+              "grupos": 2000,
+              "niveles": [
+                0,
+                1611,
+                314,
+                66,
+                9
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        12.25,
+        558.3
+      ],
+      "huellas": [
+        "815206144fb0648fad772384275d9f077ed2b2e58c72a4f76f6df0c685f4caae",
+        "7df9d53dcbbd62abc20a8f80d1172bbb9fdb6c0b19b6c9df3752c5ec63cc674b",
+        "815206144fb0648fad772384275d9f077ed2b2e58c72a4f76f6df0c685f4caae"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.004387192893773317,
+      "p95": 0.0,
+      "pixeles_20": 33
+    },
+    "17": {
+      "antes": {
+        "coste": [
+          1009.8,
+          3516.6
+        ],
+        "stats": {
+          "triangles": 2188120,
+          "calls": 1062,
+          "dosel": {
+            "grupos": 2877,
+            "niveles": [
+              0,
+              2521,
+              292,
+              56,
+              8
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          77.2,
+          1079.1
+        ],
+        "stats": {
+          "triangles": 950730,
+          "calls": 592,
+          "dosel": {
+            "grupos": 2877,
+            "niveles": [
+              0,
+              2632,
+              181,
+              56,
+              8
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          82.4,
+          1129.1
+        ],
+        "stats": {
+          "triangles": 2188120,
+          "calls": 1062,
+          "dosel": {
+            "grupos": 2877,
+            "niveles": [
+              0,
+              2521,
+              292,
+              56,
+              8
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            16.6,
+            959.9
+          ],
+          "stats": {
+            "triangles": 950730,
+            "calls": 592,
+            "dosel": {
+              "grupos": 2877,
+              "niveles": [
+                0,
+                2632,
+                181,
+                56,
+                8
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            285.1,
+            1011.8
+          ],
+          "stats": {
+            "triangles": 950730,
+            "calls": 592,
+            "dosel": {
+              "grupos": 2877,
+              "niveles": [
+                0,
+                2632,
+                181,
+                56,
+                8
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            17.1,
+            1009.2
+          ],
+          "stats": {
+            "triangles": 950730,
+            "calls": 592,
+            "dosel": {
+              "grupos": 2877,
+              "niveles": [
+                0,
+                2632,
+                181,
+                56,
+                8
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            14.7,
+            831.8
+          ],
+          "stats": {
+            "triangles": 950730,
+            "calls": 592,
+            "dosel": {
+              "grupos": 2877,
+              "niveles": [
+                0,
+                2632,
+                181,
+                56,
+                8
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            34.9,
+            1067.5
+          ],
+          "stats": {
+            "triangles": 950730,
+            "calls": 592,
+            "dosel": {
+              "grupos": 2877,
+              "niveles": [
+                0,
+                2632,
+                181,
+                56,
+                8
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            25,
+            425
+          ],
+          "stats": {
+            "triangles": 950730,
+            "calls": 592,
+            "dosel": {
+              "grupos": 2877,
+              "niveles": [
+                0,
+                2632,
+                181,
+                56,
+                8
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        21.05,
+        984.55
+      ],
+      "huellas": [
+        "5f88e90896e107febd301472e6e0931a43c389de0c7df594818e1da36f468fe3",
+        "270c2929632c568dbee4fc0a4051ab4bed79fb0e78a1f042536144abf325eaf3",
+        "5f88e90896e107febd301472e6e0931a43c389de0c7df594818e1da36f468fe3"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.34753894805908203,
+      "p95": 0.0,
+      "pixeles_20": 2698
+    },
+    "18": {
+      "antes": {
+        "coste": [
+          463.8,
+          1042.7
+        ],
+        "stats": {
+          "triangles": 297354,
+          "calls": 64,
+          "dosel": {
+            "grupos": 472,
+            "niveles": [
+              0,
+              54,
+              367,
+              36,
+              15
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          10.5,
+          278.8
+        ],
+        "stats": {
+          "triangles": 235984,
+          "calls": 64,
+          "dosel": {
+            "grupos": 472,
+            "niveles": [
+              0,
+              210,
+              211,
+              36,
+              15
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          8.7,
+          408.9
+        ],
+        "stats": {
+          "triangles": 297354,
+          "calls": 64,
+          "dosel": {
+            "grupos": 472,
+            "niveles": [
+              0,
+              54,
+              367,
+              36,
+              15
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            12.8,
+            279
+          ],
+          "stats": {
+            "triangles": 235984,
+            "calls": 64,
+            "dosel": {
+              "grupos": 472,
+              "niveles": [
+                0,
+                210,
+                211,
+                36,
+                15
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            9.7,
+            302.6
+          ],
+          "stats": {
+            "triangles": 235984,
+            "calls": 64,
+            "dosel": {
+              "grupos": 472,
+              "niveles": [
+                0,
+                210,
+                211,
+                36,
+                15
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            6.8,
+            322.5
+          ],
+          "stats": {
+            "triangles": 235984,
+            "calls": 64,
+            "dosel": {
+              "grupos": 472,
+              "niveles": [
+                0,
+                210,
+                211,
+                36,
+                15
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            8.4,
+            371.1
+          ],
+          "stats": {
+            "triangles": 235984,
+            "calls": 64,
+            "dosel": {
+              "grupos": 472,
+              "niveles": [
+                0,
+                210,
+                211,
+                36,
+                15
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            438.6,
+            839.7
+          ],
+          "stats": {
+            "triangles": 235984,
+            "calls": 64,
+            "dosel": {
+              "grupos": 472,
+              "niveles": [
+                0,
+                210,
+                211,
+                36,
+                15
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            33.1,
+            370.2
+          ],
+          "stats": {
+            "triangles": 235984,
+            "calls": 64,
+            "dosel": {
+              "grupos": 472,
+              "niveles": [
+                0,
+                210,
+                211,
+                36,
+                15
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        11.25,
+        346.35
+      ],
+      "huellas": [
+        "3d050e97befb1c975cd54bc2bac807c80f9c9b287ebed88fcfc8fdca7500ed55",
+        "3d050e97befb1c975cd54bc2bac807c80f9c9b287ebed88fcfc8fdca7500ed55",
+        "3d050e97befb1c975cd54bc2bac807c80f9c9b287ebed88fcfc8fdca7500ed55"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.0,
+      "p95": 0.0,
+      "pixeles_20": 0
+    },
+    "19": {
+      "antes": {
+        "coste": [
+          877.2,
+          1706.3
+        ],
+        "stats": {
+          "triangles": 288934,
+          "calls": 64,
+          "dosel": {
+            "grupos": 400,
+            "niveles": [
+              0,
+              256,
+              99,
+              29,
+              16
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          10,
+          336.4
+        ],
+        "stats": {
+          "triangles": 201752,
+          "calls": 64,
+          "dosel": {
+            "grupos": 400,
+            "niveles": [
+              0,
+              280,
+              75,
+              29,
+              16
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          66,
+          660.9
+        ],
+        "stats": {
+          "triangles": 288934,
+          "calls": 64,
+          "dosel": {
+            "grupos": 400,
+            "niveles": [
+              0,
+              256,
+              99,
+              29,
+              16
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            10.1,
+            295.1
+          ],
+          "stats": {
+            "triangles": 201752,
+            "calls": 64,
+            "dosel": {
+              "grupos": 400,
+              "niveles": [
+                0,
+                280,
+                75,
+                29,
+                16
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            17.9,
+            252.9
+          ],
+          "stats": {
+            "triangles": 201752,
+            "calls": 64,
+            "dosel": {
+              "grupos": 400,
+              "niveles": [
+                0,
+                280,
+                75,
+                29,
+                16
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            31.4,
+            797.8
+          ],
+          "stats": {
+            "triangles": 201752,
+            "calls": 64,
+            "dosel": {
+              "grupos": 400,
+              "niveles": [
+                0,
+                280,
+                75,
+                29,
+                16
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            69,
+            437.7
+          ],
+          "stats": {
+            "triangles": 201752,
+            "calls": 64,
+            "dosel": {
+              "grupos": 400,
+              "niveles": [
+                0,
+                280,
+                75,
+                29,
+                16
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            13.2,
+            398.1
+          ],
+          "stats": {
+            "triangles": 201752,
+            "calls": 64,
+            "dosel": {
+              "grupos": 400,
+              "niveles": [
+                0,
+                280,
+                75,
+                29,
+                16
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            19.6,
+            356.4
+          ],
+          "stats": {
+            "triangles": 201752,
+            "calls": 64,
+            "dosel": {
+              "grupos": 400,
+              "niveles": [
+                0,
+                280,
+                75,
+                29,
+                16
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        18.75,
+        377.25
+      ],
+      "huellas": [
+        "cd3ec92c7dfa453391e624bfeffe97f47b4827fc4c97c97bd7de3d4d20ab7f8a",
+        "4f8ec1e818bf2d3f9e03c1e1b3201c9b1989932485db3f356ed0d6dbb68c6868",
+        "cd3ec92c7dfa453391e624bfeffe97f47b4827fc4c97c97bd7de3d4d20ab7f8a"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.0026110217440873384,
+      "p95": 0.0,
+      "pixeles_20": 11
+    },
+    "20": {
+      "antes": {
+        "coste": [
+          980.5,
+          1386.1
+        ],
+        "stats": {
+          "triangles": 335430,
+          "calls": 91,
+          "dosel": {
+            "grupos": 711,
+            "niveles": [
+              0,
+              208,
+              448,
+              36,
+              19
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          8.7,
+          283.8
+        ],
+        "stats": {
+          "triangles": 221626,
+          "calls": 91,
+          "dosel": {
+            "grupos": 711,
+            "niveles": [
+              0,
+              437,
+              219,
+              36,
+              19
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          9.3,
+          387
+        ],
+        "stats": {
+          "triangles": 335430,
+          "calls": 91,
+          "dosel": {
+            "grupos": 711,
+            "niveles": [
+              0,
+              208,
+              448,
+              36,
+              19
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            4.8,
+            251
+          ],
+          "stats": {
+            "triangles": 221626,
+            "calls": 91,
+            "dosel": {
+              "grupos": 711,
+              "niveles": [
+                0,
+                437,
+                219,
+                36,
+                19
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            6.3,
+            238.8
+          ],
+          "stats": {
+            "triangles": 221626,
+            "calls": 91,
+            "dosel": {
+              "grupos": 711,
+              "niveles": [
+                0,
+                437,
+                219,
+                36,
+                19
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            6.4,
+            485.4
+          ],
+          "stats": {
+            "triangles": 221626,
+            "calls": 91,
+            "dosel": {
+              "grupos": 711,
+              "niveles": [
+                0,
+                437,
+                219,
+                36,
+                19
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            79.5,
+            409.8
+          ],
+          "stats": {
+            "triangles": 221626,
+            "calls": 91,
+            "dosel": {
+              "grupos": 711,
+              "niveles": [
+                0,
+                437,
+                219,
+                36,
+                19
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            6.2,
+            291.7
+          ],
+          "stats": {
+            "triangles": 221626,
+            "calls": 91,
+            "dosel": {
+              "grupos": 711,
+              "niveles": [
+                0,
+                437,
+                219,
+                36,
+                19
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            5.9,
+            218.8
+          ],
+          "stats": {
+            "triangles": 221626,
+            "calls": 91,
+            "dosel": {
+              "grupos": 711,
+              "niveles": [
+                0,
+                437,
+                219,
+                36,
+                19
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        6.25,
+        271.35
+      ],
+      "huellas": [
+        "4acf00e4691ae161d980cd608e2134f755d515e7996a5be3e5373bf19d0f45e4",
+        "352b9ece706816bf4e6079b12a8eababf567a9014172e7c0ea494a955f900866",
+        "4acf00e4691ae161d980cd608e2134f755d515e7996a5be3e5373bf19d0f45e4"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.013387670740485191,
+      "p95": 0.0,
+      "pixeles_20": 38
+    },
+    "21": {
+      "antes": {
+        "coste": [
+          567.8,
+          1458
+        ],
+        "stats": {
+          "triangles": 635790,
+          "calls": 282,
+          "dosel": {
+            "grupos": 3590,
+            "niveles": [
+              0,
+              3211,
+              285,
+              66,
+              28
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          16.7,
+          429.9
+        ],
+        "stats": {
+          "triangles": 419334,
+          "calls": 243,
+          "dosel": {
+            "grupos": 3590,
+            "niveles": [
+              0,
+              3354,
+              142,
+              66,
+              28
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          23.3,
+          1045.4
+        ],
+        "stats": {
+          "triangles": 635790,
+          "calls": 282,
+          "dosel": {
+            "grupos": 3590,
+            "niveles": [
+              0,
+              3211,
+              285,
+              66,
+              28
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            8.8,
+            433.6
+          ],
+          "stats": {
+            "triangles": 419334,
+            "calls": 243,
+            "dosel": {
+              "grupos": 3590,
+              "niveles": [
+                0,
+                3354,
+                142,
+                66,
+                28
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            6.8,
+            405.8
+          ],
+          "stats": {
+            "triangles": 419334,
+            "calls": 243,
+            "dosel": {
+              "grupos": 3590,
+              "niveles": [
+                0,
+                3354,
+                142,
+                66,
+                28
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            10.9,
+            811.7
+          ],
+          "stats": {
+            "triangles": 419334,
+            "calls": 243,
+            "dosel": {
+              "grupos": 3590,
+              "niveles": [
+                0,
+                3354,
+                142,
+                66,
+                28
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            43.5,
+            499.6
+          ],
+          "stats": {
+            "triangles": 419334,
+            "calls": 243,
+            "dosel": {
+              "grupos": 3590,
+              "niveles": [
+                0,
+                3354,
+                142,
+                66,
+                28
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            12.1,
+            403.8
+          ],
+          "stats": {
+            "triangles": 419334,
+            "calls": 243,
+            "dosel": {
+              "grupos": 3590,
+              "niveles": [
+                0,
+                3354,
+                142,
+                66,
+                28
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            19.8,
+            399.8
+          ],
+          "stats": {
+            "triangles": 419334,
+            "calls": 243,
+            "dosel": {
+              "grupos": 3590,
+              "niveles": [
+                0,
+                3354,
+                142,
+                66,
+                28
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        11.5,
+        419.7
+      ],
+      "huellas": [
+        "a48b0963e308af08c0866d477458689348f3512872f0955e6a2db791042ba353",
+        "a93946d3284587bb1d4ec6ec7816c15175851fe5ee3e6005b31079c80d70b52a",
+        "a48b0963e308af08c0866d477458689348f3512872f0955e6a2db791042ba353"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.00547068240121007,
+      "p95": 0.0,
+      "pixeles_20": 63
+    },
+    "22": {
+      "antes": {
+        "coste": [
+          1021.8,
+          1442.3
+        ],
+        "stats": {
+          "triangles": 646543,
+          "calls": 255,
+          "dosel": {
+            "grupos": 2359,
+            "niveles": [
+              0,
+              1770,
+              506,
+              78,
+              5
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          16.6,
+          406.6
+        ],
+        "stats": {
+          "triangles": 396225,
+          "calls": 210,
+          "dosel": {
+            "grupos": 2359,
+            "niveles": [
+              0,
+              2016,
+              260,
+              78,
+              5
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          108.9,
+          612.8
+        ],
+        "stats": {
+          "triangles": 646543,
+          "calls": 255,
+          "dosel": {
+            "grupos": 2359,
+            "niveles": [
+              0,
+              1770,
+              506,
+              78,
+              5
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            6.4,
+            414.7
+          ],
+          "stats": {
+            "triangles": 396225,
+            "calls": 210,
+            "dosel": {
+              "grupos": 2359,
+              "niveles": [
+                0,
+                2016,
+                260,
+                78,
+                5
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            9.6,
+            681.8
+          ],
+          "stats": {
+            "triangles": 396225,
+            "calls": 210,
+            "dosel": {
+              "grupos": 2359,
+              "niveles": [
+                0,
+                2016,
+                260,
+                78,
+                5
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            15.9,
+            479
+          ],
+          "stats": {
+            "triangles": 396225,
+            "calls": 210,
+            "dosel": {
+              "grupos": 2359,
+              "niveles": [
+                0,
+                2016,
+                260,
+                78,
+                5
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            11,
+            403.7
+          ],
+          "stats": {
+            "triangles": 396225,
+            "calls": 210,
+            "dosel": {
+              "grupos": 2359,
+              "niveles": [
+                0,
+                2016,
+                260,
+                78,
+                5
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            11.4,
+            451.7
+          ],
+          "stats": {
+            "triangles": 396225,
+            "calls": 210,
+            "dosel": {
+              "grupos": 2359,
+              "niveles": [
+                0,
+                2016,
+                260,
+                78,
+                5
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            11.4,
+            469.5
+          ],
+          "stats": {
+            "triangles": 396225,
+            "calls": 210,
+            "dosel": {
+              "grupos": 2359,
+              "niveles": [
+                0,
+                2016,
+                260,
+                78,
+                5
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        11.2,
+        460.6
+      ],
+      "huellas": [
+        "9f31959dd40893f53159275505290ef40dfaac683dd1d1f3113f9c0e8d240d3a",
+        "28e0fbf0062745c55f5bc5ff52071672d805b1b7d0cb14420bde53baa1078982",
+        "9f31959dd40893f53159275505290ef40dfaac683dd1d1f3113f9c0e8d240d3a"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.031101783737540245,
+      "p95": 0.0,
+      "pixeles_20": 238
+    },
+    "23": {
+      "antes": {
+        "coste": [
+          1271,
+          1918.8
+        ],
+        "stats": {
+          "triangles": 887614,
+          "calls": 535,
+          "dosel": {
+            "grupos": 2674,
+            "niveles": [
+              0,
+              2342,
+              279,
+              51,
+              2
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          9.7,
+          506.1
+        ],
+        "stats": {
+          "triangles": 663280,
+          "calls": 367,
+          "dosel": {
+            "grupos": 2674,
+            "niveles": [
+              0,
+              2441,
+              180,
+              51,
+              2
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          24.9,
+          625.7
+        ],
+        "stats": {
+          "triangles": 887614,
+          "calls": 535,
+          "dosel": {
+            "grupos": 2674,
+            "niveles": [
+              0,
+              2342,
+              279,
+              51,
+              2
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            12.1,
+            517.2
+          ],
+          "stats": {
+            "triangles": 663280,
+            "calls": 367,
+            "dosel": {
+              "grupos": 2674,
+              "niveles": [
+                0,
+                2441,
+                180,
+                51,
+                2
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            11.7,
+            413.2
+          ],
+          "stats": {
+            "triangles": 663280,
+            "calls": 367,
+            "dosel": {
+              "grupos": 2674,
+              "niveles": [
+                0,
+                2441,
+                180,
+                51,
+                2
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            12,
+            506.3
+          ],
+          "stats": {
+            "triangles": 663280,
+            "calls": 367,
+            "dosel": {
+              "grupos": 2674,
+              "niveles": [
+                0,
+                2441,
+                180,
+                51,
+                2
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            10.6,
+            832.9
+          ],
+          "stats": {
+            "triangles": 663280,
+            "calls": 367,
+            "dosel": {
+              "grupos": 2674,
+              "niveles": [
+                0,
+                2441,
+                180,
+                51,
+                2
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            29.7,
+            486.9
+          ],
+          "stats": {
+            "triangles": 663280,
+            "calls": 367,
+            "dosel": {
+              "grupos": 2674,
+              "niveles": [
+                0,
+                2441,
+                180,
+                51,
+                2
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            22.4,
+            454
+          ],
+          "stats": {
+            "triangles": 663280,
+            "calls": 367,
+            "dosel": {
+              "grupos": 2674,
+              "niveles": [
+                0,
+                2441,
+                180,
+                51,
+                2
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        12.05,
+        496.6
+      ],
+      "huellas": [
+        "b0953cb2f345729463db35f31d1ee7817ee6bd3112b9eab0a447a94c71c611f8",
+        "e632617749f9d014fb3ed6b979db04aba798c39ebb555fee486a22fe3745ee56",
+        "b0953cb2f345729463db35f31d1ee7817ee6bd3112b9eab0a447a94c71c611f8"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.015316030941903591,
+      "p95": 0.0,
+      "pixeles_20": 148
+    },
+    "24": {
+      "antes": {
+        "coste": [
+          628.6,
+          1218.8
+        ],
+        "stats": {
+          "triangles": 670015,
+          "calls": 368,
+          "dosel": {
+            "grupos": 2665,
+            "niveles": [
+              0,
+              2339,
+              273,
+              52,
+              1
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          11.7,
+          440.1
+        ],
+        "stats": {
+          "triangles": 541731,
+          "calls": 278,
+          "dosel": {
+            "grupos": 2665,
+            "niveles": [
+              0,
+              2437,
+              175,
+              52,
+              1
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          13.9,
+          565.4
+        ],
+        "stats": {
+          "triangles": 670015,
+          "calls": 368,
+          "dosel": {
+            "grupos": 2665,
+            "niveles": [
+              0,
+              2339,
+              273,
+              52,
+              1
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            10.6,
+            495
+          ],
+          "stats": {
+            "triangles": 541731,
+            "calls": 278,
+            "dosel": {
+              "grupos": 2665,
+              "niveles": [
+                0,
+                2437,
+                175,
+                52,
+                1
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            9.3,
+            351.8
+          ],
+          "stats": {
+            "triangles": 541731,
+            "calls": 278,
+            "dosel": {
+              "grupos": 2665,
+              "niveles": [
+                0,
+                2437,
+                175,
+                52,
+                1
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            11,
+            641.5
+          ],
+          "stats": {
+            "triangles": 541731,
+            "calls": 278,
+            "dosel": {
+              "grupos": 2665,
+              "niveles": [
+                0,
+                2437,
+                175,
+                52,
+                1
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            36.1,
+            400.5
+          ],
+          "stats": {
+            "triangles": 541731,
+            "calls": 278,
+            "dosel": {
+              "grupos": 2665,
+              "niveles": [
+                0,
+                2437,
+                175,
+                52,
+                1
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            11.8,
+            487.5
+          ],
+          "stats": {
+            "triangles": 541731,
+            "calls": 278,
+            "dosel": {
+              "grupos": 2665,
+              "niveles": [
+                0,
+                2437,
+                175,
+                52,
+                1
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            14.1,
+            384.5
+          ],
+          "stats": {
+            "triangles": 541731,
+            "calls": 278,
+            "dosel": {
+              "grupos": 2665,
+              "niveles": [
+                0,
+                2437,
+                175,
+                52,
+                1
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        11.4,
+        444.0
+      ],
+      "huellas": [
+        "807a18960b7a046ae329eee03320fbd664cd85317be09c61249491587607f18f",
+        "f4b523ca7443c3f6a394bcdbc7875bb8cce0a011f25d86173d2d5d96b7171bde",
+        "807a18960b7a046ae329eee03320fbd664cd85317be09c61249491587607f18f"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.0007734737009741366,
+      "p95": 0.0,
+      "pixeles_20": 10
+    },
+    "25": {
+      "antes": {
+        "coste": [
+          429.6,
+          1102.5
+        ],
+        "stats": {
+          "triangles": 380917,
+          "calls": 113,
+          "dosel": {
+            "grupos": 2904,
+            "niveles": [
+              0,
+              2177,
+              662,
+              65,
+              0
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          7.4,
+          322.1
+        ],
+        "stats": {
+          "triangles": 287097,
+          "calls": 108,
+          "dosel": {
+            "grupos": 2904,
+            "niveles": [
+              0,
+              2473,
+              366,
+              65,
+              0
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          9.2,
+          440.1
+        ],
+        "stats": {
+          "triangles": 380917,
+          "calls": 113,
+          "dosel": {
+            "grupos": 2904,
+            "niveles": [
+              0,
+              2177,
+              662,
+              65,
+              0
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            6.5,
+            324.8
+          ],
+          "stats": {
+            "triangles": 287097,
+            "calls": 108,
+            "dosel": {
+              "grupos": 2904,
+              "niveles": [
+                0,
+                2473,
+                366,
+                65,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            6.6,
+            295.4
+          ],
+          "stats": {
+            "triangles": 287097,
+            "calls": 108,
+            "dosel": {
+              "grupos": 2904,
+              "niveles": [
+                0,
+                2473,
+                366,
+                65,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            4.7,
+            313.8
+          ],
+          "stats": {
+            "triangles": 287097,
+            "calls": 108,
+            "dosel": {
+              "grupos": 2904,
+              "niveles": [
+                0,
+                2473,
+                366,
+                65,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            5.5,
+            531
+          ],
+          "stats": {
+            "triangles": 287097,
+            "calls": 108,
+            "dosel": {
+              "grupos": 2904,
+              "niveles": [
+                0,
+                2473,
+                366,
+                65,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            55.8,
+            307.4
+          ],
+          "stats": {
+            "triangles": 287097,
+            "calls": 108,
+            "dosel": {
+              "grupos": 2904,
+              "niveles": [
+                0,
+                2473,
+                366,
+                65,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            16.1,
+            248.5
+          ],
+          "stats": {
+            "triangles": 287097,
+            "calls": 108,
+            "dosel": {
+              "grupos": 2904,
+              "niveles": [
+                0,
+                2473,
+                366,
+                65,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        6.55,
+        310.6
+      ],
+      "huellas": [
+        "c53b9cd68b90673da72e9428274084873629411954c83b528f33af6eb660d560",
+        "c53b9cd68b90673da72e9428274084873629411954c83b528f33af6eb660d560",
+        "c53b9cd68b90673da72e9428274084873629411954c83b528f33af6eb660d560"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.0,
+      "p95": 0.0,
+      "pixeles_20": 0
+    },
+    "26": {
+      "antes": {
+        "coste": [
+          823.3,
+          1365.7
+        ],
+        "stats": {
+          "triangles": 266374,
+          "calls": 86,
+          "dosel": {
+            "grupos": 2902,
+            "niveles": [
+              0,
+              2229,
+              566,
+              101,
+              6
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          378.2,
+          819.4
+        ],
+        "stats": {
+          "triangles": 265480,
+          "calls": 87,
+          "dosel": {
+            "grupos": 2902,
+            "niveles": [
+              0,
+              2507,
+              288,
+              101,
+              6
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          35.3,
+          526.9
+        ],
+        "stats": {
+          "triangles": 266374,
+          "calls": 86,
+          "dosel": {
+            "grupos": 2902,
+            "niveles": [
+              0,
+              2229,
+              566,
+              101,
+              6
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            16.5,
+            498.3
+          ],
+          "stats": {
+            "triangles": 265480,
+            "calls": 87,
+            "dosel": {
+              "grupos": 2902,
+              "niveles": [
+                0,
+                2507,
+                288,
+                101,
+                6
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            10.1,
+            442.8
+          ],
+          "stats": {
+            "triangles": 265480,
+            "calls": 87,
+            "dosel": {
+              "grupos": 2902,
+              "niveles": [
+                0,
+                2507,
+                288,
+                101,
+                6
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            10.2,
+            446.5
+          ],
+          "stats": {
+            "triangles": 265480,
+            "calls": 87,
+            "dosel": {
+              "grupos": 2902,
+              "niveles": [
+                0,
+                2507,
+                288,
+                101,
+                6
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            265.4,
+            561.3
+          ],
+          "stats": {
+            "triangles": 265480,
+            "calls": 87,
+            "dosel": {
+              "grupos": 2902,
+              "niveles": [
+                0,
+                2507,
+                288,
+                101,
+                6
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            8.2,
+            341.9
+          ],
+          "stats": {
+            "triangles": 265480,
+            "calls": 87,
+            "dosel": {
+              "grupos": 2902,
+              "niveles": [
+                0,
+                2507,
+                288,
+                101,
+                6
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            10.5,
+            410.6
+          ],
+          "stats": {
+            "triangles": 265480,
+            "calls": 87,
+            "dosel": {
+              "grupos": 2902,
+              "niveles": [
+                0,
+                2507,
+                288,
+                101,
+                6
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        10.35,
+        444.65
+      ],
+      "huellas": [
+        "52b56bc6f1fcc0e56bc7455c9db63c857eef672ebdecf0e98fde967c52a32091",
+        "52b56bc6f1fcc0e56bc7455c9db63c857eef672ebdecf0e98fde967c52a32091",
+        "52b56bc6f1fcc0e56bc7455c9db63c857eef672ebdecf0e98fde967c52a32091"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.0,
+      "p95": 0.0,
+      "pixeles_20": 0
+    },
+    "27": {
+      "antes": {
+        "coste": [
+          735.6,
+          1615.9
+        ],
+        "stats": {
+          "triangles": 503548,
+          "calls": 131,
+          "dosel": {
+            "grupos": 3014,
+            "niveles": [
+              0,
+              2251,
+              637,
+              120,
+              6
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          36.2,
+          410.2
+        ],
+        "stats": {
+          "triangles": 379522,
+          "calls": 113,
+          "dosel": {
+            "grupos": 3014,
+            "niveles": [
+              0,
+              2507,
+              381,
+              120,
+              6
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          12.1,
+          778
+        ],
+        "stats": {
+          "triangles": 503548,
+          "calls": 131,
+          "dosel": {
+            "grupos": 3014,
+            "niveles": [
+              0,
+              2251,
+              637,
+              120,
+              6
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            11.6,
+            398
+          ],
+          "stats": {
+            "triangles": 379522,
+            "calls": 113,
+            "dosel": {
+              "grupos": 3014,
+              "niveles": [
+                0,
+                2507,
+                381,
+                120,
+                6
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            5.4,
+            361.2
+          ],
+          "stats": {
+            "triangles": 379522,
+            "calls": 113,
+            "dosel": {
+              "grupos": 3014,
+              "niveles": [
+                0,
+                2507,
+                381,
+                120,
+                6
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            4.7,
+            851.2
+          ],
+          "stats": {
+            "triangles": 379522,
+            "calls": 113,
+            "dosel": {
+              "grupos": 3014,
+              "niveles": [
+                0,
+                2507,
+                381,
+                120,
+                6
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            10.4,
+            345.6
+          ],
+          "stats": {
+            "triangles": 379522,
+            "calls": 113,
+            "dosel": {
+              "grupos": 3014,
+              "niveles": [
+                0,
+                2507,
+                381,
+                120,
+                6
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            4.5,
+            368.9
+          ],
+          "stats": {
+            "triangles": 379522,
+            "calls": 113,
+            "dosel": {
+              "grupos": 3014,
+              "niveles": [
+                0,
+                2507,
+                381,
+                120,
+                6
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            7,
+            415.4
+          ],
+          "stats": {
+            "triangles": 379522,
+            "calls": 113,
+            "dosel": {
+              "grupos": 3014,
+              "niveles": [
+                0,
+                2507,
+                381,
+                120,
+                6
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        6.2,
+        383.45
+      ],
+      "huellas": [
+        "ddfaf4de538bab8aad602ced76d1dad3dd053bd7a338724f85939c514b9b48ac",
+        "471565831f48e0fd16bc308d1dc7c2ef3adeea541b08677bf30e86550fcbba52",
+        "ddfaf4de538bab8aad602ced76d1dad3dd053bd7a338724f85939c514b9b48ac"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.0016978842904791236,
+      "p95": 0.0,
+      "pixeles_20": 1
+    },
+    "28": {
+      "antes": {
+        "coste": [
+          1490.8,
+          2285.9
+        ],
+        "stats": {
+          "triangles": 888612,
+          "calls": 524,
+          "dosel": {
+            "grupos": 3226,
+            "niveles": [
+              0,
+              2713,
+              403,
+              88,
+              22
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          17,
+          790.5
+        ],
+        "stats": {
+          "triangles": 597172,
+          "calls": 341,
+          "dosel": {
+            "grupos": 3226,
+            "niveles": [
+              0,
+              2906,
+              210,
+              88,
+              22
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          16,
+          792.1
+        ],
+        "stats": {
+          "triangles": 888612,
+          "calls": 524,
+          "dosel": {
+            "grupos": 3226,
+            "niveles": [
+              0,
+              2713,
+              403,
+              88,
+              22
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            16.9,
+            581.8
+          ],
+          "stats": {
+            "triangles": 597172,
+            "calls": 341,
+            "dosel": {
+              "grupos": 3226,
+              "niveles": [
+                0,
+                2906,
+                210,
+                88,
+                22
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            26.7,
+            572.9
+          ],
+          "stats": {
+            "triangles": 597172,
+            "calls": 341,
+            "dosel": {
+              "grupos": 3226,
+              "niveles": [
+                0,
+                2906,
+                210,
+                88,
+                22
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            15.5,
+            821
+          ],
+          "stats": {
+            "triangles": 597172,
+            "calls": 341,
+            "dosel": {
+              "grupos": 3226,
+              "niveles": [
+                0,
+                2906,
+                210,
+                88,
+                22
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            23,
+            600.5
+          ],
+          "stats": {
+            "triangles": 597172,
+            "calls": 341,
+            "dosel": {
+              "grupos": 3226,
+              "niveles": [
+                0,
+                2906,
+                210,
+                88,
+                22
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            8.9,
+            603
+          ],
+          "stats": {
+            "triangles": 597172,
+            "calls": 341,
+            "dosel": {
+              "grupos": 3226,
+              "niveles": [
+                0,
+                2906,
+                210,
+                88,
+                22
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            7.9,
+            575.3
+          ],
+          "stats": {
+            "triangles": 597172,
+            "calls": 341,
+            "dosel": {
+              "grupos": 3226,
+              "niveles": [
+                0,
+                2906,
+                210,
+                88,
+                22
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        16.2,
+        591.15
+      ],
+      "huellas": [
+        "c6f1db18dd46366fc70e82b9aa8d9e46ffc495b35a91e91df4b09e05a4bfba54",
+        "a2a574ccf092cea37c57b8b94a9ec368a317c80d8f3cbb2c6e6ca7d9945288a4",
+        "c6f1db18dd46366fc70e82b9aa8d9e46ffc495b35a91e91df4b09e05a4bfba54"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.11976253241300583,
+      "p95": 0.0,
+      "pixeles_20": 1017
+    },
+    "29": {
+      "antes": {
+        "coste": [
+          823.9,
+          1542.1
+        ],
+        "stats": {
+          "triangles": 668946,
+          "calls": 470,
+          "dosel": {
+            "grupos": 4107,
+            "niveles": [
+              0,
+              3901,
+              179,
+              22,
+              5
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          10,
+          809.8
+        ],
+        "stats": {
+          "triangles": 487148,
+          "calls": 382,
+          "dosel": {
+            "grupos": 4107,
+            "niveles": [
+              0,
+              4018,
+              62,
+              22,
+              5
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          47.2,
+          753.2
+        ],
+        "stats": {
+          "triangles": 668946,
+          "calls": 470,
+          "dosel": {
+            "grupos": 4107,
+            "niveles": [
+              0,
+              3901,
+              179,
+              22,
+              5
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            13.1,
+            665.3
+          ],
+          "stats": {
+            "triangles": 487148,
+            "calls": 382,
+            "dosel": {
+              "grupos": 4107,
+              "niveles": [
+                0,
+                4018,
+                62,
+                22,
+                5
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            8.8,
+            707.5
+          ],
+          "stats": {
+            "triangles": 487148,
+            "calls": 382,
+            "dosel": {
+              "grupos": 4107,
+              "niveles": [
+                0,
+                4018,
+                62,
+                22,
+                5
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            10.4,
+            639.8
+          ],
+          "stats": {
+            "triangles": 487148,
+            "calls": 382,
+            "dosel": {
+              "grupos": 4107,
+              "niveles": [
+                0,
+                4018,
+                62,
+                22,
+                5
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            16.3,
+            688.4
+          ],
+          "stats": {
+            "triangles": 487148,
+            "calls": 382,
+            "dosel": {
+              "grupos": 4107,
+              "niveles": [
+                0,
+                4018,
+                62,
+                22,
+                5
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            14.4,
+            756.7
+          ],
+          "stats": {
+            "triangles": 487148,
+            "calls": 382,
+            "dosel": {
+              "grupos": 4107,
+              "niveles": [
+                0,
+                4018,
+                62,
+                22,
+                5
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            18.8,
+            757.8
+          ],
+          "stats": {
+            "triangles": 487148,
+            "calls": 382,
+            "dosel": {
+              "grupos": 4107,
+              "niveles": [
+                0,
+                4018,
+                62,
+                22,
+                5
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        13.75,
+        697.95
+      ],
+      "huellas": [
+        "727d2473ab8f8df0b5a9aa7296b9a96fbe8c2e8abb3fb21ee146ca664399476e",
+        "8a8ea2eb5bc82449e8f9812f9cb5737aa023adf8edf63733c35df210f305a3fa",
+        "727d2473ab8f8df0b5a9aa7296b9a96fbe8c2e8abb3fb21ee146ca664399476e"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.1368466019630432,
+      "p95": 0.0,
+      "pixeles_20": 1012
+    },
+    "30": {
+      "antes": {
+        "coste": [
+          857,
+          1602.6
+        ],
+        "stats": {
+          "triangles": 482444,
+          "calls": 438,
+          "dosel": {
+            "grupos": 4800,
+            "niveles": [
+              0,
+              4581,
+              189,
+              28,
+              2
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          13.6,
+          621.3
+        ],
+        "stats": {
+          "triangles": 430574,
+          "calls": 407,
+          "dosel": {
+            "grupos": 4800,
+            "niveles": [
+              0,
+              4685,
+              85,
+              28,
+              2
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          24.9,
+          537.6
+        ],
+        "stats": {
+          "triangles": 482444,
+          "calls": 438,
+          "dosel": {
+            "grupos": 4800,
+            "niveles": [
+              0,
+              4581,
+              189,
+              28,
+              2
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            10,
+            614.3
+          ],
+          "stats": {
+            "triangles": 430574,
+            "calls": 407,
+            "dosel": {
+              "grupos": 4800,
+              "niveles": [
+                0,
+                4685,
+                85,
+                28,
+                2
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            13.1,
+            700.2
+          ],
+          "stats": {
+            "triangles": 430574,
+            "calls": 407,
+            "dosel": {
+              "grupos": 4800,
+              "niveles": [
+                0,
+                4685,
+                85,
+                28,
+                2
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            19.4,
+            552.4
+          ],
+          "stats": {
+            "triangles": 430574,
+            "calls": 407,
+            "dosel": {
+              "grupos": 4800,
+              "niveles": [
+                0,
+                4685,
+                85,
+                28,
+                2
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            10.8,
+            558.8
+          ],
+          "stats": {
+            "triangles": 430574,
+            "calls": 407,
+            "dosel": {
+              "grupos": 4800,
+              "niveles": [
+                0,
+                4685,
+                85,
+                28,
+                2
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            38.4,
+            587.9
+          ],
+          "stats": {
+            "triangles": 430574,
+            "calls": 407,
+            "dosel": {
+              "grupos": 4800,
+              "niveles": [
+                0,
+                4685,
+                85,
+                28,
+                2
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            20.5,
+            577
+          ],
+          "stats": {
+            "triangles": 430574,
+            "calls": 407,
+            "dosel": {
+              "grupos": 4800,
+              "niveles": [
+                0,
+                4685,
+                85,
+                28,
+                2
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        16.25,
+        582.45
+      ],
+      "huellas": [
+        "35b3c028a6242c6237b78162ecdef5dc661933eb389e27981da0c49d8d32e150",
+        "35b3c028a6242c6237b78162ecdef5dc661933eb389e27981da0c49d8d32e150",
+        "35b3c028a6242c6237b78162ecdef5dc661933eb389e27981da0c49d8d32e150"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.0,
+      "p95": 0.0,
+      "pixeles_20": 0
+    },
+    "31": {
+      "antes": {
+        "coste": [
+          710.9,
+          1320.7
+        ],
+        "stats": {
+          "triangles": 676268,
+          "calls": 559,
+          "dosel": {
+            "grupos": 2382,
+            "niveles": [
+              0,
+              2187,
+              186,
+              9,
+              0
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          27.3,
+          448.8
+        ],
+        "stats": {
+          "triangles": 537004,
+          "calls": 400,
+          "dosel": {
+            "grupos": 2382,
+            "niveles": [
+              0,
+              2263,
+              110,
+              9,
+              0
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          50.8,
+          494.4
+        ],
+        "stats": {
+          "triangles": 676268,
+          "calls": 559,
+          "dosel": {
+            "grupos": 2382,
+            "niveles": [
+              0,
+              2187,
+              186,
+              9,
+              0
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            17.6,
+            422.5
+          ],
+          "stats": {
+            "triangles": 537004,
+            "calls": 400,
+            "dosel": {
+              "grupos": 2382,
+              "niveles": [
+                0,
+                2263,
+                110,
+                9,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            17,
+            601.1
+          ],
+          "stats": {
+            "triangles": 537004,
+            "calls": 400,
+            "dosel": {
+              "grupos": 2382,
+              "niveles": [
+                0,
+                2263,
+                110,
+                9,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            26.2,
+            460.2
+          ],
+          "stats": {
+            "triangles": 537004,
+            "calls": 400,
+            "dosel": {
+              "grupos": 2382,
+              "niveles": [
+                0,
+                2263,
+                110,
+                9,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            18.6,
+            463.4
+          ],
+          "stats": {
+            "triangles": 537004,
+            "calls": 400,
+            "dosel": {
+              "grupos": 2382,
+              "niveles": [
+                0,
+                2263,
+                110,
+                9,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            39.7,
+            479.7
+          ],
+          "stats": {
+            "triangles": 537004,
+            "calls": 400,
+            "dosel": {
+              "grupos": 2382,
+              "niveles": [
+                0,
+                2263,
+                110,
+                9,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            14.9,
+            396.2
+          ],
+          "stats": {
+            "triangles": 537004,
+            "calls": 400,
+            "dosel": {
+              "grupos": 2382,
+              "niveles": [
+                0,
+                2263,
+                110,
+                9,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        18.1,
+        461.8
+      ],
+      "huellas": [
+        "aa5479d59282b17393d9929bc2c72a8cbb98dd2fc9bdcde490536355615f210c",
+        "8524636bd0e77a3f9d6ff5b5523294b50b7ebdf73527eb61a5ada071cfe1f2f7",
+        "aa5479d59282b17393d9929bc2c72a8cbb98dd2fc9bdcde490536355615f210c"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.052476588636636734,
+      "p95": 0.0,
+      "pixeles_20": 433
+    },
+    "32": {
+      "antes": {
+        "coste": [
+          780.9,
+          1397.9
+        ],
+        "stats": {
+          "triangles": 443452,
+          "calls": 357,
+          "dosel": {
+            "grupos": 3337,
+            "niveles": [
+              0,
+              3108,
+              205,
+              24,
+              0
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          14.5,
+          518.7
+        ],
+        "stats": {
+          "triangles": 381064,
+          "calls": 302,
+          "dosel": {
+            "grupos": 3337,
+            "niveles": [
+              0,
+              3208,
+              105,
+              24,
+              0
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          23.2,
+          508.4
+        ],
+        "stats": {
+          "triangles": 443452,
+          "calls": 357,
+          "dosel": {
+            "grupos": 3337,
+            "niveles": [
+              0,
+              3108,
+              205,
+              24,
+              0
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            18.5,
+            623.2
+          ],
+          "stats": {
+            "triangles": 381064,
+            "calls": 302,
+            "dosel": {
+              "grupos": 3337,
+              "niveles": [
+                0,
+                3208,
+                105,
+                24,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            24.5,
+            452.7
+          ],
+          "stats": {
+            "triangles": 381064,
+            "calls": 302,
+            "dosel": {
+              "grupos": 3337,
+              "niveles": [
+                0,
+                3208,
+                105,
+                24,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            16.6,
+            547.2
+          ],
+          "stats": {
+            "triangles": 381064,
+            "calls": 302,
+            "dosel": {
+              "grupos": 3337,
+              "niveles": [
+                0,
+                3208,
+                105,
+                24,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            15.5,
+            449.7
+          ],
+          "stats": {
+            "triangles": 381064,
+            "calls": 302,
+            "dosel": {
+              "grupos": 3337,
+              "niveles": [
+                0,
+                3208,
+                105,
+                24,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            10.1,
+            564.7
+          ],
+          "stats": {
+            "triangles": 381064,
+            "calls": 302,
+            "dosel": {
+              "grupos": 3337,
+              "niveles": [
+                0,
+                3208,
+                105,
+                24,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            13.3,
+            420.3
+          ],
+          "stats": {
+            "triangles": 381064,
+            "calls": 302,
+            "dosel": {
+              "grupos": 3337,
+              "niveles": [
+                0,
+                3208,
+                105,
+                24,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        16.05,
+        499.95
+      ],
+      "huellas": [
+        "fa6e0ee934b7dce79816a4104189a92d27626eb27ff45d42b3ae90f8c3cd485f",
+        "fa6e0ee934b7dce79816a4104189a92d27626eb27ff45d42b3ae90f8c3cd485f",
+        "fa6e0ee934b7dce79816a4104189a92d27626eb27ff45d42b3ae90f8c3cd485f"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.0,
+      "p95": 0.0,
+      "pixeles_20": 0
+    },
+    "33": {
+      "antes": {
+        "coste": [
+          590.7,
+          1064.9
+        ],
+        "stats": {
+          "triangles": 477778,
+          "calls": 389,
+          "dosel": {
+            "grupos": 2119,
+            "niveles": [
+              0,
+              1925,
+              186,
+              8,
+              0
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          13.2,
+          435.7
+        ],
+        "stats": {
+          "triangles": 405934,
+          "calls": 297,
+          "dosel": {
+            "grupos": 2119,
+            "niveles": [
+              0,
+              2001,
+              110,
+              8,
+              0
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          17.3,
+          453
+        ],
+        "stats": {
+          "triangles": 477778,
+          "calls": 389,
+          "dosel": {
+            "grupos": 2119,
+            "niveles": [
+              0,
+              1925,
+              186,
+              8,
+              0
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            18.3,
+            818.5
+          ],
+          "stats": {
+            "triangles": 405934,
+            "calls": 297,
+            "dosel": {
+              "grupos": 2119,
+              "niveles": [
+                0,
+                2001,
+                110,
+                8,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            18.9,
+            435.5
+          ],
+          "stats": {
+            "triangles": 405934,
+            "calls": 297,
+            "dosel": {
+              "grupos": 2119,
+              "niveles": [
+                0,
+                2001,
+                110,
+                8,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            16.3,
+            465.8
+          ],
+          "stats": {
+            "triangles": 405934,
+            "calls": 297,
+            "dosel": {
+              "grupos": 2119,
+              "niveles": [
+                0,
+                2001,
+                110,
+                8,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            17.7,
+            399.9
+          ],
+          "stats": {
+            "triangles": 405934,
+            "calls": 297,
+            "dosel": {
+              "grupos": 2119,
+              "niveles": [
+                0,
+                2001,
+                110,
+                8,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            18.4,
+            600.8
+          ],
+          "stats": {
+            "triangles": 405934,
+            "calls": 297,
+            "dosel": {
+              "grupos": 2119,
+              "niveles": [
+                0,
+                2001,
+                110,
+                8,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            19.6,
+            437.6
+          ],
+          "stats": {
+            "triangles": 405934,
+            "calls": 297,
+            "dosel": {
+              "grupos": 2119,
+              "niveles": [
+                0,
+                2001,
+                110,
+                8,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        18.35,
+        451.7
+      ],
+      "huellas": [
+        "e3c15479b42d7e590cbdc6833f7f09e1fd4b98cb1116803eed5c514423979335",
+        "fd6e69037405f163b418d5875c1b31528e197a430045eee2fae919d1ecbae2c5",
+        "e3c15479b42d7e590cbdc6833f7f09e1fd4b98cb1116803eed5c514423979335"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.015866544097661972,
+      "p95": 0.0,
+      "pixeles_20": 118
+    },
+    "34": {
+      "antes": {
+        "coste": [
+          553.8,
+          1006.7
+        ],
+        "stats": {
+          "triangles": 489362,
+          "calls": 323,
+          "dosel": {
+            "grupos": 3373,
+            "niveles": [
+              0,
+              3157,
+              210,
+              6,
+              0
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          34.8,
+          462.5
+        ],
+        "stats": {
+          "triangles": 342782,
+          "calls": 219,
+          "dosel": {
+            "grupos": 3373,
+            "niveles": [
+              0,
+              3255,
+              112,
+              6,
+              0
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          14.6,
+          500.7
+        ],
+        "stats": {
+          "triangles": 489362,
+          "calls": 323,
+          "dosel": {
+            "grupos": 3373,
+            "niveles": [
+              0,
+              3157,
+              210,
+              6,
+              0
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            14.9,
+            473.9
+          ],
+          "stats": {
+            "triangles": 342782,
+            "calls": 219,
+            "dosel": {
+              "grupos": 3373,
+              "niveles": [
+                0,
+                3255,
+                112,
+                6,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            17.2,
+            477.9
+          ],
+          "stats": {
+            "triangles": 342782,
+            "calls": 219,
+            "dosel": {
+              "grupos": 3373,
+              "niveles": [
+                0,
+                3255,
+                112,
+                6,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            13.6,
+            435.1
+          ],
+          "stats": {
+            "triangles": 342782,
+            "calls": 219,
+            "dosel": {
+              "grupos": 3373,
+              "niveles": [
+                0,
+                3255,
+                112,
+                6,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            19,
+            410.8
+          ],
+          "stats": {
+            "triangles": 342782,
+            "calls": 219,
+            "dosel": {
+              "grupos": 3373,
+              "niveles": [
+                0,
+                3255,
+                112,
+                6,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            8.4,
+            589.9
+          ],
+          "stats": {
+            "triangles": 342782,
+            "calls": 219,
+            "dosel": {
+              "grupos": 3373,
+              "niveles": [
+                0,
+                3255,
+                112,
+                6,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            17.9,
+            399.5
+          ],
+          "stats": {
+            "triangles": 342782,
+            "calls": 219,
+            "dosel": {
+              "grupos": 3373,
+              "niveles": [
+                0,
+                3255,
+                112,
+                6,
+                0
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        16.05,
+        454.5
+      ],
+      "huellas": [
+        "5374b1126b68af83e16d5f315a2b2b25544292dc09d6efe2b4a8cea0b05e742a",
+        "5374b1126b68af83e16d5f315a2b2b25544292dc09d6efe2b4a8cea0b05e742a",
+        "5374b1126b68af83e16d5f315a2b2b25544292dc09d6efe2b4a8cea0b05e742a"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.0,
+      "p95": 0.0,
+      "pixeles_20": 0
+    },
+    "35": {
+      "antes": {
+        "coste": [
+          629.3,
+          1137.9
+        ],
+        "stats": {
+          "triangles": 508701,
+          "calls": 326,
+          "dosel": {
+            "grupos": 5093,
+            "niveles": [
+              0,
+              4885,
+              182,
+              22,
+              4
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "marcha": {
+        "coste": [
+          16.2,
+          603.8
+        ],
+        "stats": {
+          "triangles": 417253,
+          "calls": 269,
+          "dosel": {
+            "grupos": 5093,
+            "niveles": [
+              0,
+              4982,
+              85,
+              22,
+              4
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "reposo": {
+        "coste": [
+          17.6,
+          450.3
+        ],
+        "stats": {
+          "triangles": 508701,
+          "calls": 326,
+          "dosel": {
+            "grupos": 5093,
+            "niveles": [
+              0,
+              4885,
+              182,
+              22,
+              4
+            ]
+          },
+          "sol": true,
+          "w": 973,
+          "h": 547
+        },
+        "error": 0
+      },
+      "historial": [
+        {
+          "coste": [
+            9.2,
+            448.3
+          ],
+          "stats": {
+            "triangles": 417253,
+            "calls": 269,
+            "dosel": {
+              "grupos": 5093,
+              "niveles": [
+                0,
+                4982,
+                85,
+                22,
+                4
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            16.8,
+            519.3
+          ],
+          "stats": {
+            "triangles": 417253,
+            "calls": 269,
+            "dosel": {
+              "grupos": 5093,
+              "niveles": [
+                0,
+                4982,
+                85,
+                22,
+                4
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            28.8,
+            504.1
+          ],
+          "stats": {
+            "triangles": 417253,
+            "calls": 269,
+            "dosel": {
+              "grupos": 5093,
+              "niveles": [
+                0,
+                4982,
+                85,
+                22,
+                4
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            17.6,
+            667.5
+          ],
+          "stats": {
+            "triangles": 417253,
+            "calls": 269,
+            "dosel": {
+              "grupos": 5093,
+              "niveles": [
+                0,
+                4982,
+                85,
+                22,
+                4
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            41.9,
+            506.9
+          ],
+          "stats": {
+            "triangles": 417253,
+            "calls": 269,
+            "dosel": {
+              "grupos": 5093,
+              "niveles": [
+                0,
+                4982,
+                85,
+                22,
+                4
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        },
+        {
+          "coste": [
+            38.3,
+            479.1
+          ],
+          "stats": {
+            "triangles": 417253,
+            "calls": 269,
+            "dosel": {
+              "grupos": 5093,
+              "niveles": [
+                0,
+                4982,
+                85,
+                22,
+                4
+              ]
+            },
+            "sol": true,
+            "w": 973,
+            "h": 547
+          },
+          "png": null,
+          "error": 0
+        }
+      ],
+      "medianas_ms": [
+        23.2,
+        505.5
+      ],
+      "huellas": [
+        "10db1a0c744002aad0402f2c5a87c0bb3ec0ee3630d66ef5aa08bd104c32b95c",
+        "10db1a0c744002aad0402f2c5a87c0bb3ec0ee3630d66ef5aa08bd104c32b95c",
+        "10db1a0c744002aad0402f2c5a87c0bb3ec0ee3630d66ef5aa08bd104c32b95c"
+      ],
+      "error_reposo": 0,
+      "cambio_medio": 0.0,
+      "p95": 0.0,
+      "pixeles_20": 0
+    }
+  },
+  "errores": [],
+  "arranque_s": 73.754
+}

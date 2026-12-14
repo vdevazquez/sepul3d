@@ -21,6 +21,12 @@ if presentes:
       sha256={f.name:hashlib.sha256(f.read_bytes()).hexdigest() for f in [*presentes,ign.parent/'PNOA_2023_07_25cm.jpg']},
       terreno=json.loads((villa/'Terreno.json').read_text(encoding='utf-8')),
       cubiertas=json.loads((villa/'Cobertura.json').read_text(encoding='utf-8'))['modelo'])
+    if (villa.parent/'Faldones/Capa.json').exists():
+        tabla=(villa.parent/'Faldones/Capa.json').read_bytes()
+        resumen=json.loads((villa.parent/'Faldones/Resumen.json').read_text(encoding='utf-8'))
+        assert hashlib.sha256(tabla).hexdigest()==resumen['sha256']
+        assert all(bloque.encode()in files['Visitar.html'] for bloque in json.loads(tabla).values()),'Faltan planos de cubierta'
+        contenido['faldones']=resumen
     if (villa.parent/'Vegetacion/Lecturas.json').exists():
         ramas=json.loads((villa.parent/'Vegetacion/Ramas.json').read_text(encoding='utf-8'))
         assert ramas['datos'].encode() in files['Visitar.html'],'No está la tabla de vegetación'
@@ -31,6 +37,36 @@ if presentes:
             contenido['vegetacion']['grupos_en_visita']=contenido['vegetacion']['grupos']+1
             contenido['vegetacion']['ajuste_castron']=corr
             contenido['vegetacion']['ajuste_pena']=dict(copa=[-99.875,487.09375],pie=[-99.604489,486.352948],muestras=22)
+        if any(i['lote']=='Ortigales_ensayo'for i in contenido['alzados']):
+            calle=villa.parent/'Ortigales'
+            leer=lambda k:json.loads((calle/(k+'.json')).read_text(encoding='utf-8'))
+            datos=leer('Topografia')
+            assert datos['lienzo'].encode() in files['Visitar.html'],'No está la rasante de las pasarelas'
+            contenido['vegetacion']['ajuste_ortigales']=leer('Ramaje')
+            contenido['ortigales']=dict(dominio=leer('Dominio'),pasos=leer('Accesos')['pasos'],contraste=leer('Apoyos'))
+        if any(i['lote']=='Pares_ensayo'for i in contenido['alzados']):
+            acera=villa.parent/'Pares'
+            foto=lambda k:json.loads((acera/(k+'.json')).read_text(encoding='utf-8'))
+            assert foto('Topografia')['lienzo'].encode() in files['Visitar.html'],'No está la rasante del frente par'
+            acceso=foto('Paso')
+            contenido['pares']=dict(dominio=foto('Dominio'),paso=acceso['escalera'],cierres=len(acceso['cierres']),contraste=foto('Control'))
+            cobertura=foto('../Casco/Control')
+            lotes={p['archivo'].split('/')[-1]:p for p in json.loads(files['geometria-visita.json'])}
+            assert lotes['Casco_2025.glb']['sha256']==cobertura['sha256']
+            assert lotes['Pares_ensayo.glb']['sha256']==hashlib.sha256((villa.parent/'Pares_ensayo.glb').read_bytes()).hexdigest()
+            contenido['casco']={k:cobertura[k]for k in ('sha256','sha256_origen','sectores','retirados','partes','triangulos')}
+            if (villa.parent/'Canales/Canales.json').exists():
+                tonos=foto('../Casco/Orientaciones')
+                canales=foto('../Canales/Estudio')
+                assert tonos['geometria']==cobertura['sha256']
+                assert all(lotes[Path(r['archivo']).name]['sha256']==r['sha256']for r in canales['modelos_origen'].values())
+                for rubro,r,tabla,detalle in [('canales',canales,'Canales/Canales.json','modelos_origen'),('orientaciones',tonos,'Casco/Tonos.json','detalle')]:
+                    datos=(villa.parent/tabla).read_bytes()
+                    assert hashlib.sha256(datos).hexdigest()==r['sha256']
+                    contenido[rubro]={k:v for k,v in r.items()if k!=detalle}
+            for datos in contenido['alzados']:
+                assert set(map(int,datos['cimas']))==set(datos['partes'])
+                assert max(datos['cimas'].values())<=datos['cima']+.002
         nombres={f['archivo'].split('/')[-1] for f in json.loads(files['geometria-visita.json'])}
         assert all(alzado['lote']+'.glb' in nombres for alzado in contenido['alzados']),nombres
     files['Territorio.json']=(json.dumps(contenido,indent=2,ensure_ascii=False)+'\n').encode()

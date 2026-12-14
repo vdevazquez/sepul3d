@@ -1,7 +1,7 @@
 {
   "blender": "4.3.2",
-  "archivos": 126,
-  "imagenes": 200,
+  "archivos": 128,
+  "imagenes": 244,
   "revisar": [],
   "bibliotecas": [
     {
@@ -1844,8 +1844,18 @@
     },
     {
       "fichero": "Arte/Villa/Estudio_Villa.blend",
-      "sha256": "7d7cfa752d6476d589e7806b131b2b5f4b7b52606cc50b83cda6e77643234988",
+      "sha256": "bdc620e88856dab7e1c37697ad6663f18f3b9cc6b031d888f4d63547d050982d",
       "imagenes": [
+        {
+          "nombre": "Teja_relieve.png",
+          "sha256": "1aee0c18d84de3ce63e9963a8721c8e3d0eee8444dc3bc6b2d65327e3565faa4",
+          "origen": "Arte/Villa/Texturas/Teja_relieve.png"
+        },
+        {
+          "nombre": "Teja_color.png",
+          "sha256": "35137e0a1b2add7922c1d4bddaeafb678ac9c84e1786aaa8dc917870696638be",
+          "origen": "Arte/Villa/Texturas/Teja_color.png"
+        },
         {
           "nombre": "SO3016.jpg",
           "sha256": "c6611cb08d63bf21cea0b5e3b18b080d2811679dea0906531b0b04f78465b43e",
@@ -1885,6 +1895,16 @@
           "nombre": "Follaje.png",
           "sha256": "cb81f54116a1d1266c70eb1de1bb4116b1d99ae56774a9ea3aaa49b7e6a9c394",
           "origen": "Arte/Villa/Vegetacion/Follaje.png"
+        },
+        {
+          "nombre": "Escarpe_relieve.png",
+          "sha256": "ec9723e0c486a71870bc57ff213dc87a915454d46f18a178d4e636669f19a9fc",
+          "origen": "Arte/Villa/Texturas/Escarpe_relieve.png"
+        },
+        {
+          "nombre": "Escarpe_color.png",
+          "sha256": "b00e67fecc2e90412ee75165ebacedb6d88c4aaf382ca700e50c05fc83b7b2df",
+          "origen": "Arte/Villa/Texturas/Escarpe_color.png"
         },
         {
           "nombre": "Corteza.png",
@@ -1948,6 +1968,222 @@
           "nombre": "Mampostería_color.png",
           "sha256": "86384d1cb7de6624f60c7bd1583779abc96a0dd1e4e6012bdd5357c25e2f1744",
           "origen": "Arte/Villa/Texturas/Mampostería_color.png"
+        }
+      ],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Villa/Ortigales_ensayo.blend",
+      "sha256": "da4c2a2318cc8102ee608f51e7e454a1b476b2c7aaaf8df7eb6d29c5a7179093",
+      "imagenes": [
+        {
+          "nombre": "Árido lavado_relieve.png",
+          "sha256": "2fb6683e1a8c286fc6ea9b781fc6e38e6ea06221beb7f7052f48063d14771ada",
+          "origen": "Arte/Villa/Texturas/Árido lavado_relieve.png"
+        },
+        {
+          "nombre": "Árido lavado_color.png",
+          "sha256": "7a5db22e01c1c3af693d1c6b2a75a5cdd4b9ba1af572e3ecca68561fe2db6320",
+          "origen": "Arte/Villa/Texturas/Árido lavado_color.png"
+        },
+        {
+          "nombre": "Teja_relieve.png",
+          "sha256": "1aee0c18d84de3ce63e9963a8721c8e3d0eee8444dc3bc6b2d65327e3565faa4",
+          "origen": "Arte/Villa/Texturas/Teja_relieve.png"
+        },
+        {
+          "nombre": "Teja_color.png",
+          "sha256": "35137e0a1b2add7922c1d4bddaeafb678ac9c84e1786aaa8dc917870696638be",
+          "origen": "Arte/Villa/Texturas/Teja_color.png"
+        },
+        {
+          "nombre": "Revoco_relieve.png",
+          "sha256": "0528afd97eee6100a48b4259ee3eae03e042e958edb23d619b33c5cde9e31ec0",
+          "origen": "Arte/Villa/Texturas/Revoco_relieve.png"
+        },
+        {
+          "nombre": "Revoco_color.png",
+          "sha256": "c410e2afd6ab498fc3560c8cb6d47d15a4005f36b2e9883bfbb33a3552cc27da",
+          "origen": "Arte/Villa/Texturas/Revoco_color.png"
+        },
+        {
+          "nombre": "Mampostería_relieve.png",
+          "sha256": "56de2aa845127a4edf199c3cd1c747d71ef1b63e95f7d01d21cc3560d4682f07",
+          "origen": "Arte/Villa/Texturas/Mampostería_relieve.png"
+        },
+        {
+          "nombre": "Mampostería_color.png",
+          "sha256": "86384d1cb7de6624f60c7bd1583779abc96a0dd1e4e6012bdd5357c25e2f1744",
+          "origen": "Arte/Villa/Texturas/Mampostería_color.png"
+        },
+        {
+          "nombre": "Mampostería clara_relieve.png",
+          "sha256": "b78ec336f2fda637f48016e80b0e64ef3c2900acd5d6ca1b74051ceadc3090fa",
+          "origen": "Arte/Villa/Texturas/Mampostería clara_relieve.png"
+        },
+        {
+          "nombre": "Mampostería clara_color.png",
+          "sha256": "7fe0a8eb73199eec9242efbc308e1ab6b9f956de752b973167e03178cdec4342",
+          "origen": "Arte/Villa/Texturas/Mampostería clara_color.png"
+        },
+        {
+          "nombre": "Firme claro_relieve.png",
+          "sha256": "22bdd449c29630fc58cfec6e7e230446b13d0739429e9b7d703f558131346750",
+          "origen": "Arte/Villa/Texturas/Firme claro_relieve.png"
+        },
+        {
+          "nombre": "Firme claro_color.png",
+          "sha256": "73e668acac93f081a1cd9efffc35cb5e2ee9a15ee5e64fa0ae6fc9ed2a556e36",
+          "origen": "Arte/Villa/Texturas/Firme claro_color.png"
+        },
+        {
+          "nombre": "Cal de pretil_relieve.png",
+          "sha256": "bdec807f1908ddeb66610d26f876b2d9d96d45a9fecf7669607e85b8651a0834",
+          "origen": "Arte/Villa/Texturas/Cal de pretil_relieve.png"
+        },
+        {
+          "nombre": "Cal de pretil_color.png",
+          "sha256": "a7dfa5dbe763f9307a9615bdb458954eb235a73f8901ddf72dd886917a0241ed",
+          "origen": "Arte/Villa/Texturas/Cal de pretil_color.png"
+        },
+        {
+          "nombre": "Adoquín de Campo_relieve.png",
+          "sha256": "ba256447d5ab5986b0337d6acc05c58bfc46d83b096850e56b4e592e512eec47",
+          "origen": "Arte/Villa/Texturas/Adoquín de Campo_relieve.png"
+        },
+        {
+          "nombre": "Adoquín de Campo_color.png",
+          "sha256": "61b58035752329cfce46a24fe945961b124d5b0bcbedbfa5e5b86b7b2f365eb6",
+          "origen": "Arte/Villa/Texturas/Adoquín de Campo_color.png"
+        }
+      ],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Villa/Pares_ensayo.blend",
+      "sha256": "5a65cc495376e54d91ae86ae80139103c21d97a34f2d36a359c4a90349cd10e6",
+      "imagenes": [
+        {
+          "nombre": "Árido lavado_relieve.png",
+          "sha256": "2fb6683e1a8c286fc6ea9b781fc6e38e6ea06221beb7f7052f48063d14771ada",
+          "origen": "Arte/Villa/Texturas/Árido lavado_relieve.png"
+        },
+        {
+          "nombre": "Árido lavado_color.png",
+          "sha256": "7a5db22e01c1c3af693d1c6b2a75a5cdd4b9ba1af572e3ecca68561fe2db6320",
+          "origen": "Arte/Villa/Texturas/Árido lavado_color.png"
+        },
+        {
+          "nombre": "Teja_relieve.png",
+          "sha256": "1aee0c18d84de3ce63e9963a8721c8e3d0eee8444dc3bc6b2d65327e3565faa4",
+          "origen": "Arte/Villa/Texturas/Teja_relieve.png"
+        },
+        {
+          "nombre": "Teja_color.png",
+          "sha256": "35137e0a1b2add7922c1d4bddaeafb678ac9c84e1786aaa8dc917870696638be",
+          "origen": "Arte/Villa/Texturas/Teja_color.png"
+        },
+        {
+          "nombre": "Sillería_relieve.png",
+          "sha256": "6fe5d9683b2e564aca4756c33eae9874bd63e6059b9535e302f831a514069bcf",
+          "origen": "Arte/Villa/Texturas/Sillería_relieve.png"
+        },
+        {
+          "nombre": "Sillería_color.png",
+          "sha256": "f560691370558c7fc4c509e5b477a579c443011a0c8ceb4fd7fc4f485e9ce873",
+          "origen": "Arte/Villa/Texturas/Sillería_color.png"
+        },
+        {
+          "nombre": "Revoco_relieve.png",
+          "sha256": "0528afd97eee6100a48b4259ee3eae03e042e958edb23d619b33c5cde9e31ec0",
+          "origen": "Arte/Villa/Texturas/Revoco_relieve.png"
+        },
+        {
+          "nombre": "Revoco_color.png",
+          "sha256": "c410e2afd6ab498fc3560c8cb6d47d15a4005f36b2e9883bfbb33a3552cc27da",
+          "origen": "Arte/Villa/Texturas/Revoco_color.png"
+        },
+        {
+          "nombre": "Peto de patio_relieve.png",
+          "sha256": "c89647249858eabbccf98e3c797615e4378535f096a2332a52bbab7f14cf8a89",
+          "origen": "Arte/Villa/Texturas/Peto de patio_relieve.png"
+        },
+        {
+          "nombre": "Peto de patio_color.png",
+          "sha256": "15f8d4ff28cd41e336be802b2d9bd29cdcb87c655f141ac58c28173090c9550c",
+          "origen": "Arte/Villa/Texturas/Peto de patio_color.png"
+        },
+        {
+          "nombre": "Parterre_relieve.png",
+          "sha256": "07dfef130f083a509fb856464fff198430cd9c2e4edf281bfffce4344ba79762",
+          "origen": "Arte/Villa/Texturas/Parterre_relieve.png"
+        },
+        {
+          "nombre": "Parterre_color.png",
+          "sha256": "528379c01d5e1f506b7feed89d23e82cd67a38ffe65c4ee02a45d9ea30d8d6a9",
+          "origen": "Arte/Villa/Texturas/Parterre_color.png"
+        },
+        {
+          "nombre": "Mampostería_relieve.png",
+          "sha256": "56de2aa845127a4edf199c3cd1c747d71ef1b63e95f7d01d21cc3560d4682f07",
+          "origen": "Arte/Villa/Texturas/Mampostería_relieve.png"
+        },
+        {
+          "nombre": "Mampostería_color.png",
+          "sha256": "86384d1cb7de6624f60c7bd1583779abc96a0dd1e4e6012bdd5357c25e2f1744",
+          "origen": "Arte/Villa/Texturas/Mampostería_color.png"
+        },
+        {
+          "nombre": "Mampostería clara_relieve.png",
+          "sha256": "b78ec336f2fda637f48016e80b0e64ef3c2900acd5d6ca1b74051ceadc3090fa",
+          "origen": "Arte/Villa/Texturas/Mampostería clara_relieve.png"
+        },
+        {
+          "nombre": "Mampostería clara_color.png",
+          "sha256": "7fe0a8eb73199eec9242efbc308e1ab6b9f956de752b973167e03178cdec4342",
+          "origen": "Arte/Villa/Texturas/Mampostería clara_color.png"
+        },
+        {
+          "nombre": "Firme claro_relieve.png",
+          "sha256": "22bdd449c29630fc58cfec6e7e230446b13d0739429e9b7d703f558131346750",
+          "origen": "Arte/Villa/Texturas/Firme claro_relieve.png"
+        },
+        {
+          "nombre": "Firme claro_color.png",
+          "sha256": "73e668acac93f081a1cd9efffc35cb5e2ee9a15ee5e64fa0ae6fc9ed2a556e36",
+          "origen": "Arte/Villa/Texturas/Firme claro_color.png"
+        },
+        {
+          "nombre": "Enlucido de nave_relieve.png",
+          "sha256": "e7eb421846ec71b692d4db72f2cb6cacd8f8e5457201e4ca0f75f8ee5f7bec2b",
+          "origen": "Arte/Villa/Texturas/Enlucido de nave_relieve.png"
+        },
+        {
+          "nombre": "Enlucido de nave_color.png",
+          "sha256": "161ffa74f2ac82aa3d99db944c626cddedd8de7aaa55b0a760fe39043b3ce0b5",
+          "origen": "Arte/Villa/Texturas/Enlucido de nave_color.png"
+        },
+        {
+          "nombre": "Asfalto_relieve.png",
+          "sha256": "63f3dc590fa36cfca59f99e43cb0e38f89315b6503207db492f0c00acfd11350",
+          "origen": "Arte/Villa/Texturas/Asfalto_relieve.png"
+        },
+        {
+          "nombre": "Asfalto_color.png",
+          "sha256": "22e71090801c5a6a3d85afdc33d1346f472ea68df553bdac6224c0344cea8407",
+          "origen": "Arte/Villa/Texturas/Asfalto_color.png"
+        },
+        {
+          "nombre": "Adoquín de Campo_relieve.png",
+          "sha256": "ba256447d5ab5986b0337d6acc05c58bfc46d83b096850e56b4e592e512eec47",
+          "origen": "Arte/Villa/Texturas/Adoquín de Campo_relieve.png"
+        },
+        {
+          "nombre": "Adoquín de Campo_color.png",
+          "sha256": "61b58035752329cfce46a24fe945961b124d5b0bcbedbfa5e5b86b7b2f365eb6",
+          "origen": "Arte/Villa/Texturas/Adoquín de Campo_color.png"
         }
       ],
       "otros": {},

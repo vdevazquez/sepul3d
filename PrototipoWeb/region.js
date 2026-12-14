@@ -4,6 +4,7 @@ import {dentroDelTramo,alturaTramo} from './niveles.js'
 // Las mismas columnas y diagonales se usan en Three, en Node y al entrar a pie.
 import {decompress} from 'fzstd'
 import capas from '../Arte/Villa/Exterior/Capas.json' with {type:'json'}
+import cubiertaNueva from '../Arte/Villa/Faldones/Capa.json' with {type:'json'}
 const abrir=d=>decompress(Uint8Array.fromBase64?Uint8Array.fromBase64(d):Uint8Array.from(atob(d),c=>c.charCodeAt(0)))
 export const lado=1197,paso=1.25,radio=747.5
 function componer(){
@@ -25,8 +26,8 @@ export function alturaVilla(x,y){
  const u=i-a,v=j-b,k=b*lado+a,g=alturasVilla
  return .01*(u+v<=1?g[k]*(1-u-v)+g[k+1]*u+g[k+lado]*v:g[k+lado+1]*(u+v-1)+g[k+1]*(1-v)+g[k+lado]*(1-u))
 }
-function reconstruir(){
- const s=abrir(capas.Cubiertas),view=new DataView(s.buffer,s.byteOffset,s.byteLength)
+function reconstruir(bloque){
+ const s=abrir(bloque),view=new DataView(s.buffer,s.byteOffset,s.byteLength)
  const i=(p,n=2)=>n===2?view.getUint16(p,true):view.getUint32(p,true)
  const total=i(2),n=i(4,4),m=i(8,4)
  let k=12,vertice=0,cara=0
@@ -57,4 +58,32 @@ function reconstruir(){
  if(vertice!==n||cara!==m||piezas.size!==total)throw Error('Recuento de cubiertas incoherente')
  return piezas
 }
-export const ampliacion=reconstruir()
+export const anteriores=reconstruir(capas.Cubiertas)
+export const usarPlanos=!(typeof location!=='undefined'&&new URLSearchParams(location.search).has('cubiertas06'))
+// La segunda capa conserva los vértices del Catastro y orienta la textura
+// por los coeficientes del plano medido. Las caras verticales van al final.
+function piezasNuevas(){
+ const casas=reconstruir(cubiertaNueva.Cubiertas)
+ const tabla=JSON.parse(new TextDecoder().decode(abrir(cubiertaNueva.Planos)))
+ const vistos=new Set()
+ for(const [id,n,planos,caras] of tabla){
+    const p=casas.get(id)
+    if(!p||vistos.has(id)||p.t.length!==n+caras.length||n<0||caras.some(i=>!planos[i]))throw Error('Faldón sin identificar en '+id)
+    vistos.add(id)
+    p.muros=p.t.splice(caras.length,n)
+    p.faldones=caras
+    p.planos=planos.map(([x,y,a])=>[x/100000,y/100000,a/1000])
+ }
+ if(casas.size!==vistos.size)throw Error('Faltan planos de cubierta')
+ return casas
+}
+export const faldones=usarPlanos?piezasNuevas():new Map()
+export const ampliacion=new Map([...anteriores,...faldones])
+// U cruza el canal. V sigue la línea de máxima pendiente, en metros reales.
+export function uvTeja(p,plano){
+ if(!plano||plano[2]<=0)return [0,0,0]
+ const [a,b,peso]=plano,m=Math.hypot(a,b)
+ if(m<.01)return [0,0,0]
+ const x=a/m,y=b/m
+ return [(p[0]*y-p[1]*x)/2.926,(p[0]*x+p[1]*y)*Math.hypot(1,m)/2.696,peso]
+}

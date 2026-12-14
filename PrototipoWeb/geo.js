@@ -1,3 +1,4 @@
+import {bordes as pasosElevados,superficiePaso,nave} from './pasarelas.js'
 import {pasoRetranqueado,peldaño} from './parches.js'
 import {cortes} from './niveles.js'
 import {alturaVilla} from './region.js'
@@ -95,9 +96,9 @@ export function closest([x,y],a,b){
  return [a[0]+u*t,a[1]+v*t]
 }
 const cells=new Map(),cell=([x,y])=>Math.floor(x/8)*1000+Math.floor(y/8)
-function add(poly,id,mode=0,top=Infinity,bottom=-Infinity){
+function add(poly,id,mode=0,top=Infinity,bottom=-Infinity,niveles=false){
  for(let i=0;i<poly.length;i++){
-   const a=poly[i],b=poly[(i+1)%poly.length],edge={a,b,id,mode,top,bottom,
+   const a=poly[i],b=poly[(i+1)%poly.length],edge={a,b,id,mode,top,bottom,niveles,
      x0:Math.min(a[0],b[0]),x1:Math.max(a[0],b[0]),y0:Math.min(a[1],b[1]),y1:Math.max(a[1],b[1])}
   if(!dist(a,b))continue
   for(let x=Math.floor((Math.min(a[0],b[0])-2)/8);x<=Math.floor((Math.max(a[0],b[0])+2)/8);x++)
@@ -110,7 +111,8 @@ function add(poly,id,mode=0,top=Infinity,bottom=-Infinity){
 }
 // El retranqueo de la puerta cambia únicamente el contacto a la altura de los pies.
 // Se conservan la huella DGC, el contorno en el mapa y las cubiertas originales.
-parts.forEach(([,rings],i)=>rings.forEach((poly,j)=>add(extendida&&i===pasoRetranqueado.id&&j===0?pasoRetranqueado.limite:poly,i,i===591?-1:0)))
+const retranqueos=new Map([pasoRetranqueado,nave].map(p=>[p.id,p.limite]))
+parts.forEach(([,rings],i)=>rings.forEach((poly,j)=>add(extendida&&j===0?(retranqueos.get(i)??poly):poly,i,i===591?-1:0)))
 extra.forEach(poly=>add(poly,586,1))
 bancos.forEach(({puntos,alto})=>add(puntos,551,1,height(puntos[0])+alto))
 contornos.forEach(({puntos,alto,id,Zsuperior,Zinferior})=>add(puntos,id,1,Zsuperior??height(puntos[0])+alto,Zinferior))
@@ -142,6 +144,7 @@ export const invadido=(p,r)=>enCierre(p,r)||apoyos.some(a=>p[0]>=a.x0-r&&p[0]<=a
  &&(a.Zinferior==null||height(p)+1.84>=a.Zinferior)&&roza(p,a.puntos,r))
 // Evita que la cápsula atraviese o escale la cara casi vertical.
 // Restricción bidireccional del talud, sin cerrar el eje de la calzada.
+if(extendida)pasosElevados((par,id,superior,inferior)=>add(par,id,0,superior,inferior,true))
 if(extendida)for(const par of cortes)add(par,'SanBartolome')
 if(usarNube){
  const lines=roturas.secciones.filter(p=>p.integrar).map(p=>p.pie)
@@ -149,7 +152,7 @@ if(usarNube){
 }
 export const stairs=roads.filter(a=>a[1]==='steps').map(a=>path(a[2]))
 export const onStairs=p=>stairs.some(line=>line.near(p).d<1.12)
-export function wall(p,radio=.3,lab=false,z=-Infinity){
+export function wall(p,radio=.3,lab=false,z=-Infinity,pisada=null){
  let best=radio,hit=null,cota
  for(const e of cells.get(cell(p))||[]){
    // Una celda llega a reunir decenas de secciones cortas de un mismo murete.
@@ -157,8 +160,12 @@ export function wall(p,radio=.3,lab=false,z=-Infinity){
    const margen=best+1e-8
    if(e.x0>p[0]+margen||e.x1<p[0]-margen||e.y0>p[1]+margen||e.y1<p[1]-margen)continue
    if(z>e.top+.13)continue
+   if(e.niveles&&z===-Infinity){
+      const h=pisada?.z??height(p)
+      if(h>e.top+.12||h+1.84<e.bottom)continue
+   }
    if(e.mode&&(lab?e.mode<0:e.mode>0))continue
-   if(e.bottom!==-Infinity&&(z===-Infinity?(cota??=height(p)+1.84):z+.19)<e.bottom)continue
+   if(!(e.niveles&&z===-Infinity)&&e.bottom!==-Infinity&&(z===-Infinity?(cota??=height(p)+1.84):z+.19)<e.bottom)continue
    const c=closest(p,e.a,e.b),d=dist(c,p)
    if(d<best){best=d;hit={d,c,id:e.id}}
  }
@@ -232,13 +239,13 @@ export function nearObstacle(p,[o,r,h,box],radius){
  return d<radius?{d,c:[o[0]+dx*a+dy*b,o[1]+dx*b-dy*a],reach:radius}:null
 }
 // Contacto continuo por subpasos. Se mantienen las coordenadas de los muros.
-export function move(a,b,r,lab,obstacles=[],animal=false){
+export function move(a,b,r,lab,obstacles=[],animal=false,nivel=null){
  const n=Math.max(1,Math.ceil(dist(a,b)/.09)),dx=(b[0]-a[0])/n,dy=(b[1]-a[1])/n
  let p=a
  for(let i=0;i<n;i++){
    let c=[p[0]+dx,p[1]+dy]
    for(let j=0;j<4;j++){
-    let h=wall(c,r,lab)
+    let h=wall(c,r,lab,-Infinity,nivel)
     let reach=r
     if(!h)for(const item of obstacles){
      const collision=nearObstacle(c,item,r)
@@ -249,10 +256,14 @@ export function move(a,b,r,lab,obstacles=[],animal=false){
    }
    const largo=dist(p,c)
    if(Math.max(...c.map(Math.abs))>746||largo>.18)break
-   const dz=Math.abs(height(p)-height(c))
+   const previo=nivel?.z??height(p),suelo=height(c)
+   const apoyo=nivel&&superficiePaso(c,previo,suelo)
+   const h=apoyo?.z??suelo
+   const dz=Math.abs(previo-h)
    if(dz>Math.max(.09,largo*1.15)&&!(extendida&&lab&&!animal&&peldaño(p,c,dz)))break
-   if(wall(c,r-.0005,lab)||animal&&onStairs(c)||obstacles.some(item=>nearObstacle(c,item,r-.0005)))break
+   if(wall(c,r-.0005,lab,-Infinity,apoyo)||animal&&onStairs(c)||obstacles.some(item=>nearObstacle(c,item,r-.0005)))break
    p=c
+   if(nivel){nivel.z=h;nivel.id=apoyo?.id??null}
  }
  return p
 }

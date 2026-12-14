@@ -1,0 +1,15 @@
+{
+  "modelos": 36,
+  "con_trama": 35,
+  "paños": 248,
+  "orientados": 12722,
+  "solo_color": 175,
+  "triangulos": 90946,
+  "area": 7855.185489717605,
+  "area_uv": 7848.035948435,
+  "aristas": 38166,
+  "peor_uv_m": 0.000010998059782917685,
+  "merma_relativa_p95": 0.013133594668982895,
+  "merma_relativa_maxima": 0.06130121234697883,
+  "sha256": "882508876ecc57af50452fad0eb58fecbd177b8def04e2733a60d0e46eb15b67"
+}

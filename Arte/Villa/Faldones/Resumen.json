@@ -1,0 +1,29 @@
+{
+  "piezas": 397,
+  "revisadas": {
+    "B": 193,
+    "D": 176,
+    "F": 6,
+    "E": 22
+  },
+  "m2": {
+    "B": 11569.7139,
+    "D": 16323.6149,
+    "F": 1224.411,
+    "E": 682.8326
+  },
+  "m2_totales": 29800.572,
+  "descartes": {
+    "173": "Holgura o proyección de planta"
+  },
+  "m2_teja": 26266.713,
+  "partes_con_teja": 356,
+  "planos": 911,
+  "triangulos": 3984,
+  "medianeras": 479,
+  "anexos": 8,
+  "testigos": 632527,
+  "holgura_minima": 0.40295,
+  "sha256": "5720821bb0740c22318ffc6939f2c0d0d3afa25d0fa8dcb24cdc74c786f68a15",
+  "bytes": 73725
+}

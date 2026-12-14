@@ -101,10 +101,10 @@
     {
       "ruta": "Blender/Territorio.zip",
       "grupo": "blender",
-      "bytes": 136307750,
-      "sha256": "7f3a81270366b02d26cd665d8acd8333fb688ec5ab5d154ab8f9069ba43c50f4",
+      "bytes": 161334311,
+      "sha256": "7a4fb50b174e2e3cda1e99ebc6e05a8e41dce16d08786883d3581e5773ea1e51",
       "dividido": true,
-      "archivos": 24
+      "archivos": 38
     },
     {
       "ruta": "Evidencias/Alfonso.zip",
@@ -429,10 +429,10 @@
     {
       "ruta": "Datos/Arquitectura.zip",
       "grupo": "web",
-      "bytes": 30563289,
-      "sha256": "12ceb53b02411e90403a44452e83f224daa7c31869d74aab3ecd01616dd8c3f2",
+      "bytes": 32978395,
+      "sha256": "65059d434fd68a338e3089d1bf858229e8752235144e3bd8d9ec3660a5a8c772",
       "dividido": true,
-      "archivos": 58
+      "archivos": 61
     },
     {
       "ruta": "Datos/Cartografia.zip",
@@ -469,8 +469,8 @@
     {
       "ruta": "Datos/Lectura.zip",
       "grupo": "web",
-      "bytes": 1552084,
-      "sha256": "365116295ff0e8b02b37ca91b8bcd1548a691012d829ec4e3ebc9e4f4a74fbe2",
+      "bytes": 1670249,
+      "sha256": "59ed64b1a65bb1e063db13df733facfe66162a141818c6b3e0b46260668531e0",
       "dividido": false,
       "archivos": 2
     },

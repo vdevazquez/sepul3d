@@ -1,5 +1,6 @@
 import {decompress} from 'fzstd'
 import {transponer} from './columnas.js'
+import {orientar} from './sectores.js'
 import {lotes} from './lotes.js'
 import plaza821 from '../Arte/Referencias/Plaza821_ensayo.glb'
 import este834 from '../Arte/Referencias/Plaza834_ensayo.glb'
@@ -7,8 +8,8 @@ import {superficie} from './materiales.js'
 import carcel from '../Arte/Geometria/Carcel_ensayo.glb'
 import trigo from '../Arte/Referencias/Trigo_ensayo.glb'
 import norte from '../Arte/Geometria/Norte_ensayo.glb'
-import sectores from '../Arte/Geometria/Techos/Casco_2025.glb'
-import cubiertas from '../Arte/Geometria/Techos/partes.json' with {type:'json'}
+import sectores from '../Arte/Villa/Casco/Casco_2025.glb'
+import cubiertas from '../Arte/Villa/Casco/partes.json' with {type:'json'}
 // El ensayo de poniente incluye la nave y la torre. El levante se carga aparte.
 import salvador from '../Arte/Subida/Poniente/Salvador_H06.glb'
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js'
@@ -33,7 +34,7 @@ export function cargar(scene){
  const result={},loader=new GLTFLoader()
  let estacion=scene.children.length
  const verificar=new URLSearchParams(location.search).has('verificar')
- if(verificar)window.sumasGLB={}
+ if(verificar){window.sumasGLB={};window.acabadosVilla={canales:[],casco:[]}}
  for(const [id,url] of Object.entries(piezas)){
   if(url===true)continue
   edificiosListos.push((async()=>{
@@ -46,7 +47,16 @@ export function cargar(scene){
   }
   const model=await loader.parseAsync(bin,'')
    let object=model.scene
-   object.traverse(m=>{if(m.isMesh){m.castShadow=m.receiveShadow=true;m.userData.fija='pared';superficie(m)}})
+   object.traverse(m=>{
+     if(!m.isMesh)return
+     m.castShadow=m.receiveShadow=true;m.userData.fija='pared'
+     if(url===sectores)orientar(m)
+     superficie(m)
+     if(verificar){
+       if(m.userData.orientacion)window.acabadosVilla.casco.push(m.userData.orientacion)
+       if(m.userData.canales)window.acabadosVilla.canales.push(m.userData.canales)
+     }
+   })
    object.visible=false;object.name='Estudio_'+id;scene.add(object)
    // Se mantiene la arquitectura delante del reparto en el orden de dibujo de sombras.
    scene.children.splice(estacion++,0,scene.children.pop());result[id]=object;window.dispatchEvent(new Event('modeloPreparado'))

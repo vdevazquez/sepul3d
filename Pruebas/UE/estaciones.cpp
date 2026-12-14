@@ -4,6 +4,14 @@
 constexpr int Ancho=320,Alto=180;
 constexpr double Cerca=4.;
 
+// La numeración de los materiales empieza en 30000. Reservar un segundo
+// intervalo para los sectores del borde añadidos tras la cara 19999.
+inline Id CodigoBorde(std::uint32_t Numero)
+{
+    assert(Numero<37536);
+    return Id(Numero+(Numero<20000?10000:28000));
+}
+
 struct Pixel
 {
     double Inversa=0.;
@@ -61,7 +69,7 @@ struct Proyeccion
                 const double U=B.X*C.Y-B.Y*C.X,V=C.X*A.Y-C.Y*A.X,W=A.X*B.Y-A.Y*B.X,D=U+V+W;
                 if (std::abs(D)<1.e-10 || U/D< -1.e-9 || V/D< -1.e-9 || W/D< -1.e-9) continue;
                 const double Z=(U*A.Z+V*B.Z+W*C.Z)/D;
-                if (Z>=Cerca && R.Inversa<1./Z) R={1./Z,S.Pieza==2?Id(10000+S.Numero[I/3]):S.Pieza};
+                if (Z>=Cerca && R.Inversa<1./Z) R={1./Z,S.Pieza==2?CodigoBorde(S.Numero[I/3]):S.Pieza};
             }
         }
         return R;
@@ -118,7 +126,7 @@ struct Proyeccion
             Local.reserve(S.Vertices.size());
             for (const P V:S.Vertices) Local.push_back(Convertir(V));
             for (std::size_t I=0;I<S.Indices.size();I+=3)
-                Cara(M,S.Pieza==2?Id(10000+S.Numero[I/3]):S.Pieza,
+                Cara(M,S.Pieza==2?CodigoBorde(S.Numero[I/3]):S.Pieza,
                      Local[S.Indices[I]],Local[S.Indices[I+1]],Local[S.Indices[I+2]]);
         }
     }

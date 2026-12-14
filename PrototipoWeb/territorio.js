@@ -1,3 +1,4 @@
+import {puestos,rotulo} from './pasarelas.js'
 import campo from '../Arte/Villa/LaPena/Rotulo.json' with {type:'json'}
 import alzados from '../Arte/Villa/Exterior/Alzados.json' with {type:'json'}
 import {ampliacion} from './region.js'
@@ -6,7 +7,7 @@ import {ampliacion} from './region.js'
 import {parts,heights,height,extendida,area,move,wall,fixedObstacles,nearObstacle,dist,roads,main,hill,arranqueSubida,closest,clamp} from './geo.js'
 import {fichas,codigo,cerca} from './tramos.js'
 import {geografica} from './direccion.js'
-import cubiertas from '../Arte/Geometria/Techos/partes.json' with {type:'json'}
+import cubiertas from '../Arte/Villa/Casco/partes.json' with {type:'json'}
 import referencias from '../BaseOriginal/Base_Sepulveda/Hitos_OSM.json' with {type:'json'}
 const d=Math.PI/180
 const h=n=>[referencias[n][1],referencias[n][2]]
@@ -35,7 +36,8 @@ export const sitios=[
  ['Campo de la Virgen · Rampa',[-72.30336,495.786],40,42,146,[-71.77510,500.19352],-3.01690,.011],
  ['Plaza del Castrón',[-83.73,552.37],61,43,9,[-85.33,534.01],.098,.131],
  ['Castrón · Portales 1 y 3',[-91.7,556.7],41,46,-59,[-86.327984,534.579453],-.645970,.18758],
- ['Castrón · Portales 2 y 4',[-74.36,554.07],41,46,54,[-90.229301,535.420802],.940424,.15776]
+ ['Castrón · Portales 2 y 4',[-74.36,554.07],41,46,54,[-90.229301,535.420802],.940424,.15776],
+ ...puestos
 ]
 export const enPlano=(p,r)=> {
  let si=false
@@ -45,7 +47,9 @@ export const enPlano=(p,r)=> {
  }
  return si
 }
-export function zonaVisita(p){
+export function zonaVisita(p,nivel){
+ const calle=rotulo(p,nivel)
+ if(calle)return calle
  if(p[1]>445&&p[1]<514&&p[0]>-120&&p[0]<-63&&enPlano(p,campo.limite))return campo.nombre
  if(p[1]>532&&p[1]<574&&p[0]>-96&&p[0]<-70&&enPlano(p,[[-94.44,533.63],[-89.68,573.41],[-72.38,570.76],[-76.96,531.45]]))return 'Plaza del Castrón'
  return area(p)
@@ -63,7 +67,7 @@ export function cartografia(){
   const a=anillos[0],x=a.map(p=>p[0]),y=a.map(p=>p[1]),fs=porParte[id]
   const conFrente=fs.filter(f=>f.estado===1),verificados=fs.filter(f=>f.estado===2)
   const estado=verificados.length?3:conFrente.length?2:techos.has(id)?1:0
-  return {id,estado,parte:'Parte_'+codigo(id),cima:extra.get(id)?.cima,plantas,anillos,fs,conFrente,verificados,
+  return {id,estado,parte:'Parte_'+codigo(id),cima:extra.get(id)?.cimas?.[id]??extra.get(id)?.cima,plantas,anillos,fs,conFrente,verificados,
    min:[Math.min(...x),Math.min(...y)],max:[Math.max(...x),Math.max(...y)]}
  })
  const dentro=(p,b)=>p[0]>=b.min[0]&&p[0]<=b.max[0]&&p[1]>=b.min[1]&&p[1]<=b.max[1]&&enPlano(p,b.anillos[0])&&!b.anillos.slice(1).some(r=>enPlano(p,r))
@@ -75,7 +79,7 @@ export function cartografia(){
 }
 export const terreno=p=>Math.max(...p.map(Math.abs))<=745
 export const direccion=a=>[Math.sin(a),Math.cos(a)]
-export const aUTM=p=>[437250+p[0],4572050+p[1],900+height(p)]
+export const aUTM=(p,z)=>[437250+p[0],4572050+p[1],900+(z??height(p))]
 export const origenLibre=(lugar=0)=>sitios[lugar][1].slice()
 export function visitaLibre(carta){
  const r=.275
@@ -121,9 +125,17 @@ export function visitaLibre(carta){
  }
  function pie(p=e.centro,preferir=false){
    const punto=preferir&&sitios[e.lugar]?.[5]
+   // Volver de un vuelo vertical conserva también el punto de la acera.
+   // Volver al eje OSM perdería el lateral de la calle o el patio visitado.
+   // Comprobar de nuevo la ocupación si se activaron coches o árboles.
+   if(e.lugar===-1&&e.pie&&dist(e.pie,p)<.005&&e.apoyo&&
+      !wall(e.pie,r-.0005,true,-Infinity,e.apoyo)&&!fijos.some(o=>nearObstacle(e.pie,o,r-.0005))){
+     Object.assign(e,{modo:'pie',capa:'modelo',seleccion:null,velocidad:[0,0],desplazamiento:0})
+     return true
+   }
    const q=punto&&libre(punto)?{p:punto,a:sitios[e.lugar][6],l:0,pitch:sitios[e.lugar][7]}:calle(p)
    if(!q)return false
-   Object.assign(e,{pie:q.p.slice(),rumbo:q.a,modo:'pie',capa:'modelo',seleccion:null,desplazamiento:q.l,velocidad:[0,0],inclinacion:q.pitch??.03})
+   Object.assign(e,{apoyo:{id:null,z:height(q.p)},pie:q.p.slice(),rumbo:q.a,modo:'pie',capa:'modelo',seleccion:null,desplazamiento:q.l,velocidad:[0,0],inclinacion:q.pitch??.03})
    return true
  }
  function subir(){
@@ -151,8 +163,9 @@ export function visitaLibre(carta){
    const a=e.velocidad,b=Math.hypot(u-a[0],v-a[1]),t=b?Math.min(1,dt*((x||y)?6:9.6)/b):0
    a[0]+=(u-a[0])*t;a[1]+=(v-a[1])*t
    if(Math.hypot(...a)<1e-5)return
-   const p=e.pie,c=move(p,[p[0]+a[0]*dt,p[1]+a[1]*dt],r,true,fijos)
-   if(terreno(c))e.pie=c
+   const p=e.pie,nivel={z:e.apoyo?.id?e.apoyo.z:height(p)}
+   const c=move(p,[p[0]+a[0]*dt,p[1]+a[1]*dt],r,true,fijos,false,nivel)
+   if(terreno(c)){e.pie=c;e.apoyo=nivel}
  }
  function detalle(p){
    const b=carta.buscarParte(p)
@@ -163,7 +176,7 @@ export function visitaLibre(carta){
  }
  function registro(){
    const p=e.modo==='aire'?e.centro:e.pie
-   return {...e,seleccion:e.seleccion&&{p:e.seleccion.p,parte:e.seleccion.b?.parte,tramo:e.seleccion.tramo},utm:aUTM(p),latlon:geografica(p),zona:zonaVisita(p)}
+   return {...e,seleccion:e.seleccion&&{p:e.seleccion.p,parte:e.seleccion.b?.parte,tramo:e.seleccion.tramo},utm:aUTM(p,e.modo==='pie'&&e.apoyo?.id?e.apoyo.z:undefined),latlon:geografica(p),zona:zonaVisita(p,e.modo==='pie'?e.apoyo:null),apoyo:e.modo==='pie'?e.apoyo:null}
  }
  lugar(0)
  return {e,capas,registro,detalle,libre,calle,pie,subir,lugar,mover,paso}

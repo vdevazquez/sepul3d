@@ -12,11 +12,15 @@
     "Estudio_Sepulveda.blend": "d9477c7dc6ed4df508050c1d1214f0ba7de8355c5a01313c8f8ce31b24483f96",
     "Castron_ensayo.blend": "9e701a4b8ae230c9fc73b83a56e0277f7d95043321487f5e524766d9fb861165",
     "Figon_ensayo.blend": "26e009628bda6bc0c3524261636f086d326d58965c0151a6e64f44b70fc61176",
+    "Ortigales_ensayo.blend": "da4c2a2318cc8102ee608f51e7e454a1b476b2c7aaaf8df7eb6d29c5a7179093",
+    "Pares_ensayo.blend": "5a65cc495376e54d91ae86ae80139103c21d97a34f2d36a359c4a90349cd10e6",
     "Pena_ensayo.blend": "be84acf271fb6c0f2787ad01d0b1db679b3dc9f6a0d967e618856296230e898e"
   },
   "texturas": {
     "Campo2500.jpg": "25abd09aa1318e943ac675cd38ec42ee4a28d1abfdcdb33e3dcc0d9230a1e892",
     "Corteza.png": "01c3f70a14fbb793ef9c5db77b7eb9a3ba508b4173cd17c948bec4a6e8da5fea",
+    "Escarpe_color.png": "b00e67fecc2e90412ee75165ebacedb6d88c4aaf382ca700e50c05fc83b7b2df",
+    "Escarpe_relieve.png": "ec9723e0c486a71870bc57ff213dc87a915454d46f18a178d4e636669f19a9fc",
     "Follaje.png": "cb81f54116a1d1266c70eb1de1bb4116b1d99ae56774a9ea3aaa49b7e6a9c394",
     "NE3016.jpg": "bdff19f62d7bb18bea52102a69010d1c371e1476343c6a4c912dac5562e1e80e",
     "NO3016.jpg": "46a8a5058a63172f2ad80aefceb31077049efcb9b7703846465f4877672cd588",
@@ -24,13 +28,15 @@
     "Revoco_color.png": "c410e2afd6ab498fc3560c8cb6d47d15a4005f36b2e9883bfbb33a3552cc27da",
     "Revoco_relieve.png": "0528afd97eee6100a48b4259ee3eae03e042e958edb23d619b33c5cde9e31ec0",
     "SE3016.jpg": "32a1f4a351af8940d22801edceb88a9f02745e4df149611472211d69ae9a0c40",
-    "SO3016.jpg": "c6611cb08d63bf21cea0b5e3b18b080d2811679dea0906531b0b04f78465b43e"
+    "SO3016.jpg": "c6611cb08d63bf21cea0b5e3b18b080d2811679dea0906531b0b04f78465b43e",
+    "Teja_color.png": "35137e0a1b2add7922c1d4bddaeafb678ac9c84e1786aaa8dc917870696638be",
+    "Teja_relieve.png": "1aee0c18d84de3ce63e9963a8721c8e3d0eee8444dc3bc6b2d65327e3565faa4"
   },
   "censo": {
     "partes": 1123,
-    "de_estudio": 195,
-    "cubiertas": 340,
-    "volumenes": 588
+    "de_estudio": 199,
+    "cubiertas": 541,
+    "volumenes": 383
   },
   "lotes": [
     {
@@ -53,12 +59,6 @@
     },
     {
       "archivo": "Estudio_Sepulveda.blend",
-      "coleccion": "04 · Cubiertas de ensayo 2025",
-      "objetos": 30,
-      "triangulos": 28516
-    },
-    {
-      "archivo": "Estudio_Sepulveda.blend",
       "coleccion": "03 · Estudios fotográficos",
       "objetos": 231,
       "triangulos": 1068102
@@ -74,6 +74,18 @@
       "coleccion": "01 · Modelo provisional",
       "objetos": 7,
       "triangulos": 26100
+    },
+    {
+      "archivo": "Ortigales_ensayo.blend",
+      "coleccion": "01 · Modelo provisional",
+      "objetos": 12,
+      "triangulos": 48324
+    },
+    {
+      "archivo": "Pares_ensayo.blend",
+      "coleccion": "01 · Modelo provisional",
+      "objetos": 16,
+      "triangulos": 43344
     },
     {
       "archivo": "Pena_ensayo.blend",
@@ -712,13 +724,463 @@
       ],
       "tipo": "PERSP",
       "lente_mm": 22.56871795654297
+    },
+    {
+      "nombre": "V21 · Plaza de Ortigales",
+      "xyz": [
+        120.8472900390625,
+        88.96112823486328,
+        125.098876953125
+      ],
+      "direccion": [
+        -0.5620639324188232,
+        -0.3118653893470764,
+        -0.7660444378852844
+      ],
+      "tipo": "PERSP",
+      "lente_mm": 25.158523559570312
+    },
+    {
+      "nombre": "P21 · Plaza de Ortigales",
+      "xyz": [
+        51.42443792779429,
+        83.83198989543169,
+        66.98361731502041
+      ],
+      "direccion": [
+        0.7734300494194031,
+        -0.6281707882881165,
+        0.08489768952131271
+      ],
+      "tipo": "PERSP",
+      "lente_mm": 22.56871795654297
+    },
+    {
+      "nombre": "V22 · Alfonso VI · Pasarelas",
+      "xyz": [
+        32.1850700378418,
+        49.798561096191406,
+        110.6122817993164
+      ],
+      "direccion": [
+        0.5221084356307983,
+        0.15503080189228058,
+        -0.8386706113815308
+      ],
+      "tipo": "PERSP",
+      "lente_mm": 25.158523559570312
+    },
+    {
+      "nombre": "P22 · Alfonso VI · Pasarelas",
+      "xyz": [
+        32.07214252935447,
+        70.89192860950166,
+        75.94918716480885
+      ],
+      "direccion": [
+        0.9982008934020996,
+        -0.04074569419026375,
+        -0.04398580268025398
+      ],
+      "tipo": "PERSP",
+      "lente_mm": 22.56871795654297
+    },
+    {
+      "nombre": "V23 · Ortigales · Paso inferior",
+      "xyz": [
+        61.178306579589844,
+        28.442895889282227,
+        100.98824310302734
+      ],
+      "direccion": [
+        0.23560696840286255,
+        0.4746617376804352,
+        -0.8480480909347534
+      ],
+      "tipo": "PERSP",
+      "lente_mm": 25.158523559570312
+    },
+    {
+      "nombre": "P23 · Ortigales · Paso inferior",
+      "xyz": [
+        88.8833167628943,
+        34.54662496407202,
+        67.01252410144959
+      ],
+      "direccion": [
+        -0.7741648554801941,
+        0.60099858045578,
+        0.19866932928562164
+      ],
+      "tipo": "PERSP",
+      "lente_mm": 22.56871795654297
+    },
+    {
+      "nombre": "V24 · Ortigales · Rampa",
+      "xyz": [
+        47.72462844848633,
+        -1.1863560676574707,
+        123.65424346923828
+      ],
+      "direccion": [
+        0.21149836480617523,
+        0.6747358441352844,
+        -0.7071067690849304
+      ],
+      "tipo": "PERSP",
+      "lente_mm": 25.158523559570312
+    },
+    {
+      "nombre": "P24 · Ortigales · Rampa",
+      "xyz": [
+        84.77005966861532,
+        34.490803137125155,
+        67.1629458823576
+      ],
+      "direccion": [
+        -0.7742741107940674,
+        0.6098170876502991,
+        0.16918234527111053
+      ],
+      "tipo": "PERSP",
+      "lente_mm": 22.56871795654297
+    },
+    {
+      "nombre": "V25 · Alfonso VI · Acceso 23",
+      "xyz": [
+        74.22356414794922,
+        28.66595458984375,
+        88.29120635986328
+      ],
+      "direccion": [
+        0.47166410088539124,
+        0.2415519803762436,
+        -0.8480480909347534
+      ],
+      "tipo": "PERSP",
+      "lente_mm": 25.158523559570312
+    },
+    {
+      "nombre": "P25 · Alfonso VI · Acceso 23",
+      "xyz": [
+        84.869738464295,
+        32.48613006210972,
+        71.4667493815392
+      ],
+      "direccion": [
+        0.5982039570808411,
+        0.7737547755241394,
+        0.20845989882946014
+      ],
+      "tipo": "PERSP",
+      "lente_mm": 22.56871795654297
+    },
+    {
+      "nombre": "V26 · Alfonso VI · Acceso 7",
+      "xyz": [
+        34.57471466064453,
+        61.13865280151367,
+        90.10576629638672
+      ],
+      "direccion": [
+        0.43229249119758606,
+        0.18310347199440002,
+        -0.8829476237297058
+      ],
+      "tipo": "PERSP",
+      "lente_mm": 25.158523559570312
+    },
+    {
+      "nombre": "P26 · Alfonso VI · Acceso 7",
+      "xyz": [
+        45.727800071471044,
+        65.03532949700174,
+        74.28020970122907
+      ],
+      "direccion": [
+        0.5982039570808411,
+        0.7737547755241394,
+        0.20845989882946014
+      ],
+      "tipo": "PERSP",
+      "lente_mm": 22.56871795654297
+    },
+    {
+      "nombre": "V27 · Alfonso VI · Acceso 3",
+      "xyz": [
+        15.079655647277832,
+        91.97103118896484,
+        98.2928466796875
+      ],
+      "direccion": [
+        0.5477378368377686,
+        -0.2132480889558792,
+        -0.8090169429779053
+      ],
+      "tipo": "PERSP",
+      "lente_mm": 25.158523559570312
+    },
+    {
+      "nombre": "P27 · Alfonso VI · Acceso 3",
+      "xyz": [
+        29.635780347366094,
+        78.34220840225285,
+        75.8063116639099
+      ],
+      "direccion": [
+        0.6108767986297607,
+        0.7901465892791748,
+        0.04997916892170906
+      ],
+      "tipo": "PERSP",
+      "lente_mm": 22.56871795654297
+    },
+    {
+      "nombre": "V28 · El Vado · Testero",
+      "xyz": [
+        -3.1915881633758545,
+        121.42974090576172,
+        101.53624725341797
+      ],
+      "direccion": [
+        0.6682879328727722,
+        -0.41755491495132446,
+        -0.6156614422798157
+      ],
+      "tipo": "PERSP",
+      "lente_mm": 25.158523559570312
+    },
+    {
+      "nombre": "P28 · El Vado · Testero",
+      "xyz": [
+        16.40432470972796,
+        107.94637687071712,
+        74.63394009187729
+      ],
+      "direccion": [
+        0.9028704762458801,
+        -0.4199819266796112,
+        -0.0918702706694603
+      ],
+      "tipo": "PERSP",
+      "lente_mm": 22.56871795654297
+    },
+    {
+      "nombre": "V29 · Alfonso VI 2 · Arcos",
+      "xyz": [
+        47.02290725708008,
+        75.54373931884766,
+        97.61578369140625
+      ],
+      "direccion": [
+        -0.12222513556480408,
+        -0.6709566712379456,
+        -0.7313535809516907
+      ],
+      "tipo": "PERSP",
+      "lente_mm": 25.158523559570312
+    },
+    {
+      "nombre": "P29 · Alfonso VI 2 · Arcos",
+      "xyz": [
+        34.97406878614068,
+        68.31722672922993,
+        75.59110810086256
+      ],
+      "direccion": [
+        0.23698849976062775,
+        -0.9686185717582703,
+        -0.07492970675230026
+      ],
+      "tipo": "PERSP",
+      "lente_mm": 22.56871795654297
+    },
+    {
+      "nombre": "V30 · Alfonso VI 4 · Escalera",
+      "xyz": [
+        56.42849349975586,
+        62.6939811706543,
+        91.11087799072266
+      ],
+      "direccion": [
+        -0.2744255065917969,
+        -0.6102675199508667,
+        -0.7431448698043823
+      ],
+      "tipo": "PERSP",
+      "lente_mm": 25.158523559570312
+    },
+    {
+      "nombre": "P30 · Alfonso VI 4 · Escalera",
+      "xyz": [
+        50.82612185834131,
+        56.36760424999927,
+        74.0883660482627
+      ],
+      "direccion": [
+        -0.32720932364463806,
+        -0.9443756937980652,
+        0.03299400955438614
+      ],
+      "tipo": "PERSP",
+      "lente_mm": 22.56871795654297
+    },
+    {
+      "nombre": "V31 · Alfonso VI 6 · Taller",
+      "xyz": [
+        95.39264678955078,
+        36.88349533081055,
+        94.06712341308594
+      ],
+      "direccion": [
+        -0.7282129526138306,
+        -0.1982235312461853,
+        -0.6560589671134949
+      ],
+      "tipo": "PERSP",
+      "lente_mm": 25.158523559570312
+    },
+    {
+      "nombre": "P31 · Alfonso VI 6 · Taller",
+      "xyz": [
+        78.38320899642659,
+        28.492411811847834,
+        71.54752906957171
+      ],
+      "direccion": [
+        -0.991874098777771,
+        -0.10133365541696548,
+        0.07692393660545349
+      ],
+      "tipo": "PERSP",
+      "lente_mm": 22.56871795654297
+    },
+    {
+      "nombre": "V32 · Alfonso VI · Acceso 4",
+      "xyz": [
+        53.40057373046875,
+        56.84267044067383,
+        84.83417510986328
+      ],
+      "direccion": [
+        -0.08853264153003693,
+        -0.5952675342559814,
+        -0.7986354231834412
+      ],
+      "tipo": "PERSP",
+      "lente_mm": 25.158523559570312
+    },
+    {
+      "nombre": "P32 · Alfonso VI · Acceso 4",
+      "xyz": [
+        54.206839546971665,
+        49.70782550669391,
+        73.7455912314464
+      ],
+      "direccion": [
+        -0.6039260029792786,
+        -0.7811560034751892,
+        0.15833090245723724
+      ],
+      "tipo": "PERSP",
+      "lente_mm": 22.56871795654297
+    },
+    {
+      "nombre": "V33 · Alfonso VI · Portón 6",
+      "xyz": [
+        81.07967376708984,
+        29.79464340209961,
+        83.12266540527344
+      ],
+      "direccion": [
+        -0.6599960327148438,
+        -0.11018708348274231,
+        -0.7431447505950928
+      ],
+      "tipo": "PERSP",
+      "lente_mm": 25.158523559570312
+    },
+    {
+      "nombre": "P33 · Alfonso VI · Portón 6",
+      "xyz": [
+        75.49677818804614,
+        28.921491278184927,
+        71.68089891060816
+      ],
+      "direccion": [
+        -0.9819048047065735,
+        -0.17788726091384888,
+        0.0649542361497879
+      ],
+      "tipo": "PERSP",
+      "lente_mm": 22.56871795654297
+    },
+    {
+      "nombre": "V34 · Alfonso VI 6 · Costado",
+      "xyz": [
+        80.28904724121094,
+        32.07484817504883,
+        90.04048919677734
+      ],
+      "direccion": [
+        -0.4462295472621918,
+        -0.36037352681159973,
+        -0.8191520571708679
+      ],
+      "tipo": "PERSP",
+      "lente_mm": 25.158523559570312
+    },
+    {
+      "nombre": "P34 · Alfonso VI 6 · Costado",
+      "xyz": [
+        74.04449109896468,
+        28.51609738221787,
+        71.78936877908053
+      ],
+      "direccion": [
+        -0.6396996378898621,
+        -0.7686086893081665,
+        0.0049999793991446495
+      ],
+      "tipo": "PERSP",
+      "lente_mm": 22.56871795654297
+    },
+    {
+      "nombre": "V35 · Alfonso VI 2 · Garaje",
+      "xyz": [
+        39.47994613647461,
+        68.68229675292969,
+        89.7873306274414
+      ],
+      "direccion": [
+        -0.17770923674106598,
+        -0.6037080883979797,
+        -0.7771461009979248
+      ],
+      "tipo": "PERSP",
+      "lente_mm": 25.158523559570312
+    },
+    {
+      "nombre": "P35 · Alfonso VI 2 · Garaje",
+      "xyz": [
+        37.941012499296924,
+        58.99681740329564,
+        74.8698589895959
+      ],
+      "direccion": [
+        -0.2682894468307495,
+        -0.9623787999153137,
+        0.04298675060272217
+      ],
+      "tipo": "PERSP",
+      "lente_mm": 22.56871795654297
     }
   ],
   "malla": {
-    "duplicados": 65027,
+    "duplicados": 66543,
     "desfase_maximo_m": 0.0,
-    "vertices": 1863915,
-    "triangulos": 3726085,
+    "vertices": 1862305,
+    "triangulos": 3722865,
     "area_m2": 24949910.61751259,
     "area_minima_m2": 1.40770134748891e-05,
     "pares_por_perimetro": {
@@ -728,6 +1190,19 @@
     "contorno": 1464,
     "interiores_sin_pareja": 287,
     "comprobados_en_recorte_de_tejado": 287
+  },
+  "canales": {
+    "contiguos": 56,
+    "modelos": 36,
+    "con_trama": 35,
+    "paños": 248,
+    "triangulos": 90946,
+    "orientados": 12722,
+    "solo_color": 175,
+    "tinte_de_vuelo": 230,
+    "descartadas": 2,
+    "sha256": "882508876ecc57af50452fad0eb58fecbd177b8def04e2733a60d0e46eb15b67",
+    "area_inclinada_m2": 7855.185
   },
   "muro": {
     "caras": 324,
@@ -742,20 +1217,36 @@
       "Perfil.json": "a4b674a95753625da7d11104efc90b4d1499547c61a10f25dc01b768ecf45843"
     }
   },
+  "cubiertas": {
+    "partes": 395,
+    "planos": 900,
+    "indicacion_teja": 354,
+    "caras_teja": 3613,
+    "medianeras": 450
+  },
   "volumenes": {
-    "objetos": 928,
-    "triangulos": 89355,
-    "cubiertas": 340
+    "objetos": 924,
+    "triangulos": 56492,
+    "cubiertas": 541
+  },
+  "casco": {
+    "partes": 95,
+    "planos": 196,
+    "indicacion_teja": 80,
+    "caras_teja": 9882,
+    "triangulos": 27324,
+    "geometria": "eee238666f54d9ccf510be379a9d0453f6f3a3d154362e890eb23b8909e42a72",
+    "tonos": "c237ec37a32061793202558121ae60bd5c7d96b049563e8250273645c7375e81"
   },
   "plantacion": {
     "Copa": {
       "grupos": 13904,
-      "triangulos": 447396
+      "triangulos": 513828
     },
     "Tronco": {
       "grupos": 13902,
-      "triangulos": 533186
+      "triangulos": 591372
     }
   },
-  "sha256": "7d7cfa752d6476d589e7806b131b2b5f4b7b52606cc50b83cda6e77643234988"
+  "sha256": "bdc620e88856dab7e1c37697ad6663f18f3b9cc6b031d888f4d63547d050982d"
 }

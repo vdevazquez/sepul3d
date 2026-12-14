@@ -1,0 +1,34 @@
+{
+  "sustituye_visual": [
+    579,
+    580,
+    581,
+    787
+  ],
+  "sobre_parte": [],
+  "origen": [
+    437250,
+    4572050,
+    900
+  ],
+  "vano": 12,
+  "estado": "Provisional. Cuatro partes en tres cubiertas. Dos chimeneas, farol mural, contraventanas, accesos y portones.",
+  "limites": "Faltan zonas traseras y partes tapadas. Se conserva el chaflán DGC en cubierta. Ensayo de retranqueo del portón 6. Rodadas, hierba y acabado del muro orientativos.",
+  "referencia": "Catastro 40227, Edificios y Direcciones. Tres fotografías de consulta. Vuelos LiDAR PNOA de 2025 y 2018. Sin contraste de campo.",
+  "control": "Pares/Casas.json",
+  "aproximados": [
+    "F0579-00-001",
+    "F0581-00-002",
+    "F0581-00-003",
+    "F0581-00-004",
+    "F0787-00-002",
+    "F0787-00-003",
+    "F0787-00-004",
+    "F0787-00-005"
+  ],
+  "malla": {
+    "triangulos": 43344,
+    "primitivas": 16,
+    "bytes": 4543572
+  }
+}

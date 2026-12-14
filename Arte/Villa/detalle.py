@@ -55,7 +55,7 @@ def clasificar(p,t):
     return niveles[tri],num
 def construir(destino):
     datos={};filas=[];primitivas=0
-    for archivo in mallas()+[raiz/'Arte/Geometria/Techos/Casco_2025.glb']:
+    for archivo in mallas()+[raiz/'Arte/Villa/Casco/Casco_2025.glb']:
         for name,p,t in leer(archivo):
             primitivos,num=clasificar(p,t)
             if name in datos:raise ValueError(name)

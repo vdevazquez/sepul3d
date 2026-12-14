@@ -2,7 +2,7 @@
 
 ## Montaje completo
 
-En Windows descarga y extrae el repositorio en una ruta corta. Ejecuta **Montar_Villa.cmd** en esta carpeta. Abre **Sepulveda_Villa/Arte/Villa/Estudio_Villa.blend**. Mantén juntos los directorios. El archivo principal enlaza el centro, el Figón, La Peña y el Castrón y lee seis ortofotos externas. El instalador conserva la carpeta de una ejecución anterior.
+En Windows descarga y extrae el repositorio en una ruta corta. Ejecuta **Montar_Villa.cmd** en esta carpeta. Abre **Sepulveda_Villa/Arte/Villa/Estudio_Villa.blend**. Mantén juntos los directorios. El archivo principal enlaza el centro, el Figón, La Peña, el Castrón, Ortigales y los pares de Alfonso VI y lee seis ortofotos externas. El instalador conserva la carpeta de una ejecución anterior.
 
 Con Python 3.11 o posterior, en cualquier plataforma, ejecuta desde la raíz de la copia de desarrollo lo siguiente.
 
@@ -25,8 +25,18 @@ Elige una cámara en el esquema de la escena y pulsa Ctrl + 0 del teclado numér
 | Figón y campanario de La Peña | V14 y V15 | P14 y P15 |
 | Escalera y rampa del Campo de la Virgen | V16 y V17 | P16 y P17 |
 | Plaza del Castrón y sus dos frentes | V18 a V20 | P18 a P20 |
+| Plaza de Ortigales, acera alta, calle inferior y rampa | V21 a V24 | P21 a P24 |
+| Pasarelas de Alfonso VI 23, 7 y 3 y el Vado | V25 a V28 | P25 a P28 |
+| Arcos del 2, escalera del 4 y taller del 6 | V29 a V31 | P29 a P31 |
+| Llegada al 4, portón y costado del 6 y garaje del 2 | V32 a V35 | P32 a P35 |
 
 Todas las estaciones y direcciones están en el [inventario del montaje](../Arte/Villa/Estudio_Villa.json). Los puntos de pie pueden usar la entrada de una calle próxima. La vegetación se interpreta a partir de grupos de retornos. En el navegador hay varios niveles de detalle. En Blender cada grupo se guarda con un nivel concreto. En los cortados de la hoz aún se estiran zonas de la ortofoto. Quedan diferencias de relieve aparente y tono entre materiales de ambos programas.
+
+El [registro de reapertura](../Pruebas/Visita/H07/Montaje.json) comprende seis bibliotecas, 119 referencias de imagen y 72 cámaras. La malla del centro que se usa en este montaje retira los tres volúmenes reemplazados por los portales de Alfonso VI. Las [direcciones de la teja](../Arte/Villa/Canales/Estudio.json) proceden de los mismos planos que en el navegador. Se conserva intacta la versión central autónoma. La luz y el muestreo de cada motor pueden alterar los colores.
+
+| Vista desde la Barbacana en Blender | Vista en el navegador |
+|---|---|
+| ![V04 en Blender](../Docs/Capturas/Villa/V04.png) | ![Barbacana desde el aire](../Docs/Capturas/Villa/BarbacanaAire.jpg) |
 
 Para comprobar dependencias, cámaras, terreno y geometría en el proyecto restaurado, ejecuta el primer comando. El segundo genera dos imágenes de control.
 

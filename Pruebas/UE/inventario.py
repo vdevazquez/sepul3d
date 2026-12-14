@@ -17,7 +17,7 @@ lista=ficha['fuentes']
 firmes=[f for f in lista if f['parte']==2003]
 mallas=[f for f in lista if f['archivo'].endswith('.glb')]
 numeros={591:[591],540:[540],586:[586],394:[394,395,396],551:[551],821:[821],
-         2001:leer(raiz/'Arte'/'Geometria'/'Techos'/'partes.json'),2002:[817,819]}
+         2001:leer(raiz/'Arte'/'Villa'/'Casco'/'partes.json'),2002:[817,819]}
 apoyos={2008:[834],2007:[539,541,542]}
 ocultas=set(leer(datos/'Sustituidas.json'))
 previstas=set()
@@ -41,13 +41,15 @@ suma=f"{area:.2f}".replace('.',',')
 nuevos=len(leer(datos/'mobiliario_lotes.json'))
 assert sum(f.get('prismas',f.get('objetos',0)) for f in mallas if f.get('mobiliario'))==nuevos
 for f in mallas:
+    if f.get('rasante_visita'):
+        assert f['rasante_visita_sha256']==sha(raiz/f['rasante_visita'])
     if f.get('perfil'):
         assert f['perfil_sha256']==sha(raiz/f['perfil'])
 
 L=['# Inventario para la prueba de Unreal','','Resultado del conversor y sus lectores. No se inició el motor. Los conteos de triángulos describen archivos de intercambio y no indican cuántas caras renderizará una cámara.','',
    f"El archivo VIS1 contiene {n(cab[1])} secciones, {n(sum(f['vertices'] for f in lista))} vértices y {n(sum(f['triangulos'] for f in lista))} triángulos. Incluye {len(mallas)} GLB y las capas geométricas de ensayo.",'',
    f"Hay {len(ocultas)} partes catastrales ocultas solo en el laboratorio más la excepción 0591, cuyo paso provisional tiene una colisión independiente. El resto de sustituciones mantiene las huellas de referencia. Se conservan {len(activas)} prolongaciones inferiores. Se omiten los apoyos de {ids(sorted(ajustes&ocultas))} porque se oculta el volumen original.",'',
-   f"Los contornos de colisión comprenden 3 obstáculos del museo, 4 del frente de la casa consistorial y {nuevos} prismas adicionales. Los 22 contornos del pretil de Los Fueros se dividen en 152 prismas convexos según los apoyos de su perfil, conservando las esquinas originales. El conjunto de {len(firmes)} superficies de calle y jardín mide {suma} m² al sumar sus máscaras. Sus juntas y alturas están pendientes de medición.",'',
+   f"Los contornos de colisión comprenden 3 obstáculos del museo, 4 del frente de la casa consistorial y {nuevos} prismas adicionales. Los 22 contornos del pretil de Los Fueros se dividen en 152 prismas convexos según los apoyos de su perfil, conservando las esquinas originales. Los 19 contornos de La Peña y San Bartolomé conservan sus aristas exteriores al separar los entrantes. El conjunto de {len(firmes)} superficies de calle y jardín mide {suma} m² al sumar sus máscaras. Sus juntas y alturas están pendientes de medición.",'',
    '## Implantación visual','','| Fuente | Sustituye | Superpuesta a | Triángulos | Obstáculos adicionales | SHA-256 abreviado |','|---|---|---|---:|---:|---|']
 for f in mallas:
     parte=f['parte']
@@ -59,7 +61,7 @@ for f in mallas:
     if parte>=2100 or parte in (394,2009,2010):
         assert sha(raiz/p.with_suffix('.json'))==f['ficha_sha256'],p.with_suffix('.json')
         if f.get('mobiliario'): assert sha(raiz/f['mobiliario'])==f['mobiliario_sha256'],f['mobiliario']
-    txt='[Selección de cubiertas](../../Arte/Geometria/Techos/partes.json)' if parte==2001 else ids(elimina)
+    txt='[Selección de cubiertas](../../Arte/Villa/Casco/partes.json)' if parte==2001 else ids(elimina)
     L.append(f"| [{p.stem}](../../{p.as_posix()}) | {txt} | {ids(previas)} | {n(f['triangulos'])} | {f.get('objetos',0)} | `{f['sha256'][:12]}` |")
 assert previstas==ocultas|{591}
 assert len({Path(f['archivo']).stem for f in mallas})==len(mallas)

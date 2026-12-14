@@ -14,7 +14,30 @@ def salvar(p,d):p.write_text(json.dumps(d,ensure_ascii=False,indent=2,allow_nan=
 def central(v,f,m):
     r=np.abs(v[:,:2]).max(axis=1)
     keep=(r[f]<=152.5).all(axis=1)
-    return v,f[keep],m[keep]
+    f=f[keep];m=m[keep]
+    # Retirar cada celda exactamente una vez. Las costuras de las dos
+    # aceras de Alfonso VI llegan a la misma retícula urbana original.
+    bandas=[leer(src/z/'Calzada.json') for z in ('Ortigales','Pares')]
+    celdas=[tuple(p)for b in bandas for p in b['celdas']]
+    assert len(set(celdas))==len(celdas)
+    i,j=np.array(celdas,int).T
+    retiro=np.zeros((610,610),bool)
+    retiro[i,j]=True
+    x,y=np.mean(v[f,:2],axis=1,dtype=float).T
+    u,w=np.floor(305-2*y).astype(int),np.floor(305+2*x).astype(int)
+    validas=(u>=0)&(w>=0)&(u<610)&(w<610)
+    guarda=np.ones(len(f),bool)
+    guarda[validas]=~retiro[u[validas],w[validas]]
+    assert (~guarda).sum()==2*len(i)
+    pts=[];caras=[];h=len(v)
+    for b in bandas:
+        p=np.asarray(b['vertices'],dtype='<f4')
+        t=np.asarray(b['triangulos'],dtype='<i4')
+        assert t[:,:3].min()>=0 and t[:,:3].max()<len(p)
+        pts.append(p);caras.append(t+[h,h,h,0]);h+=len(p)
+    p=np.concatenate(pts)
+    t=np.concatenate(caras).astype('<i4')
+    return np.r_[v,p],np.r_[f[guarda],t[:,:3]],np.r_[m[guarda],t[:,3]]
 def extraer(d,n):
     v=np.fromfile(d/(n+'.xyz'),'<f4').reshape(-1,3)
     f=np.fromfile(d/(n+'.tri'),'<i4').reshape(-1,3)
@@ -167,4 +190,3 @@ def preparar(d):
     salvar(d/'Lienzo.json',ctrl)
     print(ctrl['fisica'],ctrl['visible'])
 if __name__=='__main__':preparar(sys.argv[1])
-

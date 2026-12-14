@@ -1,6 +1,6 @@
 # Cómo se probó Los dos sacos en el hito 05
 
-La [visita libre y las pruebas del hito 06](Villa.md) tienen su propio registro. Los resultados que siguen corresponden a la [revisión 05](https://github.com/vdevazquez/sepul3d/tree/74e47cbfce227f9ff6b97aae701e9efa92e003ba). Para reproducirlos usa esa revisión del código y de los recursos.
+La [visita libre y las pruebas del hito 07](Villa.md) tienen su propio registro. Los resultados que siguen corresponden a la [revisión 05](https://github.com/vdevazquez/sepul3d/tree/74e47cbfce227f9ff6b97aae701e9efa92e003ba). Para reproducirlos usa esa revisión del código y de los recursos.
 
 Las capturas de juego y las mediciones de pantalla corresponden al prototipo Three.js. Se enviaron entradas al controlador y a la interfaz en Chromium. Los recorridos guiados sirven para repetir encuadres. Las simulaciones sin imagen cubren órdenes de visita, horarios, errores y persistencia. El control de C++ se ejecutó en Linux sin Unreal. Falta una sesión observada con jugadores y vecinos de Sepúlveda.
 

@@ -100,11 +100,13 @@ def main():
     total=nuevos=0
     if 'web' in want:
         total,nuevos=instalar_juego(base,cfg.verificar)
-    with tempfile.TemporaryDirectory(prefix='sepulveda_') as temp:
-        for i,q in enumerate(lotes):
+    # Solo hace falta el ZIP temporal del lote que se está comprobando.
+    # Liberarlo al terminar evita acumular todos los volúmenes reunidos.
+    for q in lotes:
+        with tempfile.TemporaryDirectory(prefix='sepulveda_') as temp:
             f=BASE/segura(q['ruta'])
             if q.get('dividido',q['grupo']=='unreal'):
-                f=reunir(f.with_name(f.name+'.json'),Path(temp)/str(i))
+                f=reunir(f.with_name(f.name+'.json'),Path(temp))
             if 'sha256' in q and digest(f)!=q['sha256']:raise ValueError('Archivo distinto de la entrega '+str(f))
             modo='unreal' if q['grupo']=='unreal' else 'video' if q['grupo']=='videos' else 'desarrollo'
             n,m=instalar(f,base,modo,cfg.verificar)

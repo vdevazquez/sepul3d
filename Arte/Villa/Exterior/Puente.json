@@ -28,9 +28,9 @@
   },
   "censo": {
     "partes": 1123,
-    "de_estudio": 195,
-    "cubiertas": 340,
-    "volumenes": 588
+    "de_estudio": 199,
+    "cubiertas": 541,
+    "volumenes": 383
   },
   "vegetacion": {
     "copas": 13904,
@@ -50,10 +50,10 @@
     "Cuenca.xyz": "3a3b500426b5141448f1b3a58a20c6aa4fe5814128f21066b56cc487fffab43c",
     "Cuenca.tri": "dc5318f5a42f2d9e5c28ad896efeb3eefa08a467b2da65bc761bbf14e9586176",
     "Cuenca.json": "b0a64eb9224850e21356511fb6bde05d338efae22c1f31b33f6065a8fbd44c09",
-    "Edificios.json": "0643a7f246b660f6999dc32860213676020585d41275ec5f626f91eeaad7ca94",
-    "Arbolado.f32": "4eed22b804929f962760527cb5a5419f54416794abec0aaeaaaa603f85973ac8",
+    "Edificios.json": "bb904844d3809d03609f6fc11d0805079774eb8e39234ccda7ba4b0e871f5324",
+    "Arbolado.f32": "f259a6e7a2b092b8486c0ccf063e98aa9b065976b23ff57db072269402e311da",
     "Prototipos.json": "cebfc55166a50aeb28ee8633893791cc25be23ed3d7888a7c7b94ca2fc220d14",
     "Corteza.rgba": "e04c0961fd1701d9f85e0994d93ce42222b034facffa5548c87bba83ad07de84",
-    "Estaciones.json": "19bae035527fb8b2c7aa54b75884fcc58056180f3e77934556766183866d156e"
+    "Estaciones.json": "ce0ca2bbf699c172797ed5d74cca566462e6fddfe8cd85d4a487f247cd9df15e"
   }
 }

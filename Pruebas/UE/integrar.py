@@ -11,6 +11,7 @@ import sys
 import io
 from pathlib import Path
 sys.dont_write_bytecode=True
+from prismas_villa import convertir
 from capas import generar, cierres, sectores, ajustes, triangulos, area, lados
 from puntos import generar_puntos
 from tomas import generar as generar_tomas
@@ -215,6 +216,8 @@ def lotes(base,ocultas):
                 assert len(objetos)==9 and all(len(o['puntos'])==4 and 'Zinferior' in o and 'Zsuperior' in o for o in objetos)
             assert objetos and isinstance(objetos,list)
             formas=descomponer_fueros(m,objetos,meta) if m.name=='mobiliario_fueros.json' else objetos
+            if parte>=2100 and m.is_relative_to(arte/'Villa') and any('Zsuperior'in o and 'Zinferior' not in o for o in objetos):
+                formas=convertir(root,m,objetos,meta)
             for i,o in enumerate(formas):
                 assert isinstance(o,dict) and .04<=o['alto']<=12
                 pts=o['puntos']
@@ -240,6 +243,20 @@ def revisar_lote(meta,partes):
     a,b=meta['minimo_ENU_m'],meta['maximo_ENU_m']
     lista=meta['sustituye_visual']+meta['sobre_parte']
     anillos=[pt for n in lista for pol in partes[n][1] for pt in pol]
+    # Algunas colecciones incorporan pavimento, pretiles y mobiliario fuera
+    # de la parcela. Su extensión se coteja con la rasante del mismo estudio.
+    seleccion={'Arte/Villa/Ortigales_ensayo.glb':('Ortigales/Calzada.json','vertices'),
+               'Arte/Villa/Pares_ensayo.glb':('Pares/Calzada.json','vertices'),
+               'Arte/Villa/Pena_ensayo.glb':('LaPena/Barrio.json','puntos')}
+    if meta['archivo'] in seleccion:
+        ruta,campo=seleccion[meta['archivo']]
+        fuente=arte/'Villa'/ruta
+        plantas=leer(fuente)[campo]
+        assert lista and plantas and all(len(p)==3 for p in plantas)
+        anillos.extend(plantas)
+        meta.update(rasante_visita=fuente.relative_to(root).as_posix(),rasante_visita_sha256=huella(fuente.read_bytes()))
+        for k in (0,1):
+            assert min(p[k] for p in anillos)-3.<a[k]<b[k]<max(p[k] for p in anillos)+3.,meta['archivo']
     if not lista:
         # Un lote exento se contrasta con sus huellas de mobiliario, sin
         # atribuirlo a edificios próximos ni ocultar piezas catastrales.
@@ -389,7 +406,7 @@ def preparar():
     secciones=[]
     fichas=[]
     ocultas={540,551,586}
-    cubierta=arte/'Geometria'/'Techos'/'Casco_2025.glb'
+    cubierta=arte/'Villa'/'Casco'/'Casco_2025.glb'
     grupos=list(ensayos)
     if cubierta.is_file() and (cubierta.parent/'partes.json').is_file():
         cambios=leer(cubierta.parent/'partes.json')

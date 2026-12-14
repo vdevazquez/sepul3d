@@ -2,11 +2,11 @@
 
 Resultado del conversor y sus lectores. No se inició el motor. Los conteos de triángulos describen archivos de intercambio y no indican cuántas caras renderizará una cámara.
 
-El archivo VIS1 contiene 308 secciones, 2.811.170 vértices y 1.524.155 triángulos. Incluye 54 GLB y las capas geométricas de ensayo.
+El archivo VIS1 contiene 365 secciones, 3.372.718 vértices y 1.804.535 triángulos. Incluye 59 GLB y las capas geométricas de ensayo.
 
-Hay 180 partes catastrales ocultas solo en el laboratorio más la excepción 0591, cuyo paso provisional tiene una colisión independiente. El resto de sustituciones mantiene las huellas de referencia. Se conservan 36 prolongaciones inferiores. Se omiten los apoyos de 0532, 0533, 0570, 0571, 0584, 0585, 0830 porque se oculta el volumen original.
+Hay 198 partes catastrales ocultas solo en el laboratorio más la excepción 0591, cuyo paso provisional tiene una colisión independiente. El resto de sustituciones mantiene las huellas de referencia. Se conservan 36 prolongaciones inferiores. Se omiten los apoyos de 0532, 0533, 0570, 0571, 0584, 0585, 0830 porque se oculta el volumen original.
 
-Los contornos de colisión comprenden 3 obstáculos del museo, 4 del frente de la casa consistorial y 453 prismas adicionales. Los 22 contornos del pretil de Los Fueros se dividen en 152 prismas convexos según los apoyos de su perfil, conservando las esquinas originales. El conjunto de 25 superficies de calle y jardín mide 2357,93 m² al sumar sus máscaras. Sus juntas y alturas están pendientes de medición.
+Los contornos de colisión comprenden 3 obstáculos del museo, 4 del frente de la casa consistorial y 512 prismas adicionales. Los 22 contornos del pretil de Los Fueros se dividen en 152 prismas convexos según los apoyos de su perfil, conservando las esquinas originales. Los 19 contornos de La Peña y San Bartolomé conservan sus aristas exteriores al separar los entrantes. El conjunto de 25 superficies de calle y jardín mide 2357,93 m² al sumar sus máscaras. Sus juntas y alturas están pendientes de medición.
 
 ## Implantación visual
 
@@ -24,7 +24,7 @@ Los contornos de colisión comprenden 3 obstáculos del museo, 4 del frente de l
 | [Ramaje_UE](../../Arte/Subida/Frentes/Bordes/Copas/Curva/Ramaje_UE.glb) | — | 0506, 0507 | 51.792 | 0 | `3b6b5ed7a59f` |
 | [RamajeMargen_UE](../../Arte/Subida/Ladera/RamajeMargen_UE.glb) | — | — | 174.564 | 0 | `7d70b1db9ba3` |
 | [Vehiculos](../../Pruebas/Figuras/Alzado/Vehiculos.glb) | — | — | 12.468 | 3 | `502839992b1a` |
-| [Casco_2025](../../Arte/Geometria/Techos/Casco_2025.glb) | [Selección de cubiertas](../../Arte/Geometria/Techos/partes.json) | — | 28.516 | 0 | `cd0b4107eafc` |
+| [Casco_2025](../../Arte/Villa/Casco/Casco_2025.glb) | [Selección de cubiertas](../../Arte/Villa/Casco/partes.json) | — | 27.324 | 0 | `eee238666f54` |
 | [Norte_ensayo](../../Arte/Geometria/Norte_ensayo.glb) | 0817, 0819 | — | 18.700 | 0 | `dafe5bbdf755` |
 | [Ala537_ensayo](../../Arte/Geometria/Ala537_ensayo.glb) | 0537 | — | 6.696 | 0 | `da07f50ec026` |
 | [Alfonso_ensayo](../../Arte/Geometria/Alfonso_ensayo.glb) | 0556 | — | 42.580 | 0 | `dfb48e5dcaae` |
@@ -66,6 +66,11 @@ Los contornos de colisión comprenden 3 obstáculos del museo, 4 del frente de l
 | [Teatro_ensayo](../../Arte/Subida/Teatro_ensayo.glb) | 0534, 0535 | — | 3.876 | 7 | `cfd6a99cc9ec` |
 | [Oeste_ensayo](../../Arte/Trigo/Oeste_ensayo.glb) | 0543, 0545 | 0544, 0547 | 13.404 | 0 | `62a90c3678ba` |
 | [Sur_ensayo](../../Arte/Trigo/Sur_ensayo.glb) | 0549, 0550, 0552 | — | 10.336 | 1 | `30a3af72dc94` |
+| [Castron_ensayo](../../Arte/Villa/Castron_ensayo.glb) | 0434, 0435, 0436, 0437 | — | 67.888 | 0 | `532677c23874` |
+| [Figon_ensayo](../../Arte/Villa/Figon_ensayo.glb) | 1019, 1020, 1021, 1022 | — | 26.100 | 1 | `a2a5847cee5d` |
+| [Ortigales_ensayo](../../Arte/Villa/Ortigales_ensayo.glb) | 0836, 0837, 0838 | — | 48.324 | 0 | `4f5ec2e137cc` |
+| [Pares_ensayo](../../Arte/Villa/Pares_ensayo.glb) | 0579, 0580, 0581, 0787 | — | 43.344 | 0 | `b1b93f33d9aa` |
+| [Pena_ensayo](../../Arte/Villa/Pena_ensayo.glb) | 0428, 0429, 0430, 0431, 0432, 0433 | — | 95.916 | 18 | `d8500456b908` |
 
 ## Superficies
 
@@ -117,4 +122,4 @@ SHA-256 de la superficie de 2025
 
 SHA-256 de VIS1
 
-`f7fb00f469f3aeddd8b34643ec35c7200935f4bca0fffb52e304f16bb085629d`
+`b61d59146d45ee95fad6db6ad8071f466a4f970193a18d7a07b34209965e908c`

@@ -5,13 +5,13 @@
   "muestras": 12787200,
   "sha256": {
     "Maqueta.spl": "aab69892fffa4e09b97ce54bd2a54ce885627dd64513d728d72a119850b560e7",
-    "Ensayos.spl": "f7fb00f469f3aeddd8b34643ec35c7200935f4bca0fffb52e304f16bb085629d",
+    "Ensayos.spl": "b61d59146d45ee95fad6db6ad8071f466a4f970193a18d7a07b34209965e908c",
     "Suelo2025.spl": "64d1bbae661881ab9fded8973fd3c4f307c2d57133ed9c46ac4f2e50a1d440d9",
-    "Borde.spl": "5f6159e37c38415b6024a9ca81e02c995e6526e254813afafd29673e9f42f7ee",
+    "Borde.spl": "06deb25e39fdf6bf0c14760ce074ad0ffa188e46049eada9ca0eea7ad417ca3c",
     "Camaras.spl": "d45a50247d8006f233374c69a85b64f4ce57d0f4b04b58b4a3069129f8170365",
-    "mobiliario_lotes.json": "ae7585f1d49612d98c217de198b5b69ae5cd51136e87a0a349f4da0668257863",
+    "mobiliario_lotes.json": "0e9ba488f3f8a930bce91ec7c107901d2c9cc1d433409f708b9330b73ffa4c35",
     "Recorte.spl": "f12615d158b12aabad60d159b6a306994e9f7d5748bdf6b43419fccae4d72b3b",
-    "Sustituidas.json": "693b8f0d752a044e920d4699e1d5dbaa141440a83998b3db432ffc28ea703d16"
+    "Sustituidas.json": "93f1eb3163311861214c78904986dd27764149e13ea40b9dcf15d823f7da4144"
   },
   "cotejo_hojas_sha256": {
     "Frondas.json": "b78b0c6b2512400633b40904d7a5ff2b128bc8d70425e459581a0f2e34ebf2a6",
@@ -2778,7 +2778,7 @@
       "este_m": 437274.644,
       "norte_m": 4572124.359,
       "cota_m": 975.292,
-      "muestras_de_la_seccion": 8276
+      "muestras_de_la_seccion": 8271
     },
     {
       "camara": "C103",
@@ -2794,7 +2794,7 @@
       "este_m": 437272.74,
       "norte_m": 4572124.34,
       "cota_m": 975.49,
-      "muestras_de_la_seccion": 8276
+      "muestras_de_la_seccion": 8271
     },
     {
       "camara": "C103",
@@ -2810,7 +2810,7 @@
       "este_m": 437272.755,
       "norte_m": 4572123.049,
       "cota_m": 975.104,
-      "muestras_de_la_seccion": 26805
+      "muestras_de_la_seccion": 25065
     },
     {
       "camara": "C104",
@@ -3265,7 +3265,7 @@
     {
       "camara": "C103",
       "superficie": "Pretil de Alfonso VI",
-      "muestras": 8276,
+      "muestras": 8271,
       "prismas_visibles": [
         1,
         2,

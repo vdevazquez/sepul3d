@@ -33,6 +33,9 @@ export const trazos={
  reloj:'M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-5v5l3 2',
  vivienda:'M3 9 12 3l9 6m-2-1v13H5V8m4 13v-6h6v6M9 10h.2m5.6 0h.2',
  calle:'m3 21 5-18m13 18L16 3m-4 1v2m0 4v3m0 4v4',
+ pasarela:'M2 14h20M4 14V8h16v6M7 8v6m5-6v6m5-6v6M6 14v6m12-6v6',
+ rampa:'M3 19 21 9v10H3Zm0-5L21 4',
+ bajo:'M3 5h18M4 5v14m16-14v14M8 19v-5a4 4 0 0 1 8 0v5',
  escalera:'M2 20h6v-6h6V8h6V3',
  cerca:'M19 12a7 7 0 1 1-14 0 7 7 0 1 1 14 0ZM12 2v5m0 10v5M2 12h5m10 0h5',
  cerrar:'M6 6l12 12M6 18 18 6',
@@ -41,5 +44,5 @@ export const trazos={
  siguiente:'M9 5l7 7-7 7'
 }
 export const icono=(k)=>'<svg viewBox="0 0 24 24" class="trazo" focusable="false" aria-hidden="true"><path d="'+(trazos[k]||trazos.pin)+'"/></svg>'
-export const signo=['modelo','mapa','plaza','plaza','calle','puerta','museo','escalera','iglesia','reloj','iglesia','alto','plaza','plaza','calle','iglesia','escalera','calle','plaza','vivienda','vivienda']
+export const signo=['modelo','mapa','plaza','plaza','calle','puerta','museo','escalera','iglesia','reloj','iglesia','alto','plaza','plaza','calle','iglesia','escalera','calle','plaza','vivienda','vivienda','plaza','pasarela','bajo','rampa','escalera','escalera','pasarela','vivienda','vivienda','vivienda','vivienda','escalera','puerta','calle','puerta']
 export const tecla=k=>'<kbd>'+k+'</kbd>'

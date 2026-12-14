@@ -16,6 +16,8 @@ La [nota sobre MapaCyL1](Arte/Subida/MapaCyL1/LEEME.md) describe su condición n
 
 La [lista de vistas de La Peña](Arte/Villa/LaPena/Referencias.json) identifica a los autores y las licencias de las fotografías consultadas. Los nuevos materiales de caliza, revoco, teja, pavimentos y vegetación se han generado para el estudio. Las referencias métricas y cromáticas no autorizan la publicación de las imágenes de consulta.
 
+Las vistas enlazadas por el Catastro para [Ortigales y el Vado](Arte/Villa/Ortigales/Camaras.json) y [Alfonso VI 2, 4 y 6](Arte/Villa/Pares/Camaras.json) sirvieron para la lectura de los alzados. En el proyecto se conservan puntos de encaje, parámetros de cámara y geometría derivada. Las fotos de consulta quedan fuera de los materiales y de la distribución. Las imágenes de la visita y de Blender muestran la reconstrucción provisional.
+
 ## Fotos, archivo y guion
 
 - [Inventario de fotografías](Arte/Referencias/Fotografias.csv). Cada ficha conserva autor, fecha cuando se conoce, página de Wikimedia Commons, condiciones y SHA-256. Se aplican CC0, CC BY o CC BY-SA según la obra. Los cinco originales de referencia del juego mantienen el crédito bajo la fotografía. Los modelos se dibujan con geometría y materiales de ensayo.

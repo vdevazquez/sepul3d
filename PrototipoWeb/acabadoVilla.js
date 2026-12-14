@@ -2,6 +2,7 @@
 // superficies visibles desde arriba. El grano lateral se calcula en el plano
 // de la pared o de la roca, sin duplicar ventanas ni proyectar tejados.
 import * as T from 'three'
+import {tejido} from './superficieVilla.js'
 import {density} from './humedad.js'
 import {alturasVilla,lado,paso,radio} from './region.js'
 import {height,parts,roads} from './geo.js'
@@ -49,7 +50,12 @@ export function vecindad(){
  c.width=b.width=1
  return t
 }
-export function pintar(obj){
+export function pintar(obj,esSuelo=true){
+ if(esSuelo){
+    obj.uniforms.cortado={value:tejido('Escarpe').map}
+    obj.uniforms.muroCal={value:tejido('Sillería').map}
+    obj.fragmentShader='uniform sampler2D cortado,muroCal;\n'+obj.fragmentShader
+ }
  obj.uniforms.carga=density
  obj.uniforms.calle={value:vecindad()}
 }
@@ -73,10 +79,14 @@ export const relieve=`
  suelo*=1.-.52*smoothstep(.04,.77,m.a);
  diffuseColor.rgb=mix(original,suelo,(1.-lejos)*borde);
  vec3 orientacion=normalize(mix(n,normalize(normalRoca),.56));
- float talud=(1.-smoothstep(.43,.84,abs(orientacion.y)+.185*(val.r-.481)))*smoothstep(122.,161.,orilla);
+ // Una pared vertical nunca recibe una imagen cenital. En pendientes
+ // intermedias, la normal continua suaviza la transición con el suelo.
+ float rampa=min(abs(n.y)+.17,abs(orientacion.y));
+ float talud=max(1.-smoothstep(.42,.79,rampa+.085*(val.r-.481)),1.-smoothstep(.29,.62,abs(n.y)));
+ talud*=1.-smoothstep(1100.,2050.,orilla);
  if(talud>.001){
    // Mezcla de dos proyecciones en el cortado para evitar bandas al girar.
-   float u=smoothstep(.14,.86,abs(orientacion.x));
+   float u=smoothstep(.32,.95,abs(orientacion.x));
    vec2 xy=vec2(en.x,enVilla.y);
    vec2 zy=vec2(en.y,enVilla.y);
    vec2 giro=vec2(dot(en,vec2(.672,-.441)),enVilla.y);
@@ -90,15 +100,28 @@ export const relieve=`
    float hueco=texture2D(carga,optica*vec2(.012,.137)).r;
    float falla=texture2D(carga,optica*vec2(.25,.023)).g;
    float veta=texture2D(carga,optica*vec2(.14,.47)).b;
-   vec3 roca=mix(vec3(.206,.188,.161),vec3(.53,.399,.274),smoothstep(.19,.8,sal.b*.8+.39*grano.g));
-   roca*=.45+.73*grano.g+.38*veta+.22*falla;
-   roca*=.51+.49*smoothstep(.10,.36,hueco+.16*grano.r);
-   roca*=.55+.45*smoothstep(.03,.25,falla+.12*grano.b);
-   vec3 pared=vec3(.26,.225,.173)*(.46+.8*grano.r+.46*sal.g);
-   float verde=smoothstep(.02,.18,aire.g-.85*aire.r)*smoothstep(.59,.87,abs(n.y));
-   float sector=clamp(.312+.54*macro.b+.46*macro.g-.41*verde,.28,1.);
-   vec3 cara=mix(roca,pared,m.b);
-   diffuseColor.rgb=mix(diffuseColor.rgb,cara*(.36+.19*sal.b+.36*macro.r),talud*sector);
+   vec2 baseXY=vec2(xy.x,z);
+   vec2 baseZY=vec2(zy.x,z);
+   vec2 modulo=vec2(5.75,4.52);
+   float mezcla=smoothstep(.217,.866,.24*sal.g+.46*macro.r+.42*macro.g+.18*hueco);
+   vec3 c1=mix(texture2D(cortado,baseXY/modulo).rgb,texture2D(cortado,baseZY/modulo).rgb,u);
+   vec3 c2=mix(texture2D(cortado,xy*vec2(-.0848,.101)+bruma).rgb,texture2D(cortado,zy*vec2(.107,.129)+bruma).rgb,u);
+   vec3 roca=mix(c1,c2,.8*mezcla);
+   roca*=.565+.325*grano.g+.16*veta+.22*falla+.105*macro.b;
+   roca*=.51+.49*smoothstep(.073,.34,hueco+.183*grano.r);
+   roca*=.52+.48*smoothstep(.04,.31,falla+.12*grano.b);
+   // Matiz distinto en los cortes urbanos. Es un material provisional,
+   // independiente de las piezas y remates modelados por referencia.
+   vec2 escalaMuro=vec2(.245,.27);
+   vec3 mamp=mix(texture2D(muroCal,xy*escalaMuro).rgb,texture2D(muroCal,zy*escalaMuro).rgb,u);
+   vec3 pared=vec3(.373,.326,.263)*(.615+.259*grano.r+.386*sal.g)*mamp;
+   float verde=smoothstep(.018,.19,aire.g-.85*aire.r)*smoothstep(.42,.84,abs(n.y));
+   float sector=1.-.56*verde;
+   float barrio=smoothstep(.23,.94,m.b);
+   vec3 cara=mix(roca,pared,barrio);
+   float grieta=1.-smoothstep(.09,.244,veta+.157*grano.b);
+   float matiz=.412+.243*sal.b+.332*macro.r+.097*val.g;
+   diffuseColor.rgb=mix(diffuseColor.rgb,cara*matiz*(1.-.31*grieta),talud*sector);
  }
 `
 export const paramentos=`
@@ -120,5 +143,22 @@ export const paramentos=`
  vec3 humedad=1.-vec3(.39,.391,.36)*clamp(arranque*(.51+v.g),0.,1.);
  vec3 muro=diffuseColor.rgb*grano*humedad;
  vec3 cubierta=mix(aire*.82,diffuseColor.rgb,.21);
+ #ifdef USE_BUMPMAP
+   // El valor cero conserva la imagen aérea en paños de forma o acabado incierto.
+   float peso=canalVilla.z*(1.-smoothstep(41.,123.,distancia));
+   vec2 pasoVilla=vec2(0.);
+   vec2 uv=canalVilla.xy;
+   vec2 dx=dFdx(uv),dy=dFdy(uv);
+   if(peso>.001){
+     vec3 malla=textureGrad(barroVilla,uv,dx,dy).rgb/.782;
+     float brillo=dot(aire,vec3(.276,.655,.069));
+     vec3 fondo=mix(vColor.rgb,aire*.94,.24);
+     float ocaso=smoothstep(.011,.098,brillo);
+     vec3 tinte=fondo*mix(.83,1.055,ocaso);
+     cubierta=mix(cubierta,tinte*malla,peso*.964);
+     float h=textureGrad(bumpMap,uv,dx,dy).r;
+     pasoVilla=vec2(textureGrad(bumpMap,uv+dx,dx,dy).r-h,textureGrad(bumpMap,uv+dy,dx,dy).r-h)*peso*bumpScale;
+   }
+ #endif
  diffuseColor.rgb=mix(muro,cubierta,smoothstep(.44,.67,n.y));
 `

@@ -1,7 +1,7 @@
 import alzados from '../Arte/Villa/Exterior/Alzados.json' with {type:'json'}
 const reemplazadas=new Set(alzados.flatMap(q=>q.anteriores))
 import nuevasBases from '../Arte/Villa/Exterior/Bases.json' with {type:'json'}
-import {ampliacion} from './region.js'
+import {ampliacion,uvTeja} from './region.js'
 import {paisajeExterior} from './terrazas.js'
 import {asignar,cubrir} from './bajoCubierta.js'
 import {guardarCotas} from './paramentos.js'
@@ -145,12 +145,12 @@ function extrusion(scene,tex){
  const models=cargar(scene),group={},original={}
  const below=[],std=[],solid=[],test=[],bounds=[],edge=[],flat=[]
  const cambios=[],nuevos=new Map()
- function triangle(dst,a,b,c,shade,roof=false){
+ function triangle(dst,a,b,c,shade,roof=false,plano=null){
   const dx=b[0]-a[0],dy=b[1]-a[1]
   const east=Math.abs(dx)>Math.abs(dy)
   for(const [x,y,z] of [a,b,c]){
     const f=roof?.91:.52+.48*clamp((z-height([x,y])+.7)/3,0,1)
-    dst.push(x,z,-y,(east||roof?x:y)/2,(roof?y:z)/2,shade.r*f,shade.g*f,shade.b*f)
+    dst.push(x,z,-y,(east||roof?x:y)/2,(roof?y:z)/2,shade.r*f,shade.g*f,shade.b*f,...(plano?uvTeja([x,y],plano):[0,0,0]))
   }
  }
  for(const [id,[,rings]] of parts.entries()){
@@ -166,7 +166,12 @@ function extrusion(scene,tex){
     if(!nuevos.has(clave))nuevos.set(clave,[])
     const s=nuevos.get(clave)
     const rgb=new T.Color().setRGB(...tono.map(a=>clamp((a/255)**2.2,.085,.73)))
-    for(const [a,b,c] of t)triangle(s,v[a],v[b],v[c],rgb,true)
+    for(let j=0;j<t.length;j++){
+     const [a,b,c]=t[j]
+     const plano=ajuste.planos?.[ajuste.faldones[j]]
+     triangle(s,v[a],v[b],v[c],rgb,true,plano)
+    }
+    for(const [a,b,c] of ajuste.muros??[])triangle(s,v[a],v[b],v[c],color)
     for(const [i,j] of l){
      const a=v[i],b=v[j],c=[a[0],a[1],suelo],d=[b[0],b[1],suelo]
      triangle(s,c,d,b,color);triangle(s,c,b,a,color)
@@ -197,8 +202,8 @@ function extrusion(scene,tex){
  for(const t of gate)triangle(test,...t,new T.Color(0xd0ab7c))
  const mat=new T.MeshStandardMaterial({map:tex,vertexColors:true,side:T.FrontSide,roughness:.98})
  function assemble(data){
-   const g=new T.BufferGeometry(),buf=new T.InterleavedBuffer(new Float32Array(data),8)
-   for(const [k,n,i] of [['position',3,0],['uv',2,3],['color',3,5]])g.setAttribute(k,new T.InterleavedBufferAttribute(buf,n,i))
+   const g=new T.BufferGeometry(),buf=new T.InterleavedBuffer(new Float32Array(data),11)
+   for(const [k,n,i] of [['position',3,0],['uv',2,3],['color',3,5],['tejaUV',3,8]])g.setAttribute(k,new T.InterleavedBufferAttribute(buf,n,i))
    g.computeVertexNormals()
    const m=new T.Mesh(g,mat);m.userData.fija='pared';m.userData.masa=true;m.receiveShadow=true;m.castShadow=true;scene.add(m);return m
  }

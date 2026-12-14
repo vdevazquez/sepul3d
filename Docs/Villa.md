@@ -1,4 +1,4 @@
-# Una vuelta por Sepúlveda · Hito 06
+# Una vuelta por Sepúlveda · Hito 07
 
 El archivo [Visitar.zip](../Jugar/Visitar.zip) permite recorrer el casco en primera persona y desde el aire. La [ampliación](../Jugar/Sepulveda.zip) genera la edición de mayor resolución. El mismo modelo se puede [abrir y revisar en Blender](../Blender/LEEME.md). Los datos se han preparado con el propósito de reconstruir la Sepúlveda actual. La calidad de la evidencia cambia de una fachada a otra.
 
@@ -13,6 +13,8 @@ El archivo [Visitar.zip](../Jugar/Visitar.zip) permite recorrer el casco en prim
 | **L**, **Figón** | Desde la entrada de La Picota se ven los dos niveles de San Bartolomé. Pulsa **V** y mira por encima del pretil |
 | **L**, **La Peña** | Camina hasta la galería. Gira a la derecha para ver el acceso al patio del ábside. Con **L** puedes situarte en la escalera o en la rampa |
 | **L**, **castron**, **Intro**, **V** | Entra entre las dos hileras de casas. Los portales 1 y 3 quedan a la izquierda. Los números 2 y 4 quedan a la derecha |
+| **L**, **Paso inferior**, **Intro**, **V** | Mira el paso de Ortigales por debajo de las once entradas. Busca **Acceso 23**, **Acceso 7** o **Acceso 3** para cambiar de nivel. **W** avanza y **S** retrocede |
+| **L**, **Acceso 4**, **Intro**, **V** | Cruza al número 4. Prueba **Arcos** para el 2 y **Portón 6** para la nave. Después de acercarte con **W** puedes regresar al vuelo con **V** |
 
 [Todos los controles](../PrototipoWeb/VISITAR.txt) · [Plano con las dos hileras del Castrón](Capturas/Villa/PlanoCastron.jpg) · [Controles en pantalla](Capturas/Villa/Controles.jpg)
 
@@ -26,9 +28,11 @@ El mapa **M** mantiene el norte arriba. El radar de la esquina inferior izquierd
 - **Ortofoto** muestra las imágenes oficiales sobre las alturas del terreno. Las sombras, árboles y vehículos captados en el vuelo permanecen en la foto aunque se oculten los objetos añadidos.
 - **Avance** permite consultar cada parte. La marca de fachada indica que al menos un tramo cuenta con un estudio. El estado corresponde a la parte seleccionada. No equivale al acabado de la manzana ni de la vivienda completa.
 
-El [inventario del navegador](../Pruebas/Visita/H06/Visita.json) registra 2.902 tramos, de los que 157 tienen una aproximación y 2.745 siguen pendientes. **Cero tramos cuentan con comprobación completa en calle.** La clasificación por parte cuenta 603 con volumen, 424 con estudio de cubierta sin estudio de frente, 96 con alguna fachada aproximada y ninguna validada en campo. Una cubierta y una fachada pueden referirse a la misma parte. En total el navegador identifica 452 partes con tratamiento de cubierta.
+El [inventario del navegador](../Pruebas/Visita/H07/Visita.json) registra 2.902 tramos, de los que 173 tienen una aproximación y 2.729 siguen pendientes. **Cero tramos cuentan con comprobación completa en calle.** La clasificación por parte cuenta 398 con volumen, 623 con estudio de cubierta sin estudio de frente, 102 con alguna fachada aproximada y ninguna validada en campo. Una cubierta y una fachada pueden referirse a la misma parte. En total el navegador identifica 657 partes con tratamiento de cubierta.
 
-El [montaje de Blender](../Arte/Villa/Exterior/Puente.json) clasifica por el origen de la geometría. De las **1.123 partes**, 195 están reservadas a estudios, entre ellas 98 del lote de cubiertas del casco. Otras 340 usan el ajuste automático. Se conservan 588 volúmenes pendientes de ese ajuste. Las partes 0539, 0542, 0583 y 0587 se mantienen bajo sus detalles de superficie. El [registro de sustituciones](../Arte/Villa/Exterior/Alzados.json) explica dónde se retira la cubierta anterior al incorporar un edificio.
+El [montaje de Blender](../Arte/Villa/Exterior/Puente.json) clasifica por el origen de la geometría. De las **1.123 partes**, 199 están reservadas a estudios, entre ellas 95 del lote de cubiertas del casco. Otras 541 usan el ajuste automático. Se conservan 383 volúmenes pendientes de ese ajuste. Las partes 0539, 0542, 0583 y 0587 se mantienen bajo sus detalles de superficie. El [registro de sustituciones](../Arte/Villa/Exterior/Alzados.json) explica dónde se retira la cubierta anterior al incorporar un edificio.
+
+[Subida desde el aire](Capturas/Villa/SubidaAire.jpg) · [Cámara V07](Capturas/Villa/V07.png) · [El Salvador](Capturas/Villa/Salvador.jpg) · [Museo](Capturas/Villa/Museo.jpg)
 
 ## Coordenadas, terreno y fotografías
 
@@ -46,11 +50,11 @@ La densidad real de las imágenes puede ser menor que la de la solicitud WMS. **
 
 El vuelo de septiembre de 2025 aporta 19.049.108 retornos dentro del recorte. Para estudiar el suelo se reservó una fracción antes de interpolar. En las [744.723 observaciones de control](../Arte/Villa/Exterior/Control.json), la mediana del error vertical absoluto fue de 2,19 cm y el percentil 95 de 10,20 cm. El máximo llegó a 20,05 m en el entorno de los escarpes. A menos de 1,60 m de vías, con los filtros de la [prueba de proximidad](../Arte/Villa/diferencias.py), quedaron 33.293 muestras. La mediana pasó de 30,46 a 1,76 cm y el percentil 95 de 110,51 a 7,87 cm. Quedaron [29 discrepancias de más de un metro](../Arte/Villa/Exterior/Vias.csv) antes de ajustar los desniveles locales. La versión de producción aprovecha todos los apoyos admitidos. Los puntos reservados proceden del mismo vuelo y pueden compartir errores sistemáticos.
 
-El [cierre de la malla](../Arte/Villa/Exterior/Lienzo.json) añade vértices en las aristas de transición y suelda 65.027 duplicados. La superficie física de Blender tiene 1.864.194 vértices y 3.726.922 triángulos. La unión conserva las cotas y no deja bordes interiores abiertos. En la copia que se dibuja hay dos recortes bajo las cubiertas 0566 y 0585. Se comprobaron las 287 aristas interiores de esos huecos. El [puente de geometría](../Arte/Villa/puente.mjs) lee directamente las funciones de terreno y arbolado de la visita.
+El [cierre de la malla](../Arte/Villa/Exterior/Lienzo.json) añade vértices en las aristas de transición y suelda 66.543 duplicados. La superficie física de Blender tiene 1.862.584 vértices y 3.723.702 triángulos. La unión conserva las cotas y no deja bordes interiores abiertos. En la copia que se dibuja hay dos recortes bajo las cubiertas 0566 y 0585. Se comprobaron las 287 aristas interiores de esos huecos. El [puente de geometría](../Arte/Villa/puente.mjs) lee directamente las funciones de terreno y arbolado de la visita.
 
 ## De la nube de puntos a las cubiertas
 
-De 538 candidatas se incorporaron 346 cubiertas al primer ajuste. Los [estudios posteriores del Figón, La Peña y el Castrón](../Arte/Villa/Exterior/Alzados.json) reemplazan seis de ellas. Se contrastaron alturas antes y después en puntos reservados, incluyendo los descartes en el cálculo bruto.
+En el primer ajuste se incorporaron 346 cubiertas de las 538 candidatas. El séptimo hito extiende el estudio a 550. Los [estudios de fachadas](../Arte/Villa/Exterior/Alzados.json) sustituyen nueve de ellas. La tabla siguiente documenta la primera selección. Más abajo se muestran las mediciones del ajuste nuevo.
 
 | Medida antes de los estudios específicos | Mediana | Percentil 95 | Máximo |
 |---|---:|---:|---:|
@@ -59,6 +63,34 @@ De 538 candidatas se incorporaron 346 cubiertas al primer ajuste. Los [estudios 
 | [Distancia en 3D a la envolvente](../Arte/Villa/Exterior/Distancias.json) | 2,02 cm | 19,48 cm | 2,31 m |
 
 La tercera medida admite el encuentro con una pared vertical. Por eso puede ser muy inferior a la diferencia en altura. En una cornisa estrecha, el vuelo puede contener mediciones sobre dos planos. El control de [apoyo de los volúmenes](../Arte/Villa/Exterior/Contacto.json) compara 1.819.116 posiciones y corrige el contacto inferior de 60 elementos en aquella fase. La penetración local de la cubierta en el terreno y la alineación con el solar siguen requiriendo revisión.
+
+### Las cubiertas fuera del centro en el hito 07
+
+El [inventario de superficies](../Arte/Villa/Faldones/Resumen.json) distingue 397 cubiertas exteriores con 911 planos, 29.800,57 m² en planta y 479 encuentros de medianera. En 356 hay indicios de teja. La dirección sigue la pendiente de cada vertiente y la coloración se estima a partir de los vuelos. Se mantienen materiales provisionales cuando falta información. Los planos son un subconjunto de las cubiertas ensayadas. La [lista de sustituciones](../Arte/Villa/Exterior/Alzados.json) determina dónde da paso la envolvente automática a una malla de estudio.
+
+El [contraste con la nube](../Arte/Villa/Faldones/Cotejo.json) incluye puntos de fachadas que caen bajo la proyección de una cubierta. Por eso se publican tanto la diferencia vertical con el tejado como la distancia tridimensional al conjunto de cubierta y paredes. Para los grupos E y F, 28 cubiertas, se utilizó también la cobertura anterior al decidir su incorporación. Los resultados miden el ajuste de la selección y tienen esa dependencia de los datos.
+
+| Cobertura y medida | Puntos | Mediana | p95 | Máximo |
+|---|---:|---:|---:|---:|
+| Retornos reservados de 2025, diferencia vertical previa | 23.270 | 0,719 m | 4,694 m | 15,920 m |
+| Mismos retornos, diferencia vertical actual | 23.270 | 0,023 m | 1,520 m | 15,880 m |
+| Mismos retornos, distancia en 3D a la envolvente | 23.270 | 0,022 m | 0,274 m | 8,266 m |
+| Segunda cobertura, diferencia vertical actual | 48.434 | 0,094 m | 2,928 m | 15,407 m |
+| Segunda cobertura, distancia en 3D | 48.434 | 0,088 m | 0,468 m | 12,434 m |
+
+En 2025 quedan 204 puntos a más de un metro de la envolvente y en la segunda cobertura quedan 827. El mayor desvío espacial de 2025 se da en la parte 0134. La cercanía de un retorno a una pared no acredita la altura del alero.
+
+### Dirección de las tejas en el centro
+
+| Antes del ajuste de la trama | Con la dirección de cada vertiente |
+|---|---|
+| ![Faldones del Castillo con la trama anterior](Capturas/Villa/TejaAnterior.jpg) | ![Teja orientada en la Barbacana](Capturas/Villa/BarbacanaAire.jpg) |
+
+En el [lote del casco](../Arte/Villa/Casco/Control.json) quedan 95 partes y 27.324 triángulos. Los portales de Alfonso VI sustituyen las piezas 0580, 0581 y 0787. Se conserva [la malla de origen](../Arte/Geometria/Techos/partes.json) para poder contrastarlas. La [orientación de la teja](../Arte/Villa/Casco/Orientaciones.json) se estima en 196 planos de 80 partes con indicios compatibles.
+
+En los modelos del taller se estudiaron [90.946 triángulos](../Arte/Villa/Canales/Estudio.json) del material de cubierta. La teja sigue 248 paños en 35 modelos, con 12.722 triángulos orientados y otros 175 que solo reciben el color. Se corrigieron 56 encuentros entre paños y se descartaron dos caras en conflicto. La [prueba del navegador](../Pruebas/Visita/Casco/Canales.json) comprueba la geometría y los ejes de textura. La escala del dibujo de cada pieza de teja sigue siendo una estimación.
+
+[Detalle de tejas](Capturas/Villa/Teja.jpg) · [Plaza de España en el navegador](Capturas/Villa/EspanaAire.jpg) · [Cámara V03 de Blender](Capturas/Villa/V03.png) · [Cámara V04](Capturas/Villa/V04.png)
 
 ## Calles y fachadas añadidas
 
@@ -84,6 +116,32 @@ En las 339 observaciones anteriores de la [rampa y su entorno](../Arte/Villa/LaP
 
 Las dos hileras miden unos 32,6 y 32,4 m. El hueco entre ellas varía de 17,52 a 17,54 m en la planta usada. Se han situado 32 huecos de ventana, cuatro portales, la rampa del 2 y las escaleras del 1, el 3 y el 4. Las medianas de ajuste del alzado fueron 4,04 y 2,97 píxeles. En el bloque par la mediana vertical de la cubierta empeoró de 2,33 a 2,75 cm. El nuevo modelo incorpora la cubierta común y sus faldones. La posición de los escalones sigue siendo una hipótesis de trabajo. Se probaron 156 recorridos a 30, 60 y 120 pasos de simulación por segundo.
 
+### Ortigales, El Vado y la calle alta
+
+| Desde la calle de Alfonso VI | Desde el paso inferior |
+|---|---|
+| ![Las pasarelas](Capturas/Villa/Ortigales22Vuelo.jpg) | ![El nivel inferior](Capturas/Villa/Ortigales23Inferior.jpg) |
+
+La [hilera de tres partes](../Arte/Villa/Ortigales_ensayo.json) tiene 32 huecos en estudio, siete chimeneas y once accesos sobre la calle inferior. Los puntos de [dos vistas del Catastro](../Arte/Villa/Ortigales/Camaras.json) presentan errores cuadráticos medios de reproyección de 4,40 y 4,83 píxeles. Las cámaras aproximan las tomas. La revisión de los anchos, las alturas y el reparto de huecos en calle queda pendiente. El portal del 7 se ve excesivamente reflectante al acercarse. La foto deja en sombra el hueco y se ha conservado cerrado.
+
+El [suelo de Ortigales](../Arte/Villa/Ortigales/Altimetria.json) se ha rehecho sobre 1.083 m². Sobre 1.301 puntos reservados de 2025 la diferencia absoluta de altura tiene un p95 de 3,88 cm y un máximo de 9,29 cm. En los 22 puntos de la rampa el p95 baja de 94,93 a 6,08 cm. En la comparación histórica de 483 puntos el p95 es de 35,44 cm y el máximo de 3,74 m.
+
+Por encima se evalúan [los once tableros](../Arte/Villa/Ortigales/Apoyos.json) frente a 399 retornos. La mediana absoluta es de 2,52 cm, el p95 de 20,19 cm y el máximo de 1,13 m. El movimiento usa un perfil continuo sobre las tabicas visibles. En el navegador se conserva el nivel anterior al cambiar de vista o al abrir el mapa. La [prueba de paso](../Pruebas/Visita/Ortigales/Paso.json) incluye las once pasarelas, 22 bordes de baranda, 13 recorridos, 18 combinaciones de mando y frecuencia y 12 frenadas.
+
+[Plaza](Capturas/Villa/Ortigales21Pie.jpg) · [Rampa](Capturas/Villa/Ortigales24Rampa.jpg) · [Portal 23](Capturas/Villa/Ortigales25Pie.jpg) · [Portal 7](Capturas/Villa/Ortigales26Pie.jpg) · [El Vado](Capturas/Villa/Ortigales28Pie.jpg)
+
+### Los números pares de Alfonso VI
+
+| Dos arcos y garaje | Entrada al 4 |
+|---|---|
+| ![El número 2](Capturas/Villa/Alfonso29Pie.jpg) | ![La escalera del número 4](Capturas/Villa/Alfonso32Pie.jpg) |
+
+El [modelo de los números 2, 4 y 6](../Arte/Villa/Pares_ensayo.json) sustituye cuatro piezas y abre doce huecos en el exterior. Las [tres cámaras](../Arte/Villa/Pares/Camaras.json) ajustadas con imágenes del Catastro tienen errores de reproyección de 4,54, 5,97 y 8,98 píxeles. El portón retranqueado, las zonas ocultas del alero, las marcas del suelo y las acometidas son propuestas de trabajo. Falta modelar la cara de la Barbacana que se ve detrás del garaje.
+
+En los 952 m² de la [acera y los patios](../Arte/Villa/Pares/Control.json), el p95 de altura frente a 737 puntos de 2025 empeora de 4,67 a 5,08 cm. En 402 puntos históricos mejora de 17,20 a 15,66 cm. Los seis puntos de la escalera del 4 arrojan un p95 de 3,04 cm después de consultar la reserva. Esa cifra describe el ajuste conseguido. Hace falta otra medición para validarlo. La [prueba de movimiento](../Pruebas/Visita/Pares/Paso.json) incluye siete recorridos, seis protecciones laterales, 16 contactos con obstáculos y 24 combinaciones de mando y frecuencia.
+
+[En vuelo](Capturas/Villa/Alfonso29Vuelo.jpg) · [Fachada del 4](Capturas/Villa/Alfonso30Pie.jpg) · [Portón del 6](Capturas/Villa/Alfonso33Pie.jpg) · [Fondo del garaje](Capturas/Villa/Alfonso35Pie.jpg) · [En Blender V29](Capturas/Villa/V29.png) · [En Blender P29](Capturas/Villa/P29.png)
+
 ## Materiales y vegetación
 
 Los [materiales métricos](../Arte/Villa/Texturas/Materiales.json) incluyen color y mapas de relieve aparente y rugosidad de teja, mampostería, sillería, revoco y pavimentos. En la galería y la torre se han usado proporciones y ritmos leídos en fotografías. Una escala de textura correcta no garantiza el aparejo exacto de cada piedra. Los [estudios de Barbacana](../Arte/Calzada/Adoquin/Hiladas.json) también son provisionales. Las capas de taller anteriores se conservan para comparar el cambio.
@@ -92,13 +150,15 @@ La estimación de copas cruza alturas, primer retorno, retornos múltiples, rojo
 
 ## Pruebas y repetición
 
-[Visita ligera](../Pruebas/Visita/H06/Ligera.json) · [Visita HD](../Pruebas/Visita/H06/Visita.json) · [Mapa en el juego](../Pruebas/Visita/H06/Juego.json) · [Ampliación](../Pruebas/Visita/H06/Ampliacion.json) · [Detalle en movimiento](../Pruebas/Visita/H06/Detalle.json) · [Reapertura de Blender](../Pruebas/Visita/H06/Montaje.json)
+[Visita ligera](../Pruebas/Visita/H07/Ligera.json) · [Visita HD](../Pruebas/Visita/H07/Visita.json) · [Mapa en el juego](../Pruebas/Visita/H07/Juego.json) · [Ampliación](../Pruebas/Visita/H07/Ampliacion.json) · [Detalle en movimiento](../Pruebas/Visita/H07/Detalle.json) · [Reapertura de Blender](../Pruebas/Visita/H07/Montaje.json)
 
-- Cada ZIP de visita pasó 92 comprobaciones en Chromium. Se cotejaron 53 GLB, tres capas numéricas, el cambio de vista, la orientación, el mapa, el retorno a pie, las opciones de luz y el ajuste de los mandos a distintos tamaños.
+- Cada ZIP de visita pasó 172 comprobaciones y generó 91 vistas en Chromium. Se cotejaron 55 GLB, tres capas numéricas, el cambio de vista, la orientación, el mapa, el retorno a pie, las opciones de luz y el ajuste de los mandos a distintos tamaños.
 - Se comprobó el mapa de **Jugar.html** con 17 controles. La entrada y la vuelta entre modos mantienen la posición y el estado. Las pruebas de guion de la entrega anterior permanecen [identificadas aparte](Pruebas.md).
 - Las dos entradas admitidas por **Ampliar.html** generaron los dos HTML finales con sus huellas esperadas. Se rechazó un ZIP incompatible. Las pruebas de navegador sirven las páginas en memoria sobre un origen local de prueba y deniegan conexiones externas. Queda por probar la apertura por doble clic en Windows.
-- En 21 posiciones fijas a 973 × 547, el fotograma recuperado al detenerse coincide con el de partida. En movimiento cambia el detalle de las superficies lejanas y se reutiliza el mapa de sombras hasta que hay que renovarlo.
-- El estudio en Blender 4.3.2 se reabrió con cuatro bibliotecas relativas, 75 referencias de imagen y 42 estaciones. Los renders de Blender y las imágenes de Three.js tienen cámaras correspondientes y materiales y motores de iluminación propios.
+- En 36 posiciones fijas a 973 × 547, el fotograma recuperado al detenerse coincide con el de partida. En movimiento cambia el detalle de las superficies lejanas y se reutiliza el mapa de sombras hasta que hay que renovarlo.
+- El estudio en Blender 4.3.2 se reabrió con seis bibliotecas relativas, 119 referencias de imagen y 72 cámaras. Los renders de Blender y las imágenes de Three.js tienen cámaras correspondientes y materiales y motores de iluminación propios.
+- En la [actualización de la galería](../Pruebas/Visita/H07/Apertura.json) se reconstruyó el mismo HTML desde cada entrada compatible y se rechazaron tres ficheros de prueba. Para instalar la visita desde GitHub solo hacen falta los dos ZIP del principio.
+- El lote nativo incorpora la geometría de los dos lados de la calle. La prueba de C++ se realiza sin motor. Quedan pendientes el apoyo de los tableros, la visita libre y la medición en [Unreal](Unreal.md).
 
 ### Repetir desde la raíz
 
@@ -122,26 +182,71 @@ La [instalación parcial de Blender en Windows](../Blender/LEEME.md) conserva la
 
 ## Rendimiento
 
-Las dos pasadas de la visita HD usaron Chromium 156.0.8078.79 en Linux con ANGLE, Mesa llvmpipe y dos hilos de CPU compartida. Los tamaños 720p y 1080p corresponden a la ventana. Al mover la cámara el juego redujo el lienzo interno a 973 × 547 y 980 × 551 respectivamente. Se desactivó MSAA. La prueba incluye 36 intervalos de presentación por lugar, sin guardar imágenes, tras descartar los primeros fotogramas de movimiento. Se mantuvo la flecha derecha al girar sobre el casco y W en los demás recorridos. El avance físico puede diferir entre pasadas.
+En Chromium 156.0.8078.79 sobre Linux se midieron 26 intervalos de presentación por punto, sin guardar fotogramas y tras descartar los primeros de cada movimiento. Se utilizó ANGLE sobre Mesa llvmpipe, dos hilos de CPU compartida y MSAA desactivado. Procesador comunicado por el sistema, AMD EPYC 9V74 80-Core Processor. El recorrido usa flecha derecha en la órbita sobre el casco y W en el resto. La distancia cubierta en este número de cuadros depende de los intervalos de presentación y de los obstáculos. El entorno comparte CPU con conversiones y otras pruebas. Son pasadas cortas y el p99 muestral coincide con el máximo.
 
-| Vista | 720p fps | Mediana ms | p95 ms | 1080p fps | Mediana ms | p95 ms |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Casco | 1,96 | 449,95 | 1433,30 | 1,91 | 466,70 | 966,60 |
-| Cenital | 2,75 | 333,30 | 749,90 | 2,67 | 333,40 | 683,40 |
-| Trigo | 3,59 | 250,05 | 516,70 | 3,26 | 283,40 | 516,60 |
-| Subida | 4,03 | 241,65 | 333,40 | 3,25 | 266,70 | 599,90 |
-| Paseo | 3,96 | 216,70 | 500,00 | 3,37 | 266,60 | 566,60 |
-| Escalera | 3,13 | 283,35 | 550,00 | 2,55 | 358,30 | 616,60 |
-| Rampa | 3,01 | 316,60 | 583,30 | 2,82 | 316,70 | 550,00 |
-| Castrón | 4,48 | 200,00 | 416,60 | 3,25 | 266,65 | 600,00 |
+**La ejecución sobre CPU queda por debajo de 30 fps.** La frecuencia del control es independiente de la presentación. Los tiempos de GPU real y de Unreal Engine quedan sin medir.
 
-La carga, desde el lanzamiento del navegador hasta que estuvo lista la escena, duró 34,58 y 32,55 segundos. La memoria JavaScript comunicada entonces fue de 501 y 531 MB. Quedan fuera las asignaciones del controlador gráfico. La frecuencia se calcula como 1.000 dividido por el intervalo medio en milisegundos. Todos los intervalos superaron 33,33 ms. **Esta máquina queda lejos de los 30 fps.** Falta medir con tarjeta gráfica física, con el suavizado habitual y con dispositivos móviles reales. Los tiempos de presentación tampoco aíslan el coste de la GPU.
+### Ventana de 1280 × 720 píxeles
 
-Los registros de [720p](../Pruebas/Visita/H06/720.json) y [1080p](../Pruebas/Visita/H06/1080.json) incluyen la huella del HTML, las posiciones, los triángulos, las llamadas de dibujo y los tiempos individuales. Para repetir en Linux usa la visita HD generada arriba.
+Carga de 43,18 s desde el lanzamiento del navegador. Resoluciones internas observadas durante el movimiento en estas pruebas de presentación, 973 × 547.
+
+| Lugar | FPS | Mediana ms | p95 ms | p99 ms | Máx. ms | Más de 33,33 ms % | Más de 16,67 ms % |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Casco | 1,66 | 541,65 | 983,30 | 1483,30 | 1483,30 | 96,2 | 100,0 |
+| Cenital | 2,76 | 350,00 | 483,40 | 516,60 | 516,60 | 100,0 | 100,0 |
+| Trigo | 3,31 | 283,30 | 449,90 | 483,30 | 483,30 | 100,0 | 100,0 |
+| Subida | 3,52 | 266,60 | 466,70 | 483,40 | 483,40 | 100,0 | 100,0 |
+| España | 4,01 | 233,30 | 383,30 | 383,40 | 383,40 | 100,0 | 100,0 |
+| Barbacana | 3,14 | 300,00 | 416,60 | 483,40 | 483,40 | 100,0 | 100,0 |
+| Azogue | 2,94 | 308,35 | 549,90 | 616,60 | 616,60 | 100,0 | 100,0 |
+| Museo | 3,98 | 233,35 | 433,30 | 450,00 | 450,00 | 100,0 | 100,0 |
+| Paseo | 3,70 | 250,00 | 400,00 | 466,60 | 466,60 | 100,0 | 100,0 |
+| Escalera | 3,11 | 316,60 | 416,60 | 500,00 | 500,00 | 100,0 | 100,0 |
+| Rampa | 2,98 | 316,70 | 416,70 | 433,40 | 433,40 | 100,0 | 100,0 |
+| Castrón | 4,06 | 233,35 | 366,70 | 450,00 | 450,00 | 100,0 | 100,0 |
+| Ortigales | 3,22 | 283,35 | 550,00 | 566,70 | 566,70 | 100,0 | 100,0 |
+| Pasarelas | 3,22 | 300,00 | 500,00 | 683,30 | 683,30 | 96,2 | 100,0 |
+| Paso inferior | 2,98 | 300,00 | 533,20 | 650,00 | 650,00 | 100,0 | 100,0 |
+| Cuesta de Ortigales | 3,55 | 275,05 | 399,90 | 450,00 | 450,00 | 100,0 | 100,0 |
+| Acceso 7 | 4,08 | 233,30 | 399,90 | 450,10 | 450,10 | 100,0 | 100,0 |
+| Arcos | 3,51 | 283,30 | 316,70 | 383,20 | 383,20 | 100,0 | 100,0 |
+| Acceso 4 | 3,49 | 283,30 | 366,70 | 383,30 | 383,30 | 100,0 | 100,0 |
+| Taller · portón | 3,41 | 266,70 | 500,00 | 566,60 | 566,60 | 100,0 | 100,0 |
+| Garaje | 3,08 | 283,40 | 533,40 | 650,00 | 650,00 | 100,0 | 100,0 |
+
+### Ventana de 1920 × 1080 píxeles
+
+Carga de 37,29 s desde el lanzamiento del navegador. Resoluciones internas observadas durante el movimiento en estas pruebas de presentación, 980 × 551.
+
+| Lugar | FPS | Mediana ms | p95 ms | p99 ms | Máx. ms | Más de 33,33 ms % | Más de 16,67 ms % |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Casco | 1,79 | 516,70 | 833,30 | 1199,90 | 1199,90 | 96,2 | 100,0 |
+| Cenital | 2,60 | 366,70 | 500,00 | 516,70 | 516,70 | 100,0 | 100,0 |
+| Trigo | 3,47 | 283,30 | 366,60 | 400,10 | 400,10 | 100,0 | 100,0 |
+| Subida | 3,56 | 266,60 | 383,30 | 500,00 | 500,00 | 100,0 | 100,0 |
+| España | 3,40 | 283,30 | 433,20 | 483,30 | 483,30 | 100,0 | 100,0 |
+| Barbacana | 2,89 | 341,65 | 433,30 | 449,90 | 449,90 | 100,0 | 100,0 |
+| Azogue | 2,83 | 333,35 | 483,30 | 550,00 | 550,00 | 100,0 | 100,0 |
+| Museo | 3,54 | 250,00 | 500,00 | 633,40 | 633,40 | 100,0 | 100,0 |
+| Paseo | 3,17 | 283,30 | 533,30 | 650,00 | 650,00 | 100,0 | 100,0 |
+| Escalera | 2,93 | 316,70 | 499,90 | 533,40 | 533,40 | 100,0 | 100,0 |
+| Rampa | 2,89 | 333,30 | 416,60 | 533,20 | 533,20 | 100,0 | 100,0 |
+| Castrón | 4,02 | 233,30 | 433,30 | 516,60 | 516,60 | 100,0 | 100,0 |
+| Ortigales | 3,50 | 266,70 | 400,00 | 516,60 | 516,60 | 100,0 | 100,0 |
+| Pasarelas | 3,31 | 283,35 | 433,40 | 516,60 | 516,60 | 100,0 | 100,0 |
+| Paso inferior | 2,54 | 350,00 | 550,00 | 566,70 | 566,70 | 100,0 | 100,0 |
+| Cuesta de Ortigales | 3,06 | 316,70 | 483,30 | 516,60 | 516,60 | 96,2 | 96,2 |
+| Acceso 7 | 3,58 | 266,65 | 450,00 | 483,30 | 483,30 | 100,0 | 100,0 |
+| Arcos | 2,85 | 333,30 | 550,00 | 583,30 | 583,30 | 100,0 | 100,0 |
+| Acceso 4 | 3,26 | 300,00 | 366,70 | 433,30 | 433,30 | 100,0 | 100,0 |
+| Taller · portón | 3,60 | 266,75 | 383,30 | 400,00 | 400,00 | 100,0 | 100,0 |
+| Garaje | 3,42 | 283,30 | 383,30 | 516,70 | 516,70 | 100,0 | 100,0 |
+
+[Mediciones de 720p](../Pruebas/Visita/H07/720.json) · [Mediciones de 1080p](../Pruebas/Visita/H07/1080.json) · [Núcleo portátil](../Pruebas/UE/Coste.txt)
 
 ```sh
-MESA=1 LP_NUM_THREADS=2 python Pruebas/Visita/rendimiento.py PrototipoWeb/Visitar.html Resultados/720 36 1280 720 --pena --castron
-MESA=1 LP_NUM_THREADS=2 python Pruebas/Visita/rendimiento.py PrototipoWeb/Visitar.html Resultados/1080 36 1920 1080 --pena --castron
+MESA=1 LP_NUM_THREADS=2 python Pruebas/Visita/rendimiento.py PrototipoWeb/Visitar.html Medida720 26 1280 720 --principal --pena --castron --ortigales
+MESA=1 LP_NUM_THREADS=2 python Pruebas/Visita/rendimiento.py PrototipoWeb/Visitar.html Medida1080 26 1920 1080 --principal --pena --castron --ortigales
 ```
 
-En la [comprobación de la entrega](../Pruebas/Verificacion_06.json) se extrajeron 2.118 archivos en una copia de ensayo y cero adicionales al repetir el montaje. Se verificaron los HTML de ambas modalidades, la edición ligera, Blender, cinco pruebas de geometría y movimiento, los 355 archivos de origen del proyecto de Unreal y las dos baterías de C++ portátil. Quedan pendientes la compilación, ejecución y medición dentro de Unreal Engine 5.
+En una copia nueva se comprobaron 2.135 archivos. Se añadieron 2.134 en la primera extracción y cero al repetir la operación. El proyecto pasó de 1,90 GB a 4,10 GB antes de instalar dependencias. El instalador libera el ZIP temporal de cada grupo al terminar de leerlo. La [verificación de la entrega](../Pruebas/Verificacion_07.json) coteja las dos modalidades, los lotes del territorio y el estudio de Blender. Se incluyen diez pruebas de lógica, dos de C++ portátil y las huellas de la distribución del editor. Quedan pendientes la compilación, la ejecución y la medición dentro de Unreal Engine 5.5.
