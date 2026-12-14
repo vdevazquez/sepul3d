@@ -1,0 +1,40 @@
+Paridad · 104 estados en 7 guiones del módulo web. Dos distancias de la mula, 17 sitios, 38 acciones.
+1 OK  corral antes de Inés, testigo sin confesión, restitución y cobro único
+2 OK  pacto, S1, vuelta al registro, abandono nocturno, ayuda, S2 y deuda única
+3 OK  aro aislado rechazado, silencio, reparación sin borrar la cola
+4 OK  testigos directos, 15 minutos por contacto, tres orígenes falsos y un rumor prematuro rechazados
+5 OK  retorno desde el relato, visita nocturna local, resolución por confesión sin Sancha
+6 OK  16 registros inválidos, 128 combinaciones de evidencias independientes del aro
+7 OK  80000 transiciones elegidas entre todas las permitidas, semilla 1300 y persistencia tras cada una
+19 OK  Reloj 0,47 min/s a 30, 60 y 120 Hz, pausas, 7 guiones, 104 estados, 4576 valores y 3536 menús coincidentes entre JS y C++
+   Ramal · separación con movimiento guiado 226.593–255.097 cm.
+   Trigo al Museo a 30 Hz, modelo cinemático en planta, 107.1 s, desvío máximo 37.1551 cm.
+   Ramal · separación con movimiento guiado 226.602–251.995 cm.
+   Trigo al Museo a 60 Hz, modelo cinemático en planta, 107.083 s, desvío máximo 37.1551 cm.
+   Ramal · separación con movimiento guiado 226.606–250.786 cm.
+   Trigo al Museo a 120 Hz, modelo cinemático en planta, 107.067 s, desvío máximo 37.1551 cm.
+   Subida y regreso a 30 Hz, modelo cinemático en planta, 149.867 s, desvío máximo 10.0878 cm.
+   Subida y regreso a 60 Hz, modelo cinemático en planta, 149.817 s, desvío máximo 10.5016 cm.
+   Subida y regreso a 120 Hz, modelo cinemático en planta, 149.817 s, desvío máximo 10.4898 cm.
+20 OK  Guiado en planta, toma y suelta previstas, parada por falta de avance y desvío. Sin colisiones ni motor.
+21 OK  PUN1 · 88 acciones anteriores en 9 historias. Registro de 43 campos comprobado en cada punto. Futuros pasos de prueba y rechazo de alteración.
+22 OK  Consulta de los antecedentes de Elvira sin activar un segundo capítulo. Tres mañanas, cobro único, turno de Sol y reparación tardía tras dos noches.
+8 OK  SPL1 1123 partes, 1 terreno, 1 sección de laboratorio, 205652 triángulos totales. Paso 500 cm, 178802 caras del terreno hacia arriba, rechazo de truncado y firma inválida
+9 OK  VIS1 217 secciones, 2324817 vértices, 1309586 triángulos. Límites NEU en cm y atributos de los estudios GLB verificados.
+10 OK  FIG1 25 figuras y objetos, 87074 triángulos. Frente local +X.
+   ANM1 Lope altura 179.28 cm, 27 cuadros, 55 grupos, error máximo ancla 0.000167902 mm. Suela mínima 0 cm, máxima 12.6492 cm. Apoyo z<7 mm, 285 pares, |dx| medio 0.25132 mm y máximo 5.15933 mm por 1/240 de ciclo en plano.
+   ANM1 Mula altura 187.604 cm, 32 cuadros, 17 grupos, error máximo ancla 0.000165475 mm. Suela mínima 0 cm, máxima 14.2561 cm. Apoyo z<7 mm, 577 pares, |dx| medio 0.27772 mm y máximo 5.23592 mm por 1/240 de ciclo en plano.
+   ANM1 Elvira altura 167.59 cm, 24 cuadros, 55 grupos, error máximo ancla 0.000177665 mm. Suela mínima 0 cm, máxima 11.7775 cm. Apoyo z<7 mm, 284 pares, |dx| medio 0.276959 mm y máximo 3.29585 mm por 1/240 de ciclo en plano.
+   ANM1 Vecino altura 171.189 cm, 30 cuadros, 57 grupos, error máximo ancla 0.00017814 mm. Suela mínima 0 cm, máxima 12.2337 cm. Apoyo z<7 mm, 288 pares, |dx| medio 0.222188 mm y máximo 5.26496 mm por 1/240 de ciclo en plano.
+   ANM1 Vecina altura 163.634 cm, 29 cuadros, 55 grupos, error máximo ancla 0.000178219 mm. Suela mínima 0 cm, máxima 11.6707 cm. Apoyo z<7 mm, 287 pares, |dx| medio 0.224627 mm y máximo 4.07855 mm por 1/240 de ciclo en plano.
+   BOR1 · 420 celdas retiradas y 358 triángulos añadidos (274/42/42). 743718 caras del ensayo con la banda de Barbacana.
+   Firmes · 1267867 vértices y centros, diferencia máxima respecto al margen gráfico de 4 o 10 mm: 0.0084627 mm. Sin alterar la colisión.
+11 OK  LDR1 373321 vértices, 744200 triángulos. Paso 50 cm, caras hacia arriba, parche original 62 × 62 vértices.
+   Ramal · cede al acercarse, retiene ante escalones, rodea esquinas, gira antes de avanzar. Con y sin carga a 30, 60 y 120 Hz.
+   PNOA · radio de tronco y caja orientada a 360 azimuts. Cápsulas de Elvira y mula en planta.
+   Mula · rodeo de Elvira inmóvil, separación mínima entre centros 146.98 cm a 30, 60 y 120 Hz.
+   Mula · eje del Trigo, pausa y marcha a patio a 30, 60 y 120 Hz sin obstáculos.
+   Cinco timbres distintos de pisada, motivo de ocho notas y esquila de rebaño.
+12 OK  10 s de síntesis PCM a 24000 Hz, pico 0.580645, RMS 0.0519955, saturaciones 0. No valida escucha, motor ni reproducción en dispositivo.
+   Cámara · 56 grados de campo vertical en cuatro formatos y suavizado a 30, 60 y 120 Hz. Sin render.
+13 OK  percentiles sobre cinco intervalos sintéticos. Rendimiento real UE sin medir.

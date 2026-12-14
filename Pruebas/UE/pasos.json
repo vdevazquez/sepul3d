@@ -1,0 +1,125 @@
+{
+  "metodo": "Ensayo por el eje en planta cada 5 cm o menos. Incluye huellas, pies provisionales del Azogue, mueble experimental, coches y troncos. Excluye personas, desniveles, tiempo de respuesta y obstáculos móviles. Mínimos muestreados, sin certificación de paso. 10000+ son muebles y 20000+ corresponden al vuelo PNOA.",
+  "borde": {
+    "celdas": 420,
+    "caras": 358,
+    "vertices": 250,
+    "aristas_coincidentes": 140,
+    "area_horizontal_m2": 105.0,
+    "caras_relieve_total": 743718
+  },
+  "rutas": {
+    "trigo_museo": {
+      "estaciones": 3742,
+      "radio_m": 0.275,
+      "tramo_m": 187.0212,
+      "minimo_centro_m": 0.7019,
+      "holgura_m": 0.4269,
+      "referencia": 817,
+      "estacion_m": 62.6903,
+      "p_local_m": [
+        51.7632,
+        -7.8543
+      ],
+      "distancia_banda_m": 1.1996
+    },
+    "ida_mula_al_corral": {
+      "estaciones": 2751,
+      "radio_m": 0.57,
+      "tramo_m": 137.5,
+      "minimo_centro_m": 0.7021,
+      "holgura_m": 0.1321,
+      "referencia": 817,
+      "estacion_m": 62.65,
+      "p_local_m": [
+        51.769,
+        -7.8942
+      ],
+      "distancia_banda_m": 1.1999
+    },
+    "ronda_lope": {
+      "estaciones": 480,
+      "radio_m": 0.257,
+      "tramo_m": 23.9,
+      "minimo_centro_m": 0.846,
+      "holgura_m": 0.589,
+      "referencia": 10014,
+      "estacion_m": 177.3658,
+      "p_local_m": [
+        -7.7733,
+        81.0992
+      ],
+      "distancia_banda_m": null
+    },
+    "entrada_mula": {
+      "estaciones": 411,
+      "radio_m": 0.57,
+      "tramo_m": 20.5,
+      "minimo_centro_m": 2.202,
+      "holgura_m": 1.632,
+      "referencia": 543,
+      "estacion_m": 0.0,
+      "p_local_m": [
+        8.72,
+        -44.08
+      ],
+      "distancia_banda_m": null
+    },
+    "salida_patio": {
+      "estaciones": 78,
+      "radio_m": 0.57,
+      "tramo_m": 3.8189,
+      "minimo_centro_m": 5.1784,
+      "holgura_m": 4.6084,
+      "referencia": 542,
+      "estacion_m": 3.8189,
+      "p_local_m": [
+        31.0,
+        -36.8
+      ],
+      "distancia_banda_m": null
+    },
+    "subida_OSM_integra": {
+      "estaciones": 1858,
+      "radio_m": 0.275,
+      "tramo_m": 92.83,
+      "minimo_centro_m": 0.2134,
+      "holgura_m": -0.0616,
+      "referencia": 535,
+      "estacion_m": 0.0,
+      "p_local_m": [
+        21.29,
+        2.07
+      ],
+      "distancia_banda_m": null
+    },
+    "subida_control_web": {
+      "estaciones": 1851,
+      "radio_m": 0.275,
+      "tramo_m": 92.4749,
+      "minimo_centro_m": 0.2826,
+      "holgura_m": 0.0076,
+      "referencia": 535,
+      "estacion_m": 0.0,
+      "p_local_m": [
+        20.94,
+        2.156
+      ],
+      "distancia_banda_m": null
+    },
+    "subida_desde_apoyo": {
+      "estaciones": 1858,
+      "radio_m": 0.275,
+      "tramo_m": 92.8309,
+      "minimo_centro_m": 0.4133,
+      "holgura_m": 0.1383,
+      "referencia": 535,
+      "estacion_m": 0.0,
+      "p_local_m": [
+        21.21,
+        1.8867
+      ],
+      "distancia_banda_m": null
+    }
+  }
+}

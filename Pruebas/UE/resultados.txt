@@ -1,0 +1,151 @@
+g++ (Debian 14.2.0-19) 14.2.0
+Paridad · 104 estados en 7 guiones del módulo web. Dos distancias de la mula, 17 sitios, 38 acciones.
+1 OK  corral antes de Inés, testigo sin confesión, restitución y cobro único
+2 OK  pacto, S1, vuelta al registro, abandono nocturno, ayuda, S2 y deuda única
+3 OK  aro aislado rechazado, silencio, reparación sin borrar la cola
+4 OK  testigos directos, 15 minutos por contacto, tres orígenes falsos y un rumor prematuro rechazados
+5 OK  retorno desde el relato, visita nocturna local, resolución por confesión sin Sancha
+6 OK  16 registros inválidos, 128 combinaciones de evidencias independientes del aro
+7 OK  80000 transiciones elegidas entre todas las permitidas, semilla 1300 y persistencia tras cada una
+19 OK  Reloj 0,47 min/s a 30, 60 y 120 Hz, pausas, 7 guiones, 104 estados, 4576 valores y 3536 menús coincidentes entre JS y C++
+   Ramal · separación con movimiento guiado 226.593–255.097 cm.
+   Trigo al Museo a 30 Hz, modelo cinemático en planta, 107.1 s, desvío máximo 37.1551 cm.
+   Ramal · separación con movimiento guiado 226.602–251.995 cm.
+   Trigo al Museo a 60 Hz, modelo cinemático en planta, 107.083 s, desvío máximo 37.1551 cm.
+   Ramal · separación con movimiento guiado 226.606–250.786 cm.
+   Trigo al Museo a 120 Hz, modelo cinemático en planta, 107.067 s, desvío máximo 37.1551 cm.
+   Subida y regreso a 30 Hz, modelo cinemático en planta, 149.867 s, desvío máximo 10.0878 cm.
+   Subida y regreso a 60 Hz, modelo cinemático en planta, 149.817 s, desvío máximo 10.5016 cm.
+   Subida y regreso a 120 Hz, modelo cinemático en planta, 149.817 s, desvío máximo 10.4898 cm.
+20 OK  Guiado en planta, toma y suelta previstas, parada por falta de avance y desvío. Sin colisiones ni motor.
+21 OK  PUN1 · 88 acciones anteriores en 9 historias. Registro de 43 campos comprobado en cada punto. Futuros pasos de prueba y rechazo de alteración.
+22 OK  Consulta de los antecedentes de Elvira sin activar un segundo capítulo. Tres mañanas, cobro único, turno de Sol y reparación tardía tras dos noches.
+8 OK  SPL1 1123 partes, 1 terreno, 1 sección de laboratorio, 205652 triángulos totales. Paso 500 cm, 178802 caras del terreno hacia arriba, rechazo de truncado y firma inválida
+9 OK  VIS1 217 secciones, 2324817 vértices, 1309586 triángulos. Límites NEU en cm y atributos de los estudios GLB verificados.
+10 OK  FIG1 25 figuras y objetos, 87074 triángulos. Frente local +X.
+   ANM1 Lope altura 179.28 cm, 27 cuadros, 55 grupos, error máximo ancla 0.000167902 mm. Suela mínima 0 cm, máxima 12.6492 cm. Apoyo z<7 mm, 285 pares, |dx| medio 0.25132 mm y máximo 5.15933 mm por 1/240 de ciclo en plano.
+   ANM1 Mula altura 187.604 cm, 32 cuadros, 17 grupos, error máximo ancla 0.000165475 mm. Suela mínima 0 cm, máxima 14.2561 cm. Apoyo z<7 mm, 577 pares, |dx| medio 0.27772 mm y máximo 5.23592 mm por 1/240 de ciclo en plano.
+   ANM1 Elvira altura 167.59 cm, 24 cuadros, 55 grupos, error máximo ancla 0.000177665 mm. Suela mínima 0 cm, máxima 11.7775 cm. Apoyo z<7 mm, 284 pares, |dx| medio 0.276959 mm y máximo 3.29585 mm por 1/240 de ciclo en plano.
+   ANM1 Vecino altura 171.189 cm, 30 cuadros, 57 grupos, error máximo ancla 0.00017814 mm. Suela mínima 0 cm, máxima 12.2337 cm. Apoyo z<7 mm, 288 pares, |dx| medio 0.222188 mm y máximo 5.26496 mm por 1/240 de ciclo en plano.
+   ANM1 Vecina altura 163.634 cm, 29 cuadros, 55 grupos, error máximo ancla 0.000178219 mm. Suela mínima 0 cm, máxima 11.6707 cm. Apoyo z<7 mm, 287 pares, |dx| medio 0.224627 mm y máximo 4.07855 mm por 1/240 de ciclo en plano.
+   BOR1 · 420 celdas retiradas y 358 triángulos añadidos (274/42/42). 743718 caras del ensayo con la banda de Barbacana.
+   Firmes · 1267867 vértices y centros, diferencia máxima respecto al margen gráfico de 4 o 10 mm: 0.0084627 mm. Sin alterar la colisión.
+11 OK  LDR1 373321 vértices, 744200 triángulos. Paso 50 cm, caras hacia arriba, parche original 62 × 62 vértices.
+   Ramal · cede al acercarse, retiene ante escalones, rodea esquinas, gira antes de avanzar. Con y sin carga a 30, 60 y 120 Hz.
+   PNOA · radio de tronco y caja orientada a 360 azimuts. Cápsulas de Elvira y mula en planta.
+   Mula · rodeo de Elvira inmóvil, separación mínima entre centros 146.98 cm a 30, 60 y 120 Hz.
+   Mula · eje del Trigo, pausa y marcha a patio a 30, 60 y 120 Hz sin obstáculos.
+   Cinco timbres distintos de pisada, motivo de ocho notas y esquila de rebaño.
+12 OK  10 s de síntesis PCM a 24000 Hz, pico 0.580645, RMS 0.0519955, saturaciones 0. No valida escucha, motor ni reproducción en dispositivo.
+   Cámara · 56 grados de campo vertical en cuatro formatos y suavizado a 30, 60 y 120 Hz. Sin render.
+13 OK  percentiles sobre cinco intervalos sintéticos. Rendimiento real UE sin medir.
+   Cotas · 9 copas con apoyo LiDAR, 3 estimadas y 3 turismos con alzado interpretativo.
+14 OK  38 acciones, 7 personas, 17 posiciones, 17 ejes. JSON de misión y lugares coincidentes entre web y UE.
+9faa396cd5a07d342e819498b2a1ca2ea1847c275d2485feb9d4c4804228f0af Borde.spl
+cbec9f43e0f536fae7865738652861f20bd44a5711a5d612547343c10f7baf87 Creditos.txt
+16ae326ea508cfba94f16acc2c7c8258d84c2cd2ec94adb1bb8c0da9406ed89b EjesOSM.json
+4b33627b1966be6bbdbebba9bd042c34ce62da7cb94b9b41d74ea39a6af38d34 Ensayos.json
+ab27fa5a4916cc353ae6e84e15fccacd57c69463e2ec38722f94cdef1db41d3e Ensayos.spl
+0fc532595a7aeae32f12fc626e675673b5043f206852eb8c4eeddb444bc436bd Figuras.json
+eab784d5e7122c6cdb4ae3309ac70f91ade5ecb733b37bca15da49d00ba8b3fe Figuras.spl
+96927b93daad95ad6c43164da02c057ab93a788f03f51940704d29311a0b9174 Fotografias.csv
+7990fd09dec09321bc8dbc4e8440a1531081a2aca6e6650f2e242ab39c7a1e73 Maqueta.spl
+f84f0107e058d64215528b28d3cef2e89a3627728d79e52ea5f9e41f593b01e1 Movimientos.spl
+4c84becdb6d0e3b4932bbf8035afcd59a0c0de4f1b0b155ff5fe8e568c6e988b Puntos.json
+afed5ecd1abab2438bad56550401e7b221871dac019735aee37648c286af7775 Puntos.spl
+2d96a2814ed977776728b85466ed2a564bd90248c885fba86f42aa20fddd252a Suelo2025.spl
+0d3cb0a9fccd2a55df4bc202f37911a62b8cc8e47416e453b20bb111f41f86c9 Sustituidas.json
+e71b01b925a689911ecfa1f44c44decba7fdbde695955098fa9b475a4146bcf2 control.json
+43569fb70dea3fe58c0795526551a3bd2210b0d5d3489e63a5bc136fdd5623a3 cotasVuelo.json
+332ffee916804b3fdb71cdf1fd1c12531ee5b5e5ba45ac49283d460601580ade firmes.json
+c79d57b42add4fe0ba094097399e407eda04b785fcfeca9f1c3e4c5672157c16 lugares.json
+50752abc2b8591d8bdb940523c5f01f4dc3104e1ab0d75b884636d7027fdbfd6 mision.json
+8f92f3931dd87226de5daa4b16b013fb88ee86d0e13e56bc16676ac1e63a1c4e mobiliario_lotes.json
+d7bd749180e7eba9dfefaf6db4fc53ef4d935af2fc5d210aeb208b3d79a1adc5 mobiliario_museo.json
+c70b7aa51e9342e1904dc3cc90c8e7846ec61f803f89dc71120f7ab686a7d380 mobiliario_trigo.json
+e8ccf25f204d9c830c57adff6303d805bb3a83ea95797e97dc6f50d7fd958513 objetos_pnoa.json
+15 OK  Sección de colisión Azogue idéntica a la fuente dentro de 0,1 mm de redondeo.
+16 OK  Sintaxis Python de conversores, pruebas y generación de mapas. API de editor sin ejecutar.
+17 OK  18 archivos locales de ejecución detectados y presentes en la ruta declarada UFS. Python limitado al editor. Cocinado pendiente.
+Azogue_ensayo.glb: 30156 vértices, 15380 triángulos, 5 secciones.
+Castillo_ensayo.glb: 92410 vértices, 46656 triángulos, 7 secciones.
+Museo_ensayo.glb: 50946 vértices, 26796 triángulos, 7 secciones.
+Salvador_ensayo.glb: 95424 vértices, 50192 triángulos, 4 secciones.
+Trigo_ensayo.glb: 57534 vértices, 30536 triángulos, 7 secciones.
+Plaza821_ensayo.glb: 23718 vértices, 12424 triángulos, 5 secciones.
+Carcel_ensayo.glb: 86508 vértices, 44816 triángulos, 7 secciones.
+Plaza834_ensayo.glb: 43548 vértices, 23156 triángulos, 5 secciones.
+Copas.glb: 109868 vértices, 98176 triángulos, 12 secciones.
+Vehiculos.glb: 18312 vértices, 12324 triángulos, 3 secciones.
+Casco_2025.glb: 49522 vértices, 28860 triángulos, 30 secciones.
+Norte_ensayo.glb: 36519 vértices, 18480 triángulos, 6 secciones.
+Barbacana_ensayo.glb: 103116 vértices, 51508 triángulos, 6 secciones.
+Santos_ensayo.glb: 63811 vértices, 32096 triángulos, 5 secciones.
+Esquina25_ensayo.glb: 18756 vértices, 9964 triángulos, 6 secciones.
+Este11_ensayo.glb: 59550 vértices, 31356 triángulos, 5 secciones.
+Este9_ensayo.glb: 75042 vértices, 39404 triángulos, 5 secciones.
+Soportales_ensayo.glb: 84792 vértices, 44188 triángulos, 5 secciones.
+Sur13_ensayo.glb: 25434 vértices, 13020 triángulos, 5 secciones.
+Sur15_ensayo.glb: 62256 vértices, 32784 triángulos, 4 secciones.
+Sur16_ensayo.glb: 51294 vértices, 26648 triángulos, 5 secciones.
+Sur17_ensayo.glb: 13734 vértices, 7216 triángulos, 5 secciones.
+Sur18_ensayo.glb: 67974 vértices, 34272 triángulos, 5 secciones.
+Sur19_ensayo.glb: 28332 vértices, 15096 triángulos, 6 secciones.
+Sur24_ensayo.glb: 77868 vértices, 41020 triángulos, 6 secciones.
+Codo_ensayo.glb: 91798 vértices, 49092 triángulos, 7 secciones.
+Teatro_ensayo.glb: 7124 vértices, 3876 triángulos, 6 secciones.
+adoquin_plaza: 1 elementos, 68644 triángulos.
+losa_clara: 1 elementos, 24870 triángulos.
+losa_clara: 1 elementos, 2401 triángulos.
+losa_clara: 1 elementos, 10205 triángulos.
+adoquin_azogue: 1 elementos, 19571 triángulos.
+adoquin_plaza: 1 elementos, 3436 triángulos.
+losa_clara: 1 elementos, 1103 triángulos.
+adoquin_azogue: 1 elementos, 10495 triángulos.
+losa_clara: 1 elementos, 4065 triángulos.
+losa_clara: 1 elementos, 8528 triángulos.
+adoquin_azogue: 1 elementos, 4861 triángulos.
+losa_clara: 1 elementos, 1030 triángulos.
+losa_clara: 1 elementos, 1504 triángulos.
+losa_clara: 1 elementos, 2842 triángulos.
+losa_clara: 1 elementos, 4606 triángulos.
+empedrado_irregular: 1 elementos, 301471 triángulos.
+cierre_inferior: 39 elementos, 618 triángulos.
+Lotes adicionales · 15 GLB, 51 obstáculos. Total de sustituciones visuales sin contar 0591: 147.
+suelo2025.json · SHA-256 2854263d525eae95228fce7cd4819b48023db3e054a1a74e736ae111c94ab9d7
+Figuras: 25 modelos, 87074 triángulos, 5 ciclos animados.
+Puntos de control · 9 recorridos, 88 órdenes conservadas.
+Borde · 420 celdas excluidas, 250 vértices y 358 triángulos.
+Suelo2025 · 611 × 611 cotas, paso de 0,5 m, origen local a 900 m.
+Unión con el MDT05 · desajuste máximo de borde 0.00000305 m.
+barbacana: 94.815 m en planta, desnivel -3.117 m, desfase vertical máximo frente a suelo2025.json 0.00000350 m
+trigo_azogue_museo: 187.021 m en planta, desnivel +2.214 m, desfase vertical máximo frente a suelo2025.json 0.00000350 m
+subida: 92.830 m en planta, desnivel +20.885 m, desfase vertical máximo frente a suelo2025.json 0.00000357 m
+bajada: 92.830 m en planta, desnivel -20.885 m, desfase vertical máximo frente a suelo2025.json 0.00000357 m
+28 posiciones. Menor holgura radial en planta frente a las huellas de laboratorio 0.710 m.
+Puntos · 18 apoyos estáticos. Holgura mínima 3.064 m en planta. Nueve objetivos dentro del radio nominal en su puesto.
+trigo_museo · 3742 estaciones, holgura de planta +0.427 m en 817.
+ida_mula_al_corral · 2751 estaciones, holgura de planta +0.132 m en 817.
+ronda_lope · 480 estaciones, holgura de planta +0.589 m en 10014.
+entrada_mula · 411 estaciones, holgura de planta +1.632 m en 543.
+salida_patio · 78 estaciones, holgura de planta +4.608 m en 542.
+subida_OSM_integra · 1858 estaciones, holgura de planta -0.062 m en 535.
+subida_control_web · 1851 estaciones, holgura de planta +0.008 m en 535.
+subida_desde_apoyo · 1858 estaciones, holgura de planta +0.138 m en 535.
+BOR1 · {'celdas': 420, 'caras': 358, 'vertices': 250, 'aristas_coincidentes': 140, 'area_horizontal_m2': 105.0, 'caras_relieve_total': 743718}
+18 OK  25 cajas de referencia calculadas en FIG1 y coincidentes con GLB. Escala y apoyos de figuras humanas y mula en reposo.
+23 OK  Inventario cotejado. 27 GLB, 147 sustituciones visuales más 0591, 16 firmes y 39 cierres visibles.
+Trigo al Museo 30 Hz · 107.100 s · 176.336 m · holgura pie 42.684 cm en D817 · inclinación máxima de cara 21.451° · muestras sobre límite 0 · mula 20.705 cm en D817 · 21.451° · ramal 221.181–247.697 cm · retenciones 0 · resultado 1
+Trigo al Museo 60 Hz · 107.083 s · 176.329 m · holgura pie 42.696 cm en D817 · inclinación máxima de cara 21.451° · muestras sobre límite 0 · mula 20.837 cm en D817 · 21.451° · ramal 223.895–248.295 cm · retenciones 0 · resultado 1
+Trigo al Museo 120 Hz · 107.067 s · 176.311 m · holgura pie 42.690 cm en D817 · inclinación máxima de cara 21.451° · muestras sobre límite 0 · mula 20.916 cm en D817 · 21.451° · ramal 225.252–248.936 cm · retenciones 0 · resultado 1
+Subida y regreso 30 Hz · 149.867 s · 185.255 m · holgura pie 13.841 cm en D535 · inclinación máxima de cara 46.128° · muestras sobre límite 0 · retenciones 0 · resultado 1
+Subida y regreso 60 Hz · 149.817 s · 185.235 m · holgura pie 13.835 cm en D535 · inclinación máxima de cara 46.128° · muestras sobre límite 0 · retenciones 0 · resultado 1
+Subida y regreso 120 Hz · 149.817 s · 185.229 m · holgura pie 13.833 cm en D535 · inclinación máxima de cara 46.128° · muestras sobre límite 0 · retenciones 0 · resultado 1
+Porte S2 30 Hz · 94.333 s · 139.322 m · holgura pie 42.703 cm en D817 · inclinación máxima de cara 21.451° · muestras sobre límite 0 · mula 18.251 cm en D817 · 21.451° · ramal 97.361–218.067 cm · retenciones 0 · resultado 1
+   Inés a 173.791 cm de Elvira y 283.089 cm de la mula.
+Porte S2 60 Hz · 94.300 s · 139.291 m · holgura pie 42.705 cm en D817 · inclinación máxima de cara 21.451° · muestras sobre límite 0 · mula 18.311 cm en D817 · 21.451° · ramal 97.147–220.533 cm · retenciones 0 · resultado 1
+   Inés a 174.326 cm de Elvira y 285.266 cm de la mula.
+Porte S2 120 Hz · 94.283 s · 139.276 m · holgura pie 42.708 cm en D817 · inclinación máxima de cara 21.451° · muestras sobre límite 0 · mula 18.347 cm en D817 · 21.451° · ramal 97.042–221.767 cm · retenciones 0 · resultado 1
+   Inés a 174.521 cm de Elvira y 286.301 cm de la mula.
+24 OK  Ejes y entrega S2 en planta con obstáculos estáticos. Sin integración física en altura, sin Chaos ni motor.
+Mezcla de banco · 18 s mono, 24000 Hz, pico 17611/32767.

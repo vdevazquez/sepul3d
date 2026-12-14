@@ -1,0 +1,17 @@
+g++ (Debian 14.2.0-19) 14.2.0
+model name	: AMD EPYC 9V74 80-Core Processor
+ab27fa5a4916cc353ae6e84e15fccacd57c69463e2ec38722f94cdef1db41d3e  Content/Datos/Ensayos.spl
+f84f0107e058d64215528b28d3cef2e89a3627728d79e52ea5f9e41f593b01e1  Content/Datos/Movimientos.spl
+Prueba C++20 en un hilo de CPU, lecturas sobre datos residentes. Se omite la primera iteración.
+Sin creación de componentes, Chaos, copia a GPU ni renderizado. Rendimiento de UE y FPS sin medir.
+217 primitivas VIS1 · 1309586 triángulos · 99413660 bytes.
+Validación del archivo VIS1 · 25 iteraciones · mediana 7.8514 ms · p95 10.4731 ms · p99 12.3326 ms
+Interpolación de cinco ciclos y transformación de posiciones y normales · 900 iteraciones · mediana 0.2039 ms · p95 0.2402 ms · p99 0.3158 ms
+Suma de control 311123509.8290.
+Estimación geométrica sobre VIS1 con todas las capas visibles. Porcentaje de triángulos en cajas que tocan el campo visual.
+Muestras cada 0,5 m, cámara de control a 3,65 m, inclinación de 12,9 grados, campo vertical 56 grados y relación 16/9.
+Sin oclusión, maniobras, objetos móviles ni acortamiento del brazo. No se estiman milisegundos de GPU con esta prueba.
+Trigo al Museo · caja única 100.0000 % · cajas por sección 25.6052 %
+Subida · caja única 100.0000 % · cajas por sección 26.9753 %
+Bajada · caja única 100.0000 % · cajas por sección 73.2426 %
+Máximo residente del proceso de prueba 129.7188 MiB.

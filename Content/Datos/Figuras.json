@@ -1,0 +1,512 @@
+{
+  "descripcion": "Figuras y ciclos provisionales. Coordenadas relativas al pivote. Conversión a NEU en cm.",
+  "sha256": "eab784d5e7122c6cdb4ae3309ac70f91ade5ecb733b37bca15da49d00ba8b3fe",
+  "sha256_animacion": "f84f0107e058d64215528b28d3cef2e89a3627728d79e52ea5f9e41f593b01e1",
+  "fuentes": [
+    {
+      "parte": 0,
+      "archivo": "Pruebas/Figuras/GLB/ines.glb",
+      "sha256": "8f3a0da028848340a08f1cdf3f1f799cbf37692875807eedbb3d14eae5f0c681",
+      "vertices": 3239,
+      "triangulos": 5088,
+      "materiales": [
+        "Color_Vertice"
+      ],
+      "minimo_ENU_m": [
+        -0.3360083997249603,
+        -0.18735332787036896,
+        0.0
+      ],
+      "maximo_ENU_m": [
+        0.33364421129226685,
+        0.2512969970703125,
+        1.5914525985717773
+      ]
+    },
+    {
+      "parte": 1,
+      "archivo": "Pruebas/Figuras/GLB/domingo.glb",
+      "sha256": "5b75dfd7d4ee096c3f1575d407a6247551106b09c07e8483135d823e3b4e29ad",
+      "vertices": 3407,
+      "triangulos": 5360,
+      "materiales": [
+        "Color_Vertice"
+      ],
+      "minimo_ENU_m": [
+        -0.3450489640235901,
+        -0.17324946820735931,
+        0.0
+      ],
+      "maximo_ENU_m": [
+        0.34254756569862366,
+        0.28016024827957153,
+        1.7351055145263672
+      ]
+    },
+    {
+      "parte": 2,
+      "archivo": "Pruebas/Figuras/GLB/sancha.glb",
+      "sha256": "930f6b43b0f3e7d83f56c37894f0f30489733488fafc802ee736a23de116b070",
+      "vertices": 3559,
+      "triangulos": 5664,
+      "materiales": [
+        "Color_Vertice"
+      ],
+      "minimo_ENU_m": [
+        -0.2993067502975464,
+        -0.1661105901002884,
+        0.0
+      ],
+      "maximo_ENU_m": [
+        0.2978149354457855,
+        0.4461382329463959,
+        1.608247995376587
+      ]
+    },
+    {
+      "parte": 3,
+      "archivo": "Pruebas/Figuras/GLB/martin.glb",
+      "sha256": "e55e1aeec8d26a4ab7fa3cbf05c3ae2c49198ea8ed0b14e904e3f058832bebee",
+      "vertices": 3959,
+      "triangulos": 6176,
+      "materiales": [
+        "Color_Vertice"
+      ],
+      "minimo_ENU_m": [
+        -0.31938472390174866,
+        -0.21796688437461853,
+        0.0
+      ],
+      "maximo_ENU_m": [
+        0.3184157609939575,
+        0.2806224822998047,
+        1.7607457637786865
+      ]
+    },
+    {
+      "parte": 4,
+      "archivo": "Pruebas/Figuras/GLB/yusuf.glb",
+      "sha256": "3108daafead9eee468b3f979fccb39f363307797336bb9adea8287c0e89120bc",
+      "vertices": 3573,
+      "triangulos": 5572,
+      "materiales": [
+        "Color_Vertice"
+      ],
+      "minimo_ENU_m": [
+        -0.31219738721847534,
+        -0.17666839063167572,
+        0.0
+      ],
+      "maximo_ENU_m": [
+        0.3128375709056854,
+        0.27194729447364807,
+        1.7277830839157104
+      ]
+    },
+    {
+      "parte": 5,
+      "archivo": "Pruebas/Figuras/GLB/lope.glb",
+      "sha256": "694e9489aeed9a9b491dadce163e5b060e2180219ca71289af569ec71ae1ab4d",
+      "vertices": 3437,
+      "triangulos": 5352,
+      "materiales": [
+        "Color_Vertice"
+      ],
+      "minimo_ENU_m": [
+        -0.34112852811813354,
+        -0.21263018250465393,
+        0.0
+      ],
+      "maximo_ENU_m": [
+        0.34375399351119995,
+        0.2666913568973541,
+        1.7927967309951782
+      ],
+      "sha256_ciclo": "35a6fb6b064d247fe5eda6d117aa23ee32ef1fa749ab1b7955026ba9c76b0513"
+    },
+    {
+      "parte": 6,
+      "archivo": "Pruebas/Figuras/GLB/sol.glb",
+      "sha256": "f373c054d392a9465d1bc2c45298b1bcb0c981b8047db5c86b3c739014c5f772",
+      "vertices": 3434,
+      "triangulos": 5344,
+      "materiales": [
+        "Color_Vertice"
+      ],
+      "minimo_ENU_m": [
+        -0.3237399756908417,
+        -0.1992286592721939,
+        0.0
+      ],
+      "maximo_ENU_m": [
+        0.3214322328567505,
+        0.2670058310031891,
+        1.6920109987258911
+      ]
+    },
+    {
+      "parte": 7,
+      "archivo": "Pruebas/Figuras/GLB/mula.glb",
+      "sha256": "8c5446c0e94c371b39db6d475b6264df0da61d7d4bf7291cb1317870eb44598f",
+      "vertices": 4479,
+      "triangulos": 6096,
+      "materiales": [
+        "Color_Vertice"
+      ],
+      "minimo_ENU_m": [
+        -0.3766382932662964,
+        -0.8727322220802307,
+        0.0
+      ],
+      "maximo_ENU_m": [
+        0.3766382932662964,
+        1.3245984315872192,
+        1.8760420083999634
+      ],
+      "sha256_ciclo": "33a37d705408fcde99a3f2ce43abda3c24ed25c41f9b906898d350761f07a0d0"
+    },
+    {
+      "parte": 8,
+      "archivo": "Pruebas/Figuras/GLB/grano.glb",
+      "sha256": "76602d853b1f2b26cfeaa0b435fbea48146becf4fd39da7c4de05867cf91ef6c",
+      "vertices": 570,
+      "triangulos": 570,
+      "materiales": [
+        "Color_Vertice"
+      ],
+      "minimo_ENU_m": [
+        -0.113604836165905,
+        -0.17325343191623688,
+        0.003000000026077032
+      ],
+      "maximo_ENU_m": [
+        0.1286318600177765,
+        0.16871461272239685,
+        0.01899999938905239
+      ]
+    },
+    {
+      "parte": 9,
+      "archivo": "Pruebas/Figuras/GLB/corral.glb",
+      "sha256": "42ba1fc6dc756ecdbf5c52c1c2ec697bc379bf63562d017ea7cd4315c62c5179",
+      "vertices": 4054,
+      "triangulos": 3592,
+      "materiales": [
+        "Color_Vertice"
+      ],
+      "minimo_ENU_m": [
+        -0.8084999918937683,
+        -0.6726999878883362,
+        0.0
+      ],
+      "maximo_ENU_m": [
+        0.8084999918937683,
+        0.6726999878883362,
+        1.6429035663604736
+      ]
+    },
+    {
+      "parte": 10,
+      "archivo": "Pruebas/Figuras/GLB/cuenta.glb",
+      "sha256": "3481c2be31278265f3efe22648a2365fdc18f1b835a5d5235f369e7882bce014",
+      "vertices": 1044,
+      "triangulos": 852,
+      "materiales": [
+        "Color_Vertice"
+      ],
+      "minimo_ENU_m": [
+        -0.4309999942779541,
+        -0.30399999022483826,
+        5.551115123125783e-17
+      ],
+      "maximo_ENU_m": [
+        0.4309999942779541,
+        0.30399999022483826,
+        1.3820183277130127
+      ]
+    },
+    {
+      "parte": 11,
+      "archivo": "Pruebas/Figuras/GLB/oveja1.glb",
+      "sha256": "25816550f3a804715f66189a69bd032b9c736ca31341a412999d345710d11c36",
+      "vertices": 1751,
+      "triangulos": 2484,
+      "materiales": [
+        "Color_Vertice"
+      ],
+      "minimo_ENU_m": [
+        -0.24044157564640045,
+        -0.4675108790397644,
+        0.0
+      ],
+      "maximo_ENU_m": [
+        0.22782088816165924,
+        0.6606921553611755,
+        0.9553290605545044
+      ]
+    },
+    {
+      "parte": 12,
+      "archivo": "Pruebas/Figuras/GLB/oveja2.glb",
+      "sha256": "b6f825d33182db530e1caae64238f89d4a369d249df04de9036f9f6984ab5dfb",
+      "vertices": 1751,
+      "triangulos": 2484,
+      "materiales": [
+        "Color_Vertice"
+      ],
+      "minimo_ENU_m": [
+        -0.24044157564640045,
+        -0.4675108790397644,
+        0.0
+      ],
+      "maximo_ENU_m": [
+        0.22782088816165924,
+        0.6606921553611755,
+        0.9553290605545044
+      ]
+    },
+    {
+      "parte": 13,
+      "archivo": "Pruebas/Figuras/GLB/oveja3.glb",
+      "sha256": "e2eb7b6d3f6968e9db43d32e556de52fbdb826735821cb891cb3a7e5bd593121",
+      "vertices": 1751,
+      "triangulos": 2484,
+      "materiales": [
+        "Color_Vertice"
+      ],
+      "minimo_ENU_m": [
+        -0.24044157564640045,
+        -0.4675108790397644,
+        0.0
+      ],
+      "maximo_ENU_m": [
+        0.22782088816165924,
+        0.6606921553611755,
+        0.9553290605545044
+      ]
+    },
+    {
+      "parte": 14,
+      "archivo": "Pruebas/Figuras/GLB/huellas.glb",
+      "sha256": "0621b56c083ad937eb65640331f8c8039af1c64b3858f7226fa667518ca06f3c",
+      "vertices": 384,
+      "triangulos": 448,
+      "materiales": [
+        "Color_Vertice"
+      ],
+      "minimo_ENU_m": [
+        -0.16291655600070953,
+        -0.6405061483383179,
+        -0.0020000000949949026
+      ],
+      "maximo_ENU_m": [
+        0.1621445119380951,
+        0.5655218362808228,
+        0.014000000432133675
+      ]
+    },
+    {
+      "parte": 15,
+      "archivo": "Pruebas/Figuras/GLB/elvira.glb",
+      "sha256": "65a5e34774d9e4811da5288a15ec20045ae09d5c04fd961ebcc518532a8e20ac",
+      "vertices": 4258,
+      "triangulos": 6488,
+      "materiales": [
+        "Color_Vertice"
+      ],
+      "minimo_ENU_m": [
+        -0.3047228157520294,
+        -0.20760667324066162,
+        0.0
+      ],
+      "maximo_ENU_m": [
+        0.30299413204193115,
+        0.27674177289009094,
+        1.6758970022201538
+      ],
+      "sha256_ciclo": "f5eed2280cf4c1dbb1126c0da335078c336071b752badb9bcd2827e151608531"
+    },
+    {
+      "parte": 16,
+      "archivo": "Pruebas/Figuras/GLB/vecino.glb",
+      "sha256": "b5aae6be4edb08fb1a1463abe630162707aa6dddf796d92fa9cc68169500bfa4",
+      "vertices": 3485,
+      "triangulos": 5512,
+      "materiales": [
+        "Color_Vertice"
+      ],
+      "minimo_ENU_m": [
+        -0.32066628336906433,
+        -0.17496000230312347,
+        0.0
+      ],
+      "maximo_ENU_m": [
+        0.322203665971756,
+        0.26743125915527344,
+        1.7118926048278809
+      ],
+      "sha256_ciclo": "7caa8c91774c4e3ba42a60d4454228c9a7fb9e61d755ec8c1c9c53a6bdab082b"
+    },
+    {
+      "parte": 17,
+      "archivo": "Pruebas/Figuras/GLB/vecina.glb",
+      "sha256": "202f9a91ef0721e4dd6672c5ac6793563926aa3eb80c87262aa80d8f35bebf57",
+      "vertices": 3317,
+      "triangulos": 5240,
+      "materiales": [
+        "Color_Vertice"
+      ],
+      "minimo_ENU_m": [
+        -0.3025153875350952,
+        -0.19496147334575653,
+        0.0
+      ],
+      "maximo_ENU_m": [
+        0.3039657175540924,
+        0.2476697415113449,
+        1.6363418102264404
+      ],
+      "sha256_ciclo": "7b35e21dd761e47570a0e53908c28607bb5d7f79c8e2dd78557d61c90d01057c"
+    },
+    {
+      "parte": 18,
+      "archivo": "Pruebas/Figuras/GLB/puesto.glb",
+      "sha256": "c350f1569a775c74e7d24ac688151d318f4ed3b8f9a092a5f1f6d6ec4f58419d",
+      "vertices": 2626,
+      "triangulos": 1820,
+      "materiales": [
+        "Color_Vertice"
+      ],
+      "minimo_ENU_m": [
+        -0.9380000233650208,
+        -0.5100257992744446,
+        -1.1102230246251565e-16
+      ],
+      "maximo_ENU_m": [
+        0.9380000233650208,
+        0.5550352334976196,
+        2.1880571842193604
+      ]
+    },
+    {
+      "parte": 19,
+      "archivo": "Pruebas/Figuras/GLB/pan.glb",
+      "sha256": "570ad329fc62bccf82e9211e357a71afb70dfe4be184d0cf69696a074d348495",
+      "vertices": 182,
+      "triangulos": 208,
+      "materiales": [
+        "Color_Vertice"
+      ],
+      "minimo_ENU_m": [
+        -0.13899999856948853,
+        -0.0989098772406578,
+        -0.0010000000474974513
+      ],
+      "maximo_ENU_m": [
+        0.13899999856948853,
+        0.0989098772406578,
+        0.14800000190734863
+      ]
+    },
+    {
+      "parte": 20,
+      "archivo": "Pruebas/Figuras/GLB/saco1.glb",
+      "sha256": "dba6166279102942cc011e887b9d6688e0b8af9f43d5dc8f67335ff80a8813f3",
+      "vertices": 336,
+      "triangulos": 608,
+      "materiales": [
+        "Color_Vertice"
+      ],
+      "minimo_ENU_m": [
+        -0.20906999707221985,
+        -0.17324446141719818,
+        0.003000000026077032
+      ],
+      "maximo_ENU_m": [
+        0.20906999707221985,
+        0.18425999581813812,
+        0.5649999976158142
+      ]
+    },
+    {
+      "parte": 21,
+      "archivo": "Pruebas/Figuras/GLB/saco2.glb",
+      "sha256": "6fc53b421ba25df546b4d62622359a930a39b1fbd2c59df48e98f47adadc9cb0",
+      "vertices": 336,
+      "triangulos": 608,
+      "materiales": [
+        "Color_Vertice"
+      ],
+      "minimo_ENU_m": [
+        -0.20906999707221985,
+        -0.17324446141719818,
+        0.003000000026077032
+      ],
+      "maximo_ENU_m": [
+        0.20906999707221985,
+        0.18425999581813812,
+        0.5649999976158142
+      ]
+    },
+    {
+      "parte": 22,
+      "archivo": "Pruebas/Figuras/GLB/corral_abierto.glb",
+      "sha256": "195fc0be6fa16f5c39bfb29cf62de37c2427b4bef86376c815ceb4e96f8b4937",
+      "vertices": 4054,
+      "triangulos": 3592,
+      "materiales": [
+        "Color_Vertice"
+      ],
+      "minimo_ENU_m": [
+        -0.8084999918937683,
+        -0.6726999878883362,
+        0.0
+      ],
+      "maximo_ENU_m": [
+        0.8084999918937683,
+        0.6726999878883362,
+        1.6429035663604736
+      ]
+    },
+    {
+      "parte": 23,
+      "archivo": "Pruebas/Figuras/GLB/molino.glb",
+      "sha256": "21c966e68c77e6242572ee04c5a520f7fdf2362f913ae56497648a3bb0474479",
+      "vertices": 3620,
+      "triangulos": 2616,
+      "materiales": [
+        "Color_Vertice"
+      ],
+      "minimo_ENU_m": [
+        -1.7999999523162842,
+        -1.1684999465942383,
+        -0.1509999930858612
+      ],
+      "maximo_ENU_m": [
+        1.7999999523162842,
+        1.1684999465942383,
+        2.191499948501587
+      ]
+    },
+    {
+      "parte": 24,
+      "archivo": "Pruebas/Figuras/GLB/horno.glb",
+      "sha256": "cae3f4e079b26d7cd8a38432de966d5ecb7c9d7bc4a1c9416986fccb64282aea",
+      "vertices": 4177,
+      "triangulos": 2816,
+      "materiales": [
+        "Color_Vertice"
+      ],
+      "minimo_ENU_m": [
+        -1.7999999523162842,
+        -1.1684999465942383,
+        -0.1509999930858612
+      ],
+      "maximo_ENU_m": [
+        1.7999999523162842,
+        1.1684999465942383,
+        2.191499948501587
+      ]
+    }
+  ]
+}

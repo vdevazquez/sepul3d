@@ -1,0 +1,80 @@
+{
+  "desajuste_maximo_borde_m": 3.051757857974735e-06,
+  "metodo": "MDT05 de IGN triangulado por Blender y exportado SPL1 frente a la interpolación bilineal del mismo MDT, la malla central de 0,5 m de Arte/Nube y el archivo de ensayo LDR1. Sin ejecución de Unreal. Sin medición independiente de terreno.",
+  "barbacana": {
+    "muestras": 485,
+    "planta_m": 94.81514406517132,
+    "desnivel_referencia_m": -3.206000000000003,
+    "desnivel_ensayo_m": -3.1171969604492062,
+    "desnivel_bilineal_m": -3.1582080000000587,
+    "desnivel_malla_json_m": -3.117199999999997,
+    "error_medio_abs_m": 1.31644039620908e-06,
+    "error_maximo_ldr_json_m": 3.49981135627786e-06,
+    "peor_estacion_m_XY_local": [
+      27.357191008850457,
+      43.97681818181818,
+      12.474090909090908
+    ],
+    "pendientes_triangulares_maximas_pct": [
+      5.985698178088162,
+      -16.860171650439337
+    ]
+  },
+  "trigo_azogue_museo": {
+    "muestras": 955,
+    "planta_m": 187.02117003693894,
+    "desnivel_referencia_m": 2.469999999999999,
+    "desnivel_ensayo_m": 2.2138029479980474,
+    "desnivel_bilineal_m": 2.8037919999999303,
+    "desnivel_malla_json_m": 2.213800000000006,
+    "error_medio_abs_m": 1.2707532665785352e-06,
+    "error_maximo_ldr_json_m": 3.49981135627786e-06,
+    "peor_estacion_m_XY_local": [
+      84.66036130542666,
+      43.97681818181818,
+      12.474090909090908
+    ],
+    "pendientes_triangulares_maximas_pct": [
+      23.26339149599839,
+      -16.86017165043949
+    ]
+  },
+  "subida": {
+    "muestras": 468,
+    "planta_m": 92.82997654488388,
+    "desnivel_referencia_m": 20.50399999999999,
+    "desnivel_ensayo_m": 20.88519699096679,
+    "desnivel_bilineal_m": 20.29444799999999,
+    "desnivel_malla_json_m": 20.885199999999983,
+    "error_medio_abs_m": 1.222532275603139e-06,
+    "error_maximo_ldr_json_m": 3.571495639675959e-06,
+    "peor_estacion_m_XY_local": [
+      36.72421948394043,
+      -9.923846153846153,
+      20.54
+    ],
+    "pendientes_triangulares_maximas_pct": [
+      71.14008073681211,
+      -1.662260194194382
+    ]
+  },
+  "bajada": {
+    "muestras": 468,
+    "planta_m": 92.82997654488386,
+    "desnivel_referencia_m": -20.50399999999999,
+    "desnivel_ensayo_m": -20.88519699096679,
+    "desnivel_bilineal_m": -20.29444799999999,
+    "desnivel_malla_json_m": -20.885199999999983,
+    "error_medio_abs_m": 1.2225322756942342e-06,
+    "error_maximo_ldr_json_m": 3.571495639675959e-06,
+    "peor_estacion_m_XY_local": [
+      56.105757060943446,
+      -9.923846153846153,
+      20.54
+    ],
+    "pendientes_triangulares_maximas_pct": [
+      1.662260194194356,
+      -71.1400807368156
+    ]
+  }
+}

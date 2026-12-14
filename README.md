@@ -36,6 +36,16 @@ Abre **Nube2025.html** para recorrer la nube de puntos del centro, **Barbacana.h
 - [Cambio detectado en Trigo 5](Arte/Geometria/Techos/control_543.json). En septiembre de 2025 no se observa una cubierta continua en la parte 0543. Al retirar un metro de los bordes, 16 de 58 retornos son de suelo y ninguno es de edificio. El estado actual de la parcela necesita confirmación.
 - [Secciones de Barbacana](Arte/Precision/Barbacana/LEEME.md) y [análisis de las interferencias en El Salvador](Arte/Precision/Interferencias/LEEME.md). Los 46 escalones anotados en OpenStreetMap requieren un recuento actual.
 
+## Hito 04 · Proyecto nativo para Unreal Engine 5.5
+
+**[Descargar el repositorio completo](https://github.com/vdevazquez/sepul3d/archive/refs/heads/main.zip)** · [Arranque en el editor](Docs/Unreal.md) · [Pruebas del núcleo](Pruebas/UE/resultados.txt) · [Prueba del paquete reunido](Unreal/Prueba_extraida.txt)
+
+1. Extrae el repositorio. En Windows ejecuta **Unreal/Reunir.cmd**. El programa reúne las cinco partes, comprueba los SHA-256 y extrae el proyecto completo en **Unreal/Editor/Sepulveda**. También puedes abrir la primera parte con 7-Zip, o ejecutar `python Herramientas/reunir.py` y extraer el ZIP resultante.
+2. En la copia extraída, consulta **Docs/Unreal.md** y ejecuta el paso de preparación de mapas y materiales para tu instalación de UE 5.5. El conjunto nativo incluye los archivos de ejecución en **Content/Datos**. La raíz de Git conserva el código para revisión. Los archivos binarios se distribuyen en las partes del paquete.
+3. En Linux, dentro del proyecto extraído, `bash Herramientas/portatil.sh` verifica las huellas y compila el núcleo con C++20. Los ensayos de planta, las comprobaciones de archivos y el dibujo del navegador se evalúan por separado.
+
+Se comprobaron los 102 archivos de origen del paquete y se ejecutaron 13 pruebas del núcleo al extraerlo en limpio. El entorno de trabajo carece de Unreal Editor. El módulo del motor, la generación de mapas, la física, el rendimiento del juego nativo y el empaquetado para Windows siguen sin comprobar.
+
 ## Hito 01 · Los dos sacos
 
 La primera entrega contiene las reglas del caso, sus diálogos, pruebas reproducibles y nueve partidas de control. El prototipo se ejecuta en Three.js. El proyecto de destino es Unreal Engine 5. Los resultados del navegador y del núcleo portátil se documentan por separado de las pruebas que requieren el editor.

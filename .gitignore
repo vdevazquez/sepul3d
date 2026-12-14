@@ -87,3 +87,5 @@ Plugins/*/Intermediate/
 
 !/Docs/Capturas/
 !/Docs/Capturas/*.jpg
+
+/Unreal/Editor/

@@ -19,3 +19,6 @@
 *.bin binary
 *.mp4 binary
 *.pdf binary
+
+*.zip.[0-9][0-9][0-9] binary
+*.cmd text eol=crlf
