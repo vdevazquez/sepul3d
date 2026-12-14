@@ -1,0 +1,418 @@
+{
+ "datos": {
+  "nombre": "PNOA_2025_437_4573.laz",
+  "sha256": "b3045b595c2072013df96e2b82339e80076faafc784068c0cbeb44eec6fb1af8",
+  "origen": [
+   437250,
+   4572050,
+   900
+  ]
+ },
+ "eje": {
+  "id": 32451172,
+  "version": 10,
+  "fecha_edicion": "2026-07-01",
+  "etiquetas": {
+   "highway": "tertiary",
+   "lane_markings": "no",
+   "lit": "yes",
+   "surface": "asphalt"
+  }
+ },
+ "longitud_eje_m": 94.8135,
+ "semillas": [
+  [
+   11,
+   1.9
+  ],
+  [
+   16,
+   1.4
+  ],
+  [
+   23,
+   0
+  ],
+  [
+   42,
+   0
+  ],
+  [
+   53,
+   -1.6
+  ],
+  [
+   72,
+   -1.45
+  ],
+  [
+   86,
+   0
+  ],
+  [
+   92,
+   0
+  ]
+ ],
+ "proyeccion": "s en m sobre spline cúbica solo de análisis. v positivo a la izquierda al ir hacia el Azogue. Los dos PNOA tienen 25 cm por píxel. La muestra gris es bilineal en el centro de píxel. Una cubierta desplazada en la foto puede tapar el suelo.",
+ "firmas": {
+  "PNOA_2023_07_25cm.jpg": "d6f5f8befa9fa6b645a0ec58ce5a5969aca354b1280071113e003475c1983134",
+  "PNOA_expedita_2025.jpg": "199de9da29e0d473bdbefc965752d4c4aa6e277b8beec00006335fce8fccf885",
+  "Volumenes_Catastro.json": "f43bcfed8adc9ec4446bc8bda77bdafb8c71d5df9b41f6b69d8c591f14a9df01",
+  "firmes.json": "d1609ea5251ea402f96e0b37bcc7faf01a021d54adbef574616d2197ae89826e",
+  "suelo2025.json": "6e27eab72dc4c88cae7b9d4fc13fa7200ec1d586fee14f4e99e6b6c73fb74138",
+  "BA01.json": "8502fca4fd8db68122dc5c27708b97735f362d201c44d82e616665c5f1a33cdf",
+  "BA02.json": "5bb1c776016c8057786132ed60cd6424107384761ed9e4a6ff43fdeaa51fd338"
+ },
+ "referencias": "© OpenStreetMap contributors · ODbL 1.0. DGC 40227. Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es · IGN · © Junta de Castilla y León / ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. PNOA MA 2023 y OrtoExpeditaLIDAR 2025 © IGN.",
+ "filtro": {
+  "altura_absoluta_m": 0.09,
+  "retornos": 3718,
+  "clase2": 3507,
+  "pasadas": [
+   7531
+  ],
+  "umbral": 5950,
+  "peso_minimo": 2.65,
+  "fraccion_minima": 0.6,
+  "sigma_s_v_m": [
+   1.3,
+   0.39
+  ]
+ },
+ "secciones": 82,
+ "secciones_con_nucleo": 82,
+ "BA01": {
+  "area_m2": 368.5,
+  "vertices": 61,
+  "minimo_a_huella_m": 0.1263,
+  "minimo_a_otros_panos_m": 0.018,
+  "solapes_m2": 0.0,
+  "total": {
+   "intensidad": {
+    "n": 1985,
+    "p10": 3024.0,
+    "p50": 4192.0,
+    "p90": 5392.0
+   },
+   "gris23": {
+    "n": 1985,
+    "p10": 47.0,
+    "p50": 55.0,
+    "p90": 145.0
+   },
+   "gris25": {
+    "n": 1985,
+    "p10": 45.0,
+    "p50": 52.0,
+    "p90": 124.0
+   },
+   "bajo_umbral": 1903,
+   "clase2": 1922
+  },
+  "nucleo": {
+   "intensidad": {
+    "n": 1485,
+    "p10": 3024.0,
+    "p50": 4000.0,
+    "p90": 5120.0
+   },
+   "gris23": {
+    "n": 1485,
+    "p10": 47.0,
+    "p50": 55.0,
+    "p90": 128.6
+   },
+   "gris25": {
+    "n": 1485,
+    "p10": 45.0,
+    "p50": 51.0,
+    "p90": 99.6
+   },
+   "bajo_umbral": 1453,
+   "clase2": 1447
+  }
+ },
+ "BA02": {
+  "area_m2": 23.2716,
+  "vertices": 27,
+  "ecos_minimos": 8,
+  "distancia_a_BA01_m": 0.012,
+  "solapes_m2": 0.0,
+  "total": {
+   "intensidad": {
+    "n": 133,
+    "p10": 5632.0,
+    "p50": 9408.0,
+    "p90": 12928.0
+   },
+   "gris23": {
+    "n": 133,
+    "p10": 51.0,
+    "p50": 60.0,
+    "p90": 70.0
+   },
+   "gris25": {
+    "n": 133,
+    "p10": 50.0,
+    "p50": 57.0,
+    "p90": 65.0
+   },
+   "bajo_umbral": 24,
+   "clase2": 133
+  },
+  "nucleo": {
+   "intensidad": {
+    "n": 58,
+    "p10": 7212.8,
+    "p50": 10096.0,
+    "p90": 13145.6
+   },
+   "gris23": {
+    "n": 58,
+    "p10": 53.7,
+    "p50": 63.0,
+    "p90": 69.3
+   },
+   "gris25": {
+    "n": 58,
+    "p10": 51.0,
+    "p50": 58.0,
+    "p90": 64.0
+   },
+   "bajo_umbral": 2,
+   "clase2": 58
+  },
+  "reservas_borde_exterior": {
+   "intensidad": {
+    "n": 127,
+    "p10": 5632.0,
+    "p50": 8944.0,
+    "p90": 12928.0
+   },
+   "gris23": {
+    "n": 127,
+    "p10": 51.0,
+    "p50": 60.0,
+    "p90": 70.0
+   },
+   "gris25": {
+    "n": 127,
+    "p10": 50.0,
+    "p50": 56.0,
+    "p90": 64.0
+   },
+   "bajo_umbral": 24,
+   "clase2": 127
+  }
+ },
+ "contraste": {
+  "centro": {
+   "intensidad": {
+    "n": 148,
+    "p10": 3280.0,
+    "p50": 4224.0,
+    "p90": 5235.2
+   },
+   "gris23": {
+    "n": 148,
+    "p10": 49.0,
+    "p50": 53.0,
+    "p90": 58.0
+   },
+   "gris25": {
+    "n": 148,
+    "p10": 44.0,
+    "p50": 47.0,
+    "p90": 50.0
+   },
+   "bajo_umbral": 146,
+   "clase2": 148
+  },
+  "franja_izquierda": {
+   "intensidad": {
+    "n": 131,
+    "p10": 4464.0,
+    "p50": 8464.0,
+    "p90": 12672.0
+   },
+   "gris23": {
+    "n": 131,
+    "p10": 51.0,
+    "p50": 59.0,
+    "p90": 69.0
+   },
+   "gris25": {
+    "n": 131,
+    "p10": 46.0,
+    "p50": 55.0,
+    "p90": 64.0
+   },
+   "bajo_umbral": 43,
+   "clase2": 131
+  },
+  "diferencias_por_2m_S_I_gris23_gris25": [
+   [
+    20,
+    2120.0,
+    0.5,
+    2.0
+   ],
+   [
+    22,
+    3760.0,
+    4.5,
+    6.0
+   ],
+   [
+    24,
+    5296.0,
+    2.0,
+    13.0
+   ],
+   [
+    26,
+    4464.0,
+    12.0,
+    17.0
+   ],
+   [
+    28,
+    5280.0,
+    15.0,
+    9.0
+   ],
+   [
+    30,
+    6336.0,
+    6.5,
+    4.0
+   ],
+   [
+    32,
+    6112.0,
+    13.0,
+    13.0
+   ],
+   [
+    34,
+    5632.0,
+    4.0,
+    9.0
+   ],
+   [
+    36,
+    3288.0,
+    6.5,
+    10.5
+   ],
+   [
+    38,
+    720.0,
+    6.0,
+    4.0
+   ],
+   [
+    40,
+    3520.0,
+    1.0,
+    7.0
+   ],
+   [
+    42,
+    3296.0,
+    6.0,
+    10.0
+   ]
+  ],
+  "mayor_en_izquierda_de_12": [
+   12,
+   12,
+   12
+  ]
+ },
+ "sensibilidad": [
+  {
+   "corte": 5400,
+   "superficie_m2": 337.6371,
+   "jaccard": 0.9143
+  },
+  {
+   "corte": 5950,
+   "superficie_m2": 368.5,
+   "jaccard": 1.0
+  },
+  {
+   "corte": 6500,
+   "superficie_m2": 398.2752,
+   "jaccard": 0.9245
+  }
+ ],
+ "validacion_interna": {
+  "reservas": [
+   {
+    "fase": 0,
+    "area_m2": 373.1657,
+    "controles": 317,
+    "debil": 307,
+    "sin_nucleo": 0
+   },
+   {
+    "fase": 1,
+    "area_m2": 365.3167,
+    "controles": 291,
+    "debil": 282,
+    "sin_nucleo": 0
+   },
+   {
+    "fase": 2,
+    "area_m2": 360.2943,
+    "controles": 283,
+    "debil": 278,
+    "sin_nucleo": 0
+   },
+   {
+    "fase": 3,
+    "area_m2": 367.5004,
+    "controles": 296,
+    "debil": 290,
+    "sin_nucleo": 0
+   },
+   {
+    "fase": 4,
+    "area_m2": 370.3447,
+    "controles": 300,
+    "debil": 295,
+    "sin_nucleo": 0
+   }
+  ],
+  "omitidos": {
+   "intensidad": {
+    "n": 1487,
+    "p10": 3024.0,
+    "p50": 4000.0,
+    "p90": 5120.0
+   },
+   "gris23": {
+    "n": 1487,
+    "p10": 47.0,
+    "p50": 55.0,
+    "p90": 129.4
+   },
+   "gris25": {
+    "n": 1487,
+    "p10": 45.0,
+    "p50": 51.0,
+    "p90": 98.4
+   },
+   "bajo_umbral": 1452,
+   "clase2": 1448
+  },
+  "cambio_bordes_m": {
+   "n": 164,
+   "p10": 0.0,
+   "p50": 0.1,
+   "p90": 0.2
+  }
+ }
+}

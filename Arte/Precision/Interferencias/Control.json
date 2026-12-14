@@ -1,5 +1,5 @@
 {
-  "sha256_suelo": "2854263d525eae95228fce7cd4819b48023db3e054a1a74e736ae111c94ab9d7",
+  "sha256_suelo": "6e27eab72dc4c88cae7b9d4fc13fa7200ec1d586fee14f4e99e6b6c73fb74138",
   "sha256_huellas": "f43bcfed8adc9ec4446bc8bda77bdafb8c71d5df9b41f6b69d8c591f14a9df01",
   "sha256_ejes": "88e05e3684408baacef68416c66cb259e4b17b65622bea66aaa7f6bf10168d7c",
   "sha256_pnoa": "d6f5f8befa9fa6b645a0ec58ce5a5969aca354b1280071113e003475c1983134",
@@ -10,11 +10,29 @@
   ],
   "huso": "ETRS89 / UTM 30N",
   "crs": "EPSG:25830",
-  "sha256_carcel": "5932b5619a57d6cddbb9254569ef1f769e8b5608c54694a5917c96ea265cc2c9",
+  "sha256_carcel": "1c68f3daa30f35c6016b276acf9f8206a8d94cf6b851afda2236aaa0a39cbf87",
   "sha256_mobiliario": "c70b7aa51e9342e1904dc3cc90c8e7846ec61f803f89dc71120f7ab686a7d380",
   "sha256_laz": {
     "PNOA-LIDAR-2025-CyL_H05-0431_3-2_437-4573_NPC01.laz": "b3045b595c2072013df96e2b82339e80076faafc784068c0cbeb44eec6fb1af8",
     "PNOA-LIDAR-2025-CyL_H05-0431_3-2_437-4572_NPC01.laz": "84f41cd168f99b262c77c862ef4bf2adb340301ef885873cab593d7c5750e03b"
+  },
+  "fuentes_apoyo": {
+    "control_0530.json": "360d084cc6035d6c5573b926eae17dbb5e481df7e19ea2a1192040f7265ddab9",
+    "control_0530b.json": "aaa68d119d8afc18b40b1612ff274a698d3d6468cfbadfa7501fafc7c35ecacb"
+  },
+  "superficie": "suelo2025",
+  "pie": null,
+  "sha256_pie0530": null,
+  "sha256_examen": "00b4300d13eb57a95de73c6d6c90466905d69408953834cedeee8e5cefa6b37f",
+  "apoyos_de_B": {
+    "en_franja_exterior": 12,
+    "residuo_absoluto_m": {
+      "n": 55,
+      "mediana_m": 0.0147,
+      "p95_m": 0.0682,
+      "maximo_m": 0.9678
+    },
+    "maximo_sin_redondear_m": 0.9677600000137687
   },
   "Subida": {
     "area_aproximada_m2": 689.7437,
@@ -256,6 +274,21 @@
     "incidencias_fachada": []
   },
   "contacto_0530": {
+    "control_470": {
+      "d_m": 4.7,
+      "xy_local": [
+        -4.1615,
+        19.8425
+      ],
+      "perfil_cota_m": {
+        "a_0mm": 992.8082,
+        "a_50mm": 992.9389,
+        "a_100mm": 993.0697,
+        "a_275mm": 993.5273,
+        "a_500mm": 993.8141
+      },
+      "diferencia_m": 1.006
+    },
     "tramo": "F0530-00-000",
     "origen": [
       -1.96,
@@ -270,6 +303,7 @@
       20.0,
       92.33
     ],
+    "cota_evaluada_en_xy_m": 992.33,
     "profundidad_tras_huella_m": 0.2165,
     "ecos_suelo_en_caras_incidentes": [
       [
@@ -283,6 +317,7 @@
         91.395
       ]
     ],
+    "nota_nodo": "xyz_enterrado y ecos_suelo_en_caras_incidentes se refieren al nodo de la cuadrícula regular en los dos informes.",
     "d_mayor_diferencia_m": 4.7,
     "xy_local": [
       -4.1615,

@@ -1,0 +1,49 @@
+{
+  "Cierre": {
+    "sha256": "5b1d954121409c66a8978ce70fa154ea2964e6546cef71477df2986db9995aa2",
+    "vertices": 49143,
+    "alto_min_max": [
+      94.70350646972656,
+      102.074951171875
+    ],
+    "materiales": {
+      "Piedra · Cierre_estudio": {
+        "vertices": 49143,
+        "triangulos": 18924,
+        "min_area_m2": 1.46506e-05,
+        "delta_vertice_max_m": 0.0,
+        "delta_longitud_UV_p99_m": 1.04e-06,
+        "delta_longitud_UV_max_m": 0.00028119,
+        "bordes_con_error_mayor_1mm": 0
+      }
+    }
+  },
+  "Patio": {
+    "sha256": "6e48af51bd6c255b8ec4fa19dbbb5aa2190d0722440b62f45bc13a7e25535870",
+    "vertices": 2479,
+    "alto_min_max": [
+      88.87689208984375,
+      94.53367614746094
+    ],
+    "materiales": {
+      "Revoco · Patio_estudio": {
+        "vertices": 519,
+        "triangulos": 204,
+        "min_area_m2": 0.0673631728,
+        "delta_vertice_max_m": 0.0,
+        "delta_longitud_UV_p99_m": 5.046e-05,
+        "delta_longitud_UV_max_m": 0.00014928,
+        "bordes_con_error_mayor_1mm": 0
+      },
+      "Piedra · Patio_estudio": {
+        "vertices": 1960,
+        "triangulos": 740,
+        "min_area_m2": 0.0016686907,
+        "delta_vertice_max_m": 0.0,
+        "delta_longitud_UV_p99_m": 8.46e-06,
+        "delta_longitud_UV_max_m": 0.00038933,
+        "bordes_con_error_mayor_1mm": 0
+      }
+    }
+  }
+}

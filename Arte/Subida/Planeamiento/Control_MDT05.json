@@ -1,0 +1,46 @@
+{
+ "node": "v24.22.3",
+ "borde_sha256": "f3f11b5301ba6eb276df3f036e93da4063370cf883dc66f2062994216d1cf9a5",
+ "motor_sha256": "dcbc512262c1eede313fe15c884626cc3af515d218f615b945c564fede4937cf",
+ "metodo": "Simulación con la opción mdt05=1, sin cambiar el código del motor. El límite y la superficie de 2025 permanecen inactivos.",
+ "n_alturas_identicas_MDT05": 485,
+ "celdas_activas": 0,
+ "pruebas": [
+  {
+   "dir": 1,
+   "E_m": 1.15,
+   "pasos_sin_limite": 148,
+   "velocidad_m_s": 4.2
+  },
+  {
+   "dir": 1,
+   "E_m": 1.4,
+   "pasos_sin_limite": 148,
+   "velocidad_m_s": 4.2
+  },
+  {
+   "dir": 1,
+   "E_m": 1.85,
+   "pasos_sin_limite": 148,
+   "velocidad_m_s": 4.2
+  },
+  {
+   "dir": -1,
+   "E_m": 1.15,
+   "pasos_sin_limite": 148,
+   "velocidad_m_s": 4.2
+  },
+  {
+   "dir": -1,
+   "E_m": 1.4,
+   "pasos_sin_limite": 148,
+   "velocidad_m_s": 4.2
+  },
+  {
+   "dir": -1,
+   "E_m": 1.85,
+   "pasos_sin_limite": 148,
+   "velocidad_m_s": 4.2
+  }
+ ]
+}

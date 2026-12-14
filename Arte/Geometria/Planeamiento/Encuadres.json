@@ -1,0 +1,1543 @@
+{
+  "referencia_espacial": "ETRS89 / UTM 30N. Metros locales ENU. Altura menos 900 m. Imagen con origen en la esquina superior izquierda.",
+  "fuente": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Dirección General del Catastro, 40227, producto derivado sin carácter oficial.",
+  "control_glb_sha256": "de16d0b3db1b4090ef886b4e3234b442f2c15b8379ec5ce0b3a23d5f799a1f88",
+  "control_terreno_sha256": "5e1b2811ec10cc20cab0160d1065313f5916cbdcc6ecb8d27343edf000cdaa15",
+  "calculo": "Primera cara visible en la escena estática vigente desde las dos poses. Solo actúan las mallas del ensayo. Los triángulos verticales se asocian al segmento DGC más próximo.",
+  "aviso": "La toma de vídeo de la vuelta es anterior al montaje definitivo de esta revisión. Se reproducen las coordenadas de la cámara sobre las mallas vigentes. Sin personajes, mobiliario de juego, interfaz ni sombras. Cada eco se elige por distancia horizontal. Puede corresponder a otro nivel o a una clase equivocada.",
+  "barbacana_f001350": {
+    "camara": {
+      "xyz": [
+        47.9060018668745,
+        9.918544148985132,
+        80.24108392330665
+      ],
+      "yaw": -0.9213331149396805,
+      "pitch": -0.3984271365703029,
+      "fov": 56,
+      "near": 0.052,
+      "far": 740,
+      "width": 1280,
+      "height": 720,
+      "sha256_toma": "a3670723ef36c1a2039baebd7edcb612826987a54fd22132994a2cf4a2545bc9"
+    },
+    "consultas": [
+      {
+        "px": [
+          125,
+          150
+        ],
+        "lote": "Ala537",
+        "arista": "F0537-00-003",
+        "xyz_m": [
+          41.5993,
+          10.0399,
+          79.7383
+        ],
+        "eco_mas_proximo_en_planta": {
+          "distancia_xy_m": 0.1633,
+          "diferencia_z_m": 11.8707,
+          "clase": 6
+        },
+        "radio_1_3_m": [
+          {
+            "clase": 2,
+            "ecos": 4,
+            "Z_min_mediana_max_m": [
+              76.973,
+              77.034,
+              77.135
+            ]
+          },
+          {
+            "clase": 4,
+            "ecos": 1,
+            "Z_min_mediana_max_m": [
+              78.422,
+              78.422,
+              78.422
+            ]
+          },
+          {
+            "clase": 6,
+            "ecos": 30,
+            "Z_min_mediana_max_m": [
+              80.081,
+              91.6565,
+              91.99
+            ]
+          }
+        ]
+      },
+      {
+        "px": [
+          210,
+          410
+        ],
+        "lote": "Ala537",
+        "arista": "F0537-00-003",
+        "xyz_m": [
+          41.6337,
+          10.1173,
+          77.6241
+        ],
+        "eco_mas_proximo_en_planta": {
+          "distancia_xy_m": 0.2021,
+          "diferencia_z_m": 13.9849,
+          "clase": 6
+        },
+        "radio_1_3_m": [
+          {
+            "clase": 2,
+            "ecos": 4,
+            "Z_min_mediana_max_m": [
+              76.973,
+              77.034,
+              77.135
+            ]
+          },
+          {
+            "clase": 4,
+            "ecos": 1,
+            "Z_min_mediana_max_m": [
+              78.422,
+              78.422,
+              78.422
+            ]
+          },
+          {
+            "clase": 6,
+            "ecos": 30,
+            "Z_min_mediana_max_m": [
+              80.081,
+              91.6455,
+              91.99
+            ]
+          }
+        ]
+      },
+      {
+        "px": [
+          324,
+          249
+        ],
+        "lote": "Barbacana",
+        "arista": "F0533-00-004",
+        "xyz_m": [
+          40.9359,
+          11.3865,
+          78.6882
+        ],
+        "eco_mas_proximo_en_planta": {
+          "distancia_xy_m": 0.0699,
+          "diferencia_z_m": 10.2968,
+          "clase": 6
+        },
+        "radio_1_3_m": [
+          {
+            "clase": 2,
+            "ecos": 8,
+            "Z_min_mediana_max_m": [
+              76.885,
+              76.932,
+              76.989
+            ]
+          },
+          {
+            "clase": 4,
+            "ecos": 1,
+            "Z_min_mediana_max_m": [
+              78.422,
+              78.422,
+              78.422
+            ]
+          },
+          {
+            "clase": 6,
+            "ecos": 68,
+            "Z_min_mediana_max_m": [
+              77.325,
+              88.64,
+              92.265
+            ]
+          }
+        ]
+      },
+      {
+        "px": [
+          461,
+          264
+        ],
+        "lote": "Barbacana",
+        "arista": "F0533-00-004",
+        "xyz_m": [
+          38.2892,
+          13.8238,
+          77.5936
+        ],
+        "eco_mas_proximo_en_planta": {
+          "distancia_xy_m": 0.2993,
+          "diferencia_z_m": 8.3814,
+          "clase": 6
+        },
+        "radio_1_3_m": [
+          {
+            "clase": 2,
+            "ecos": 10,
+            "Z_min_mediana_max_m": [
+              76.713,
+              76.761,
+              76.854
+            ]
+          },
+          {
+            "clase": 6,
+            "ecos": 52,
+            "Z_min_mediana_max_m": [
+              76.918,
+              85.6895,
+              91.687
+            ]
+          }
+        ]
+      },
+      {
+        "px": [
+          665,
+          125
+        ],
+        "lote": "Borde",
+        "arista": null,
+        "xyz_m": [
+          21.6659,
+          31.3607,
+          78.0365
+        ],
+        "eco_mas_proximo_en_planta": {
+          "distancia_xy_m": 0.2358,
+          "diferencia_z_m": 1.1835,
+          "clase": 1
+        },
+        "radio_1_3_m": [
+          {
+            "clase": 1,
+            "ecos": 10,
+            "Z_min_mediana_max_m": [
+              76.482,
+              79.687,
+              83.751
+            ]
+          },
+          {
+            "clase": 2,
+            "ecos": 13,
+            "Z_min_mediana_max_m": [
+              76.158,
+              76.299,
+              85.678
+            ]
+          },
+          {
+            "clase": 3,
+            "ecos": 10,
+            "Z_min_mediana_max_m": [
+              77.24,
+              78.5125,
+              86.578
+            ]
+          },
+          {
+            "clase": 4,
+            "ecos": 9,
+            "Z_min_mediana_max_m": [
+              78.62,
+              85.468,
+              87.406
+            ]
+          },
+          {
+            "clase": 5,
+            "ecos": 6,
+            "Z_min_mediana_max_m": [
+              85.173,
+              87.835,
+              87.88
+            ]
+          }
+        ]
+      },
+      {
+        "px": [
+          708,
+          7
+        ],
+        "lote": "Borde",
+        "arista": null,
+        "xyz_m": [
+          17.4172,
+          37.7162,
+          83.6013
+        ],
+        "eco_mas_proximo_en_planta": {
+          "distancia_xy_m": 0.1243,
+          "diferencia_z_m": -3.6333,
+          "clase": 4
+        },
+        "radio_1_3_m": [
+          {
+            "clase": 2,
+            "ecos": 2,
+            "Z_min_mediana_max_m": [
+              76.067,
+              76.0935,
+              76.12
+            ]
+          },
+          {
+            "clase": 3,
+            "ecos": 13,
+            "Z_min_mediana_max_m": [
+              77.052,
+              77.554,
+              79.038
+            ]
+          },
+          {
+            "clase": 4,
+            "ecos": 4,
+            "Z_min_mediana_max_m": [
+              79.097,
+              79.6105,
+              80.085
+            ]
+          },
+          {
+            "clase": 5,
+            "ecos": 32,
+            "Z_min_mediana_max_m": [
+              82.364,
+              86.5905,
+              87.951
+            ]
+          }
+        ]
+      },
+      {
+        "px": [
+          716,
+          112
+        ],
+        "lote": "Borde",
+        "arista": null,
+        "xyz_m": [
+          17.0764,
+          38.9466,
+          78.2197
+        ],
+        "eco_mas_proximo_en_planta": {
+          "distancia_xy_m": 0.2685,
+          "diferencia_z_m": 0.3232,
+          "clase": 3
+        },
+        "radio_1_3_m": [
+          {
+            "clase": 1,
+            "ecos": 1,
+            "Z_min_mediana_max_m": [
+              78.52,
+              78.52,
+              78.52
+            ]
+          },
+          {
+            "clase": 2,
+            "ecos": 3,
+            "Z_min_mediana_max_m": [
+              77.971,
+              78.25,
+              78.583
+            ]
+          },
+          {
+            "clase": 3,
+            "ecos": 15,
+            "Z_min_mediana_max_m": [
+              77.348,
+              77.724,
+              79.462
+            ]
+          },
+          {
+            "clase": 4,
+            "ecos": 1,
+            "Z_min_mediana_max_m": [
+              79.253,
+              79.253,
+              79.253
+            ]
+          },
+          {
+            "clase": 5,
+            "ecos": 26,
+            "Z_min_mediana_max_m": [
+              82.364,
+              86.6155,
+              87.982
+            ]
+          }
+        ]
+      },
+      {
+        "px": [
+          728,
+          80
+        ],
+        "lote": "Borde",
+        "arista": null,
+        "xyz_m": [
+          15.3209,
+          41.4967,
+          79.9292
+        ],
+        "eco_mas_proximo_en_planta": {
+          "distancia_xy_m": 0.0495,
+          "diferencia_z_m": 2.2158,
+          "clase": 4
+        },
+        "radio_1_3_m": [
+          {
+            "clase": 1,
+            "ecos": 8,
+            "Z_min_mediana_max_m": [
+              77.788,
+              78.9295,
+              80.479
+            ]
+          },
+          {
+            "clase": 2,
+            "ecos": 8,
+            "Z_min_mediana_max_m": [
+              75.98,
+              81.886,
+              86.054
+            ]
+          },
+          {
+            "clase": 3,
+            "ecos": 3,
+            "Z_min_mediana_max_m": [
+              77.711,
+              81.131,
+              82.303
+            ]
+          },
+          {
+            "clase": 4,
+            "ecos": 9,
+            "Z_min_mediana_max_m": [
+              77.393,
+              82.145,
+              88.003
+            ]
+          },
+          {
+            "clase": 5,
+            "ecos": 16,
+            "Z_min_mediana_max_m": [
+              84.011,
+              86.878,
+              87.988
+            ]
+          }
+        ]
+      },
+      {
+        "px": [
+          746,
+          123
+        ],
+        "lote": "Borde",
+        "arista": null,
+        "xyz_m": [
+          14.9028,
+          43.7079,
+          77.3233
+        ],
+        "eco_mas_proximo_en_planta": {
+          "distancia_xy_m": 0.1183,
+          "diferencia_z_m": 1.1247,
+          "clase": 3
+        },
+        "radio_1_3_m": [
+          {
+            "clase": 1,
+            "ecos": 4,
+            "Z_min_mediana_max_m": [
+              77.838,
+              78.5705,
+              79.504
+            ]
+          },
+          {
+            "clase": 2,
+            "ecos": 10,
+            "Z_min_mediana_max_m": [
+              75.91,
+              75.947,
+              79.898
+            ]
+          },
+          {
+            "clase": 3,
+            "ecos": 12,
+            "Z_min_mediana_max_m": [
+              75.953,
+              77.9365,
+              78.807
+            ]
+          },
+          {
+            "clase": 4,
+            "ecos": 5,
+            "Z_min_mediana_max_m": [
+              76.983,
+              79.97,
+              81.78
+            ]
+          },
+          {
+            "clase": 5,
+            "ecos": 12,
+            "Z_min_mediana_max_m": [
+              84.19,
+              85.7375,
+              88.044
+            ]
+          }
+        ]
+      },
+      {
+        "px": [
+          755,
+          124
+        ],
+        "lote": "Borde",
+        "arista": null,
+        "xyz_m": [
+          14.3527,
+          45.1318,
+          77.1787
+        ],
+        "eco_mas_proximo_en_planta": {
+          "distancia_xy_m": 0.2604,
+          "diferencia_z_m": 0.0183,
+          "clase": 3
+        },
+        "radio_1_3_m": [
+          {
+            "clase": 1,
+            "ecos": 7,
+            "Z_min_mediana_max_m": [
+              76.022,
+              77.418,
+              78.786
+            ]
+          },
+          {
+            "clase": 2,
+            "ecos": 6,
+            "Z_min_mediana_max_m": [
+              75.908,
+              75.9475,
+              77.881
+            ]
+          },
+          {
+            "clase": 3,
+            "ecos": 14,
+            "Z_min_mediana_max_m": [
+              76.563,
+              77.9365,
+              79.589
+            ]
+          },
+          {
+            "clase": 4,
+            "ecos": 4,
+            "Z_min_mediana_max_m": [
+              77.167,
+              81.0895,
+              81.526
+            ]
+          },
+          {
+            "clase": 5,
+            "ecos": 8,
+            "Z_min_mediana_max_m": [
+              83.842,
+              86.155,
+              88.057
+            ]
+          }
+        ]
+      },
+      {
+        "px": [
+          761,
+          134
+        ],
+        "lote": "Remate",
+        "arista": "F0585-00-000",
+        "xyz_m": [
+          13.379,
+          46.8174,
+          76.4017
+        ],
+        "eco_mas_proximo_en_planta": {
+          "distancia_xy_m": 0.2099,
+          "diferencia_z_m": -0.4577,
+          "clase": 2
+        },
+        "radio_1_3_m": [
+          {
+            "clase": 1,
+            "ecos": 9,
+            "Z_min_mediana_max_m": [
+              76.015,
+              77.418,
+              79.502
+            ]
+          },
+          {
+            "clase": 2,
+            "ecos": 13,
+            "Z_min_mediana_max_m": [
+              75.898,
+              75.93,
+              79.434
+            ]
+          },
+          {
+            "clase": 3,
+            "ecos": 7,
+            "Z_min_mediana_max_m": [
+              77.589,
+              78.199,
+              79.358
+            ]
+          },
+          {
+            "clase": 4,
+            "ecos": 6,
+            "Z_min_mediana_max_m": [
+              78.06,
+              78.8795,
+              81.835
+            ]
+          },
+          {
+            "clase": 5,
+            "ecos": 11,
+            "Z_min_mediana_max_m": [
+              84.012,
+              86.219,
+              88.051
+            ]
+          }
+        ]
+      },
+      {
+        "px": [
+          766,
+          126
+        ],
+        "lote": "Remate",
+        "arista": "F0585-00-000",
+        "xyz_m": [
+          13.5384,
+          47.0971,
+          76.9295
+        ],
+        "eco_mas_proximo_en_planta": {
+          "distancia_xy_m": 0.2739,
+          "diferencia_z_m": -1.0005,
+          "clase": 2
+        },
+        "radio_1_3_m": [
+          {
+            "clase": 1,
+            "ecos": 6,
+            "Z_min_mediana_max_m": [
+              76.015,
+              76.7595,
+              78.863
+            ]
+          },
+          {
+            "clase": 2,
+            "ecos": 17,
+            "Z_min_mediana_max_m": [
+              75.898,
+              75.922,
+              75.949
+            ]
+          },
+          {
+            "clase": 3,
+            "ecos": 7,
+            "Z_min_mediana_max_m": [
+              77.589,
+              78.199,
+              79.358
+            ]
+          },
+          {
+            "clase": 4,
+            "ecos": 7,
+            "Z_min_mediana_max_m": [
+              77.929,
+              78.207,
+              81.835
+            ]
+          },
+          {
+            "clase": 5,
+            "ecos": 6,
+            "Z_min_mediana_max_m": [
+              84.012,
+              86.188,
+              88.051
+            ]
+          }
+        ]
+      },
+      {
+        "px": [
+          774,
+          100
+        ],
+        "lote": "Remate",
+        "arista": null,
+        "xyz_m": [
+          11.8102,
+          49.6228,
+          78.5299
+        ],
+        "eco_mas_proximo_en_planta": {
+          "distancia_xy_m": 0.0445,
+          "diferencia_z_m": 0.1421,
+          "clase": 3
+        },
+        "radio_1_3_m": [
+          {
+            "clase": 1,
+            "ecos": 15,
+            "Z_min_mediana_max_m": [
+              78.348,
+              79.813,
+              81.511
+            ]
+          },
+          {
+            "clase": 2,
+            "ecos": 6,
+            "Z_min_mediana_max_m": [
+              75.878,
+              75.925,
+              79.789
+            ]
+          },
+          {
+            "clase": 3,
+            "ecos": 7,
+            "Z_min_mediana_max_m": [
+              78.472,
+              78.672,
+              83.564
+            ]
+          },
+          {
+            "clase": 4,
+            "ecos": 12,
+            "Z_min_mediana_max_m": [
+              78.076,
+              78.549,
+              85.917
+            ]
+          },
+          {
+            "clase": 5,
+            "ecos": 5,
+            "Z_min_mediana_max_m": [
+              85.718,
+              86.102,
+              88.048
+            ]
+          }
+        ]
+      },
+      {
+        "px": [
+          762,
+          112
+        ],
+        "lote": "Remate",
+        "arista": null,
+        "xyz_m": [
+          13.3512,
+          46.8015,
+          77.8493
+        ],
+        "eco_mas_proximo_en_planta": {
+          "distancia_xy_m": 0.2027,
+          "diferencia_z_m": -1.9053,
+          "clase": 2
+        },
+        "radio_1_3_m": [
+          {
+            "clase": 1,
+            "ecos": 9,
+            "Z_min_mediana_max_m": [
+              76.015,
+              77.418,
+              79.502
+            ]
+          },
+          {
+            "clase": 2,
+            "ecos": 13,
+            "Z_min_mediana_max_m": [
+              75.898,
+              75.93,
+              79.434
+            ]
+          },
+          {
+            "clase": 3,
+            "ecos": 7,
+            "Z_min_mediana_max_m": [
+              77.589,
+              78.199,
+              79.358
+            ]
+          },
+          {
+            "clase": 4,
+            "ecos": 6,
+            "Z_min_mediana_max_m": [
+              78.06,
+              78.8795,
+              81.835
+            ]
+          },
+          {
+            "clase": 5,
+            "ecos": 14,
+            "Z_min_mediana_max_m": [
+              84.012,
+              86.237,
+              88.074
+            ]
+          }
+        ]
+      },
+      {
+        "px": [
+          766,
+          101
+        ],
+        "lote": "Remate",
+        "arista": null,
+        "xyz_m": [
+          12.165,
+          48.4048,
+          78.4962
+        ],
+        "eco_mas_proximo_en_planta": {
+          "distancia_xy_m": 0.0888,
+          "diferencia_z_m": -0.0282,
+          "clase": 1
+        },
+        "radio_1_3_m": [
+          {
+            "clase": 1,
+            "ecos": 9,
+            "Z_min_mediana_max_m": [
+              78.348,
+              78.627,
+              81.387
+            ]
+          },
+          {
+            "clase": 2,
+            "ecos": 12,
+            "Z_min_mediana_max_m": [
+              75.911,
+              75.9245,
+              82.868
+            ]
+          },
+          {
+            "clase": 3,
+            "ecos": 7,
+            "Z_min_mediana_max_m": [
+              78.058,
+              78.574,
+              81.24
+            ]
+          },
+          {
+            "clase": 4,
+            "ecos": 10,
+            "Z_min_mediana_max_m": [
+              77.84,
+              78.3685,
+              86.158
+            ]
+          },
+          {
+            "clase": 5,
+            "ecos": 14,
+            "Z_min_mediana_max_m": [
+              83.267,
+              86.7635,
+              88.11
+            ]
+          }
+        ]
+      }
+    ],
+    "aristas_primeras": [
+      {
+        "arista": "F0815-00-005",
+        "muestras": 132574,
+        "porcentaje": 14.3852
+      },
+      {
+        "arista": "F0537-00-003",
+        "muestras": 128612,
+        "porcentaje": 13.9553
+      },
+      {
+        "arista": "F0815-00-006",
+        "muestras": 88557,
+        "porcentaje": 9.60905
+      },
+      {
+        "arista": "F0533-00-004",
+        "muestras": 86188,
+        "porcentaje": 9.352
+      },
+      {
+        "arista": "F0814-00-003",
+        "muestras": 69494,
+        "porcentaje": 7.54058
+      },
+      {
+        "arista": "F0532-00-001",
+        "muestras": 14041,
+        "porcentaje": 1.52355
+      }
+    ]
+  },
+  "plaza_sur_C82": {
+    "camara": {
+      "xyz": [
+        68.0,
+        -33.0,
+        80.83000183105469
+      ],
+      "yaw": 2.370777944445383,
+      "pitch": -0.3244294211468752,
+      "width": 936,
+      "height": 585,
+      "fov": 52.12933190734778,
+      "far": 280.0
+    },
+    "consultas": [
+      {
+        "px": [
+          342,
+          164
+        ],
+        "lote": "Terreno",
+        "arista": null,
+        "xyz_m": [
+          88.4063,
+          -46.85,
+          78.0753
+        ],
+        "eco_mas_proximo_en_planta": {
+          "distancia_xy_m": 0.7802,
+          "diferencia_z_m": 0.3967,
+          "clase": 6
+        },
+        "radio_1_3_m": [
+          {
+            "clase": 5,
+            "ecos": 2,
+            "Z_min_mediana_max_m": [
+              92.042,
+              92.082,
+              92.122
+            ]
+          },
+          {
+            "clase": 6,
+            "ecos": 10,
+            "Z_min_mediana_max_m": [
+              78.472,
+              83.164,
+              87.798
+            ]
+          }
+        ]
+      },
+      {
+        "px": [
+          358,
+          154
+        ],
+        "lote": "Terreno",
+        "arista": null,
+        "xyz_m": [
+          90.0666,
+          -48.84,
+          78.2113
+        ],
+        "eco_mas_proximo_en_planta": {
+          "distancia_xy_m": 0.4384,
+          "diferencia_z_m": 5.9227,
+          "clase": 6
+        },
+        "radio_1_3_m": [
+          {
+            "clase": 2,
+            "ecos": 2,
+            "Z_min_mediana_max_m": [
+              78.601,
+              78.6565,
+              78.712
+            ]
+          },
+          {
+            "clase": 6,
+            "ecos": 37,
+            "Z_min_mediana_max_m": [
+              78.703,
+              82.801,
+              84.395
+            ]
+          }
+        ]
+      },
+      {
+        "px": [
+          355,
+          144
+        ],
+        "lote": "Casco",
+        "arista": "F0772-00-001",
+        "xyz_m": [
+          99.3218,
+          -55.3024,
+          77.7288
+        ],
+        "eco_mas_proximo_en_planta": {
+          "distancia_xy_m": 0.2312,
+          "diferencia_z_m": 7.7402,
+          "clase": 6
+        },
+        "radio_1_3_m": [
+          {
+            "clase": 6,
+            "ecos": 37,
+            "Z_min_mediana_max_m": [
+              84.993,
+              85.541,
+              86.003
+            ]
+          }
+        ]
+      },
+      {
+        "px": [
+          372,
+          149
+        ],
+        "lote": "Terreno",
+        "arista": null,
+        "xyz_m": [
+          89.6288,
+          -49.2818,
+          78.424
+        ],
+        "eco_mas_proximo_en_planta": {
+          "distancia_xy_m": 0.1461,
+          "diferencia_z_m": 5.665,
+          "clase": 6
+        },
+        "radio_1_3_m": [
+          {
+            "clase": 2,
+            "ecos": 3,
+            "Z_min_mediana_max_m": [
+              78.349,
+              78.601,
+              78.712
+            ]
+          },
+          {
+            "clase": 6,
+            "ecos": 49,
+            "Z_min_mediana_max_m": [
+              78.703,
+              82.828,
+              84.602
+            ]
+          }
+        ]
+      },
+      {
+        "px": [
+          379,
+          142
+        ],
+        "lote": "Terreno",
+        "arista": null,
+        "xyz_m": [
+          89.865,
+          -49.8637,
+          78.6756
+        ],
+        "eco_mas_proximo_en_planta": {
+          "distancia_xy_m": 0.1315,
+          "diferencia_z_m": 5.7194,
+          "clase": 6
+        },
+        "radio_1_3_m": [
+          {
+            "clase": 2,
+            "ecos": 2,
+            "Z_min_mediana_max_m": [
+              78.601,
+              78.6565,
+              78.712
+            ]
+          },
+          {
+            "clase": 6,
+            "ecos": 55,
+            "Z_min_mediana_max_m": [
+              78.703,
+              84.209,
+              84.764
+            ]
+          }
+        ]
+      },
+      {
+        "px": [
+          391,
+          162
+        ],
+        "lote": "Terreno",
+        "arista": null,
+        "xyz_m": [
+          87.1158,
+          -48.2966,
+          78.1381
+        ],
+        "eco_mas_proximo_en_planta": {
+          "distancia_xy_m": 0.1335,
+          "diferencia_z_m": 0.3899,
+          "clase": 6
+        },
+        "radio_1_3_m": [
+          {
+            "clase": 2,
+            "ecos": 3,
+            "Z_min_mediana_max_m": [
+              77.796,
+              78.203,
+              78.273
+            ]
+          },
+          {
+            "clase": 6,
+            "ecos": 72,
+            "Z_min_mediana_max_m": [
+              78.432,
+              84.5325,
+              88.511
+            ]
+          }
+        ]
+      },
+      {
+        "px": [
+          352,
+          166
+        ],
+        "lote": "Terreno",
+        "arista": null,
+        "xyz_m": [
+          88.2142,
+          -47.1865,
+          77.9843
+        ],
+        "eco_mas_proximo_en_planta": {
+          "distancia_xy_m": 0.3932,
+          "diferencia_z_m": 0.4877,
+          "clase": 6
+        },
+        "radio_1_3_m": [
+          {
+            "clase": 2,
+            "ecos": 2,
+            "Z_min_mediana_max_m": [
+              77.68,
+              77.738,
+              77.796
+            ]
+          },
+          {
+            "clase": 6,
+            "ecos": 28,
+            "Z_min_mediana_max_m": [
+              78.472,
+              84.4535,
+              87.949
+            ]
+          }
+        ]
+      },
+      {
+        "px": [
+          337,
+          161
+        ],
+        "lote": "Terreno",
+        "arista": null,
+        "xyz_m": [
+          88.8113,
+          -46.8964,
+          78.158
+        ],
+        "eco_mas_proximo_en_planta": {
+          "distancia_xy_m": 0.9229,
+          "diferencia_z_m": 13.964,
+          "clase": 5
+        },
+        "radio_1_3_m": [
+          {
+            "clase": 5,
+            "ecos": 5,
+            "Z_min_mediana_max_m": [
+              92.042,
+              92.114,
+              92.125
+            ]
+          },
+          {
+            "clase": 6,
+            "ecos": 7,
+            "Z_min_mediana_max_m": [
+              78.472,
+              87.585,
+              87.786
+            ]
+          }
+        ]
+      },
+      {
+        "px": [
+          368,
+          159
+        ],
+        "lote": "Terreno",
+        "arista": null,
+        "xyz_m": [
+          89.2662,
+          -48.7703,
+          78.0609
+        ],
+        "eco_mas_proximo_en_planta": {
+          "distancia_xy_m": 0.1081,
+          "diferencia_z_m": 5.9821,
+          "clase": 6
+        },
+        "radio_1_3_m": [
+          {
+            "clase": 1,
+            "ecos": 1,
+            "Z_min_mediana_max_m": [
+              78.375,
+              78.375,
+              78.375
+            ]
+          },
+          {
+            "clase": 2,
+            "ecos": 4,
+            "Z_min_mediana_max_m": [
+              77.68,
+              78.311,
+              78.601
+            ]
+          },
+          {
+            "clase": 6,
+            "ecos": 44,
+            "Z_min_mediana_max_m": [
+              78.703,
+              83.422,
+              88.345
+            ]
+          }
+        ]
+      },
+      {
+        "px": [
+          362,
+          155
+        ],
+        "lote": "Terreno",
+        "arista": null,
+        "xyz_m": [
+          89.8122,
+          -48.8654,
+          78.1843
+        ],
+        "eco_mas_proximo_en_planta": {
+          "distancia_xy_m": 0.3116,
+          "diferencia_z_m": 5.9047,
+          "clase": 6
+        },
+        "radio_1_3_m": [
+          {
+            "clase": 2,
+            "ecos": 4,
+            "Z_min_mediana_max_m": [
+              77.68,
+              78.475,
+              78.712
+            ]
+          },
+          {
+            "clase": 6,
+            "ecos": 41,
+            "Z_min_mediana_max_m": [
+              78.703,
+              82.611,
+              84.417
+            ]
+          }
+        ]
+      },
+      {
+        "px": [
+          390,
+          155
+        ],
+        "lote": "Sur18",
+        "arista": null,
+        "xyz_m": [
+          87.6362,
+          -48.6757,
+          78.3487
+        ],
+        "eco_mas_proximo_en_planta": {
+          "distancia_xy_m": 0.2031,
+          "diferencia_z_m": 0.2593,
+          "clase": 6
+        },
+        "radio_1_3_m": [
+          {
+            "clase": 1,
+            "ecos": 1,
+            "Z_min_mediana_max_m": [
+              78.375,
+              78.375,
+              78.375
+            ]
+          },
+          {
+            "clase": 2,
+            "ecos": 4,
+            "Z_min_mediana_max_m": [
+              77.68,
+              78.238,
+              78.349
+            ]
+          },
+          {
+            "clase": 6,
+            "ecos": 67,
+            "Z_min_mediana_max_m": [
+              78.432,
+              84.483,
+              88.648
+            ]
+          }
+        ]
+      },
+      {
+        "px": [
+          357,
+          132
+        ],
+        "lote": "Casco",
+        "arista": "F0772-00-001",
+        "xyz_m": [
+          98.8644,
+          -55.1742,
+          78.4702
+        ],
+        "eco_mas_proximo_en_planta": {
+          "distancia_xy_m": 0.0751,
+          "diferencia_z_m": 7.0908,
+          "clase": 6
+        },
+        "radio_1_3_m": [
+          {
+            "clase": 6,
+            "ecos": 35,
+            "Z_min_mediana_max_m": [
+              84.993,
+              85.547,
+              86.022
+            ]
+          }
+        ]
+      },
+      {
+        "px": [
+          400,
+          164
+        ],
+        "lote": "Terreno",
+        "arista": null,
+        "xyz_m": [
+          86.3873,
+          -48.1555,
+          78.1289
+        ],
+        "eco_mas_proximo_en_planta": {
+          "distancia_xy_m": 0.1713,
+          "diferencia_z_m": 10.0131,
+          "clase": 6
+        },
+        "radio_1_3_m": [
+          {
+            "clase": 1,
+            "ecos": 1,
+            "Z_min_mediana_max_m": [
+              78.247,
+              78.247,
+              78.247
+            ]
+          },
+          {
+            "clase": 2,
+            "ecos": 4,
+            "Z_min_mediana_max_m": [
+              77.796,
+              78.1545,
+              78.203
+            ]
+          },
+          {
+            "clase": 6,
+            "ecos": 75,
+            "Z_min_mediana_max_m": [
+              78.432,
+              87.656,
+              88.632
+            ]
+          }
+        ]
+      },
+      {
+        "px": [
+          431,
+          174
+        ],
+        "lote": "Terreno",
+        "arista": null,
+        "xyz_m": [
+          82.8872,
+          -46.5842,
+          78.208
+        ],
+        "eco_mas_proximo_en_planta": {
+          "distancia_xy_m": 0.0308,
+          "diferencia_z_m": 9.904,
+          "clase": 6
+        },
+        "radio_1_3_m": [
+          {
+            "clase": 1,
+            "ecos": 1,
+            "Z_min_mediana_max_m": [
+              78.18,
+              78.18,
+              78.18
+            ]
+          },
+          {
+            "clase": 2,
+            "ecos": 13,
+            "Z_min_mediana_max_m": [
+              78.056,
+              78.174,
+              78.272
+            ]
+          },
+          {
+            "clase": 6,
+            "ecos": 65,
+            "Z_min_mediana_max_m": [
+              78.231,
+              87.747,
+              88.678
+            ]
+          }
+        ]
+      }
+    ],
+    "aristas_primeras": [
+      {
+        "arista": "F0756-00-004",
+        "muestras": 105454,
+        "porcentaje": 19.25889
+      },
+      {
+        "arista": "F0803-00-001",
+        "muestras": 29740,
+        "porcentaje": 5.43137
+      },
+      {
+        "arista": "F0805-00-001",
+        "muestras": 7970,
+        "porcentaje": 1.45555
+      },
+      {
+        "arista": "F0762-00-002",
+        "muestras": 6812,
+        "porcentaje": 1.24406
+      },
+      {
+        "arista": "F0804-00-001",
+        "muestras": 6077,
+        "porcentaje": 1.10983
+      },
+      {
+        "arista": "F0758-00-001",
+        "muestras": 5312,
+        "porcentaje": 0.97012
+      }
+    ]
+  }
+}

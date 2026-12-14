@@ -1,0 +1,89 @@
+{
+ "consulta": "2026-12-14",
+ "crs": "EPSG:25830",
+ "origen_local": [
+  437250,
+  4572050,
+  900
+ ],
+ "suelo": {
+  "fichero": "PNOA-LIDAR-2025-CyL_H05-0431_3-2_437-4573_NPC01.laz",
+  "fecha": "2025-09-13",
+  "sha256": "b3045b595c2072013df96e2b82339e80076faafc784068c0cbeb44eec6fb1af8",
+  "clase": 2,
+  "n": 3143,
+  "descripcion": "Corredor de 4,80 m a cada lado. Se excluyen retornos withheld.",
+  "producto": "Suelo.csv.gz",
+  "producto_sha256": "564365b507e0dcf1e100bd433b87b0495cd18872f232493eba2a2e5a3a496889",
+  "fuente": "https://centrodedescargas.cnig.es/CentroDescargas/detalleArchivo?sec=12911462",
+  "credito": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es."
+ },
+ "ortos": [
+  {
+   "año": 2014,
+   "entrada": "map_PNOA2014.png",
+   "fuente": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2014&STYLES=&CRS=EPSG:25830&BBOX=437170,4572040,437290,4572110&WIDTH=600&HEIGHT=350&FORMAT=image/png&TRANSPARENT=TRUE",
+   "sha256": "cc919e6fc93cf32a08c56e99b4d96f191f1f342d5bd82d3d431c02e98a2b0767",
+   "n": 24067,
+   "esquina_y_paso_m": [
+    -80,
+    60,
+    0.2
+   ]
+  },
+  {
+   "año": 2017,
+   "entrada": "map_PNOA2017.png",
+   "fuente": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2017&STYLES=&CRS=EPSG:25830&BBOX=437170,4572040,437290,4572110&WIDTH=600&HEIGHT=350&FORMAT=image/png&TRANSPARENT=TRUE",
+   "sha256": "e23a8a5285756ff86a6a83a29a4efea396d890f26dfc4cfc42d3d61d13d251e6",
+   "n": 24067,
+   "esquina_y_paso_m": [
+    -80,
+    60,
+    0.2
+   ]
+  },
+  {
+   "año": 2020,
+   "entrada": "map_PNOA2020.png",
+   "fuente": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2020&STYLES=&CRS=EPSG:25830&BBOX=437170,4572040,437290,4572110&WIDTH=600&HEIGHT=350&FORMAT=image/png&TRANSPARENT=TRUE",
+   "sha256": "1897dfe8abbfd34fd0d764c2e8a9e1e42981491e9ca1d8f92a9a44e02672d68f",
+   "n": 24067,
+   "esquina_y_paso_m": [
+    -80,
+    60,
+    0.2
+   ]
+  },
+  {
+   "año": 2023,
+   "entrada": "PNOA_2023_07_25cm.jpg",
+   "fuente": "../../Referencias/IGN/salvador.json",
+   "sha256": "d6f5f8befa9fa6b645a0ec58ce5a5969aca354b1280071113e003475c1983134",
+   "n": 15403,
+   "esquina_y_paso_m": [
+    -225.0,
+    225.0,
+    0.25
+   ]
+  },
+  {
+   "año": 2025,
+   "entrada": "PNOA_expedita_2025.jpg",
+   "fuente": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=OrtoExpeditaLIDAR2025&STYLES=&CRS=EPSG:25830&BBOX=437025,4571825,437475,4572275&WIDTH=1800&HEIGHT=1800&FORMAT=image/jpeg",
+   "sha256": "199de9da29e0d473bdbefc965752d4c4aa6e277b8beec00006335fce8fccf885",
+   "n": 15403,
+   "esquina_y_paso_m": [
+    -225.0,
+    225.0,
+    0.25
+   ]
+  }
+ ],
+ "licencia": "https://creativecommons.org/licenses/by/4.0/",
+ "producto_orto": "Claridad.csv.gz",
+ "producto_orto_sha256": "0d7e7271c148c39ade9fe90984dc8dc76be9df1bedfbec8e8e4487febff8ebff",
+ "credito_orto": "Obra derivada de PNOA histórico, PNOA MA 2023 y PNOA LiDAR ortoimagen expedita 2025, CC BY 4.0 scne.es. IGN y Sistema Cartográfico Nacional de España. Muestreo de luminosidad de los centros de píxel, sin reproyección.",
+ "eje": "© colaboradores de OpenStreetMap · ODbL 1.0 · https://www.openstreetmap.org/way/292662915",
+ "codigo_calle": "Se usa en sentido ascendente para seleccionar una zona. La geometría del eje se conserva en su base propia."
+}

@@ -1,0 +1,19 @@
+{
+  "sha256_formulario": "75d4202be5807fcb8cfd4009d90b5a24fd26a8a4ee2836fe5a1997e44622a6f7",
+  "sha256_laminas": "14dea100428bc576fbc2d08bf0fbeb1807bd90cf253cdadfe625ec921142d098",
+  "herramientas": {
+    "pypdf": "6.21.4",
+    "pymupdf": "1.26.6"
+  },
+  "paginas_A4": 1,
+  "paginas_de_control": 2,
+  "campos_unicos": 26,
+  "pruebas": [
+    "A4 sin solapes de campos entre sí ni con palabras de la ficha",
+    "Posiciones de mapa impresas, rumbos hacia L y M, distancia M a R",
+    "Sin enlaces de la hoja de campo",
+    "Relleno en memoria con cero, interrogación, tildes y decimales con coma. Lectura cruzada de los 26 campos",
+    "Rótulos de ambas páginas del diagnóstico de control dentro de sus márgenes"
+  ],
+  "limites": "Pruebas con datos sintéticos. Falta verificar el lector del teléfono y tomar las medidas reales."
+}

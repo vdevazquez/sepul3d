@@ -1,0 +1,566 @@
+{
+  "Castillo": {
+    "sha256_glb": "9c926dcf2110e9f785a242827404c812ed8234838b48b14817bbc726d9a1f93a",
+    "primitivas": 9,
+    "vertices_reimportados": 124560,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 56732,
+    "partes_sustituidas": [
+      540
+    ]
+  },
+  "Azogue": {
+    "sha256_glb": "9c7cba6d39e905bbb460581e87ec5e00dd5054d0cd28f0bf23dfcbaaf352fe14",
+    "primitivas": 5,
+    "vertices_reimportados": 46932,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 25492
+  },
+  "Norte": {
+    "sha256_glb": "dafe5bbdf75511dc49379836ca6e62ea582d8654e941f74336b44b8e1faf6554",
+    "primitivas": 6,
+    "vertices_reimportados": 36927,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 18700,
+    "partes_sustituidas": [
+      817,
+      819
+    ]
+  },
+  "Carcel": {
+    "sha256_glb": "e051080cec7032480e0c3c760289f077e83e87cf76b23340ebe388bbedb2c19a",
+    "primitivas": 8,
+    "vertices_reimportados": 67116,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 34964
+  },
+  "Museo": {
+    "sha256_glb": "18ac813b2b6d77dac9e9f85b0e069dd74949918ef89c65022838d4890daa2f06",
+    "primitivas": 7,
+    "vertices_reimportados": 51210,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 26932,
+    "partes_sustituidas": [
+      586
+    ]
+  },
+  "Salvador": {
+    "sha256_glb": "59187d3a4c4b2b86ecc898c200239bd4c0508b2b70f95e7dceff0efc220e8956",
+    "primitivas": 4,
+    "vertices_reimportados": 95424,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 50192,
+    "partes_sustituidas": [
+      394,
+      395,
+      396
+    ]
+  },
+  "Trigo": {
+    "sha256_glb": "f5887aa4de14fe8668f19bf6c8420a45782a245cb3e4049b4a4eee7f1a227aa6",
+    "primitivas": 7,
+    "vertices_reimportados": 73416,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 38984,
+    "partes_sustituidas": [
+      551
+    ]
+  },
+  "Plaza821": {
+    "sha256_glb": "e7d9b149a6b9024f80121a19c889443e25cce4d5fa750c247af0a9c510f60741",
+    "primitivas": 5,
+    "vertices_reimportados": 23718,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 12424,
+    "partes_sustituidas": [
+      821
+    ]
+  },
+  "Plaza834": {
+    "sha256_glb": "e714bfe7dac0a53a9140c6257dfcf2a6bf407c19518b242d4f85b867e8a02d57",
+    "primitivas": 5,
+    "vertices_reimportados": 43548,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 23156,
+    "partes_sustituidas": []
+  },
+  "Esquina25": {
+    "sha256_glb": "ab9be798a0c3389b21d52070729c0d01ca685a1fe887bb7093cd8a95d8df30e8",
+    "primitivas": 6,
+    "vertices_reimportados": 18756,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 9964,
+    "partes_sustituidas": [
+      747,
+      748,
+      750
+    ]
+  },
+  "Sur19": {
+    "sha256_glb": "fd34ed82d87588672688c7ed462d3331e919fbc315839bf96797c545384cabb6",
+    "primitivas": 6,
+    "vertices_reimportados": 28332,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 15096,
+    "partes_sustituidas": [
+      758
+    ]
+  },
+  "Sur24": {
+    "sha256_glb": "064453b467c1f740a17885b4b74d98f42b89ae2eae3eb554a28c8a55ea1d9fc7",
+    "primitivas": 6,
+    "vertices_reimportados": 77868,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 41020,
+    "partes_sustituidas": [
+      751
+    ]
+  },
+  "Barbacana": {
+    "sha256_glb": "442f6c96e6580afb0bc57031e9cfb101c1d932b25b70d0df167bdd8201a85745",
+    "primitivas": 7,
+    "vertices_reimportados": 118362,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 59284,
+    "partes_sustituidas": [
+      532,
+      533,
+      538,
+      584,
+      809,
+      812,
+      813,
+      814,
+      815
+    ]
+  },
+  "Codo": {
+    "sha256_glb": "46a9d0ff932289d4ab1b03af1df6467454b87315c8e82e6dd22a45f6dc399327",
+    "primitivas": 7,
+    "vertices_reimportados": 91798,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 49092,
+    "partes_sustituidas": [
+      530,
+      531
+    ]
+  },
+  "Teatro": {
+    "sha256_glb": "cfd6a99cc9ec538f44a21145abe85491823b911b2a58ad58737b522a4b588a18",
+    "primitivas": 6,
+    "vertices_reimportados": 7124,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 3876,
+    "partes_sustituidas": [
+      534,
+      535
+    ]
+  },
+  "Fernan": {
+    "sha256_glb": "2b19f1bd1fd6d54d53f855212ec708b26444066a32ce2141aff99c22ae2222af",
+    "primitivas": 7,
+    "vertices_reimportados": 32050,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 16416,
+    "partes_sustituidas": [
+      508,
+      509
+    ]
+  },
+  "Santos": {
+    "sha256_glb": "ef6895b64d4f35fa2002d703a5f71840d13ca1a498b81c794b6c306b40fcb4e0",
+    "primitivas": 5,
+    "vertices_reimportados": 87415,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 47516,
+    "partes_sustituidas": [
+      590
+    ]
+  },
+  "Oeste": {
+    "sha256_glb": "62a90c3678ba972ec228f2ab9a0b77b3c638144f2782301729d348f47b8115a1",
+    "primitivas": 7,
+    "vertices_reimportados": 29510,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 13404,
+    "partes_sustituidas": [
+      543,
+      545
+    ]
+  },
+  "Sur": {
+    "sha256_glb": "30a3af72dc943ef1560f3c357f218ef1e7680e778b736172dc6fa463e2c5afb1",
+    "primitivas": 5,
+    "vertices_reimportados": 19800,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 10336,
+    "partes_sustituidas": [
+      549,
+      550,
+      552
+    ]
+  },
+  "Soportales": {
+    "sha256_glb": "9a8b7bcffc00f9b4e836399eb829f3de899ba3ef961a465f6e9c73209e517bb5",
+    "primitivas": 5,
+    "vertices_reimportados": 84792,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 44188,
+    "partes_sustituidas": [
+      829,
+      830,
+      832
+    ]
+  },
+  "Este9": {
+    "sha256_glb": "b11271a0cec9994724681c5c8c9a2b665c1edb85d86c177815f188aaac92eddf",
+    "primitivas": 5,
+    "vertices_reimportados": 75042,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 39404,
+    "partes_sustituidas": [
+      797,
+      798
+    ]
+  },
+  "Este11": {
+    "sha256_glb": "8275c0319f58761b5be72398766295c1fb39281d5beed3b68e74f61e368de163",
+    "primitivas": 5,
+    "vertices_reimportados": 59550,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 31356,
+    "partes_sustituidas": [
+      799,
+      800,
+      801
+    ]
+  },
+  "Sur13": {
+    "sha256_glb": "8a6cf8a1158ff736ea66b2a4481b17e713472dfcb3233f84c198da87c595b2cf",
+    "primitivas": 5,
+    "vertices_reimportados": 25434,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 13020,
+    "partes_sustituidas": [
+      706,
+      707,
+      708,
+      709,
+      710,
+      711,
+      712,
+      713
+    ]
+  },
+  "Sur15": {
+    "sha256_glb": "0da052551e7861cd50bd1aa3e1796ce7972b8335c8fe32084edc98a109c977f6",
+    "primitivas": 4,
+    "vertices_reimportados": 62256,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 32784,
+    "partes_sustituidas": []
+  },
+  "Sur16": {
+    "sha256_glb": "cd4bce14b38e1c231762d55cbc25f15e5567267a3dce0f78b54b8439e4fb14ee",
+    "primitivas": 5,
+    "vertices_reimportados": 51294,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 26648,
+    "partes_sustituidas": [
+      806
+    ]
+  },
+  "Sur17": {
+    "sha256_glb": "95be9c45b1cd262e6435a320e4e08018e8f83f0cf6bb9528884cca034ae6624d",
+    "primitivas": 5,
+    "vertices_reimportados": 13734,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 7216,
+    "partes_sustituidas": [
+      803,
+      805
+    ]
+  },
+  "Sur18": {
+    "sha256_glb": "e8eb34f7f6faf7a6556363ce4f63070683b4a3b3e409d9a55be888ec29008740",
+    "primitivas": 5,
+    "vertices_reimportados": 67974,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 34272,
+    "partes_sustituidas": [
+      762
+    ]
+  },
+  "Cruce": {
+    "sha256_glb": "2e40b3be7f7e3bd2f8699406fd7a489e4d5dc24319ff62805598cacab131d58a",
+    "primitivas": 5,
+    "vertices_reimportados": 64759,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 33296,
+    "partes_sustituidas": [
+      566,
+      570
+    ]
+  },
+  "Terraza": {
+    "sha256_glb": "edff535d2f126722b978b69c728dab6e56f8f61b634ed026c5e05b968f0fa1ca",
+    "primitivas": 2,
+    "vertices_reimportados": 3924,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 2008,
+    "partes_sustituidas": []
+  },
+  "Remate": {
+    "sha256_glb": "8c235f71762423005c1bc57428ac8ea60327e6ab6d0863f1e2c837cb8d9d7d9d",
+    "primitivas": 6,
+    "vertices_reimportados": 8512,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 4620,
+    "partes_sustituidas": [
+      585
+    ]
+  },
+  "Alfonso": {
+    "sha256_glb": "233ce3c5d7a56c432ddc18c6283cf012eb6f87b93300fdc2609feaba6927b047",
+    "primitivas": 5,
+    "vertices_reimportados": 73273,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 39772,
+    "partes_sustituidas": [
+      556
+    ]
+  },
+  "Bajada": {
+    "sha256_glb": "2bd0ce1e4a5a2fdfee73ded55bb4f1f54a7229391ea0bd09bbda6803c04869e5",
+    "primitivas": 5,
+    "vertices_reimportados": 42828,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 22196,
+    "partes_sustituidas": [
+      491
+    ]
+  },
+  "Moviles": {
+    "sha256_glb": "bab8602f2f52840336e844b1e10573d875cba5aa798720fdfb88a4a0924a1ac3",
+    "primitivas": 3,
+    "vertices_reimportados": 12072,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 7052,
+    "partes_sustituidas": []
+  },
+  "Pretil": {
+    "sha256_glb": "09e6b68c660f123a10adc7dd8668a31e85ab333c4888c2e71033d532891a7ed7",
+    "primitivas": 1,
+    "vertices_reimportados": 27738,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 15440,
+    "partes_sustituidas": []
+  },
+  "Encuentro": {
+    "sha256_glb": "84a97f6b63add8f73def890863d6da4cb69ac7a6506d6b244b98bb3d6b9d0814",
+    "primitivas": 6,
+    "vertices_reimportados": 41326,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 21866,
+    "partes_sustituidas": []
+  },
+  "Ala537": {
+    "sha256_glb": "da07f50ec026be49ff7d583e58ca6b2517edcb59389a9e045f463aaff7b0b73c",
+    "primitivas": 3,
+    "vertices_reimportados": 15089,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 6696,
+    "partes_sustituidas": [
+      537
+    ]
+  },
+  "Eulogio": {
+    "sha256_glb": "23d41d38edf8220d36549ae6a4dee437c00ea9add04a13b0ade736262f7f2661",
+    "primitivas": 5,
+    "vertices_reimportados": 56290,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 27612,
+    "partes_sustituidas": [
+      506,
+      507
+    ]
+  },
+  "Fernan5": {
+    "sha256_glb": "47150d15a491e24044ec487e709bc609a6c7388228670b956930d0f09a1e79f8",
+    "primitivas": 5,
+    "vertices_reimportados": 30360,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 14628,
+    "partes_sustituidas": [
+      527,
+      528,
+      529
+    ]
+  },
+  "Cierre": {
+    "sha256_glb": "5b1d954121409c66a8978ce70fa154ea2964e6546cef71477df2986db9995aa2",
+    "primitivas": 1,
+    "vertices_reimportados": 49143,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 18924,
+    "partes_sustituidas": []
+  },
+  "Merlones": {
+    "sha256_glb": "ea61f43bace97fedee163686b0b5d50ccab986b8a8c6c86da6ab9d9c75073ee5",
+    "primitivas": 1,
+    "vertices_reimportados": 766,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 624,
+    "partes_sustituidas": []
+  },
+  "Fueros": {
+    "sha256_glb": "968e28eb3dfc5ba91b6d342820981ca552263a14339f1527a0944cd4962a6209",
+    "primitivas": 2,
+    "vertices_reimportados": 9724,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 5284,
+    "partes_sustituidas": []
+  },
+  "Fondo": {
+    "sha256_glb": "ebc00fafdf8786929d9210003385dedf349ff018ab5edc31cbbdee2a5f693a29",
+    "primitivas": 2,
+    "vertices_reimportados": 2923,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 1280,
+    "partes_sustituidas": [
+      280,
+      442,
+      444,
+      479,
+      480,
+      487,
+      726,
+      727,
+      732,
+      744,
+      779,
+      781
+    ]
+  },
+  "Ladera": {
+    "sha256_glb": "df1a9382e5b91660c1d3a182f0e872f7f01a0b14eda3f2a2a2ea9fa68fc8b07f",
+    "primitivas": 6,
+    "vertices_reimportados": 54490,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 27716,
+    "partes_sustituidas": [
+      488,
+      489,
+      490
+    ]
+  },
+  "Levante": {
+    "sha256_glb": "a77fa5a8f120a11e8b416a9819ddecd090cd87a5b83b26afdf3b4449f2b2fc93",
+    "primitivas": 1,
+    "vertices_reimportados": 152,
+    "desviacion_maxima_vertice_m": 0.0,
+    "triangulos": 76,
+    "partes_sustituidas": []
+  },
+  "Casco": {
+    "sha256_glb": "cd0b4107eafc5795fbedf6d1d589e161c45d65b4bd3b82556f18f74b4b6faa06",
+    "sectores": 30,
+    "triangulos": 28516,
+    "partes_reemplazadas": 98,
+    "piezas_neutras_restantes": 943,
+    "apoyos_corregidos": 37,
+    "apoyo_0583_sha256": "8febae3e7c9b58e67f31565db82586606bf1f69c94db06154feebb98caabe11c",
+    "apoyos_omitidos_por_detalle": [
+      532,
+      533,
+      570,
+      584,
+      585,
+      830
+    ],
+    "ids_con_sustitucion_singular": [
+      280,
+      394,
+      395,
+      396,
+      442,
+      444,
+      479,
+      480,
+      487,
+      488,
+      489,
+      490,
+      491,
+      506,
+      507,
+      508,
+      509,
+      527,
+      528,
+      529,
+      530,
+      531,
+      532,
+      533,
+      534,
+      535,
+      537,
+      538,
+      540,
+      543,
+      545,
+      549,
+      550,
+      551,
+      552,
+      556,
+      566,
+      570,
+      584,
+      585,
+      586,
+      590,
+      591,
+      706,
+      707,
+      708,
+      709,
+      710,
+      711,
+      712,
+      713,
+      726,
+      727,
+      732,
+      744,
+      747,
+      748,
+      750,
+      751,
+      758,
+      762,
+      779,
+      781,
+      797,
+      798,
+      799,
+      800,
+      801,
+      803,
+      805,
+      806,
+      809,
+      812,
+      813,
+      814,
+      815,
+      817,
+      819,
+      821,
+      829,
+      830,
+      832
+    ]
+  }
+}

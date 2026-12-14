@@ -1,0 +1,20 @@
+{
+  "motor": "156.0.8078.79",
+  "metodo": "Rutas locales de Playwright. Sin red ni servidor.",
+  "1440": {
+    "vistas": 3,
+    "lona_y_banco": 4,
+    "errores": []
+  },
+  "390": {
+    "vistas": 3,
+    "lona_y_banco": 4,
+    "errores": []
+  },
+  "sha256": {
+    "Terraza.html": "c9be1ebb55b52870943ea4223b4ec91924b3a4bb9a7e312a9618da515cdfa857",
+    "Septiembre.png": "a6dd53d50f9e70d9835be469d0290636f7ee81b5ab88ab373b69a959edf2eeae",
+    "Sin_lonas.png": "ee25ca2e2337154306076089e89bd882338819bf353d6d67d36f4726e474bf6f",
+    "Estudio.png": "5c29c8fb3cafeb5ee37eeb33b021107e8980028fa25e4b00a650fa4927de6131"
+  }
+}

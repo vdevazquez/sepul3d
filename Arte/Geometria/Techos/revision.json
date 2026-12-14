@@ -1,0 +1,33 @@
+{
+  "nube_sha256": "91988354e39fd8ca79e2304aa1fc19d9b423c1566d20953c25550481db9a2489",
+  "casco_sha256": "cd0b4107eafc5795fbedf6d1d589e161c45d65b4bd3b82556f18f74b4b6faa06",
+  "n_centroides_130_m": 284,
+  "estados": {
+    "residuo alto": 71,
+    "área escasa": 21,
+    "retorno extremo": 23,
+    "apoyo disperso": 18,
+    "faltan ecos": 21,
+    "aceptado": 98,
+    "desnivel ambiguo": 11,
+    "terreno próximo": 1,
+    "estudio específico": 13,
+    "cambio brusco": 7
+  },
+  "sectores": 30,
+  "triangulos": 28516,
+  "retencion_muestras_del_mismo_vuelo": 5400,
+  "desviacion_absoluta_z_anterior_m": {
+    "mediana": 1.8524,
+    "p95": 5.4394,
+    "p99": 6.8036,
+    "max": 8.3633
+  },
+  "desviacion_absoluta_z_cubiertas_ensayo_m": {
+    "mediana": 0.0226,
+    "p95": 0.2076,
+    "p99": 0.9468,
+    "max": 2.4548
+  },
+  "aviso": "Solo en las piezas seleccionadas por soporte y validación. El control de retención no es una medida de precisión externa."
+}

@@ -5,13 +5,15 @@ Falla de forma explícita ante un cambio de contrato. No abre Unreal.
 import json
 import math
 import struct
+import wave
 import hashlib
 import sys
 import io
 from pathlib import Path
 sys.dont_write_bytecode=True
-from capas import generar, cierres, sectores
+from capas import generar, cierres, sectores, ajustes, triangulos, area, lados
 from puntos import generar_puntos
+from tomas import generar as generar_tomas
 
 root=Path(__file__).resolve().parents[2]
 datos=root/'Content'/'Datos'
@@ -26,6 +28,7 @@ ensayos=[
     (2007,arte/'Geometria'/'Carcel_ensayo.glb'),
     (2008,arte/'Referencias'/'Plaza834_ensayo.glb'),
     (2004,root/'Pruebas'/'Figuras'/'Alzado'/'Copas.glb'),
+    (2009,arte/'Subida'/'Frentes'/'Bordes'/'Copas'/'Curva'/'Ramaje_UE.glb'),
     (2005,root/'Pruebas'/'Figuras'/'Alzado'/'Vehiculos.glb'),
 ]
 def leer(p):
@@ -61,7 +64,12 @@ def extraer(ruta,parte,figura=False):
         assert not any(k in nodo for k in ['matrix','rotation','scale','children','skin'])
         if not figura and parte not in (2001,2004,2005):
             epsg=nodo.get('extras',{}).get('origen_E_N_Z','')
-            assert 'EPSG:25830' in epsg or parte>=2100,ruta
+            if parte==2009:
+                datos_ramaje=nodo['extras']
+                assert datos_ramaje['colision'] is False
+                assert datos_ramaje['sha256_datos']==huella((ruta.parent/'Ramaje.json').read_bytes())
+                assert datos_ramaje['sha256_modulo']==huella((ruta.parent/'ramaje.js').read_bytes())
+            else:assert 'EPSG:25830' in epsg or parte>=2100,ruta
         tx,ty,tz=nodo.get('translation',(0,0,0))
         for prim in doc['meshes'][nodo['mesh']]['primitives']:
             assert prim.get('mode',4)==4
@@ -87,6 +95,14 @@ def extraer(ruta,parte,figura=False):
                 raw.write(struct.pack('<8f4B',*enu,nx,-nz,ny,u,v,*canales,255))
             promedio=[round((v/len(pos))**(1/2.2)*255) for v in medias]
             base=(promedio[0]<<16)|(promedio[1]<<8)|promedio[2]
+            # VIS1 reserva el byte superior del tono de emergencia para el
+            # material. Las coordenadas de la primitiva permanecen en metros.
+            acabado=mat['name'].split(' · ')[0]
+            if acabado in ('Mampostería','Mampostería clara'):
+                assert not figura and 'TEXCOORD_0' in prim['attributes']
+                if acabado=='Mampostería' and ruta.stem in ('Merlones_ensayo','Remate_ensayo'):
+                    base |= 0x0c000000
+                else: base |= 0x05000000 if acabado=='Mampostería clara' else 0x01000000
             header=struct.pack('<4I2f',parte,len(pos),len(idx)//3,base,pbr.get('roughnessFactor',1),pbr.get('metallicFactor',1))
             salida.append((header+raw.getvalue()+struct.pack('<%dI'%len(idx),*idx),len(pos),len(idx)//3,mat['name']))
     if not figura and parte not in (2001,2004,2005):
@@ -98,7 +114,48 @@ def extraer(ruta,parte,figura=False):
     informe=dict(parte=parte,archivo=ruta.relative_to(root).as_posix(),sha256=huella(origen),
                  vertices=sum(n for _,n,_,_ in salida),triangulos=sum(t for _,_,t,_ in salida),
                  materiales=[s for _,_,_,s in salida],minimo_ENU_m=limites[0],maximo_ENU_m=limites[1])
+    if parte==2009:
+        assert resumen.get('colision') is False and resumen['color_lineal'] and resumen['escala_m']==1
+        assert informe['vertices']==resumen['malla']['vertices']
+        informe.update(sobre_parte=resumen['sobre_parte'],ficha_sha256=huella(ruta.with_suffix('.json').read_bytes()))
     return salida,informe
+
+def descomponer_fueros(ruta,objetos,meta):
+    # Las 22 siluetas agrupan 149 secciones transversales. La altura del
+    # pretil sobre la calle no mide el espesor del muro hasta su apoyo.
+    perfil=ruta.parent/'Fueros'/'Perfil.json'
+    f=leer(perfil)
+    assert f['crs']=='EPSG:25830' and f['origen']==[437250,4572050,900]
+    a,b,t,z=f['calle'],f['exterior'],f['z_remate'],f['z_base']
+    assert len(a)==len(b)==len(t)==len(z)==150 and len(objetos)==22
+    meta.update(perfil=perfil.relative_to(root).as_posix(),perfil_sha256=huella(perfil.read_bytes()))
+    piezas=[]
+    for k,origen in enumerate(objetos):
+        inicio=k*7
+        fin=min(inicio+7,len(a)-1)
+        esquina=f['esquina'] if fin==len(a)-1 else []
+        assert origen['puntos']==a[inicio:fin+1]+esquina+b[inicio:fin+1][::-1]
+        assert origen['Zsuperior']==max(t[inicio:fin+1])
+        # El último empalme conserva los dos vértices de la esquina.
+        grupo=[]
+        for j in range(inicio,fin):
+            pol=[a[j],a[j+1]]+(esquina if j==fin-1 else [])+[b[j+1],b[j]]
+            for puntos in ([pol] if len(pol)==4 else list(triangulos(pol))):
+                techo=origen['Zsuperior']
+                apoyo=min(z[j],z[j+1])
+                grupo.append(dict(objeto=k,puntos=puntos,alto=techo-apoyo,Zinferior=apoyo,Zsuperior=techo))
+        assert abs(sum(abs(area(d['puntos'])) for d in grupo)-abs(area(origen['puntos'])))<1.e-9
+        aristas={}
+        for d in grupo:
+            for u,v in lados(d['puntos']):
+                llave=tuple(sorted([tuple(u),tuple(v)]))
+                aristas[llave]=aristas.get(llave,0)+1
+        assert set(aristas.values())=={1,2}
+        assert {l for l,v in aristas.items() if v==1}=={tuple(sorted([tuple(u),tuple(v)])) for u,v in lados(origen['puntos'])}
+        piezas.extend(grupo)
+    meta['prismas']=len(piezas)
+    assert len(piezas)==152
+    return piezas
 
 def lotes(base,ocultas):
     # Las secciones 2100 en adelante son locales al paquete. Las referencias persistentes
@@ -106,8 +163,15 @@ def lotes(base,ocultas):
     conocidas={p.resolve() for _,p in base}
     catalogo={}
     muebles=[]
-    for ruta in sorted(arte.rglob('*_ensayo.glb'),key=lambda p:p.relative_to(arte).as_posix().casefold()):
-        if 'Temporal' in ruta.relative_to(arte).parts or ruta.resolve() in conocidas:continue
+    # La selección activa se publica directamente en el primer nivel de cada colección.
+    # Los directorios de estudio pueden conservar copias y propuestas con el mismo nombre.
+    nuevas=[p for p in arte.glob('*/*_ensayo.glb') if p.parent.name!='Temporal' and p.resolve() not in conocidas]
+    nuevas.sort(key=lambda p:p.relative_to(arte).as_posix().casefold())
+    assert len({p.stem.casefold() for p in nuevas})==len(nuevas),'Lotes activos repetidos'
+    # El estudio de la iglesia ya tenía el índice 394 en VIS1. Añadir los prismas
+    # de la pilastra al final conserva tanto ese índice como el orden del resto.
+    iglesia=next(p for i,p in base if i==394)
+    for ruta in nuevas+[iglesia]:
         ficha=ruta.with_suffix('.json')
         assert ficha.is_file(),f'Falta la ficha de geometría {ficha}'
         doc=leer(ficha)
@@ -115,30 +179,37 @@ def lotes(base,ocultas):
         apoya=doc.get('sobre_parte',[])
         for lista in (quita,apoya):
             assert isinstance(lista,list) and all(type(n) is int and 0<=n<1123 and n!=591 for n in lista),ficha
-        assert quita or apoya,f'Faltan números de parte en {ficha}'
+        assert quita or apoya or doc.get('mobiliario'),f'Faltan huellas en {ficha}'
         assert len(set(quita+apoya))==len(quita+apoya),f'Repeticiones en {ficha}'
         assert not set(quita)&ocultas,f'Revisar sustituciones duplicadas en {ficha}: {set(quita)&ocultas}'
         ocultas.update(quita)
-        parte=2100+len(catalogo)
+        parte=394 if ruta==iglesia else 2100+len(catalogo)
+        if parte==394:assert quita==[394,395,396] and doc['mobiliario']=='mobiliario_salvador.json'
         assert parte<5000
         meta={'sustituye_visual':quita,'sobre_parte':apoya,'ficha_sha256':huella(ficha.read_bytes())}
         if doc.get('mobiliario'):
             m=ficha.parent/doc['mobiliario']
-            assert m.resolve().parent==ficha.resolve().parent and m.suffix=='.json'
+            assert m.resolve().is_relative_to(ficha.resolve().parent) and m.suffix=='.json'
             objetos=leer(m)
             assert objetos and isinstance(objetos,list)
-            for i,o in enumerate(objetos):
+            formas=descomponer_fueros(m,objetos,meta) if m.name=='mobiliario_fueros.json' else objetos
+            for i,o in enumerate(formas):
                 assert isinstance(o,dict) and .04<=o['alto']<=12
                 pts=o['puntos']
                 assert 3<=len(pts)<=32 and all(len(p)==2 and max(map(abs,p))<745 for p in pts)
-                assert all(.04<math.dist(a,b)<35 for a,b in zip(pts,pts[1:]+pts[:1]))
+                assert all(.005<math.dist(a,b)<35 for a,b in zip(pts,pts[1:]+pts[:1]))
                 giro=[(b[0]-a[0])*(c[1]-b[1])-(c[0]-b[0])*(b[1]-a[1])
                       for a,b,c in zip(pts,pts[1:]+pts[:1],pts[2:]+pts[:2])]
                 assert max(giro)*min(giro)>0, f'Contorno de {m} no convexo'
-                muebles.append({'lote':parte,'objeto':i,'puntos':pts,'alto':o['alto']})
+                pieza={'lote':parte,'objeto':o.get('objeto',i),'puntos':pts,'alto':o['alto']}
+                if 'Zsuperior' in o or 'Zinferior' in o:
+                    techo,suelo=o['Zsuperior'],o['Zinferior']
+                    assert -250.<suelo<techo<250. and .04<=techo-suelo<=12.
+                    pieza.update(Zinferior=suelo,Zsuperior=techo)
+                muebles.append(pieza)
             meta.update(mobiliario=m.relative_to(root).as_posix(),mobiliario_sha256=huella(m.read_bytes()),objetos=len(objetos))
         catalogo[parte]=meta
-        base.append((parte,ruta))
+        if ruta!=iglesia:base.append((parte,ruta))
     return catalogo,muebles
 
 def revisar_lote(meta,partes):
@@ -147,6 +218,11 @@ def revisar_lote(meta,partes):
     a,b=meta['minimo_ENU_m'],meta['maximo_ENU_m']
     lista=meta['sustituye_visual']+meta['sobre_parte']
     anillos=[pt for n in lista for pol in partes[n][1] for pt in pol]
+    if not lista:
+        # Un lote exento se contrasta con sus huellas de mobiliario, sin
+        # atribuirlo a edificios próximos ni ocultar piezas catastrales.
+        anillos=[p for registro in leer(root/meta['mobiliario']) for p in registro['puntos']]
+        assert anillos and all(a[k]-2.<=p[k]<=b[k]+2. for p in anillos for k in (0,1)),meta['archivo']
     for k in (0,1):
         assert min(pt[k] for pt in anillos)-12 <= a[k] < b[k] <= max(pt[k] for pt in anillos)+12,meta['archivo']
     assert 20<a[2]<b[2]<220,meta['archivo']
@@ -196,10 +272,67 @@ def dividir_vuelo(bloques,meta):
     assert nt==sum(b[2] for b in nuevos)
     return nuevos
 
+def control_azogue(anillos,ejes):
+    # La sección recta de prueba está delimitada por los dos pies de la envolvente.
+    # El orden de sus vértices se valida antes de calcular los centros de los umbrales.
+    sur,norte=anillos
+    assert len(sur)==4 and len(norte)==5
+    este=(sur[-1],norte[-1])
+    oeste=(sur[0],norte[-2])
+    assert all(2.07<math.dist(a,b)<2.16 for a,b in (este,oeste))
+    umbrales=[[(x+y)*.5 for x,y in zip(a,b)] for a,b in (este,oeste)]
+    assert 5.2<math.dist(*umbrales)<5.6
+    r=dict(ejes)['31729919'][:6]
+    assert r[2]==[-3.83,76.62]
+    delta=sum(math.dist(a,b) for a,b in zip([r[1]]+umbrales,umbrales+[r[3]]))-math.dist(r[1],r[2])-math.dist(r[2],r[3])
+    return dict(descripcion='Maniobra peatonal por el centro de los dos umbrales. Solo laboratorio, sin modificar la cartografía.',
+                eje='31729919',indice=2,punto_osm=r[2],umbrales=umbrales,diferencia_m=delta)
+
+def voces():
+    # Nueve tomas originales. Se empaquetan como PCM intercalado de un canal.
+    banco=root/'Pruebas'/'Figuras'/'Fauna'
+    info={v['nombre']:v for v in leer(banco/'banco.json')}
+    cuentas=[]
+    salidas=[]
+    for grupo in ('balido','resuello','resoplido'):
+        for i in range(3):
+            nombre=f'{grupo}{i}.wav'
+            meta=info[nombre]
+            ruta=banco/'Banco'/nombre
+            assert meta['sha256']==huella(ruta.read_bytes())
+            with wave.open(str(ruta),'rb') as f:
+                assert f.getframerate()==24000 and f.getsampwidth()==2 and f.getnchannels()==1
+                n=f.getnframes()
+                assert n==meta['muestras'] and 1200<=n<=72000
+                cuentas.append(n)
+                salidas.append(f.readframes(n))
+    print(f'Voces · {len(cuentas)} clips, {sum(cuentas)} muestras, 24 kHz mono PCM16.')
+    return struct.pack('<4s10I',b'FAU1',24000,*cuentas)+b''.join(salidas)
+
+def recorte(arte,omitidas):
+    originales=[]
+    exteriores=[]
+    for f in sorted((arte/'Nube').glob('bajo[0-9][0-9][0-9][0-9].json')):
+        d=leer(f)
+        assert f.stem==f"bajo{d['parte']:04d}"
+        assert d['n_mascara']==len(d['indices']) and d['n_cortes']==len(d['cortes'])
+        originales.extend(d['indices'])
+        for corte in d['cortes']:
+            i=corte['indice']
+            originales.append(i)
+            for t in corte['triangulos']:
+                assert len(t)==3 and all(len(p)==3 for p in t)
+                exteriores.append(struct.pack('<I9f',i,*(v for p in t for v in p)))
+    assert originales and exteriores and len(originales)==len(set(originales))
+    prohibidas={2*(i*610+j)+l for i,j in omitidas for l in (0,1)}
+    assert all(0<=i<744200 and i not in prohibidas for i in originales)
+    print(f"REC1 · {len(originales)} caras conservadas en la colisión, {len(exteriores)} cortes de presentación.")
+    return struct.pack(f'<4sII{len(originales)}I',b'REC1',len(originales),len(exteriores),*sorted(originales))+b''.join(exteriores)
+
 def preparar():
     secciones=[]
     fichas=[]
-    ocultas={540,551,586,394,395,396}
+    ocultas={540,551,586}
     cubierta=arte/'Geometria'/'Techos'/'Casco_2025.glb'
     grupos=list(ensayos)
     if cubierta.is_file() and (cubierta.parent/'partes.json').is_file():
@@ -227,7 +360,7 @@ def preparar():
         secciones.append(contenido)
         fichas.append(meta)
         print(f"{meta['materiales'][0]}: {len(meta['elementos'])} elementos, {meta['triangulos']} triángulos.")
-    print(f'Lotes adicionales · {len(catalogo)} GLB, {len(muebles)} obstáculos. Total de sustituciones visuales sin contar 0591: {len(ocultas)}.')
+    print(f'Fichas con contornos de estudio · {len(catalogo)} GLB, {len(muebles)} obstáculos. Total de sustituciones visuales sin contar 0591: {len(ocultas)}.')
     total_secciones=sum(len(f['materiales']) for f in fichas)
     assert total_secciones<=4096
     datos_bin=struct.pack('<4sI',b'VIS1',total_secciones)+b''.join(secciones)
@@ -244,27 +377,45 @@ def preparar():
         datos/'mobiliario_lotes.json':json.dumps(muebles,ensure_ascii=False,indent=2).encode('utf-8'),
         datos/'mobiliario_museo.json':(arte/'Referencias'/'mobiliario_museo.json').read_bytes(),
         datos/'objetos_pnoa.json':(arte/'Geometria'/'objetos_pnoa.json').read_bytes(),
-        datos/'firmes.json':json.dumps([o for p in sectores(arte) for o in leer(p)],ensure_ascii=False,indent=2).encode('utf-8'),
+        datos/'firmes.json':json.dumps([o for p,panos in sectores(arte) for o in panos],ensure_ascii=False,indent=2).encode('utf-8'),
         datos/'Fotografias.csv':(arte/'Referencias'/'Fotografias.csv').read_bytes(),
         datos/'mobiliario_trigo.json':(arte/'Referencias'/'mobiliario_trigo.json').read_bytes(),
         **{datos/f:(root/'PrototipoWeb'/f).read_bytes() for f in ['lugares.json','mision.json','control.json','cotasVuelo.json']},
     }
     salidas.update(personajes())
+    salidas[datos/'Fauna.spl']=voces()
+    salidas[datos/'Camaras.spl']=generar_tomas()
     salidas[datos/'Puntos.spl'],salidas[datos/'Puntos.json']=generar_puntos()
-    borde=arte/'Nube'/'Borde.json'
-    if borde.is_file():
-        estudio=leer(borde)
-        assert estudio['origen']==[437250,4572050,900] and estudio['crs']=='EPSG:25830'
-        celdas,vertices,triangulos=[estudio[k] for k in ('celdas','vertices','triangulos')]
-        assert celdas and len(set(tuple(c) for c in celdas))==len(celdas)
-        assert all(0<=i<610 and 0<=j<610 for i,j in celdas)
-        assert all(0<=n<len(vertices) for t in triangulos for n in t[:3])
-        assert all(t[3] in [0,1,2] for t in triangulos)
-    else:
-        celdas,vertices,triangulos=[],[],[]
+    # Estos remiendos pertenecen a la rasante física de 2025 y comparten
+    # orientación. Se numeran de nuevo sin mover los vértices.
+    celdas,vertices,triangulos=[],[],[]
+    indice={}
+    for ruta in ajustes(arte):
+        estudio=leer(ruta)
+        if ruta.name in ('Borde.json','Pie0583.json','Pie0591.json','PieFueros.json'):
+            assert estudio['origen']==[437250,4572050,900] and estudio['crs']=='EPSG:25830'
+        c,v,t=[estudio[k] for k in ('celdas','vertices','triangulos')]
+        assert c and all(0<=i<610 and 0<=j<610 for i,j in c)
+        assert all(0<=n<len(v) for f in t for n in f[:3])
+        assert all(f[3] in [0,1,2] for f in t)
+        celdas.extend(c)
+        # El pretil y el desembarco comparten 11 apoyos en el borde.
+        # Perfil_2 añade otros seis puntos comunes con el remiendo contiguo.
+        # 0583 y 0584 tienen un único punto en común, sin compartir arista.
+        # Se deduplican por la terna completa, nunca por XY en un muro.
+        ids=[]
+        for punto in v:
+            clave=tuple(punto)
+            if clave not in indice:
+                indice[clave]=len(vertices)
+                vertices.append(punto)
+            ids.append(indice[clave])
+        triangulos.extend((ids[i],ids[j],ids[k],m) for i,j,k,m in t)
+    assert len(set(tuple(c) for c in celdas))==len(celdas)
     salidas[datos/'Borde.spl']=struct.pack('<4s3I',b'BOR1',len(celdas),len(vertices),len(triangulos))+b''.join(
         struct.pack(fmt,*valores) for fmt,grupo in [('<2I',celdas),('<3f',vertices),('<4I',triangulos)] for valores in grupo)
     print(f'Borde · {len(celdas)} celdas excluidas, {len(vertices)} vértices y {len(triangulos)} triángulos.')
+    salidas[datos/'Recorte.spl']=recorte(arte,celdas)
     nube=arte/'Nube'/'suelo2025.json'
     if nube.exists():
         matriz_suelo=leer(nube)
@@ -276,6 +427,8 @@ def preparar():
     if calle.is_file():
         ejes=[[i,p] for n,t,p,b,u,i in leer(calle) if t=='steps' or i in ('292739224','32451203','32451172','31729919')]
         salidas[datos/'EjesOSM.json']=json.dumps(ejes).encode('utf-8')
+        paso=control_azogue(leer(arte/'Geometria'/'azogue_pies.json'),ejes)
+        salidas[datos/'PasoAzogue.json']=json.dumps(paso,ensure_ascii=False,indent=2).encode('utf-8')
     for f,contenido in salidas.items():
         if '--comprobar' in sys.argv:
             assert f.read_bytes()==contenido,f'Regenerar {f} con integrar.py'
@@ -319,6 +472,12 @@ def animar(id,ruta,nv):
         offset+=p['cantidad']
         pre.append(producto(inversa(matriz(p['base'])),inv))
     assert offset==nv
+    if id==7:
+        assert partes[1]['nombre']=='Testera y cabezada'
+        assert len(partes)==18 and partes[-1]['nombre']=='Rotura y cabos del remiendo'
+        assert partes[-1]['inicio']==4479 and partes[-1]['cantidad']==118
+        assert partes[0]['base']==partes[-1]['base'] and all(p[0]==p[-1] for p in cuadros)
+        assert partes[1]['base'][12:]==[0,1.481,-.83,1], 'Actualizar el anclaje en Ciclo::Testera'
     punto=1 if id==7 else 3
     x,y,z=anclas[0]
     ancla_0=producto(matriz(partes[punto]['base']),inversa(matriz(cuadros[0][punto])))

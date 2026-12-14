@@ -1,0 +1,10 @@
+{
+  "rayos_horizontales": 422,
+  "rayos_verticales": 8643,
+  "rayos_verticales_con_choque": 4977,
+  "z_min_m": 80.753799,
+  "z_objetivo_m": 80.48,
+  "obstaculos_horizontales": 0,
+  "holgura_minima_m": 0.273799,
+  "aviso": "Solo respecto de la envolvente de ensayo de 2,10 m. Sin mediciones reales del gálibo."
+}

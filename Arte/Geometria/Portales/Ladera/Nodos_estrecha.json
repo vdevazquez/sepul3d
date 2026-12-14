@@ -1,0 +1,154 @@
+{
+  "credito": "Obra derivada de LiDAR-PNOA-cob2 2017 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es.",
+  "control": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es.",
+  "ensayo": "Variante de recorte mínimo sin tocar las celdas de los retornos adyacentes de 2018 y 2025 entre Z local 74 y 80. Sin uso en la escena vigente.",
+  "sha256_suelo_base": "6e27eab72dc4c88cae7b9d4fc13fa7200ec1d586fee14f4e99e6b6c73fb74138",
+  "columnas": [
+    "fila",
+    "columna",
+    "z_antes_m",
+    "z_propuesta_m"
+  ],
+  "nodos": [
+    [
+      408,
+      195,
+      77.67,
+      75.405554
+    ],
+    [
+      408,
+      196,
+      77.58,
+      75.432124
+    ],
+    [
+      408,
+      197,
+      77.19,
+      75.458694
+    ],
+    [
+      408,
+      198,
+      76.71,
+      75.485264
+    ],
+    [
+      409,
+      195,
+      77.62,
+      75.39656
+    ],
+    [
+      409,
+      196,
+      77.49,
+      75.42313
+    ]
+  ],
+  "ecos_de_ambas_campanas_sin_cambio": 2032,
+  "reserva": {
+    "ajuste": {
+      "n": 64,
+      "cambian": 0,
+      "vigente": {
+        "min_med_max_m": [
+          -0.51684,
+          -0.00173,
+          0.04776
+        ],
+        "abs_p50_p90_m": [
+          0.011739,
+          0.047244
+        ]
+      },
+      "propuesta": {
+        "min_med_max_m": [
+          -0.51684,
+          -0.00173,
+          0.04776
+        ],
+        "abs_p50_p90_m": [
+          0.011739,
+          0.047244
+        ]
+      }
+    },
+    "reserva_2018": {
+      "n": 12,
+      "cambian": 0,
+      "vigente": {
+        "min_med_max_m": [
+          -0.19624,
+          -0.02694,
+          0.97296
+        ],
+        "abs_p50_p90_m": [
+          0.04724,
+          0.19362
+        ]
+      },
+      "propuesta": {
+        "min_med_max_m": [
+          -0.19624,
+          -0.02694,
+          0.97296
+        ],
+        "abs_p50_p90_m": [
+          0.04724,
+          0.19362
+        ]
+      }
+    }
+  },
+  "superficie": {
+    "nodos": 6,
+    "interiores_0490": 4,
+    "reduccion_max_interior_m": 2.264446,
+    "reduccion_max_exterior_m": 2.22344,
+    "celdas": 13,
+    "triangulos": 23,
+    "superficie_total_m2": 2.875,
+    "superficie_fuera_0490_m2": 1.032569,
+    "distancia_eje_OSM_m": 3.219641,
+    "por_distancia_fachada_m": {
+      "0": {
+        "muestras": 10383,
+        "maximo_m": 2.225965,
+        "area_sobre_20cm_m2": 0.8734
+      },
+      "0.1": {
+        "muestras": 7889,
+        "maximo_m": 2.138137,
+        "area_sobre_20cm_m2": 0.64
+      },
+      "0.25": {
+        "muestras": 4403,
+        "maximo_m": 1.632827,
+        "area_sobre_20cm_m2": 0.3259
+      },
+      "0.5": {
+        "muestras": 622,
+        "maximo_m": 0.578724,
+        "area_sobre_20cm_m2": 0.027
+      },
+      "0.75": {
+        "muestras": 0,
+        "maximo_m": 0.0,
+        "area_sobre_20cm_m2": 0.0
+      },
+      "1": {
+        "muestras": 0,
+        "maximo_m": 0.0,
+        "area_sobre_20cm_m2": 0.0
+      },
+      "1.5": {
+        "muestras": 0,
+        "maximo_m": 0.0,
+        "area_sobre_20cm_m2": 0.0
+      }
+    }
+  },
+  "sha256_prueba_amplia": "61b3529cb744a36a7aba9d3eda57f438a7bea9e807d0e3b5c8ffa18876d028ec"
+}

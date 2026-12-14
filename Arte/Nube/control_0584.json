@@ -1,0 +1,325 @@
+{
+ "criterio": "Frente 0584. Subdivisión de aristas con salto alto en planta privada. Se interpola el pie con clase 2 baja de la propia calle, se deja 0,015 m hacia dentro y se une al nivel superior sin cambiar nodos existentes.",
+ "extremos": [
+  [
+   3.07,
+   66.87
+  ],
+  [
+   9.32,
+   55.09
+  ]
+ ],
+ "area_m2": 2.25,
+ "n_celdas": 9,
+ "n_triangulos": 74,
+ "n_vertices": 52,
+ "n_aristas_modificadas": 14,
+ "filas": "abscisa, cota en la arista anterior, estimación a pie de fachada y número de retornos de calle en el ajuste",
+ "ajustes": [
+  [
+   2.8151517480821635,
+   78.1912468793818,
+   76.17473493992286,
+   65
+  ],
+  [
+   3.554770454009735,
+   80.59738837795956,
+   76.15299014213679,
+   71
+  ],
+  [
+   3.8069860910641418,
+   78.69659698256459,
+   76.14969644747703,
+   72
+  ],
+  [
+   3.9245798069735183,
+   77.8352975943192,
+   76.1441981262733,
+   73
+  ],
+  [
+   4.146220442719509,
+   80.98264749518916,
+   76.14387411897648,
+   73
+  ],
+  [
+   4.294389159937301,
+   83.09223412286488,
+   76.13867479917467,
+   74
+  ],
+  [
+   4.37300159479394,
+   82.48750908556832,
+   76.14184394668597,
+   76
+  ],
+  [
+   4.664198512901084,
+   80.31436178612303,
+   76.13607062000366,
+   74
+  ],
+  [
+   4.939017098523738,
+   78.17426657037005,
+   76.13137672350791,
+   74
+  ],
+  [
+   5.034007865864867,
+   77.44125775896394,
+   76.12893321035062,
+   75
+  ],
+  [
+   5.773626571792438,
+   79.9574574058788,
+   76.12002535103531,
+   77
+  ],
+  [
+   6.071048105983334,
+   77.70139557154789,
+   76.11429948923433,
+   78
+  ],
+  [
+   6.143435924756221,
+   77.16637280096388,
+   76.11356936666013,
+   78
+  ],
+  [
+   7.252863983647569,
+   76.78948601335196,
+   76.10022107510808,
+   82
+  ]
+ ],
+ "ecos": 0,
+ "alterados": 0,
+ "n_apoyos_calle": 223,
+ "reserva_franja_calle": 45,
+ "errores_reserva_calle_m": {
+  "mediana": 0.01765,
+  "p95": 0.05098,
+  "maximo": 0.11463
+ },
+ "residuos_antes_m": null,
+ "residuos_despues_m": null,
+ "controles": [
+  {
+   "separacion_m": 0,
+   "z_minmax_antes": [
+    75.9856,
+    82.9051
+   ],
+   "z_minmax_despues": [
+    75.9856,
+    77.2274
+   ],
+   "longitud_sobre_76_5_m": 1.20018,
+   "variacion_max_cm_en_1cm": 0.96985,
+   "puertas_2_8_a_6_5_m": {
+    "anterior": [
+     76.10035,
+     82.90515
+    ],
+    "actual": [
+     76.10035,
+     76.40269
+    ]
+   }
+  },
+  {
+   "separacion_m": 0.03,
+   "z_minmax_antes": [
+    75.9847,
+    82.5419
+   ],
+   "z_minmax_despues": [
+    75.9847,
+    77.1839
+   ],
+   "longitud_sobre_76_5_m": 1.12906,
+   "variacion_max_cm_en_1cm": 0.96985,
+   "puertas_2_8_a_6_5_m": {
+    "anterior": [
+     76.10011,
+     82.54187
+    ],
+    "actual": [
+     76.09779,
+     76.38349
+    ]
+   }
+  },
+  {
+   "separacion_m": 0.1,
+   "z_minmax_antes": [
+    75.9816,
+    81.6716
+   ],
+   "z_minmax_despues": [
+    75.9816,
+    77.0822
+   ],
+   "longitud_sobre_76_5_m": 0.96014,
+   "variacion_max_cm_en_1cm": 0.96985,
+   "puertas_2_8_a_6_5_m": {
+    "anterior": [
+     76.05054,
+     81.6716
+    ],
+    "actual": [
+     76.05014,
+     76.33847
+    ]
+   }
+  },
+  {
+   "separacion_m": 0.2,
+   "z_minmax_antes": [
+    75.9772,
+    80.5059
+   ],
+   "z_minmax_despues": [
+    75.9772,
+    76.937
+   ],
+   "longitud_sobre_76_5_m": 0.78234,
+   "variacion_max_cm_en_1cm": 0.96985,
+   "puertas_2_8_a_6_5_m": {
+    "anterior": [
+     76.05005,
+     80.5059
+    ],
+    "actual": [
+     76.05005,
+     76.2756
+    ]
+   }
+  },
+  {
+   "separacion_m": 0.3,
+   "z_minmax_antes": [
+    75.9727,
+    79.2723
+   ],
+   "z_minmax_despues": [
+    75.9727,
+    76.7918
+   ],
+   "longitud_sobre_76_5_m": 0.50674,
+   "variacion_max_cm_en_1cm": 0.85084,
+   "puertas_2_8_a_6_5_m": {
+    "anterior": [
+     76.05016,
+     79.27235
+    ],
+    "actual": [
+     76.05016,
+     76.2247
+    ]
+   }
+  },
+  {
+   "separacion_m": 0.5,
+   "z_minmax_antes": [
+    75.9638,
+    76.8731
+   ],
+   "z_minmax_despues": [
+    75.9638,
+    76.5599
+   ],
+   "longitud_sobre_76_5_m": 0.19558,
+   "variacion_max_cm_en_1cm": 0.78674,
+   "puertas_2_8_a_6_5_m": {
+    "anterior": [
+     76.05015,
+     76.8731
+    ],
+    "actual": [
+     76.05015,
+     76.1804
+    ]
+   }
+  },
+  {
+   "separacion_m": 0.75,
+   "z_minmax_antes": [
+    75.9563,
+    76.4549
+   ],
+   "z_minmax_despues": [
+    75.9563,
+    76.4549
+   ],
+   "longitud_sobre_76_5_m": 0.0,
+   "variacion_max_cm_en_1cm": 0.4038,
+   "puertas_2_8_a_6_5_m": {
+    "anterior": [
+     76.05008,
+     76.16992
+    ],
+    "actual": [
+     76.05008,
+     76.16992
+    ]
+   }
+  },
+  {
+   "separacion_m": 1,
+   "z_minmax_antes": [
+    75.9506,
+    76.35
+   ],
+   "z_minmax_despues": [
+    75.9506,
+    76.35
+   ],
+   "longitud_sobre_76_5_m": 0.0,
+   "variacion_max_cm_en_1cm": 0.4038,
+   "puertas_2_8_a_6_5_m": {
+    "anterior": [
+     76.06335,
+     76.1746
+    ],
+    "actual": [
+     76.06335,
+     76.1746
+    ]
+   }
+  },
+  {
+   "separacion_m": 1.5,
+   "z_minmax_antes": [
+    75.9375,
+    76.3893
+   ],
+   "z_minmax_despues": [
+    75.9375,
+    76.3893
+   ],
+   "longitud_sobre_76_5_m": 0.0,
+   "variacion_max_cm_en_1cm": 0.13197,
+   "puertas_2_8_a_6_5_m": {
+    "anterior": [
+     76.07121,
+     76.17551
+    ],
+    "actual": [
+     76.07121,
+     76.17551
+    ]
+   }
+  }
+ ]
+}

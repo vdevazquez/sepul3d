@@ -1,0 +1,41 @@
+{
+  "motor": "8ffc0113c6476896c59cfcaf8b53421b2e99be76ee8dce34c0ced00d9492cded",
+  "figuras": "a766c1ab0bf5b2b7b451e951b86950a9821c4595b444219e2e3e8eaed05bbd06",
+  "medir": "6391af9fb2fe20a927caa4d6433dba043b7c3f36654e1c0df08a7098f932a489",
+  "guion": "c028605cd2916ef6d1bb589726d2b1af8f131371ec8a098906af1b2696538f96",
+  "hz": 60,
+  "divisor": 2,
+  "cada": 2,
+  "hasta": 720,
+  "lectura": false,
+  "ensayos": [
+    {
+      "caso": "ramal",
+      "modo": "tercera",
+      "n": 361,
+      "ocultos": 0,
+      "sha256": "394d49d99bac1245d0caa31881190a506974af344f71a5d6290b649b4c1b92e0"
+    },
+    {
+      "caso": "ramal",
+      "modo": "suave",
+      "n": 361,
+      "ocultos": 0,
+      "sha256": "3bfb532cc7cfd83ddb0d4d11bd6d5cad8dc8d06a0c1b850a0e4819c3c2177b25"
+    },
+    {
+      "caso": "ramal",
+      "modo": "primera",
+      "n": 361,
+      "ocultos": 0,
+      "sha256": "bc100f26dcc54947eb41f0d501efa0b188eee2dbeecbe6244edc5b09eb246f8a"
+    },
+    {
+      "caso": "ramal",
+      "modo": "primeraSuave",
+      "n": 361,
+      "ocultos": 0,
+      "sha256": "28d200792d79b7838fbc1d0b88633a80c88fc3eb3f8fe04bea1205a0f388ba9c"
+    }
+  ]
+}

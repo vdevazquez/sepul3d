@@ -1,0 +1,133 @@
+{
+  "metodo": "Huella municipal DGC 40227. Recorte interior de 9,5 cm de la clase 6 alta en la nube NPC01. Ajuste robusto soft_l1 con 46 mm de escala. Reservado aleatorio del 20 % después de la lectura preliminar de los perfiles. Semilla igual al número de parte. Anclas de entrada por proyección del punto de dirección, sin fijar la localización del umbral. Coordenadas relativas métricas. Ver LEEME.",
+  "campos": "Coeficientes de 508 para el mínimo de dos planos c + a·S + b·D. En 509 se usa c + a·S + b·D + h·S² + i·DS + j·D². Las irregularidades en los bordes y los salientes altos del encuentro entre cubiertas quedan por comprobar.",
+  "nube_sha256": "91988354e39fd8ca79e2304aa1fc19d9b423c1566d20953c25550481db9a2489",
+  "508": {
+    "area_xy_m2": 58.7386,
+    "banda_desde_cota_local_m": 93.3,
+    "clase": 6,
+    "n_ecos": 326,
+    "residuo_reserva_20pc": {
+      "n": 58,
+      "mediana_m": 0.024,
+      "p95_m": 0.1839,
+      "max_m": 0.3162
+    },
+    "residuo_total": {
+      "n": 326,
+      "mediana_m": 0.0276,
+      "p95_m": 0.2626,
+      "max_m": 1.2064
+    },
+    "residuo_reserva_desde_frente_hasta_2m": {
+      "n": 11,
+      "mediana_m": 0.0195,
+      "p95_m": 0.1973,
+      "max_m": 0.2165
+    },
+    "ecos_residuo_total_mayor_30cm": 15,
+    "coeficientes": [
+      95.77433106,
+      0.36105825,
+      0.15042338,
+      97.2814237,
+      -0.60236695,
+      -0.00839871
+    ],
+    "origen_xy": [
+      15.41,
+      -7.29
+    ],
+    "eje_s": [
+      0.3353753702417434,
+      0.9420845827393705
+    ],
+    "eje_d": [
+      -0.9420845827393705,
+      0.3353753702417434
+    ],
+    "longitud_visible_huella": 5.9336,
+    "frente": "F0508-00-004",
+    "punto_direccion_en_ejes_frente_m": [
+      3.68535,
+      -2.00197
+    ],
+    "centro_proyectado_xy": [
+      16.646,
+      -3.8181
+    ],
+    "cotas_malla_suelo_menos_020_045_075": [
+      86.0766,
+      86.066,
+      86.0432
+    ],
+    "cota_cubierta_local_min_max": [
+      93.7072,
+      97.1167
+    ]
+  },
+  "509": {
+    "area_xy_m2": 58.2249,
+    "banda_desde_cota_local_m": 92.0,
+    "clase": 6,
+    "n_ecos": 284,
+    "residuo_reserva_20pc": {
+      "n": 61,
+      "mediana_m": 0.0428,
+      "p95_m": 1.3302,
+      "max_m": 1.8309
+    },
+    "residuo_total": {
+      "n": 284,
+      "mediana_m": 0.042,
+      "p95_m": 1.4302,
+      "max_m": 3.157
+    },
+    "residuo_reserva_desde_frente_hasta_2m": {
+      "n": 19,
+      "mediana_m": 0.0451,
+      "p95_m": 0.3235,
+      "max_m": 1.8309
+    },
+    "ecos_residuo_total_mayor_30cm": 35,
+    "coeficientes": [
+      92.86011925,
+      0.16069848,
+      -0.0241032,
+      0.02758323,
+      0.01435273,
+      0.00488996
+    ],
+    "origen_xy": [
+      12.68,
+      -14.96
+    ],
+    "eje_s": [
+      0.33543202547180445,
+      0.942064411963366
+    ],
+    "eje_d": [
+      -0.942064411963366,
+      0.33543202547180445
+    ],
+    "longitud_visible_huella": 8.1414,
+    "frente": "F0509-00-005",
+    "punto_direccion_en_ejes_frente_m": [
+      2.36522,
+      -0.49426
+    ],
+    "centro_proyectado_xy": [
+      13.4734,
+      -12.7318
+    ],
+    "cotas_malla_suelo_menos_020_045_075": [
+      84.404,
+      84.4064,
+      84.3956
+    ],
+    "cota_cubierta_local_min_max": [
+      92.7151,
+      96.0205
+    ]
+  }
+}

@@ -6,7 +6,7 @@
   "recargas": 1431,
   "maxOpciones": 6,
   "maxLongitud": 192,
-  "contactosConTransmision": 26,
+  "contactosConTransmision": 27,
   "finales": {
     "silencio": 78,
     "privada": 2

@@ -1,0 +1,293 @@
+{
+  "sistema": "ETRS89 / UTM 30N. Coordenadas locales en m. Este menos 437250, norte menos 4572050 y cota menos 900.",
+  "guia": "Docs/Geometria.md",
+  "montaje_vigente": {
+    "ruta": "Arte/Geometria/Estudio_Sepulveda.blend",
+    "sha256": "e0d3bbd4aecb204ee17c4d7a5ad5d8e8e7644d502832fe6c964ed4c363509219",
+    "bytes": 111109218
+  },
+  "referencia": {
+    "ruta": "Arte/Geometria/Copia.blend",
+    "sha256": "6d296bce980fb405c483102e4016f66b62788aa3f2cd2edecf668579e498025a",
+    "bytes": 5321620
+  },
+  "frentes": {
+    "verificado": 0,
+    "pendiente": 2771,
+    "aproximado": 130,
+    "total": 2901,
+    "tomas_prioritarias": 265,
+    "archivos": [
+      {
+        "ruta": "Arte/Geometria/Frentes.csv",
+        "sha256": "499e424844cbe93f1f4397b01631f39d2dce6762e162c56b7ea1ee5fc7da9741",
+        "bytes": 946806
+      },
+      {
+        "ruta": "Arte/Geometria/Tomas.csv",
+        "sha256": "e9a98efc08e09f385d9acc9fc0d69743a0abb2ee871babcc50a5ddff2a4465f5",
+        "bytes": 73291
+      },
+      {
+        "ruta": "Arte/Geometria/Tramos_DGC.csv",
+        "sha256": "4a3274b243d5068eefc04d35497cc510c07965b460a3eb98dbfccff2b6340385",
+        "bytes": 773986
+      },
+      {
+        "ruta": "Arte/Geometria/registro.json",
+        "sha256": "0e41cec9b8238598711ce51198c553db628f4e9eb808e3617fedb06ae8f1ddef",
+        "bytes": 3267
+      },
+      {
+        "ruta": "Arte/Geometria/Presencia/Primer_tramo.csv",
+        "sha256": "7844b5b74156f1ffd4a1cdbe70deaf26c59b69dab7223e0b363661beb8f8e563",
+        "bytes": 32548
+      },
+      {
+        "ruta": "Arte/Geometria/Presencia/Sectores.csv",
+        "sha256": "51fd87c106ad7d4e6f381f902cd6d2945a57fa0b801ff69ee15a015c2a235721",
+        "bytes": 55291
+      },
+      {
+        "ruta": "Arte/Geometria/Planeamiento/Contraste.csv",
+        "sha256": "b45e36c0d46f4396ca11ff0098fd314656c8ba2997f5392e36906b4c2017b8f5",
+        "bytes": 16007
+      },
+      {
+        "ruta": "Arte/Geometria/Planeamiento/Fuentes.csv",
+        "sha256": "46b2316da7ad08e556597df5de5ecec6d04c053146e62ceacc02b94c26b4aa52",
+        "bytes": 21108
+      }
+    ]
+  },
+  "camaras": {
+    "perspectivas": 92,
+    "ortografica": "C17",
+    "ida_y_vuelta": 16,
+    "tramos_con_vista": 192,
+    "archivos": [
+      {
+        "ruta": "Arte/Geometria/Camaras.csv",
+        "sha256": "e557d9f6e1cb0631c152e8bdf79ff19d26b89438a943fed94824f23dd4188270",
+        "bytes": 1626
+      },
+      {
+        "ruta": "Arte/Geometria/Opticas.json",
+        "sha256": "0d543cc709e3558e1971f57047a953dc733dab74c9fe1b37a7c992d607a4315e",
+        "bytes": 100924
+      },
+      {
+        "ruta": "Arte/Geometria/Visibilidad.csv",
+        "sha256": "26ab08efaccc122c5fb01b060d909f1a3d1b8a240e8963aade5f392af3686f53",
+        "bytes": 35977
+      },
+      {
+        "ruta": "Arte/Geometria/control_visibilidad.json",
+        "sha256": "4192113b00629188f7cd4bf3e6c88caa432f0c9d2d15549b9155bee75c822298",
+        "bytes": 646
+      },
+      {
+        "ruta": "Arte/Geometria/control_C76.json",
+        "sha256": "6e4b735b663c51d6da982d0c6874dd3e29b6e84929631d1035d9ded481c5174c",
+        "bytes": 2948
+      }
+    ]
+  },
+  "consulta": [
+    {
+      "ruta": "Arte/Geometria/Atlas.html",
+      "sha256": "faa40ab4014238c080a29403be77cdc725c453821d67bc84ef2e6dd6553833a5",
+      "bytes": 2330091
+    },
+    {
+      "ruta": "Arte/Geometria/Restitucion.html",
+      "sha256": "90e05e06820a91d61b6a2565d1a19e6cad70af94852daa6ffa994f549132af6f",
+      "bytes": 4334407
+    },
+    {
+      "ruta": "Arte/Geometria/Planeamiento/Comparar.html",
+      "sha256": "487358122e81a2214a66944a65e281929974caa58121856b6b375e4e47421128",
+      "bytes": 6161
+    },
+    {
+      "ruta": "Arte/Geometria/Planeamiento/LEEME.md",
+      "sha256": "0b6c0489c912791a271a574d16330459c6168bb2bd01fc1a47422d92f3dee9c0",
+      "bytes": 31188
+    },
+    {
+      "ruta": "Arte/Geometria/Portales/LEEME.md",
+      "sha256": "25be789f1df1caae3a6b0890fe3774ab0579016b09f9b6866334a86fe475ed9d",
+      "bytes": 7046
+    },
+    {
+      "ruta": "Arte/Geometria/Portales/Soportales/Comparar.html",
+      "sha256": "b5b19852f4e199caea7a687f616abb5f0c462fb3faaa99b5e4e980f431d7d682",
+      "bytes": 61767
+    },
+    {
+      "ruta": "Arte/Geometria/Portales/Ladera/Perfil.html",
+      "sha256": "8d57b5cc176228521e6dda9de9ac14a73fc5f733f66d6e5d9ee6874003147b20",
+      "bytes": 202072
+    }
+  ],
+  "control": [
+    {
+      "ruta": "Arte/Geometria/control_glb.json",
+      "sha256": "de16d0b3db1b4090ef886b4e3234b442f2c15b8379ec5ce0b3a23d5f799a1f88",
+      "bytes": 13607
+    },
+    {
+      "ruta": "Arte/Geometria/control_montaje.json",
+      "sha256": "c1b65186b9899088aded674b75a2ab8df94544211f702ce857c4fb11505f5b43",
+      "bytes": 68510
+    },
+    {
+      "ruta": "Arte/Geometria/control_terreno.json",
+      "sha256": "5e1b2811ec10cc20cab0160d1065313f5916cbdcc6ecb8d27343edf000cdaa15",
+      "bytes": 7329
+    },
+    {
+      "ruta": "Arte/Geometria/Presencia/control.json",
+      "sha256": "0fc57805537737795c9b2d6c0c24e00a4f90ee63b0479ca95d8bdab28d67db8d",
+      "bytes": 5413
+    },
+    {
+      "ruta": "Arte/Geometria/Presencia/Sectores.json",
+      "sha256": "ac5d9d21466d26ac96322f519f8cee7ec044859bbf7a78cad4fb411d9f98a0ef",
+      "bytes": 2598
+    },
+    {
+      "ruta": "Arte/Geometria/Planeamiento/Prueba_lector.json",
+      "sha256": "227c6a6e5f0a75daae92aef0e8a5186375640529bbe67bcfe7db92be2ba67f09",
+      "bytes": 939
+    },
+    {
+      "ruta": "Arte/Geometria/Planeamiento/Control_537.json",
+      "sha256": "002dd64cd5848f6a1a4fe4f10a47e20667c56ee9d08b6448180b62e73d3d6a2c",
+      "bytes": 5430
+    },
+    {
+      "ruta": "Arte/Geometria/Planeamiento/Pulsos_537.json",
+      "sha256": "ed06c2efeb699226a9517910a2cee8ba7432da5ce321d8559ff68c562f13b0ee",
+      "bytes": 3941
+    },
+    {
+      "ruta": "Arte/Geometria/Planeamiento/Encuadres.json",
+      "sha256": "6ebf352d4275fa1b52e8bfb283d5af121032d2be38829ef0ce48a56b65c47fd3",
+      "bytes": 32399
+    },
+    {
+      "ruta": "Arte/Geometria/Planeamiento/Verificacion_B1.json",
+      "sha256": "02f2ef2ff78d892d8d36dab8f826af9a9c7d194d23076b0c8cbcc989b10e681a",
+      "bytes": 1555
+    },
+    {
+      "ruta": "Arte/Geometria/Planeamiento/Verificacion_B6.json",
+      "sha256": "9aa4664ac252c002541c999d856b42b7b317d8972592dbb9abacb6254b47142b",
+      "bytes": 1551
+    },
+    {
+      "ruta": "Arte/Geometria/control_T01.json",
+      "sha256": "4cacd9821eb21a53200a3a48cacd1cad380915b2607e4242ee542ee914bf7de7",
+      "bytes": 8266
+    },
+    {
+      "ruta": "Arte/Geometria/control_P01_P05.json",
+      "sha256": "80cf270247bf6c9b5bf0ebb058fb27cdb335138a91b3d9569e5e5438064c4cb8",
+      "bytes": 1411
+    },
+    {
+      "ruta": "Arte/Geometria/control_ES01.json",
+      "sha256": "7ffa44fb3ee9f30025c3f3048b1e7bb79606c92139af4258140a9e85989c110f",
+      "bytes": 579
+    },
+    {
+      "ruta": "Arte/Geometria/Jardin/Texturas.json",
+      "sha256": "a2474eb3a409dec3c2d97eb1a0db238f68f27cb006393bcdfe61dc5f0b6e6a6e",
+      "bytes": 715
+    },
+    {
+      "ruta": "Arte/Geometria/Barbacana/Muro/Mapas.json",
+      "sha256": "3accff086d2f360afc290ebc030c766cc197a1c7a3977973b378b22311363136",
+      "bytes": 1397
+    },
+    {
+      "ruta": "Arte/Geometria/Barbacana/Muro/Medidas.json",
+      "sha256": "dbd740a38504a5e619f26c9c22e87d316c3279b01ec7907f84f097b2cef08435",
+      "bytes": 7643
+    },
+    {
+      "ruta": "Arte/Geometria/Barbacana/Muro/Union.json",
+      "sha256": "17e0edffce286ab9965074001ac0b07e8316467919e01b8250b829af6c99b959",
+      "bytes": 1717
+    },
+    {
+      "ruta": "Arte/Geometria/Barbacana/Nueve/Junta.json",
+      "sha256": "7ac61f18b35b4a6811df1c7f511ab9f867a950a86a47be84ec26d51e218b16ca",
+      "bytes": 4542
+    },
+    {
+      "ruta": "Arte/Geometria/Barbacana/Nueve/Cambio.json",
+      "sha256": "76445726c8f574cf1fe1bb2eaf245d7bd0dab68109ad88855f39558bf3ffe798",
+      "bytes": 3038
+    },
+    {
+      "ruta": "Arte/Geometria/Bajada/control_ecos.json",
+      "sha256": "e0b9fbe9353625f0ade348a6ab9f559ce683737b3b33ea6af37d362b5ff60cc6",
+      "bytes": 4775
+    },
+    {
+      "ruta": "Arte/Geometria/Bajada/Anclajes/Control.json",
+      "sha256": "45851c9d54876933b0d9b1955fa5d05c9d08e5473b756df9cce02547e2f326bf",
+      "bytes": 1722
+    },
+    {
+      "ruta": "Arte/Geometria/Portales/Control.json",
+      "sha256": "aefc8546eef1fa394e0f70c47b32c56012d79891e39439b94523a899e6ba7fc5",
+      "bytes": 5865
+    },
+    {
+      "ruta": "Arte/Geometria/Portales/Revision/Control.json",
+      "sha256": "f06f104ec8f4a92502d6befdc017695a1489df880a6fe329a6face28c2ee9935",
+      "bytes": 21615
+    },
+    {
+      "ruta": "Arte/Geometria/Portales/Soportales/Control_panel.json",
+      "sha256": "f11e81b6ad14e65dd1f6f155be96f32d61d076196e845f815f9f537fb7d0a2e5",
+      "bytes": 329
+    },
+    {
+      "ruta": "Arte/Geometria/Portales/Soportales/Visibilidad.json",
+      "sha256": "b99734c3424d72ae2e5ed0d27743f3ad661841de224912516b40de5bcbe453ad",
+      "bytes": 10877
+    },
+    {
+      "ruta": "Arte/Geometria/Portales/Testero/Medidas.json",
+      "sha256": "7b9fed3b352e54129413d6f9f0bfa326131f8f32d205b6ef314a1551c3f340d3",
+      "bytes": 14957
+    },
+    {
+      "ruta": "Arte/Geometria/Portales/Ladera/Control_lector.json",
+      "sha256": "d24d279c84995c085b407d25a37cbd3c6d5954d723d9576f1e96d845bc247e23",
+      "bytes": 1118
+    },
+    {
+      "ruta": "Arte/Geometria/Portales/Ladera/Contraste.json",
+      "sha256": "80f034f324952f403a6f25d989326dfd112a71c0d4946bc958a0110d971733cb",
+      "bytes": 6775
+    },
+    {
+      "ruta": "Arte/Geometria/Barbacana/Muro/Continuidad/Lectura.json",
+      "sha256": "ef36acca68e13ddd3af5e0925cc7b8bc12320e17cf35c3501305a34751dd8c64",
+      "bytes": 1074
+    },
+    {
+      "ruta": "Arte/Geometria/Barbacana/Muro/Papelera.json",
+      "sha256": "ebaccde3b0f229809a8b34596ca76f213030622b485108f7954f3fdd7b8bf674",
+      "bytes": 3841
+    }
+  ],
+  "lotes_y_casco_comprobados": 45,
+  "enlaces_locales_comprobados": 436,
+  "aviso": "Solo el montaje de ensayo 03 usa las propuestas de arquitectura. Castillo/Control.* es el antecedente y no se debe cargar en el juego. La verificación de archivos no sustituye al levantamiento en calle."
+}

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dos niveles junto a Fernán González · SEPÚLVEDA</title>
+<style>
+:root{--tinta:#203331;--sub:#576764;--crema:#f5f3e9;--alta:#007866;--baja:#b54f24;--oro:#e4b45f}
+*{box-sizing:border-box}body{margin:0;background:var(--crema);color:var(--tinta);font:16px/1.36 'DejaVu Sans',sans-serif}main{width:min(1392px,100%);margin:auto;padding:25px 38px 16px}
+header,.tabs,.datos,.pie{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}header{border-bottom:1px solid #b4beb3;padding-bottom:12px}
+h1,h2,p{margin:0}h1,h2,.dato{font-family:'DejaVu Serif',serif;font-weight:400;letter-spacing:-.04em}
+h1{font-size:clamp(26px,3vw,42px);line-height:1.08}h2{font-size:22px}.dato{font-size:31px}
+.k{font-size:12px;letter-spacing:2px;font-weight:700;color:var(--alta);margin-bottom:7px}
+aside{font-size:14px;max-width:440px;color:var(--sub)}
+section{display:grid;grid-template-columns:43% 1fr;gap:24px;margin:18px 0 14px}
+.panel{min-width:0}#planta{width:100%;aspect-ratio:1;display:block;background:#b9bdac;border:1px solid #bdc7b6}
+#seccion{width:100%;display:block;background:#fcfbf5;border:1px solid #d3dace}
+.tabs{margin:10px 0 8px;gap:6px;justify-content:flex-start}
+button{border-radius:20px;padding:6px 12px;border:1px solid #98a6a0;color:inherit;background:transparent;font:inherit;font-size:13px;cursor:pointer}
+button[aria-pressed=true]{background:var(--tinta);color:white;border-color:var(--tinta)}
+button:focus-visible,input:focus-visible{outline:3px solid var(--oro);outline-offset:2px}
+#leyenda{display:flex;gap:14px;margin:10px 0;color:var(--sub);font-size:13px;flex-wrap:wrap}
+.l{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--alta);margin-right:5px}.b{background:var(--baja)}.o{background:#9eaaa4}.m{border-radius:0;background:var(--tinta);width:18px;height:3px;vertical-align:middle}
+#nota{font-size:15px;margin:10px 0 13px;min-height:42px}
+.datos{border-top:1px solid #b3c0b6;padding-top:8px;gap:6px}.datos>div{flex:1}.datos p{font-size:13px;color:var(--sub);padding-right:8px}
+.pie{border-top:1px solid #b3c0b6;padding-top:10px;font-size:13px;color:var(--sub)}.pie strong{color:var(--tinta)}
+footer{font-size:11px;line-height:1.45;color:var(--sub);margin-top:9px}
+#planta text{paint-order:stroke;stroke:#192c28;stroke-width:3.5px;fill:white;stroke-linejoin:round;font-size:15px;font-weight:600}
+#planta .sec{font-size:12px}#seccion text{fill:var(--sub);font-size:13px}.toggle{font-size:13px;color:var(--sub);display:flex;align-items:center;gap:6px}
+a{color:var(--alta)}input{accent-color:var(--alta)}
+@media(max-width:840px){section{grid-template-columns:1fr}.datos{display:block}.datos>div{display:inline-block;vertical-align:top;width:31%;margin-right:1%}.dato{font-size:22px}main{padding:14px}aside{max-width:100%}}
+</style>
+<main>
+<header>
+ <div><div class="k">SEPÚLVEDA &nbsp; / &nbsp; TOPOGRAFÍA &nbsp; / &nbsp; 0571</div>
+ <h1>Dos niveles junto a Fernán González</h1></div>
+ <aside>En el borde de la calle hay dos grupos de puntos clasificados como suelo. La interpolación los une por una rampa que el juego deja cruzar a baja velocidad.</aside>
+</header>
+<section>
+ <div class="panel">
+  <svg id="planta" viewBox="0 0 540 540" role="img" aria-label="Planta de la calle y la vía de servicio. La raya blanca marca la dirección de la sección."></svg>
+  <div class="tabs"><label class="toggle"><input id="puntos" type="checkbox" checked>Puntos de suelo</label><label class="toggle"><input id="vias" type="checkbox" checked>Ejes y parcela</label></div>
+ </div>
+ <div class="panel">
+  <h2>Sección del desnivel</h2>
+  <div class="tabs" id="cortes"><button data-i="0" aria-pressed="true">Vuelta con S2</button><button data-i="1" aria-pressed="false">Inicio junto al 0571</button><button data-i="2" aria-pressed="false">Dos retornos próximos</button></div>
+  <svg id="seccion" viewBox="0 0 690 310" role="img" aria-label="Alturas y observaciones LiDAR en la sección elegida"></svg>
+  <div id="leyenda"><span><i class="l"></i>Suelo alto</span><span><i class="l b"></i>Suelo bajo</span><span><i class="l o"></i>Otras clases</span><span><i class="l m"></i>Malla de 0,50 m</span></div>
+  <p id="nota" aria-live="polite"></p>
+  <div class="datos"><div><span class="dato">2,42 m</span><p>de desnivel medido en 0,69 m en planta</p></div><div><span class="dato">65 puntos</span><p>de suelo en el recorte de 7 × 3 m</p></div><div><span class="dato">605 / 990</span><p>cruces posibles en el control de paso transversal</p></div></div>
+ </div>
+</section>
+<div class="pie"><strong>La discontinuidad está medida. La naturaleza del borde sigue por comprobar.</strong><span>El ensayo conserva las alturas de los dos niveles.</span></div>
+<footer>EPSG 25830 · El norte queda arriba. Obra derivada de LiDAR-PNOA-cob3 y ortoimagen expedita de 2025, CC BY 4.0 scne.es · IGN · Junta de Castilla y León / ITACyL. Ejes © colaboradores de OpenStreetMap, ODbL 1.0. Huella de la Dirección General del Catastro. <a href="../../../../../../Docs/Fuentes.md">Fuentes</a> · <a href="Contraste.json">Medidas</a></footer>
+</main>
+<script>
+const datos=__DATOS__
+const id=x=>document.getElementById(x)
+const inicio=[-39.3,85],escala=27
+const xy=p=>[(p[0]-inicio[0])*escala,(inicio[1]-p[1])*escala]
+const linea=(v,attrs)=>'<polyline points="'+v.map(p=>p.join(',')).join(' ')+'" fill="none" '+attrs+'/>'
+const punto=(p,r,c,s='white')=>'<circle cx="'+p[0]+'" cy="'+p[1]+'" r="'+r+'" fill="'+c+'" stroke="'+s+'" stroke-width=".9"/>'
+const texto=(x,y,t,attrs='')=>'<text x="'+x+'" y="'+y+'" '+attrs+'>'+t+'</text>'
+const verde='#007866',naranja='#b54f24',marfil='#fcfbf5',tinta='#203331'
+const color=z=>z>987.35?verde:naranja
+const numero=n=>n.toFixed(2).replace('.',',')
+let actual=0
+function pintar(i){
+ actual=i
+ for(const b of id('cortes').children)b.setAttribute('aria-pressed',String(+b.dataset.i===i))
+ const q=datos.cortes[i]
+ const origen=xy([-225,225])
+ let s='<image id="base" href="../../../../../../Arte/Subida/PNOA_expedita_2025.jpg" x="'+origen[0]+'" y="'+origen[1]+'" width="12150" height="12150"/>'
+ if(id('vias').checked){
+  s+='<polygon points="'+datos.edificio.map(xy).map(p=>p.join(',')).join(' ')+'" stroke="#fffbe8" stroke-width="1.4" fill="#292f36" fill-opacity=".23"/>'
+  for(const e of datos.vias)s+=linea(e.map(xy),'stroke="#ffd073" stroke-width="3" stroke-dasharray="9 7"')
+  s+=texto(118,112,'0571')+texto(111,240,'Fernán González','transform="rotate(51 111 240)"')+texto(402,178,'Vía de servicio','transform="rotate(61 402 178)"')
+ }
+ if(id('puntos').checked){
+  for(const p of datos.suelo)s+=punto(xy(p),4.1,color(p[2]+900))
+ }
+ s+=linea([xy(q.a),xy(q.b)],'stroke="'+tinta+'" stroke-width="5"')+linea([xy(q.a),xy(q.b)],'stroke="white" stroke-width="2"')
+ for(const [j,v]of q.referencias.entries()){
+  const t=(v[0]+4)/8
+  const p=xy(q.a.map((x,n)=>x+(q.b[n]-x)*t))
+  s+=punto(p,6.1,tinta)+texto(p[0]+(j?9:-24),p[1]-8,j?'B':'A')
+ }
+ s+='<path d="M 24 506 v -7 m 0 7 h 108 v -7" stroke="#fff" fill="none" stroke-width="3"/>'+texto(24,491,'4 m')+
+ '<path d="M 500 37 l -8 22 8 -6 8 6 z" fill="white"/>'+texto(494,29,'N')
+ id('planta').innerHTML=s
+ const xu=t=>54+612*(t+4)/8,yz=z=>267-41*(z-985)
+ s=''
+ for(let z=985;z<=991;z++){
+  s+=linea([[54,yz(z)],[666,yz(z)]],'stroke="#d9e1d7" stroke-width="1"')+texto(16,yz(z)+4,z)
+ }
+ for(let u=-4;u<=4;u++){
+  s+=linea([[xu(u),21],[xu(u),267]],'stroke="#e2e6dc" stroke-width="1"')+texto(xu(u),286,u,'text-anchor="middle"')
+ }
+ s+=texto(54,14,'Cota · m')+texto(360,303,'Distancia al centro del corte · m','text-anchor="middle"')
+ for(const [x,z,k]of q.nube)if(k!==2&&z>985&&z<991)s+=punto([xu(x),yz(z)],2.8,'#9eaaa4',marfil)
+ s+=linea(q.z.map((z,j)=>[xu(j/25-4),yz(z)]),'stroke="'+tinta+'" stroke-width="2.6"')
+ for(const [x,z,k]of q.nube)if(k===2&&z>985&&z<991)s+=punto([xu(x),yz(z)],4.3,color(z))
+ for(const [j,[x,z]]of q.referencias.entries()){
+  const y=yz(z)
+  s+=punto([xu(x),y],5.5,tinta)+texto(xu(x)+(j?10:-10),y-12,(j?'B':'A')+' · '+numero(z)+' m','text-anchor="'+(j?'start':'end')+'" font-weight="bold"')
+ }
+ id('seccion').innerHTML=s
+ const [a,b]=q.referencias
+ const textoAB=i===2?'A y B son retornos LiDAR':'A es la mula y B es Elvira'
+ id('nota').textContent=textoAB+'. Entre ambos hay '+numero(b[0]-a[0])+' m en planta y '+numero(a[1]-b[1])+' m de desnivel. Se proyectan los retornos a ±'+numero(q.banda)+' m de la sección.'
+}
+for(const b of id('cortes').children)b.onclick=()=>pintar(+b.dataset.i)
+for(const k of ['vias','puntos'])id(k).onchange=()=>pintar(actual)
+pintar(0)
+</script>
+</html>

@@ -1,0 +1,31 @@
+{
+ "sha256": "d091cb692f9b180ff8f3d41fbff8bb9b3f6bce1dd83074b70ff402fd739eba96",
+ "bytes": 18141726,
+ "html_sha256": "8066efd43454f3c7fb8bc70f1369927fd281c6e75728246fd38085b6c51fd240",
+ "imagenes": 19,
+ "ensayos": [
+  {
+   "pantalla": [
+    1440,
+    900
+   ],
+   "variantes": 12,
+   "ficha_desplegable": 4,
+   "ampliacion": true,
+   "errores": [],
+   "peticiones_red": []
+  },
+  {
+   "pantalla": [
+    390,
+    844
+   ],
+   "variantes": 12,
+   "ficha_desplegable": 4,
+   "ampliacion": true,
+   "errores": [],
+   "peticiones_red": []
+  }
+ ],
+ "navegador": "156.0.8078.79"
+}

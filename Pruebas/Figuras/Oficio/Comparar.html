@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sepúlveda · El paño y la recua</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--tinta:#242a26;--oro:#89522c;--papel:#f1eee6;--linea:#c7c2b5;--verde:#335954}
+body{margin:0 auto;width:min(1440px,96%);color:var(--tinta);background:var(--papel);font:16px/1.49 system-ui,sans-serif}
+header{margin:1rem 0 1.5rem;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--linea);padding-bottom:.8rem}
+header b,small{font-size:.77rem;letter-spacing:.13em;text-transform:uppercase;display:block;color:var(--oro);font-weight:700}
+a{color:var(--verde);text-underline-offset:4px}
+h1,h2{font:400 clamp(1.7rem,2.4vw,2.55rem)/1.04 Georgia,serif;margin:.6rem 0 1rem}
+h2{font-size:1.55rem}
+main{display:grid;grid-template-columns: minmax(0,3fr) minmax(275px,1fr);gap:clamp(1.1rem,2.3vw,2.5rem)}
+section,aside{min-width:0}
+form,fieldset{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap}
+fieldset{border:0;padding:0;margin:0 0 1rem}
+legend{font-weight:700;margin-bottom:.5rem}
+button,select{font:inherit;color:var(--tinta);background:transparent;border:1px solid #898779;border-radius:4px;padding:.56em .7em;cursor:pointer;min-height:44px}
+select{max-width:100%;flex:1}
+button:hover,select:hover{background:#e2e0d4}
+button[aria-pressed=true]{color:white;background:var(--verde);border-color:var(--verde)}
+button[disabled]{opacity:.47;cursor:default}
+.viewport{--div:45%;overflow:hidden;width:100%;margin-top:.7rem;position:relative;aspect-ratio:1080/684;isolation:isolate;background:#9b9792}
+.viewport img{position:absolute;inset:0;width:100%;height:100%}
+#acabado{clip-path:inset(0 0 0 var(--div))}
+.divisor{background:var(--papel);position:absolute;left:var(--div);width:2px;height:100%;top:0;transform:translateX(-1px)}
+.divisor:after{content:"↔";position:absolute;display:grid;place-items:center;top:82%;left:0;transform:translate(-50%,-50%);background:var(--papel);border-radius:100%;color:#222;width:38px;height:38px;font-size:1.3rem}
+#mezcla{position:absolute;inset:0;margin:0;width:100%;height:100%;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.viewport:focus-within{outline:3px solid var(--oro);outline-offset:3px}
+.tag{position:absolute;top:.7rem;left:.7rem;border-radius:3px;padding:.21em .64em;background:#211f1ae3;color:white;font-size:.81rem}
+.tag.derecha{right:.7rem;left:auto}
+figcaption{font-size:.94rem;color:#42473f;padding:.75em 0;max-width:78ch}
+figure{margin:0}p{margin:.5rem 0 1rem}
+aside p{font-size:.92rem}
+aside hr{border:0;border-top:1px solid var(--linea);margin:1.1rem 0}
+#mini{margin:1rem 0 1.4rem;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.5rem}
+#mini img{display:block;width:100%}
+#mini a{font-size:.84rem;text-underline-offset:3px}
+footer{padding:1rem 0 1.3rem;border-top:1px solid var(--linea);display:flex;flex-wrap:wrap;gap:1rem;font-size:.92rem}
+@media(max-width:870px){
+ body{width:min(94%,680px)}
+ main{display:block}aside{margin-top:1.3rem}
+ header b{font-size:.66rem}header a{font-size:.8rem}
+ .tag{font-size:.69rem;top:.4rem;left:.4rem}
+ .tag.derecha{left:auto;right:.4rem}
+ #mini{gap:.23rem}#mini a{font-size:.71rem}
+}
+</style>
+</head>
+<body>
+<header><b>Sepúlveda &nbsp; / &nbsp; El peso del agua</b><a href="../Galeria.html">Galería en 3D</a></header>
+<main>
+<section>
+<form onsubmit="return false">
+<button type="button" id="prev" aria-label="Vista anterior">←</button>
+<select id="caso" aria-label="Vista de inspección"></select>
+<button type="button" id="next" aria-label="Vista siguiente">→</button>
+</form>
+<figure>
+<div class="viewport" id="caja">
+<img id="base" alt="" width="1080" height="684">
+<img id="acabado" alt="" width="1080" height="684">
+<div class="divisor"></div><span class="tag" id="izq">Inicio</span><span class="tag derecha" id="der">Tejido</span>
+<input type="range" min="0" max="100" step="1" value="45" id="mezcla" aria-label="Porcentaje visible de la vista izquierda">
+</div>
+<figcaption id="nota" aria-live="polite"></figcaption>
+</figure>
+</section>
+<aside>
+<small>Ensayo de arte · Three.js</small>
+<h1>El paño y la recua</h1>
+<p>Desliza la línea para inspeccionar las dos versiones del modelo. Las flechas del teclado ajustan el corte. Pulsa Inicio o Fin para aislar una.</p>
+<fieldset>
+<legend>Comparación</legend>
+<button type="button" id="ab" aria-pressed="true">Inicio y tejido</button>
+<button type="button" id="cb" aria-pressed="false">Color GLB y tejido</button>
+</fieldset>
+<p id="contexto"></p>
+<hr>
+<p>Estas pruebas aíslan cada figura de la villa. Se conservan el encuadre, la postura, la luz y los triángulos. La trama, el bordado y los brillos finos se calculan en la versión web.</p>
+<p><strong>La ropa es interpretativa.</strong> Los rombos unen visualmente a los hermanos Martín y Elvira con su mula. El dibujo carece de valor documental.</p>
+</aside>
+</main>
+<section>
+<h2>El gesto en conversación</h2>
+<p>Elvira cierra y abre los párpados en 0,243 s del reloj de la partida. Selecciona una de las cinco muestras para ampliarla.</p>
+<div id="mini"></div>
+</section>
+<footer><a href="LEEME.md">Método y límites</a><a href="capturas.json">Mediciones de WebGL</a><a href="invariantes.json">Geometría y anclajes</a></footer>
+<script>
+const $=s=>document.getElementById(s);
+const vistas=[
+ ['espalda','Elvira · Manteleta y zurrón','El vivo de la manteleta sigue la parte baja de los pliegues. La roseta identifica a la recua.'],
+ ['rostro','Elvira · Rostro en sombra','El pelo oscurece la frente. Se distinguen la órbita, el iris, la mejilla y la sombra lateral de la nariz. El perfil de la cara sigue siendo poligonal.'],
+ ['manos','Porte · Manos y saco','La mano permanece apoyada en la misma superficie del saco. Los surcos se pintan sobre la palma. La geometría de los dedos sigue agrupada.'],
+ ['vecinos','Inés, Martín y Sancha','La orla clara de Inés, los rombos de Martín y la espiga de Sancha separan tres familias de prendas.'],
+ ['plaza','Domingo, Yusuf y Lope · Sol lateral','En la prueba de luz lateral se combinan la luz de cielo, la directa y la oclusión entre piezas de cada prenda.'],
+ ['mula','Mula · Cabezada y hocico','El pelaje, la cuenca del ojo y las orejas reciben un acabado distinto de las correas y la esquila.'],
+ ['albarda','Mula · Cubierta del saco viejo','La tela recuperada lleva dos costuras a mano. La zona de roce tiene otro tono que los bordes.'],
+ ['lana','Ovejas · Vellón','Las hebras y los rizos se proyectan según la orientación de la superficie para que el dibujo conserve tamaño en los costados y el pecho.'],
+ ['frontal','Elvira · Vista de frente','La cenefa y el broche se leen junto al tirante de cuero. La saya sigue el giro de las piernas.'],
+ ['subida','Elvira · Distancia de seguimiento','Control de distancia de cámara a plena luz sobre el plano de inspección. La prueba de pendiente real está en la galería.'],
+ ['camino','Marcha · Mula cargada','Elvira y la mula en marcha sobre un plano, con las dos cargas visibles. La cuerda pertenece a la escena de calle.'],
+ ['reata','Marcha · Vista posterior','Vista baja en sombra desde el lomo de la mula, con la cubierta vieja en primer término.']
+];
+const conColor=new Set(['rostro','espalda','manos','vecinos','mula','albarda','lana']);
+let glb=false;
+for(const [i,[id,t]] of vistas.entries()){
+ const o=document.createElement('option');o.value=id;o.textContent=(i+1).toString().padStart(2,'0')+' · '+t;$('caso').append(o);
+}
+function dividir(){
+ const porcentaje=+$('mezcla').value;
+ $('caja').style.setProperty('--div',porcentaje+'%');
+ $('izq').hidden=porcentaje<20;$('der').hidden=porcentaje>80;
+}
+function mostrar(){
+ const i=$('caso').selectedIndex,[id,t,texto]=vistas[i],puede=conColor.has(id),color=glb&&puede;
+ $('cb').disabled=!puede;
+ $('ab').setAttribute('aria-pressed',String(!color));
+ $('cb').setAttribute('aria-pressed',String(color));
+ $('izq').textContent=color?'Color GLB':'Inicio';
+ $('base').src=(color?'C/':'A/')+id+'.jpg';
+ $('acabado').src='B/'+id+'.jpg';
+ $('base').alt=t+' · '+$('izq').textContent;
+ $('acabado').alt=t+' · Acabado web';
+ $('nota').textContent=texto;
+ $('contexto').textContent=color?'La izquierda simula en Three.js el color y las normales del GLB sobre esta misma pose. La imagen se ha calculado fuera de Unreal Engine.':
+  puede?'La opción de color GLB permite revisar cuánto detalle conserva el modelo exportado.':'Hay una vista adicional de color GLB en rostro, espalda, manos, vecinos, mula, albarda y vellón.';
+ dividir();
+}
+$('mezcla').oninput=dividir;$('caso').onchange=mostrar;
+$('prev').onclick=()=>{$('caso').selectedIndex=($('caso').selectedIndex+vistas.length-1)%vistas.length;mostrar()};
+$('next').onclick=()=>{$('caso').selectedIndex=($('caso').selectedIndex+1)%vistas.length;mostrar()};
+$('ab').onclick=()=>{glb=false;mostrar()};$('cb').onclick=()=>{glb=true;mostrar()};
+for(const [i,t] of ['1,761','1,817','1,868','1,958','2,035'].entries()){
+ const a=document.createElement('a'),img=document.createElement('img');
+ a.href=img.src='B/ojo'+i+'.jpg';img.alt='Gesto de Elvira a '+t+' s';a.append(img,document.createTextNode(t+' s'));$('mini').append(a);
+}
+mostrar();
+</script>
+</body>
+</html>

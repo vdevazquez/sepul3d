@@ -1,0 +1,70 @@
+{
+  "criterio": "Primer triángulo visible con el método de ensayo.py, 320 × 180, FOV vertical de 56°, 0,03 % del encuadre como mínimo. Se muestrea cada 2 m y en los extremos.",
+  "direccion": "A 1,65 m del suelo de Perfiles.csv, mirando al punto de igual altura sobre la rasante situado 6 m más adelante o al extremo. En los extremos se prolonga la última dirección. A diferencia de la serie del primer tramo, el ángulo vertical sigue la pendiente.",
+  "advertencia": "La visibilidad sobre los ejes originales no garantiza holgura de tránsito. En particular, el eje del Azogue atraviesa la colisión de ensayo y el Teatro queda demasiado cerca del arranque de la Subida. Un frente próximo puede recibir muestras de una pieza volada del vecino. Excluye personas, vehículos, efectos visuales, mobiliario fuera de los GLB y vegetación exterior.",
+  "rutas": {
+    "Subida": {
+      "vistas": 96,
+      "longitud_m": 92.83,
+      "aristas": {
+        "aproximado": 15,
+        "pendiente": 79,
+        "fuera del registro": 27
+      }
+    },
+    "Enlace": {
+      "vistas": 72,
+      "longitud_m": 69.7595,
+      "aristas": {
+        "fuera del registro": 7,
+        "pendiente": 45,
+        "aproximado": 35
+      }
+    },
+    "Plaza": {
+      "vistas": 32,
+      "longitud_m": 28.546,
+      "aristas": {
+        "aproximado": 42,
+        "fuera del registro": 3,
+        "pendiente": 8
+      }
+    },
+    "Barbacana": {
+      "vistas": 98,
+      "longitud_m": 94.8151,
+      "aristas": {
+        "pendiente": 24,
+        "aproximado": 47,
+        "fuera del registro": 9
+      }
+    },
+    "Museo": {
+      "vistas": 26,
+      "longitud_m": 23.0433,
+      "aristas": {
+        "fuera del registro": 12,
+        "pendiente": 21,
+        "aproximado": 12
+      }
+    },
+    "Inicio": {
+      "vistas": 190,
+      "longitud_m": 187.0212,
+      "aristas": {
+        "aproximado": 79,
+        "fuera del registro": 22,
+        "pendiente": 57
+      }
+    }
+  },
+  "vistas": 514,
+  "pares_vista_arista": 6115,
+  "aristas_distintas": 353,
+  "triangulos": 1828783,
+  "sha256_perfiles": "fc4c9ce72a7ca1a886869d9b763db0d7fa7b7e36da8f4aec065bb7bd20d9e627",
+  "sha256_glb_control": "de16d0b3db1b4090ef886b4e3234b442f2c15b8379ec5ce0b3a23d5f799a1f88",
+  "sha256_terreno_control": "5e1b2811ec10cc20cab0160d1065313f5916cbdcc6ecb8d27343edf000cdaa15",
+  "sha256_frentes": "499e424844cbe93f1f4397b01631f39d2dce6762e162c56b7ea1ee5fc7da9741",
+  "credito": "Cálculo sobre DGC 40227, IGN e ITACyL, vuelo 2025 y eje © OpenStreetMap contributors. Créditos específicos en Docs/Geometria y en los estudios."
+}

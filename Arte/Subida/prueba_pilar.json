@@ -1,0 +1,1853 @@
+{
+ "error_de_ocho_esquinas_contra_glb_m": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  7.63e-06,
+  7.63e-06,
+  0.0,
+  0.0
+ ],
+ "metodo": "Comprobación de la pilastra de esquina de la galería. Dos cajas cubren el cuerpo y su moldura. Los cantos exteriores se verifican contra los vértices del GLB. Solo se computa la cercanía cuando Elvira está a menos de 7,5 m de la esquina. La prueba real consulta el catálogo del prototipo sin cambiarlo.",
+ "fuentes_sha256": {
+  "Pilar0396_estudio.json": "18abe33cf214ec88d5b3a66b99fd95a38872d0eb67fa3a74a4ec73469540c79a",
+  "../Referencias/Salvador_ensayo.glb": "59187d3a4c4b2b86ecc898c200239bd4c0508b2b70f95e7dceff0efc220e8956",
+  "../../PrototipoWeb/geo.js": "27a4c5dc484eb9881fd72c554a6de9817edfb989aabf85a59a1be6f362efd5a5",
+  "../../PrototipoWeb/motor.js": "6926a76a55e3136651a4ffea66d6c692b6d7de72743eb770ab9d425e2011879a",
+  "../../PrototipoWeb/contornos.json": "f288714c2f286b6fc34704828643dc317725b23ef34cf6e57925f07035a5014b"
+ },
+ "antes": {
+  "node": "v24.22.3",
+  "nativo": true,
+  "escenas": [
+   {
+    "nombre": "portico",
+    "sentido": 1,
+    "suave": false,
+    "fin": true,
+    "pasos": 1367,
+    "muestras": 201,
+    "cambio_max_m": 0.0428144,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 0.5588030219078064,
+      "pk_m": 31.4145815,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -87.80141,
+       41.80685,
+       111.68152
+      ]
+     },
+     "ojos": {
+      "distancia_m": 1.0126155614852905,
+      "pk_m": 32.8170815,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -92.74854,
+       42.18481,
+       111.05988
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 1.0126155614852905,
+      "pk_m": 32.8170815,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -92.74854,
+       42.18481,
+       109.68987
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   },
+   {
+    "nombre": "portico",
+    "sentido": 1,
+    "suave": true,
+    "fin": true,
+    "pasos": 1367,
+    "muestras": 201,
+    "cambio_max_m": 0.0428031,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 0.5587152242660522,
+      "pk_m": 31.4145815,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -87.79578,
+       41.80598,
+       111.65707
+      ]
+     },
+     "ojos": {
+      "distancia_m": 1.0126155614852905,
+      "pk_m": 32.8170815,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -92.74854,
+       42.18481,
+       111.05988
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 1.0126155614852905,
+      "pk_m": 32.8170815,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -92.74854,
+       42.18481,
+       109.68987
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   },
+   {
+    "nombre": "portico",
+    "sentido": -1,
+    "suave": false,
+    "fin": true,
+    "pasos": 1342,
+    "muestras": 195,
+    "cambio_max_m": 0.042809,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 1.4697908163070679,
+      "pk_m": 31.4098158,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -94.90516,
+       42.20169,
+       111.69802
+      ]
+     },
+     "ojos": {
+      "distancia_m": 1.0126415491104126,
+      "pk_m": 32.8123158,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -92.74381,
+       42.1842,
+       111.0601
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 1.0126415491104126,
+      "pk_m": 32.8123158,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -92.74381,
+       42.1842,
+       109.69011
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   },
+   {
+    "nombre": "portico",
+    "sentido": -1,
+    "suave": true,
+    "fin": true,
+    "pasos": 1342,
+    "muestras": 195,
+    "cambio_max_m": 0.0427432,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 1.4495306015014648,
+      "pk_m": 35.3706492,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -98.82881,
+       42.7748,
+       111.68463
+      ]
+     },
+     "ojos": {
+      "distancia_m": 1.0126415491104126,
+      "pk_m": 32.8123158,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -92.74381,
+       42.1842,
+       111.0601
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 1.0126415491104126,
+      "pk_m": 32.8123158,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -92.74381,
+       42.1842,
+       109.69011
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   },
+   {
+    "nombre": "escalera_lateral",
+    "sentido": 1,
+    "suave": false,
+    "fin": false,
+    "pasos": 547,
+    "muestras": 200,
+    "cambio_max_m": 0.0619982,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 0.02456546202301979,
+      "pk_m": 0.1733333,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -98.09312,
+       44.09401,
+       111.56145
+      ]
+     },
+     "ojos": {
+      "distancia_m": 1.2418062686920166,
+      "pk_m": 0.0014444,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -95.87881,
+       42.58919,
+       111.12801
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 1.2796785831451416,
+      "pk_m": 0.0014444,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -95.87881,
+       42.58919,
+       110.94802
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 45,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   },
+   {
+    "nombre": "escalera_lateral",
+    "sentido": 1,
+    "suave": true,
+    "fin": false,
+    "pasos": 547,
+    "muestras": 200,
+    "cambio_max_m": 0.0451118,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 0.04217275232076645,
+      "pk_m": 0.1314444,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -98.0769,
+       44.08298,
+       111.51102
+      ]
+     },
+     "ojos": {
+      "distancia_m": 1.2418062686920166,
+      "pk_m": 0.0014444,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -95.87881,
+       42.58919,
+       111.12801
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 1.2796785831451416,
+      "pk_m": 0.0014444,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -95.87881,
+       42.58919,
+       110.94802
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 40,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   },
+   {
+    "nombre": "escalera_lateral",
+    "sentido": -1,
+    "suave": false,
+    "fin": true,
+    "pasos": 649,
+    "muestras": 225,
+    "cambio_max_m": 0.0927382,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 2.596809148788452,
+      "pk_m": 0.0927974,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -92.80847,
+       40.59937,
+       111.63533
+      ]
+     },
+     "ojos": {
+      "distancia_m": 1.2793047428131104,
+      "pk_m": 0.0927974,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -95.80325,
+       42.53784,
+       111.1291
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 1.3159513473510742,
+      "pk_m": 0.0927974,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -95.80325,
+       42.53784,
+       110.9491
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   },
+   {
+    "nombre": "escalera_lateral",
+    "sentido": -1,
+    "suave": true,
+    "fin": true,
+    "pasos": 649,
+    "muestras": 225,
+    "cambio_max_m": 0.0837667,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 2.5951778888702393,
+      "pk_m": 0.0927974,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -92.81116,
+       40.6012,
+       111.65017
+      ]
+     },
+     "ojos": {
+      "distancia_m": 1.2793047428131104,
+      "pk_m": 0.0927974,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -95.80325,
+       42.53784,
+       111.1291
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 1.3159513473510742,
+      "pk_m": 0.0927974,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -95.80325,
+       42.53784,
+       110.9491
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   },
+   {
+    "nombre": "paso_oeste",
+    "sentido": 1,
+    "suave": false,
+    "fin": true,
+    "pasos": 224,
+    "muestras": 224,
+    "cambio_max_m": 0.0279544,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 0.8464049100875854,
+      "pk_m": 5.4202052,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -97.5517,
+       43.4002,
+       111.91384
+      ]
+     },
+     "ojos": {
+      "distancia_m": 0.7207441926002502,
+      "pk_m": 2.9506111,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -98.68918,
+       43.49257,
+       111.3112
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 0.7207441926002502,
+      "pk_m": 2.9506111,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -98.68918,
+       43.49257,
+       109.9412
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   },
+   {
+    "nombre": "paso_oeste",
+    "sentido": 1,
+    "suave": true,
+    "fin": true,
+    "pasos": 224,
+    "muestras": 224,
+    "cambio_max_m": 0.0277355,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 0.8746719360351562,
+      "pk_m": 5.4202052,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -97.56185,
+       43.40341,
+       111.96578
+      ]
+     },
+     "ojos": {
+      "distancia_m": 0.7207441926002502,
+      "pk_m": 2.9506111,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -98.68918,
+       43.49257,
+       111.3112
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 0.7207441926002502,
+      "pk_m": 2.9506111,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -98.68918,
+       43.49257,
+       109.9412
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   },
+   {
+    "nombre": "paso_oeste",
+    "sentido": -1,
+    "suave": false,
+    "fin": true,
+    "pasos": 215,
+    "muestras": 215,
+    "cambio_max_m": 0.0282485,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 1.2017579078674316,
+      "pk_m": 0.1032511,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -99.43186,
+       43.4581,
+       111.73706
+      ]
+     },
+     "ojos": {
+      "distancia_m": 0.7208433151245117,
+      "pk_m": 2.9403813,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -98.67944,
+       43.48944,
+       111.31055
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 0.7208433151245117,
+      "pk_m": 2.9403813,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -98.67944,
+       43.48944,
+       109.94055
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   },
+   {
+    "nombre": "paso_oeste",
+    "sentido": -1,
+    "suave": true,
+    "fin": true,
+    "pasos": 215,
+    "muestras": 215,
+    "cambio_max_m": 0.0281581,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 1.2055399417877197,
+      "pk_m": 0.1032511,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -99.43812,
+       43.46015,
+       111.70988
+      ]
+     },
+     "ojos": {
+      "distancia_m": 0.7208433151245117,
+      "pk_m": 2.9403813,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -98.67944,
+       43.48944,
+       111.31055
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 0.7208433151245117,
+      "pk_m": 2.9403813,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -98.67944,
+       43.48944,
+       109.94055
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   }
+  ],
+  "contactos_camara": 85,
+  "muestras": 2520,
+  "sin_terminar": 2,
+  "minimo_camara_m": 0.02456546202301979,
+  "maximo_paso_camara_m": 0.0927382
+ },
+ "propuesta": {
+  "node": "v24.22.3",
+  "nativo": true,
+  "escenas": [
+   {
+    "nombre": "portico",
+    "sentido": 1,
+    "suave": false,
+    "fin": true,
+    "pasos": 1367,
+    "muestras": 201,
+    "cambio_max_m": 0.0428144,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 0.5588030219078064,
+      "pk_m": 31.4145815,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -87.80141,
+       41.80685,
+       111.68152
+      ]
+     },
+     "ojos": {
+      "distancia_m": 1.0126155614852905,
+      "pk_m": 32.8170815,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -92.74854,
+       42.18481,
+       111.05988
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 1.0126155614852905,
+      "pk_m": 32.8170815,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -92.74854,
+       42.18481,
+       109.68987
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   },
+   {
+    "nombre": "portico",
+    "sentido": 1,
+    "suave": true,
+    "fin": true,
+    "pasos": 1367,
+    "muestras": 201,
+    "cambio_max_m": 0.0428031,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 0.5587152242660522,
+      "pk_m": 31.4145815,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -87.79578,
+       41.80598,
+       111.65707
+      ]
+     },
+     "ojos": {
+      "distancia_m": 1.0126155614852905,
+      "pk_m": 32.8170815,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -92.74854,
+       42.18481,
+       111.05988
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 1.0126155614852905,
+      "pk_m": 32.8170815,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -92.74854,
+       42.18481,
+       109.68987
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   },
+   {
+    "nombre": "portico",
+    "sentido": -1,
+    "suave": false,
+    "fin": true,
+    "pasos": 1342,
+    "muestras": 195,
+    "cambio_max_m": 0.042809,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 1.4697908163070679,
+      "pk_m": 31.4098158,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -94.90516,
+       42.20169,
+       111.69802
+      ]
+     },
+     "ojos": {
+      "distancia_m": 1.0126415491104126,
+      "pk_m": 32.8123158,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -92.74381,
+       42.1842,
+       111.0601
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 1.0126415491104126,
+      "pk_m": 32.8123158,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -92.74381,
+       42.1842,
+       109.69011
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   },
+   {
+    "nombre": "portico",
+    "sentido": -1,
+    "suave": true,
+    "fin": true,
+    "pasos": 1342,
+    "muestras": 195,
+    "cambio_max_m": 0.0427432,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 1.4495306015014648,
+      "pk_m": 35.3706492,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -98.82881,
+       42.7748,
+       111.68463
+      ]
+     },
+     "ojos": {
+      "distancia_m": 1.0126415491104126,
+      "pk_m": 32.8123158,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -92.74381,
+       42.1842,
+       111.0601
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 1.0126415491104126,
+      "pk_m": 32.8123158,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -92.74381,
+       42.1842,
+       109.69011
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   },
+   {
+    "nombre": "escalera_lateral",
+    "sentido": 1,
+    "suave": false,
+    "fin": false,
+    "pasos": 547,
+    "muestras": 200,
+    "cambio_max_m": 0.0689109,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 0.18610839545726776,
+      "pk_m": 0.0043333,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -97.95216,
+       43.99821,
+       111.44079
+      ]
+     },
+     "ojos": {
+      "distancia_m": 1.2418062686920166,
+      "pk_m": 0.0014444,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -95.87881,
+       42.58919,
+       111.12801
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 1.2796785831451416,
+      "pk_m": 0.0014444,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -95.87881,
+       42.58919,
+       110.94802
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   },
+   {
+    "nombre": "escalera_lateral",
+    "sentido": 1,
+    "suave": true,
+    "fin": false,
+    "pasos": 547,
+    "muestras": 200,
+    "cambio_max_m": 0.0648898,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 0.18845263123512268,
+      "pk_m": 0.0086667,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -97.9475,
+       43.99504,
+       111.43535
+      ]
+     },
+     "ojos": {
+      "distancia_m": 1.2418062686920166,
+      "pk_m": 0.0014444,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -95.87881,
+       42.58919,
+       111.12801
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 1.2796785831451416,
+      "pk_m": 0.0014444,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -95.87881,
+       42.58919,
+       110.94802
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   },
+   {
+    "nombre": "escalera_lateral",
+    "sentido": -1,
+    "suave": false,
+    "fin": true,
+    "pasos": 649,
+    "muestras": 225,
+    "cambio_max_m": 0.0927382,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 2.596809148788452,
+      "pk_m": 0.0927974,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -92.80847,
+       40.59937,
+       111.63533
+      ]
+     },
+     "ojos": {
+      "distancia_m": 1.2793047428131104,
+      "pk_m": 0.0927974,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -95.80325,
+       42.53784,
+       111.1291
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 1.3159513473510742,
+      "pk_m": 0.0927974,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -95.80325,
+       42.53784,
+       110.9491
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   },
+   {
+    "nombre": "escalera_lateral",
+    "sentido": -1,
+    "suave": true,
+    "fin": true,
+    "pasos": 649,
+    "muestras": 225,
+    "cambio_max_m": 0.0837667,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 2.5951778888702393,
+      "pk_m": 0.0927974,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -92.81116,
+       40.6012,
+       111.65017
+      ]
+     },
+     "ojos": {
+      "distancia_m": 1.2793047428131104,
+      "pk_m": 0.0927974,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -95.80325,
+       42.53784,
+       111.1291
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 1.3159513473510742,
+      "pk_m": 0.0927974,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -95.80325,
+       42.53784,
+       110.9491
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   },
+   {
+    "nombre": "paso_oeste",
+    "sentido": 1,
+    "suave": false,
+    "fin": true,
+    "pasos": 224,
+    "muestras": 224,
+    "cambio_max_m": 0.0279544,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 0.8464049100875854,
+      "pk_m": 5.4202052,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -97.5517,
+       43.4002,
+       111.91384
+      ]
+     },
+     "ojos": {
+      "distancia_m": 0.7207441926002502,
+      "pk_m": 2.9506111,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -98.68918,
+       43.49257,
+       111.3112
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 0.7207441926002502,
+      "pk_m": 2.9506111,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -98.68918,
+       43.49257,
+       109.9412
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   },
+   {
+    "nombre": "paso_oeste",
+    "sentido": 1,
+    "suave": true,
+    "fin": true,
+    "pasos": 224,
+    "muestras": 224,
+    "cambio_max_m": 0.0277355,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 0.8746719360351562,
+      "pk_m": 5.4202052,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -97.56185,
+       43.40341,
+       111.96578
+      ]
+     },
+     "ojos": {
+      "distancia_m": 0.7207441926002502,
+      "pk_m": 2.9506111,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -98.68918,
+       43.49257,
+       111.3112
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 0.7207441926002502,
+      "pk_m": 2.9506111,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -98.68918,
+       43.49257,
+       109.9412
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   },
+   {
+    "nombre": "paso_oeste",
+    "sentido": -1,
+    "suave": false,
+    "fin": true,
+    "pasos": 215,
+    "muestras": 215,
+    "cambio_max_m": 0.0282485,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 1.2017579078674316,
+      "pk_m": 0.1032511,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -99.43186,
+       43.4581,
+       111.73706
+      ]
+     },
+     "ojos": {
+      "distancia_m": 0.7208433151245117,
+      "pk_m": 2.9403813,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -98.67944,
+       43.48944,
+       111.31055
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 0.7208433151245117,
+      "pk_m": 2.9403813,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -98.67944,
+       43.48944,
+       109.94055
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   },
+   {
+    "nombre": "paso_oeste",
+    "sentido": -1,
+    "suave": true,
+    "fin": true,
+    "pasos": 215,
+    "muestras": 215,
+    "cambio_max_m": 0.0281581,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 1.2055399417877197,
+      "pk_m": 0.1032511,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -99.43812,
+       43.46015,
+       111.70988
+      ]
+     },
+     "ojos": {
+      "distancia_m": 0.7208433151245117,
+      "pk_m": 2.9403813,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -98.67944,
+       43.48944,
+       111.31055
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 0.7208433151245117,
+      "pk_m": 2.9403813,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -98.67944,
+       43.48944,
+       109.94055
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   }
+  ],
+  "contactos_camara": 0,
+  "muestras": 2520,
+  "sin_terminar": 2,
+  "minimo_camara_m": 0.18610839545726776,
+  "maximo_paso_camara_m": 0.0927382
+ },
+ "real": {
+  "node": "v24.22.3",
+  "nativo": true,
+  "escenas": [
+   {
+    "nombre": "portico",
+    "sentido": 1,
+    "suave": false,
+    "fin": true,
+    "pasos": 1367,
+    "muestras": 201,
+    "cambio_max_m": 0.0428144,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 0.5588030219078064,
+      "pk_m": 31.4145815,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -87.80141,
+       41.80685,
+       111.68152
+      ]
+     },
+     "ojos": {
+      "distancia_m": 1.0126155614852905,
+      "pk_m": 32.8170815,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -92.74854,
+       42.18481,
+       111.05988
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 1.0126155614852905,
+      "pk_m": 32.8170815,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -92.74854,
+       42.18481,
+       109.68987
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   },
+   {
+    "nombre": "portico",
+    "sentido": 1,
+    "suave": true,
+    "fin": true,
+    "pasos": 1367,
+    "muestras": 201,
+    "cambio_max_m": 0.0428031,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 0.5587152242660522,
+      "pk_m": 31.4145815,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -87.79578,
+       41.80598,
+       111.65707
+      ]
+     },
+     "ojos": {
+      "distancia_m": 1.0126155614852905,
+      "pk_m": 32.8170815,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -92.74854,
+       42.18481,
+       111.05988
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 1.0126155614852905,
+      "pk_m": 32.8170815,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -92.74854,
+       42.18481,
+       109.68987
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   },
+   {
+    "nombre": "portico",
+    "sentido": -1,
+    "suave": false,
+    "fin": true,
+    "pasos": 1342,
+    "muestras": 195,
+    "cambio_max_m": 0.042809,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 1.4697908163070679,
+      "pk_m": 31.4098158,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -94.90516,
+       42.20169,
+       111.69802
+      ]
+     },
+     "ojos": {
+      "distancia_m": 1.0126415491104126,
+      "pk_m": 32.8123158,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -92.74381,
+       42.1842,
+       111.0601
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 1.0126415491104126,
+      "pk_m": 32.8123158,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -92.74381,
+       42.1842,
+       109.69011
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   },
+   {
+    "nombre": "portico",
+    "sentido": -1,
+    "suave": true,
+    "fin": true,
+    "pasos": 1342,
+    "muestras": 195,
+    "cambio_max_m": 0.0427432,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 1.4495306015014648,
+      "pk_m": 35.3706492,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -98.82881,
+       42.7748,
+       111.68463
+      ]
+     },
+     "ojos": {
+      "distancia_m": 1.0126415491104126,
+      "pk_m": 32.8123158,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -92.74381,
+       42.1842,
+       111.0601
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 1.0126415491104126,
+      "pk_m": 32.8123158,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -92.74381,
+       42.1842,
+       109.69011
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   },
+   {
+    "nombre": "escalera_lateral",
+    "sentido": 1,
+    "suave": false,
+    "fin": false,
+    "pasos": 547,
+    "muestras": 200,
+    "cambio_max_m": 0.0689109,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 0.18610839545726776,
+      "pk_m": 0.0043333,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -97.95216,
+       43.99821,
+       111.44079
+      ]
+     },
+     "ojos": {
+      "distancia_m": 1.2418062686920166,
+      "pk_m": 0.0014444,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -95.87881,
+       42.58919,
+       111.12801
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 1.2796785831451416,
+      "pk_m": 0.0014444,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -95.87881,
+       42.58919,
+       110.94802
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   },
+   {
+    "nombre": "escalera_lateral",
+    "sentido": 1,
+    "suave": true,
+    "fin": false,
+    "pasos": 547,
+    "muestras": 200,
+    "cambio_max_m": 0.0648898,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 0.18845263123512268,
+      "pk_m": 0.0086667,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -97.9475,
+       43.99504,
+       111.43535
+      ]
+     },
+     "ojos": {
+      "distancia_m": 1.2418062686920166,
+      "pk_m": 0.0014444,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -95.87881,
+       42.58919,
+       111.12801
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 1.2796785831451416,
+      "pk_m": 0.0014444,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -95.87881,
+       42.58919,
+       110.94802
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   },
+   {
+    "nombre": "escalera_lateral",
+    "sentido": -1,
+    "suave": false,
+    "fin": true,
+    "pasos": 649,
+    "muestras": 225,
+    "cambio_max_m": 0.0927382,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 2.596809148788452,
+      "pk_m": 0.0927974,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -92.80847,
+       40.59937,
+       111.63533
+      ]
+     },
+     "ojos": {
+      "distancia_m": 1.2793047428131104,
+      "pk_m": 0.0927974,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -95.80325,
+       42.53784,
+       111.1291
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 1.3159513473510742,
+      "pk_m": 0.0927974,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -95.80325,
+       42.53784,
+       110.9491
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   },
+   {
+    "nombre": "escalera_lateral",
+    "sentido": -1,
+    "suave": true,
+    "fin": true,
+    "pasos": 649,
+    "muestras": 225,
+    "cambio_max_m": 0.0837667,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 2.5951778888702393,
+      "pk_m": 0.0927974,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -92.81116,
+       40.6012,
+       111.65017
+      ]
+     },
+     "ojos": {
+      "distancia_m": 1.2793047428131104,
+      "pk_m": 0.0927974,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -95.80325,
+       42.53784,
+       111.1291
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 1.3159513473510742,
+      "pk_m": 0.0927974,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -95.80325,
+       42.53784,
+       110.9491
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   },
+   {
+    "nombre": "paso_oeste",
+    "sentido": 1,
+    "suave": false,
+    "fin": true,
+    "pasos": 224,
+    "muestras": 224,
+    "cambio_max_m": 0.0279544,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 0.8464049100875854,
+      "pk_m": 5.4202052,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -97.5517,
+       43.4002,
+       111.91384
+      ]
+     },
+     "ojos": {
+      "distancia_m": 0.7207441926002502,
+      "pk_m": 2.9506111,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -98.68918,
+       43.49257,
+       111.3112
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 0.7207441926002502,
+      "pk_m": 2.9506111,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -98.68918,
+       43.49257,
+       109.9412
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   },
+   {
+    "nombre": "paso_oeste",
+    "sentido": 1,
+    "suave": true,
+    "fin": true,
+    "pasos": 224,
+    "muestras": 224,
+    "cambio_max_m": 0.0277355,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 0.8746719360351562,
+      "pk_m": 5.4202052,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -97.56185,
+       43.40341,
+       111.96578
+      ]
+     },
+     "ojos": {
+      "distancia_m": 0.7207441926002502,
+      "pk_m": 2.9506111,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -98.68918,
+       43.49257,
+       111.3112
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 0.7207441926002502,
+      "pk_m": 2.9506111,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -98.68918,
+       43.49257,
+       109.9412
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   },
+   {
+    "nombre": "paso_oeste",
+    "sentido": -1,
+    "suave": false,
+    "fin": true,
+    "pasos": 215,
+    "muestras": 215,
+    "cambio_max_m": 0.0282485,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 1.2017579078674316,
+      "pk_m": 0.1032511,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -99.43186,
+       43.4581,
+       111.73706
+      ]
+     },
+     "ojos": {
+      "distancia_m": 0.7208433151245117,
+      "pk_m": 2.9403813,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -98.67944,
+       43.48944,
+       111.31055
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 0.7208433151245117,
+      "pk_m": 2.9403813,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -98.67944,
+       43.48944,
+       109.94055
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   },
+   {
+    "nombre": "paso_oeste",
+    "sentido": -1,
+    "suave": true,
+    "fin": true,
+    "pasos": 215,
+    "muestras": 215,
+    "cambio_max_m": 0.0281581,
+    "minimos_3d_mallas": {
+     "camara": {
+      "distancia_m": 1.2055399417877197,
+      "pk_m": 0.1032511,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -99.43812,
+       43.46015,
+       111.70988
+      ]
+     },
+     "ojos": {
+      "distancia_m": 0.7208433151245117,
+      "pk_m": 2.9403813,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -98.67944,
+       43.48944,
+       111.31055
+      ]
+     },
+     "cuerpo": {
+      "distancia_m": 0.7208433151245117,
+      "pk_m": 2.9403813,
+      "superficie": "Salvador",
+      "material": "Piedra",
+      "posicion_m": [
+       -98.67944,
+       43.48944,
+       109.94055
+      ]
+     }
+    },
+    "cercania_bajo_umbral_fotogramas": {
+     "camara": 0,
+     "ojos": 0,
+     "cuerpo": 0
+    },
+    "oclusion_por_mallas": {}
+   }
+  ],
+  "contactos_camara": 0,
+  "muestras": 2520,
+  "sin_terminar": 2,
+  "minimo_camara_m": 0.18610839545726776,
+  "maximo_paso_camara_m": 0.0927382
+ }
+}

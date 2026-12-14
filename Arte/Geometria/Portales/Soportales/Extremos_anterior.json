@@ -1,0 +1,238 @@
+{
+  "plano": 7,
+  "sha256": {
+    "geo.js": "1bc14a7086cfeed68934de3ad6a142e05f67ef7faa596083058e802ef9b6f6cd",
+    "continuidad.js": "dfc4178422d2d83a8028e387d4db007f512399be50568b57c963b676c2ee4387",
+    "motor.js": "42b6425ea021ef7c3660d4f3e7f72e135482c3476b99aa5c493cb7346f9fd94a",
+    "contactoMula.js": "33eef4c2d70ee6b19853423d9d00bf652caa51f33fb7b984c86838030d4d3d1c",
+    "contornos.json": "41ad492292814a34982aadac070d29c0e4a788e622cade7ba1a9d3620afd2a13"
+  },
+  "partida": "672c00c0176672f85e09b98c10706a3e04a5a6fde498574251b4d2dab9c1f4b5",
+  "prueba": "breve",
+  "criterio": "Se parte del estado de la partida de demostración 05, con S1 en el horno y S2 en la albarda. Se colocan los dos centros en el corredor de 19 con el ramal sujeto. Antes de migrar se exige una ubicación válida de ambos cuerpos, cuello y cuerda respecto a las colisiones anteriores. Después se crea un mundo, se serializa, se abre de nuevo y se comprueba la identidad del estado. No se modifica el juego.",
+  "referencia": "{\"S1\":\"horno\",\"S2\":\"mula\"}",
+  "totales": {
+    "cuenta": 425,
+    "invade": 177,
+    "pared": 0,
+    "pareja": 130,
+    "contacto": 0,
+    "tenso": 47,
+    "pared_hilo": 0,
+    "sobre_escalera": 0,
+    "animal": 0,
+    "reabrir": 0,
+    "mision": 0,
+    "perdida": 0,
+    "excepcion": 0,
+    "dist_min": 0.6000023313986511,
+    "dist_max": 3.4500448218643496,
+    "testera_min": 0.1705192317393095,
+    "deltap": 0.35000000000000264,
+    "deltam": 0.35000000000000264
+  },
+  "grupos": {
+    "ambos": {
+      "cuenta": 106,
+      "invade": 20,
+      "pared": 0,
+      "pareja": 6,
+      "contacto": 0,
+      "tenso": 14,
+      "pared_hilo": 0,
+      "sobre_escalera": 0,
+      "animal": 0,
+      "reabrir": 0,
+      "mision": 0,
+      "perdida": 0,
+      "excepcion": 0,
+      "dist_min": 0.7381342638055978,
+      "dist_max": 3.4500448218643496,
+      "testera_min": 0.1705192317393095,
+      "deltap": 0.35000000000000264,
+      "deltam": 0.35000000000000264
+    },
+    "Elvira": {
+      "cuenta": 208,
+      "invade": 110,
+      "pared": 0,
+      "pareja": 86,
+      "contacto": 0,
+      "tenso": 24,
+      "pared_hilo": 0,
+      "sobre_escalera": 0,
+      "animal": 0,
+      "reabrir": 0,
+      "mision": 0,
+      "perdida": 0,
+      "excepcion": 0,
+      "dist_min": 0.6000023313986511,
+      "dist_max": 3.217907656938336,
+      "testera_min": 0.25347310132489964,
+      "deltap": 0.29999999999999943,
+      "deltam": 0
+    },
+    "mula": {
+      "cuenta": 111,
+      "invade": 47,
+      "pared": 0,
+      "pareja": 38,
+      "contacto": 0,
+      "tenso": 9,
+      "pared_hilo": 0,
+      "sobre_escalera": 0,
+      "animal": 0,
+      "reabrir": 0,
+      "mision": 0,
+      "perdida": 0,
+      "excepcion": 0,
+      "dist_min": 0.6621129729429535,
+      "dist_max": 3.236426244393051,
+      "testera_min": 0.20727757872862596,
+      "deltap": 0,
+      "deltam": 0.29999999999999943
+    }
+  },
+  "distancias_iniciales": {
+    "0.846": 99,
+    "0.875": 99,
+    "1.05": 97,
+    "3.1": 65,
+    "3.149": 65
+  },
+  "incidencias_por_distancia": {
+    "0.846": 65,
+    "0.875": 59,
+    "1.05": 6,
+    "3.1": 19,
+    "3.149": 28
+  },
+  "ejemplos": {
+    "pareja": {
+      "s": 0.3,
+      "h": 0.31,
+      "m": 0.933,
+      "q": 0.846,
+      "j": 1,
+      "ms": 0.8723521643184378,
+      "ma": -1.02948872729066,
+      "causa": "pareja",
+      "original": {
+        "p": [
+          79.07261899898705,
+          -46.76974181668679
+        ],
+        "m": [
+          78.90309794945543,
+          -45.940900086459784
+        ]
+      },
+      "antes": {
+        "r": 0.8459999999999991,
+        "pared": 0,
+        "cabeza": 0.5634703841173364,
+        "animal": false,
+        "pareja": false,
+        "contacto": false,
+        "tenso": false,
+        "pared_hilo": false,
+        "sobre_escalera": false
+      },
+      "ahora": {
+        "r": 0.8459999999999991,
+        "pared": 1,
+        "cabeza": 0.5634703841173364,
+        "animal": false,
+        "pareja": false,
+        "contacto": false,
+        "tenso": false,
+        "pared_hilo": false,
+        "sobre_escalera": false
+      },
+      "fin": {
+        "p": [
+          79.28048640206269,
+          -46.63084925843189
+        ],
+        "m": [
+          78.90309794945543,
+          -45.940900086459784
+        ]
+      },
+      "despues": {
+        "r": 0.7864171310864833,
+        "pared": 0,
+        "cabeza": 0.5635621721508198,
+        "animal": false,
+        "pareja": true,
+        "contacto": false,
+        "tenso": false,
+        "pared_hilo": false,
+        "sobre_escalera": false
+      }
+    },
+    "tenso": {
+      "s": 0.3,
+      "h": 0.31,
+      "m": 0.933,
+      "q": 3.1,
+      "j": 1,
+      "ms": 3.3367533650265377,
+      "ma": -1.02948872729066,
+      "causa": "tenso",
+      "original": {
+        "p": [
+          79.07261899898705,
+          -46.76974181668679
+        ],
+        "m": [
+          76.791018229242,
+          -44.67109989213208
+        ]
+      },
+      "antes": {
+        "r": 3.099999999999989,
+        "pared": 0,
+        "cabeza": 2.8247830666222775,
+        "animal": false,
+        "pareja": false,
+        "contacto": false,
+        "tenso": false,
+        "pared_hilo": false,
+        "sobre_escalera": false
+      },
+      "ahora": {
+        "r": 3.099999999999989,
+        "pared": 1,
+        "cabeza": 2.8247830666222775,
+        "animal": false,
+        "pareja": false,
+        "contacto": false,
+        "tenso": false,
+        "pared_hilo": false,
+        "sobre_escalera": false
+      },
+      "fin": {
+        "p": [
+          79.28048640206269,
+          -46.63084925843189
+        ],
+        "m": [
+          76.791018229242,
+          -44.67109989213208
+        ]
+      },
+      "despues": {
+        "r": 3.1682912369603446,
+        "pared": 0,
+        "cabeza": 2.89722996621156,
+        "animal": false,
+        "pareja": false,
+        "contacto": false,
+        "tenso": true,
+        "pared_hilo": false,
+        "sobre_escalera": false
+      }
+    }
+  }
+}

@@ -1,92 +1,317 @@
 [
   {
+    "archivo": "Ala537_ensayo.glb",
+    "original": 709908,
+    "comprimido": 51588,
+    "algoritmo": "Zstandard 17",
+    "sha256": "da07f50ec026be49ff7d583e58ca6b2517edcb59389a9e045f463aaff7b0b73c"
+  },
+  {
+    "archivo": "Alfonso_ensayo.glb",
+    "original": 3471716,
+    "comprimido": 241553,
+    "algoritmo": "Zstandard 17",
+    "sha256": "233ce3c5d7a56c432ddc18c6283cf012eb6f87b93300fdc2609feaba6927b047"
+  },
+  {
     "archivo": "Azogue_ensayo.glb",
-    "original": 1427776,
-    "comprimido": 214315,
-    "sha256": "7d7bb9da7ab0f9f156d1ce87baeab3ad53089ad6888c57863bcdc3234d8f83be"
+    "original": 2226680,
+    "comprimido": 130971,
+    "algoritmo": "Zstandard 17",
+    "sha256": "9c7cba6d39e905bbb460581e87ec5e00dd5054d0cd28f0bf23dfcbaaf352fe14"
+  },
+  {
+    "archivo": "Bajada_ensayo.glb",
+    "original": 2026404,
+    "comprimido": 95400,
+    "algoritmo": "Zstandard 17",
+    "sha256": "2bd0ce1e4a5a2fdfee73ded55bb4f1f54a7229391ea0bd09bbda6803c04869e5"
   },
   {
     "archivo": "Barbacana_ensayo.glb",
-    "original": 4856768,
-    "comprimido": 420860,
-    "sha256": "9ac44c698e0b4f84ae30888c243174f27ab15568492bfb6cb394758b07cb610c"
+    "original": 5577656,
+    "comprimido": 164330,
+    "algoritmo": "Zstandard 17",
+    "sha256": "442f6c96e6580afb0bc57031e9cfb101c1d932b25b70d0df167bdd8201a85745"
   },
   {
     "archivo": "Carcel_ensayo.glb",
-    "original": 4087120,
-    "comprimido": 397653,
-    "sha256": "5621bece8bfd937067dba5708ebd8dca6be983d0a47dfee3337b95937d2ab8f9"
+    "original": 3176424,
+    "comprimido": 111823,
+    "algoritmo": "Zstandard 17",
+    "sha256": "e051080cec7032480e0c3c760289f077e83e87cf76b23340ebe388bbedb2c19a"
   },
   {
     "archivo": "Casco_2025.glb",
-    "original": 2180696,
-    "comprimido": 442459,
-    "sha256": "b06f39723057009565c7015963fd4adb1d6128a816f547da729e85b2b73cb00a"
+    "original": 2141356,
+    "comprimido": 324561,
+    "algoritmo": "Zstandard 17",
+    "sha256": "cd0b4107eafc5795fbedf6d1d589e161c45d65b4bd3b82556f18f74b4b6faa06"
   },
   {
     "archivo": "Castillo_ensayo.glb",
-    "original": 4357936,
-    "comprimido": 611612,
-    "sha256": "1086332e1b25afde500c6b3ca21036ae04a44808cdf18d469f531a8654ed4710"
+    "original": 5838176,
+    "comprimido": 599961,
+    "algoritmo": "Zstandard 17",
+    "sha256": "9c926dcf2110e9f785a242827404c812ed8234838b48b14817bbc726d9a1f93a"
+  },
+  {
+    "archivo": "Cierre_ensayo.glb",
+    "original": 2278576,
+    "comprimido": 120880,
+    "algoritmo": "Zstandard 17",
+    "sha256": "5b1d954121409c66a8978ce70fa154ea2964e6546cef71477df2986db9995aa2"
   },
   {
     "archivo": "Codo_ensayo.glb",
     "original": 4346152,
-    "comprimido": 730867,
+    "comprimido": 310417,
+    "algoritmo": "Zstandard 17",
     "sha256": "46a9d0ff932289d4ab1b03af1df6467454b87315c8e82e6dd22a45f6dc399327"
+  },
+  {
+    "archivo": "Cruce_ensayo.glb",
+    "original": 3058036,
+    "comprimido": 186135,
+    "algoritmo": "Zstandard 17",
+    "sha256": "2e40b3be7f7e3bd2f8699406fd7a489e4d5dc24319ff62805598cacab131d58a"
+  },
+  {
+    "archivo": "Encuentro_ensayo.glb",
+    "original": 1960696,
+    "comprimido": 113549,
+    "algoritmo": "Zstandard 17",
+    "sha256": "84a97f6b63add8f73def890863d6da4cb69ac7a6506d6b244b98bb3d6b9d0814"
   },
   {
     "archivo": "Esquina25_ensayo.glb",
     "original": 895080,
-    "comprimido": 126517,
+    "comprimido": 48067,
+    "algoritmo": "Zstandard 17",
     "sha256": "ab9be798a0c3389b21d52070729c0d01ca685a1fe887bb7093cd8a95d8df30e8"
   },
   {
+    "archivo": "Este11_ensayo.glb",
+    "original": 2816872,
+    "comprimido": 80032,
+    "algoritmo": "Zstandard 17",
+    "sha256": "8275c0319f58761b5be72398766295c1fb39281d5beed3b68e74f61e368de163"
+  },
+  {
+    "archivo": "Este9_ensayo.glb",
+    "original": 3546864,
+    "comprimido": 98168,
+    "algoritmo": "Zstandard 17",
+    "sha256": "b11271a0cec9994724681c5c8c9a2b665c1edb85d86c177815f188aaac92eddf"
+  },
+  {
+    "archivo": "Eulogio_ensayo.glb",
+    "original": 2651600,
+    "comprimido": 120378,
+    "algoritmo": "Zstandard 17",
+    "sha256": "23d41d38edf8220d36549ae6a4dee437c00ea9add04a13b0ade736262f7f2661"
+  },
+  {
+    "archivo": "Fernan_ensayo.glb",
+    "original": 1521204,
+    "comprimido": 82024,
+    "algoritmo": "Zstandard 17",
+    "sha256": "2b19f1bd1fd6d54d53f855212ec708b26444066a32ce2141aff99c22ae2222af"
+  },
+  {
+    "archivo": "Fernan5_ensayo.glb",
+    "original": 1432724,
+    "comprimido": 76643,
+    "algoritmo": "Zstandard 17",
+    "sha256": "47150d15a491e24044ec487e709bc609a6c7388228670b956930d0f09a1e79f8"
+  },
+  {
+    "archivo": "Fondo_ensayo.glb",
+    "original": 140244,
+    "comprimido": 12134,
+    "algoritmo": "Zstandard 17",
+    "sha256": "ebc00fafdf8786929d9210003385dedf349ff018ab5edc31cbbdee2a5f693a29"
+  },
+  {
+    "archivo": "Fueros_ensayo.glb",
+    "original": 463644,
+    "comprimido": 73033,
+    "algoritmo": "Zstandard 17",
+    "sha256": "968e28eb3dfc5ba91b6d342820981ca552263a14339f1527a0944cd4962a6209"
+  },
+  {
+    "archivo": "Ladera_ensayo.glb",
+    "original": 2575792,
+    "comprimido": 89294,
+    "algoritmo": "Zstandard 17",
+    "sha256": "df1a9382e5b91660c1d3a182f0e872f7f01a0b14eda3f2a2a2ea9fa68fc8b07f"
+  },
+  {
+    "archivo": "Levante_ensayo.glb",
+    "original": 11240,
+    "comprimido": 2566,
+    "algoritmo": "Zstandard 17",
+    "sha256": "a77fa5a8f120a11e8b416a9819ddecd090cd87a5b83b26afdf3b4449f2b2fc93"
+  },
+  {
+    "archivo": "Merlones_ensayo.glb",
+    "original": 39888,
+    "comprimido": 10552,
+    "algoritmo": "Zstandard 17",
+    "sha256": "ea61f43bace97fedee163686b0b5d50ccab986b8a8c6c86da6ab9d9c75073ee5"
+  },
+  {
+    "archivo": "Moviles_ensayo.glb",
+    "original": 579548,
+    "comprimido": 25000,
+    "algoritmo": "Zstandard 17",
+    "sha256": "bab8602f2f52840336e844b1e10573d875cba5aa798720fdfb88a4a0924a1ac3"
+  },
+  {
     "archivo": "Museo_ensayo.glb",
-    "original": 2414760,
-    "comprimido": 347037,
-    "sha256": "6df9edb665a0200e2921c29feb18921417c5100e1748b444fd7ff81fc3b8053e"
+    "original": 2427480,
+    "comprimido": 118817,
+    "algoritmo": "Zstandard 17",
+    "sha256": "18ac813b2b6d77dac9e9f85b0e069dd74949918ef89c65022838d4890daa2f06"
   },
   {
     "archivo": "Norte_ensayo.glb",
-    "original": 1727696,
-    "comprimido": 238436,
-    "sha256": "48ca9e91aa83f7144b76a5cec376a538ecadee3e4e4f12ab00d478222e9c0ba3"
+    "original": 1746968,
+    "comprimido": 63537,
+    "algoritmo": "Zstandard 17",
+    "sha256": "dafe5bbdf75511dc49379836ca6e62ea582d8654e941f74336b44b8e1faf6554"
+  },
+  {
+    "archivo": "Oeste_ensayo.glb",
+    "original": 1390820,
+    "comprimido": 100678,
+    "algoritmo": "Zstandard 17",
+    "sha256": "62a90c3678ba972ec228f2ab9a0b77b3c638144f2782301729d348f47b8115a1"
   },
   {
     "archivo": "Plaza821_ensayo.glb",
     "original": 1127400,
-    "comprimido": 115953,
+    "comprimido": 36794,
+    "algoritmo": "Zstandard 17",
     "sha256": "e7d9b149a6b9024f80121a19c889443e25cce4d5fa750c247af0a9c510f60741"
   },
   {
     "archivo": "Plaza834_ensayo.glb",
     "original": 2064656,
-    "comprimido": 238814,
+    "comprimido": 73363,
+    "algoritmo": "Zstandard 17",
     "sha256": "e714bfe7dac0a53a9140c6257dfcf2a6bf407c19518b242d4f85b867e8a02d57"
+  },
+  {
+    "archivo": "Pretil_ensayo.glb",
+    "original": 1315896,
+    "comprimido": 80078,
+    "algoritmo": "Zstandard 17",
+    "sha256": "09e6b68c660f123a10adc7dd8668a31e85ab333c4888c2e71033d532891a7ed7"
+  },
+  {
+    "archivo": "Remate_ensayo.glb",
+    "original": 414036,
+    "comprimido": 29819,
+    "algoritmo": "Zstandard 17",
+    "sha256": "8c235f71762423005c1bc57428ac8ea60327e6ab6d0863f1e2c837cb8d9d7d9d"
   },
   {
     "archivo": "Salvador_ensayo.glb",
     "original": 4718212,
-    "comprimido": 616902,
+    "comprimido": 225258,
+    "algoritmo": "Zstandard 17",
     "sha256": "59187d3a4c4b2b86ecc898c200239bd4c0508b2b70f95e7dceff0efc220e8956"
+  },
+  {
+    "archivo": "Santos_ensayo.glb",
+    "original": 4140572,
+    "comprimido": 216918,
+    "algoritmo": "Zstandard 17",
+    "sha256": "ef6895b64d4f35fa2002d703a5f71840d13ca1a498b81c794b6c306b40fcb4e0"
+  },
+  {
+    "archivo": "Soportales_ensayo.glb",
+    "original": 4004768,
+    "comprimido": 107766,
+    "algoritmo": "Zstandard 17",
+    "sha256": "9a8b7bcffc00f9b4e836399eb829f3de899ba3ef961a465f6e9c73209e517bb5"
+  },
+  {
+    "archivo": "Sur_ensayo.glb",
+    "original": 942064,
+    "comprimido": 30194,
+    "algoritmo": "Zstandard 17",
+    "sha256": "30a3af72dc943ef1560f3c357f218ef1e7680e778b736172dc6fa463e2c5afb1"
+  },
+  {
+    "archivo": "Sur13_ensayo.glb",
+    "original": 1205736,
+    "comprimido": 40274,
+    "algoritmo": "Zstandard 17",
+    "sha256": "8a6cf8a1158ff736ea66b2a4481b17e713472dfcb3233f84c198da87c595b2cf"
+  },
+  {
+    "archivo": "Sur15_ensayo.glb",
+    "original": 2943036,
+    "comprimido": 84141,
+    "algoritmo": "Zstandard 17",
+    "sha256": "0da052551e7861cd50bd1aa3e1796ce7972b8335c8fe32084edc98a109c977f6"
+  },
+  {
+    "archivo": "Sur16_ensayo.glb",
+    "original": 2425304,
+    "comprimido": 27367,
+    "algoritmo": "Zstandard 17",
+    "sha256": "cd4bce14b38e1c231762d55cbc25f15e5567267a3dce0f78b54b8439e4fb14ee"
+  },
+  {
+    "archivo": "Sur17_ensayo.glb",
+    "original": 656048,
+    "comprimido": 24870,
+    "algoritmo": "Zstandard 17",
+    "sha256": "95be9c45b1cd262e6435a320e4e08018e8f83f0cf6bb9528884cca034ae6624d"
+  },
+  {
+    "archivo": "Sur18_ensayo.glb",
+    "original": 3205272,
+    "comprimido": 38287,
+    "algoritmo": "Zstandard 17",
+    "sha256": "e8eb34f7f6faf7a6556363ce4f63070683b4a3b3e409d9a55be888ec29008740"
   },
   {
     "archivo": "Sur19_ensayo.glb",
     "original": 1347928,
-    "comprimido": 195666,
+    "comprimido": 70154,
+    "algoritmo": "Zstandard 17",
     "sha256": "fd34ed82d87588672688c7ed462d3331e919fbc315839bf96797c545384cabb6"
   },
   {
     "archivo": "Sur24_ensayo.glb",
     "original": 3682032,
-    "comprimido": 413093,
+    "comprimido": 118205,
+    "algoritmo": "Zstandard 17",
     "sha256": "064453b467c1f740a17885b4b74d98f42b89ae2eae3eb554a28c8a55ea1d9fc7"
   },
   {
+    "archivo": "Teatro_ensayo.glb",
+    "original": 347804,
+    "comprimido": 22136,
+    "algoritmo": "Zstandard 17",
+    "sha256": "cfd6a99cc9ec538f44a21145abe85491823b911b2a58ad58737b522a4b588a18"
+  },
+  {
+    "archivo": "Terraza_ensayo.glb",
+    "original": 188912,
+    "comprimido": 10482,
+    "algoritmo": "Zstandard 17",
+    "sha256": "edff535d2f126722b978b69c728dab6e56f8f61b634ed026c5e05b968f0fa1ca"
+  },
+  {
     "archivo": "Trigo_ensayo.glb",
-    "original": 2727092,
-    "comprimido": 400660,
-    "sha256": "6d426ba0f873b4b9812f802baaf6a2219935b134d2573b5181802cf19648f4ee"
+    "original": 3477532,
+    "comprimido": 181579,
+    "algoritmo": "Zstandard 17",
+    "sha256": "f5887aa4de14fe8668f19bf6c8420a45782a245cb3e4049b4a4eee7f1a227aa6"
   }
 ]

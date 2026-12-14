@@ -1,0 +1,495 @@
+{
+  "metodo": "Cuatro recorridos de guía a 60 Hz en PrototipoWeb. Primera prueba sin salientes de la fachada. Muestras contra triángulos de GLB reimportados. Ver prueba_mallas.py y prueba_mallas.json para el estado final.",
+  "antes_de_cubrir_salientes": {
+    "node": "v24.22.3",
+    "sha": {
+      "motor.js": "1924cd411f7c78c366fc2ed36dcaab73059412906fe47342e29cb9d01fe12cc0",
+      "geo.js": "61d349af4e93a218dcaea9b2ddba778c1b00e94a16a05496c5656f7bfec87779",
+      "control.json": "e71b01b925a689911ecfa1f44c44decba7fdbde695955098fa9b475a4146bcf2",
+      "contornos.json": "fcd3a0f07cf158f4b573eb7ea265999cd03e405cd87de1eda214f5b1ee4f8104",
+      "juego.js": "0d12ba08c99bc208064d5761ebb90c3f2e02dda898d3a888ce407308f2cd1058"
+    },
+    "hz": 60,
+    "radio": 0.275,
+    "eye": 1.65,
+    "longitud": 92.82997654488388,
+    "rutas": {
+      "subida_normal": {
+        "frames": 4841,
+        "duracion_s": 80.68333333333334,
+        "pk_inicio_m": 0.00123,
+        "pk_fin_m": 92.73465,
+        "tiempo_cpu_con_registro_ms_paso": 0.09736260917165876,
+        "desvio_max_m": 0.19939959193900544,
+        "velocidad_max_m_s": 1.3572639109831215,
+        "brazo_min_m": 2.9343137254901954,
+        "toques_avatar": 0,
+        "toques_camara_con_cota": 0,
+        "solape_camara_en_planta": {
+          "Teatro": 67
+        },
+        "resultado": "Fin del recorrido.",
+        "minimos_3d_mallas": {
+          "camara": {
+            "distancia_m": 0.07313402742147446,
+            "pk_m": 3.31319,
+            "superficie": "Teatro",
+            "material": "Piedra",
+            "posicion_m": [
+              21.59078,
+              1.93516,
+              88.524
+            ]
+          },
+          "ojos": {
+            "distancia_m": 0.15264949202537537,
+            "pk_m": 1.64604,
+            "superficie": "Teatro",
+            "material": "Metal",
+            "posicion_m": [
+              19.77184,
+              2.70658,
+              88.33239
+            ]
+          },
+          "cuerpo": {
+            "distancia_m": 0.15264995396137238,
+            "pk_m": 1.64604,
+            "superficie": "Teatro",
+            "material": "Metal",
+            "posicion_m": [
+              19.77184,
+              2.70658,
+              86.96239
+            ]
+          }
+        },
+        "cercania_bajo_umbral_fotogramas": {
+          "camara": 19,
+          "ojos": 0,
+          "cuerpo": 75
+        },
+        "oclusion_por_mallas": {}
+      },
+      "subida_suave": {
+        "frames": 4841,
+        "duracion_s": 80.68333333333334,
+        "pk_inicio_m": 0.00123,
+        "pk_fin_m": 92.73465,
+        "tiempo_cpu_con_registro_ms_paso": 0.09120760214831646,
+        "desvio_max_m": 0.19939959193900544,
+        "velocidad_max_m_s": 1.3572639109831215,
+        "brazo_min_m": 2.934313725490194,
+        "toques_avatar": 0,
+        "toques_camara_con_cota": 0,
+        "solape_camara_en_planta": {
+          "Teatro": 66
+        },
+        "resultado": "Fin del recorrido.",
+        "minimos_3d_mallas": {
+          "camara": {
+            "distancia_m": 0.09448622912168503,
+            "pk_m": 3.44736,
+            "superficie": "Teatro",
+            "material": "Piedra",
+            "posicion_m": [
+              21.431,
+              1.98574,
+              88.89743
+            ]
+          },
+          "ojos": {
+            "distancia_m": 0.15264949202537537,
+            "pk_m": 1.64604,
+            "superficie": "Teatro",
+            "material": "Metal",
+            "posicion_m": [
+              19.77184,
+              2.70658,
+              88.33239
+            ]
+          },
+          "cuerpo": {
+            "distancia_m": 0.15264995396137238,
+            "pk_m": 1.64604,
+            "superficie": "Teatro",
+            "material": "Metal",
+            "posicion_m": [
+              19.77184,
+              2.70658,
+              86.96239
+            ]
+          }
+        },
+        "cercania_bajo_umbral_fotogramas": {
+          "camara": 16,
+          "ojos": 0,
+          "cuerpo": 75
+        },
+        "oclusion_por_mallas": {}
+      },
+      "bajada_normal": {
+        "frames": 4087,
+        "duracion_s": 68.11666666666666,
+        "pk_inicio_m": 92.52853,
+        "pk_fin_m": 0.09824,
+        "tiempo_cpu_con_registro_ms_paso": 0.08601432444335698,
+        "desvio_max_m": 0.10383296105477492,
+        "velocidad_max_m_s": 1.3600000000002153,
+        "brazo_min_m": 3.285068588025129,
+        "toques_avatar": 0,
+        "toques_camara_con_cota": 0,
+        "solape_camara_en_planta": {},
+        "resultado": "Fin del recorrido.",
+        "minimos_3d_mallas": {
+          "ojos": {
+            "distancia_m": 0.1484898179769516,
+            "pk_m": 1.71998,
+            "superficie": "Teatro",
+            "material": "Metal",
+            "posicion_m": [
+              19.71041,
+              2.75066,
+              88.33423
+            ]
+          },
+          "cuerpo": {
+            "distancia_m": 0.1484898179769516,
+            "pk_m": 1.71998,
+            "superficie": "Teatro",
+            "material": "Metal",
+            "posicion_m": [
+              19.71041,
+              2.75066,
+              86.96423
+            ]
+          },
+          "camara": {
+            "distancia_m": 0.22098548710346222,
+            "pk_m": 49.68514,
+            "superficie": "Codo",
+            "material": "Madera",
+            "posicion_m": [
+              -21.33444,
+              31.96296,
+              99.45014
+            ]
+          }
+        },
+        "cercania_bajo_umbral_fotogramas": {
+          "camara": 0,
+          "ojos": 0,
+          "cuerpo": 86
+        },
+        "oclusion_por_mallas": {}
+      },
+      "bajada_suave": {
+        "frames": 4087,
+        "duracion_s": 68.11666666666666,
+        "pk_inicio_m": 92.52853,
+        "pk_fin_m": 0.09824,
+        "tiempo_cpu_con_registro_ms_paso": 0.12319500415953025,
+        "desvio_max_m": 0.10383296105477492,
+        "velocidad_max_m_s": 1.3600000000002153,
+        "brazo_min_m": 3.2921610427149868,
+        "toques_avatar": 0,
+        "toques_camara_con_cota": 0,
+        "solape_camara_en_planta": {},
+        "resultado": "Fin del recorrido.",
+        "minimos_3d_mallas": {
+          "ojos": {
+            "distancia_m": 0.1484898179769516,
+            "pk_m": 1.71998,
+            "superficie": "Teatro",
+            "material": "Metal",
+            "posicion_m": [
+              19.71041,
+              2.75066,
+              88.33423
+            ]
+          },
+          "cuerpo": {
+            "distancia_m": 0.1484898179769516,
+            "pk_m": 1.71998,
+            "superficie": "Teatro",
+            "material": "Metal",
+            "posicion_m": [
+              19.71041,
+              2.75066,
+              86.96423
+            ]
+          },
+          "camara": {
+            "distancia_m": 0.22633832693099976,
+            "pk_m": 49.68514,
+            "superficie": "Codo",
+            "material": "Madera",
+            "posicion_m": [
+              -21.32064,
+              31.95364,
+              99.28872
+            ]
+          }
+        },
+        "cercania_bajo_umbral_fotogramas": {
+          "camara": 0,
+          "ojos": 0,
+          "cuerpo": 86
+        },
+        "oclusion_por_mallas": {}
+      }
+    }
+  },
+  "antes_de_anticipar_codo": {
+    "node": "v24.22.3",
+    "sha": {
+      "motor.js": "b17be27918c1fb5260f262ccd1e1d113610ccd1ecd0c391e8c98ebceaabcc37e",
+      "geo.js": "61d349af4e93a218dcaea9b2ddba778c1b00e94a16a05496c5656f7bfec87779",
+      "control.json": "e71b01b925a689911ecfa1f44c44decba7fdbde695955098fa9b475a4146bcf2",
+      "contornos.json": "60468f689c66c65011fa8ad31fbed86153821cbbb55b1d5ac8fd95665cdb6fc1",
+      "juego.js": "0d12ba08c99bc208064d5761ebb90c3f2e02dda898d3a888ce407308f2cd1058"
+    },
+    "hz": 60,
+    "radio": 0.275,
+    "eye": 1.65,
+    "longitud": 92.82997654488388,
+    "rutas": {
+      "subida_normal": {
+        "frames": 4841,
+        "duracion_s": 80.68333333333334,
+        "pk_inicio_m": 0.00136,
+        "pk_fin_m": 92.73457,
+        "tiempo_cpu_con_registro_ms_paso": 0.08686044804792399,
+        "desvio_max_m": 0.19999719304539898,
+        "velocidad_max_m_s": 1.3233333333333113,
+        "brazo_min_m": 2.934313725490193,
+        "hombro": 0,
+        "cambio_max_camara_m": 0.0618291172701637,
+        "cambio_max_pk_m": 0.04036256636258125,
+        "toques_avatar": 0,
+        "toques_camara_con_cota": 0,
+        "solape_camara_en_planta": {
+          "Teatro": 36
+        },
+        "resultado": "Fin del recorrido.",
+        "minimos_3d_mallas": {
+          "camara": {
+            "distancia_m": 0.26528555154800415,
+            "pk_m": 27.60751,
+            "superficie": "Codo",
+            "material": "Metal",
+            "posicion_m": [
+              -0.30287,
+              12.17956,
+              93.98352
+            ]
+          },
+          "ojos": {
+            "distancia_m": 0.32001519203186035,
+            "pk_m": 0.00136,
+            "superficie": "Teatro",
+            "material": "Piedra",
+            "posicion_m": [
+              21.20868,
+              1.88728,
+              88.26681
+            ]
+          },
+          "cuerpo": {
+            "distancia_m": 0.32001519203186035,
+            "pk_m": 0.00136,
+            "superficie": "Teatro",
+            "material": "Piedra",
+            "posicion_m": [
+              21.20868,
+              1.88728,
+              86.89681
+            ]
+          }
+        },
+        "cercania_bajo_umbral_fotogramas": {
+          "camara": 0,
+          "ojos": 0,
+          "cuerpo": 0
+        },
+        "oclusion_por_mallas": {}
+      },
+      "subida_suave": {
+        "frames": 4841,
+        "duracion_s": 80.68333333333334,
+        "pk_inicio_m": 0.00136,
+        "pk_fin_m": 92.73457,
+        "tiempo_cpu_con_registro_ms_paso": 0.0846766901466639,
+        "desvio_max_m": 0.19999719304539898,
+        "velocidad_max_m_s": 1.3233333333333113,
+        "brazo_min_m": 2.9343137254901945,
+        "hombro": 0,
+        "cambio_max_camara_m": 0.057074712262168203,
+        "cambio_max_pk_m": 0.5913625663527803,
+        "toques_avatar": 0,
+        "toques_camara_con_cota": 0,
+        "solape_camara_en_planta": {
+          "Teatro": 36
+        },
+        "resultado": "Fin del recorrido.",
+        "minimos_3d_mallas": {
+          "camara": {
+            "distancia_m": 0.26515811681747437,
+            "pk_m": 27.56918,
+            "superficie": "Codo",
+            "material": "Metal",
+            "posicion_m": [
+              -0.29726,
+              12.17463,
+              94.22469
+            ]
+          },
+          "ojos": {
+            "distancia_m": 0.32001519203186035,
+            "pk_m": 0.00136,
+            "superficie": "Teatro",
+            "material": "Piedra",
+            "posicion_m": [
+              21.20868,
+              1.88728,
+              88.26681
+            ]
+          },
+          "cuerpo": {
+            "distancia_m": 0.32001519203186035,
+            "pk_m": 0.00136,
+            "superficie": "Teatro",
+            "material": "Piedra",
+            "posicion_m": [
+              21.20868,
+              1.88728,
+              86.89681
+            ]
+          }
+        },
+        "cercania_bajo_umbral_fotogramas": {
+          "camara": 0,
+          "ojos": 0,
+          "cuerpo": 0
+        },
+        "oclusion_por_mallas": {}
+      },
+      "bajada_normal": {
+        "frames": 4083,
+        "duracion_s": 68.05,
+        "pk_inicio_m": 92.52853,
+        "pk_fin_m": 0.10447,
+        "tiempo_cpu_con_registro_ms_paso": 0.07735711829537105,
+        "desvio_max_m": 0.19997495350919506,
+        "velocidad_max_m_s": 1.3600000000002153,
+        "brazo_min_m": 3.285068588025129,
+        "hombro": 0,
+        "cambio_max_camara_m": 0.3155616610760419,
+        "cambio_max_pk_m": 49.89496540515907,
+        "toques_avatar": 0,
+        "toques_camara_con_cota": 0,
+        "solape_camara_en_planta": {},
+        "resultado": "Fin del recorrido.",
+        "minimos_3d_mallas": {
+          "ojos": {
+            "distancia_m": 0.3266880512237549,
+            "pk_m": 1.63178,
+            "superficie": "Teatro",
+            "material": "Metal",
+            "posicion_m": [
+              19.71513,
+              2.54118,
+              88.32247
+            ]
+          },
+          "cuerpo": {
+            "distancia_m": 0.3266880512237549,
+            "pk_m": 1.63178,
+            "superficie": "Teatro",
+            "material": "Metal",
+            "posicion_m": [
+              19.71513,
+              2.54118,
+              86.95247
+            ]
+          },
+          "camara": {
+            "distancia_m": 0.22098548710346222,
+            "pk_m": 49.68514,
+            "superficie": "Codo",
+            "material": "Madera",
+            "posicion_m": [
+              -21.33444,
+              31.96296,
+              99.45014
+            ]
+          }
+        },
+        "cercania_bajo_umbral_fotogramas": {
+          "camara": 0,
+          "ojos": 0,
+          "cuerpo": 0
+        },
+        "oclusion_por_mallas": {}
+      },
+      "bajada_suave": {
+        "frames": 4083,
+        "duracion_s": 68.05,
+        "pk_inicio_m": 92.52853,
+        "pk_fin_m": 0.10447,
+        "tiempo_cpu_con_registro_ms_paso": 0.09428526132745534,
+        "desvio_max_m": 0.19997495350919506,
+        "velocidad_max_m_s": 1.3600000000002153,
+        "brazo_min_m": 3.2921610427149868,
+        "hombro": 0,
+        "cambio_max_camara_m": 0.3810195785313803,
+        "cambio_max_pk_m": 49.89496540515907,
+        "toques_avatar": 0,
+        "toques_camara_con_cota": 0,
+        "solape_camara_en_planta": {},
+        "resultado": "Fin del recorrido.",
+        "minimos_3d_mallas": {
+          "ojos": {
+            "distancia_m": 0.3266880512237549,
+            "pk_m": 1.63178,
+            "superficie": "Teatro",
+            "material": "Metal",
+            "posicion_m": [
+              19.71513,
+              2.54118,
+              88.32247
+            ]
+          },
+          "cuerpo": {
+            "distancia_m": 0.3266880512237549,
+            "pk_m": 1.63178,
+            "superficie": "Teatro",
+            "material": "Metal",
+            "posicion_m": [
+              19.71513,
+              2.54118,
+              86.95247
+            ]
+          },
+          "camara": {
+            "distancia_m": 0.22633832693099976,
+            "pk_m": 49.68514,
+            "superficie": "Codo",
+            "material": "Madera",
+            "posicion_m": [
+              -21.32064,
+              31.95364,
+              99.28872
+            ]
+          }
+        },
+        "cercania_bajo_umbral_fotogramas": {
+          "camara": 0,
+          "ojos": 0,
+          "cuerpo": 0
+        },
+        "oclusion_por_mallas": {}
+      }
+    }
+  }
+}

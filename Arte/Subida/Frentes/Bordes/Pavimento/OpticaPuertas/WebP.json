@@ -1,0 +1,78 @@
+{
+ "archivos": {
+  "17_base.png": {
+   "sha_rgb24": "SHA256=6b2c29d3094a08b2078270a3e55fd2a59ea05af39cdc8a17c80180d7010a383a",
+   "bytes_png": 935555,
+   "bytes_webp": 426816
+  },
+  "17_estudio.png": {
+   "sha_rgb24": "SHA256=ad2a488dd0607e8cd9e1e2e28b37181707f457876de914267c62ff54de66de9a",
+   "bytes_png": 936701,
+   "bytes_webp": 427042
+  },
+  "19_base.png": {
+   "sha_rgb24": "SHA256=e88d92fe4ef806561382dcb7295b761e49284d599c0e62a09ab44d2cc49c385b",
+   "bytes_png": 963460,
+   "bytes_webp": 451162
+  },
+  "19_estudio.png": {
+   "sha_rgb24": "SHA256=629e4997b7ca0b0359292f9ffc64ad6232aa3d8e7b111d563bcecc9a7201a1e3",
+   "bytes_png": 965648,
+   "bytes_webp": 452642
+  },
+  "25_base.png": {
+   "sha_rgb24": "SHA256=620a68896ada0171f7ba999c5ada4c43bf2a571dfbda23f252ece74ee75b7cdc",
+   "bytes_png": 1016505,
+   "bytes_webp": 483144
+  },
+  "25_estudio.png": {
+   "sha_rgb24": "SHA256=c307e4602c2e1176dad7251ab547be2151b808f59a0e358d6899f89e8a437958",
+   "bytes_png": 1029350,
+   "bytes_webp": 494416
+  },
+  "28_base.png": {
+   "sha_rgb24": "SHA256=01f7ba64c18b9a27343020ced739e58fa4d0863f07bb43b32890545aa82bb0b7",
+   "bytes_png": 943418,
+   "bytes_webp": 414674
+  },
+  "28_estudio.png": {
+   "sha_rgb24": "SHA256=21a6e621e9f35a7958cc9adb5b3889d5b123c020b061a18b39e139fd03beefb2",
+   "bytes_png": 951529,
+   "bytes_webp": 421436
+  },
+  "41_base.png": {
+   "sha_rgb24": "SHA256=47fa748f16498b624e3c954038fc29b038b9822578ac2c3cbc9e6f23aaf3df20",
+   "bytes_png": 797114,
+   "bytes_webp": 378904
+  },
+  "41_estudio.png": {
+   "sha_rgb24": "SHA256=4eb21356e90c1e26f158834b69018438a68b7d88f07dc907d102c824feb2a100",
+   "bytes_png": 806479,
+   "bytes_webp": 385970
+  },
+  "Frontal_E_base.png": {
+   "sha_rgb24": "SHA256=01a9f83147d9859769acd7ab4882fce5cc9c45354846ec960b5bc5d7af805f1f",
+   "bytes_png": 1043469,
+   "bytes_webp": 542262
+  },
+  "Frontal_E_estudio.png": {
+   "sha_rgb24": "SHA256=4a2556f438ca32517abfd75be74ea6dcb3d588b1cd00c3c445f0ce985fd5f0cc",
+   "bytes_png": 1095585,
+   "bytes_webp": 588588
+  },
+  "Frontal_O_base.png": {
+   "sha_rgb24": "SHA256=66ec8e739a0836a66ffa82a5692b880e0a5d1f663e3fc36c5f64e6bc92a9271b",
+   "bytes_png": 1067143,
+   "bytes_webp": 613074
+  },
+  "Frontal_O_estudio.png": {
+   "sha_rgb24": "SHA256=1a2ade1d32d582666f332391628ec92dda1914b726a9f4194145a1a7a857da2b",
+   "bytes_png": 1077422,
+   "bytes_webp": 618340
+  }
+ },
+ "zip_bytes": 7559588,
+ "html_bytes": 10041056,
+ "zip_sha256": "a9580e838ec047a91dac96c4f149af79986f6f84f7dfde8d15a33da03c96563c",
+ "html_sha256": "5065afef3d20b0f06eac179a21d5fe3a3a12d19ef64f8d21617a45cedcb7f496"
+}

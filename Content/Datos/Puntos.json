@@ -2,23 +2,43 @@
   {
     "punto": 1,
     "fuente": "Pruebas/Mision/Partidas/01_Antes_de_la_queja.json",
-    "sha256": "73905533e53a854de1e658b99833b0062c722110e6c94bb5b721819372059b5f",
+    "sha256": "eff846dc6074b3a84eba04e2ed48040171a3e01d707cebbeeef142acf6b1e5de",
     "ordenes": 16,
     "resolucion": "abierta",
     "laboratorio": true,
     "posicion_EN_m": [
-      6.974703583148938,
-      72.86320172009486
+      6.985167680046819,
+      72.8564922281809
     ],
     "mula_EN_m": [
       31,
       -36.8
+    ],
+    "lope_y_paseantes": [
+      {
+        "p": [
+          4.449373476245327,
+          73.62263873049655
+        ],
+        "a": 1.5800849646311015,
+        "v": 2.561687175491535,
+        "t": 457.8666666665789
+      },
+      {
+        "p": [
+          19.31464254095476,
+          44.07911142145663
+        ],
+        "a": 8.882380232485728,
+        "v": 1.1214726474951686
+      },
+      null
     ]
   },
   {
     "punto": 2,
     "fuente": "Pruebas/Mision/Partidas/02_Antes_del_pacto.json",
-    "sha256": "0b4c3c4d8de2a6cd58d261c879c8fdf9d284ba8fc0838e0f4d95e5c7ba300191",
+    "sha256": "be3fb2040a34cd27cfc8d7737f189d494c5dcf3e238f135d3a91cd160ea70d8b",
     "ordenes": 6,
     "resolucion": "abierta",
     "laboratorio": true,
@@ -29,118 +49,236 @@
     "mula_EN_m": [
       31,
       -36.8
+    ],
+    "lope_y_paseantes": [
+      null,
+      {
+        "p": [
+          45.08750813344877,
+          9.347179875104434
+        ],
+        "a": -0.49976952875363606,
+        "v": 1.1119234414340369
+      },
+      null
     ]
   },
   {
     "punto": 3,
     "fuente": "Pruebas/Mision/Partidas/03_Tras_acusar_por_el_aro.json",
-    "sha256": "6b954438171fe577ca398b1fc89eedbf64de35dac9c875a775b56c014b0e2ae4",
+    "sha256": "90eb30cfd81548a0623bcd2632670b442128c678fc2840184b1998984c840683",
     "ordenes": 2,
     "resolucion": "abierta",
     "laboratorio": true,
     "posicion_EN_m": [
-      6.814519131919789,
-      72.96445225154223
+      6.802778476624996,
+      72.97002146856971
     ],
     "mula_EN_m": [
       31,
       -36.8
+    ],
+    "lope_y_paseantes": [
+      null,
+      null,
+      null
     ]
   },
   {
     "punto": 4,
     "fuente": "Pruebas/Mision/Partidas/04_Uno_entregado.json",
-    "sha256": "1d20fa14d27b9fb7ac20282c45dc85bf10ae7da771a7b986cdfdff8e875a9940",
+    "sha256": "ae27a06d031b838de0c45ac6be536dfe5deb2ddda9770e2bff88c14defbdab41",
     "ordenes": 10,
     "resolucion": "abierta",
     "laboratorio": true,
     "posicion_EN_m": [
-      27.098450380087193,
-      -38.54093960005191
+      27.09841810741899,
+      -38.540929451160174
     ],
     "mula_EN_m": [
-      29.236060107031733,
-      -38.5755767593151
+      29.2360157716563,
+      -38.575595879721064
+    ],
+    "lope_y_paseantes": [
+      null,
+      {
+        "p": [
+          51.25664241040195,
+          -12.735729641643102
+        ],
+        "a": -0.014243649390793572,
+        "v": 1.0548863791010348
+      },
+      null
     ]
   },
   {
     "punto": 5,
     "fuente": "Pruebas/Mision/Partidas/05_Camino_del_Trigo.json",
-    "sha256": "308382795c94aa00f16098e25e8158016cfb91abbac6f017088aa51992b599ce",
+    "sha256": "dacc6c00c1667f7b73b90ee8ac335c6f2bbf63cdc88b6ef0d454228eb66cd13b",
     "ordenes": 11,
     "resolucion": "abierta",
     "laboratorio": true,
     "posicion_EN_m": [
-      8.665329151890846,
-      71.77918685784346
+      8.665303100043813,
+      71.7792035645622
     ],
     "mula_EN_m": [
-      10.346038495413735,
-      70.37652836937194
+      10.346112749414255,
+      70.3766771752719
+    ],
+    "lope_y_paseantes": [
+      {
+        "p": [
+          -11.83740368406348,
+          87.44000014517847
+        ],
+        "a": 0.5315168700056131,
+        "v": 0,
+        "t": 447.0166666665888
+      },
+      {
+        "p": [
+          13.990145055291748,
+          54.91596656799064
+        ],
+        "a": 2.8127316825360835,
+        "v": 1.1320660530333368
+      },
+      {
+        "p": [
+          22.80614987047024,
+          38.33291488290219
+        ],
+        "a": 2.5944094687402157,
+        "v": 1.1297737347219698
+      }
     ]
   },
   {
     "punto": 6,
     "fuente": "Pruebas/Mision/Partidas/06_Ultima_entrega.json",
-    "sha256": "48cef642423b1ae081ababf5356237afe3f1cfdaf4d868add2bd57360bc5ecf6",
+    "sha256": "33e2c74a60784ded158da6adc8aa68de19ef228caeef741764c0809a32bb15b1",
     "ordenes": 11,
     "resolucion": "abierta",
     "laboratorio": true,
     "posicion_EN_m": [
-      27.0868195775122,
-      -38.53569916985449
+      27.08652112338954,
+      -38.535603238112714
     ],
     "mula_EN_m": [
-      29.221604307977064,
-      -38.57247362399805
+      29.221188162806584,
+      -38.57265047907679
+    ],
+    "lope_y_paseantes": [
+      null,
+      {
+        "p": [
+          37.9616685013553,
+          -35.15707754856204
+        ],
+        "a": 4.111952966533671,
+        "v": 1.1721353607565994
+      },
+      {
+        "p": [
+          35.8580826912704,
+          -34.57044194508786
+        ],
+        "a": 7.344520682796069,
+        "v": 1.1257241256948505
+      }
     ]
   },
   {
     "punto": 7,
     "fuente": "Pruebas/Mision/Partidas/07_Alba_publica.json",
-    "sha256": "ce6700711ce4a3690ad0bbfa1d8c25597c7bfe09db5d04f2c763beb9664fc641",
+    "sha256": "6bc0d28a162e34c5686279b30a31ca0b1555671e914a1143e9082a2d010e90b4",
     "ordenes": 17,
     "resolucion": "publica",
     "laboratorio": true,
     "posicion_EN_m": [
-      27.089328801537576,
-      -38.53696617637084
+      27.08742178603535,
+      -38.53637123685226
     ],
     "mula_EN_m": [
       31,
       -36.8
+    ],
+    "lope_y_paseantes": [
+      null,
+      {
+        "p": [
+          35.648075303794506,
+          -36.57311825305543
+        ],
+        "a": 4.214551955034695,
+        "v": 1.1627487984104043
+      },
+      {
+        "p": [
+          37.973276679990214,
+          -33.13193924789693
+        ],
+        "a": 7.148857366020251,
+        "v": 1.084533851719921
+      }
     ]
   },
   {
     "punto": 8,
     "fuente": "Pruebas/Mision/Partidas/08_Alba_privada.json",
-    "sha256": "a293734935419ec10dd897d7efdd474073b4888aee3b86399168869e07acd429",
+    "sha256": "4331873b62f8a844700090fb23f559d24cfd8a557d50b27ace991eea2ac5a654",
     "ordenes": 12,
     "resolucion": "privada",
     "laboratorio": true,
     "posicion_EN_m": [
-      27.0868195775122,
-      -38.53569916985449
+      27.08652112338954,
+      -38.535603238112714
     ],
     "mula_EN_m": [
-      29.221604307977064,
-      -38.57247362399805
+      29.221188162806584,
+      -38.57265047907679
+    ],
+    "lope_y_paseantes": [
+      null,
+      {
+        "p": [
+          37.92815924353793,
+          -35.18010341016602
+        ],
+        "a": -2.1708465401966524,
+        "v": 0
+      },
+      {
+        "p": [
+          35.84348262717193,
+          -34.57863805891224
+        ],
+        "a": 1.0302979556626457,
+        "v": 0
+      }
     ]
   },
   {
     "punto": 9,
     "fuente": "Pruebas/Mision/Partidas/09_Alba_silencio.json",
-    "sha256": "674306b16ee72d42be37aa8856e89c567fb3898c09aeb3fc3ab4c98a73d5e857",
+    "sha256": "a6e0fafb439fd15ac9dc93247719aa100e747942a3850ddfaadd307125cb2d5f",
     "ordenes": 3,
     "resolucion": "silencio",
     "laboratorio": true,
     "posicion_EN_m": [
-      27.08957967720548,
-      -38.53704398581862
+      27.08573259604204,
+      -38.535839075467024
     ],
     "mula_EN_m": [
       31,
       -36.8
+    ],
+    "lope_y_paseantes": [
+      null,
+      null,
+      null
     ]
   }
 ]

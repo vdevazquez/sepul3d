@@ -1,0 +1,116 @@
+<style>
+#frentes{box-sizing:border-box;--tinta:#173531;--azul:#163b3d;--ocre:#a54b27;--salvia:#356756;--oro:#eaca8c;--papel:#faf5e9;--linea:#15373827;
+color:var(--tinta);background:#eee7d6;width:100vw;height:100dvh;max-height:none;max-width:none;padding:0;border:0;margin:0;overscroll-behavior:contain;font:14px/1.45 system-ui,sans-serif}
+#frentes *{box-sizing:border-box}
+#frentes[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
+#frentes [hidden]{display:none!important}
+#frentes :is(button,input,textarea,select){min-height:36px;font:inherit;line-height:1.2;padding:8px 11px;color:inherit;background:#fff9ed;border:1px solid #5a705e59;border-radius:4px;cursor:pointer;min-width:0}
+#frentes :is(input,textarea){cursor:text}
+#frentes :is(button,select):hover{background:#ffefc9;color:#3b321e}
+#frentes :is(button,input,select,textarea,canvas):focus-visible{outline:3px solid #ec8c48;outline-offset:-2px}
+#frentes .fo{display:flex;align-items:center;gap:8px}
+#frentes .fEnc{gap:20px;justify-content:space-between;background:var(--azul);color:#fff7e5;padding:13px 20px}
+#frentes .fEnc strong{font:normal 24px/1.1 Georgia,serif}
+#frentes .fEnc button,#frentes #facOrto button{background:var(--azul);border-color:#f6e1ab52;color:#fff4d9}
+#frentes .fEnc button:hover,#frentes #facOrto button:hover{border-color:var(--oro);color:var(--oro)}
+#frentes .fEnc small{color:#ebdabb;font-size:13px}
+#frentes .fEnc button{white-space:nowrap;margin-left:auto}
+#frentes .fArea{display:grid;grid-template-columns: minmax(0,1fr) clamp(340px,31vw,474px);height:100%;min-height:0}
+#frentes .fMapa{position:relative;min-width:0;min-height:0;overflow:hidden;background:#e8e2d3}
+#frentes #facMapa{display:block;width:100%;height:100%;touch-action:none;cursor:crosshair;outline-offset:-4px}
+#frentes #facMapa:active{cursor:grabbing}
+#frentes #facOrto{position:absolute;top:14px;left:15px;display:flex;gap:5px;flex-wrap:wrap}
+#frentes .fZoom{position:absolute;bottom:15px;right:13px;display:grid;gap:5px}
+#frentes .fZoom button{width:38px;height:38px;font:bold 20px Georgia;text-align:center;padding:0}
+#frentes .fZoom button:last-child{font-size:23px}
+#frentes #facPista{position:absolute;bottom:13px;left:16px;max-width:calc(100% - 78px);padding:7px 10px;background:#fffcf0ed;border-radius:4px;color:#234039;font-size:12px;pointer-events:none}
+#frentes #facPista b{color:#00675e}
+#frentes .fDatos{padding:18px 22px 28px;background:var(--papel);box-shadow:-1px 0 12px #20342822;z-index:1;overflow-y:auto;overscroll-behavior:contain;overflow-wrap:anywhere;scrollbar-color:#b6b59e var(--papel);font-variant-numeric:tabular-nums}
+#frentes .fDatos b{font-weight:620}
+#frentes :is(.fLinea,.fTexto,.fDatos details){border-top:1px solid var(--linea);margin:13px 0 0;padding-top:12px}
+#frentes .fDatos .fMini{font-size:12.5px;color:#4f625c}
+#frentes .fTexto{font-size:13px;margin:12px 0 0}
+#frentes .fDatos p{margin:6px 0}
+#frentes .fDatos h2{color:var(--azul);font:normal 25px/1.17 Georgia,serif;margin:5px 0 9px}
+#frentes .fCampo{border:0;display:grid;grid-template-columns:auto 1fr auto;gap:6px;margin-top:8px;align-items:center}
+#frentes .fCampo button{font:22px Georgia;line-height:1;padding:2px 11px}
+#frentes .fCampo button:disabled{opacity:.55}
+#frentes input[type=search]{width:100%;font-size:16px;background:#fffdf6;padding:11px}
+#frentes select{width:100%;font-size:13px}
+#frentes #facCuenta{font-size:12px;text-align:right;color:var(--salvia);margin:5px 0}
+#frentes #facNombre{display:flex;justify-content:space-between;align-items:center;gap:3px;font-size:12px;font-weight:650;letter-spacing:.04em}
+#frentes #facEstado{color:var(--ocre);text-transform:uppercase;font-size:11px}
+#frentes #facEstado[data-valor="1"]{color:#14645c}
+#frentes .fMedida{display:flex;flex-wrap:wrap;margin:5px 0 8px;padding:4px 0;gap:12px}
+#frentes .fMedida small{display:block;font:12px system-ui;color:#58665c}
+#frentes .fMedida span{font:20px/1.2 Georgia}
+#frentes #facCamaras{display:grid;gap:5px;margin:12px 0}
+#frentes #facCamaras button{border:0;display:flex;align-items:center;gap:11px;width:100%;color:#fff9e8;background:var(--azul);text-align:left;padding-block:10px;font-size:13px}
+#frentes #facCamaras button:hover{background:#285e56}
+#frentes #facCamaras button b{color:var(--oro);min-width:30px}
+#frentes #facCamaras div b{color:#874022}
+#frentes #facCamaras i{font-style:normal;margin-left:auto}
+#frentes details{font-size:13px}
+#frentes summary{cursor:pointer;font-size:14px;font-weight:600;min-height:22px}
+#frentes textarea{display:block;width:100%;font-size:15px;resize:vertical;min-height:85px}
+#frentes .fExportar{display:flex;gap:7px;flex-wrap:wrap;margin-top:9px}
+#frentes .fExportar button{font-size:13px}
+#frentes .fDatos footer{font:11.5px/1.45 system-ui;color:#566860;padding-bottom:4px}
+#frentes .fFoto{color:#7b432b}
+#frentes #facSin{padding-bottom:10px}
+@media(max-width:890px){#frentes .fEnc small{font-size:12px}#frentes .fEnc strong{font-size:21px}}
+@media(max-width:710px) and (orientation:portrait){
+#frentes .fArea{grid-template-columns:100%;grid-template-rows:min(35dvh,350px) minmax(0,1fr)}
+#frentes .fDatos{padding:13px 17px 32px}
+#frentes .fEnc{padding:7px 14px}
+#frentes .fEnc small{display:none}
+#frentes #facOrto{left:10px;top:9px}
+#frentes #facPista{font-size:10px;left:8px;bottom:9px;padding:5px 7px}
+#frentes .fEnc button{font-size:13px;padding:4px 11px}
+#frentes .fZoom{bottom:9px;right:8px}
+#frentes .fDatos select{font-size:16px}
+}
+@media(max-height:500px){
+#frentes .fEnc{padding:4px 10px}
+#frentes .fEnc small,#frentes #facPista{display:none}
+#frentes .fArea{grid-template-columns:minmax(0,1fr) min(43vw,350px)}
+#frentes .fDatos{padding:10px 12px 30px}
+#frentes .fEnc strong{font-size:18px}
+#frentes #facOrto{left:8px;top:8px}
+}
+</style>
+<div class="fEnc fo"><strong>Fachadas de Sepúlveda</strong><small id="facTotal"></small><button id="facCerrar">Volver · Esc</button></div>
+<div class="fArea">
+<div class="fMapa">
+<canvas id="facMapa" width="600" height="500" tabindex="0" aria-label="Planta de Catastro. Selecciona un frente con el puntero. Las flechas desplazan el mapa."></canvas>
+<div id="facOrto"><button id="facCapa">Ortofoto de 2023</button><button id="facInicio">Mi posición</button></div>
+<div id="facPista"><b>▬</b> Aproximado &nbsp; ━ Pendiente <span style="color:#ac431b"> &nbsp; ▬ Selección</span><br>Arrastra o toca un tramo. Amplía con la rueda o dos dedos.</div>
+<div class="fZoom"><button title="Acercar" id="facMas" aria-label="Acercar">+</button><button title="Alejar" id="facMenos" aria-label="Alejar">−</button><button id="facFijar" title="Centrar la selección" aria-label="Centrar la selección">⌖</button></div>
+</div>
+<aside class="fDatos" id="facDatos">
+<input id="facBuscar" type="search" autocomplete="off" placeholder="Calle, edificio o parte 0551" aria-label="Buscar por vía candidata, edificio o parte de Catastro">
+<div class="fCampo"><button id="facAnterior" aria-label="Tramo anterior">‹</button><select id="facFiltro" aria-label="Filtrar el inventario"></select><button id="facSiguiente" aria-label="Tramo siguiente">›</button></div>
+<div id="facCuenta"></div>
+<div class="fLinea" id="facSin" hidden>No hay tramos que coincidan. Borra la búsqueda o cambia el filtro.</div>
+<div class="fLinea" id="facFicha">
+<div id="facNombre"><span id="facId"></span><span id="facEstado"></span></div>
+<h2 id="facVia"></h2>
+<p class="fMini">Vía candidata · El tramo puede ser parte de una fachada.</p>
+<div class="fMedida" id="facMedida"></div>
+<p id="facDesc"></p>
+<p id="facLimite" class="fFoto"></p>
+<div id="facCamaras"></div>
+<details id="facGeo"><summary>Posición y cotas</summary><div id="facPosicion"></div></details>
+<details><summary>Fuentes y materiales</summary><div id="facFuentes"></div></details>
+<details id="facLugar"><summary>Fotografiar desde la calle</summary><div id="facToma"></div></details>
+<details id="facNotas"><summary>Apuntes de campo</summary>
+<p>Conserva las notas en esta sesión. Descárgalas antes de cerrar o recargar la página. Evita datos personales.</p>
+<textarea id="facApunte" maxlength="1600" placeholder="Fecha de la toma, medida o discrepancia…" aria-label="Apunte de este tramo"></textarea>
+</details>
+<div class="fExportar"><button id="facDescargar">Guardar ficha JSON</button><button id="facLeer">Abrir apuntes</button></div>
+<input type="file" id="facArchivo" accept=".json,application/json" hidden>
+<p class="fMini" id="facAviso" role="status"></p>
+</div>
+<footer class="fLinea">Datos DGC 40227, 21/08/2026. Derivado sin carácter oficial. © OpenStreetMap contributors · ODbL 1.0. MDT05, ortofoto PNOA MA julio 2023 y LiDAR-PNOA-cob3 2022–2025 · IGN · CC BY 4.0 scne.es. © Junta de Castilla y León / ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Las cotas del ensayo siguen pendientes de control sobre el terreno.<span id="facCredito"></span></footer>
+</aside>
+</div>

@@ -1,0 +1,500 @@
+[
+  {
+    "numero": 1,
+    "parte": 538,
+    "desde": [
+      46.2,
+      -4.12
+    ],
+    "hasta": [
+      43.41,
+      5.76
+    ],
+    "ancho_m": 10.2664,
+    "alero_Z_local": [
+      86.4037,
+      86.4944
+    ],
+    "plano_local": [
+      86.403663,
+      0.008843,
+      0.326922
+    ],
+    "rasante_a_40cm_m": [
+      78.5138,
+      78.1219,
+      77.579
+    ],
+    "control_5_bandas": {
+      "n": 459,
+      "mediana_m": 0.026,
+      "p95_m": 3.3107,
+      "maximo_m": 4.6357,
+      "dentro_25cm": 360
+    },
+    "control_primeros_125cm": {
+      "n": 66,
+      "mediana_m": 0.0156,
+      "p95_m": 0.0609,
+      "maximo_m": 0.1038,
+      "dentro_25cm": 66
+    },
+    "comparacion_techo_anterior": {
+      "n": 459,
+      "mediana_m": 0.8329,
+      "p95_m": 3.5988,
+      "maximo_m": 3.7381,
+      "dentro_25cm": 63
+    }
+  },
+  {
+    "numero": 2,
+    "parte": 815,
+    "desde": [
+      46.78,
+      12.55
+    ],
+    "hasta": [
+      52.55,
+      4.49
+    ],
+    "ancho_m": 9.9124,
+    "alero_Z_local": [
+      89.4089,
+      89.2677
+    ],
+    "plano_local": [
+      89.408908,
+      -0.014247,
+      0.481709,
+      95.08416,
+      0.040608,
+      -0.455836
+    ],
+    "rasante_a_40cm_m": [
+      76.9773,
+      77.3266,
+      78.8533
+    ],
+    "control_5_bandas": {
+      "n": 944,
+      "mediana_m": 0.0874,
+      "p95_m": 1.7873,
+      "maximo_m": 6.9821,
+      "dentro_25cm": 774
+    },
+    "control_primeros_125cm": {
+      "n": 68,
+      "mediana_m": 0.0657,
+      "p95_m": 3.0202,
+      "maximo_m": 3.5843,
+      "dentro_25cm": 57
+    },
+    "comparacion_techo_anterior": {
+      "n": 944,
+      "mediana_m": 3.9318,
+      "p95_m": 5.4596,
+      "maximo_m": 5.7568,
+      "dentro_25cm": 2
+    }
+  },
+  {
+    "numero": 3,
+    "parte": 533,
+    "desde": [
+      40.99,
+      11.3
+    ],
+    "hasta": [
+      32.65,
+      18.98
+    ],
+    "ancho_m": 11.3375,
+    "alero_Z_local": [
+      85.9549,
+      85.5906
+    ],
+    "plano_local": [
+      85.954874,
+      -0.03213,
+      0.451812
+    ],
+    "rasante_a_40cm_m": [
+      76.9701,
+      76.7148,
+      76.5304
+    ],
+    "control_5_bandas": {
+      "n": 195,
+      "mediana_m": 0.0452,
+      "p95_m": 5.6032,
+      "maximo_m": 5.8174,
+      "dentro_25cm": 149
+    },
+    "control_primeros_125cm": {
+      "n": 79,
+      "mediana_m": 0.0491,
+      "p95_m": 5.4374,
+      "maximo_m": 5.5645,
+      "dentro_25cm": 58
+    },
+    "comparacion_techo_anterior": {
+      "n": 195,
+      "mediana_m": 1.626,
+      "p95_m": 4.7776,
+      "maximo_m": 4.918,
+      "dentro_25cm": 4
+    }
+  },
+  {
+    "numero": 4,
+    "parte": 814,
+    "desde": [
+      40.36,
+      19.96
+    ],
+    "hasta": [
+      46.78,
+      12.55
+    ],
+    "ancho_m": 9.8043,
+    "alero_Z_local": [
+      85.7732,
+      85.802
+    ],
+    "plano_local": [
+      85.773156,
+      0.002944,
+      0.451623,
+      91.64804,
+      -0.021778,
+      -0.470747
+    ],
+    "rasante_a_40cm_m": [
+      76.5993,
+      76.7654,
+      76.9785
+    ],
+    "control_5_bandas": {
+      "n": 688,
+      "mediana_m": 0.0451,
+      "p95_m": 1.8691,
+      "maximo_m": 9.2174,
+      "dentro_25cm": 607
+    },
+    "control_primeros_125cm": {
+      "n": 56,
+      "mediana_m": 0.0277,
+      "p95_m": 0.2151,
+      "maximo_m": 0.3273,
+      "dentro_25cm": 55
+    },
+    "comparacion_techo_anterior": {
+      "n": 688,
+      "mediana_m": 4.4483,
+      "p95_m": 6.2099,
+      "maximo_m": 9.1208,
+      "dentro_25cm": 0
+    }
+  },
+  {
+    "numero": 5,
+    "parte": 532,
+    "desde": [
+      32.65,
+      18.98
+    ],
+    "hasta": [
+      27.37,
+      25.03
+    ],
+    "ancho_m": 8.03,
+    "alero_Z_local": [
+      83.6696,
+      84.0819
+    ],
+    "plano_local": [
+      83.669595,
+      0.05134,
+      0.445854
+    ],
+    "rasante_a_40cm_m": [
+      76.5335,
+      76.3984,
+      76.3442
+    ],
+    "control_5_bandas": {
+      "n": 171,
+      "mediana_m": 0.0287,
+      "p95_m": 6.8357,
+      "maximo_m": 7.8545,
+      "dentro_25cm": 136
+    },
+    "control_primeros_125cm": {
+      "n": 46,
+      "mediana_m": 0.0215,
+      "p95_m": 0.0583,
+      "maximo_m": 0.089,
+      "dentro_25cm": 46
+    },
+    "comparacion_techo_anterior": {
+      "n": 171,
+      "mediana_m": 5.9605,
+      "p95_m": 6.677,
+      "maximo_m": 6.8875,
+      "dentro_25cm": 4
+    }
+  },
+  {
+    "numero": 6,
+    "parte": 813,
+    "desde": [
+      35.37,
+      25.75
+    ],
+    "hasta": [
+      40.36,
+      19.96
+    ],
+    "ancho_m": 7.6436,
+    "alero_Z_local": [
+      85.9762,
+      85.9529
+    ],
+    "plano_local": [
+      85.976237,
+      -0.003051,
+      0.406291,
+      91.071365,
+      -0.015659,
+      -0.356525
+    ],
+    "rasante_a_40cm_m": [
+      76.3149,
+      76.41,
+      76.5992
+    ],
+    "control_5_bandas": {
+      "n": 535,
+      "mediana_m": 0.0345,
+      "p95_m": 1.2707,
+      "maximo_m": 9.8543,
+      "dentro_25cm": 474
+    },
+    "control_primeros_125cm": {
+      "n": 43,
+      "mediana_m": 0.0264,
+      "p95_m": 0.0765,
+      "maximo_m": 0.1029,
+      "dentro_25cm": 43
+    },
+    "comparacion_techo_anterior": {
+      "n": 535,
+      "mediana_m": 1.8766,
+      "p95_m": 2.9052,
+      "maximo_m": 9.0904,
+      "dentro_25cm": 0
+    }
+  },
+  {
+    "numero": 8,
+    "parte": 812,
+    "desde": [
+      29.57,
+      34.86
+    ],
+    "hasta": [
+      35.37,
+      25.75
+    ],
+    "ancho_m": 10.7996,
+    "alero_Z_local": [
+      85.8516,
+      85.7037
+    ],
+    "plano_local": [
+      85.8516,
+      -0.013691,
+      0.52495,
+      91.500756,
+      0.04391,
+      -0.407064
+    ],
+    "rasante_a_40cm_m": [
+      76.0735,
+      76.1536,
+      76.3099
+    ],
+    "control_5_bandas": {
+      "n": 475,
+      "mediana_m": 0.0329,
+      "p95_m": 0.2,
+      "maximo_m": 6.8013,
+      "dentro_25cm": 456
+    },
+    "control_primeros_125cm": {
+      "n": 60,
+      "mediana_m": 0.0361,
+      "p95_m": 0.113,
+      "maximo_m": 0.1315,
+      "dentro_25cm": 60
+    },
+    "comparacion_techo_anterior": {
+      "n": 475,
+      "mediana_m": 1.8939,
+      "p95_m": 3.3477,
+      "maximo_m": 5.8491,
+      "dentro_25cm": 12
+    }
+  },
+  {
+    "numero": 9,
+    "parte": 584,
+    "desde": [
+      9.32,
+      55.09
+    ],
+    "hasta": [
+      3.07,
+      66.87
+    ],
+    "ancho_m": 13.3353,
+    "alero_Z_local": [
+      84.0394,
+      83.9816
+    ],
+    "plano_local": [
+      84.039373,
+      -0.004335,
+      0.453721
+    ],
+    "rasante_a_40cm_m": [
+      75.9864,
+      76.0781,
+      76.7241
+    ],
+    "control_5_bandas": {
+      "n": 79,
+      "mediana_m": 0.0552,
+      "p95_m": 0.1488,
+      "maximo_m": 0.2051,
+      "dentro_25cm": 79
+    },
+    "control_primeros_125cm": {
+      "n": 58,
+      "mediana_m": 0.0482,
+      "p95_m": 0.1492,
+      "maximo_m": 0.1798,
+      "dentro_25cm": 58
+    },
+    "comparacion_techo_anterior": {
+      "n": 79,
+      "mediana_m": 6.1323,
+      "p95_m": 6.3588,
+      "maximo_m": 6.4253,
+      "dentro_25cm": 0
+    }
+  },
+  {
+    "numero": 10,
+    "parte": 810,
+    "desde": [
+      18.94,
+      51.57
+    ],
+    "hasta": [
+      29.57,
+      34.86
+    ],
+    "ancho_m": 19.8046,
+    "alero_Z_local": [
+      86.5965,
+      86.467
+    ],
+    "plano_local": [
+      86.596549,
+      -0.006542,
+      0.427917,
+      91.814235,
+      -0.000677,
+      -0.451397
+    ],
+    "rasante_a_40cm_m": [
+      75.8096,
+      75.8299,
+      76.0735
+    ],
+    "control_5_bandas": {
+      "n": 1197,
+      "mediana_m": 0.0419,
+      "p95_m": 0.1534,
+      "maximo_m": 1.9668,
+      "dentro_25cm": 1184
+    },
+    "control_primeros_125cm": {
+      "n": 119,
+      "mediana_m": 0.0712,
+      "p95_m": 0.2074,
+      "maximo_m": 1.2489,
+      "dentro_25cm": 115
+    },
+    "comparacion_techo_anterior": {
+      "n": 1197,
+      "mediana_m": 4.6959,
+      "p95_m": 5.9461,
+      "maximo_m": 6.3359,
+      "dentro_25cm": 0
+    }
+  },
+  {
+    "numero": 12,
+    "parte": 809,
+    "desde": [
+      15.29,
+      57.32
+    ],
+    "hasta": [
+      18.94,
+      51.57
+    ],
+    "ancho_m": 6.8107,
+    "alero_Z_local": [
+      83.0258,
+      83.057
+    ],
+    "plano_local": [
+      83.025815,
+      0.004574,
+      0.457401,
+      88.770303,
+      0.007208,
+      -0.498782
+    ],
+    "rasante_a_40cm_m": [
+      75.7567,
+      75.8119,
+      75.8096
+    ],
+    "control_5_bandas": {
+      "n": 444,
+      "mediana_m": 0.0235,
+      "p95_m": 1.8898,
+      "maximo_m": 9.6561,
+      "dentro_25cm": 409
+    },
+    "control_primeros_125cm": {
+      "n": 36,
+      "mediana_m": 0.0258,
+      "p95_m": 0.0568,
+      "maximo_m": 0.0765,
+      "dentro_25cm": 36
+    },
+    "comparacion_techo_anterior": {
+      "n": 444,
+      "mediana_m": 0.7255,
+      "p95_m": 2.2834,
+      "maximo_m": 10.7064,
+      "dentro_25cm": 78
+    }
+  }
+]

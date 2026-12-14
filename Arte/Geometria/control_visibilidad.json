@@ -1,0 +1,10 @@
+{
+  "camaras_perspectiva": 92,
+  "controles_opticos": 460,
+  "error_traslado_max_px": 0.010137,
+  "tramos_ensayados": 265,
+  "con_dos_o_mas_puntos_en_vista": 192,
+  "aproximados_con_vista": 130,
+  "aproximados_sin_vista": [],
+  "criterio": "Mínimo de dos puntos del plano de referencia en el encuadre útil y visibles sin obstáculo cercano anterior. Cinco estaciones por altura y hasta cinco alturas teóricas. En la banda alta de F0537-00-002 se usan cotas de 87,2, 89,2 y 90,95 m. Se tolera un relieve de 51 cm delante del plano. El vuelo o la esquina que se ve puede ocultar un vano. No verifica el estado real ni la visibilidad íntegra."
+}

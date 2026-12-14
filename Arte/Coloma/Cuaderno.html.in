@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El vuelo de Coloma · Cuaderno de campo</title>
+<style>
+*{box-sizing:border-box}html{--fondo:#f4f1e8;--papel:#fffdf6;--tinta:#203a35;--oscuro:#163e36;--oxido:#8b4123;--verde:#176252;--linea:#c6cabc;--muted:#4e625d;color:var(--tinta);font:16px/1.48 system-ui,sans-serif;background:var(--fondo)}body,p,figure,h1,h2,h3{margin:0}button,select,input{font:inherit}button,select,.subir{padding:.49rem .85rem;color:var(--oscuro);border:1px solid var(--linea);cursor:pointer;border-radius:4px;background:var(--papel);font-weight:550;font-size:.92em}button:hover,.subir:hover,button[aria-pressed=true]:not(.neutro){background:var(--verde);color:#fff;border-color:var(--verde)}:focus-visible{outline:3px solid #ca6726;outline-offset:3px}button:disabled{opacity:.55;cursor:default}a{color:var(--verde);text-underline-offset:.2em}[hidden]{display:none!important}.subir{position:relative;display:inline-block;overflow:hidden}.subir input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}.subir:focus-within{outline:2px solid #ca6726;outline-offset:2px}.wrap{max-width:1640px;margin:auto;padding-inline:clamp(1rem,3vw,3rem)}header{background:var(--oscuro);color:#fffdf1}header .wrap{padding-block:.95rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}header nav,.fila{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap}header button{color:inherit;background:transparent;border-color:#78998c}header button:hover,header button[aria-pressed=true]:not(.neutro){background:var(--fondo);color:var(--oscuro);border-color:var(--fondo)}.titulo{font:normal clamp(1.7rem,2.4vw,2.6rem)/1.07 Georgia,serif}.ceja{font-weight:720;letter-spacing:.11em;font-size:.71rem;text-transform:uppercase;color:var(--oxido)}header .ceja{color:#dfcfaa;margin-bottom:.3rem}.intro{display:flex;gap:.8rem;align-items:center;justify-content:space-between;padding-block:1.04rem;flex-wrap:wrap}.intro p{font-size:.92rem;color:var(--muted)}h1,h2{font-weight:normal;font-family:Georgia,serif;line-height:1.08;letter-spacing:-.02em}h1{font-size:clamp(1.55rem,2vw,2.15rem)}h2{font-size:clamp(1.65rem,2.35vw,2.5rem);text-wrap:balance}h3{font-size:1rem}.panel{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(350px,1fr);gap:clamp(1.15rem,2.2vw,2.4rem);align-items:start}.pliego{min-width:0}#mapa{display:block;width:100%;height:auto;aspect-ratio:2350/1700;background:#eee7d6;cursor:crosshair;touch-action:none}#mapa:active{cursor:grabbing}#mapa text{font-family:Georgia,serif;font-weight:600;paint-order:stroke;stroke:#fff9de;stroke-width:11px;stroke-linejoin:round;fill:#283e35}#mapa .rio{fill:#0a536c;font-style:italic}#mapa .minimo{font:600 36px system-ui,sans-serif;letter-spacing:.4px}#mapa .foco{fill:var(--oxido)}#mapa .actuales{pointer-events:none}.cuadro{overflow:hidden;border:1px solid #aeb9a8;border-radius:6px;box-shadow:0 6px 16px #2c49371a;position:relative}.barra{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.4rem;padding:.54rem .7rem;background:var(--papel)}.barra button{font-size:.83rem;padding:.32rem .65rem;min-width:2.1rem}.barra span{font-size:.8rem;font-variant-numeric:tabular-nums}.pie{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem;flex-wrap:wrap;font-size:.81rem;color:var(--muted);margin:.65rem 0}.leyenda{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}.rango{width:7rem;height:9px;display:inline-block;border:1px solid #a5b3a5;background:linear-gradient(to right,#a1c6b7,#dddfb9,#e7c393,#c5986b)}.mini{font-size:.84rem;color:var(--muted)}.caja{background:var(--papel);padding:clamp(1rem,1.5vw,1.65rem);border:1px solid var(--linea);border-radius:5px}.caja h2,.caja p{margin-block:.5rem}.caja h3{margin-top:1.1rem}.seleccion{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.34rem;margin-bottom:1rem}.seleccion button{display:flex;gap:.4rem;align-items:baseline;padding:.48rem .6rem;text-align:left;font-size:.92rem;line-height:1.18}.seleccion b{display:inline-block;min-width:1.45rem;font-size:.8rem;font-variant-numeric:tabular-nums}.realce{padding:.65rem .82rem;border-left:3px solid #b67046;background:#f6ecda;color:#613820;font-size:.92rem}.acciones{margin-top:1rem}.acciones button{padding:.45rem .7rem}.antes{display:grid;grid-template-columns:1fr auto;gap:.45rem;margin-top:.7rem}.antes button{max-width:100%}#fuentes ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem}.ficha a{display:block;font:normal 1.4rem Georgia,serif;margin:.3rem 0}.ficha{overflow-wrap:anywhere}.subzona{border-top:1px solid var(--linea);margin-top:.95rem;padding-top:.82rem}summary{cursor:pointer;color:var(--verde);font-weight:650}summary:focus-visible{outline-offset:0}details p{font-size:.92rem}.fondo{background:#e6d3ac;color:#52391e;padding:clamp(1.1rem,2vw,2rem);border:1px solid #bfa984;box-shadow:inset 0 0 2.5rem #8e612114,0 5px 16px #462c1221;border-radius:3px}.fondo .ceja{color:#703816}.fondo .recorte{font:italic 1.33rem/1.32 Georgia,serif;letter-spacing:.02em;margin:.8rem 0}.fondo .marcas{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;font:1.13rem Georgia,serif;border-block:1px dashed #9b8052;padding-block:.85rem;margin:.5rem 0 .85rem}.marcas span{border:1px solid #99754c;border-radius:4px;padding:.3rem .6rem}.trans{font:1.18rem/1.4 Georgia,serif}.firmado{color:#6e301d;font-weight:600;font-size:.9rem;margin-top:.65rem}.ensayo{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);align-items:stretch}.nuevo{display:grid;gap:1rem;align-content:start}.grande{font:1.45rem/1.3 Georgia,serif}#opciones{display:grid;gap:.5rem;margin-block:1rem}#opciones button{text-align:left;padding:.75rem;font-weight:550;font-size:.98rem;line-height:1.28}.primario{background:var(--verde);color:white;border-color:var(--verde)}.primario:hover{background:#113b32}.tiras{display:flex;gap:.44rem;flex-wrap:wrap;margin:.65rem 0}.tiras span{background:#e0eadd;border-radius:3px;padding:.25rem .5rem;font-weight:550;font-size:.81rem}#perfil{max-width:100%}.texto{font-size:.94rem}#diario h3{font-size:.85rem;color:var(--oxido)}#diario ul{padding-left:1rem;margin:.4rem 0;font-size:.88rem}#guardado{min-height:1.25rem}.estado{margin:.5rem 0}footer{margin-top:1.1rem;border-top:1px solid var(--linea)}footer .wrap{display:flex;gap:.45rem 1rem;justify-content:space-between;flex-wrap:wrap;color:var(--muted);font-size:.8rem;padding-block:.9rem}dialog{border:none;background:var(--fondo);height:94dvh;width:96vw;max-width:1750px;max-height:96dvh;padding:0;box-shadow:0 10px 40px #0e282c77;border-radius:6px}dialog::backdrop{background:#0b211fd6}iframe{display:block;width:100%;height:100%;border:0}.etiqueta{background:#dce7dc;color:#1f483a;font-size:.8rem;padding:.25rem .45rem;border-radius:3px}
+@media(min-width:1051px){#mapa-panel figure{position:sticky;top:.7rem}.pliego{max-width:calc((100vh - 106px)*1.58)}}@media(max-width:990px){html{font-size:15px}.panel{grid-template-columns:1fr}.pliego{max-width:810px;margin:auto}#mapa-panel .seleccion{grid-template-columns:repeat(4,1fr)}.ensayo{display:flex;flex-direction:column}.ensayo>.nuevo{display:contents}#acciones{order:1}#datos{order:2}#resumen{order:3}#estadoCopia{order:0}#fuentes ol{grid-template-columns:1fr}header .wrap{gap:.65rem}.intro{gap:.5rem}.ensayo{gap:1rem}}@media(max-width:580px){html{font-size:14px}#mapa-panel .seleccion{grid-template-columns:repeat(2,1fr)}nav button{padding:.43rem .62rem}#mapa text{font-size:63px}#mapa .minimo{font-size:47px}header .wrap{padding-block:.78rem}.intro{padding-block:.7rem}.barra{justify-content:center;flex-direction:column-reverse}h2{font-size:1.75rem}#datos{margin-top:.2rem}.caja{padding:.9rem}.pie{margin:.42rem 0}.seleccion button{padding:.58rem .42rem}.fila{gap:.35rem}dialog{height:96dvh;width:98vw}}
+#ayudaMando{position:fixed;bottom:0;width:100%;z-index:4;background:#163e36;color:#fff;text-align:center;font-size:.88rem;padding:.45rem .7rem;box-shadow:0 -2px 12px #09292030}
+body.conMando{padding-bottom:6rem}
+body.conMando :is(button,summary,select,svg):focus{outline:3px solid #c45a1e;outline-offset:3px}
+#pregunta:focus{outline:none}
+#pregunta:focus-visible,body.conMando #pregunta:focus{border-left:4px solid #c45a1e;padding-left:.55rem}
+#reinicio{width:min(90vw,29rem);height:auto;max-height:90dvh;padding:1.5rem;color:var(--tinta)}
+#reinicio .fila{margin-top:1.1rem}
+#pistaLibro{text-align:center;padding:.4rem;color:#fff;background:var(--oscuro);font-size:.9rem}
+#pistaLibro:not([hidden])+iframe{height:calc(100% - 2.3rem)}
+@media(max-width:640px){#pistaLibro:not([hidden])+iframe{height:calc(100% - 3.7rem)}}
+</style></head>
+<body>
+<header><div class="wrap"><div><div class="ceja">Sepúlveda · Capítulo II · Estudio</div><div class="titulo">El vuelo de Coloma</div></div>
+<nav aria-label="Secciones del cuaderno">
+<button data-tab="mapa-panel" aria-pressed="true">Mapa y texto</button>
+<button data-tab="ejercicio">Cotejar la copia</button>
+<button data-folio>Folio 11r</button>
+<button data-tab="fuentes">Fuentes</button>
+</nav></div></header>
+<main class="wrap">
+<section id="mapa-panel"><div class="intro"><h1>Los límites del §49</h1><p>El orden del texto guía la lectura. El mapa muestra el paisaje actual.</p></div>
+<div class="panel">
+<figure class="pliego"><div class="cuadro">
+<svg id="mapa" role="img" aria-label="Mapa de Sepúlveda y los ríos actuales. Se distingue el recorte de la maqueta. No se traza un recorrido medieval." aria-describedby="ayuda" tabindex="0" viewBox="0 0 2350 1700" xmlns="http://www.w3.org/2000/svg"></svg>
+<div class="barra"><span id="coords">ETRS89 · UTM 30N</span><div class="fila"><button id="restar" aria-label="Alejar mapa">−</button><button id="sumar" aria-label="Ampliar mapa">+</button><button id="centrar">Vista general</button><button id="cobertura" aria-pressed="true">Maqueta</button></div></div>
+</div>
+<figcaption><div class="pie"><div class="leyenda">900 <span class="rango"></span> 1075 m</div><span>Relieve IGN · MDT25 · bandas de 20 m</span></div>
+<p class="mini" id="ayuda">Arrastra o usa las flechas. Amplía con + y −. La línea discontinua delimita la base de 1,5 km. Al suroeste termina el tramo cartografiado del Duratón. El río continúa.</p></figcaption>
+</figure>
+<div><div class="seleccion" id="orden" aria-label="Pasajes en orden de lectura"></div>
+<article class="caja" aria-live="polite">
+<div class="ceja" id="indicio"></div><h2 id="nombre"></h2>
+<p id="observacion"></p><h3>Lectura contrastada</h3><p id="glosa"></p>
+<p class="realce" id="limite"></p><p id="certeza" class="mini"></p>
+<div id="ubicacion" class="mini"></div><div class="acciones fila"><button data-folio>Consultar folio</button><button id="destacar">Enfocar</button></div>
+</article></div></div>
+</section>
+<section id="ejercicio" hidden>
+<div class="intro"><h1>La copia incompleta</h1><div class="fila">
+<label for="perfil">Alba del primer porte</label><select id="perfil"></select>
+<label class="subir">Cargar partida I<input id="importar" type="file" accept=".json,application/json" aria-label="Cargar copia local de Los dos sacos"></label>
+</div></div>
+<div id="aviso" class="mini" role="status"></div>
+<div class="panel ensayo">
+<div class="nuevo">
+<section id="estadoCopia" class="fondo"><div class="ceja">Croquis ficticio · sin escala ni posición</div>
+<div class="recorte">[Falta el comienzo] … tiene …</div>
+<div class="marcas"><span>Las eras de la Picota</span><span>Dos ríos</span><span>Los molinos</span></div>
+<p class="trans">«Mi casa tiene las dos riberas. Que pague quien quiera pasar».</p>
+<div class="firmado">Anotación inventada para la trama.</div></section>
+<section id="datos" class="caja"><div class="ceja">Memoria de Los dos sacos</div><div id="alba" class="tiras"></div><div id="memoria" class="texto"></div><details class="subzona"><summary>Origen de esta prueba</summary><p id="caso"></p><p>El cuaderno trabaja sobre una copia de los hechos. El archivo de partida se conserva intacto.</p></details></section>
+</div>
+<div class="nuevo">
+<section id="acciones" class="caja"><div class="ceja">Ejercicio independiente · relato y contraste</div>
+<div aria-live="polite"><h2 id="pregunta" tabindex="-1"></h2><p id="frase"></p><p id="reaccion" class="realce" hidden></p></div>
+<div id="opciones"></div>
+<div class="fila"><button data-folio>Ver el texto</button><button id="aMapa">Comparar en el mapa</button></div>
+<div id="voz" class="mini" aria-live="polite"></div></section>
+<section id="resumen" class="caja"><h3>Registro de la consulta</h3><div class="tiras" id="custodia"></div><details class="subzona"><summary>Observaciones, testimonios y deducciones</summary><div id="diario"></div></details>
+<p id="guardado" class="mini"></p>
+<div class="fila"><button id="exportar">Guardar copia</button><label class="subir">Abrir copia<input id="cargar" type="file" accept=".json,application/json" aria-label="Abrir cotejo guardado"></label><button id="nuevo">Reiniciar ensayo</button></div>
+</section></div></div></section>
+<section id="fuentes" hidden><div class="intro"><h1>Fuentes y alcance</h1><p>Cuaderno de estudio · 14 de diciembre de 2026</p></div>
+<p>El relato se sitúa en 1300. La copia de Valladolid es posterior y las equivalencias del estudio de 1953 son propuestas de interpretación. Las coordenadas pertenecen a los datos actuales. Las alusiones a la familia, Mencía y Nuño son invenciones del ejercicio.</p>
+<ol id="lista"></ol>
+<p>Las referencias externas requieren conexión si decides abrirlas. El mapa, las imágenes de los folios, la lectura y los ejercicios funcionan con recursos locales.</p></section>
+</main>
+<section class="wrap"><details class="subzona"><summary>Controles de la consulta</summary>
+<p>Con ratón, elige una respuesta o abre el mapa y vuelve a Cotejar la copia. Con teclado, usa Tab, las flechas sobre las respuestas, Intro y Escape. Seleccionar un texto o un hito del mapa deja intactas tus decisiones.</p>
+<p>Con mando estándar, pulsa y suelta un botón para empezar. Usa Y para alternar mapa y ejercicio, X para el folio, B para volver y LB o RB para cambiar de sección. Pulsa arriba o abajo para enfocar, luego A para activar. En el ejercicio, izquierda o derecha enfoca primero el selector del alba y después cambia de perfil. A devuelve el foco a la pregunta. Vista abre o cierra el registro. La palanca derecha desplaza la página.</p>
+<p>Sobre el mapa, izquierda y derecha recorren los hitos. LT y RT cambian la escala. La palanca izquierda desplaza el mapa ampliado. En el folio la cruceta cambia de pasaje y B cierra. Para los selectores de archivos, enlaces externos y el detalle del facsímil usa el ratón o el teclado.</p>
+</details></section>
+<footer><div class="wrap"><span>Estudio de lectura · Itinerario histórico pendiente de verificación</span><span>Relieve derivado de MDT25 © IGN · <a target="_blank" rel="noopener noreferrer" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · © <a target="_blank" rel="noopener noreferrer" href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · ODbL 1.0</span></div></footer>
+<div id="ayudaMando" hidden></div>
+<dialog id="reinicio" aria-labelledby="tituloReinicio">
+<h2 id="tituloReinicio">¿Reiniciar este ejercicio?</h2>
+<p>Se borrarán las decisiones de este cotejo. La partida de Los dos sacos y las otras consultas se conservarán.</p>
+<div class="fila"><button id="cancelar" autofocus>Seguir leyendo</button><button id="confirmar">Reiniciar ejercicio</button></div>
+</dialog>
+<dialog id="folio" aria-label="Pasajes del Fuero"><div id="pistaLibro" hidden>Cruceta · Pasaje anterior o siguiente　 B · Volver al cuaderno</div><iframe id="lector" sandbox="allow-scripts allow-downloads allow-popups allow-popups-to-escape-sandbox" title="Lector del manuscrito de Valladolid"></iframe></dialog>
+<!-- GUION -->
+</body></html>

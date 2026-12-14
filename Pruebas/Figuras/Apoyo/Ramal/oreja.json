@@ -1,0 +1,643 @@
+{
+  "antes": {
+    "motor": "d2f7c70576344afac0b8cbfac6523bbfbbb720c21d5fa01286556c3a39e4d061",
+    "figuras": "658253c7223c7929c9103e829de9e1c165eeb5d336fa6a64bb1d88c67e4c9657",
+    "escena": "f89fac3bcfb24916d0eb73335d695f1182cd26a8632857d614f303dddf56a17a",
+    "pisadas": "6b32fc45ec196e77cbe9d9a27378fd373a5281fbc2a5a9a90766a95feca78171",
+    "geo": "27a4c5dc484eb9881fd72c554a6de9817edfb989aabf85a59a1be6f362efd5a5",
+    "partida": "672c00c0176672f85e09b98c10706a3e04a5a6fde498574251b4d2dab9c1f4b5",
+    "azogue": "818eeef5cc85cf0437452e28493d1c6df4c88ec56e2618a0698c881c0c1e9db5"
+  },
+  "despues": {
+    "motor": "69dd3357d52798b380e4c83d421cbe7013d1058eade20393a700e2100daaf588",
+    "figuras": "658253c7223c7929c9103e829de9e1c165eeb5d336fa6a64bb1d88c67e4c9657",
+    "escena": "f89fac3bcfb24916d0eb73335d695f1182cd26a8632857d614f303dddf56a17a",
+    "pisadas": "6b32fc45ec196e77cbe9d9a27378fd373a5281fbc2a5a9a90766a95feca78171",
+    "geo": "27a4c5dc484eb9881fd72c554a6de9817edfb989aabf85a59a1be6f362efd5a5",
+    "partida": "672c00c0176672f85e09b98c10706a3e04a5a6fde498574251b4d2dab9c1f4b5",
+    "azogue": "818eeef5cc85cf0437452e28493d1c6df4c88ec56e2618a0698c881c0c1e9db5"
+  },
+  "nota": "Los giros están en grados y las distancias en metros. Se conservan el pivote y el vértice más alto de la primera oreja. Se comprueba el SHA-256 de las posiciones de ambos personajes en cada paso.",
+  "casos": [
+    {
+      "sentido": 0,
+      "retomar": false,
+      "gentle": false,
+      "acciones": [
+        {
+          "antes": {
+            "cuadro": 55,
+            "accion": "tomar",
+            "aceptada": true,
+            "distancia": 2.4932126088985807,
+            "giro": 22.23324304158948,
+            "oreja": 0.3794285654937485,
+            "punta": 0.39989038023287427,
+            "maxGiro": 22.23324304158948,
+            "maxOreja": 0.3794285654937485,
+            "maxPunta": 0.39989038023287427
+          },
+          "ahora": {
+            "cuadro": 55,
+            "accion": "tomar",
+            "aceptada": true,
+            "distancia": 2.4932126088985807,
+            "giro": 2.76929600979898,
+            "oreja": 0.0680212045281331,
+            "punta": 0.06969504566557584,
+            "maxGiro": 2.76929600979898,
+            "maxOreja": 0.0680212045281331,
+            "maxPunta": 0.06969504566557584
+          }
+        },
+        {
+          "antes": {
+            "cuadro": 2820,
+            "accion": "soltar",
+            "aceptada": true,
+            "distancia": 2.2444948677164835,
+            "giro": 0,
+            "oreja": 0.07385962241224525,
+            "punta": 0.0860545213599521,
+            "maxGiro": 0,
+            "maxOreja": 0.07385962241224525,
+            "maxPunta": 0.0860545213599521
+          },
+          "ahora": {
+            "cuadro": 2820,
+            "accion": "soltar",
+            "aceptada": true,
+            "distancia": 2.2444948677164835,
+            "giro": 0,
+            "oreja": 0.07385962241224525,
+            "punta": 0.0860545213599521,
+            "maxGiro": 0,
+            "maxOreja": 0.07385962241224525,
+            "maxPunta": 0.0860545213599521
+          }
+        }
+      ],
+      "mismaTrayectoria": true,
+      "deslizamientos": 0,
+      "deriva": 9.022386393553461e-9,
+      "maxSaltoCasco": [
+        0.35928577739408957,
+        0.2017544287759809
+      ],
+      "maxGiro": [
+        22.23324304158948,
+        2.76929600979898
+      ],
+      "sinRamal": 0
+    },
+    {
+      "sentido": 0,
+      "retomar": true,
+      "gentle": false,
+      "acciones": [
+        {
+          "antes": {
+            "cuadro": 55,
+            "accion": "tomar",
+            "aceptada": true,
+            "distancia": 2.4932126088985807,
+            "giro": 22.23324304158948,
+            "oreja": 0.3794285654937485,
+            "punta": 0.39989038023287427,
+            "maxGiro": 22.23324304158948,
+            "maxOreja": 0.3794285654937485,
+            "maxPunta": 0.39989038023287427
+          },
+          "ahora": {
+            "cuadro": 55,
+            "accion": "tomar",
+            "aceptada": true,
+            "distancia": 2.4932126088985807,
+            "giro": 2.76929600979898,
+            "oreja": 0.0680212045281331,
+            "punta": 0.06969504566557584,
+            "maxGiro": 2.76929600979898,
+            "maxOreja": 0.0680212045281331,
+            "maxPunta": 0.06969504566557584
+          }
+        },
+        {
+          "antes": {
+            "cuadro": 2820,
+            "accion": "soltar",
+            "aceptada": true,
+            "distancia": 2.2444948677164835,
+            "giro": 0,
+            "oreja": 0.07385962241224525,
+            "punta": 0.0860545213599521,
+            "maxGiro": 0,
+            "maxOreja": 0.07385962241224525,
+            "maxPunta": 0.0860545213599521
+          },
+          "ahora": {
+            "cuadro": 2820,
+            "accion": "soltar",
+            "aceptada": true,
+            "distancia": 2.2444948677164835,
+            "giro": 0,
+            "oreja": 0.07385962241224525,
+            "punta": 0.0860545213599521,
+            "maxGiro": 0,
+            "maxOreja": 0.07385962241224525,
+            "maxPunta": 0.0860545213599521
+          }
+        },
+        {
+          "antes": {
+            "cuadro": 2850,
+            "accion": "tomar",
+            "aceptada": true,
+            "distancia": 3.068596090727038,
+            "giro": 0.8613430930492543,
+            "oreja": 0.07662032639905503,
+            "punta": 0.09812979887581576,
+            "maxGiro": 0.8613430930492543,
+            "maxOreja": 0.07662032639905503,
+            "maxPunta": 0.09812979887581576
+          },
+          "ahora": {
+            "cuadro": 2850,
+            "accion": "tomar",
+            "aceptada": true,
+            "distancia": 3.068596090727038,
+            "giro": 0.8613430930492543,
+            "oreja": 0.07662032639905503,
+            "punta": 0.09812979887581576,
+            "maxGiro": 0.8613430930492543,
+            "maxOreja": 0.07662032639905503,
+            "maxPunta": 0.09812979887581576
+          }
+        }
+      ],
+      "mismaTrayectoria": true,
+      "deslizamientos": 0,
+      "deriva": 9.022386393553461e-9,
+      "maxSaltoCasco": [
+        0.35928577739408957,
+        0.2017544287759809
+      ],
+      "maxGiro": [
+        22.23324304158948,
+        2.76929600979898
+      ],
+      "sinRamal": 0
+    },
+    {
+      "sentido": -1,
+      "retomar": true,
+      "gentle": false,
+      "acciones": [
+        {
+          "antes": {
+            "cuadro": 720,
+            "accion": "soltar",
+            "aceptada": true,
+            "distancia": 2.2049252865646545,
+            "giro": 0,
+            "oreja": 0.08451649672812662,
+            "punta": 0.08897585482433534,
+            "maxGiro": 0,
+            "maxOreja": 0.08451649672812662,
+            "maxPunta": 0.08897585482433534
+          },
+          "ahora": {
+            "cuadro": 720,
+            "accion": "soltar",
+            "aceptada": true,
+            "distancia": 2.2049252865646545,
+            "giro": 0,
+            "oreja": 0.08451649672812662,
+            "punta": 0.08897585482433534,
+            "maxGiro": 0,
+            "maxOreja": 0.08451649672812662,
+            "maxPunta": 0.08897585482433534
+          }
+        },
+        {
+          "antes": {
+            "cuadro": 750,
+            "accion": "tomar",
+            "aceptada": true,
+            "distancia": 3.024355046442788,
+            "giro": 8.996584305017615,
+            "oreja": 0.1720584904809989,
+            "punta": 0.16281094101729973,
+            "maxGiro": 8.996584305017615,
+            "maxOreja": 0.1720584904809989,
+            "maxPunta": 0.16281094101729973
+          },
+          "ahora": {
+            "cuadro": 750,
+            "accion": "tomar",
+            "aceptada": true,
+            "distancia": 3.024355046442788,
+            "giro": 0.0005357268278908651,
+            "oreja": 0.10209501030122457,
+            "punta": 0.10766569843405559,
+            "maxGiro": 0.6979130547594184,
+            "maxOreja": 0.10209501030122457,
+            "maxPunta": 0.10766569843405559
+          }
+        }
+      ],
+      "mismaTrayectoria": true,
+      "deslizamientos": 0,
+      "deriva": 1.4238583238573986e-14,
+      "maxSaltoCasco": [
+        0.11936770485186798,
+        0.11936770485186798
+      ],
+      "maxGiro": [
+        8.996584305017615,
+        2.046322875263495
+      ],
+      "sinRamal": 0
+    },
+    {
+      "sentido": 1,
+      "retomar": true,
+      "gentle": false,
+      "acciones": [
+        {
+          "antes": {
+            "cuadro": 720,
+            "accion": "soltar",
+            "aceptada": true,
+            "distancia": 2.1912476424308975,
+            "giro": 0,
+            "oreja": 0.06128413540739637,
+            "punta": 0.061783858462273744,
+            "maxGiro": 0,
+            "maxOreja": 0.06128413540739637,
+            "maxPunta": 0.061783858462273744
+          },
+          "ahora": {
+            "cuadro": 720,
+            "accion": "soltar",
+            "aceptada": true,
+            "distancia": 2.1912476424308975,
+            "giro": 0,
+            "oreja": 0.06128413540739637,
+            "punta": 0.061783858462273744,
+            "maxGiro": 0,
+            "maxOreja": 0.06128413540739637,
+            "maxPunta": 0.061783858462273744
+          }
+        },
+        {
+          "antes": {
+            "cuadro": 750,
+            "accion": "tomar",
+            "aceptada": true,
+            "distancia": 2.983609087747902,
+            "giro": 17.69716298839237,
+            "oreja": 0.24524380613340135,
+            "punta": 0.2624250750215926,
+            "maxGiro": 17.69716298839237,
+            "maxOreja": 0.24524380613340135,
+            "maxPunta": 0.2624250750215926
+          },
+          "ahora": {
+            "cuadro": 750,
+            "accion": "tomar",
+            "aceptada": true,
+            "distancia": 2.983609087747902,
+            "giro": 0.00042935150626922117,
+            "oreja": 0.08173331006236204,
+            "punta": 0.08215515334235599,
+            "maxGiro": 0.000518053544345348,
+            "maxOreja": 0.08173331006236204,
+            "maxPunta": 0.08215515334235599
+          }
+        }
+      ],
+      "mismaTrayectoria": true,
+      "deslizamientos": 0,
+      "deriva": 4.789058039023075e-12,
+      "maxSaltoCasco": [
+        0.10216338813672363,
+        0.10216338813672363
+      ],
+      "maxGiro": [
+        17.69716298839237,
+        2.7477013647988717
+      ],
+      "sinRamal": 0
+    },
+    {
+      "sentido": 0,
+      "retomar": false,
+      "gentle": true,
+      "acciones": [
+        {
+          "antes": {
+            "cuadro": 55,
+            "accion": "tomar",
+            "aceptada": true,
+            "distancia": 2.4932126088985807,
+            "giro": 22.23324304158948,
+            "oreja": 0.3794285654937485,
+            "punta": 0.39989038023287427,
+            "maxGiro": 22.23324304158948,
+            "maxOreja": 0.3794285654937485,
+            "maxPunta": 0.39989038023287427
+          },
+          "ahora": {
+            "cuadro": 55,
+            "accion": "tomar",
+            "aceptada": true,
+            "distancia": 2.4932126088985807,
+            "giro": 2.76929600979898,
+            "oreja": 0.0680212045281331,
+            "punta": 0.06969504566557584,
+            "maxGiro": 2.76929600979898,
+            "maxOreja": 0.0680212045281331,
+            "maxPunta": 0.06969504566557584
+          }
+        },
+        {
+          "antes": {
+            "cuadro": 2820,
+            "accion": "soltar",
+            "aceptada": true,
+            "distancia": 2.2444948677164835,
+            "giro": 0,
+            "oreja": 0.07385962241224525,
+            "punta": 0.0860545213599521,
+            "maxGiro": 0,
+            "maxOreja": 0.07385962241224525,
+            "maxPunta": 0.0860545213599521
+          },
+          "ahora": {
+            "cuadro": 2820,
+            "accion": "soltar",
+            "aceptada": true,
+            "distancia": 2.2444948677164835,
+            "giro": 0,
+            "oreja": 0.07385962241224525,
+            "punta": 0.0860545213599521,
+            "maxGiro": 0,
+            "maxOreja": 0.07385962241224525,
+            "maxPunta": 0.0860545213599521
+          }
+        }
+      ],
+      "mismaTrayectoria": true,
+      "deslizamientos": 0,
+      "deriva": 9.022386393553461e-9,
+      "maxSaltoCasco": [
+        0.35928577739408957,
+        0.2017544287759809
+      ],
+      "maxGiro": [
+        22.23324304158948,
+        2.76929600979898
+      ],
+      "sinRamal": 0
+    },
+    {
+      "sentido": 0,
+      "retomar": true,
+      "gentle": true,
+      "acciones": [
+        {
+          "antes": {
+            "cuadro": 55,
+            "accion": "tomar",
+            "aceptada": true,
+            "distancia": 2.4932126088985807,
+            "giro": 22.23324304158948,
+            "oreja": 0.3794285654937485,
+            "punta": 0.39989038023287427,
+            "maxGiro": 22.23324304158948,
+            "maxOreja": 0.3794285654937485,
+            "maxPunta": 0.39989038023287427
+          },
+          "ahora": {
+            "cuadro": 55,
+            "accion": "tomar",
+            "aceptada": true,
+            "distancia": 2.4932126088985807,
+            "giro": 2.76929600979898,
+            "oreja": 0.0680212045281331,
+            "punta": 0.06969504566557584,
+            "maxGiro": 2.76929600979898,
+            "maxOreja": 0.0680212045281331,
+            "maxPunta": 0.06969504566557584
+          }
+        },
+        {
+          "antes": {
+            "cuadro": 2820,
+            "accion": "soltar",
+            "aceptada": true,
+            "distancia": 2.2444948677164835,
+            "giro": 0,
+            "oreja": 0.07385962241224525,
+            "punta": 0.0860545213599521,
+            "maxGiro": 0,
+            "maxOreja": 0.07385962241224525,
+            "maxPunta": 0.0860545213599521
+          },
+          "ahora": {
+            "cuadro": 2820,
+            "accion": "soltar",
+            "aceptada": true,
+            "distancia": 2.2444948677164835,
+            "giro": 0,
+            "oreja": 0.07385962241224525,
+            "punta": 0.0860545213599521,
+            "maxGiro": 0,
+            "maxOreja": 0.07385962241224525,
+            "maxPunta": 0.0860545213599521
+          }
+        },
+        {
+          "antes": {
+            "cuadro": 2850,
+            "accion": "tomar",
+            "aceptada": true,
+            "distancia": 3.068596090727038,
+            "giro": 0.8613430930492543,
+            "oreja": 0.07662032639905503,
+            "punta": 0.09812979887581576,
+            "maxGiro": 0.8613430930492543,
+            "maxOreja": 0.07662032639905503,
+            "maxPunta": 0.09812979887581576
+          },
+          "ahora": {
+            "cuadro": 2850,
+            "accion": "tomar",
+            "aceptada": true,
+            "distancia": 3.068596090727038,
+            "giro": 0.8613430930492543,
+            "oreja": 0.07662032639905503,
+            "punta": 0.09812979887581576,
+            "maxGiro": 0.8613430930492543,
+            "maxOreja": 0.07662032639905503,
+            "maxPunta": 0.09812979887581576
+          }
+        }
+      ],
+      "mismaTrayectoria": true,
+      "deslizamientos": 0,
+      "deriva": 9.022386393553461e-9,
+      "maxSaltoCasco": [
+        0.35928577739408957,
+        0.2017544287759809
+      ],
+      "maxGiro": [
+        22.23324304158948,
+        2.76929600979898
+      ],
+      "sinRamal": 0
+    },
+    {
+      "sentido": -1,
+      "retomar": true,
+      "gentle": true,
+      "acciones": [
+        {
+          "antes": {
+            "cuadro": 720,
+            "accion": "soltar",
+            "aceptada": true,
+            "distancia": 2.2049252865646545,
+            "giro": 0,
+            "oreja": 0.08451649672812662,
+            "punta": 0.08897585482433534,
+            "maxGiro": 0,
+            "maxOreja": 0.08451649672812662,
+            "maxPunta": 0.08897585482433534
+          },
+          "ahora": {
+            "cuadro": 720,
+            "accion": "soltar",
+            "aceptada": true,
+            "distancia": 2.2049252865646545,
+            "giro": 0,
+            "oreja": 0.08451649672812662,
+            "punta": 0.08897585482433534,
+            "maxGiro": 0,
+            "maxOreja": 0.08451649672812662,
+            "maxPunta": 0.08897585482433534
+          }
+        },
+        {
+          "antes": {
+            "cuadro": 750,
+            "accion": "tomar",
+            "aceptada": true,
+            "distancia": 3.024355046442788,
+            "giro": 8.996584305017615,
+            "oreja": 0.1720584904809989,
+            "punta": 0.16281094101729973,
+            "maxGiro": 8.996584305017615,
+            "maxOreja": 0.1720584904809989,
+            "maxPunta": 0.16281094101729973
+          },
+          "ahora": {
+            "cuadro": 750,
+            "accion": "tomar",
+            "aceptada": true,
+            "distancia": 3.024355046442788,
+            "giro": 0.0005357268278908651,
+            "oreja": 0.10209501030122457,
+            "punta": 0.10766569843405559,
+            "maxGiro": 0.6979130547594184,
+            "maxOreja": 0.10209501030122457,
+            "maxPunta": 0.10766569843405559
+          }
+        }
+      ],
+      "mismaTrayectoria": true,
+      "deslizamientos": 0,
+      "deriva": 1.4238583238573986e-14,
+      "maxSaltoCasco": [
+        0.11936770485186798,
+        0.11936770485186798
+      ],
+      "maxGiro": [
+        8.996584305017615,
+        2.046322875263495
+      ],
+      "sinRamal": 0
+    },
+    {
+      "sentido": 1,
+      "retomar": true,
+      "gentle": true,
+      "acciones": [
+        {
+          "antes": {
+            "cuadro": 720,
+            "accion": "soltar",
+            "aceptada": true,
+            "distancia": 2.1912476424308975,
+            "giro": 0,
+            "oreja": 0.06128413540739637,
+            "punta": 0.061783858462273744,
+            "maxGiro": 0,
+            "maxOreja": 0.06128413540739637,
+            "maxPunta": 0.061783858462273744
+          },
+          "ahora": {
+            "cuadro": 720,
+            "accion": "soltar",
+            "aceptada": true,
+            "distancia": 2.1912476424308975,
+            "giro": 0,
+            "oreja": 0.06128413540739637,
+            "punta": 0.061783858462273744,
+            "maxGiro": 0,
+            "maxOreja": 0.06128413540739637,
+            "maxPunta": 0.061783858462273744
+          }
+        },
+        {
+          "antes": {
+            "cuadro": 750,
+            "accion": "tomar",
+            "aceptada": true,
+            "distancia": 2.983609087747902,
+            "giro": 17.69716298839237,
+            "oreja": 0.24524380613340135,
+            "punta": 0.2624250750215926,
+            "maxGiro": 17.69716298839237,
+            "maxOreja": 0.24524380613340135,
+            "maxPunta": 0.2624250750215926
+          },
+          "ahora": {
+            "cuadro": 750,
+            "accion": "tomar",
+            "aceptada": true,
+            "distancia": 2.983609087747902,
+            "giro": 0.00042935150626922117,
+            "oreja": 0.08173331006236204,
+            "punta": 0.08215515334235599,
+            "maxGiro": 0.000518053544345348,
+            "maxOreja": 0.08173331006236204,
+            "maxPunta": 0.08215515334235599
+          }
+        }
+      ],
+      "mismaTrayectoria": true,
+      "deslizamientos": 0,
+      "deriva": 4.789058039023075e-12,
+      "maxSaltoCasco": [
+        0.10216338813672363,
+        0.10216338813672363
+      ],
+      "maxGiro": [
+        17.69716298839237,
+        2.7477013647988717
+      ],
+      "sinRamal": 0
+    }
+  ]
+}

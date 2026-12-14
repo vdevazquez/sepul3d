@@ -1,0 +1,52 @@
+{
+  "sustituye_visual": [
+    797,
+    798
+  ],
+  "sobre_parte": [],
+  "colision": "Huella DGC sin entrada al interior. Sin obstáculos exentos.",
+  "lados_m": [
+    5.892,
+    7.944,
+    9.433
+  ],
+  "planos_z_local_en_50_menos31": {
+    "797": [
+      [
+        0.122554,
+        0.362507,
+        83.335234
+      ],
+      [
+        -0.08648,
+        -0.401391,
+        99.367116
+      ],
+      [
+        0.465714,
+        -0.183633,
+        71.42639
+      ]
+    ],
+    "798": [
+      [
+        -0.183729,
+        -0.496894,
+        106.65058
+      ],
+      [
+        0.150355,
+        0.445342,
+        82.991853
+      ]
+    ]
+  },
+  "limites": "Lectura exterior de los portales 8 y 9. Testero hacia la plaza parcialmente oculto en la fuente de 2015. Verificar el uso del hueco bajo, la señal, las carpinterías, los aleros, los cables y el color del revoco antes de cerrar los alzados.",
+  "origen": "EPSG:25830 trasladado. Metros Blender, glTF (x,z,−y).",
+  "referencia": "DGC 40227, 0797 y 0798. PNOA LiDAR 13/09/2025. Testero según vista de Luis Rogelio HM, Sepulveda - 032, 31/10/2015, Commons CC BY-SA 4.0. Ver LEEME.md.",
+  "malla": {
+    "triangulos": 39404,
+    "primitivas": 5,
+    "bytes": 3546864
+  }
+}

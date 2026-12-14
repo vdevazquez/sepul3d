@@ -1,0 +1,222 @@
+{
+ "sha256": "b12390f76c1128892853c9e2a1b6fa197dc283cf540e0188d57ea77837f79ca2",
+ "casos": [
+  {
+   "muestra": "01",
+   "escala": 1,
+   "w": 960,
+   "h": 540,
+   "inicio": {
+    "y": 0,
+    "max": 828,
+    "alto": 489,
+    "desborde": 0,
+    "seccion": "visto",
+    "foco": "sheet",
+    "x": 488.328125,
+    "r": 928.328125,
+    "ancho": 960,
+    "menu": "book",
+    "nota": "",
+    "barra": [
+     94.59375,
+     135.59375
+    ],
+    "datos": [
+     1,
+     755.1973333334499,
+     "abierta"
+    ]
+   },
+   "pagina": 378,
+   "rueda": 210,
+   "final": 828,
+   "ultima": "fuentes",
+   "pestanas": [
+    "visto",
+    "dicho",
+    "falta",
+    "recua",
+    "fuentes"
+   ],
+   "teclado": true,
+   "mando": true,
+   "raton": true,
+   "mismo_estado": true
+  },
+  {
+   "muestra": "08",
+   "escala": 1,
+   "w": 960,
+   "h": 540,
+   "inicio": {
+    "y": 0,
+    "max": 785,
+    "alto": 489,
+    "desborde": 0,
+    "seccion": "visto",
+    "foco": "sheet",
+    "x": 488.328125,
+    "r": 928.328125,
+    "ancho": 960,
+    "menu": "book",
+    "nota": "Debo a Sol un viaje. 09:00",
+    "barra": [
+     94.59375,
+     135.59375
+    ],
+    "datos": [
+     2,
+     540,
+     "privada"
+    ]
+   },
+   "pagina": 378,
+   "rueda": 210,
+   "final": 785,
+   "ultima": "fuentes",
+   "pestanas": [
+    "visto",
+    "dicho",
+    "falta",
+    "recua",
+    "fuentes"
+   ],
+   "teclado": true,
+   "mando": true,
+   "raton": true,
+   "mismo_estado": true
+  },
+  {
+   "muestra": "07",
+   "escala": 1.5,
+   "w": 1280,
+   "h": 720,
+   "inicio": {
+    "y": 0,
+    "max": 1218,
+    "alto": 653,
+    "desborde": 0,
+    "seccion": "visto",
+    "foco": "sheet",
+    "x": 797.765625,
+    "r": 1237.765625,
+    "ancho": 1280,
+    "menu": "book",
+    "nota": "Lope restituyó los dos sacos. 09:40",
+    "barra": [
+     95.234375,
+     136.234375
+    ],
+    "datos": [
+     2,
+     580.2398333333551,
+     "publica"
+    ]
+   },
+   "pagina": 542,
+   "rueda": 210,
+   "final": 1218,
+   "ultima": "fuentes",
+   "pestanas": [
+    "visto",
+    "dicho",
+    "falta",
+    "recua",
+    "fuentes"
+   ],
+   "teclado": true,
+   "mando": true,
+   "raton": true,
+   "mismo_estado": true
+  },
+  {
+   "muestra": "09",
+   "escala": 1.5,
+   "w": 390,
+   "h": 844,
+   "inicio": {
+    "y": 0,
+    "max": 648,
+    "alto": 766,
+    "desborde": 0,
+    "seccion": "visto",
+    "foco": "sheet",
+    "x": 18.34375,
+    "r": 377.140625,
+    "ancho": 390,
+    "menu": "book",
+    "nota": "Callé y perdí el adelanto. 09:40",
+    "barra": [
+     87.59375,
+     128.59375
+    ],
+    "datos": [
+     2,
+     580.3025000000218,
+     "silencio"
+    ]
+   },
+   "pagina": 648,
+   "rueda": 210,
+   "final": 648,
+   "ultima": "fuentes",
+   "pestanas": [
+    "visto",
+    "dicho",
+    "falta",
+    "recua",
+    "fuentes"
+   ],
+   "teclado": true,
+   "mando": true,
+   "raton": true,
+   "mismo_estado": true
+  },
+  {
+   "muestra": "03",
+   "escala": 0.85,
+   "w": 1536,
+   "h": 864,
+   "inicio": {
+    "y": 0,
+    "max": 309,
+    "alto": 784,
+    "desborde": 0,
+    "seccion": "visto",
+    "foco": "sheet",
+    "x": 1045.3125,
+    "r": 1485.3125,
+    "ancho": 1536,
+    "menu": "book",
+    "nota": "",
+    "barra": [
+     100.765625,
+     141.765625
+    ],
+    "datos": [
+     1,
+     596.0945000000304,
+     "abierta"
+    ]
+   },
+   "pagina": 309,
+   "rueda": 210,
+   "final": 309,
+   "ultima": "fuentes",
+   "pestanas": [
+    "visto",
+    "dicho",
+    "falta",
+    "recua",
+    "fuentes"
+   ],
+   "teclado": true,
+   "mando": true,
+   "raton": true,
+   "mismo_estado": true
+  }
+ ],
+ "alcance": "Playwright envía eventos a Chromium. Mando estándar simulado por la API del navegador. La velocidad de la captura no mide fps.",
+ "navegador": "156.0.8078.79"
+}

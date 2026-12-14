@@ -1,0 +1,6948 @@
+{
+  "node": "v24.22.3",
+  "sha": {
+    "./Pie0530B.json": "5e6d21b85705678808e44f269a013ef840e412bef2c811715e46dd4cf73ee786",
+    "./Pie0530.json": "b61cc8d0069d7ee446171e841740dddc43086c726586e2066e1232dd0274702f",
+    "../Nube/suelo2025.json": "6e27eab72dc4c88cae7b9d4fc13fa7200ec1d586fee14f4e99e6b6c73fb74138",
+    "../../PrototipoWeb/motor.js": "6926a76a55e3136651a4ffea66d6c692b6d7de72743eb770ab9d425e2011879a",
+    "../../PrototipoWeb/geo.js": "27a4c5dc484eb9881fd72c554a6de9817edfb989aabf85a59a1be6f362efd5a5",
+    "../../PrototipoWeb/borde.js": "ac6fb8fc83a4ecf4bbe8e987f880308f54b915235bc386682c6481ce78d2585c",
+    "../../PrototipoWeb/control.json": "e71b01b925a689911ecfa1f44c44decba7fdbde695955098fa9b475a4146bcf2",
+    "../../PrototipoWeb/contornos.json": "f288714c2f286b6fc34704828643dc317725b23ef34cf6e57925f07035a5014b"
+  },
+  "hz": 60,
+  "metodo": "Se usa World.step y height. Se alterna en memoria la respuesta de bordeZ dentro del recorte de ensayo y se conserva el resto del motor. El primer grupo reproduce las distancias y sentidos de Precision/Interferencias. El segundo grupo recorre 56 separaciones de 27,51 a 82,51 cm. La tercera prueba aproxima al avatar al linde desde la calle con rumbo perpendicular. Las paralelas a la linde se recorren a 10 distancias en ambos sentidos, al paso y en carrera, hasta once longitudes de control. Los seis últimos límites rebasan el primer tramo de la linde CP. Se mantiene la misma dirección para diagnosticar el encuentro con el terreno regular. No cubre todas las direcciones ni autoriza el paso.",
+  "regular": {
+    "controlCP": [
+      {
+        "desde": 0.45,
+        "hasta": 1.1,
+        "n": 40,
+        "bloqueos": {
+          "marcha": 0,
+          "carrera": 6,
+          "max_delta_z_m": 0.0876066
+        },
+        "fallan": [
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 44,
+            "completado": false,
+            "d_final_m": 0.4716667,
+            "max_delta_z_aceptado_m": 0.0876066
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 44,
+            "completado": false,
+            "d_final_m": 0.4716667,
+            "max_delta_z_aceptado_m": 0.0876066
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 44,
+            "completado": false,
+            "d_final_m": 0.4716667,
+            "max_delta_z_aceptado_m": 0.0876066
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 44,
+            "completado": false,
+            "d_final_m": 0.4716667,
+            "max_delta_z_aceptado_m": 0.0751354
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 44,
+            "completado": false,
+            "d_final_m": 0.4716667,
+            "max_delta_z_aceptado_m": 0.0592588
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 44,
+            "completado": false,
+            "d_final_m": 0.4716667,
+            "max_delta_z_aceptado_m": 0.0592588
+          }
+        ]
+      },
+      {
+        "desde": 0.45,
+        "hasta": 2.2,
+        "n": 40,
+        "bloqueos": {
+          "marcha": 0,
+          "carrera": 15,
+          "max_delta_z_m": 0.0889779
+        },
+        "fallan": [
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0699112
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 59,
+            "completado": false,
+            "d_final_m": 0.77,
+            "max_delta_z_aceptado_m": 0.0822933
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0699112
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 58,
+            "completado": false,
+            "d_final_m": 0.8335556,
+            "max_delta_z_aceptado_m": 0.0826223
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0699112
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 58,
+            "completado": false,
+            "d_final_m": 0.8335556,
+            "max_delta_z_aceptado_m": 0.0868594
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0677927
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 58,
+            "completado": false,
+            "d_final_m": 0.8335556,
+            "max_delta_z_aceptado_m": 0.0889779
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0677927
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 60,
+            "completado": false,
+            "d_final_m": 0.705,
+            "max_delta_z_aceptado_m": 0.0878113
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0677927
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 39,
+            "completado": false,
+            "d_final_m": 1.7666667,
+            "max_delta_z_aceptado_m": 0.0882535
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 55,
+            "completado": false,
+            "d_final_m": 1.6344444,
+            "max_delta_z_aceptado_m": 0.0567185
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 39,
+            "completado": false,
+            "d_final_m": 1.7666667,
+            "max_delta_z_aceptado_m": 0.0882535
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 57,
+            "completado": false,
+            "d_final_m": 1.7543333,
+            "max_delta_z_aceptado_m": 0.0354748
+          }
+        ]
+      },
+      {
+        "desde": 0.45,
+        "hasta": 4.5,
+        "n": 40,
+        "bloqueos": {
+          "marcha": 0,
+          "carrera": 16,
+          "max_delta_z_m": 0.0899285
+        },
+        "fallan": [
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0699112
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 45,
+            "completado": false,
+            "d_final_m": 3.8283333,
+            "max_delta_z_aceptado_m": 0.0543252
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0699112
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 45,
+            "completado": false,
+            "d_final_m": 3.8283333,
+            "max_delta_z_aceptado_m": 0.053523
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0699112
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 45,
+            "completado": false,
+            "d_final_m": 3.8283333,
+            "max_delta_z_aceptado_m": 0.053523
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0677927
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 57,
+            "completado": false,
+            "d_final_m": 3.1956667,
+            "max_delta_z_aceptado_m": 0.0899285
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0677927
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 57,
+            "completado": false,
+            "d_final_m": 3.1956667,
+            "max_delta_z_aceptado_m": 0.0649442
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0677927
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 56,
+            "completado": false,
+            "d_final_m": 3.2563333,
+            "max_delta_z_aceptado_m": 0.0625502
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 55,
+            "completado": false,
+            "d_final_m": 1.6344444,
+            "max_delta_z_aceptado_m": 0.0567185
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 55,
+            "completado": false,
+            "d_final_m": 3.3155556,
+            "max_delta_z_aceptado_m": 0.064791
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 57,
+            "completado": false,
+            "d_final_m": 1.7543333,
+            "max_delta_z_aceptado_m": 0.0354748
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 59,
+            "completado": false,
+            "d_final_m": 3.07,
+            "max_delta_z_aceptado_m": 0.067608
+          }
+        ]
+      },
+      {
+        "desde": 0.45,
+        "hasta": 6.5,
+        "n": 40,
+        "bloqueos": {
+          "marcha": 0,
+          "carrera": 18,
+          "max_delta_z_m": 0.0890004
+        },
+        "fallan": [
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0699112
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 45,
+            "completado": false,
+            "d_final_m": 5.8283333,
+            "max_delta_z_aceptado_m": 0.0890004
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0699112
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 45,
+            "completado": false,
+            "d_final_m": 5.8283333,
+            "max_delta_z_aceptado_m": 0.0890004
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0699112
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 45,
+            "completado": false,
+            "d_final_m": 5.8283333,
+            "max_delta_z_aceptado_m": 0.0890004
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0677927
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 45,
+            "completado": false,
+            "d_final_m": 5.8283333,
+            "max_delta_z_aceptado_m": 0.0890004
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0677927
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 41,
+            "completado": false,
+            "d_final_m": 5.993,
+            "max_delta_z_aceptado_m": 0.0631346
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0677927
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 41,
+            "completado": false,
+            "d_final_m": 5.993,
+            "max_delta_z_aceptado_m": 0.0737132
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 55,
+            "completado": false,
+            "d_final_m": 1.6344444,
+            "max_delta_z_aceptado_m": 0.0567185
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 43,
+            "completado": false,
+            "d_final_m": 5.9135556,
+            "max_delta_z_aceptado_m": 0.0796103
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 57,
+            "completado": false,
+            "d_final_m": 1.7543333,
+            "max_delta_z_aceptado_m": 0.0354748
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 44,
+            "completado": false,
+            "d_final_m": 5.8716667,
+            "max_delta_z_aceptado_m": 0.0825588
+          },
+          {
+            "distancia_m": 1,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 115,
+            "completado": false,
+            "d_final_m": 5.7886667,
+            "max_delta_z_aceptado_m": 0.0810038
+          },
+          {
+            "distancia_m": 1,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 45,
+            "completado": false,
+            "d_final_m": 5.8283333,
+            "max_delta_z_aceptado_m": 0.0855073
+          }
+        ]
+      },
+      {
+        "desde": 0.45,
+        "hasta": 7.13,
+        "n": 40,
+        "bloqueos": {
+          "marcha": 0,
+          "carrera": 18,
+          "max_delta_z_m": 0.0883565
+        },
+        "fallan": [
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0699112
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 37,
+            "completado": false,
+            "d_final_m": 6.7645556,
+            "max_delta_z_aceptado_m": 0.0883565
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0699112
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 37,
+            "completado": false,
+            "d_final_m": 6.7645556,
+            "max_delta_z_aceptado_m": 0.0883565
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0699112
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 37,
+            "completado": false,
+            "d_final_m": 6.7645556,
+            "max_delta_z_aceptado_m": 0.0675724
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0677927
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 37,
+            "completado": false,
+            "d_final_m": 6.7645556,
+            "max_delta_z_aceptado_m": 0.0374348
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0677927
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 38,
+            "completado": false,
+            "d_final_m": 6.7313333,
+            "max_delta_z_aceptado_m": 0.0768826
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0677927
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 38,
+            "completado": false,
+            "d_final_m": 6.7313333,
+            "max_delta_z_aceptado_m": 0.046745
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 55,
+            "completado": false,
+            "d_final_m": 1.6344444,
+            "max_delta_z_aceptado_m": 0.0567185
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 45,
+            "completado": false,
+            "d_final_m": 6.4583333,
+            "max_delta_z_aceptado_m": 0.037711
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 57,
+            "completado": false,
+            "d_final_m": 1.7543333,
+            "max_delta_z_aceptado_m": 0.0354748
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 6.168,
+            "max_delta_z_aceptado_m": 0.0460666
+          },
+          {
+            "distancia_m": 1,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 115,
+            "completado": false,
+            "d_final_m": 5.7886667,
+            "max_delta_z_aceptado_m": 0.0810038
+          },
+          {
+            "distancia_m": 1,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 54,
+            "completado": false,
+            "d_final_m": 6.0033333,
+            "max_delta_z_aceptado_m": 0.0287322
+          }
+        ]
+      },
+      {
+        "desde": 0.45,
+        "hasta": 7.6,
+        "n": 40,
+        "bloqueos": {
+          "marcha": 6,
+          "carrera": 18,
+          "max_delta_z_m": 0.0897136
+        },
+        "fallan": [
+          {
+            "distancia_m": 0.2751,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 269,
+            "completado": false,
+            "d_final_m": 7.1869444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 34,
+            "completado": false,
+            "d_final_m": 7.3255556,
+            "max_delta_z_aceptado_m": 0.0758384
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0699112
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 34,
+            "completado": false,
+            "d_final_m": 7.3255556,
+            "max_delta_z_aceptado_m": 0.0758384
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 269,
+            "completado": false,
+            "d_final_m": 7.1869444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 36,
+            "completado": false,
+            "d_final_m": 7.2705556,
+            "max_delta_z_aceptado_m": 0.0835127
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0699112
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 35,
+            "completado": false,
+            "d_final_m": 7.2966667,
+            "max_delta_z_aceptado_m": 0.0780118
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 268,
+            "completado": false,
+            "d_final_m": 7.1594444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 39,
+            "completado": false,
+            "d_final_m": 7.1880556,
+            "max_delta_z_aceptado_m": 0.0766047
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0699112
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 38,
+            "completado": false,
+            "d_final_m": 7.2013333,
+            "max_delta_z_aceptado_m": 0.0897136
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0677927
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 38,
+            "completado": false,
+            "d_final_m": 7.2013333,
+            "max_delta_z_aceptado_m": 0.0897136
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0677927
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 49,
+            "completado": false,
+            "d_final_m": 6.7405556,
+            "max_delta_z_aceptado_m": 0.0897136
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0677927
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 49,
+            "completado": false,
+            "d_final_m": 6.7405556,
+            "max_delta_z_aceptado_m": 0.085813
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 55,
+            "completado": false,
+            "d_final_m": 1.6344444,
+            "max_delta_z_aceptado_m": 0.0567185
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 54,
+            "completado": false,
+            "d_final_m": 6.4733333,
+            "max_delta_z_aceptado_m": 0.067395
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 57,
+            "completado": false,
+            "d_final_m": 1.7543333,
+            "max_delta_z_aceptado_m": 0.0354748
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 59,
+            "completado": false,
+            "d_final_m": 6.17,
+            "max_delta_z_aceptado_m": 0.0556686
+          },
+          {
+            "distancia_m": 1,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 115,
+            "completado": false,
+            "d_final_m": 5.7886667,
+            "max_delta_z_aceptado_m": 0.0810038
+          },
+          {
+            "distancia_m": 1,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 62,
+            "completado": false,
+            "d_final_m": 5.9706667,
+            "max_delta_z_aceptado_m": 0.0765114
+          }
+        ]
+      },
+      {
+        "desde": 0.45,
+        "hasta": 8,
+        "n": 40,
+        "bloqueos": {
+          "marcha": 9,
+          "carrera": 18,
+          "max_delta_z_m": 0.0886865
+        },
+        "fallan": [
+          {
+            "distancia_m": 0.2751,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 269,
+            "completado": false,
+            "d_final_m": 7.1869444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 49,
+            "completado": false,
+            "d_final_m": 7.3130556,
+            "max_delta_z_aceptado_m": 0.0858379
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0699112
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 37,
+            "completado": false,
+            "d_final_m": 7.6345556,
+            "max_delta_z_aceptado_m": 0.0864616
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 269,
+            "completado": false,
+            "d_final_m": 7.1869444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 50,
+            "completado": false,
+            "d_final_m": 7.2855556,
+            "max_delta_z_aceptado_m": 0.0750615
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0699112
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 37,
+            "completado": false,
+            "d_final_m": 7.6345556,
+            "max_delta_z_aceptado_m": 0.0867377
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 268,
+            "completado": false,
+            "d_final_m": 7.1594444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0699112
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 37,
+            "completado": false,
+            "d_final_m": 7.6345556,
+            "max_delta_z_aceptado_m": 0.0867377
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 294,
+            "completado": false,
+            "d_final_m": 7.8744444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0677927
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 37,
+            "completado": false,
+            "d_final_m": 7.6345556,
+            "max_delta_z_aceptado_m": 0.0867377
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 294,
+            "completado": false,
+            "d_final_m": 7.8744444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0677927
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 37,
+            "completado": false,
+            "d_final_m": 7.6345556,
+            "max_delta_z_aceptado_m": 0.0868411
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 293,
+            "completado": false,
+            "d_final_m": 7.8469444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0677927
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 37,
+            "completado": false,
+            "d_final_m": 7.6995556,
+            "max_delta_z_aceptado_m": 0.0886865
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 296,
+            "completado": false,
+            "d_final_m": 7.9294444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 55,
+            "completado": false,
+            "d_final_m": 1.6344444,
+            "max_delta_z_aceptado_m": 0.0567185
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 41,
+            "completado": false,
+            "d_final_m": 7.493,
+            "max_delta_z_aceptado_m": 0.0611201
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 57,
+            "completado": false,
+            "d_final_m": 1.7543333,
+            "max_delta_z_aceptado_m": 0.0354748
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 65,
+            "completado": false,
+            "d_final_m": 6.1613333,
+            "max_delta_z_aceptado_m": 0.0700347
+          },
+          {
+            "distancia_m": 1,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 115,
+            "completado": false,
+            "d_final_m": 5.7886667,
+            "max_delta_z_aceptado_m": 0.0810038
+          },
+          {
+            "distancia_m": 1,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 67,
+            "completado": false,
+            "d_final_m": 6.0213333,
+            "max_delta_z_aceptado_m": 0.0525384
+          }
+        ]
+      },
+      {
+        "desde": 0.45,
+        "hasta": 8.5,
+        "n": 40,
+        "bloqueos": {
+          "marcha": 16,
+          "carrera": 18,
+          "max_delta_z_m": 0.089578
+        },
+        "fallan": [
+          {
+            "distancia_m": 0.2751,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 269,
+            "completado": false,
+            "d_final_m": 7.1869444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 34,
+            "completado": false,
+            "d_final_m": 8.2255556,
+            "max_delta_z_aceptado_m": 0.0414046
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0699112
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 34,
+            "completado": false,
+            "d_final_m": 8.2255556,
+            "max_delta_z_aceptado_m": 0.0414046
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 269,
+            "completado": false,
+            "d_final_m": 7.1869444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 33,
+            "completado": false,
+            "d_final_m": 8.253,
+            "max_delta_z_aceptado_m": 0.0477745
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0699112
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 33,
+            "completado": false,
+            "d_final_m": 8.253,
+            "max_delta_z_aceptado_m": 0.0477745
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 268,
+            "completado": false,
+            "d_final_m": 7.1594444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 33,
+            "completado": false,
+            "d_final_m": 8.253,
+            "max_delta_z_aceptado_m": 0.0541445
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0699112
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 33,
+            "completado": false,
+            "d_final_m": 8.253,
+            "max_delta_z_aceptado_m": 0.0541445
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 294,
+            "completado": false,
+            "d_final_m": 7.8744444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 34,
+            "completado": false,
+            "d_final_m": 8.2255556,
+            "max_delta_z_aceptado_m": 0.0732911
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0677927
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 34,
+            "completado": false,
+            "d_final_m": 8.2255556,
+            "max_delta_z_aceptado_m": 0.0732911
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 294,
+            "completado": false,
+            "d_final_m": 7.8744444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 34,
+            "completado": false,
+            "d_final_m": 8.2255556,
+            "max_delta_z_aceptado_m": 0.0732911
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0677927
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 34,
+            "completado": false,
+            "d_final_m": 8.2255556,
+            "max_delta_z_aceptado_m": 0.0732911
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 293,
+            "completado": false,
+            "d_final_m": 7.8469444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 35,
+            "completado": false,
+            "d_final_m": 8.1980556,
+            "max_delta_z_aceptado_m": 0.0773628
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0677927
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 35,
+            "completado": false,
+            "d_final_m": 8.1966667,
+            "max_delta_z_aceptado_m": 0.0773628
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 296,
+            "completado": false,
+            "d_final_m": 7.9294444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 37,
+            "completado": false,
+            "d_final_m": 8.1430556,
+            "max_delta_z_aceptado_m": 0.0775194
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 55,
+            "completado": false,
+            "d_final_m": 1.6344444,
+            "max_delta_z_aceptado_m": 0.0567185
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 37,
+            "completado": false,
+            "d_final_m": 8.1345556,
+            "max_delta_z_aceptado_m": 0.0855063
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 299,
+            "completado": false,
+            "d_final_m": 8.0119444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 39,
+            "completado": false,
+            "d_final_m": 8.0880556,
+            "max_delta_z_aceptado_m": 0.0775194
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 57,
+            "completado": false,
+            "d_final_m": 1.7543333,
+            "max_delta_z_aceptado_m": 0.0354748
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 42,
+            "completado": false,
+            "d_final_m": 8.0955556,
+            "max_delta_z_aceptado_m": 0.089578
+          },
+          {
+            "distancia_m": 1,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 115,
+            "completado": false,
+            "d_final_m": 5.7886667,
+            "max_delta_z_aceptado_m": 0.0810038
+          },
+          {
+            "distancia_m": 1,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 74,
+            "completado": false,
+            "d_final_m": 6.0313333,
+            "max_delta_z_aceptado_m": 0.0429398
+          }
+        ]
+      },
+      {
+        "desde": 0.45,
+        "hasta": 9,
+        "n": 40,
+        "bloqueos": {
+          "marcha": 20,
+          "carrera": 20,
+          "max_delta_z_m": 0.0899216
+        },
+        "fallan": [
+          {
+            "distancia_m": 0.2751,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 269,
+            "completado": false,
+            "d_final_m": 7.1869444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 31,
+            "completado": false,
+            "d_final_m": 8.8035556,
+            "max_delta_z_aceptado_m": 0.0089263
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0699112
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 31,
+            "completado": false,
+            "d_final_m": 8.8035556,
+            "max_delta_z_aceptado_m": 0.0089263
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 269,
+            "completado": false,
+            "d_final_m": 7.1869444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 31,
+            "completado": false,
+            "d_final_m": 8.8035556,
+            "max_delta_z_aceptado_m": 0.0586433
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0699112
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 31,
+            "completado": false,
+            "d_final_m": 8.8035556,
+            "max_delta_z_aceptado_m": 0.0586433
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 268,
+            "completado": false,
+            "d_final_m": 7.1594444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 30,
+            "completado": false,
+            "d_final_m": 8.8266667,
+            "max_delta_z_aceptado_m": 0.0800386
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0699112
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 30,
+            "completado": false,
+            "d_final_m": 8.8266667,
+            "max_delta_z_aceptado_m": 0.0800386
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 294,
+            "completado": false,
+            "d_final_m": 7.8744444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 29,
+            "completado": false,
+            "d_final_m": 8.8483333,
+            "max_delta_z_aceptado_m": 0.0899216
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0677927
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 29,
+            "completado": false,
+            "d_final_m": 8.8483333,
+            "max_delta_z_aceptado_m": 0.0899216
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 294,
+            "completado": false,
+            "d_final_m": 7.8744444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 29,
+            "completado": false,
+            "d_final_m": 8.8483333,
+            "max_delta_z_aceptado_m": 0.0899216
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0677927
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 29,
+            "completado": false,
+            "d_final_m": 8.8483333,
+            "max_delta_z_aceptado_m": 0.0899216
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 293,
+            "completado": false,
+            "d_final_m": 7.8469444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 29,
+            "completado": false,
+            "d_final_m": 8.8483333,
+            "max_delta_z_aceptado_m": 0.0899216
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0677927
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 29,
+            "completado": false,
+            "d_final_m": 8.8483333,
+            "max_delta_z_aceptado_m": 0.0899216
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 296,
+            "completado": false,
+            "d_final_m": 7.9294444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 28,
+            "completado": false,
+            "d_final_m": 8.8685556,
+            "max_delta_z_aceptado_m": 0.0491647
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 55,
+            "completado": false,
+            "d_final_m": 1.6344444,
+            "max_delta_z_aceptado_m": 0.0567185
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 28,
+            "completado": false,
+            "d_final_m": 8.8685556,
+            "max_delta_z_aceptado_m": 0.0491647
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 299,
+            "completado": false,
+            "d_final_m": 8.0119444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 30,
+            "completado": false,
+            "d_final_m": 8.8266667,
+            "max_delta_z_aceptado_m": 0.0573589
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 57,
+            "completado": false,
+            "d_final_m": 1.7543333,
+            "max_delta_z_aceptado_m": 0.0354748
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 30,
+            "completado": false,
+            "d_final_m": 8.8266667,
+            "max_delta_z_aceptado_m": 0.0573589
+          },
+          {
+            "distancia_m": 1,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 322,
+            "completado": false,
+            "d_final_m": 8.6444444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 1,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 31,
+            "completado": false,
+            "d_final_m": 8.8035556,
+            "max_delta_z_aceptado_m": 0.0614559
+          },
+          {
+            "distancia_m": 1,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 115,
+            "completado": false,
+            "d_final_m": 5.7886667,
+            "max_delta_z_aceptado_m": 0.0810038
+          },
+          {
+            "distancia_m": 1,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 31,
+            "completado": false,
+            "d_final_m": 8.8035556,
+            "max_delta_z_aceptado_m": 0.0614559
+          },
+          {
+            "distancia_m": 1.1,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 324,
+            "completado": false,
+            "d_final_m": 8.6994444,
+            "max_delta_z_aceptado_m": 0.0625754
+          },
+          {
+            "distancia_m": 1.1,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 32,
+            "completado": false,
+            "d_final_m": 8.779,
+            "max_delta_z_aceptado_m": 0.0696501
+          },
+          {
+            "distancia_m": 1.1,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 156,
+            "completado": false,
+            "d_final_m": 8.6586667,
+            "max_delta_z_aceptado_m": 0.0639549
+          },
+          {
+            "distancia_m": 1.1,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 32,
+            "completado": false,
+            "d_final_m": 8.779,
+            "max_delta_z_aceptado_m": 0.0696501
+          }
+        ]
+      },
+      {
+        "desde": 0.45,
+        "hasta": 9.5,
+        "n": 40,
+        "bloqueos": {
+          "marcha": 20,
+          "carrera": 20,
+          "max_delta_z_m": 0.0866426
+        },
+        "fallan": [
+          {
+            "distancia_m": 0.2751,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 269,
+            "completado": false,
+            "d_final_m": 7.1869444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 50,
+            "completado": false,
+            "d_final_m": 8.7855556,
+            "max_delta_z_aceptado_m": 0.0780126
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0699112
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 46,
+            "completado": false,
+            "d_final_m": 8.7835556,
+            "max_delta_z_aceptado_m": 0.0806117
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 269,
+            "completado": false,
+            "d_final_m": 7.1869444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 49,
+            "completado": false,
+            "d_final_m": 8.8130556,
+            "max_delta_z_aceptado_m": 0.0470449
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0699112
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 45,
+            "completado": false,
+            "d_final_m": 8.8283333,
+            "max_delta_z_aceptado_m": 0.0470449
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 268,
+            "completado": false,
+            "d_final_m": 7.1594444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 48,
+            "completado": false,
+            "d_final_m": 8.8405556,
+            "max_delta_z_aceptado_m": 0.0455302
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0699112
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 45,
+            "completado": false,
+            "d_final_m": 8.8283333,
+            "max_delta_z_aceptado_m": 0.0630146
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 294,
+            "completado": false,
+            "d_final_m": 7.8744444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 47,
+            "completado": false,
+            "d_final_m": 8.8680556,
+            "max_delta_z_aceptado_m": 0.0509898
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0677927
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 44,
+            "completado": false,
+            "d_final_m": 8.8716667,
+            "max_delta_z_aceptado_m": 0.053565
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 294,
+            "completado": false,
+            "d_final_m": 7.8744444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 46,
+            "completado": false,
+            "d_final_m": 8.8955556,
+            "max_delta_z_aceptado_m": 0.0509898
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0677927
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 43,
+            "completado": false,
+            "d_final_m": 8.9135556,
+            "max_delta_z_aceptado_m": 0.0615997
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 293,
+            "completado": false,
+            "d_final_m": 7.8469444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 45,
+            "completado": false,
+            "d_final_m": 8.9230556,
+            "max_delta_z_aceptado_m": 0.0509898
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0677927
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 43,
+            "completado": false,
+            "d_final_m": 8.9135556,
+            "max_delta_z_aceptado_m": 0.0669562
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 296,
+            "completado": false,
+            "d_final_m": 7.9294444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 47,
+            "completado": false,
+            "d_final_m": 8.8680556,
+            "max_delta_z_aceptado_m": 0.0780018
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 55,
+            "completado": false,
+            "d_final_m": 1.6344444,
+            "max_delta_z_aceptado_m": 0.0567185
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 39,
+            "completado": false,
+            "d_final_m": 9.0666667,
+            "max_delta_z_aceptado_m": 0.064278
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 299,
+            "completado": false,
+            "d_final_m": 8.0119444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 48,
+            "completado": false,
+            "d_final_m": 8.8405556,
+            "max_delta_z_aceptado_m": 0.0780018
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 57,
+            "completado": false,
+            "d_final_m": 1.7543333,
+            "max_delta_z_aceptado_m": 0.0354748
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 37,
+            "completado": false,
+            "d_final_m": 9.1345556,
+            "max_delta_z_aceptado_m": 0.0704489
+          },
+          {
+            "distancia_m": 1,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 322,
+            "completado": false,
+            "d_final_m": 8.6444444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 1,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 50,
+            "completado": false,
+            "d_final_m": 8.7855556,
+            "max_delta_z_aceptado_m": 0.0807201
+          },
+          {
+            "distancia_m": 1,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 115,
+            "completado": false,
+            "d_final_m": 5.7886667,
+            "max_delta_z_aceptado_m": 0.0810038
+          },
+          {
+            "distancia_m": 1,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 38,
+            "completado": false,
+            "d_final_m": 9.1013333,
+            "max_delta_z_aceptado_m": 0.0717083
+          },
+          {
+            "distancia_m": 1.1,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 324,
+            "completado": false,
+            "d_final_m": 8.6994444,
+            "max_delta_z_aceptado_m": 0.0625754
+          },
+          {
+            "distancia_m": 1.1,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 8.7580556,
+            "max_delta_z_aceptado_m": 0.0780018
+          },
+          {
+            "distancia_m": 1.1,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 156,
+            "completado": false,
+            "d_final_m": 8.6586667,
+            "max_delta_z_aceptado_m": 0.0639549
+          },
+          {
+            "distancia_m": 1.1,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 43,
+            "completado": false,
+            "d_final_m": 8.9135556,
+            "max_delta_z_aceptado_m": 0.0866426
+          }
+        ]
+      },
+      {
+        "desde": 0.45,
+        "hasta": 10,
+        "n": 40,
+        "bloqueos": {
+          "marcha": 20,
+          "carrera": 20,
+          "max_delta_z_m": 0.0881109
+        },
+        "fallan": [
+          {
+            "distancia_m": 0.2751,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 269,
+            "completado": false,
+            "d_final_m": 7.1869444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 27,
+            "completado": false,
+            "d_final_m": 9.8873333,
+            "max_delta_z_aceptado_m": 0.0881109
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0699112
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 27,
+            "completado": false,
+            "d_final_m": 9.8873333,
+            "max_delta_z_aceptado_m": 0.0881109
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 269,
+            "completado": false,
+            "d_final_m": 7.1869444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 27,
+            "completado": false,
+            "d_final_m": 9.8873333,
+            "max_delta_z_aceptado_m": 0.0881109
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0699112
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 27,
+            "completado": false,
+            "d_final_m": 9.8873333,
+            "max_delta_z_aceptado_m": 0.0881109
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 268,
+            "completado": false,
+            "d_final_m": 7.1594444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 27,
+            "completado": false,
+            "d_final_m": 9.8873333,
+            "max_delta_z_aceptado_m": 0.0881109
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0699112
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 27,
+            "completado": false,
+            "d_final_m": 9.8873333,
+            "max_delta_z_aceptado_m": 0.0881109
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 294,
+            "completado": false,
+            "d_final_m": 7.8744444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 27,
+            "completado": false,
+            "d_final_m": 9.8873333,
+            "max_delta_z_aceptado_m": 0.0881109
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0677927
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 27,
+            "completado": false,
+            "d_final_m": 9.8873333,
+            "max_delta_z_aceptado_m": 0.0881109
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 294,
+            "completado": false,
+            "d_final_m": 7.8744444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 27,
+            "completado": false,
+            "d_final_m": 9.8873333,
+            "max_delta_z_aceptado_m": 0.0881109
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0677927
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 27,
+            "completado": false,
+            "d_final_m": 9.8873333,
+            "max_delta_z_aceptado_m": 0.0881109
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 293,
+            "completado": false,
+            "d_final_m": 7.8469444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 27,
+            "completado": false,
+            "d_final_m": 9.8873333,
+            "max_delta_z_aceptado_m": 0.0881109
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0677927
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 27,
+            "completado": false,
+            "d_final_m": 9.8873333,
+            "max_delta_z_aceptado_m": 0.0881109
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 296,
+            "completado": false,
+            "d_final_m": 7.9294444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 28,
+            "completado": false,
+            "d_final_m": 9.8685556,
+            "max_delta_z_aceptado_m": 0.0837248
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 55,
+            "completado": false,
+            "d_final_m": 1.6344444,
+            "max_delta_z_aceptado_m": 0.0567185
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 28,
+            "completado": false,
+            "d_final_m": 9.8685556,
+            "max_delta_z_aceptado_m": 0.0837248
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 299,
+            "completado": false,
+            "d_final_m": 8.0119444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 28,
+            "completado": false,
+            "d_final_m": 9.8685556,
+            "max_delta_z_aceptado_m": 0.0837248
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 57,
+            "completado": false,
+            "d_final_m": 1.7543333,
+            "max_delta_z_aceptado_m": 0.0354748
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 28,
+            "completado": false,
+            "d_final_m": 9.8685556,
+            "max_delta_z_aceptado_m": 0.0837248
+          },
+          {
+            "distancia_m": 1,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 322,
+            "completado": false,
+            "d_final_m": 8.6444444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 1,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 28,
+            "completado": false,
+            "d_final_m": 9.8685556,
+            "max_delta_z_aceptado_m": 0.0837248
+          },
+          {
+            "distancia_m": 1,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 115,
+            "completado": false,
+            "d_final_m": 5.7886667,
+            "max_delta_z_aceptado_m": 0.0810038
+          },
+          {
+            "distancia_m": 1,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 28,
+            "completado": false,
+            "d_final_m": 9.8685556,
+            "max_delta_z_aceptado_m": 0.0837248
+          },
+          {
+            "distancia_m": 1.1,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 324,
+            "completado": false,
+            "d_final_m": 8.6994444,
+            "max_delta_z_aceptado_m": 0.0625754
+          },
+          {
+            "distancia_m": 1.1,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 28,
+            "completado": false,
+            "d_final_m": 9.8685556,
+            "max_delta_z_aceptado_m": 0.0568346
+          },
+          {
+            "distancia_m": 1.1,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 156,
+            "completado": false,
+            "d_final_m": 8.6586667,
+            "max_delta_z_aceptado_m": 0.0639549
+          },
+          {
+            "distancia_m": 1.1,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 28,
+            "completado": false,
+            "d_final_m": 9.8685556,
+            "max_delta_z_aceptado_m": 0.0568346
+          }
+        ]
+      }
+    ],
+    "bloqueos": {
+      "marcha": 0,
+      "carrera": 7,
+      "max_delta_z_m": 0.0881395
+    },
+    "pruebas_laterales": [
+      {
+        "distancia_m": 0.2751,
+        "modo": "marcha",
+        "sentido": 1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 5.2544444,
+        "max_delta_z_aceptado_m": 0.0674564
+      },
+      {
+        "distancia_m": 0.2751,
+        "modo": "marcha",
+        "sentido": -1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 2.9955556,
+        "max_delta_z_aceptado_m": 0.0674564
+      },
+      {
+        "distancia_m": 0.2751,
+        "modo": "carrera",
+        "sentido": 1,
+        "pasos": 60,
+        "completado": false,
+        "d_final_m": 4.495,
+        "max_delta_z_aceptado_m": 0.0876969
+      },
+      {
+        "distancia_m": 0.2751,
+        "modo": "carrera",
+        "sentido": -1,
+        "pasos": 45,
+        "completado": false,
+        "d_final_m": 4.5783333,
+        "max_delta_z_aceptado_m": 0.0712832
+      },
+      {
+        "distancia_m": 0.3,
+        "modo": "marcha",
+        "sentido": 1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 5.2544444,
+        "max_delta_z_aceptado_m": 0.0674564
+      },
+      {
+        "distancia_m": 0.3,
+        "modo": "marcha",
+        "sentido": -1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 2.9955556,
+        "max_delta_z_aceptado_m": 0.0674564
+      },
+      {
+        "distancia_m": 0.3,
+        "modo": "carrera",
+        "sentido": 1,
+        "pasos": 60,
+        "completado": false,
+        "d_final_m": 4.495,
+        "max_delta_z_aceptado_m": 0.0541061
+      },
+      {
+        "distancia_m": 0.3,
+        "modo": "carrera",
+        "sentido": -1,
+        "pasos": 45,
+        "completado": false,
+        "d_final_m": 4.5783333,
+        "max_delta_z_aceptado_m": 0.058079
+      },
+      {
+        "distancia_m": 0.35,
+        "modo": "marcha",
+        "sentido": 1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 5.2544444,
+        "max_delta_z_aceptado_m": 0.0674564
+      },
+      {
+        "distancia_m": 0.35,
+        "modo": "marcha",
+        "sentido": -1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 2.9955556,
+        "max_delta_z_aceptado_m": 0.0674564
+      },
+      {
+        "distancia_m": 0.35,
+        "modo": "carrera",
+        "sentido": 1,
+        "pasos": 60,
+        "completado": false,
+        "d_final_m": 4.495,
+        "max_delta_z_aceptado_m": 0.0059507
+      },
+      {
+        "distancia_m": 0.35,
+        "modo": "carrera",
+        "sentido": -1,
+        "pasos": 45,
+        "completado": false,
+        "d_final_m": 4.5783333,
+        "max_delta_z_aceptado_m": 0.058079
+      },
+      {
+        "distancia_m": 0.4,
+        "modo": "marcha",
+        "sentido": 1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 5.2544444,
+        "max_delta_z_aceptado_m": 0.0674564
+      },
+      {
+        "distancia_m": 0.4,
+        "modo": "marcha",
+        "sentido": -1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 2.9955556,
+        "max_delta_z_aceptado_m": 0.0674564
+      },
+      {
+        "distancia_m": 0.4,
+        "modo": "carrera",
+        "sentido": 1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 5.2586667,
+        "max_delta_z_aceptado_m": 0.0881395
+      },
+      {
+        "distancia_m": 0.4,
+        "modo": "carrera",
+        "sentido": -1,
+        "pasos": 45,
+        "completado": false,
+        "d_final_m": 4.5783333,
+        "max_delta_z_aceptado_m": 0.0600817
+      },
+      {
+        "distancia_m": 0.45,
+        "modo": "marcha",
+        "sentido": 1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 5.2544444,
+        "max_delta_z_aceptado_m": 0.0098781
+      },
+      {
+        "distancia_m": 0.45,
+        "modo": "marcha",
+        "sentido": -1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 2.9955556,
+        "max_delta_z_aceptado_m": 0.0151971
+      },
+      {
+        "distancia_m": 0.45,
+        "modo": "carrera",
+        "sentido": 1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 5.2586667,
+        "max_delta_z_aceptado_m": 0.0181575
+      },
+      {
+        "distancia_m": 0.45,
+        "modo": "carrera",
+        "sentido": -1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 2.9913333,
+        "max_delta_z_aceptado_m": 0.0048928
+      },
+      {
+        "distancia_m": 0.5,
+        "modo": "marcha",
+        "sentido": 1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 5.2544444,
+        "max_delta_z_aceptado_m": 0.0045724
+      },
+      {
+        "distancia_m": 0.5,
+        "modo": "marcha",
+        "sentido": -1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 2.9955556,
+        "max_delta_z_aceptado_m": 0.0026418
+      },
+      {
+        "distancia_m": 0.5,
+        "modo": "carrera",
+        "sentido": 1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 5.2586667,
+        "max_delta_z_aceptado_m": 0.0116387
+      },
+      {
+        "distancia_m": 0.5,
+        "modo": "carrera",
+        "sentido": -1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 2.9913333,
+        "max_delta_z_aceptado_m": 0.0050251
+      },
+      {
+        "distancia_m": 0.75,
+        "modo": "marcha",
+        "sentido": 1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 5.2544444,
+        "max_delta_z_aceptado_m": 0.002459
+      },
+      {
+        "distancia_m": 0.75,
+        "modo": "marcha",
+        "sentido": -1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 2.9955556,
+        "max_delta_z_aceptado_m": 0.0023508
+      },
+      {
+        "distancia_m": 0.75,
+        "modo": "carrera",
+        "sentido": 1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 5.2586667,
+        "max_delta_z_aceptado_m": 0.004718
+      },
+      {
+        "distancia_m": 0.75,
+        "modo": "carrera",
+        "sentido": -1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 2.9913333,
+        "max_delta_z_aceptado_m": 0.0037785
+      }
+    ],
+    "adicionales": {
+      "n": 224,
+      "bloqueos": {
+        "marcha": 0,
+        "carrera": 26,
+        "max_delta_z_m": 0.087949
+      }
+    },
+    "acercamientos_transversales": {
+      "n": 282,
+      "entradas_al_lado_bajo": 29,
+      "distancia_minima_al_linde_m": -0.3194444,
+      "casos": [
+        {
+          "distancia_linde_m": 0.35,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0897469
+        },
+        {
+          "distancia_linde_m": 0.4,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0835076
+        },
+        {
+          "distancia_linde_m": 0.45,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0835076
+        },
+        {
+          "distancia_linde_m": 0.5,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0835076
+        },
+        {
+          "distancia_linde_m": 0.55,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0835076
+        },
+        {
+          "distancia_linde_m": 0.6,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0835076
+        },
+        {
+          "distancia_linde_m": 0.65,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0749875
+        },
+        {
+          "distancia_linde_m": 1.35,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0857728
+        },
+        {
+          "distancia_linde_m": 1.4,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0857728
+        },
+        {
+          "distancia_linde_m": 1.45,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0857728
+        },
+        {
+          "distancia_linde_m": 1.5,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0857728
+        },
+        {
+          "distancia_linde_m": 1.55,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0857728
+        },
+        {
+          "distancia_linde_m": 1.6,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0857728
+        },
+        {
+          "distancia_linde_m": 1.65,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0857728
+        },
+        {
+          "distancia_linde_m": 1.7,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0857728
+        },
+        {
+          "distancia_linde_m": 1.75,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0854942
+        },
+        {
+          "distancia_linde_m": 1.8,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0853366
+        },
+        {
+          "distancia_linde_m": 1.85,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0853366
+        },
+        {
+          "distancia_linde_m": 1.9,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0853366
+        },
+        {
+          "distancia_linde_m": 1.95,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0853366
+        },
+        {
+          "distancia_linde_m": 2,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0847564
+        },
+        {
+          "distancia_linde_m": 2.9,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0673129
+        },
+        {
+          "distancia_linde_m": 2.95,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0673129
+        },
+        {
+          "distancia_linde_m": 3,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0673129
+        },
+        {
+          "distancia_linde_m": 3.05,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0768341
+        },
+        {
+          "distancia_linde_m": 4,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0729292
+        },
+        {
+          "distancia_linde_m": 4.05,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0729292
+        },
+        {
+          "distancia_linde_m": 4.1,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0729292
+        },
+        {
+          "distancia_linde_m": 4.15,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0729292
+        }
+      ]
+    },
+    "max_error_apoyos_m": 0.9677600000000268,
+    "cotas_s_470_m": [
+      992.8081555,
+      992.9389149,
+      993.0696744,
+      993.5273325,
+      993.8141318
+    ]
+  },
+  "primer_ensayo": {
+    "controlCP": [
+      {
+        "desde": 0.45,
+        "hasta": 1.1,
+        "n": 40,
+        "bloqueos": {
+          "marcha": 0,
+          "carrera": 0,
+          "max_delta_z_m": 0.0804695
+        },
+        "fallan": []
+      },
+      {
+        "desde": 0.45,
+        "hasta": 2.2,
+        "n": 40,
+        "bloqueos": {
+          "marcha": 0,
+          "carrera": 13,
+          "max_delta_z_m": 0.0882535
+        },
+        "fallan": [
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0804695
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 56,
+            "completado": false,
+            "d_final_m": 0.9563333,
+            "max_delta_z_aceptado_m": 0.0822933
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0742795
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 57,
+            "completado": false,
+            "d_final_m": 0.8956667,
+            "max_delta_z_aceptado_m": 0.0822933
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0618996
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 59,
+            "completado": false,
+            "d_final_m": 0.77,
+            "max_delta_z_aceptado_m": 0.0822933
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0451455
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0463996
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0463996
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 39,
+            "completado": false,
+            "d_final_m": 1.7666667,
+            "max_delta_z_aceptado_m": 0.0882535
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 55,
+            "completado": false,
+            "d_final_m": 1.6344444,
+            "max_delta_z_aceptado_m": 0.0401294
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 39,
+            "completado": false,
+            "d_final_m": 1.7666667,
+            "max_delta_z_aceptado_m": 0.0882535
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 57,
+            "completado": false,
+            "d_final_m": 1.7543333,
+            "max_delta_z_aceptado_m": 0.0354748
+          }
+        ]
+      },
+      {
+        "desde": 0.45,
+        "hasta": 4.5,
+        "n": 40,
+        "bloqueos": {
+          "marcha": 0,
+          "carrera": 16,
+          "max_delta_z_m": 0.0899285
+        },
+        "fallan": [
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0804695
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 45,
+            "completado": false,
+            "d_final_m": 3.8283333,
+            "max_delta_z_aceptado_m": 0.0543252
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0742795
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 45,
+            "completado": false,
+            "d_final_m": 3.8283333,
+            "max_delta_z_aceptado_m": 0.053523
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0618996
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 45,
+            "completado": false,
+            "d_final_m": 3.8283333,
+            "max_delta_z_aceptado_m": 0.053523
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0451455
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 57,
+            "completado": false,
+            "d_final_m": 3.1956667,
+            "max_delta_z_aceptado_m": 0.0899285
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0463996
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 57,
+            "completado": false,
+            "d_final_m": 3.1956667,
+            "max_delta_z_aceptado_m": 0.0649442
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0463996
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 56,
+            "completado": false,
+            "d_final_m": 3.2563333,
+            "max_delta_z_aceptado_m": 0.0625502
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 55,
+            "completado": false,
+            "d_final_m": 1.6344444,
+            "max_delta_z_aceptado_m": 0.0401294
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 55,
+            "completado": false,
+            "d_final_m": 3.3155556,
+            "max_delta_z_aceptado_m": 0.064791
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 57,
+            "completado": false,
+            "d_final_m": 1.7543333,
+            "max_delta_z_aceptado_m": 0.0354748
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 59,
+            "completado": false,
+            "d_final_m": 3.07,
+            "max_delta_z_aceptado_m": 0.067608
+          }
+        ]
+      },
+      {
+        "desde": 0.45,
+        "hasta": 6.5,
+        "n": 40,
+        "bloqueos": {
+          "marcha": 0,
+          "carrera": 18,
+          "max_delta_z_m": 0.0890004
+        },
+        "fallan": [
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0804695
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 45,
+            "completado": false,
+            "d_final_m": 5.8283333,
+            "max_delta_z_aceptado_m": 0.0890004
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0742795
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 45,
+            "completado": false,
+            "d_final_m": 5.8283333,
+            "max_delta_z_aceptado_m": 0.0890004
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0618996
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 45,
+            "completado": false,
+            "d_final_m": 5.8283333,
+            "max_delta_z_aceptado_m": 0.0890004
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0451455
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 45,
+            "completado": false,
+            "d_final_m": 5.8283333,
+            "max_delta_z_aceptado_m": 0.0890004
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0463996
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 41,
+            "completado": false,
+            "d_final_m": 5.993,
+            "max_delta_z_aceptado_m": 0.0631346
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0463996
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 41,
+            "completado": false,
+            "d_final_m": 5.993,
+            "max_delta_z_aceptado_m": 0.0737132
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 55,
+            "completado": false,
+            "d_final_m": 1.6344444,
+            "max_delta_z_aceptado_m": 0.0401294
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 43,
+            "completado": false,
+            "d_final_m": 5.9135556,
+            "max_delta_z_aceptado_m": 0.0796103
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 57,
+            "completado": false,
+            "d_final_m": 1.7543333,
+            "max_delta_z_aceptado_m": 0.0354748
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 44,
+            "completado": false,
+            "d_final_m": 5.8716667,
+            "max_delta_z_aceptado_m": 0.0825588
+          },
+          {
+            "distancia_m": 1,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 115,
+            "completado": false,
+            "d_final_m": 5.7886667,
+            "max_delta_z_aceptado_m": 0.0810038
+          },
+          {
+            "distancia_m": 1,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 45,
+            "completado": false,
+            "d_final_m": 5.8283333,
+            "max_delta_z_aceptado_m": 0.0855073
+          }
+        ]
+      },
+      {
+        "desde": 0.45,
+        "hasta": 7.13,
+        "n": 40,
+        "bloqueos": {
+          "marcha": 0,
+          "carrera": 18,
+          "max_delta_z_m": 0.0883565
+        },
+        "fallan": [
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0804695
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 37,
+            "completado": false,
+            "d_final_m": 6.7645556,
+            "max_delta_z_aceptado_m": 0.0883565
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0742795
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 37,
+            "completado": false,
+            "d_final_m": 6.7645556,
+            "max_delta_z_aceptado_m": 0.0883565
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0618996
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 37,
+            "completado": false,
+            "d_final_m": 6.7645556,
+            "max_delta_z_aceptado_m": 0.0675724
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0451455
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 37,
+            "completado": false,
+            "d_final_m": 6.7645556,
+            "max_delta_z_aceptado_m": 0.0374348
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0463996
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 38,
+            "completado": false,
+            "d_final_m": 6.7313333,
+            "max_delta_z_aceptado_m": 0.0768826
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0463996
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 38,
+            "completado": false,
+            "d_final_m": 6.7313333,
+            "max_delta_z_aceptado_m": 0.046745
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 55,
+            "completado": false,
+            "d_final_m": 1.6344444,
+            "max_delta_z_aceptado_m": 0.0401294
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 45,
+            "completado": false,
+            "d_final_m": 6.4583333,
+            "max_delta_z_aceptado_m": 0.037711
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 57,
+            "completado": false,
+            "d_final_m": 1.7543333,
+            "max_delta_z_aceptado_m": 0.0354748
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 6.168,
+            "max_delta_z_aceptado_m": 0.0460666
+          },
+          {
+            "distancia_m": 1,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 115,
+            "completado": false,
+            "d_final_m": 5.7886667,
+            "max_delta_z_aceptado_m": 0.0810038
+          },
+          {
+            "distancia_m": 1,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 54,
+            "completado": false,
+            "d_final_m": 6.0033333,
+            "max_delta_z_aceptado_m": 0.0287322
+          }
+        ]
+      },
+      {
+        "desde": 0.45,
+        "hasta": 7.6,
+        "n": 40,
+        "bloqueos": {
+          "marcha": 6,
+          "carrera": 18,
+          "max_delta_z_m": 0.0897136
+        },
+        "fallan": [
+          {
+            "distancia_m": 0.2751,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 269,
+            "completado": false,
+            "d_final_m": 7.1869444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 34,
+            "completado": false,
+            "d_final_m": 7.3255556,
+            "max_delta_z_aceptado_m": 0.0758384
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0804695
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 34,
+            "completado": false,
+            "d_final_m": 7.3255556,
+            "max_delta_z_aceptado_m": 0.0758384
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 269,
+            "completado": false,
+            "d_final_m": 7.1869444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 36,
+            "completado": false,
+            "d_final_m": 7.2705556,
+            "max_delta_z_aceptado_m": 0.0835127
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0742795
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 35,
+            "completado": false,
+            "d_final_m": 7.2966667,
+            "max_delta_z_aceptado_m": 0.0780118
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 268,
+            "completado": false,
+            "d_final_m": 7.1594444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 39,
+            "completado": false,
+            "d_final_m": 7.1880556,
+            "max_delta_z_aceptado_m": 0.0766047
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0618996
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 38,
+            "completado": false,
+            "d_final_m": 7.2013333,
+            "max_delta_z_aceptado_m": 0.0897136
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0451455
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 38,
+            "completado": false,
+            "d_final_m": 7.2013333,
+            "max_delta_z_aceptado_m": 0.0897136
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0463996
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 49,
+            "completado": false,
+            "d_final_m": 6.7405556,
+            "max_delta_z_aceptado_m": 0.0897136
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0463996
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 49,
+            "completado": false,
+            "d_final_m": 6.7405556,
+            "max_delta_z_aceptado_m": 0.085813
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 55,
+            "completado": false,
+            "d_final_m": 1.6344444,
+            "max_delta_z_aceptado_m": 0.0401294
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 54,
+            "completado": false,
+            "d_final_m": 6.4733333,
+            "max_delta_z_aceptado_m": 0.067395
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 57,
+            "completado": false,
+            "d_final_m": 1.7543333,
+            "max_delta_z_aceptado_m": 0.0354748
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 59,
+            "completado": false,
+            "d_final_m": 6.17,
+            "max_delta_z_aceptado_m": 0.0556686
+          },
+          {
+            "distancia_m": 1,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 115,
+            "completado": false,
+            "d_final_m": 5.7886667,
+            "max_delta_z_aceptado_m": 0.0810038
+          },
+          {
+            "distancia_m": 1,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 62,
+            "completado": false,
+            "d_final_m": 5.9706667,
+            "max_delta_z_aceptado_m": 0.0765114
+          }
+        ]
+      },
+      {
+        "desde": 0.45,
+        "hasta": 8,
+        "n": 40,
+        "bloqueos": {
+          "marcha": 9,
+          "carrera": 18,
+          "max_delta_z_m": 0.0886865
+        },
+        "fallan": [
+          {
+            "distancia_m": 0.2751,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 269,
+            "completado": false,
+            "d_final_m": 7.1869444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 49,
+            "completado": false,
+            "d_final_m": 7.3130556,
+            "max_delta_z_aceptado_m": 0.0858379
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0804695
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 37,
+            "completado": false,
+            "d_final_m": 7.6345556,
+            "max_delta_z_aceptado_m": 0.0864616
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 269,
+            "completado": false,
+            "d_final_m": 7.1869444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 50,
+            "completado": false,
+            "d_final_m": 7.2855556,
+            "max_delta_z_aceptado_m": 0.0750615
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0742795
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 37,
+            "completado": false,
+            "d_final_m": 7.6345556,
+            "max_delta_z_aceptado_m": 0.0867377
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 268,
+            "completado": false,
+            "d_final_m": 7.1594444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0618996
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 37,
+            "completado": false,
+            "d_final_m": 7.6345556,
+            "max_delta_z_aceptado_m": 0.0867377
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 294,
+            "completado": false,
+            "d_final_m": 7.8744444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0451455
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 37,
+            "completado": false,
+            "d_final_m": 7.6345556,
+            "max_delta_z_aceptado_m": 0.0867377
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 294,
+            "completado": false,
+            "d_final_m": 7.8744444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0463996
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 37,
+            "completado": false,
+            "d_final_m": 7.6345556,
+            "max_delta_z_aceptado_m": 0.0868411
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 293,
+            "completado": false,
+            "d_final_m": 7.8469444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0463996
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 37,
+            "completado": false,
+            "d_final_m": 7.6995556,
+            "max_delta_z_aceptado_m": 0.0886865
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 296,
+            "completado": false,
+            "d_final_m": 7.9294444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 55,
+            "completado": false,
+            "d_final_m": 1.6344444,
+            "max_delta_z_aceptado_m": 0.0401294
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 41,
+            "completado": false,
+            "d_final_m": 7.493,
+            "max_delta_z_aceptado_m": 0.0611201
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 57,
+            "completado": false,
+            "d_final_m": 1.7543333,
+            "max_delta_z_aceptado_m": 0.0354748
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 65,
+            "completado": false,
+            "d_final_m": 6.1613333,
+            "max_delta_z_aceptado_m": 0.0700347
+          },
+          {
+            "distancia_m": 1,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 115,
+            "completado": false,
+            "d_final_m": 5.7886667,
+            "max_delta_z_aceptado_m": 0.0810038
+          },
+          {
+            "distancia_m": 1,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 67,
+            "completado": false,
+            "d_final_m": 6.0213333,
+            "max_delta_z_aceptado_m": 0.0525384
+          }
+        ]
+      },
+      {
+        "desde": 0.45,
+        "hasta": 8.5,
+        "n": 40,
+        "bloqueos": {
+          "marcha": 16,
+          "carrera": 18,
+          "max_delta_z_m": 0.089578
+        },
+        "fallan": [
+          {
+            "distancia_m": 0.2751,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 269,
+            "completado": false,
+            "d_final_m": 7.1869444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 34,
+            "completado": false,
+            "d_final_m": 8.2255556,
+            "max_delta_z_aceptado_m": 0.0414046
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0804695
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 34,
+            "completado": false,
+            "d_final_m": 8.2255556,
+            "max_delta_z_aceptado_m": 0.0414046
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 269,
+            "completado": false,
+            "d_final_m": 7.1869444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 33,
+            "completado": false,
+            "d_final_m": 8.253,
+            "max_delta_z_aceptado_m": 0.0477745
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0742795
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 33,
+            "completado": false,
+            "d_final_m": 8.253,
+            "max_delta_z_aceptado_m": 0.0477745
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 268,
+            "completado": false,
+            "d_final_m": 7.1594444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 33,
+            "completado": false,
+            "d_final_m": 8.253,
+            "max_delta_z_aceptado_m": 0.0541445
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0618996
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 33,
+            "completado": false,
+            "d_final_m": 8.253,
+            "max_delta_z_aceptado_m": 0.0541445
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 294,
+            "completado": false,
+            "d_final_m": 7.8744444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 34,
+            "completado": false,
+            "d_final_m": 8.2255556,
+            "max_delta_z_aceptado_m": 0.0732911
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0451455
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 34,
+            "completado": false,
+            "d_final_m": 8.2255556,
+            "max_delta_z_aceptado_m": 0.0732911
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 294,
+            "completado": false,
+            "d_final_m": 7.8744444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 34,
+            "completado": false,
+            "d_final_m": 8.2255556,
+            "max_delta_z_aceptado_m": 0.0732911
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0463996
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 34,
+            "completado": false,
+            "d_final_m": 8.2255556,
+            "max_delta_z_aceptado_m": 0.0732911
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 293,
+            "completado": false,
+            "d_final_m": 7.8469444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 35,
+            "completado": false,
+            "d_final_m": 8.1980556,
+            "max_delta_z_aceptado_m": 0.0773628
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0463996
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 35,
+            "completado": false,
+            "d_final_m": 8.1966667,
+            "max_delta_z_aceptado_m": 0.0773628
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 296,
+            "completado": false,
+            "d_final_m": 7.9294444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 37,
+            "completado": false,
+            "d_final_m": 8.1430556,
+            "max_delta_z_aceptado_m": 0.0775194
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 55,
+            "completado": false,
+            "d_final_m": 1.6344444,
+            "max_delta_z_aceptado_m": 0.0401294
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 37,
+            "completado": false,
+            "d_final_m": 8.1345556,
+            "max_delta_z_aceptado_m": 0.0855063
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 299,
+            "completado": false,
+            "d_final_m": 8.0119444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 39,
+            "completado": false,
+            "d_final_m": 8.0880556,
+            "max_delta_z_aceptado_m": 0.0775194
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 57,
+            "completado": false,
+            "d_final_m": 1.7543333,
+            "max_delta_z_aceptado_m": 0.0354748
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 42,
+            "completado": false,
+            "d_final_m": 8.0955556,
+            "max_delta_z_aceptado_m": 0.089578
+          },
+          {
+            "distancia_m": 1,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 115,
+            "completado": false,
+            "d_final_m": 5.7886667,
+            "max_delta_z_aceptado_m": 0.0810038
+          },
+          {
+            "distancia_m": 1,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 74,
+            "completado": false,
+            "d_final_m": 6.0313333,
+            "max_delta_z_aceptado_m": 0.0429398
+          }
+        ]
+      },
+      {
+        "desde": 0.45,
+        "hasta": 9,
+        "n": 40,
+        "bloqueos": {
+          "marcha": 20,
+          "carrera": 20,
+          "max_delta_z_m": 0.0899216
+        },
+        "fallan": [
+          {
+            "distancia_m": 0.2751,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 269,
+            "completado": false,
+            "d_final_m": 7.1869444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 31,
+            "completado": false,
+            "d_final_m": 8.8035556,
+            "max_delta_z_aceptado_m": 0.0089263
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0804695
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 31,
+            "completado": false,
+            "d_final_m": 8.8035556,
+            "max_delta_z_aceptado_m": 0.0089263
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 269,
+            "completado": false,
+            "d_final_m": 7.1869444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 31,
+            "completado": false,
+            "d_final_m": 8.8035556,
+            "max_delta_z_aceptado_m": 0.0586433
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0742795
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 31,
+            "completado": false,
+            "d_final_m": 8.8035556,
+            "max_delta_z_aceptado_m": 0.0586433
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 268,
+            "completado": false,
+            "d_final_m": 7.1594444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 30,
+            "completado": false,
+            "d_final_m": 8.8266667,
+            "max_delta_z_aceptado_m": 0.0800386
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0618996
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 30,
+            "completado": false,
+            "d_final_m": 8.8266667,
+            "max_delta_z_aceptado_m": 0.0800386
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 294,
+            "completado": false,
+            "d_final_m": 7.8744444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 29,
+            "completado": false,
+            "d_final_m": 8.8483333,
+            "max_delta_z_aceptado_m": 0.0899216
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0451455
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 29,
+            "completado": false,
+            "d_final_m": 8.8483333,
+            "max_delta_z_aceptado_m": 0.0899216
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 294,
+            "completado": false,
+            "d_final_m": 7.8744444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 29,
+            "completado": false,
+            "d_final_m": 8.8483333,
+            "max_delta_z_aceptado_m": 0.0899216
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0463996
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 29,
+            "completado": false,
+            "d_final_m": 8.8483333,
+            "max_delta_z_aceptado_m": 0.0899216
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 293,
+            "completado": false,
+            "d_final_m": 7.8469444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 29,
+            "completado": false,
+            "d_final_m": 8.8483333,
+            "max_delta_z_aceptado_m": 0.0899216
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0463996
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 29,
+            "completado": false,
+            "d_final_m": 8.8483333,
+            "max_delta_z_aceptado_m": 0.0899216
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 296,
+            "completado": false,
+            "d_final_m": 7.9294444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 28,
+            "completado": false,
+            "d_final_m": 8.8685556,
+            "max_delta_z_aceptado_m": 0.0491647
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 55,
+            "completado": false,
+            "d_final_m": 1.6344444,
+            "max_delta_z_aceptado_m": 0.0401294
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 28,
+            "completado": false,
+            "d_final_m": 8.8685556,
+            "max_delta_z_aceptado_m": 0.0491647
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 299,
+            "completado": false,
+            "d_final_m": 8.0119444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 30,
+            "completado": false,
+            "d_final_m": 8.8266667,
+            "max_delta_z_aceptado_m": 0.0573589
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 57,
+            "completado": false,
+            "d_final_m": 1.7543333,
+            "max_delta_z_aceptado_m": 0.0354748
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 30,
+            "completado": false,
+            "d_final_m": 8.8266667,
+            "max_delta_z_aceptado_m": 0.0573589
+          },
+          {
+            "distancia_m": 1,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 322,
+            "completado": false,
+            "d_final_m": 8.6444444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 1,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 31,
+            "completado": false,
+            "d_final_m": 8.8035556,
+            "max_delta_z_aceptado_m": 0.0614559
+          },
+          {
+            "distancia_m": 1,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 115,
+            "completado": false,
+            "d_final_m": 5.7886667,
+            "max_delta_z_aceptado_m": 0.0810038
+          },
+          {
+            "distancia_m": 1,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 31,
+            "completado": false,
+            "d_final_m": 8.8035556,
+            "max_delta_z_aceptado_m": 0.0614559
+          },
+          {
+            "distancia_m": 1.1,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 324,
+            "completado": false,
+            "d_final_m": 8.6994444,
+            "max_delta_z_aceptado_m": 0.0625754
+          },
+          {
+            "distancia_m": 1.1,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 32,
+            "completado": false,
+            "d_final_m": 8.779,
+            "max_delta_z_aceptado_m": 0.0696501
+          },
+          {
+            "distancia_m": 1.1,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 156,
+            "completado": false,
+            "d_final_m": 8.6586667,
+            "max_delta_z_aceptado_m": 0.0639549
+          },
+          {
+            "distancia_m": 1.1,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 32,
+            "completado": false,
+            "d_final_m": 8.779,
+            "max_delta_z_aceptado_m": 0.0696501
+          }
+        ]
+      },
+      {
+        "desde": 0.45,
+        "hasta": 9.5,
+        "n": 40,
+        "bloqueos": {
+          "marcha": 20,
+          "carrera": 20,
+          "max_delta_z_m": 0.0866426
+        },
+        "fallan": [
+          {
+            "distancia_m": 0.2751,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 269,
+            "completado": false,
+            "d_final_m": 7.1869444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 50,
+            "completado": false,
+            "d_final_m": 8.7855556,
+            "max_delta_z_aceptado_m": 0.0780126
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0804695
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 46,
+            "completado": false,
+            "d_final_m": 8.7835556,
+            "max_delta_z_aceptado_m": 0.0806117
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 269,
+            "completado": false,
+            "d_final_m": 7.1869444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 49,
+            "completado": false,
+            "d_final_m": 8.8130556,
+            "max_delta_z_aceptado_m": 0.0470449
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0742795
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 45,
+            "completado": false,
+            "d_final_m": 8.8283333,
+            "max_delta_z_aceptado_m": 0.0470449
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 268,
+            "completado": false,
+            "d_final_m": 7.1594444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 48,
+            "completado": false,
+            "d_final_m": 8.8405556,
+            "max_delta_z_aceptado_m": 0.0455302
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0618996
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 45,
+            "completado": false,
+            "d_final_m": 8.8283333,
+            "max_delta_z_aceptado_m": 0.0630146
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 294,
+            "completado": false,
+            "d_final_m": 7.8744444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 47,
+            "completado": false,
+            "d_final_m": 8.8680556,
+            "max_delta_z_aceptado_m": 0.0509898
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0451455
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 44,
+            "completado": false,
+            "d_final_m": 8.8716667,
+            "max_delta_z_aceptado_m": 0.053565
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 294,
+            "completado": false,
+            "d_final_m": 7.8744444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 46,
+            "completado": false,
+            "d_final_m": 8.8955556,
+            "max_delta_z_aceptado_m": 0.0509898
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0463996
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 43,
+            "completado": false,
+            "d_final_m": 8.9135556,
+            "max_delta_z_aceptado_m": 0.0615997
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 293,
+            "completado": false,
+            "d_final_m": 7.8469444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 45,
+            "completado": false,
+            "d_final_m": 8.9230556,
+            "max_delta_z_aceptado_m": 0.0509898
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0463996
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 43,
+            "completado": false,
+            "d_final_m": 8.9135556,
+            "max_delta_z_aceptado_m": 0.0669562
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 296,
+            "completado": false,
+            "d_final_m": 7.9294444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 47,
+            "completado": false,
+            "d_final_m": 8.8680556,
+            "max_delta_z_aceptado_m": 0.0780018
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 55,
+            "completado": false,
+            "d_final_m": 1.6344444,
+            "max_delta_z_aceptado_m": 0.0401294
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 39,
+            "completado": false,
+            "d_final_m": 9.0666667,
+            "max_delta_z_aceptado_m": 0.064278
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 299,
+            "completado": false,
+            "d_final_m": 8.0119444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 48,
+            "completado": false,
+            "d_final_m": 8.8405556,
+            "max_delta_z_aceptado_m": 0.0780018
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 57,
+            "completado": false,
+            "d_final_m": 1.7543333,
+            "max_delta_z_aceptado_m": 0.0354748
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 37,
+            "completado": false,
+            "d_final_m": 9.1345556,
+            "max_delta_z_aceptado_m": 0.0704489
+          },
+          {
+            "distancia_m": 1,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 322,
+            "completado": false,
+            "d_final_m": 8.6444444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 1,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 50,
+            "completado": false,
+            "d_final_m": 8.7855556,
+            "max_delta_z_aceptado_m": 0.0807201
+          },
+          {
+            "distancia_m": 1,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 115,
+            "completado": false,
+            "d_final_m": 5.7886667,
+            "max_delta_z_aceptado_m": 0.0810038
+          },
+          {
+            "distancia_m": 1,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 38,
+            "completado": false,
+            "d_final_m": 9.1013333,
+            "max_delta_z_aceptado_m": 0.0717083
+          },
+          {
+            "distancia_m": 1.1,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 324,
+            "completado": false,
+            "d_final_m": 8.6994444,
+            "max_delta_z_aceptado_m": 0.0625754
+          },
+          {
+            "distancia_m": 1.1,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 8.7580556,
+            "max_delta_z_aceptado_m": 0.0780018
+          },
+          {
+            "distancia_m": 1.1,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 156,
+            "completado": false,
+            "d_final_m": 8.6586667,
+            "max_delta_z_aceptado_m": 0.0639549
+          },
+          {
+            "distancia_m": 1.1,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 43,
+            "completado": false,
+            "d_final_m": 8.9135556,
+            "max_delta_z_aceptado_m": 0.0866426
+          }
+        ]
+      },
+      {
+        "desde": 0.45,
+        "hasta": 10,
+        "n": 40,
+        "bloqueos": {
+          "marcha": 20,
+          "carrera": 20,
+          "max_delta_z_m": 0.0881109
+        },
+        "fallan": [
+          {
+            "distancia_m": 0.2751,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 269,
+            "completado": false,
+            "d_final_m": 7.1869444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 27,
+            "completado": false,
+            "d_final_m": 9.8873333,
+            "max_delta_z_aceptado_m": 0.0881109
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0804695
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 27,
+            "completado": false,
+            "d_final_m": 9.8873333,
+            "max_delta_z_aceptado_m": 0.0881109
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 269,
+            "completado": false,
+            "d_final_m": 7.1869444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 27,
+            "completado": false,
+            "d_final_m": 9.8873333,
+            "max_delta_z_aceptado_m": 0.0881109
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 51,
+            "completado": false,
+            "d_final_m": 1.412,
+            "max_delta_z_aceptado_m": 0.0742795
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 27,
+            "completado": false,
+            "d_final_m": 9.8873333,
+            "max_delta_z_aceptado_m": 0.0881109
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 268,
+            "completado": false,
+            "d_final_m": 7.1594444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 27,
+            "completado": false,
+            "d_final_m": 9.8873333,
+            "max_delta_z_aceptado_m": 0.0881109
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0618996
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 27,
+            "completado": false,
+            "d_final_m": 9.8873333,
+            "max_delta_z_aceptado_m": 0.0881109
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 294,
+            "completado": false,
+            "d_final_m": 7.8744444,
+            "max_delta_z_aceptado_m": 0.086065
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 27,
+            "completado": false,
+            "d_final_m": 9.8873333,
+            "max_delta_z_aceptado_m": 0.0881109
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 52,
+            "completado": false,
+            "d_final_m": 1.4654444,
+            "max_delta_z_aceptado_m": 0.0451455
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 27,
+            "completado": false,
+            "d_final_m": 9.8873333,
+            "max_delta_z_aceptado_m": 0.0881109
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 294,
+            "completado": false,
+            "d_final_m": 7.8744444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 27,
+            "completado": false,
+            "d_final_m": 9.8873333,
+            "max_delta_z_aceptado_m": 0.0881109
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0463996
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 27,
+            "completado": false,
+            "d_final_m": 9.8873333,
+            "max_delta_z_aceptado_m": 0.0881109
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 293,
+            "completado": false,
+            "d_final_m": 7.8469444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 27,
+            "completado": false,
+            "d_final_m": 9.8873333,
+            "max_delta_z_aceptado_m": 0.0881109
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 53,
+            "completado": false,
+            "d_final_m": 1.5203333,
+            "max_delta_z_aceptado_m": 0.0463996
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 27,
+            "completado": false,
+            "d_final_m": 9.8873333,
+            "max_delta_z_aceptado_m": 0.0881109
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 296,
+            "completado": false,
+            "d_final_m": 7.9294444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 28,
+            "completado": false,
+            "d_final_m": 9.8685556,
+            "max_delta_z_aceptado_m": 0.0837248
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 55,
+            "completado": false,
+            "d_final_m": 1.6344444,
+            "max_delta_z_aceptado_m": 0.0401294
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 28,
+            "completado": false,
+            "d_final_m": 9.8685556,
+            "max_delta_z_aceptado_m": 0.0837248
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 299,
+            "completado": false,
+            "d_final_m": 8.0119444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 28,
+            "completado": false,
+            "d_final_m": 9.8685556,
+            "max_delta_z_aceptado_m": 0.0837248
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 57,
+            "completado": false,
+            "d_final_m": 1.7543333,
+            "max_delta_z_aceptado_m": 0.0354748
+          },
+          {
+            "distancia_m": 0.9,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 28,
+            "completado": false,
+            "d_final_m": 9.8685556,
+            "max_delta_z_aceptado_m": 0.0837248
+          },
+          {
+            "distancia_m": 1,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 322,
+            "completado": false,
+            "d_final_m": 8.6444444,
+            "max_delta_z_aceptado_m": 0.0842279
+          },
+          {
+            "distancia_m": 1,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 28,
+            "completado": false,
+            "d_final_m": 9.8685556,
+            "max_delta_z_aceptado_m": 0.0837248
+          },
+          {
+            "distancia_m": 1,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 115,
+            "completado": false,
+            "d_final_m": 5.7886667,
+            "max_delta_z_aceptado_m": 0.0810038
+          },
+          {
+            "distancia_m": 1,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 28,
+            "completado": false,
+            "d_final_m": 9.8685556,
+            "max_delta_z_aceptado_m": 0.0837248
+          },
+          {
+            "distancia_m": 1.1,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 324,
+            "completado": false,
+            "d_final_m": 8.6994444,
+            "max_delta_z_aceptado_m": 0.0625754
+          },
+          {
+            "distancia_m": 1.1,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 28,
+            "completado": false,
+            "d_final_m": 9.8685556,
+            "max_delta_z_aceptado_m": 0.0568346
+          },
+          {
+            "distancia_m": 1.1,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 156,
+            "completado": false,
+            "d_final_m": 8.6586667,
+            "max_delta_z_aceptado_m": 0.0639549
+          },
+          {
+            "distancia_m": 1.1,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 28,
+            "completado": false,
+            "d_final_m": 9.8685556,
+            "max_delta_z_aceptado_m": 0.0568346
+          }
+        ]
+      }
+    ],
+    "bloqueos": {
+      "marcha": 0,
+      "carrera": 0,
+      "max_delta_z_m": 0.008725
+    },
+    "pruebas_laterales": [
+      {
+        "distancia_m": 0.2751,
+        "modo": "marcha",
+        "sentido": 1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 5.2544444,
+        "max_delta_z_aceptado_m": 0.0034606
+      },
+      {
+        "distancia_m": 0.2751,
+        "modo": "marcha",
+        "sentido": -1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 2.9955556,
+        "max_delta_z_aceptado_m": 0.0034606
+      },
+      {
+        "distancia_m": 0.2751,
+        "modo": "carrera",
+        "sentido": 1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 5.2586667,
+        "max_delta_z_aceptado_m": 0.0081797
+      },
+      {
+        "distancia_m": 0.2751,
+        "modo": "carrera",
+        "sentido": -1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 2.9913333,
+        "max_delta_z_aceptado_m": 0.006362
+      },
+      {
+        "distancia_m": 0.3,
+        "modo": "marcha",
+        "sentido": 1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 5.2544444,
+        "max_delta_z_aceptado_m": 0.0034606
+      },
+      {
+        "distancia_m": 0.3,
+        "modo": "marcha",
+        "sentido": -1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 2.9955556,
+        "max_delta_z_aceptado_m": 0.0034606
+      },
+      {
+        "distancia_m": 0.3,
+        "modo": "carrera",
+        "sentido": 1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 5.2586667,
+        "max_delta_z_aceptado_m": 0.0081797
+      },
+      {
+        "distancia_m": 0.3,
+        "modo": "carrera",
+        "sentido": -1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 2.9913333,
+        "max_delta_z_aceptado_m": 0.006362
+      },
+      {
+        "distancia_m": 0.35,
+        "modo": "marcha",
+        "sentido": 1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 5.2544444,
+        "max_delta_z_aceptado_m": 0.0034606
+      },
+      {
+        "distancia_m": 0.35,
+        "modo": "marcha",
+        "sentido": -1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 2.9955556,
+        "max_delta_z_aceptado_m": 0.0034606
+      },
+      {
+        "distancia_m": 0.35,
+        "modo": "carrera",
+        "sentido": 1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 5.2586667,
+        "max_delta_z_aceptado_m": 0.0083614
+      },
+      {
+        "distancia_m": 0.35,
+        "modo": "carrera",
+        "sentido": -1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 2.9913333,
+        "max_delta_z_aceptado_m": 0.006362
+      },
+      {
+        "distancia_m": 0.4,
+        "modo": "marcha",
+        "sentido": 1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 5.2544444,
+        "max_delta_z_aceptado_m": 0.0034606
+      },
+      {
+        "distancia_m": 0.4,
+        "modo": "marcha",
+        "sentido": -1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 2.9955556,
+        "max_delta_z_aceptado_m": 0.0034606
+      },
+      {
+        "distancia_m": 0.4,
+        "modo": "carrera",
+        "sentido": 1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 5.2586667,
+        "max_delta_z_aceptado_m": 0.0083614
+      },
+      {
+        "distancia_m": 0.4,
+        "modo": "carrera",
+        "sentido": -1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 2.9913333,
+        "max_delta_z_aceptado_m": 0.006362
+      },
+      {
+        "distancia_m": 0.45,
+        "modo": "marcha",
+        "sentido": 1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 5.2544444,
+        "max_delta_z_aceptado_m": 0.0034606
+      },
+      {
+        "distancia_m": 0.45,
+        "modo": "marcha",
+        "sentido": -1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 2.9955556,
+        "max_delta_z_aceptado_m": 0.0034606
+      },
+      {
+        "distancia_m": 0.45,
+        "modo": "carrera",
+        "sentido": 1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 5.2586667,
+        "max_delta_z_aceptado_m": 0.0085432
+      },
+      {
+        "distancia_m": 0.45,
+        "modo": "carrera",
+        "sentido": -1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 2.9913333,
+        "max_delta_z_aceptado_m": 0.006362
+      },
+      {
+        "distancia_m": 0.5,
+        "modo": "marcha",
+        "sentido": 1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 5.2544444,
+        "max_delta_z_aceptado_m": 0.0034606
+      },
+      {
+        "distancia_m": 0.5,
+        "modo": "marcha",
+        "sentido": -1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 2.9955556,
+        "max_delta_z_aceptado_m": 0.0034606
+      },
+      {
+        "distancia_m": 0.5,
+        "modo": "carrera",
+        "sentido": 1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 5.2586667,
+        "max_delta_z_aceptado_m": 0.008725
+      },
+      {
+        "distancia_m": 0.5,
+        "modo": "carrera",
+        "sentido": -1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 2.9913333,
+        "max_delta_z_aceptado_m": 0.006362
+      },
+      {
+        "distancia_m": 0.75,
+        "modo": "marcha",
+        "sentido": 1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 5.2544444,
+        "max_delta_z_aceptado_m": 0.0034679
+      },
+      {
+        "distancia_m": 0.75,
+        "modo": "marcha",
+        "sentido": -1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 2.9955556,
+        "max_delta_z_aceptado_m": 0.0023508
+      },
+      {
+        "distancia_m": 0.75,
+        "modo": "carrera",
+        "sentido": 1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 5.2586667,
+        "max_delta_z_aceptado_m": 0.0085358
+      },
+      {
+        "distancia_m": 0.75,
+        "modo": "carrera",
+        "sentido": -1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 2.9913333,
+        "max_delta_z_aceptado_m": 0.0035764
+      }
+    ],
+    "adicionales": {
+      "n": 224,
+      "bloqueos": {
+        "marcha": 0,
+        "carrera": 0,
+        "max_delta_z_m": 0.0098466
+      }
+    },
+    "acercamientos_transversales": {
+      "n": 282,
+      "entradas_al_lado_bajo": 22,
+      "distancia_minima_al_linde_m": -0.3194444,
+      "casos": [
+        {
+          "distancia_linde_m": 1.35,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0857728
+        },
+        {
+          "distancia_linde_m": 1.4,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0857728
+        },
+        {
+          "distancia_linde_m": 1.45,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0857728
+        },
+        {
+          "distancia_linde_m": 1.5,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0857728
+        },
+        {
+          "distancia_linde_m": 1.55,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0857728
+        },
+        {
+          "distancia_linde_m": 1.6,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0857728
+        },
+        {
+          "distancia_linde_m": 1.65,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0857728
+        },
+        {
+          "distancia_linde_m": 1.7,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0857728
+        },
+        {
+          "distancia_linde_m": 1.75,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0854942
+        },
+        {
+          "distancia_linde_m": 1.8,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0853366
+        },
+        {
+          "distancia_linde_m": 1.85,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0853366
+        },
+        {
+          "distancia_linde_m": 1.9,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0853366
+        },
+        {
+          "distancia_linde_m": 1.95,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0853366
+        },
+        {
+          "distancia_linde_m": 2,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0847564
+        },
+        {
+          "distancia_linde_m": 2.9,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0673129
+        },
+        {
+          "distancia_linde_m": 2.95,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0673129
+        },
+        {
+          "distancia_linde_m": 3,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0673129
+        },
+        {
+          "distancia_linde_m": 3.05,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0768341
+        },
+        {
+          "distancia_linde_m": 4,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0729292
+        },
+        {
+          "distancia_linde_m": 4.05,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0729292
+        },
+        {
+          "distancia_linde_m": 4.1,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0729292
+        },
+        {
+          "distancia_linde_m": 4.15,
+          "modo": "marcha",
+          "entro_en_nivel_bajo": true,
+          "distancia_minima_al_linde_m": -0.3194444,
+          "max_delta_z_aceptado_m": 0.0729292
+        }
+      ]
+    },
+    "max_error_apoyos_m": 0.04592000000002372,
+    "cotas_s_470_m": [
+      993.8108843,
+      993.8146881,
+      993.8184919,
+      993.831805,
+      993.8488726
+    ]
+  },
+  "ampliacion": {
+    "controlCP": [
+      {
+        "desde": 0.45,
+        "hasta": 1.1,
+        "n": 40,
+        "bloqueos": {
+          "marcha": 0,
+          "carrera": 0,
+          "max_delta_z_m": 0.0117121
+        },
+        "fallan": []
+      },
+      {
+        "desde": 0.45,
+        "hasta": 2.2,
+        "n": 40,
+        "bloqueos": {
+          "marcha": 0,
+          "carrera": 0,
+          "max_delta_z_m": 0.0215503
+        },
+        "fallan": []
+      },
+      {
+        "desde": 0.45,
+        "hasta": 4.5,
+        "n": 40,
+        "bloqueos": {
+          "marcha": 0,
+          "carrera": 0,
+          "max_delta_z_m": 0.0227738
+        },
+        "fallan": []
+      },
+      {
+        "desde": 0.45,
+        "hasta": 6.5,
+        "n": 40,
+        "bloqueos": {
+          "marcha": 0,
+          "carrera": 0,
+          "max_delta_z_m": 0.0227738
+        },
+        "fallan": []
+      },
+      {
+        "desde": 0.45,
+        "hasta": 7.13,
+        "n": 40,
+        "bloqueos": {
+          "marcha": 0,
+          "carrera": 0,
+          "max_delta_z_m": 0.0227738
+        },
+        "fallan": []
+      },
+      {
+        "desde": 0.45,
+        "hasta": 7.6,
+        "n": 40,
+        "bloqueos": {
+          "marcha": 0,
+          "carrera": 0,
+          "max_delta_z_m": 0.0230987
+        },
+        "fallan": []
+      },
+      {
+        "desde": 0.45,
+        "hasta": 8,
+        "n": 40,
+        "bloqueos": {
+          "marcha": 0,
+          "carrera": 0,
+          "max_delta_z_m": 0.027532
+        },
+        "fallan": []
+      },
+      {
+        "desde": 0.45,
+        "hasta": 8.5,
+        "n": 40,
+        "bloqueos": {
+          "marcha": 0,
+          "carrera": 0,
+          "max_delta_z_m": 0.0279631
+        },
+        "fallan": []
+      },
+      {
+        "desde": 0.45,
+        "hasta": 9,
+        "n": 40,
+        "bloqueos": {
+          "marcha": 0,
+          "carrera": 0,
+          "max_delta_z_m": 0.0227738
+        },
+        "fallan": []
+      },
+      {
+        "desde": 0.45,
+        "hasta": 9.5,
+        "n": 40,
+        "bloqueos": {
+          "marcha": 9,
+          "carrera": 9,
+          "max_delta_z_m": 0.0892504
+        },
+        "fallan": [
+          {
+            "distancia_m": 0.2751,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 340,
+            "completado": false,
+            "d_final_m": 9.1394444,
+            "max_delta_z_aceptado_m": 0.0892504
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 24,
+            "completado": false,
+            "d_final_m": 9.435,
+            "max_delta_z_aceptado_m": 0.0830937
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 162,
+            "completado": false,
+            "d_final_m": 9.0786667,
+            "max_delta_z_aceptado_m": 0.0220286
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 24,
+            "completado": false,
+            "d_final_m": 9.435,
+            "max_delta_z_aceptado_m": 0.0830937
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 342,
+            "completado": false,
+            "d_final_m": 9.1944444,
+            "max_delta_z_aceptado_m": 0.0089468
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 24,
+            "completado": false,
+            "d_final_m": 9.435,
+            "max_delta_z_aceptado_m": 0.0830937
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 163,
+            "completado": false,
+            "d_final_m": 9.1486667,
+            "max_delta_z_aceptado_m": 0.0220286
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 24,
+            "completado": false,
+            "d_final_m": 9.435,
+            "max_delta_z_aceptado_m": 0.0830937
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 346,
+            "completado": false,
+            "d_final_m": 9.3044444,
+            "max_delta_z_aceptado_m": 0.0089468
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 22,
+            "completado": false,
+            "d_final_m": 9.4595556,
+            "max_delta_z_aceptado_m": 0.0838625
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 165,
+            "completado": false,
+            "d_final_m": 9.2886667,
+            "max_delta_z_aceptado_m": 0.0220286
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 22,
+            "completado": false,
+            "d_final_m": 9.4595556,
+            "max_delta_z_aceptado_m": 0.0838625
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 349,
+            "completado": false,
+            "d_final_m": 9.3869444,
+            "max_delta_z_aceptado_m": 0.0089468
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 20,
+            "completado": false,
+            "d_final_m": 9.4783333,
+            "max_delta_z_aceptado_m": 0.0835505
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 166,
+            "completado": false,
+            "d_final_m": 9.3586667,
+            "max_delta_z_aceptado_m": 0.0220286
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 20,
+            "completado": false,
+            "d_final_m": 9.4783333,
+            "max_delta_z_aceptado_m": 0.0835505
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 352,
+            "completado": false,
+            "d_final_m": 9.4694444,
+            "max_delta_z_aceptado_m": 0.0093825
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 167,
+            "completado": false,
+            "d_final_m": 9.4286667,
+            "max_delta_z_aceptado_m": 0.0220286
+          }
+        ]
+      },
+      {
+        "desde": 0.45,
+        "hasta": 10,
+        "n": 40,
+        "bloqueos": {
+          "marcha": 13,
+          "carrera": 13,
+          "max_delta_z_m": 0.0892504
+        },
+        "fallan": [
+          {
+            "distancia_m": 0.2751,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 340,
+            "completado": false,
+            "d_final_m": 9.1394444,
+            "max_delta_z_aceptado_m": 0.0892504
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 38,
+            "completado": false,
+            "d_final_m": 9.6155556,
+            "max_delta_z_aceptado_m": 0.0034112
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 162,
+            "completado": false,
+            "d_final_m": 9.0786667,
+            "max_delta_z_aceptado_m": 0.0220286
+          },
+          {
+            "distancia_m": 0.2751,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 38,
+            "completado": false,
+            "d_final_m": 9.6013333,
+            "max_delta_z_aceptado_m": 0.0053148
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 342,
+            "completado": false,
+            "d_final_m": 9.1944444,
+            "max_delta_z_aceptado_m": 0.0089468
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 37,
+            "completado": false,
+            "d_final_m": 9.6430556,
+            "max_delta_z_aceptado_m": 0.060331
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 163,
+            "completado": false,
+            "d_final_m": 9.1486667,
+            "max_delta_z_aceptado_m": 0.0220286
+          },
+          {
+            "distancia_m": 0.3,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 36,
+            "completado": false,
+            "d_final_m": 9.6663333,
+            "max_delta_z_aceptado_m": 0.0034112
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 346,
+            "completado": false,
+            "d_final_m": 9.3044444,
+            "max_delta_z_aceptado_m": 0.0089468
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 33,
+            "completado": false,
+            "d_final_m": 9.753,
+            "max_delta_z_aceptado_m": 0.013825
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 165,
+            "completado": false,
+            "d_final_m": 9.2886667,
+            "max_delta_z_aceptado_m": 0.0220286
+          },
+          {
+            "distancia_m": 0.35,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 33,
+            "completado": false,
+            "d_final_m": 9.753,
+            "max_delta_z_aceptado_m": 0.013825
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 349,
+            "completado": false,
+            "d_final_m": 9.3869444,
+            "max_delta_z_aceptado_m": 0.0089468
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 29,
+            "completado": false,
+            "d_final_m": 9.8483333,
+            "max_delta_z_aceptado_m": 0.0549737
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 166,
+            "completado": false,
+            "d_final_m": 9.3586667,
+            "max_delta_z_aceptado_m": 0.0220286
+          },
+          {
+            "distancia_m": 0.4,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 29,
+            "completado": false,
+            "d_final_m": 9.8483333,
+            "max_delta_z_aceptado_m": 0.0549737
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 352,
+            "completado": false,
+            "d_final_m": 9.4694444,
+            "max_delta_z_aceptado_m": 0.0093825
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 27,
+            "completado": false,
+            "d_final_m": 9.8873333,
+            "max_delta_z_aceptado_m": 0.0876549
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 167,
+            "completado": false,
+            "d_final_m": 9.4286667,
+            "max_delta_z_aceptado_m": 0.0220286
+          },
+          {
+            "distancia_m": 0.45,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 27,
+            "completado": false,
+            "d_final_m": 9.8873333,
+            "max_delta_z_aceptado_m": 0.0876549
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 355,
+            "completado": false,
+            "d_final_m": 9.5519444,
+            "max_delta_z_aceptado_m": 0.0094237
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "marcha",
+            "sentido": -1,
+            "pasos": 27,
+            "completado": false,
+            "d_final_m": 9.8873333,
+            "max_delta_z_aceptado_m": 0.0876549
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 169,
+            "completado": false,
+            "d_final_m": 9.5686667,
+            "max_delta_z_aceptado_m": 0.0220286
+          },
+          {
+            "distancia_m": 0.5,
+            "modo": "carrera",
+            "sentido": -1,
+            "pasos": 27,
+            "completado": false,
+            "d_final_m": 9.8873333,
+            "max_delta_z_aceptado_m": 0.0876549
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "marcha",
+            "sentido": 1,
+            "pasos": 369,
+            "completado": false,
+            "d_final_m": 9.9369444,
+            "max_delta_z_aceptado_m": 0.0109114
+          },
+          {
+            "distancia_m": 0.75,
+            "modo": "carrera",
+            "sentido": 1,
+            "pasos": 174,
+            "completado": false,
+            "d_final_m": 9.9186667,
+            "max_delta_z_aceptado_m": 0.0220286
+          }
+        ]
+      }
+    ],
+    "bloqueos": {
+      "marcha": 0,
+      "carrera": 0,
+      "max_delta_z_m": 0.008725
+    },
+    "pruebas_laterales": [
+      {
+        "distancia_m": 0.2751,
+        "modo": "marcha",
+        "sentido": 1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 5.2544444,
+        "max_delta_z_aceptado_m": 0.0034606
+      },
+      {
+        "distancia_m": 0.2751,
+        "modo": "marcha",
+        "sentido": -1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 2.9955556,
+        "max_delta_z_aceptado_m": 0.0034606
+      },
+      {
+        "distancia_m": 0.2751,
+        "modo": "carrera",
+        "sentido": 1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 5.2586667,
+        "max_delta_z_aceptado_m": 0.0081797
+      },
+      {
+        "distancia_m": 0.2751,
+        "modo": "carrera",
+        "sentido": -1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 2.9913333,
+        "max_delta_z_aceptado_m": 0.006362
+      },
+      {
+        "distancia_m": 0.3,
+        "modo": "marcha",
+        "sentido": 1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 5.2544444,
+        "max_delta_z_aceptado_m": 0.0034606
+      },
+      {
+        "distancia_m": 0.3,
+        "modo": "marcha",
+        "sentido": -1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 2.9955556,
+        "max_delta_z_aceptado_m": 0.0034606
+      },
+      {
+        "distancia_m": 0.3,
+        "modo": "carrera",
+        "sentido": 1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 5.2586667,
+        "max_delta_z_aceptado_m": 0.0081797
+      },
+      {
+        "distancia_m": 0.3,
+        "modo": "carrera",
+        "sentido": -1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 2.9913333,
+        "max_delta_z_aceptado_m": 0.006362
+      },
+      {
+        "distancia_m": 0.35,
+        "modo": "marcha",
+        "sentido": 1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 5.2544444,
+        "max_delta_z_aceptado_m": 0.0034606
+      },
+      {
+        "distancia_m": 0.35,
+        "modo": "marcha",
+        "sentido": -1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 2.9955556,
+        "max_delta_z_aceptado_m": 0.0034606
+      },
+      {
+        "distancia_m": 0.35,
+        "modo": "carrera",
+        "sentido": 1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 5.2586667,
+        "max_delta_z_aceptado_m": 0.0083614
+      },
+      {
+        "distancia_m": 0.35,
+        "modo": "carrera",
+        "sentido": -1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 2.9913333,
+        "max_delta_z_aceptado_m": 0.006362
+      },
+      {
+        "distancia_m": 0.4,
+        "modo": "marcha",
+        "sentido": 1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 5.2544444,
+        "max_delta_z_aceptado_m": 0.0034606
+      },
+      {
+        "distancia_m": 0.4,
+        "modo": "marcha",
+        "sentido": -1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 2.9955556,
+        "max_delta_z_aceptado_m": 0.0034606
+      },
+      {
+        "distancia_m": 0.4,
+        "modo": "carrera",
+        "sentido": 1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 5.2586667,
+        "max_delta_z_aceptado_m": 0.0083614
+      },
+      {
+        "distancia_m": 0.4,
+        "modo": "carrera",
+        "sentido": -1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 2.9913333,
+        "max_delta_z_aceptado_m": 0.006362
+      },
+      {
+        "distancia_m": 0.45,
+        "modo": "marcha",
+        "sentido": 1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 5.2544444,
+        "max_delta_z_aceptado_m": 0.0034606
+      },
+      {
+        "distancia_m": 0.45,
+        "modo": "marcha",
+        "sentido": -1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 2.9955556,
+        "max_delta_z_aceptado_m": 0.0034606
+      },
+      {
+        "distancia_m": 0.45,
+        "modo": "carrera",
+        "sentido": 1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 5.2586667,
+        "max_delta_z_aceptado_m": 0.0085432
+      },
+      {
+        "distancia_m": 0.45,
+        "modo": "carrera",
+        "sentido": -1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 2.9913333,
+        "max_delta_z_aceptado_m": 0.006362
+      },
+      {
+        "distancia_m": 0.5,
+        "modo": "marcha",
+        "sentido": 1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 5.2544444,
+        "max_delta_z_aceptado_m": 0.0034606
+      },
+      {
+        "distancia_m": 0.5,
+        "modo": "marcha",
+        "sentido": -1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 2.9955556,
+        "max_delta_z_aceptado_m": 0.0034606
+      },
+      {
+        "distancia_m": 0.5,
+        "modo": "carrera",
+        "sentido": 1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 5.2586667,
+        "max_delta_z_aceptado_m": 0.008725
+      },
+      {
+        "distancia_m": 0.5,
+        "modo": "carrera",
+        "sentido": -1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 2.9913333,
+        "max_delta_z_aceptado_m": 0.006362
+      },
+      {
+        "distancia_m": 0.75,
+        "modo": "marcha",
+        "sentido": 1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 5.2544444,
+        "max_delta_z_aceptado_m": 0.0034679
+      },
+      {
+        "distancia_m": 0.75,
+        "modo": "marcha",
+        "sentido": -1,
+        "pasos": 91,
+        "completado": true,
+        "d_final_m": 2.9955556,
+        "max_delta_z_aceptado_m": 0.0023508
+      },
+      {
+        "distancia_m": 0.75,
+        "modo": "carrera",
+        "sentido": 1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 5.2586667,
+        "max_delta_z_aceptado_m": 0.0085358
+      },
+      {
+        "distancia_m": 0.75,
+        "modo": "carrera",
+        "sentido": -1,
+        "pasos": 56,
+        "completado": true,
+        "d_final_m": 2.9913333,
+        "max_delta_z_aceptado_m": 0.0035764
+      }
+    ],
+    "adicionales": {
+      "n": 224,
+      "bloqueos": {
+        "marcha": 0,
+        "carrera": 0,
+        "max_delta_z_m": 0.0098466
+      }
+    },
+    "acercamientos_transversales": {
+      "n": 282,
+      "entradas_al_lado_bajo": 0,
+      "distancia_minima_al_linde_m": -0.0180146,
+      "casos": []
+    },
+    "max_error_apoyos_m": 0.0000036751224996578458,
+    "cotas_s_470_m": [
+      993.8108843,
+      993.8146881,
+      993.8184919,
+      993.831805,
+      993.8488726
+    ]
+  },
+  "integrado": {
+    "consultas": 260000,
+    "diferencia_maxima_m": 0,
+    "mismos_resultados": true
+  }
+}

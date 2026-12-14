@@ -1,0 +1,94 @@
+{
+  "estudio": {
+    "archivo": "Fachadas.glb",
+    "sha256": "4ccddd64288cffb49506c2ce32e57e255e31797670a4550d6f87359137140e88",
+    "geometria": "5783e3be07bd4c7c6bfc8a30d73f111b3eae9c3ec54a8c8910f4beafcfcd3f47",
+    "tamano": 2575704,
+    "materiales": [
+      "Piedra",
+      "Teja",
+      "Metal",
+      "Mampostería clara",
+      "Madera",
+      "Cristal"
+    ],
+    "desplazamientos": [
+      [
+        -59,
+        80,
+        45
+      ],
+      [
+        -59,
+        80,
+        45
+      ],
+      [
+        -59,
+        80,
+        45
+      ],
+      [
+        -59,
+        80,
+        45
+      ],
+      [
+        -59,
+        80,
+        45
+      ],
+      [
+        -59,
+        80,
+        45
+      ]
+    ]
+  },
+  "activo": {
+    "archivo": "Ladera_ensayo.glb",
+    "sha256": "df1a9382e5b91660c1d3a182f0e872f7f01a0b14eda3f2a2a2ea9fa68fc8b07f",
+    "geometria": "5783e3be07bd4c7c6bfc8a30d73f111b3eae9c3ec54a8c8910f4beafcfcd3f47",
+    "tamano": 2575792,
+    "materiales": [
+      "Piedra",
+      "Teja",
+      "Metal",
+      "Mampostería clara",
+      "Madera",
+      "Cristal"
+    ],
+    "desplazamientos": [
+      [
+        -59,
+        80,
+        45
+      ],
+      [
+        -59,
+        80,
+        45
+      ],
+      [
+        -59,
+        80,
+        45
+      ],
+      [
+        -59,
+        80,
+        45
+      ],
+      [
+        -59,
+        80,
+        45
+      ],
+      [
+        -59,
+        80,
+        45
+      ]
+    ]
+  }
+}

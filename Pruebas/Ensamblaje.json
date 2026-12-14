@@ -1,0 +1,29 @@
+{
+  "sistema": "linux",
+  "interprete": "7.4.19",
+  "alcance": "Cuerpo PowerShell aislado. Quedan pendientes cmd.exe y Windows.",
+  "Blender": {
+    "partes": 16,
+    "archivos": 3,
+    "sha256": "c8e4ddc29ae346f7ed072fe592da134f341f7b51e96545011e21bf1b7e91da65",
+    "comando_sha256": "ef4dd5db749fea6974920953602260f0ab709d6b7aabd5dda7e1fb7408910b79",
+    "controles": [
+      "Se rechaza la parte truncada antes de montar",
+      "Extracción íntegra, ruta acentuada con espacios",
+      "Se conserva la edición local",
+      "Se avisa de un ZIP local distinto"
+    ]
+  },
+  "Unreal": {
+    "partes": 13,
+    "archivos": 277,
+    "sha256": "f96288bf81ca8de92ced8a6ef3a24278ae5113750e006fdf332481ad6f93e701",
+    "comando_sha256": "591301b8a403cd8ce1f087b5fd7b02528b98887e29e33ddb87ca5d3deb6eac9e",
+    "controles": [
+      "Se rechaza la parte truncada antes de montar",
+      "Extracción íntegra, ruta acentuada con espacios",
+      "Se conserva la edición local",
+      "Se avisa de un ZIP local distinto"
+    ]
+  }
+}

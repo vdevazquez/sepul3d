@@ -3,10 +3,10 @@ Las piezas del firme se cortan por los planos de LiDAR. Ninguna crea colisión.
 Solo se necesita Python estándar durante la regeneración externa de los datos.
 """
 from functools import lru_cache
-from math import floor, ceil, radians, sin, cos, hypot
+from math import floor, ceil, radians, sin, cos, hypot, frexp
 import hashlib
 import json
-import random
+from calzadas import Calzada,Tono
 import struct
 
 def leer(ruta):
@@ -65,7 +65,8 @@ def normal(a,b,c):
     return tuple(o/m for o in n) if m>1e-10 else None
 
 class Capa:
-    def __init__(self,id_capa,color):
+    def __init__(self,id_capa,color,uv=None):
+        self.uv=uv
         self.v=bytearray()
         self.t=bytearray()
         self.c=color
@@ -80,14 +81,55 @@ class Capa:
             if not n: return
         i=len(self.v)//36
         for xyz in p:
-            self.v.extend(struct.pack('<8f',*xyz,*n,0,0))
-            self.v.extend(lineal(color))
+            uv=self.uv(xyz[0],xyz[1]) if self.uv else (0,0)
+            self.v.extend(struct.pack('<8f',*xyz,*n,*uv))
+            self.v.extend(self.uv.tinte(*xyz[:2]) if isinstance(self.uv,Tono) else lineal(color))
             for j,a in enumerate(xyz):
                 if a<self.limites[0][j]: self.limites[0][j]=a
                 if a>self.limites[1][j]: self.limites[1][j]=a
         for j in range(1,len(p)-1):
             if n[2]>.5 and abs(determinante(p[0],p[j],p[j+1]))<1e-10: continue
             self.t.extend(struct.pack('<3I',i,i+j,i+j+1))
+
+    def suavizar_pano(self):
+        # La normal visual de la tesela se interpola a través de los bordes
+        # interiores de la malla, como en la superficie texturizada de Three.
+        # Solo se fusionan coincidencias XYZ representables en el propio VIS1.
+        assert self.uv and self.id==2003
+        origen=list(struct.iter_unpack('<8f4B',self.v))
+        mapa={}
+        vertices=[]
+        normales=[]
+        def indice(q):
+            p=q[:3]
+            if p not in mapa:
+                mapa[p]=len(vertices)
+                vertices.append(q)
+                normales.append([0.,0.,0.])
+            i=mapa[p]
+            assert max(abs(vertices[i][k]-q[k]) for k in (6,7))<4.e-6
+            return i
+        caras=bytearray()
+        for a,b,c in struct.iter_unpack('<3I',self.t):
+            p,q,r=origen[a],origen[b],origen[c]
+            area_xy=determinante(p,q,r)
+            if area_xy<0:
+                # Al cuantificar un borde casi colineal a float32 puede cambiar
+                # el signo. Solo retirar el fragmento si el defecto cabe en una ULP.
+                e=2.**(frexp(max(abs(a) for punto in (p,q,r) for a in punto[:2]))[1]-24)
+                cota=e*sum(abs(u[j]-p[j]) for u in (q,r) for j in (0,1))+2*e*e
+                assert self.c>>24>=8 and -area_xy<=cota,(self.uv.sector,area_xy,cota)
+            if area_xy<=0:continue
+            assert p[5]>(.001 if self.c>>24>=8 else .1 if self.c>>24==6 else .5), (self.uv.sector,area_xy,p[5])
+            ids=indice(p),indice(q),indice(r)
+            caras.extend(struct.pack('<3I',*ids))
+            for i in ids:
+                for k in range(3):normales[i][k]+=p[3+k]*area_xy/p[5]
+        self.v=bytearray()
+        self.t=caras
+        for p,n in zip(vertices,normales):
+            l=hypot(*n)
+            self.v.extend(struct.pack('<8f4B',*p[:3],*(v/l for v in n),*p[6:]))
 
     def dividir(self):
         # El motor descarta componentes enteros por su caja. Conservamos triángulos
@@ -124,9 +166,11 @@ class Capa:
         for v,t,k in secciones:
             nv,nt=len(v)//36,len(t)//12
             assert 0<nv<=500000 and 0<nt<=500000
-            buf.append(struct.pack('<4I2f',self.id,nv,nt,self.c,.84,.06 if self.id==2003 else 0)+v+t)
+            metal=.06 if self.id==2003 and not self.uv else 0.
+            buf.append(struct.pack('<4I2f',self.id,nv,nt,self.c,.84,metal)+v+t)
             detalle.append(dict(celda_16m=k,vertices=nv,triangulos=nt))
-        ficha=dict(parte=self.id,archivo=ruta.relative_to(ruta.parents[2]).as_posix(),
+        raiz=next(p.parent for p in ruta.parents if p.name=='Arte')
+        ficha=dict(parte=self.id,archivo=ruta.relative_to(raiz).as_posix(),
                    sha256=hashlib.sha256(ruta.read_bytes()).hexdigest(),
                    vertices=sum(g['vertices'] for g in detalle),triangulos=sum(g['triangulos'] for g in detalle),
                    materiales=[nombre]*len(detalle),elementos=elementos,minimo_ENU_m=self.limites[0],maximo_ENU_m=self.limites[1])
@@ -142,64 +186,208 @@ def altura(q,x,y):
         return (1-u-v)*q[r][c]+v*q[r+1][c]+u*q[r][c+1]
     return (u+v-1)*q[r+1][c+1]+(1-u)*q[r+1][c]+(1-v)*q[r][c+1]
 
-# Patrón periódico de estudio, con celdas de Voronói recortadas en los mismos planos
-# que el suelo. La modulación y la paleta son provisionales, sin dibujar tabicas nuevas.
-du_piedra,dv_piedra=1.86/19,1.86/15
-@lru_cache(maxsize=285)
-def centro_piedra(k,r):
-    azar=random.Random(1300+k+19*r)
-    return (azar.random()-.5)*.81*du_piedra,(azar.random()-.5)*.79*dv_piedra
-
-@lru_cache(maxsize=285)
-def pieza(k,r):
-    du,dv=du_piedra,dv_piedra
-    x,y=centro_piedra(k,r)
-    pol=[(-2*du,-2*dv),(2*du,-2*dv),(2*du,2*dv),(-2*du,2*dv)]
-    for i in range(-2,3):
-        for j in range(-2,3):
-            if not (i or j):continue
-            u,v=centro_piedra((k+i)%19,(r+j)%15)
-            a,b=i*du+u-x,j*dv+v-y
-            # 5 mm de retranqueo a ambos lados de la mediatriz.
-            pol=cortar(pol,-a,-b,-a*x-b*y-(a*a+b*b)*.5+.005*hypot(a,b))
-    assert len(pol)>=3
-    esquinas=[]
-    for a,b in lados(pol):
-        for u in (.15,.85):esquinas.append((a[0]*(1-u)+b[0]*u,a[1]*(1-u)+b[1]*u))
-    colores=[0x797065,0xa18b72,0x927c60,0x837b70,0x8c8274,0xbaa890,0x967f6d,0x9b9082]
-    return esquinas,colores[(k*7+r*3+k*r*17+2*r*r)%len(colores)]
-
-def empedrar(p,s,c):
-    uv=[(s*x+c*y,-c*x+s*y) for x,y in p]
-    du,dv=du_piedra,dv_piedra
-    bordes=[(a[1]-b[1],b[0]-a[0],b[0]*a[1]-a[0]*b[1]) for a,b in lados(uv)]
-    for r in range(floor(min(v for _,v in uv)/dv)-1,ceil(max(v for _,v in uv)/dv)+2):
-        fila=cortar(cortar(uv,0,1,(r-1.6)*dv),0,-1,-(r+1.6)*dv)
-        if len(fila)<3:continue
-        for k in range(floor(min(u for u,_ in fila)/du)-1,ceil(max(u for u,_ in fila)/du)+2):
-            pp,color=pieza(k%19,r%15)
-            pol=[(k*du+u,r*dv+v) for u,v in pp]
-            for a,b,h in bordes:
-                if max(a*u+b*v for u,v in pol)<h:
-                    pol=[]
-                    break
-                pol=cortar(pol,a,b,h)
-                if len(pol)<3:break
-            if len(pol)<3:continue
-            redonda=[(s*u-c*v,c*u+s*v) for u,v in pol]
-            if area(redonda)>1e-8: yield redonda,color
-
 def sectores(arte):
-    return [p for p in (arte/'Geometria'/'firmes.json',arte/'Subida'/'firme.json') if p.is_file()]
+    for p in (arte/'Geometria'/'firmes.json',arte/'Subida'/'firme.json'):
+        yield p,leer(p)
+    ruta=arte/'Precision'/'Fueros'/'LF01.json'
+    yield ruta,[leer(ruta)]
 
-def firme(q,f):
+def ajustes(arte):
+    return [arte/'Nube'/'Borde.json',arte/'Nube'/'Pie0584.json',
+            arte/'Subida'/'Pie0530B.json',arte/'Subida'/'Desembarco.json',
+            arte/'Precision'/'Terraza'/'Pie0817.json',arte/'Subida'/'PiePretil.json',
+            arte/'Trigo'/'Firme'/'Pie0551.json',arte/'Subida'/'Planeamiento'/'Perfil_2.json',
+            arte/'Precision'/'PieAzogue'/'Pie0583.json',arte/'Precision'/'Paso591'/'Pie0591.json',
+            arte/'Precision'/'Fueros'/'PieFueros.json',
+            arte/'Subida'/'Frentes'/'Bordes'/'Pavimento'/'AccesoEste'/'Rasante_estudio.json',
+            arte/'Subida'/'Frentes'/'Bordes'/'Pavimento'/'AccesoEste'/'Encaje_estudio.json']
+
+def rasante(arte):
+    """Planos de la envolvente física que sustituyen celdas del suelo regular."""
+    tabla={}
+    for ruta in ajustes(arte):
+        parche=leer(ruta)
+        celdas={(c-305,304-r):[] for r,c in parche['celdas']}
+        for i,j,k,material in parche['triangulos']:
+            base=[parche['vertices'][v] for v in (i,j,k)]
+            if area(base)<1e-10: continue
+            for ix in range(floor(min(v[0] for v in base)*2),ceil(max(v[0] for v in base)*2)):
+                for iy in range(floor(min(v[1] for v in base)*2),ceil(max(v[1] for v in base)*2)):
+                    if (ix,iy) in celdas: celdas[ix,iy].append(base)
+        assert not set(tabla).intersection(celdas)
+        tabla.update(celdas)
+    return tabla
+
+def planos(q,u,x,y,parches):
+    if parches is not None:
+        for base in parches:
+            p=u
+            for a,b in lados(base):
+                p=cortar(p,a[1]-b[1],b[0]-a[0],b[0]*a[1]-a[0]*b[1])
+            if len(p)>=3 and area(p)>1e-8: yield p,base
+        return
+    for lado in (-1,1):
+        p=cortar(u,lado,-lado,lado*(x-y))
+        if len(p)<3 or area(p)<1e-8: continue
+        base=[(x,y),(x+.5,y),(x+.5,y+.5)] if lado==1 else [(x,y),(x+.5,y+.5),(x,y+.5)]
+        yield p,[(X,Y,altura(q,X,Y)) for X,Y in base]
+
+class LosasTrigo:
+    """Despiece por fotointerpretación en los ejes locales de la franja T01."""
+    def __init__(self,ruta):
+        fuente=leer(ruta)
+        self.traza=dict(archivo=ruta.relative_to(ruta.parents[3]).as_posix(),
+                        sha256=hashlib.sha256(ruta.read_bytes()).hexdigest())
+        x,y=fuente['A']
+        tx,ty=fuente['T']
+        nx,ny=fuente['N']
+        self.a,self.t,self.n=(x,y),(tx,ty),(nx,ny)
+        atlas=ruta.with_name('Texturas.json')
+        self.traza.update(material='M_Losas_T01',texturas_sha256=hashlib.sha256(atlas.read_bytes()).hexdigest())
+        det=tx*ny-ty*nx
+        assert abs(abs(det)-1)<1e-3
+        # A + s*T + d*N. Inversa afín para aceptar ambas orientaciones del eje N.
+        self.filas=[]
+        for dx,dy in ((ny/det,-nx/det),(-ty/det,tx/det)):
+            self.filas.append((dx,dy,x*dx+y*dy))
+        self.celdas={}
+        self.piezas=fuente['piezas']
+        self.vistas=set()
+        for i,(s0,s1,d0,d1,tono,sostiene) in enumerate(self.piezas):
+            assert s0<s1 and d0<d1 and isinstance(tono,int) and 0<=tono<=0xffffff and sostiene in (0,1)
+            p=[(x+s*tx+d*nx,y+s*ty+d*ny) for s in (s0,s1) for d in (d0,d1)]
+            for ix in range(floor(min(v[0] for v in p)*2),ceil(max(v[0] for v in p)*2)):
+                for iy in range(floor(min(v[1] for v in p)*2),ceil(max(v[1] for v in p)*2)):
+                    self.celdas.setdefault((ix,iy),[]).append(i)
+
+    def __call__(self,x,y):
+        x-=self.a[0]
+        y-=self.a[1]
+        uv=((x*self.t[0]+y*self.t[1]+1.)/16.,(x*self.n[0]+y*self.n[1]+.5)/8.)
+        assert all(0.<v<1. for v in uv)
+        return uv
+
+    def recortar(self,p,ix,iy):
+        for i in self.celdas.get((ix,iy),()):
+            s0,s1,d0,d1,tono,_=self.piezas[i]
+            trozo=p
+            for (dx,dy,a),(b,c) in zip(self.filas,((s0,s1),(d0,d1))):
+                trozo=cortar(cortar(trozo,dx,dy,a+b),-dx,-dy,-a-c)
+                if len(trozo)<3: break
+            if len(trozo)>=3 and area(trozo)>=1e-8:
+                self.vistas.add(i)
+                yield trozo,tono
+
+    def resumen(self):
+        return dict(**self.traza,piezas=len(self.vistas),
+                    extremos_observados=sum(self.piezas[i][5] for i in self.vistas))
+
+class AdoquinPlaza:
+    """UV0 del adoquín en los ejes locales de Plaza de España. En UE el PNG comienza arriba."""
+    MARCA={'P01':2,'P05':3}
+
+    def __init__(self,carpeta,sector):
+        self.sector=sector
+        self.marca=self.MARCA[sector]
+        modulos=carpeta/'Modulos.json'
+        texturas=carpeta/'Texturas.json'
+        m=leer(modulos)
+        p=leer(texturas)[sector]
+        self.a,self.t,self.n=m['A'],m['T'],m['N']
+        self.ancho=m['filas']*m[sector]['ancho']
+        self.fondo=m['columnas']*m[sector]['fondo']
+        assert abs(self.ancho-p['ancho_m'])<1.e-9 and abs(self.fondo-p['fondo_m'])<1.e-9
+        assert abs(self.t[0]*self.n[1]-self.t[1]*self.n[0]+1.)<1.e-6
+        self.traza=dict(material='M_Adoquin_'+sector,ancho_m=round(self.ancho,6),fondo_m=round(self.fondo,6),
+                         modulos_sha256=hashlib.sha256(modulos.read_bytes()).hexdigest(),
+                         texturas_sha256=hashlib.sha256(texturas.read_bytes()).hexdigest())
+
+    def __call__(self,x,y):
+        x-=self.a[0]
+        y-=self.a[1]
+        return ((x*self.t[0]+y*self.t[1])/self.ancho,(x*self.n[0]+y*self.n[1])/self.fondo)
+
+class CanalSubida:
+    sector='ES01'
+    marca=6
+    def __init__(self,carpeta):
+        from png8 import leer as leer_png
+        atlas=carpeta/'Texturas.json'
+        d=leer(atlas)
+        self.uv=d['uv_png_desde_arriba']
+        self.w,self.h=d['ancho_px'],d['alto_px']
+        self.rgb=leer_png((carpeta/'RGB.png').read_bytes(),(self.w,self.h),3,'sRGB')
+        assert d['id']==self.sector and d['tipo']=='empedrado_irregular'
+        self.traza=dict(material='M_Canal_ES01',ancho_m=d['ancho_m'],fondo_m=d['alto_m'],
+                         texturas_sha256=hashlib.sha256(atlas.read_bytes()).hexdigest())
+    def __call__(self,x,y):
+        uv=tuple(x*a+y*b+c for a,b,c in self.uv)
+        assert all(0<t<1 for t in uv)
+        return uv
+    def tono(self,pol):
+        # Tono medio en nueve puntos para la vista ligera sin textura.
+        u,v=self(sum(pt[0] for pt in pol)/len(pol),sum(pt[1] for pt in pol)/len(pol))
+        indices=[3*(j*self.w+i) for j in range(int(v*self.h)-1,int(v*self.h)+2)
+                 for i in range(int(u*self.w)-1,int(u*self.w)+2) if 0<=i<self.w and 0<=j<self.h]
+        return sum(round(sum(self.rgb[p+c] for p in indices)/len(indices))<<(16-8*c) for c in range(3))
+
+class Jardin:
+    sector='J01'
+    marca=7
+    traza=dict(material='M_Jardin',periodo_m=1.86)
+    def __init__(self):
+        self.verticales=0
+    def cambiar(self,n,p):
+        self.plano=0 if abs(n[2])>=max(abs(n[0]),abs(n[1])) else (1 if abs(n[0])>abs(n[1]) else 2)
+        self.verticales+=(len(p)-2)*int(self.plano!=0)
+        self.u,self.v=map(floor,self.proyectar(*p[0]))
+    def proyectar(self,x,y,z):
+        if self.plano:return ((-y if self.plano==1 else x)/1.86,(z-.010)/1.86)
+        a=radians(32.)
+        return ((x*sin(a)+y*cos(a))/1.86,(x*cos(a)-y*sin(a))/1.86)
+
+class CapaJardin(Capa):
+    def cara(self,puntos,color,n=None):
+        # La repetición de la tesela permite recortar un desplazamiento entero por
+        # cara. Mantiene enteros pequeños exactos para los atributos del motor.
+        pol=list(puntos)
+        self.uv.cambiar(n,pol)
+        i=len(self.v)//36
+        for x,y,z in pol:
+            u,v=self.uv.proyectar(x,y,z)
+            self.v.extend(struct.pack('<8f',x,y,z,*n,u-self.uv.u,v-self.uv.v))
+            a=.18*sin(x*1.173+y*.29)+.08*sin(y*2.67-x*.28)
+            self.v.extend(bytes([round(255*t/1.2) for t in (.95+.9*a,.98+.54*a,.88+.52*a)]+[255]))
+            for j,q in enumerate((x,y,z)):
+                self.limites[0][j]=min(self.limites[0][j],q)
+                self.limites[1][j]=max(self.limites[1][j],q)
+        xy=[struct.unpack_from('<2f',self.v,36*(i+k)) for k in range(len(pol))]
+        for j in range(1,len(pol)-1):
+            if determinante(xy[0],xy[j],xy[j+1])<1.e-9:continue
+            self.t.extend(struct.pack('<3I',i,i+j,i+j+1))
+
+def firme(q,f,tabla,despiece=None,adoquin=None):
     losa=f['tipo']=='losa_clara'
-    portal=f['tipo']=='adoquin_azogue'
     empedrado=f['tipo']=='empedrado_irregular'
-    capa=Capa(2003,0xbeb6a6 if losa else 0x686764)
-    a=radians(f['azimut'])
-    s,c=sin(a),cos(a)
-    du,dv=(3.25/5,3.25/8) if losa else ((1.86/13,1.86/18) if portal else (1.86/10,1.86/17))
+    jardin=f['id']=='J01'
+    canal=f['id']=='ES01'
+    if jardin:
+        assert f['tipo']=='suelo_de_jardin' and f['azimut']==32.
+        capa=CapaJardin(2003,(adoquin.marca<<24)|0x6d6745,adoquin)
+    elif isinstance(adoquin,Tono):
+        assert f['id'] in ('LF02','BA01','BA02') and despiece is None
+        capa=Capa(2003,(adoquin.marca<<24)|(0x6c6c6b if adoquin.marca==14 else 0x9d9992),adoquin)
+    elif isinstance(adoquin,Calzada):
+        assert f['id']==adoquin.sector and despiece is None
+        capa=Capa(2003,(adoquin.marca<<24)|(0xbeb6a6 if losa else 0x6a6865),adoquin)
+    elif adoquin:
+        assert f['id']==adoquin.sector and (empedrado if canal else f['tipo']=='adoquin_plaza') and despiece is None
+        capa=Capa(2003,(adoquin.marca<<24)|0x6a6865,adoquin)
+    elif despiece:
+        assert losa and f['id']=='T01'
+        # Se conservan el lecho, las piezas, los colores y las cotas de T01.
+        capa=Capa(2003,(4<<24)|0xbeb6a6,despiece)
+    else:raise ValueError(f['id'])
     cubierto=0
     baldosas=0
     for tri in triangulos(f['puntos']):
@@ -211,45 +399,57 @@ def firme(q,f):
             for iy in range(floor(min(p[1] for p in t)*2),ceil(max(p[1] for p in t)*2)):
                 y=iy/2
                 u=cortar(cortar(t,0,1,y),0,-1,-y-.5)
-                for lado in (-1,1):
-                    p=cortar(u,lado,-lado,lado*(x-y))
-                    if len(p)<3 or area(p)<1e-8: continue
+                for p,base in planos(q,u,x,y,tabla.get((ix,iy))):
                     cubierto+=area(p)
-                    base=[(x,y),(x+.5,y),(x+.5,y+.5)] if lado==1 else [(x,y),(x+.5,y+.5),(x,y+.5)]
-                    n=normal(*[(X,Y,altura(q,X,Y)) for X,Y in base])
-                    z=altura(q,x,y)
+                    n=normal(*base)
+                    x0,y0,z=base[0]
                     def obtener(pol,h,col):
-                        capa.cara(((X,Y,z+h-((X-x)*n[0]+(Y-y)*n[1])/n[2]) for X,Y in pol),col,n)
-                    obtener(p,.004,0x897d6b if losa else 0x3e4242)
-                    if empedrado:
-                        for piedra,tono in empedrar(p,s,c):
-                            baldosas+=area(piedra)
-                            obtener(piedra,.010,tono)
+                        capa.cara(((X,Y,z+h-((X-x0)*n[0]+(Y-y0)*n[1])/n[2]) for X,Y in pol),col,n)
+                    if adoquin:
+                        # Una lámina continua al nivel de las antiguas piezas. La tesela
+                        # ya contiene juntas, relieve y cambios de tono entre piedras.
+                        if area(p)>1.e-10:obtener(p,.010,adoquin.tono(p) if canal or isinstance(adoquin,Calzada) else 0x6a6865)
                         continue
-                    # Sistema local de la junta, orientado por el azimut registrado para el sector.
-                    v=[-c*X+s*Y for X,Y in p]
-                    for r in range(floor(min(v)/dv),ceil(max(v)/dv)):
-                        fila=cortar(cortar(p,-c,s,r*dv+.004),c,-s,-(r+1)*dv+.004)
-                        if len(fila)<3: continue
-                        delta=(r%2)*du*.5
-                        w=[s*X+c*Y-delta for X,Y in fila]
-                        for k in range(floor(min(w)/du),ceil(max(w)/du)):
-                            trozo=cortar(cortar(fila,s,c,k*du+delta+.004),-s,-c,-(k+1)*du-delta+.004)
-                            if len(trozo)<3 or area(trozo)<1e-8: continue
+                    obtener(p,.004,0x897d6b if losa else 0x3e4242)
+                    if despiece is not None:
+                        assert losa and f['id']=='T01'
+                        for trozo,tono in despiece.recortar(p,ix,iy):
                             baldosas+=area(trozo)
-                            brillo=(175 if losa else 112 if portal else 102)+(r*1913+k*541+k*r*19)%(
-                                37 if portal else 23)-(18 if portal else 11)
-                            tono=brillo*0x010101+(14*65536+7*256-5 if losa else 0x030201)
                             obtener(trozo,.010,tono)
-    assert abs(cubierto-abs(area(f['puntos'])))<.0001 and .75<cubierto and .72< baldosas/cubierto <1
-    return capa,dict(id=f['id'],sector_m2=round(cubierto,4),piezas_m2=round(baldosas,4))
+                        continue
+    assert abs(cubierto-abs(area(f['puntos'])))<.0001 and .75<cubierto
+    datos=dict(id=f['id'],sector_m2=round(cubierto,4))
+    if adoquin:
+        if not jardin:capa.suavizar_pano()
+        datos['uv']=adoquin.traza
+    else:
+        assert .72< baldosas/cubierto <1
+        datos['piezas_m2']=round(baldosas,4)
+    if despiece is not None: datos['despiece']=despiece.resumen()
+    return capa,datos
 
 def generar(arte):
     q=leer(arte/'Nube'/'suelo2025.json')
-    for firmes in sectores(arte):
-        for f in leer(firmes):
-            capa,area_f=firme(q,f)
+    tabla=rasante(arte)
+    for firmes,panos in sectores(arte):
+        for f in panos:
+            plano=LosasTrigo(arte/'Trigo'/'Firme'/'Losas.json') if f['id']=='T01' else None
+            piedra=AdoquinPlaza(arte/'Plaza',f['id']) if f['id'] in AdoquinPlaza.MARCA else None
+            if f['id']=='ES01':piedra=CanalSubida(arte/'Subida/Frentes/Bordes/Pavimento')
+            if piedra is None and plano is None:piedra=Calzada(f)
+            capa,area_f=firme(q,f,tabla,plano,piedra)
             yield capa.exportar(firmes,f['tipo'],[area_f])
+
+    # Ninguna de las cuatro capas visuales se incorpora al índice de adoquines utilizado en audio ni a las colisiones.
+    ruta=arte/'Precision/Paso591/J01.json'
+    f=leer(ruta)
+    capa,area_f=firme(q,f,tabla,None,Jardin())
+    yield capa.exportar(ruta,f['tipo'],[area_f])
+
+    for ruta in (arte/'Precision/Fueros/LF02.json',arte/'Calzada/BA01.json',arte/'Calzada/BA02.json'):
+        f=leer(ruta)
+        capa,area_f=firme(q,f,tabla,None,Tono(f))
+        yield capa.exportar(ruta,f['tipo'],[area_f])
 
 def cierres(arte,ocultas):
     """Prolongación vertical del perímetro visible según la tabla de apoyo del estudio.
@@ -261,6 +461,10 @@ def cierres(arte,ocultas):
     assert sig==b'SPL1' and n==1125 and orden==0
     apoyo=arte/'Geometria'/'apoyos_2025.json'
     ajustes=leer(apoyo)
+    nuevo=arte/'Precision'/'PieAzogue'/'Apoyo0583.json'
+    retocar=leer(nuevo)
+    assert retocar=={'583':76.16} and ajustes['583']==76.52
+    ajustes.update(retocar)
     capa=Capa(2006,0xd8cdb5)
     afectados=[]
     pos=12
@@ -286,4 +490,6 @@ def cierres(arte,ocultas):
             capa.cara([(a[0],a[1],fondo),(b[0],b[1],fondo),b,a],capa.c)
         afectados.append(dict(parte=id_parte,desde_m=round(z,4),hasta_m=round(fondo,4)))
     assert pos==len(data) and len(afectados)==len(set(map(int,ajustes))-ocultas)
-    return capa.exportar(apoyo,'cierre_inferior',afectados)
+    binario,detalle=capa.exportar(apoyo,'cierre_inferior',afectados)
+    detalle['ajustes']=[dict(archivo=nuevo.relative_to(arte.parent).as_posix(),sha256=hashlib.sha256(nuevo.read_bytes()).hexdigest())]
+    return binario,detalle

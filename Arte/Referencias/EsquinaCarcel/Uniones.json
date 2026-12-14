@@ -1,0 +1,721 @@
+{
+  "convencion": "Cinco paños en las coordenadas del Catastro. Rayos paralelos normales al paño, ligeramente por debajo de la cota elegida del canalón. La diferencia se proyecta en el plano catastral. Muestreo horizontal cercano a 4 cm, vertical de 1 cm. Se retiran 35 mm de cada esquina. Se comprueba el acabado visual, sin la masa original.",
+  "limites": "Vuelos admisibles entre −21 y +46 cm. Todas las variantes se miden contra el mismo perfil de 2025, interpolado entre los retornos. Un fallo en A puede deberse a que su cornisa queda por debajo de la altura propuesta. Esta prueba no determina si se ve el cielo ni verifica impermeabilidad.",
+  "UV": {
+    "sha256": "d7d939aab6006f0602d9fcf4c9ccbb430f1f8d2ae7d0151ea6bb0344f8a200e1",
+    "verificaciones": [
+      {
+        "material": "Mampostería · Esquina_caliza",
+        "triangulos": 12,
+        "lados": 36,
+        "error_lado_maximo_m": 3.67e-07,
+        "uv_min": [
+          -7.03541,
+          -6.712
+        ],
+        "uv_max": [
+          5.30927,
+          5.69982
+        ]
+      }
+    ]
+  },
+  "UV_clara": {
+    "sha256": "bb2821004d38dd9da7a47d2b0c54bcc3dbd96a6d96d9e08d22d9c343f49ef271",
+    "verificaciones": [
+      {
+        "material": "Mampostería clara · Esquina_clara",
+        "triangulos": 12,
+        "lados": 36,
+        "error_lado_maximo_m": 3.67e-07,
+        "uv_min": [
+          -7.03541,
+          -6.712
+        ],
+        "uv_max": [
+          5.30927,
+          5.69982
+        ]
+      }
+    ]
+  },
+  "binario_identico_D_F": "97bff4ee48b3dc12ebeb7d8451291221ad7a4ea61ef21f11be25a8416517f958",
+  "A": {
+    "sha256": {
+      "Encuentro.glb": "64bced30e4d6d03a48ef1f8cbd3e4ec25e2e98211b677e2dbfce34478e4586dd",
+      "Carcel.glb": "5621bece8bfd937067dba5708ebd8dca6be983d0a47dfee3337b95937d2ab8f9",
+      "Castillo.glb": "babda45314f93c771defc7a48fb05ee3aa5e94b189faacbe01359e9e43a4ed8a"
+    },
+    "rayos": 204799,
+    "fuera_intervalo": 8237,
+    "bandas": [
+      {
+        "arista": "F0542-00-033",
+        "elevacion_grados": 0.0,
+        "n": 10366,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-033",
+        "elevacion_grados": 25.0,
+        "n": 11786,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-033",
+        "elevacion_grados": 48.0,
+        "n": 13632,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-032",
+        "elevacion_grados": 0.0,
+        "n": 2774,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-032",
+        "elevacion_grados": 25.0,
+        "n": 3154,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-032",
+        "elevacion_grados": 48.0,
+        "n": 3648,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-031",
+        "elevacion_grados": 0.0,
+        "n": 14016,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-031",
+        "elevacion_grados": 25.0,
+        "n": 15936,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-031",
+        "elevacion_grados": 48.0,
+        "n": 18432,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-030",
+        "elevacion_grados": 0.0,
+        "n": 12775,
+        "fuera_intervalo": 270,
+        "u_fuera_intervalo_m": [
+          5.83663,
+          6.67111,
+          6.94928,
+          6.94928
+        ],
+        "z_proyectada_en_fachada_fuera_intervalo_m": [
+          87.52644,
+          87.71417,
+          87.78332,
+          87.79829
+        ]
+      },
+      {
+        "arista": "F0542-00-030",
+        "elevacion_grados": 25.0,
+        "n": 14525,
+        "fuera_intervalo": 380,
+        "u_fuera_intervalo_m": [
+          5.91611,
+          6.67111,
+          6.94928,
+          6.94928
+        ],
+        "z_proyectada_en_fachada_fuera_intervalo_m": [
+          87.59327,
+          87.79418,
+          87.87243,
+          87.88693
+        ]
+      },
+      {
+        "arista": "F0542-00-030",
+        "elevacion_grados": 48.0,
+        "n": 16625,
+        "fuera_intervalo": 306,
+        "u_fuera_intervalo_m": [
+          6.03532,
+          6.69098,
+          6.94928,
+          6.94928
+        ],
+        "z_proyectada_en_fachada_fuera_intervalo_m": [
+          87.74826,
+          87.92781,
+          87.99714,
+          88.0092
+        ]
+      },
+      {
+        "arista": "F0542-00-029",
+        "elevacion_grados": 0.0,
+        "n": 20002,
+        "fuera_intervalo": 1869,
+        "u_fuera_intervalo_m": [
+          0.035,
+          2.22908,
+          6.29809,
+          10.08786
+        ],
+        "z_proyectada_en_fachada_fuera_intervalo_m": [
+          87.48402,
+          87.72717,
+          87.79084,
+          87.81894
+        ]
+      },
+      {
+        "arista": "F0542-00-029",
+        "elevacion_grados": 25.0,
+        "n": 22194,
+        "fuera_intervalo": 3011,
+        "u_fuera_intervalo_m": [
+          0.035,
+          2.74768,
+          7.35524,
+          10.08786
+        ],
+        "z_proyectada_en_fachada_fuera_intervalo_m": [
+          87.56845,
+          87.79054,
+          87.86999,
+          87.89448
+        ]
+      },
+      {
+        "arista": "F0542-00-029",
+        "elevacion_grados": 48.0,
+        "n": 24934,
+        "fuera_intervalo": 2401,
+        "u_fuera_intervalo_m": [
+          0.035,
+          2.46843,
+          6.53745,
+          8.97088
+        ],
+        "z_proyectada_en_fachada_fuera_intervalo_m": [
+          87.71282,
+          87.90208,
+          87.9725,
+          87.99366
+        ]
+      }
+    ]
+  },
+  "C": {
+    "sha256": {
+      "Esquina_cubierta.glb": "fc818523694c75e7cee7889827b58eeb16ed7ab310728418eb4438203c69c43d",
+      "Carcel31C.glb": "4356d1dade31a4d20d31b5f02a91f0cef730b7ccbd3bd6ebd3a89fbf1e307a5b",
+      "Castillo29C.glb": "26e5d675362a0bf1545bd3aec391114a6d097fe8e77f2ea9bbe2a14a8e65c443"
+    },
+    "rayos": 204799,
+    "fuera_intervalo": 0,
+    "bandas": [
+      {
+        "arista": "F0542-00-033",
+        "elevacion_grados": 0.0,
+        "n": 10366,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-033",
+        "elevacion_grados": 25.0,
+        "n": 11786,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-033",
+        "elevacion_grados": 48.0,
+        "n": 13632,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-032",
+        "elevacion_grados": 0.0,
+        "n": 2774,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-032",
+        "elevacion_grados": 25.0,
+        "n": 3154,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-032",
+        "elevacion_grados": 48.0,
+        "n": 3648,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-031",
+        "elevacion_grados": 0.0,
+        "n": 14016,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-031",
+        "elevacion_grados": 25.0,
+        "n": 15936,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-031",
+        "elevacion_grados": 48.0,
+        "n": 18432,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-030",
+        "elevacion_grados": 0.0,
+        "n": 12775,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-030",
+        "elevacion_grados": 25.0,
+        "n": 14525,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-030",
+        "elevacion_grados": 48.0,
+        "n": 16625,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-029",
+        "elevacion_grados": 0.0,
+        "n": 20002,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-029",
+        "elevacion_grados": 25.0,
+        "n": 22194,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-029",
+        "elevacion_grados": 48.0,
+        "n": 24934,
+        "fuera_intervalo": 0
+      }
+    ]
+  },
+  "D": {
+    "sha256": {
+      "Esquina_caliza.glb": "d7d939aab6006f0602d9fcf4c9ccbb430f1f8d2ae7d0151ea6bb0344f8a200e1",
+      "Carcel31D.glb": "dee084013765ca18013b59943ec5676472eeb7a689d7eaad99339d8a5d1789a5",
+      "Castillo29D.glb": "31b654e8da5961ec5c66500bc60970c53bb8c6f0839e717607c5e7d03370237a"
+    },
+    "rayos": 204799,
+    "fuera_intervalo": 0,
+    "bandas": [
+      {
+        "arista": "F0542-00-033",
+        "elevacion_grados": 0.0,
+        "n": 10366,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-033",
+        "elevacion_grados": 25.0,
+        "n": 11786,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-033",
+        "elevacion_grados": 48.0,
+        "n": 13632,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-032",
+        "elevacion_grados": 0.0,
+        "n": 2774,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-032",
+        "elevacion_grados": 25.0,
+        "n": 3154,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-032",
+        "elevacion_grados": 48.0,
+        "n": 3648,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-031",
+        "elevacion_grados": 0.0,
+        "n": 14016,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-031",
+        "elevacion_grados": 25.0,
+        "n": 15936,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-031",
+        "elevacion_grados": 48.0,
+        "n": 18432,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-030",
+        "elevacion_grados": 0.0,
+        "n": 12775,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-030",
+        "elevacion_grados": 25.0,
+        "n": 14525,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-030",
+        "elevacion_grados": 48.0,
+        "n": 16625,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-029",
+        "elevacion_grados": 0.0,
+        "n": 20002,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-029",
+        "elevacion_grados": 25.0,
+        "n": 22194,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-029",
+        "elevacion_grados": 48.0,
+        "n": 24934,
+        "fuera_intervalo": 0
+      }
+    ]
+  },
+  "E": {
+    "sha256": {
+      "Esquina_caliza.glb": "d7d939aab6006f0602d9fcf4c9ccbb430f1f8d2ae7d0151ea6bb0344f8a200e1",
+      "Carcel31E.glb": "e85b9b0cdba0f081c294907a8ae9317a276fbbf1741ef15b16e508d2ed85f176",
+      "Castillo29D.glb": "31b654e8da5961ec5c66500bc60970c53bb8c6f0839e717607c5e7d03370237a"
+    },
+    "rayos": 204799,
+    "fuera_intervalo": 0,
+    "bandas": [
+      {
+        "arista": "F0542-00-033",
+        "elevacion_grados": 0.0,
+        "n": 10366,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-033",
+        "elevacion_grados": 25.0,
+        "n": 11786,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-033",
+        "elevacion_grados": 48.0,
+        "n": 13632,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-032",
+        "elevacion_grados": 0.0,
+        "n": 2774,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-032",
+        "elevacion_grados": 25.0,
+        "n": 3154,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-032",
+        "elevacion_grados": 48.0,
+        "n": 3648,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-031",
+        "elevacion_grados": 0.0,
+        "n": 14016,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-031",
+        "elevacion_grados": 25.0,
+        "n": 15936,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-031",
+        "elevacion_grados": 48.0,
+        "n": 18432,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-030",
+        "elevacion_grados": 0.0,
+        "n": 12775,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-030",
+        "elevacion_grados": 25.0,
+        "n": 14525,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-030",
+        "elevacion_grados": 48.0,
+        "n": 16625,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-029",
+        "elevacion_grados": 0.0,
+        "n": 20002,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-029",
+        "elevacion_grados": 25.0,
+        "n": 22194,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-029",
+        "elevacion_grados": 48.0,
+        "n": 24934,
+        "fuera_intervalo": 0
+      }
+    ]
+  },
+  "F": {
+    "sha256": {
+      "Esquina_clara.glb": "bb2821004d38dd9da7a47d2b0c54bcc3dbd96a6d96d9e08d22d9c343f49ef271",
+      "Carcel31F.glb": "e051080cec7032480e0c3c760289f077e83e87cf76b23340ebe388bbedb2c19a",
+      "Castillo29F.glb": "2a93e8fe091f17b3a543e6044a3ebbd1b46c671beed87ac9eb75bfb9270c8881"
+    },
+    "rayos": 204799,
+    "fuera_intervalo": 0,
+    "bandas": [
+      {
+        "arista": "F0542-00-033",
+        "elevacion_grados": 0.0,
+        "n": 10366,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-033",
+        "elevacion_grados": 25.0,
+        "n": 11786,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-033",
+        "elevacion_grados": 48.0,
+        "n": 13632,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-032",
+        "elevacion_grados": 0.0,
+        "n": 2774,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-032",
+        "elevacion_grados": 25.0,
+        "n": 3154,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-032",
+        "elevacion_grados": 48.0,
+        "n": 3648,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-031",
+        "elevacion_grados": 0.0,
+        "n": 14016,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-031",
+        "elevacion_grados": 25.0,
+        "n": 15936,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-031",
+        "elevacion_grados": 48.0,
+        "n": 18432,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-030",
+        "elevacion_grados": 0.0,
+        "n": 12775,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-030",
+        "elevacion_grados": 25.0,
+        "n": 14525,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-030",
+        "elevacion_grados": 48.0,
+        "n": 16625,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-029",
+        "elevacion_grados": 0.0,
+        "n": 20002,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-029",
+        "elevacion_grados": 25.0,
+        "n": 22194,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-029",
+        "elevacion_grados": 48.0,
+        "n": 24934,
+        "fuera_intervalo": 0
+      }
+    ]
+  },
+  "G": {
+    "sha256": {
+      "Esquina_clara.glb": "bb2821004d38dd9da7a47d2b0c54bcc3dbd96a6d96d9e08d22d9c343f49ef271",
+      "Carcel31F.glb": "e051080cec7032480e0c3c760289f077e83e87cf76b23340ebe388bbedb2c19a",
+      "Castillo29G.glb": "9c926dcf2110e9f785a242827404c812ed8234838b48b14817bbc726d9a1f93a"
+    },
+    "rayos": 204799,
+    "fuera_intervalo": 0,
+    "bandas": [
+      {
+        "arista": "F0542-00-033",
+        "elevacion_grados": 0.0,
+        "n": 10366,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-033",
+        "elevacion_grados": 25.0,
+        "n": 11786,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-033",
+        "elevacion_grados": 48.0,
+        "n": 13632,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-032",
+        "elevacion_grados": 0.0,
+        "n": 2774,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-032",
+        "elevacion_grados": 25.0,
+        "n": 3154,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-032",
+        "elevacion_grados": 48.0,
+        "n": 3648,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-031",
+        "elevacion_grados": 0.0,
+        "n": 14016,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-031",
+        "elevacion_grados": 25.0,
+        "n": 15936,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-031",
+        "elevacion_grados": 48.0,
+        "n": 18432,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-030",
+        "elevacion_grados": 0.0,
+        "n": 12775,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-030",
+        "elevacion_grados": 25.0,
+        "n": 14525,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-030",
+        "elevacion_grados": 48.0,
+        "n": 16625,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-029",
+        "elevacion_grados": 0.0,
+        "n": 20002,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-029",
+        "elevacion_grados": 25.0,
+        "n": 22194,
+        "fuera_intervalo": 0
+      },
+      {
+        "arista": "F0542-00-029",
+        "elevacion_grados": 48.0,
+        "n": 24934,
+        "fuera_intervalo": 0
+      }
+    ]
+  }
+}

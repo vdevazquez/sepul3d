@@ -1,0 +1,138 @@
+{
+  "chromium": "156.0.8078.79",
+  "vista": {
+    "width": 1280,
+    "height": 720
+  },
+  "vistas": {
+    "aparcamientos": {
+      "origen": "P23-V02",
+      "azimut_deg": 343,
+      "distanciaXY_m": 6.72,
+      "alturaCamara_m": 1.72,
+      "alturaObjetivo_m": 0.44,
+      "horaSolar": 9.25,
+      "render": {
+        "frame": 2,
+        "calls": 9,
+        "triangles": 30932,
+        "points": 0,
+        "lines": 0,
+        "paseConLectura_ms": 229.2
+      }
+    },
+    "perfil": {
+      "origen": "P23-V03",
+      "azimut_deg": 119,
+      "distanciaXY_m": 4.14,
+      "alturaCamara_m": 0.86,
+      "alturaObjetivo_m": 0.73,
+      "horaSolar": 15.3,
+      "render": {
+        "frame": 4,
+        "calls": 9,
+        "triangles": 30932,
+        "points": 0,
+        "lines": 0,
+        "paseConLectura_ms": 190.8
+      }
+    },
+    "rueda": {
+      "origen": "P23-V01",
+      "azimut_deg": 304,
+      "distanciaXY_m": 2.84,
+      "alturaCamara_m": 0.49,
+      "alturaObjetivo_m": 0.43,
+      "horaSolar": 10.75,
+      "render": {
+        "frame": 6,
+        "calls": 9,
+        "triangles": 30932,
+        "points": 0,
+        "lines": 0,
+        "paseConLectura_ms": 265.7
+      }
+    },
+    "barbacana": {
+      "origen": "P23-C04",
+      "azimut_deg": 164,
+      "distanciaXY_m": 8.35,
+      "alturaCamara_m": 1.75,
+      "alturaObjetivo_m": 2.86,
+      "horaSolar": 14,
+      "render": {
+        "frame": 8,
+        "calls": 3,
+        "triangles": 22010,
+        "points": 0,
+        "lines": 0,
+        "paseConLectura_ms": 182.7
+      }
+    },
+    "ramilla": {
+      "origen": "P23-C04",
+      "azimut_deg": 175,
+      "distanciaXY_m": 3.94,
+      "alturaCamara_m": 3.33,
+      "alturaObjetivo_m": 4.06,
+      "horaSolar": 10,
+      "render": {
+        "frame": 10,
+        "calls": 3,
+        "triangles": 22010,
+        "points": 0,
+        "lines": 0,
+        "paseConLectura_ms": 760.4
+      }
+    },
+    "jardin": {
+      "origen": "P23-C06",
+      "azimut_deg": 85,
+      "distanciaXY_m": 13.2,
+      "alturaCamara_m": 2.5,
+      "alturaObjetivo_m": 4.48,
+      "horaSolar": 9.5,
+      "render": {
+        "frame": 12,
+        "calls": 7,
+        "triangles": 29218,
+        "points": 0,
+        "lines": 0,
+        "paseConLectura_ms": 350.1
+      }
+    },
+    "subida": {
+      "origen": "P23-C11",
+      "azimut_deg": 115,
+      "distanciaXY_m": 11.38,
+      "alturaCamara_m": 1.67,
+      "alturaObjetivo_m": 4.66,
+      "horaSolar": 10.5,
+      "render": {
+        "frame": 14,
+        "calls": 3,
+        "triangles": 23454,
+        "points": 0,
+        "lines": 0,
+        "paseConLectura_ms": 163.3
+      }
+    },
+    "sombra": {
+      "origen": "P23-C08",
+      "azimut_deg": 32,
+      "distanciaXY_m": 8.94,
+      "alturaCamara_m": 1.72,
+      "alturaObjetivo_m": 2.37,
+      "horaSolar": 10,
+      "render": {
+        "frame": 16,
+        "calls": 3,
+        "triangles": 22810,
+        "points": 0,
+        "lines": 0,
+        "paseConLectura_ms": 232.2
+      }
+    }
+  },
+  "errores": []
+}

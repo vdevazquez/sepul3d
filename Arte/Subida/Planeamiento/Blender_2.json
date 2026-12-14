@@ -1,0 +1,32 @@
+{
+ "blender": "4.3.2",
+ "unidad_m": 1.0,
+ "origen": [
+  437250,
+  4572050,
+  900
+ ],
+ "datos": "Perfil_2.json",
+ "json_sha256": "567e74d713e916ee645775e0206f2b08818eaf2b73ae28ecc2cf3a914f381d1a",
+ "glb_sha256": "4bf0b6557e3b4c00d32a2baec6bc56c3e044edd29cf393da7b7213184bb4f8a6",
+ "blend_sha256": "a434fd83d64e314fa8b61a692e8e9786e2ac7d92f18fcd7812e28c6c92438548",
+ "vertices": 485,
+ "triangulos": 898,
+ "normales_positivas": true,
+ "mediciones": [
+  {
+   "grupo": "ventana_112",
+   "n": 112,
+   "rmse_m": 0.023003219769695427,
+   "diferencia_con_python_m": 2.197696954281403e-07
+  },
+  {
+   "grupo": "multiples",
+   "n": 5,
+   "rmse_m": 0.01768393541226831,
+   "diferencia_con_python_m": 9.354122683102872e-07
+  }
+ ],
+ "imagen": "Perfil_2.png",
+ "credito": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. · Eje © colaboradores de OpenStreetMap · ODbL 1.0"
+}

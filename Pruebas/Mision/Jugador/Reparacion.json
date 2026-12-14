@@ -1,0 +1,308 @@
+{
+  "node": "v24.22.3",
+  "mision_js": "a4723764d8f63446e66b860deff365364b4d896eb72ca29c8b26ddcb7bfce350",
+  "mision_json": "fa117bab5bf9e697d7eab6359ee02de1fc5d51a309b00122202e8ba2195e6bb7",
+  "casos": [
+    {
+      "orden": [
+        "S1",
+        "S2"
+      ],
+      "espera": 0,
+      "minuto": 540,
+      "diaDevolucion": 2,
+      "diaUltimaPrueba": 10
+    },
+    {
+      "orden": [
+        "S1",
+        "S2"
+      ],
+      "espera": 0,
+      "minuto": 660,
+      "diaDevolucion": 2,
+      "diaUltimaPrueba": 10
+    },
+    {
+      "orden": [
+        "S1",
+        "S2"
+      ],
+      "espera": 0,
+      "minuto": 1260,
+      "diaDevolucion": 2,
+      "diaUltimaPrueba": 10
+    },
+    {
+      "orden": [
+        "S1",
+        "S2"
+      ],
+      "espera": 0,
+      "minuto": 1439.99,
+      "diaDevolucion": 2,
+      "diaUltimaPrueba": 10
+    },
+    {
+      "orden": [
+        "S1",
+        "S2"
+      ],
+      "espera": 1,
+      "minuto": 540,
+      "diaDevolucion": 3,
+      "diaUltimaPrueba": 11
+    },
+    {
+      "orden": [
+        "S1",
+        "S2"
+      ],
+      "espera": 1,
+      "minuto": 660,
+      "diaDevolucion": 3,
+      "diaUltimaPrueba": 11
+    },
+    {
+      "orden": [
+        "S1",
+        "S2"
+      ],
+      "espera": 1,
+      "minuto": 1260,
+      "diaDevolucion": 3,
+      "diaUltimaPrueba": 11
+    },
+    {
+      "orden": [
+        "S1",
+        "S2"
+      ],
+      "espera": 1,
+      "minuto": 1439.99,
+      "diaDevolucion": 3,
+      "diaUltimaPrueba": 11
+    },
+    {
+      "orden": [
+        "S1",
+        "S2"
+      ],
+      "espera": 6,
+      "minuto": 540,
+      "diaDevolucion": 8,
+      "diaUltimaPrueba": 16
+    },
+    {
+      "orden": [
+        "S1",
+        "S2"
+      ],
+      "espera": 6,
+      "minuto": 660,
+      "diaDevolucion": 8,
+      "diaUltimaPrueba": 16
+    },
+    {
+      "orden": [
+        "S1",
+        "S2"
+      ],
+      "espera": 6,
+      "minuto": 1260,
+      "diaDevolucion": 8,
+      "diaUltimaPrueba": 16
+    },
+    {
+      "orden": [
+        "S1",
+        "S2"
+      ],
+      "espera": 6,
+      "minuto": 1439.99,
+      "diaDevolucion": 8,
+      "diaUltimaPrueba": 16
+    },
+    {
+      "orden": [
+        "S2",
+        "S1"
+      ],
+      "espera": 0,
+      "minuto": 540,
+      "diaDevolucion": 2,
+      "diaUltimaPrueba": 10
+    },
+    {
+      "orden": [
+        "S2",
+        "S1"
+      ],
+      "espera": 0,
+      "minuto": 660,
+      "diaDevolucion": 2,
+      "diaUltimaPrueba": 10
+    },
+    {
+      "orden": [
+        "S2",
+        "S1"
+      ],
+      "espera": 0,
+      "minuto": 1260,
+      "diaDevolucion": 2,
+      "diaUltimaPrueba": 10
+    },
+    {
+      "orden": [
+        "S2",
+        "S1"
+      ],
+      "espera": 0,
+      "minuto": 1439.99,
+      "diaDevolucion": 2,
+      "diaUltimaPrueba": 10
+    },
+    {
+      "orden": [
+        "S2",
+        "S1"
+      ],
+      "espera": 1,
+      "minuto": 540,
+      "diaDevolucion": 3,
+      "diaUltimaPrueba": 11
+    },
+    {
+      "orden": [
+        "S2",
+        "S1"
+      ],
+      "espera": 1,
+      "minuto": 660,
+      "diaDevolucion": 3,
+      "diaUltimaPrueba": 11
+    },
+    {
+      "orden": [
+        "S2",
+        "S1"
+      ],
+      "espera": 1,
+      "minuto": 1260,
+      "diaDevolucion": 3,
+      "diaUltimaPrueba": 11
+    },
+    {
+      "orden": [
+        "S2",
+        "S1"
+      ],
+      "espera": 1,
+      "minuto": 1439.99,
+      "diaDevolucion": 3,
+      "diaUltimaPrueba": 11
+    },
+    {
+      "orden": [
+        "S2",
+        "S1"
+      ],
+      "espera": 6,
+      "minuto": 540,
+      "diaDevolucion": 8,
+      "diaUltimaPrueba": 16
+    },
+    {
+      "orden": [
+        "S2",
+        "S1"
+      ],
+      "espera": 6,
+      "minuto": 660,
+      "diaDevolucion": 8,
+      "diaUltimaPrueba": 16
+    },
+    {
+      "orden": [
+        "S2",
+        "S1"
+      ],
+      "espera": 6,
+      "minuto": 1260,
+      "diaDevolucion": 8,
+      "diaUltimaPrueba": 16
+    },
+    {
+      "orden": [
+        "S2",
+        "S1"
+      ],
+      "espera": 6,
+      "minuto": 1439.99,
+      "diaDevolucion": 8,
+      "diaUltimaPrueba": 16
+    }
+  ],
+  "incoherentes": 12,
+  "recargas": 74,
+  "consultas_menu": 2418,
+  "compatibilidad": [
+    "fecha ausente",
+    "fecha nula",
+    "partida antigua con entrega pendiente"
+  ],
+  "escasez": [
+    3,
+    7,
+    "08:30–11:00"
+  ],
+  "parcial": [
+    8,
+    4,
+    "07:30–14:00"
+  ],
+  "voces": [
+    "ines",
+    "martin",
+    "domingo",
+    "yusuf",
+    "sancha",
+    "lope",
+    "sol"
+  ],
+  "regresion": {
+    "comprobar": {
+      "huella": "d44d11a4437c9124d28e5becb25214ba1e9aa565e1392a67a523bbde3ff05d1f",
+      "resumen": {
+        "motor": "Simulación JS sin escena 3D",
+        "entorno": "v24.22.3",
+        "correctos": 16,
+        "accionesCubiertas": 38,
+        "transiciones": 324,
+        "rechazos": 134,
+        "permutaciones": 24,
+        "combinaciones": 128,
+        "recargas": 13
+      }
+    },
+    "secuencias": {
+      "huella": "1e594810ed1a9ffe65fac3754a1dac33b9b4e5eed4194403f72802ae9fba90e5",
+      "resumen": {
+        "semilla": 1300,
+        "partidas": 80,
+        "pasosPorPartida": 90,
+        "acciones": 7200,
+        "recargas": 1431,
+        "maxOpciones": 6,
+        "maxLongitud": 192,
+        "contactosConTransmision": 27,
+        "finales": {
+          "silencio": 78,
+          "privada": 2
+        },
+        "alcance": "Reglas JS y relectura JSON, sin motor gráfico ni navegación"
+      }
+    }
+  }
+}

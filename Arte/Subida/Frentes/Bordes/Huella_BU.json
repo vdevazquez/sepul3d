@@ -1,0 +1,35 @@
+{
+ "sha256": "a1d4017149a98479ffdacb9f02e9c7bf9a4d6c204a27d999ca654ceed41b83c6",
+ "partes": {
+  "514": {
+   "beginLifespanVersion": "2023-02-15T00:00:00",
+   "horizontalGeometryReference": "footPrint",
+   "horizontalGeometryEstimatedAccuracy": "0.1",
+   "numberOfFloorsAboveGround": "1",
+   "numberOfFloorsBelowGround": "0",
+   "heightBelowGround": "0",
+   "area_BU_m2": 13.89126,
+   "area_comun_Building_m2": 13.89126,
+   "area_en_muro_m2": 1.90963,
+   "cobertura_muro_pct": 13.747,
+   "tolerancia_10cm_pct": 19.529
+  },
+  "515": {
+   "beginLifespanVersion": "2023-02-15T00:00:00",
+   "horizontalGeometryReference": "footPrint",
+   "horizontalGeometryEstimatedAccuracy": "0.1",
+   "numberOfFloorsAboveGround": "1",
+   "numberOfFloorsBelowGround": "0",
+   "heightBelowGround": "0",
+   "area_BU_m2": 12.55899,
+   "area_comun_Building_m2": 12.55899,
+   "area_en_muro_m2": 1.83612,
+   "cobertura_muro_pct": 14.62,
+   "tolerancia_10cm_pct": 18.721
+  }
+ },
+ "area_envuelta_m2": 157.12615,
+ "area_suma_partes": 157.12615,
+ "sin_partes_m2": 0.0,
+ "partes_fuera_m2": 0.0
+}

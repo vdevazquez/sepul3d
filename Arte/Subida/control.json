@@ -1,0 +1,105 @@
+{
+  "aviso": "Todo en metros respecto de E 437250 N 4572050 cota 900, ETRS89 / UTM 30N. Los ajustes del vuelo no son medidas independientes en calle. Cubiertas, acabados y posiciones provisionales.",
+  "nube_sha256": "91988354e39fd8ca79e2304aa1fc19d9b423c1566d20953c25550481db9a2489",
+  "suelo_sha256": "2854263d525eae95228fce7cd4819b48023db3e054a1a74e736ae111c94ab9d7",
+  "credito": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Dirección General del Catastro, 40227, producto derivado sin carácter oficial.",
+  "casa_0530": {
+    "metodo": "Cubierta clase 6 sobre la huella catastral. Reserva aleatoria del 20 % de los ecos, semilla igual al índice de la parte. Se reconstruye la malla final con todos.",
+    "n": 467,
+    "z_min_max_m": [
+      96.996,
+      99.428
+    ],
+    "area_m2": 90.699,
+    "residuo_20pc_retenido": {
+      "n": 100,
+      "mediana_m": 0.021,
+      "p95_m": 0.0896,
+      "max_m": 0.1833
+    }
+  },
+  "torre_0531": {
+    "metodo": "Hipótesis de cubierta a cuatro aguas. El clasificador automático atribuye los ecos de cubierta a vegetación. Selección de la banda entre 102,68 y 104,05 m locales por sección, con retornos de copa residuales. Reserva aleatoria del 20 % tras seleccionar la banda.",
+    "n_huella_interior": 106,
+    "n_banda": 63,
+    "clases_banda": [
+      5
+    ],
+    "alero_m": 102.812,
+    "vertice_xyz": [
+      -20.942,
+      35.763,
+      103.981
+    ],
+    "area_m2": 14.181,
+    "residuo_20pc_retenido": {
+      "n": 16,
+      "mediana_m": 0.0364,
+      "p95_m": 0.0979,
+      "max_m": 0.2474
+    },
+    "residuo_toda_banda": {
+      "n": 63,
+      "mediana_m": 0.0288,
+      "p95_m": 0.0821,
+      "max_m": 0.2453
+    }
+  },
+  "pretil": {
+    "metodo": "Curva cuadrática robusta ajustada en XYZ. Lectura de perfil en la franja de clase 3 interpretada como coronación del pretil al cruzar el vuelo con la vista oblicua de 2015. Selección visual de transecto y evaluación de ajuste sobre los mismos retornos. Ancho propuesto 0,48 m, sin medición directa.",
+    "n": 35,
+    "longitud_m": 11.951,
+    "residuos_xy_aprox": {
+      "n": 35,
+      "mediana_m": 0.1462,
+      "p95_m": 0.2469,
+      "max_m": 0.2674
+    },
+    "residuos_z": {
+      "n": 35,
+      "mediana_m": 0.0385,
+      "p95_m": 0.104,
+      "max_m": 0.1134
+    },
+    "altura_sobre_malla_m": [
+      0.402,
+      0.677
+    ],
+    "extremos_xy": [
+      [
+        -8.24,
+        22.666
+      ],
+      [
+        -16.642,
+        30.977
+      ]
+    ]
+  },
+  "material": {
+    "uso": "Contorno de presentación del material por lectura de ortofoto y soporte de clase 2. La visibilidad de la calle no establece el punto exacto de cada cambio de firme.",
+    "area_m2": 281.1812,
+    "retornos_clase2": 1325,
+    "solapes_partes": [],
+    "eje_fuera_m": 0.0
+  },
+  "mobiliario": {
+    "poste": {
+      "n": 2,
+      "xy": [
+        -10.462,
+        23.883
+      ],
+      "estado": "Posición probable por retornos altos de clase 4 y observación lateral de un poste. La altura y la sección son provisionales."
+    },
+    "arbol": {
+      "n_vegetacion_circundante": 102,
+      "xy": [
+        -21.3,
+        32.31
+      ],
+      "estado": "Presencia de árbol delante de la torre en 2015. Copa aparente de 2025. Pie y dimensiones por medir."
+    }
+  },
+  "margen_eje_a_objeto_m": 1.785
+}

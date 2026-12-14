@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Casa Consistorial · El peso del agua</title>
+<style>
+*{box-sizing:border-box}
+:root{color:#193d37;background:#f7f2e9;font:16px/1.49 system-ui,sans-serif;--hoja:#193d37;--arena:#a84b28;--borde:#bdc6b8}
+body,h1,h2,p,figure{margin:0}header,main,footer{max-width:1516px;margin:auto;padding:21px 34px}
+header{border-bottom:1px solid var(--borde);display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap}
+small,header b{font-size:.77rem;letter-spacing:.08em;text-transform:uppercase;font-weight:650}
+h1,h2{font:normal clamp(1.95rem,3.8vw,3.25rem)/1.07 Georgia,serif;letter-spacing:-.03em}
+h2{font-size:1.75rem;margin:.36em 0 .45em}
+a{color:inherit;text-underline-offset:.2em}
+main{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(295px,.85fr);gap:24px}
+aside{padding-left:21px;border-left:1px solid var(--borde)}
+nav,.fila{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+button,select{color:var(--hoja);border:1px solid #87978b;border-radius:4px;padding:.52rem .76rem;font:600 .88rem/1.2 system-ui;background:transparent;min-height:40px;cursor:pointer}
+select{max-width:100%;background:#faf7ec}
+button[aria-pressed=true]{color:white;background:var(--hoja)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--arena);outline-offset:3px}
+#vista{position:relative;width:100%;aspect-ratio:1280/721;background:#ddd5c5;overflow:hidden;--x:50%;touch-action:pan-y;cursor:ew-resize}
+#vista img,#datos{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:contain;user-select:none;pointer-events:none}
+#vista img,#datos{transform-origin:0 0;transform:translate(var(--dx,0),var(--dy,0)) scale(var(--zoom,1))}
+#comparado{clip-path:inset(0 0 0 var(--x));position:absolute;inset:0}
+#corte{position:absolute;left:var(--x);height:100%;width:2px;background:#fff9de;box-shadow:0 0 3px #24170d;pointer-events:none}
+#corte::after{content:"↔";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:var(--hoja);border:2px solid #fff9de;width:32px;height:32px;line-height:28px;text-align:center;border-radius:50%;color:white;font-size:1.25rem}
+[hidden]{display:none!important}
+#regla{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px;margin:9px auto 0}
+#barra{width:100%;accent-color:var(--arena);height:32px;cursor:ew-resize}
+figcaption{margin-top:8px;font-size:.92rem}
+aside p+p{margin-top:.73em}aside p{overflow-wrap:anywhere}
+#estado{color:var(--arena)}
+dl{display:grid;grid-template-columns:1fr auto;margin:15px auto 14px;font-size:.935rem}
+dt,dd{border-bottom:1px solid var(--borde);padding:.5em 0;margin:0}
+dd{text-align:right;font-weight:650}
+footer{border-top:1px solid var(--borde);font-size:.85rem}
+footer p+p{margin-top:.4em}
+#lector{margin-top:12px;border-top:1px solid var(--borde);padding-top:10px}
+#lector label{font-size:.92rem;font-weight:600}
+#lectura{margin:.5em auto;min-height:1.6em}
+@media(max-width:950px){main{grid-template-columns:1fr}aside{border:none;border-top:1px solid var(--borde);padding:16px 0 0}header,main,footer{padding:16px 18px}}
+@media(max-width:490px){button,select{font-size:.8rem;padding:.45rem .48rem}#regla{grid-template-columns:1fr 1fr;gap:6px}#barra{grid-area:1/1/1/3}header a{font-size:.9rem}}
+</style></head>
+<body>
+<header><div><b>Sepúlveda · Plaza del Trigo 1</b><h1>Casa Consistorial</h1></div><a href="../Plazas.html">Volver a las plazas</a></header>
+<main><section>
+<nav id="parejas" aria-label="Comparar vistas"></nav>
+<figure>
+<div id="vista">
+<img id="primero" alt="" draggable="false">
+<div id="comparado"><img id="segundo" alt="" draggable="false"></div>
+<svg id="datos" viewBox="0 0 1280 721" aria-hidden="true"></svg>
+<div id="corte"></div>
+</div>
+<div id="regla">
+<button type="button" id="izq"></button>
+<input id="barra" type="range" min="0" max="100" step="1" value="50" aria-label="Extensión de la imagen izquierda">
+<button type="button" id="der"></button>
+</div>
+<figcaption>Arrastra la línea o usa las flechas del control. Las dos vistas de Blender usan la misma cámara F05 de 1280 × 721 y el mismo suelo de estudio.</figcaption>
+</figure>
+<div id="lector">
+<div class="fila">
+<label for="enfoque">Zona</label><select id="enfoque"></select>
+<label for="marcas">Puntos</label><select id="marcas"></select>
+</div>
+<p id="lectura" aria-live="polite"></p>
+</div>
+</section>
+<aside>
+<small id="estado">Ensayo de fachada · 11/10/2025</small>
+<h2>El vuelo del balcón</h2>
+<p>El tablero de la versión anterior quedaba unos diez centímetros por encima de nueve retornos cercanos del vuelo de septiembre. La revisión baja el labio, corrige el pasamanos y ajusta la inclinación de las astas.</p>
+<dl><dt>Labio anterior</dt><dd>981,038 m</dd><dt>Mediana del grupo LiDAR</dt><dd>980,937 m</dd><dt>Labio revisado</dt><dd>980,930 m</dd><dt>23 puntos, mediana anterior</dt><dd>10,10 px</dd><dt>Los mismos tras el ajuste</dt><dd>1,45 px</dd></dl>
+<p>Los errores se miden sobre la misma toma que guió el diseño. Faltan una vista lateral y cotas de campo. Se mantienen las ventanas, los asientos, las jardineras de la plaza y el alero.</p>
+<p><a href="LEEME.md">Método y límites</a> · <a href="Comparacion.json">23 puntos</a> · <a href="Consenso.json">Cámaras</a> · <a href="Alturas.json">Alturas</a> · <a href="Radial.json">Óptica</a></p>
+<p><a href="Casa_contraste.blend">Escena de estudio</a> · <a href="Casa_contraste.glb">Malla de estudio</a></p>
+</aside>
+</main>
+<footer><p>Foto de <a href="https://commons.wikimedia.org/wiki/File:Casa_consistorial_de_Sep%C3%BAlveda.jpg">Rastrojo, Casa consistorial de Sepúlveda</a>, 11/10/2025, Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Miniatura íntegra. Vistas y lectura geométrica bajo la misma licencia. No se aplica la imagen a las mallas. <a href="../Fotografias.csv">Créditos</a>.</p>
+<p>Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. © Dirección General del Catastro, producto derivado sin carácter oficial.</p></footer>
+<script>
+const marcas=[["coronacion_I", [295.04, 332.02], [291.33, 344.0], [294.62, 333.41], 12.546, 1.451], ["coronacion_D", [951.04, 332.66], [950.2, 342.0], [951.22, 331.89], 9.373, 0.795], ["centro_cubierta_I", [293.44, 353.14], [290.48, 360.53], [293.56, 354.22], 7.962, 1.087], ["centro_cubierta_D", [953.92, 353.14], [951.34, 357.76], [952.66, 351.75], 5.296, 1.881], ["apoyo_inferior_I", [308.8, 425.78], [300.4, 429.49], [307.87, 425.62], 9.18, 0.944], ["apoyo_inferior_D", [937.6, 420.34], [940.44, 423.76], [937.82, 420.15], 4.441, 0.294], ["pasamanos_I", [518.08, 268.66], [518.29, 254.93], [517.63, 265.87], 13.727, 2.826], ["pasamanos_D", [745.6, 268.98], [737.49, 255.63], [743.43, 266.41], 15.625, 3.365], ["borde_superior_I", [510.4, 349.3], [506.93, 336.05], [507.42, 344.82], 13.695, 5.38], ["borde_superior_D", [751.36, 348.98], [751.03, 335.43], [750.77, 344.06], 13.552, 4.96], ["borde_inferior_I", [513.28, 373.62], [507.79, 367.31], [509.58, 370.9], 8.366, 4.59], ["borde_inferior_D", [748.48, 372.34], [750.66, 366.16], [749.01, 369.71], 6.55, 2.683], ["pie_mensula_I", [527.36, 445.94], [526.79, 441.0], [526.76, 445.1], 4.975, 1.026], ["pie_mensula_D", [729.92, 443.7], [729.09, 438.99], [729.21, 443.04], 4.78, 0.968], ["sup_escudo_I", [514.56, 187.7], [516.0, 180.89], [515.94, 187.14], 6.958, 1.49], ["sup_escudo_D", [733.76, 188.66], [732.97, 182.7], [733.17, 188.86], 6.008, 0.628], ["inf_escudo_I", [514.56, 260.98], [515.34, 249.83], [515.25, 259.76], 11.175, 1.402], ["inf_escudo_D", [733.76, 261.94], [735.15, 250.6], [735.47, 260.38], 11.421, 2.315], ["maceta_I", [534.4, 327.22], [540.84, 319.45], [534.08, 327.03], 10.097, 0.373], ["maceta_D", [723.2, 327.54], [715.28, 319.21], [722.36, 326.67], 11.496, 1.203], ["asta_I", [522.24, 127.22], [511.09, 108.22], [520.5, 126.23], 22.028, 2.005], ["asta_C", [597.76, 109.62], [619.17, 96.05], [597.4, 109.01], 25.342, 0.71], ["asta_D", [734.08, 120.5], [725.94, 112.37], [732.88, 119.51], 11.504, 1.554]];
+const $=s=>document.getElementById(s);
+const rutas=['../Fotografias/casa.jpg','Anterior.png','Propuesta.png'];
+const titulos=['Fotografía','Anterior','Revisión'];
+const parejas=[[0,2],[1,2],[0,1]];
+const controles=parejas.map(([a,b],k)=>{
+ const t=document.createElement('button'); t.textContent=titulos[a]+' · '+titulos[b];t.type='button';
+ t.onclick=()=>elegir(k);$('parejas').append(t);return t;
+});
+const zonas=[['Fachada entera',640,360.5,1],['Balcón y escudos',632,263,3.2],['Astas',631,180,3.5],['Farol izquierdo',299,377,4],['Farol derecho',946,375,4],['Placa 1',628,419,6],['Rejas bajas',292,528,2.45],['Rejas derechas',956,531,2.45]];
+for(const [i,[z]] of zonas.entries())$('enfoque').add(new Option(z,i));
+const nombres={coronacion:'Farol, remate',centro_cubierta:'Farol, cubierta',apoyo_inferior:'Farol, apoyo',pasamanos:'Pasamanos',borde_superior:'Tablero, labio',borde_inferior:'Tablero, intradós',pie_mensula:'Ménsula',sup_escudo:'Escudo, parte alta',inf_escudo:'Escudo, parte baja',maceta:'Tiesto alto',asta:'Asta'};
+const nombre=t=>nombres[t.slice(0,-2)]+' · '+({I:'izq.',D:'der.',C:'centro'})[t.slice(-1)];
+const selector=$('marcas');
+selector.add(new Option('Sin marcas',-2));selector.add(new Option('Las 23 marcas',-1));
+for(const [i,r] of marcas.entries())selector.add(new Option(nombre(r[0]),i));
+const f=x=>x.toFixed(2).replace('.',',');
+function marcar(){
+ let i=Number(selector.value);const svg=$('datos');svg.replaceChildren();
+ $('lectura').textContent=i===-2?'Selecciona una zona para ampliarla o un punto para leer sus errores en la vista completa.':'Círculo crema en la foto, cuadrado naranja en la versión anterior y cruz verde en la revisión.';
+ if(i===-2)return;
+ const escala=zonas[Number($('enfoque').value)][3];
+ function dibujar(tag,attr){
+   const el=document.createElementNS(svg.namespaceURI,tag);
+   for(const [a,b] of Object.entries(attr))el.setAttribute(a,b);
+   svg.append(el);
+ }
+ for(const [j,[t,[x,y],[a,b],[u,v],e0,e1]] of marcas.entries()){
+   if(i>=0&&i!==j)continue;
+   if(i>=0)$('lectura').textContent=nombre(t)+'. Distancia del cuadrado naranja a la foto '+f(e0)+' px. Distancia de la cruz verde al mismo círculo '+f(e1)+' px.';
+   const r=(i<0?4.7:8.2)/Math.sqrt(escala);
+   dibujar('line',{x1:a,y1:b,x2:x,y2:y,stroke:'#432c16','stroke-width':r*.42});
+   dibujar('rect',{x:a-r*.7,y:b-r*.7,width:r*1.4,height:r*1.4,fill:'#f07e2c',stroke:'#21150d','stroke-width':r*.21});
+   dibujar('circle',{cx:x,cy:y,r:r,fill:'#fff3c7',stroke:'#21150d','stroke-width':r*.21});
+   dibujar('path',{d:'M'+(u-r)+' '+v+'h'+(2*r)+'M'+u+' '+(v-r)+'v'+(2*r),stroke:'#00684b','stroke-width':r*.45});
+ }
+}
+function zoom(){
+ const [,x,y,z]=zonas[Number($('enfoque').value)];
+ const v=$('vista').style;
+ v.setProperty('--dx',Math.max(1-z,Math.min(0,.5-x/1280*z))*100+'%');
+ v.setProperty('--dy',Math.max(1-z,Math.min(0,.5-y/721*z))*100+'%');
+ v.setProperty('--zoom',z);
+ marcar();
+}
+function mover(x){
+ x=Math.min(100,Math.max(0,Math.round(x)));$('barra').value=x;$('vista').style.setProperty('--x',x+'%');
+ $('barra').setAttribute('aria-valuetext',$('izq').textContent+' '+x+' %, '+$('der').textContent+' '+(100-x)+' %');
+}
+function elegir(k){
+ const [a,b]=parejas[k];
+ controles.forEach((v,i)=>v.setAttribute('aria-pressed',String(i===k)));
+ $('primero').src=rutas[a];$('segundo').src=rutas[b];
+ $('primero').alt='Casa Consistorial · '+titulos[a];$('segundo').alt='Casa Consistorial · '+titulos[b];
+ $('izq').textContent=titulos[a];$('der').textContent=titulos[b];
+ mover(50);
+}
+$('enfoque').onchange=zoom;
+selector.onchange=()=>{
+ const i=Number(selector.value);
+ if(i>=0){
+    const t=marcas[i][0];
+    const zona=t.startsWith('asta')?2:/coronacion|cubierta|apoyo/.test(t)?(t.endsWith('I')?3:4):1;
+    $('enfoque').value=String(zona);mover(100);
+ }
+ zoom();
+};
+$('izq').onclick=()=>mover(100);$('der').onclick=()=>mover(0);$('barra').oninput=e=>mover(Number(e.target.value));
+function tocar(e){const r=$('vista').getBoundingClientRect();mover(100*(e.clientX-r.left)/r.width);}
+$('vista').onpointerdown=e=>{$('vista').setPointerCapture(e.pointerId);tocar(e);};
+$('vista').onpointermove=e=>{if($('vista').hasPointerCapture(e.pointerId))tocar(e);};
+elegir(0);zoom();
+</script></body></html>

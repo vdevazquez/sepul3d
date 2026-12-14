@@ -1,0 +1,756 @@
+{
+  "crs": "EPSG:25830",
+  "descripcion": "Posiciones de la ficción sobre el terreno de la partida. Se mide el hueco mínimo de cada pieza conexa al suelo. Se prueban vértices, cruces con las aristas de la rejilla, nodos interiores y 21 puntos baricéntricos por triángulo, incluidos sus extremos. El valor negativo indica penetración.",
+  "antes": {
+    "partes": 483,
+    "triangulos": 14698,
+    "vertices": 14634,
+    "muestras": 324366,
+    "cruces": 2040,
+    "menorHueco_mm": -0.4004640879742283,
+    "mayorHueco_mm": 11.138082466501942,
+    "componentesSinContacto": 482,
+    "errorDeVertice_mm": 11.138082466501942
+  },
+  "revision": {
+    "partes": 3378,
+    "triangulos": 15696,
+    "vertices": 18377,
+    "muestras": 349361,
+    "cruces": 1368,
+    "menorHueco_mm": -0.0000018076633523378405,
+    "mayorHueco_mm": 4.3124259718752e-7,
+    "componentesSinContacto": 0,
+    "errorDeVertice_mm": 0.0000018076633523378405
+  },
+  "casos": [
+    {
+      "id": "huellas",
+      "este_m": 437299,
+      "norte_m": 4572027.9,
+      "rumbo_rad": 0.6,
+      "antes": {
+        "partes": 8,
+        "triangulos": 448,
+        "vertices": 384,
+        "muestras": 9920,
+        "cruces": 144,
+        "menorHueco_mm": 0.28399618604169063,
+        "mayorHueco_mm": 11.138082466501942,
+        "componentesSinContacto": 8,
+        "errorDeVertice_mm": 11.138082466501942
+      },
+      "revision": {
+        "partes": 3,
+        "triangulos": 1296,
+        "vertices": 752,
+        "muestras": 28414,
+        "cruces": 446,
+        "menorHueco_mm": -0.0000018076633523378405,
+        "mayorHueco_mm": -4.1112002691079397e-7,
+        "componentesSinContacto": 0,
+        "errorDeVertice_mm": 0.0000018076633523378405
+      }
+    },
+    {
+      "id": "grano",
+      "este_m": 437272.49,
+      "norte_m": 4572007.58,
+      "rumbo_rad": 1.2,
+      "antes": {
+        "partes": 19,
+        "triangulos": 570,
+        "vertices": 570,
+        "muestras": 12590,
+        "cruces": 88,
+        "menorHueco_mm": 2.886794520563285,
+        "mayorHueco_mm": 5.692284179659168,
+        "componentesSinContacto": 19,
+        "errorDeVertice_mm": 5.692284179659168
+      },
+      "revision": {
+        "partes": 135,
+        "triangulos": 576,
+        "vertices": 705,
+        "muestras": 12867,
+        "cruces": 66,
+        "menorHueco_mm": -1.1506529062899062e-7,
+        "mayorHueco_mm": 1.1378631370462244e-7,
+        "componentesSinContacto": 0,
+        "errorDeVertice_mm": 1.1506529062899062e-7
+      }
+    },
+    {
+      "id": "rastro0",
+      "este_m": 437258.72,
+      "norte_m": 4572005.92,
+      "rumbo_rad": 0,
+      "antes": {
+        "partes": 19,
+        "triangulos": 570,
+        "vertices": 570,
+        "muestras": 12502,
+        "cruces": 0,
+        "menorHueco_mm": 3.0039983174248164,
+        "mayorHueco_mm": 3.006751850392675,
+        "componentesSinContacto": 19,
+        "errorDeVertice_mm": 3.006751850392675
+      },
+      "revision": {
+        "partes": 135,
+        "triangulos": 576,
+        "vertices": 705,
+        "muestras": 12817,
+        "cruces": 16,
+        "menorHueco_mm": -4.3721115616790485e-7,
+        "mayorHueco_mm": 4.3124259718752e-7,
+        "componentesSinContacto": 0,
+        "errorDeVertice_mm": 4.3721115616790485e-7
+      }
+    },
+    {
+      "id": "rastro1",
+      "este_m": 437259.46929648897,
+      "norte_m": 4572006.083371906,
+      "rumbo_rad": 1.25,
+      "antes": {
+        "partes": 19,
+        "triangulos": 570,
+        "vertices": 570,
+        "muestras": 12620,
+        "cruces": 118,
+        "menorHueco_mm": 2.9671039515903885,
+        "mayorHueco_mm": 4.744534318859905,
+        "componentesSinContacto": 19,
+        "errorDeVertice_mm": 4.744534318859905
+      },
+      "revision": {
+        "partes": 135,
+        "triangulos": 576,
+        "vertices": 705,
+        "muestras": 12879,
+        "cruces": 78,
+        "menorHueco_mm": -3.410178806007025e-7,
+        "mayorHueco_mm": 2.2306778646452585e-7,
+        "componentesSinContacto": 0,
+        "errorDeVertice_mm": 3.410178806007025e-7
+      }
+    },
+    {
+      "id": "rastro2",
+      "este_m": 437260.21859297797,
+      "norte_m": 4572005.71369221,
+      "rumbo_rad": 2.5,
+      "antes": {
+        "partes": 19,
+        "triangulos": 570,
+        "vertices": 570,
+        "muestras": 12558,
+        "cruces": 56,
+        "menorHueco_mm": 3.0014365587902603,
+        "mayorHueco_mm": 3.003463660618877,
+        "componentesSinContacto": 19,
+        "errorDeVertice_mm": 3.003463660618877
+      },
+      "revision": {
+        "partes": 135,
+        "triangulos": 576,
+        "vertices": 705,
+        "muestras": 12837,
+        "cruces": 36,
+        "menorHueco_mm": -2.2384938347386196e-7,
+        "mayorHueco_mm": 2.05702122002549e-7,
+        "componentesSinContacto": 0,
+        "errorDeVertice_mm": 2.2384938347386196e-7
+      }
+    },
+    {
+      "id": "rastro3",
+      "este_m": 437260.96788946696,
+      "norte_m": 4572005.728740247,
+      "rumbo_rad": 3.75,
+      "antes": {
+        "partes": 19,
+        "triangulos": 570,
+        "vertices": 570,
+        "muestras": 12558,
+        "cruces": 56,
+        "menorHueco_mm": 3.0008857978458536,
+        "mayorHueco_mm": 3.0023316697764812,
+        "componentesSinContacto": 19,
+        "errorDeVertice_mm": 3.0023316697764812
+      },
+      "revision": {
+        "partes": 135,
+        "triangulos": 576,
+        "vertices": 705,
+        "muestras": 12825,
+        "cruces": 24,
+        "menorHueco_mm": -2.1955770534987096e-7,
+        "mayorHueco_mm": 2.085727146550198e-7,
+        "componentesSinContacto": 0,
+        "errorDeVertice_mm": 2.1955770534987096e-7
+      }
+    },
+    {
+      "id": "rastro4",
+      "este_m": 437261.71718595596,
+      "norte_m": 4572005.999164276,
+      "rumbo_rad": 5,
+      "antes": {
+        "partes": 19,
+        "triangulos": 570,
+        "vertices": 570,
+        "muestras": 12604,
+        "cruces": 102,
+        "menorHueco_mm": 1.6250144469296401,
+        "mayorHueco_mm": 3.012364955864655,
+        "componentesSinContacto": 19,
+        "errorDeVertice_mm": 3.012364955864655
+      },
+      "revision": {
+        "partes": 135,
+        "triangulos": 576,
+        "vertices": 705,
+        "muestras": 12873,
+        "cruces": 72,
+        "menorHueco_mm": -2.312674496351974e-7,
+        "mayorHueco_mm": 2.2214408090803772e-7,
+        "componentesSinContacto": 0,
+        "errorDeVertice_mm": 2.312674496351974e-7
+      }
+    },
+    {
+      "id": "rastro5",
+      "este_m": 437262.4640017692,
+      "norte_m": 4572005.778224398,
+      "rumbo_rad": 6.25,
+      "antes": {
+        "partes": 19,
+        "triangulos": 570,
+        "vertices": 570,
+        "muestras": 12606,
+        "cruces": 104,
+        "menorHueco_mm": 2.142233931095916,
+        "mayorHueco_mm": 3.239527152828714,
+        "componentesSinContacto": 19,
+        "errorDeVertice_mm": 3.239527152828714
+      },
+      "revision": {
+        "partes": 135,
+        "triangulos": 576,
+        "vertices": 705,
+        "muestras": 12867,
+        "cruces": 66,
+        "menorHueco_mm": -2.0949642021150794e-7,
+        "mayorHueco_mm": 2.2602364424528787e-7,
+        "componentesSinContacto": 0,
+        "errorDeVertice_mm": 2.2602364424528787e-7
+      }
+    },
+    {
+      "id": "rastro6",
+      "este_m": 437263.2096993718,
+      "norte_m": 4572005.747629686,
+      "rumbo_rad": 7.5,
+      "antes": {
+        "partes": 19,
+        "triangulos": 570,
+        "vertices": 570,
+        "muestras": 12542,
+        "cruces": 40,
+        "menorHueco_mm": 3.0005520861209334,
+        "mayorHueco_mm": 3.0006514309519616,
+        "componentesSinContacto": 19,
+        "errorDeVertice_mm": 3.0006514309519616
+      },
+      "revision": {
+        "partes": 135,
+        "triangulos": 576,
+        "vertices": 705,
+        "muestras": 12809,
+        "cruces": 8,
+        "menorHueco_mm": -1.1405631994421128e-7,
+        "mayorHueco_mm": 1.0577139164524851e-7,
+        "componentesSinContacto": 0,
+        "errorDeVertice_mm": 1.1405631994421128e-7
+      }
+    },
+    {
+      "id": "rastro7",
+      "este_m": 437263.9553969744,
+      "norte_m": 4572006.173970982,
+      "rumbo_rad": 8.75,
+      "antes": {
+        "partes": 19,
+        "triangulos": 570,
+        "vertices": 570,
+        "muestras": 12650,
+        "cruces": 148,
+        "menorHueco_mm": 1.1889304417422863,
+        "mayorHueco_mm": 3.1913267241066023,
+        "componentesSinContacto": 19,
+        "errorDeVertice_mm": 3.1913267241066023
+      },
+      "revision": {
+        "partes": 135,
+        "triangulos": 576,
+        "vertices": 705,
+        "muestras": 12829,
+        "cruces": 28,
+        "menorHueco_mm": -1.0810197181854164e-7,
+        "mayorHueco_mm": 1.1510792319313623e-7,
+        "componentesSinContacto": 0,
+        "errorDeVertice_mm": 1.1510792319313623e-7
+      }
+    },
+    {
+      "id": "rastro8",
+      "este_m": 437264.701094577,
+      "norte_m": 4572006.115191353,
+      "rumbo_rad": 10,
+      "antes": {
+        "partes": 19,
+        "triangulos": 570,
+        "vertices": 570,
+        "muestras": 12554,
+        "cruces": 52,
+        "menorHueco_mm": 2.1804217573873075,
+        "mayorHueco_mm": 3.9037010226508073,
+        "componentesSinContacto": 19,
+        "errorDeVertice_mm": 3.9037010226508073
+      },
+      "revision": {
+        "partes": 135,
+        "triangulos": 576,
+        "vertices": 705,
+        "muestras": 12811,
+        "cruces": 10,
+        "menorHueco_mm": -1.9262813566456316e-7,
+        "mayorHueco_mm": 1.1624479157035239e-7,
+        "componentesSinContacto": 0,
+        "errorDeVertice_mm": 1.9262813566456316e-7
+      }
+    },
+    {
+      "id": "rastro9",
+      "este_m": 437265.4467921796,
+      "norte_m": 4572005.949609686,
+      "rumbo_rad": 11.25,
+      "antes": {
+        "partes": 19,
+        "triangulos": 570,
+        "vertices": 570,
+        "muestras": 12534,
+        "cruces": 32,
+        "menorHueco_mm": 2.67561550943185,
+        "mayorHueco_mm": 4.798479094503705,
+        "componentesSinContacto": 19,
+        "errorDeVertice_mm": 4.798479094503705
+      },
+      "revision": {
+        "partes": 135,
+        "triangulos": 576,
+        "vertices": 705,
+        "muestras": 12851,
+        "cruces": 50,
+        "menorHueco_mm": -1.1033307600882836e-7,
+        "mayorHueco_mm": 9.438849701837171e-8,
+        "componentesSinContacto": 0,
+        "errorDeVertice_mm": 1.1033307600882836e-7
+      }
+    },
+    {
+      "id": "rastro10",
+      "este_m": 437266.1924897822,
+      "norte_m": 4572006.346232863,
+      "rumbo_rad": 12.5,
+      "antes": {
+        "partes": 19,
+        "triangulos": 570,
+        "vertices": 570,
+        "muestras": 12622,
+        "cruces": 120,
+        "menorHueco_mm": 2.998878396311966,
+        "mayorHueco_mm": 3.000000026077032,
+        "componentesSinContacto": 19,
+        "errorDeVertice_mm": 3.000000026077032
+      },
+      "revision": {
+        "partes": 135,
+        "triangulos": 576,
+        "vertices": 705,
+        "muestras": 12809,
+        "cruces": 8,
+        "menorHueco_mm": -6.068034963391256e-9,
+        "mayorHueco_mm": 4.263256414560601e-10,
+        "componentesSinContacto": 0,
+        "errorDeVertice_mm": 6.068034963391256e-9
+      }
+    },
+    {
+      "id": "rastro11",
+      "este_m": 437266.9381873848,
+      "norte_m": 4572006.443889114,
+      "rumbo_rad": 13.75,
+      "antes": {
+        "partes": 19,
+        "triangulos": 570,
+        "vertices": 570,
+        "muestras": 12614,
+        "cruces": 112,
+        "menorHueco_mm": 2.1900425319500982,
+        "mayorHueco_mm": 3.303496463431088,
+        "componentesSinContacto": 19,
+        "errorDeVertice_mm": 3.303496463431088
+      },
+      "revision": {
+        "partes": 135,
+        "triangulos": 576,
+        "vertices": 705,
+        "muestras": 12829,
+        "cruces": 28,
+        "menorHueco_mm": -4.844480372412363e-8,
+        "mayorHueco_mm": 5.714184680982726e-8,
+        "componentesSinContacto": 0,
+        "errorDeVertice_mm": 5.714184680982726e-8
+      }
+    },
+    {
+      "id": "rastro12",
+      "este_m": 437267.6838849874,
+      "norte_m": 4572006.195118633,
+      "rumbo_rad": 15,
+      "antes": {
+        "partes": 19,
+        "triangulos": 570,
+        "vertices": 570,
+        "muestras": 12530,
+        "cruces": 28,
+        "menorHueco_mm": 3.0013213287674034,
+        "mayorHueco_mm": 3.003590854035565,
+        "componentesSinContacto": 19,
+        "errorDeVertice_mm": 3.003590854035565
+      },
+      "revision": {
+        "partes": 135,
+        "triangulos": 576,
+        "vertices": 705,
+        "muestras": 12805,
+        "cruces": 4,
+        "menorHueco_mm": -2.297468881806708e-7,
+        "mayorHueco_mm": 2.190745362895541e-7,
+        "componentesSinContacto": 0,
+        "errorDeVertice_mm": 2.297468881806708e-7
+      }
+    },
+    {
+      "id": "rastro13",
+      "este_m": 437268.42958259,
+      "norte_m": 4572006.495347103,
+      "rumbo_rad": 16.25,
+      "antes": {
+        "partes": 19,
+        "triangulos": 570,
+        "vertices": 570,
+        "muestras": 12666,
+        "cruces": 164,
+        "menorHueco_mm": -0.4004640879742283,
+        "mayorHueco_mm": 3.015283213443354,
+        "componentesSinContacto": 18,
+        "errorDeVertice_mm": 3.015283213443354
+      },
+      "revision": {
+        "partes": 135,
+        "triangulos": 576,
+        "vertices": 705,
+        "muestras": 12883,
+        "cruces": 82,
+        "menorHueco_mm": -2.206093085987959e-7,
+        "mayorHueco_mm": 1.6338219666067744e-7,
+        "componentesSinContacto": 0,
+        "errorDeVertice_mm": 2.206093085987959e-7
+      }
+    },
+    {
+      "id": "rastro14",
+      "este_m": 437269.15612066974,
+      "norte_m": 4572006.846182779,
+      "rumbo_rad": 17.5,
+      "antes": {
+        "partes": 19,
+        "triangulos": 570,
+        "vertices": 570,
+        "muestras": 12578,
+        "cruces": 76,
+        "menorHueco_mm": 2.7154022245525766,
+        "mayorHueco_mm": 3.000697050097756,
+        "componentesSinContacto": 19,
+        "errorDeVertice_mm": 3.000697050097756
+      },
+      "revision": {
+        "partes": 135,
+        "triangulos": 576,
+        "vertices": 705,
+        "muestras": 12853,
+        "cruces": 52,
+        "menorHueco_mm": -1.1637268926278921e-7,
+        "mayorHueco_mm": 1.0558665053395089e-7,
+        "componentesSinContacto": 0,
+        "errorDeVertice_mm": 1.1637268926278921e-7
+      }
+    },
+    {
+      "id": "rastro15",
+      "este_m": 437269.8789689794,
+      "norte_m": 4572006.703309011,
+      "rumbo_rad": 18.75,
+      "antes": {
+        "partes": 19,
+        "triangulos": 570,
+        "vertices": 570,
+        "muestras": 12558,
+        "cruces": 56,
+        "menorHueco_mm": 3.0000000260628212,
+        "mayorHueco_mm": 3.000000026091243,
+        "componentesSinContacto": 19,
+        "errorDeVertice_mm": 3.000000026091243
+      },
+      "revision": {
+        "partes": 135,
+        "triangulos": 576,
+        "vertices": 705,
+        "muestras": 12805,
+        "cruces": 4,
+        "menorHueco_mm": 0,
+        "mayorHueco_mm": 7.190692485892214e-9,
+        "componentesSinContacto": 0,
+        "errorDeVertice_mm": 7.190692485892214e-9
+      }
+    },
+    {
+      "id": "rastro16",
+      "este_m": 437270.60181728913,
+      "norte_m": 4572006.980536483,
+      "rumbo_rad": 20,
+      "antes": {
+        "partes": 19,
+        "triangulos": 570,
+        "vertices": 570,
+        "muestras": 12562,
+        "cruces": 60,
+        "menorHueco_mm": 2.875360268831173,
+        "mayorHueco_mm": 3.1140570902010722,
+        "componentesSinContacto": 19,
+        "errorDeVertice_mm": 3.1140570902010722
+      },
+      "revision": {
+        "partes": 135,
+        "triangulos": 576,
+        "vertices": 705,
+        "muestras": 12871,
+        "cruces": 70,
+        "menorHueco_mm": -1.1615952644206118e-7,
+        "mayorHueco_mm": 1.1608847216848517e-7,
+        "componentesSinContacto": 0,
+        "errorDeVertice_mm": 1.1615952644206118e-7
+      }
+    },
+    {
+      "id": "rastro17",
+      "este_m": 437271.32466559886,
+      "norte_m": 4572007.467605788,
+      "rumbo_rad": 21.25,
+      "antes": {
+        "partes": 19,
+        "triangulos": 570,
+        "vertices": 570,
+        "muestras": 12610,
+        "cruces": 108,
+        "menorHueco_mm": 1.1682154532479672,
+        "mayorHueco_mm": 2.9999558287840955,
+        "componentesSinContacto": 19,
+        "errorDeVertice_mm": 2.9999558287840955
+      },
+      "revision": {
+        "partes": 135,
+        "triangulos": 576,
+        "vertices": 705,
+        "muestras": 12831,
+        "cruces": 30,
+        "menorHueco_mm": -9.130474154517287e-8,
+        "mayorHueco_mm": 9.688960744824726e-8,
+        "componentesSinContacto": 0,
+        "errorDeVertice_mm": 9.688960744824726e-8
+      }
+    },
+    {
+      "id": "rastro18",
+      "este_m": 437272.04751390853,
+      "norte_m": 4572007.3831214,
+      "rumbo_rad": 22.5,
+      "antes": {
+        "partes": 19,
+        "triangulos": 570,
+        "vertices": 570,
+        "muestras": 12598,
+        "cruces": 96,
+        "menorHueco_mm": 1.190267505535303,
+        "mayorHueco_mm": 3.0999778200282435,
+        "componentesSinContacto": 19,
+        "errorDeVertice_mm": 3.0999778200282435
+      },
+      "revision": {
+        "partes": 135,
+        "triangulos": 576,
+        "vertices": 705,
+        "muestras": 12817,
+        "cruces": 16,
+        "menorHueco_mm": -9.802647582546342e-8,
+        "mayorHueco_mm": 1.0591350019240053e-7,
+        "componentesSinContacto": 0,
+        "errorDeVertice_mm": 1.0591350019240053e-7
+      }
+    },
+    {
+      "id": "rastro19",
+      "este_m": 437272.7535055771,
+      "norte_m": 4572007.54697153,
+      "rumbo_rad": 23.75,
+      "antes": {
+        "partes": 19,
+        "triangulos": 570,
+        "vertices": 570,
+        "muestras": 12502,
+        "cruces": 0,
+        "menorHueco_mm": 2.100024666532363,
+        "mayorHueco_mm": 3.000000026105454,
+        "componentesSinContacto": 19,
+        "errorDeVertice_mm": 3.000000026105454
+      },
+      "revision": {
+        "partes": 135,
+        "triangulos": 576,
+        "vertices": 705,
+        "muestras": 12813,
+        "cruces": 12,
+        "menorHueco_mm": -1.4210854715202004e-11,
+        "mayorHueco_mm": 0,
+        "componentesSinContacto": 0,
+        "errorDeVertice_mm": 1.4210854715202004e-11
+      }
+    },
+    {
+      "id": "rastro20",
+      "este_m": 437273.432892986,
+      "norte_m": 4572008.208159254,
+      "rumbo_rad": 25,
+      "antes": {
+        "partes": 19,
+        "triangulos": 570,
+        "vertices": 570,
+        "muestras": 12566,
+        "cruces": 64,
+        "menorHueco_mm": 2.4042358528646446,
+        "mayorHueco_mm": 3.134856293058874,
+        "componentesSinContacto": 19,
+        "errorDeVertice_mm": 3.134856293058874
+      },
+      "revision": {
+        "partes": 135,
+        "triangulos": 576,
+        "vertices": 705,
+        "muestras": 12819,
+        "cruces": 18,
+        "menorHueco_mm": -7.226219622680219e-8,
+        "mayorHueco_mm": 5.482547749124933e-8,
+        "componentesSinContacto": 0,
+        "errorDeVertice_mm": 7.226219622680219e-8
+      }
+    },
+    {
+      "id": "rastro21",
+      "este_m": 437274.11192630685,
+      "norte_m": 4572008.360486555,
+      "rumbo_rad": 26.25,
+      "antes": {
+        "partes": 19,
+        "triangulos": 570,
+        "vertices": 570,
+        "muestras": 12530,
+        "cruces": 28,
+        "menorHueco_mm": 2.583416516614534,
+        "mayorHueco_mm": 3.0012948227664538,
+        "componentesSinContacto": 19,
+        "errorDeVertice_mm": 3.0012948227664538
+      },
+      "revision": {
+        "partes": 135,
+        "triangulos": 576,
+        "vertices": 705,
+        "muestras": 12817,
+        "cruces": 16,
+        "menorHueco_mm": -1.1476686267997138e-7,
+        "mayorHueco_mm": 2.2073720629123272e-7,
+        "componentesSinContacto": 0,
+        "errorDeVertice_mm": 2.2073720629123272e-7
+      }
+    },
+    {
+      "id": "rastro22",
+      "este_m": 437274.79027805827,
+      "norte_m": 4572008.45680313,
+      "rumbo_rad": 27.5,
+      "antes": {
+        "partes": 19,
+        "triangulos": 570,
+        "vertices": 570,
+        "muestras": 12542,
+        "cruces": 40,
+        "menorHueco_mm": 1.1426453545908544,
+        "mayorHueco_mm": 3.144701586421661,
+        "componentesSinContacto": 19,
+        "errorDeVertice_mm": 3.144701586421661
+      },
+      "revision": {
+        "partes": 135,
+        "triangulos": 576,
+        "vertices": 705,
+        "muestras": 12857,
+        "cruces": 56,
+        "menorHueco_mm": -1.1178258318977896e-7,
+        "mayorHueco_mm": 1.1226575225009583e-7,
+        "componentesSinContacto": 0,
+        "errorDeVertice_mm": 1.1226575225009583e-7
+      }
+    },
+    {
+      "id": "rastro23",
+      "este_m": 437275.4686298097,
+      "norte_m": 4572009.104207156,
+      "rumbo_rad": 28.75,
+      "antes": {
+        "partes": 19,
+        "triangulos": 570,
+        "vertices": 570,
+        "muestras": 12650,
+        "cruces": 148,
+        "menorHueco_mm": 2.9994635106334044,
+        "mayorHueco_mm": 4.069814137693584,
+        "componentesSinContacto": 19,
+        "errorDeVertice_mm": 4.069814137693584
+      },
+      "revision": {
+        "partes": 135,
+        "triangulos": 576,
+        "vertices": 705,
+        "muestras": 12873,
+        "cruces": 72,
+        "menorHueco_mm": -1.1588952020247234e-7,
+        "mayorHueco_mm": 1.0192025001742877e-7,
+        "componentesSinContacto": 0,
+        "errorDeVertice_mm": 1.1588952020247234e-7
+      }
+    }
+  ]
+}

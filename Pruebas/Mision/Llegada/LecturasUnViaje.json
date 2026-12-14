@@ -1,0 +1,83 @@
+{
+ "origen": "UnViaje.json",
+ "sha": "1aaced4e6b2ef784cc969cd8689704b73a3da0d0676c4f9d632e9768d20c5dc4",
+ "marcha_espera_y_animacion_s": 660.5,
+ "fragmentos": 55,
+ "parametros": "Un segundo para elegir en cada fragmento. Pasos de 1/60 s redondeados al alza. Las lecturas repetidas del diario se incluyen completas. El calendario de la villa se detiene durante estos pasos.",
+ "metodos": {
+  "todo": "Tokens separados por blancos, también signos y botones fijos del panel.",
+  "palabras": "Palabras con una letra o cifra. Se omiten los botones fijos Seguir andando y Consultar el Fuero · El aro."
+ },
+ "series": [
+  {
+   "metodo": "todo",
+   "unidades": 2035,
+   "unidades_minuto": 160,
+   "lectura_s": 818.317,
+   "total_s": 1478.817
+  },
+  {
+   "metodo": "todo",
+   "unidades": 2035,
+   "unidades_minuto": 200,
+   "lectura_s": 665.5,
+   "total_s": 1326.0
+  },
+  {
+   "metodo": "todo",
+   "unidades": 2035,
+   "unidades_minuto": 230,
+   "lectura_s": 586.317,
+   "total_s": 1246.817
+  },
+  {
+   "metodo": "todo",
+   "unidades": 2035,
+   "unidades_minuto": 260,
+   "lectura_s": 525.05,
+   "total_s": 1185.55
+  },
+  {
+   "metodo": "todo",
+   "unidades": 2035,
+   "unidades_minuto": 300,
+   "lectura_s": 462.0,
+   "total_s": 1122.5
+  },
+  {
+   "metodo": "palabras",
+   "unidades": 1918,
+   "unidades_minuto": 160,
+   "lectura_s": 774.483,
+   "total_s": 1434.983
+  },
+  {
+   "metodo": "palabras",
+   "unidades": 1918,
+   "unidades_minuto": 200,
+   "lectura_s": 630.4,
+   "total_s": 1290.9
+  },
+  {
+   "metodo": "palabras",
+   "unidades": 1918,
+   "unidades_minuto": 230,
+   "lectura_s": 555.8,
+   "total_s": 1216.3
+  },
+  {
+   "metodo": "palabras",
+   "unidades": 1918,
+   "unidades_minuto": 260,
+   "lectura_s": 498.083,
+   "total_s": 1158.583
+  },
+  {
+   "metodo": "palabras",
+   "unidades": 1918,
+   "unidades_minuto": 300,
+   "lectura_s": 438.6,
+   "total_s": 1099.1
+  }
+ ]
+}

@@ -1,0 +1,245 @@
+// Doble portátil de Canvas y de colecciones. diario.py inserta los dos cuerpos
+// C++ de la interfaz de juego. Las métricas generadas son hipótesis de prueba.
+#include "Nucleo/Lectura.h"
+#include <vector>
+#include <cmath>
+#include <algorithm>
+#include <iomanip>
+#include <iostream>
+#include <sstream>
+#include <string>
+#include <cwchar>
+#include <cassert>
+#include <utility>
+using int32=int;
+using TCHAR=wchar_t;
+#define TEXT(Literal) L##Literal
+template<typename T> struct TArray:std::vector<T>
+{
+    void Add(T V){this->push_back(std::move(V));}
+    bool IsEmpty() const {return this->empty();}
+    int Num() const {return int(this->size());}
+};
+struct FString:std::wstring
+{
+    using std::wstring::wstring;
+    FString(std::wstring S):std::wstring(std::move(S)) {}
+    FString operator+(const FString& Otra) const {return std::wstring(*this).append(Otra);}
+    FString operator+(const TCHAR* Otra) const {return std::wstring(*this).append(Otra);}
+    bool Contains(const TCHAR* Q) const {return find(Q)!=npos;}
+    bool IsEmpty() const {return empty();}
+    void ParseIntoArrayWS(TArray<FString>& A) const
+    {
+        std::wistringstream Lin(*this);
+        std::wstring S;
+        while (Lin>>S) A.Add(S);
+    }
+    const wchar_t* operator*() const {return c_str();}
+    template<typename... Args>
+    static FString Printf(std::wstring Cad,Args... Valores)
+    {
+        for (auto P=Cad.find(L"%s");P!=npos;P=Cad.find(L"%s")) Cad.insert(P+1,L"l");
+        wchar_t Salida[400]{};
+        const auto N=std::swprintf(Salida,400,Cad.c_str(),Valores...);
+        assert(N>0 && N<399);
+        return Salida;
+    }
+};
+FString Hora(int Minuto) {return FString::Printf(L"%02d:%02d",Minuto/60,Minuto%60);}
+struct FMath
+{
+    template<typename T> static T Min(T A,T B){return std::min(A,B);}
+    template<typename T> static T Max(T A,T B){return std::max(A,B);}
+    static int FloorToInt(float X){return int(std::floor(X));}
+};
+struct FLinearColor
+{
+    float R,G,B,A;
+};
+constexpr FLinearColor Oro{1,0,0,1},Gris{0,1,0,1},Marfil{0,0,1,1},Claro{1,1,1,1};
+struct UFont {};
+struct UMotor
+{
+    UFont Fuente;
+    UFont* GetMediumFont(){return &Fuente;}
+} Motor;
+const auto GEngine=&Motor;
+const std::pair<std::wstring,std::wstring> Controles[]={
+/* TECLAS */
+};
+struct AElvira
+{
+    SepLectura::Indice LecturaDiario;
+    bool bLecturaConMando=false;
+    Sep::Estado Estado;
+    AElvira* GetPawn(){return this;}
+    const Sep::Estado& Caso() const {return Estado;}
+    void ResolverTeclas(FString& S) const
+    {
+        for (const auto& [Clave,Valor]:Controles)
+        {
+            auto P=S.find(Clave);
+            while (P!=S.npos){S.replace(P,Clave.size(),Valor);P=S.find(Clave);}
+        }
+        assert(S.find(L"{")==S.npos);
+    }
+};
+template<typename T> T* Cast(T* V){return V;}
+struct Caja
+{
+    float X,Y,A,B;
+    FString Texto;
+};
+struct AInterfaz
+{
+    AElvira* PlayerOwner=nullptr;
+    float W=1280,H=720,U=1,FactorTexto=1,Base=16;
+    std::vector<Caja> Letras;
+    void GetTextSize(const FString& S,float& Ancho,float& Alto,UFont*,float K) const
+    {
+        Ancho=0.;Alto=Base*K;
+        for (const auto L:S)
+        {
+            float Peso=.56f;
+            if (std::wcschr(L" ijIl,t.·",L)) Peso=.29f;
+            if (std::wcschr(L"MWmwñÁÉÓ",L)) Peso=.88f;
+            Ancho+=Alto*Peso;
+        }
+    }
+    void Marco(float,float,float,float){}
+    void DrawRect(FLinearColor,float X,float Y,float A,float B)
+    {
+        assert(X>=0 && Y>=0 && A>=0 && B>=0 && X+A<=W+.01 && Y+B<=H+.01);
+    }
+    void DrawText(const FString& T,FLinearColor,float X,float Y,UFont* Fuente,float Escala,bool)
+    {
+        float A=0,B=0;
+        GetTextSize(T,A,B,Fuente,Escala);
+        DrawRect(Oro,X,Y,A,B);
+        for (const auto& Q:Letras)
+        {
+            if (X+A<=Q.X+.01 || X>=Q.X+Q.A-.01 || Y+B<=Q.Y+.01 || Y>=Q.Y+Q.B-.01) continue;
+            std::wcerr<<L"Solape «"<<Q.Texto<<L"» con «"<<T<<L"», "<<W<<L" × "<<H<<L", "<<Base<<L" × "<<FactorTexto<<L'\n';
+            assert(false);
+        }
+        Letras.push_back({X,Y,A,B,T});
+    }
+    float Escribir(const FString&,float,float,float,FLinearColor,float=1,bool=true,TArray<FString>* =nullptr);
+    void Cuaderno(AElvira&);
+    bool MemoriaVisible(const TCHAR* Frase) const
+    {
+        FString Memoria;
+        for (const auto& Q:Letras)
+        {
+            if (Q.Texto==L"Visto") break;
+            if (!Memoria.empty()) Memoria+=L" ";
+            Memoria+=Q.Texto;
+        }
+        return Memoria.Contains(Frase);
+    }
+    void Dibujar()
+    {
+        Letras.clear();
+        Cuaderno(*PlayerOwner);
+        assert(!Letras.empty());
+    }
+};
+/* NATIVO */
+
+static int ProbarCursores()
+{
+    using namespace SepLectura;
+    Indice D;
+    assert(!D.Ajustar({0,1,3,7,7},20,6));
+    assert(!D.Ajustar({1,2,3,4,5},20,6));
+    assert(!D.Ajustar({0,2,3,4,5},20,0));
+    int Casos=0;
+    for (int N=9;N<=77;++N) for (int Caben=1;Caben<=80;++Caben)
+    {
+        assert(D.Ajustar({0,1,N/2,N-3,N-1},N,Caben));
+        D.Ir(-1);
+        assert(D.Inicio==0 && D.Actual==0);
+        while (D.Inicio<D.Maximo())
+        {
+            const int Antes=D.Inicio,Ultima=D.Ultimo();
+            D.Pagina(1);
+            assert(D.Inicio>Antes && D.Inicio<=Ultima && D.Ultimo()<=N);
+        }
+        D.Ir(9);
+        assert(D.Actual==4 && D.Ultimo()==N);
+        for (int I=3;I>=0;--I)
+        {
+            D.Ir(D.Actual-1);
+            assert(D.Actual==I && D.Inicio<=D.Cabeceras[I] && D.Ultimo()>D.Cabeceras[I]);
+        }
+        ++Casos;
+    }
+    return Casos;
+}
+int main()
+{
+    using namespace SepLectura;
+    using F=Sep::Final;
+    using H=Sep::Hecho;
+    using U=Sep::Ubicacion;
+    int Casos=0,MaxLineas=0,ApartadosProbados=0;
+    for (int M=0;M<11;++M)
+    {
+        AElvira P;
+        auto& E=P.Estado;
+        if (M>0)
+        {
+            E.Hechos=(Sep::Bit(H::Total)-1)&~(Sep::Bit(H::Reparar)|Sep::Bit(H::Trabajo));
+            E.Dia=2;
+            E.Leidos=Sep::Bit(H::Ocho);
+        }
+        if (M==2 || M==3 || M==4) {E.Pacto=true;E.DeudaElvira=1;E.DeudaMartin=0;}
+        if (M==3 || M==4) E.Resolucion=F::Privada;
+        if (M==4 || M==6) E.Hechos|=Sep::Bit(H::Trabajo);
+        if (M==5 || M==6) E.Resolucion=F::Publica;
+        if (M>=7) E.Resolucion=F::Silencio;
+        if (M>=8) {E.Hechos|=Sep::Bit(H::Reparar);E.DeudaElvira=1;E.DeudaMartin=0;}
+        if (M==2 || M==8) E.Sacos[0]=U::Mula;
+        if (M==3 || M==4 || M==5 || M==6 || M>=9) E.Sacos={U::Horno,U::Horno};
+        if (M>=9) E.DiaDevolucionTardia=2;
+        if (M==10) E.Dia=3;
+        assert(int(Compromiso(E))==M);
+        const auto Dia=E.Dia,Minuto=E.Minuto,Revision=E.Revision;
+        for (const auto& [W,Ht]:{std::pair<int,int>{360,800},{320,330},{480,480},{640,660},{640,360},{1024,768},{1280,720},{1920,1080},{3440,1440}})
+        for (bool Mando:{true,false})
+        for (float Base:{12.f,16.f,20.f,24.f})
+        for (float Escala:{1.f,1.2f,1.4f})
+        {
+            P.bLecturaConMando=Mando;
+            AInterfaz HUD;
+            HUD.PlayerOwner=&P;HUD.W=float(W);HUD.H=float(Ht);HUD.Base=Base;
+            HUD.U=std::max(.25f,std::min(W/1280.f,Ht/720.f));
+            HUD.FactorTexto=Escala;
+            auto& I=P.LecturaDiario;
+            I=Indice{};
+            HUD.Dibujar();
+            assert(I.Total>=10 && I.Visibles>=2);
+            MaxLineas=std::max(MaxLineas,I.Total);
+            assert(HUD.MemoriaVisible(L"Día"));
+            assert(!E.DeudaElvira || HUD.MemoriaVisible(L"Debo a Sol un viaje."));
+            for (int J=0;J<Apartados;++J)
+            {
+                I.Ir(J);HUD.Dibujar();
+                assert(I.Actual==J && I.Inicio<=I.Cabeceras[J] && I.Ultimo()>I.Cabeceras[J]);
+                ++ApartadosProbados;
+            }
+            I.Fin();HUD.Dibujar();
+            assert(I.Ultimo()==I.Total);
+            while (I.Inicio>0)
+            {
+                I.Pagina(-1);HUD.Dibujar();
+                assert(!E.DeudaElvira || HUD.MemoriaVisible(L"Debo a Sol un viaje."));
+            }
+            ++Casos;
+        }
+        assert(E.Dia==Dia && E.Minuto==Minuto && E.Revision==Revision);
+    }
+    std::cout<<"115 OK  Diario en doble de Canvas · "<<Casos<<" composiciones, "<<ApartadosProbados
+             <<" selecciones de apartado, hasta "<<MaxLineas<<" líneas y "<<ProbarCursores()
+             <<" combinaciones de página. Once estados, sin motor ni fuentes del editor.\n";
+}

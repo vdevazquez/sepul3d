@@ -1,0 +1,73 @@
+{
+  "blender": "4.3.2",
+  "via_osm": 292662910,
+  "metodo": "Apertura de cada BLEND y reimportación de su GLB por separado. Distancia bidireccional de vértices por material. Rayos verticales en la piedra y en la base de las dos pletinas. Comprobación de exclusión del catálogo web por nombre y suma SHA-256.",
+  "limite": "Estos controles relacionan los archivos de estudio entre sí. Las alturas y posición del tubo siguen sin medida de campo.",
+  "control_sha256": "99363007061eb2a6727a64ec249c835f0c249e516f0e3d28742e0a58323c916c",
+  "estudios": {
+    "A": {
+      "sha_blend": "6f9ab80be4f67a90f4b84a6f0f46ad4f8611700838096ac0b4ac9fb8903b9f6f",
+      "sha_glb": "a9360281a4616da377d760d8b1208386d58be5553fedae8925621d0b629eaa38",
+      "excluido_del_catalogo": true,
+      "capas": {
+        "Piedra": {
+          "vertices": 96,
+          "triangulos": 144,
+          "normales": true,
+          "aristas_no_manifold": 0,
+          "caras_sin_area": 0
+        },
+        "Metal": {
+          "vertices": 504,
+          "triangulos": 904,
+          "normales": true,
+          "aristas_no_manifold": 0,
+          "caras_sin_area": 0
+        }
+      },
+      "triangulos_glb": 1048,
+      "error_maximo_entre_vertices_m": {
+        "Piedra": 0.0,
+        "Metal": 0.0
+      },
+      "rayos_en_piedra": 900,
+      "error_maximo_piedra_hipotesis_m": 2.8e-06,
+      "apoyos_metal_menos_piedra_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "B": {
+      "sha_blend": "108d403871ad9d9847c4288ff75c75a9243a05dbfdb9c2e76e0ef0bd8a6cccec",
+      "sha_glb": "35fab18c79024b25111f31124be82291fb569f6bb77d7c3cc8c65188d7ab6755",
+      "excluido_del_catalogo": true,
+      "capas": {
+        "Piedra": {
+          "vertices": 96,
+          "triangulos": 144,
+          "normales": true,
+          "aristas_no_manifold": 0,
+          "caras_sin_area": 0
+        },
+        "Metal": {
+          "vertices": 504,
+          "triangulos": 904,
+          "normales": true,
+          "aristas_no_manifold": 0,
+          "caras_sin_area": 0
+        }
+      },
+      "triangulos_glb": 1048,
+      "error_maximo_entre_vertices_m": {
+        "Piedra": 0.0,
+        "Metal": 0.0
+      },
+      "rayos_en_piedra": 900,
+      "error_maximo_piedra_hipotesis_m": 3.2e-06,
+      "apoyos_metal_menos_piedra_m": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

@@ -37,6 +37,7 @@
       "diaDesenlace": 1,
       "pacto": false,
       "reparacionTardia": false,
+      "diaDevolucionTardia": null,
       "deuda": {
         "martin": 1,
         "elvira": 0,
@@ -217,6 +218,7 @@
       "diaDesenlace": null,
       "pacto": true,
       "reparacionTardia": false,
+      "diaDevolucionTardia": null,
       "deuda": {
         "martin": 0,
         "elvira": 1,
@@ -375,6 +377,7 @@
       "diaDesenlace": 1,
       "pacto": true,
       "reparacionTardia": false,
+      "diaDevolucionTardia": null,
       "deuda": {
         "martin": 0,
         "elvira": 1,
@@ -546,6 +549,7 @@
       "diaDesenlace": 1,
       "pacto": false,
       "reparacionTardia": false,
+      "diaDevolucionTardia": null,
       "deuda": {
         "martin": 1,
         "elvira": 0,
@@ -672,6 +676,7 @@
       "diaDesenlace": 1,
       "pacto": false,
       "reparacionTardia": true,
+      "diaDevolucionTardia": 2,
       "deuda": {
         "martin": 0,
         "elvira": 1,
@@ -790,7 +795,8 @@
       "visto": [
         "Dos sacos del corral llevaban la espiga partida de Inés.",
         "En la inspección faltaba el aro. Lope ya dio cuenta de ello.",
-        "Callé. Hay menos pan y perdí el adelanto.",
+        "Callé y perdí el adelanto.",
+        "Los dos sacos llegaron tarde para esta hornada.",
         "0 en el corral · 0 en la mula · 2 en el horno."
       ],
       "dicho": [
@@ -836,6 +842,7 @@
       "diaDesenlace": null,
       "pacto": false,
       "reparacionTardia": false,
+      "diaDevolucionTardia": null,
       "deuda": {
         "martin": 1,
         "elvira": 0,

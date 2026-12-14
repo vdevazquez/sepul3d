@@ -42,14 +42,16 @@ El plano de trabajo usa todos los puntos entre cotas 980,40 y 985,80 m a menos d
 
 El [parche Borde.json](../../Nube/Borde.json) sustituye 420 celdas de la malla de [suelo de 2025](../../Nube/suelo2025.json). Solo se conectan pares consecutivos con `integrar=true`, desde u=0,50 a 21,50 m. El enlace superior se toma en W=2,40 m. El inferior queda a 0,25 m hacia la calle respecto al pie observado. La sustitución mantiene 1,20 m de separación mínima respecto al eje. El contorno de celdas queda a 0,27 m de Parte_0585 y la franja central hasta la banda a 1,065 m.
 
+**Revisión del arranque.** La primera versión de 358 caras tenía una única transición desde el pie al frente superior. Se mantiene en [Borde_referencia.json](../../Geometria/Barbacana/Borde_referencia.json). La segunda, de 598 caras, añade secciones a distinta altura y regulariza la variación longitudinal con los retornos bajos del mismo vuelo. Permanecen idénticos los 274 triángulos de calzada y enlace. Entre los 61 retornos del contacto inferior, el p95 de distancia a la malla baja de 23,9 cm a 18,1 cm y el de la inclinación longitudinal del arranque desciende de 24,56° a 11,60°. Al reservar siete bandas se obtienen 24,8 cm de p95 sobre la porción ajustada. Es sensibilidad al ajuste. Falta medir a pie de calle disposición y material. [Coeficientes y restricciones](../../Geometria/Barbacana/control_arranque.json).
+
 La tabla recoge distancia espacial absoluta al triángulo más cercano en metros. Se contrastaron tanto el parche como la malla exterior que se conserva. Los grupos inferiores se seleccionaron por posición, altura y clase. La cota del plano alto se seleccionó por altura y posición. La cara se seleccionó solo por geometría.
 
 | Grupo | Retornos | Malla original, mediana / p95 | Malla integrada, mediana / p95 | Cambios a peor de más de 10 cm |
 |---|---:|---:|---:|---:|
-| Cara central | 95 | 0,317 / 1,061 | 0,074 / 0,185 | 1 |
-| Suelo de calle | 502 | 0,015 / 0,048 | 0,015 / 0,049 | 2 |
+| Cara central | 95 | 0,317 / 1,061 | 0,074 / 0,186 | 1 |
+| Suelo de calle | 502 | 0,015 / 0,048 | 0,015 / 0,048 | 2 |
 | Plataforma alta | 232 | 0,014 / 0,273 | 0,012 / 0,042 | 0 |
-| Contacto inferior, clases 1 y 2 | 61 | 0,100 / 0,270 | 0,090 / 0,239 | 5 |
+| Contacto inferior, clases 1 y 2 | 61 | 0,100 / 0,270 | 0,063 / 0,181 | 5 |
 | Extremos de la cara | 2 | 0,310 / 0,385 | 0,184 / 0,217 | 0 |
 
 Los 95 retornos de la cara central proceden del mismo vuelo que el ajuste. En una segunda prueba se excluyeron sucesivamente siete franjas de 3 m, se estimó el plano con los puntos restantes y se midió cada franja reservada. La mediana resultante fue 0,075 m y el p95 de 0,188 m. Las tablas de [distancia por punto](Distancias.csv) y [contraste interno](Contraste.json) conservan el resultado. La prueba permite detectar ajustes inestables. La exactitud absoluta requiere otro levantamiento.
@@ -58,8 +60,8 @@ Los 95 retornos de la cara central proceden del mismo vuelo que el ajuste. En un
 
 1. **Interior.** Se verificaron 421 cortes a intervalos de 5 cm, desde el lado de la calzada hacia el plano alto. En los 5,50 m de ancho analizados, la mayor bajada acumulada desde un máximo previo fue 0,102 m en el modelo integrado. La malla regular alcanzaba 0,248 m y presentaba retrocesos mayores de 0,15 m en 15 cortes. En el modelo integrado todos quedaron por debajo del umbral. Esta prueba evalúa picos transversales. La irregularidad longitudinal del pie sigue siendo provisional.
 2. **Empalmes.** Dentro del contorno del parche, el mayor desvío transversal respecto al plano de trabajo en las cotas 980,60, 983,20 y 985,60 m alcanza 0,183 m al sur y 0,415 m al norte. Hacia el norte, el desvío a cota 983,20 m puede alcanzar 0,649 m una vez fuera del parche. Solo hay un retorno de cara en cada extremo. Se mantiene la transición a la malla regular y se reserva el tramo de Parte_0585 para campo. Las once caras de enlace con inclinación superior a 45° están en los extremos. Conviene tratarlas visualmente por pendiente para evitar bandas de textura de suelo en caras casi verticales.
-3. **Topología.** [Validación de integración](Validacion_integracion.json). Los 358 triángulos tienen proyección horizontal positiva. La unión cubre 105 m², con 140 aristas exteriores coincidentes en altura y sin aristas interiores abiertas, duplicados ni cruce catastral.
-4. **Movimiento.** [Prueba del código web](Prueba_web.json). En Node se ejecutaron los módulos de terreno y movimiento del prototipo. Se verificaron 23.628 posiciones baricéntricas frente a los triángulos en coma flotante y 34.020 consultas interiores a celdas sin huecos. Para Elvira y para la mula hubo 902 intentos transversales por cuerpo, sin pasar de un plano a otro, y 920 avances sobre el eje por cuerpo, sin bloqueo. Se probaron ambos sentidos. Esta comprobación geométrica es independiente de las capturas del juego y del rendimiento de renderizado.
+3. **Topología.** [Validación de integración](Validacion_integracion.json). Los 598 triángulos tienen proyección horizontal positiva. La unión cubre 105 m², con 140 aristas exteriores coincidentes en altura y sin aristas interiores abiertas, duplicados ni cruce catastral.
+4. **Movimiento.** [Prueba del código web](Prueba_web.json). En Node se ejecutaron los módulos de terreno y movimiento del prototipo. Se verificaron 67.452 posiciones baricéntricas y 43.173 consultas interiores a celdas para los tres empalmes de la malla, incluido el pie de 0584 y el recorte de 0530B. La mayor discrepancia vertical por precisión de coma flotante fue de 0,0037 mm. No se hallaron huecos. Para Elvira y para la mula hubo 902 intentos transversales por cuerpo, sin pasar de un plano a otro, y 920 avances sobre el eje por cuerpo, sin bloqueo. Se probaron ambos sentidos. Esta comprobación geométrica es independiente de las capturas del juego y del rendimiento de renderizado.
 5. **Visor de medición.** [Prueba en Chromium](Prueba_visor.json). Se recorrieron las 29 secciones en anchuras de 1.440 y 390 píxeles, incluidos teclado, filtros y márgenes de inspección. La navegación a rutas locales estaba restringida en la máquina de prueba. Se cargó el HTML autocontenido en memoria, con el navegador sin conexión.
 
 ### Comprobación adicional fuera del parche
@@ -75,6 +77,7 @@ Ejecutar en una copia de esta carpeta y conservar las rutas relativas de los dat
 ```bash
 python medir_borde.py ../originales/PNOA-LIDAR-2025-CyL_H05-0431_3-2_437-4573_NPC01.laz
 python contraste.py
+python ../../Nube/borde.py
 python comprobar_borde.py
 python fachada_0585.py
 python laminas.py

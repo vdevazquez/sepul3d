@@ -1,0 +1,527 @@
+[
+ {
+  "id": "Merlones",
+  "puntos": [
+   [
+    23.37805,
+    27.113038
+   ],
+   [
+    22.88705,
+    27.985038
+   ],
+   [
+    22.391852,
+    27.702775
+   ],
+   [
+    22.890113,
+    26.834915
+   ]
+  ],
+  "alto": 1.692,
+  "Zsuperior": 87.841,
+  "Zinferior": 86.13,
+  "elemento": "parapeto y resaltes observados · tramo 1"
+ },
+ {
+  "id": "Merlones",
+  "puntos": [
+   [
+    22.88705,
+    27.985038
+   ],
+   [
+    22.39605,
+    28.856038
+   ],
+   [
+    21.89402,
+    28.569882
+   ],
+   [
+    22.391852,
+    27.702775
+   ]
+  ],
+  "alto": 1.7215,
+  "Zsuperior": 87.8515,
+  "Zinferior": 86.101,
+  "elemento": "parapeto y resaltes observados · tramo 2"
+ },
+ {
+  "id": "Merlones",
+  "puntos": [
+   [
+    22.39605,
+    28.856038
+   ],
+   [
+    21.90505,
+    29.727038
+   ],
+   [
+    21.396189,
+    29.436988
+   ],
+   [
+    21.89402,
+    28.569882
+   ]
+  ],
+  "alto": 1.7505,
+  "Zsuperior": 87.8515,
+  "Zinferior": 86.09,
+  "elemento": "parapeto y resaltes observados · tramo 3"
+ },
+ {
+  "id": "Merlones",
+  "puntos": [
+   [
+    21.90505,
+    29.727038
+   ],
+   [
+    21.41505,
+    30.599038
+   ],
+   [
+    20.898172,
+    30.304418
+   ],
+   [
+    21.396189,
+    29.436988
+   ]
+  ],
+  "alto": 1.771,
+  "Zsuperior": 87.861,
+  "Zinferior": 86.082,
+  "elemento": "parapeto y resaltes observados · tramo 4"
+ },
+ {
+  "id": "Merlones",
+  "puntos": [
+   [
+    21.41505,
+    30.599038
+   ],
+   [
+    20.92405,
+    31.470038
+   ],
+   [
+    20.398362,
+    31.170396
+   ],
+   [
+    20.898172,
+    30.304418
+   ]
+  ],
+  "alto": 1.779,
+  "Zsuperior": 87.861,
+  "Zinferior": 86.069,
+  "elemento": "parapeto y resaltes observados · tramo 5"
+ },
+ {
+  "id": "Merlones",
+  "puntos": [
+   [
+    20.92405,
+    31.470038
+   ],
+   [
+    20.43305,
+    32.341038
+   ],
+   [
+    19.896573,
+    32.035246
+   ],
+   [
+    20.398362,
+    31.170396
+   ]
+  ],
+  "alto": 1.8195,
+  "Zsuperior": 87.8885,
+  "Zinferior": 86.064,
+  "elemento": "parapeto y resaltes observados · tramo 6"
+ },
+ {
+  "id": "Merlones",
+  "puntos": [
+   [
+    20.43305,
+    32.341038
+   ],
+   [
+    19.94305,
+    33.213038
+   ],
+   [
+    19.394598,
+    32.900421
+   ],
+   [
+    19.896573,
+    32.035246
+   ]
+  ],
+  "alto": 1.8245,
+  "Zsuperior": 87.8885,
+  "Zinferior": 86.044,
+  "elemento": "parapeto y resaltes observados · tramo 7"
+ },
+ {
+  "id": "Merlones",
+  "puntos": [
+   [
+    19.94305,
+    33.213038
+   ],
+   [
+    19.45205,
+    34.084038
+   ],
+   [
+    18.892809,
+    33.765271
+   ],
+   [
+    19.394598,
+    32.900421
+   ]
+  ],
+  "alto": 1.862,
+  "Zsuperior": 87.906,
+  "Zinferior": 86.031,
+  "elemento": "parapeto y resaltes observados · tramo 8"
+ },
+ {
+  "id": "Merlones",
+  "puntos": [
+   [
+    19.45205,
+    34.084038
+   ],
+   [
+    18.96105,
+    34.955038
+   ],
+   [
+    18.39102,
+    34.630121
+   ],
+   [
+    18.892809,
+    33.765271
+   ]
+  ],
+  "alto": 1.875,
+  "Zsuperior": 87.906,
+  "Zinferior": 86.024,
+  "elemento": "parapeto y resaltes observados · tramo 9"
+ },
+ {
+  "id": "Merlones",
+  "puntos": [
+   [
+    18.96105,
+    34.955038
+   ],
+   [
+    18.47005,
+    35.827038
+   ],
+   [
+    17.8888,
+    35.495726
+   ],
+   [
+    18.39102,
+    34.630121
+   ]
+  ],
+  "alto": 1.862,
+  "Zsuperior": 87.886,
+  "Zinferior": 86.006,
+  "elemento": "parapeto y resaltes observados · tramo 10"
+ },
+ {
+  "id": "Merlones",
+  "puntos": [
+   [
+    18.47005,
+    35.827038
+   ],
+   [
+    17.98005,
+    36.698038
+   ],
+   [
+    17.387184,
+    36.360105
+   ],
+   [
+    17.8888,
+    35.495726
+   ]
+  ],
+  "alto": 1.88,
+  "Zsuperior": 87.886,
+  "Zinferior": 85.992,
+  "elemento": "parapeto y resaltes observados · tramo 11"
+ },
+ {
+  "id": "Merlones",
+  "puntos": [
+   [
+    17.98005,
+    36.698038
+   ],
+   [
+    17.48905,
+    37.569038
+   ],
+   [
+    16.88525,
+    37.224873
+   ],
+   [
+    17.387184,
+    36.360105
+   ]
+  ],
+  "alto": 1.897,
+  "Zsuperior": 87.889,
+  "Zinferior": 85.976,
+  "elemento": "parapeto y resaltes observados · tramo 12"
+ },
+ {
+  "id": "Merlones",
+  "puntos": [
+   [
+    17.48905,
+    37.569038
+   ],
+   [
+    16.99805,
+    38.441038
+   ],
+   [
+    16.382886,
+    38.090395
+   ],
+   [
+    16.88525,
+    37.224873
+   ]
+  ],
+  "alto": 1.9335,
+  "Zsuperior": 87.9095,
+  "Zinferior": 85.962,
+  "elemento": "parapeto y resaltes observados · tramo 13"
+ },
+ {
+  "id": "Merlones",
+  "puntos": [
+   [
+    16.99805,
+    38.441038
+   ],
+   [
+    16.50805,
+    39.312038
+   ],
+   [
+    15.881197,
+    38.954732
+   ],
+   [
+    16.382886,
+    38.090395
+   ]
+  ],
+  "alto": 1.9475,
+  "Zsuperior": 87.9095,
+  "Zinferior": 85.954,
+  "elemento": "parapeto y resaltes observados · tramo 14"
+ },
+ {
+  "id": "Merlones",
+  "puntos": [
+   [
+    16.50805,
+    39.312038
+   ],
+   [
+    16.01705,
+    40.183038
+   ],
+   [
+    15.379263,
+    39.8195
+   ],
+   [
+    15.881197,
+    38.954732
+   ]
+  ],
+  "alto": 2.01,
+  "Zsuperior": 87.964,
+  "Zinferior": 85.954,
+  "elemento": "parapeto y resaltes observados · tramo 15"
+ },
+ {
+  "id": "Merlones",
+  "puntos": [
+   [
+    16.01705,
+    40.183038
+   ],
+   [
+    15.52605,
+    41.055038
+   ],
+   [
+    14.876899,
+    40.685022
+   ],
+   [
+    15.379263,
+    39.8195
+   ]
+  ],
+  "alto": 2.008,
+  "Zsuperior": 87.964,
+  "Zinferior": 85.956,
+  "elemento": "parapeto y resaltes observados · tramo 16"
+ },
+ {
+  "id": "Merlones",
+  "puntos": [
+   [
+    15.52605,
+    41.055038
+   ],
+   [
+    15.03505,
+    41.926038
+   ],
+   [
+    14.375954,
+    41.550354
+   ],
+   [
+    14.876899,
+    40.685022
+   ]
+  ],
+  "alto": 2.028,
+  "Zsuperior": 87.985,
+  "Zinferior": 85.945,
+  "elemento": "parapeto y resaltes observados · tramo 17"
+ },
+ {
+  "id": "Merlones",
+  "puntos": [
+   [
+    15.03505,
+    41.926038
+   ],
+   [
+    14.54505,
+    42.797038
+   ],
+   [
+    13.876244,
+    42.415819
+   ],
+   [
+    14.375954,
+    41.550354
+   ]
+  ],
+  "alto": 2.04,
+  "Zsuperior": 87.985,
+  "Zinferior": 85.937,
+  "elemento": "parapeto y resaltes observados · tramo 18"
+ },
+ {
+  "id": "Merlones",
+  "puntos": [
+   [
+    14.54505,
+    42.797038
+   ],
+   [
+    14.05405,
+    43.669038
+   ],
+   [
+    13.375859,
+    43.282469
+   ],
+   [
+    13.876244,
+    42.415819
+   ]
+  ],
+  "alto": 2.079,
+  "Zsuperior": 88.016,
+  "Zinferior": 85.937,
+  "elemento": "parapeto y resaltes observados · tramo 19"
+ },
+ {
+  "id": "Merlones",
+  "puntos": [
+   [
+    14.05405,
+    43.669038
+   ],
+   [
+    13.56305,
+    44.540038
+   ],
+   [
+    12.875904,
+    44.148365
+   ],
+   [
+    13.375859,
+    43.282469
+   ]
+  ],
+  "alto": 2.079,
+  "Zsuperior": 88.016,
+  "Zinferior": 85.937,
+  "elemento": "parapeto y resaltes observados · tramo 20"
+ },
+ {
+  "id": "Merlones",
+  "puntos": [
+   [
+    13.56305,
+    44.540038
+   ],
+   [
+    13.07205,
+    45.411038
+   ],
+   [
+    12.375948,
+    45.014261
+   ],
+   [
+    12.875904,
+    44.148365
+   ]
+  ],
+  "alto": 2.0885,
+  "Zsuperior": 88.0445,
+  "Zinferior": 85.956,
+  "elemento": "parapeto y resaltes observados · tramo 21"
+ }
+]

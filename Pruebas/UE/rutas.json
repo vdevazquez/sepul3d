@@ -1,14 +1,15 @@
 {
   "desajuste_maximo_borde_m": 3.051757857974735e-06,
-  "metodo": "MDT05 de IGN triangulado por Blender y exportado SPL1 frente a la interpolación bilineal del mismo MDT, la malla central de 0,5 m de Arte/Nube y el archivo de ensayo LDR1. Sin ejecución de Unreal. Sin medición independiente de terreno.",
+  "metodo": "MDT05 de IGN triangulado por Blender y exportado SPL1 frente a la interpolación bilineal del mismo MDT, la malla central de 0,5 m de Arte/Nube y los archivos de ensayo LDR1 y BOR1. Se incluye el plano de cada triángulo de la envolvente de los ajustes. Sin ejecución de Unreal. Sin medición independiente de terreno.",
   "barbacana": {
     "muestras": 485,
+    "en_ajustes": 10,
     "planta_m": 94.81514406517132,
     "desnivel_referencia_m": -3.206000000000003,
     "desnivel_ensayo_m": -3.1171969604492062,
     "desnivel_bilineal_m": -3.1582080000000587,
     "desnivel_malla_json_m": -3.117199999999997,
-    "error_medio_abs_m": 1.31644039620908e-06,
+    "error_medio_abs_m": 1.3200871253865884e-06,
     "error_maximo_ldr_json_m": 3.49981135627786e-06,
     "peor_estacion_m_XY_local": [
       27.357191008850457,
@@ -17,17 +18,18 @@
     ],
     "pendientes_triangulares_maximas_pct": [
       5.985698178088162,
-      -16.860171650439337
+      -14.748953237135103
     ]
   },
   "trigo_azogue_museo": {
     "muestras": 955,
+    "en_ajustes": 10,
     "planta_m": 187.02117003693894,
     "desnivel_referencia_m": 2.469999999999999,
     "desnivel_ensayo_m": 2.2138029479980474,
     "desnivel_bilineal_m": 2.8037919999999303,
     "desnivel_malla_json_m": 2.213800000000006,
-    "error_medio_abs_m": 1.2707532665785352e-06,
+    "error_medio_abs_m": 1.2726052704016678e-06,
     "error_maximo_ldr_json_m": 3.49981135627786e-06,
     "peor_estacion_m_XY_local": [
       84.66036130542666,
@@ -36,17 +38,38 @@
     ],
     "pendientes_triangulares_maximas_pct": [
       23.26339149599839,
-      -16.86017165043949
+      -14.748953237135371
+    ]
+  },
+  "trigo_azogue_museo_por_umbrales": {
+    "muestras": 959,
+    "en_ajustes": 10,
+    "planta_m": 187.647962142675,
+    "desnivel_referencia_m": 2.469999999999999,
+    "desnivel_ensayo_m": 2.2138029479980474,
+    "desnivel_bilineal_m": 2.8037919999999303,
+    "desnivel_malla_json_m": 2.213800000000006,
+    "error_medio_abs_m": 1.2841803571792147e-06,
+    "error_maximo_ldr_json_m": 3.588455967928894e-06,
+    "peor_estacion_m_XY_local": [
+      164.2197688279722,
+      2.87932625,
+      73.63722275
+    ],
+    "pendientes_triangulares_maximas_pct": [
+      19.25337207666491,
+      -14.748953237135371
     ]
   },
   "subida": {
     "muestras": 468,
+    "en_ajustes": 74,
     "planta_m": 92.82997654488388,
     "desnivel_referencia_m": 20.50399999999999,
     "desnivel_ensayo_m": 20.88519699096679,
     "desnivel_bilineal_m": 20.29444799999999,
     "desnivel_malla_json_m": 20.885199999999983,
-    "error_medio_abs_m": 1.222532275603139e-06,
+    "error_medio_abs_m": 1.2147642439455249e-06,
     "error_maximo_ldr_json_m": 3.571495639675959e-06,
     "peor_estacion_m_XY_local": [
       36.72421948394043,
@@ -54,18 +77,19 @@
       20.54
     ],
     "pendientes_triangulares_maximas_pct": [
-      71.14008073681211,
+      69.33598458424642,
       -1.662260194194382
     ]
   },
   "bajada": {
     "muestras": 468,
+    "en_ajustes": 74,
     "planta_m": 92.82997654488386,
     "desnivel_referencia_m": -20.50399999999999,
     "desnivel_ensayo_m": -20.88519699096679,
     "desnivel_bilineal_m": -20.29444799999999,
     "desnivel_malla_json_m": -20.885199999999983,
-    "error_medio_abs_m": 1.2225322756942342e-06,
+    "error_medio_abs_m": 1.2147642441277153e-06,
     "error_maximo_ldr_json_m": 3.571495639675959e-06,
     "peor_estacion_m_XY_local": [
       56.105757060943446,
@@ -74,7 +98,7 @@
     ],
     "pendientes_triangulares_maximas_pct": [
       1.662260194194356,
-      -71.1400807368156
+      -69.3359845842377
     ]
   }
 }

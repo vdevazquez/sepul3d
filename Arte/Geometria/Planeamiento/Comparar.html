@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23171d1c' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23deb475' d='M5 6h22v20h-3V9h-7v17h-2V9H8v17H5z'/%3E%3C/svg%3E">
+<title>Barbacana 6 · Sepúlveda</title>
+<style>
+:root{color-scheme:dark;--base:#171d1c;--paper:#f0e5cf;--sub:#c0bdad;--accent:#deb475;--hair:#505650}
+*{box-sizing:border-box}
+body{margin:0 auto;width:min(1140px,93%);background:var(--base);color:var(--paper);font:16px/1.48 system-ui,sans-serif}
+header,footer,.shelf,.controls,.note{display:flex;align-items:center;justify-content:space-between;gap:1em;flex-wrap:wrap}
+header{margin-top:24px;padding-bottom:15px;border-bottom:1px solid var(--hair);font-size:13px;font-weight:600;letter-spacing:.13em;text-transform:uppercase}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em}
+h1{font:normal clamp(38px,5.1vw,65px)/1.07 Georgia,serif;letter-spacing:-.03em;margin:19px 0 9px}
+.shelf{align-items:flex-end;margin-bottom:15px}
+.shelf p{margin:0 0 5px;color:var(--sub)}
+button{cursor:pointer;background:transparent;color:var(--paper);font:inherit;font-size:15px;border:1px solid var(--hair);border-radius:4px;padding:7px 15px}
+button[aria-pressed=true]{border-color:var(--accent);background:#493926}
+figure{margin:0}
+#frame{position:relative;aspect-ratio:8/5;width:100%;isolation:isolate;--x:68%;background:#272c2a;user-select:none;touch-action:pan-y;cursor:ew-resize}
+#frame img{position:absolute;inset:0;width:100%;height:auto;pointer-events:none}
+#frame .prior{clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+#frame .label{position:absolute;top:3%;left:2%;padding:5px 10px;background:#101716d9;border:1px solid #ffffff3b;border-radius:4px;font-size:14px}
+#frame .b{left:auto;right:2%}
+#handle{position:absolute;top:0;bottom:0;left:var(--x);background:#f9f0e2;width:2px;box-shadow:0 0 6px #0006}
+#handle:before{content:'↔';position:absolute;left:1px;top:60%;transform:translate(-50%,-50%);border-radius:50%;height:40px;width:40px;line-height:38px;text-align:center;background:var(--paper);color:var(--base);font-size:23px}
+.controls{flex-wrap:nowrap;margin-top:8px;color:var(--sub);font-size:14px}
+input[type=range]{width:100%;accent-color:var(--accent)}
+.small{font-size:14px;color:var(--sub)}
+figcaption{margin-bottom:20px}
+.note{display:grid;grid-template-columns:repeat(3,1fr);align-items:start;border-top:1px solid var(--hair);padding:16px 0 22px;gap:25px}
+.note h2{color:var(--accent);font:normal 23px/1.2 Georgia,serif;margin:0 0 6px}
+.note p{margin:0;color:#e5e0d1}
+footer{padding:10px 0 25px;border-top:1px solid var(--hair);font-size:14px}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid #fff;outline-offset:3px}
+@media(max-width:680px){.note{grid-template-columns:1fr;gap:16px}header{font-size:11px}.shelf{gap:7px}button{padding:6px 10px}#frame .label{font-size:12px;padding:2px 6px}}
+</style>
+<header><span>Sepúlveda · El peso del agua</span><span>F0813-00-000</span></header>
+<main>
+<div class="shelf">
+<div><h1>Barbacana 6</h1><p>El hueco a la derecha de la reja</p></div>
+<div role="group" aria-label="Vista de la fachada">
+<button type="button" data-q="100" aria-pressed="false">A · Control</button>
+<button type="button" data-q="68" aria-pressed="true">Comparar</button>
+<button type="button" data-q="0" aria-pressed="false">B · Variante</button>
+</div></div>
+<figure>
+<div id="frame">
+<img src="Capturas/B6_B.png" width="1120" height="700" alt="Propuesta de alzado. Una puerta de madera a cada lado de la ventana enrejada.">
+<img class="prior" src="Capturas/B6_A.png" width="1120" height="700" alt="Control. La fachada conserva un paño ciego a la derecha de la ventana.">
+<span class="label" id="a">A · Control</span><span class="label b" id="b">B · Variante</span><div id="handle" aria-hidden="true"></div>
+</div>
+<div class="controls"><span>B</span><input id="q" type="range" min="0" max="100" value="68" aria-label="Porcentaje de la imagen de control visible"><span>A</span></div>
+<figcaption class="small">Arrastra la línea o usa las flechas sobre el deslizador. Dos vistas de Blender desde la misma posición a 1,65 m del suelo. La lente de 19,8 mm mantiene las verticales paralelas.</figcaption>
+</figure>
+<section class="note">
+<div><h2>Evidencia</h2><p>La ficha 554 del Plan Especial muestra otra puerta en planta baja. En la vista catastral de abril de 2015 se alcanza a ver el borde. Falta una fotografía reciente.</p></div>
+<div><h2>Hipótesis</h2><p>El cierre se alinea con la balconera. Su anchura de 1,19 m y su dintel se toman de la otra puerta de la maqueta. La carpintería es provisional.</p></div>
+<div><h2>Comprobación</h2><p>La variante añade 156 triángulos. La malla previa conserva sus vértices, colores y materiales. La puerta queda cerrada y mantiene la colisión del edificio.</p></div>
+</section>
+</main>
+<footer><a href="Capturas/B6_A.png">Abrir control</a><a href="Capturas/B6_B.png">Abrir variante</a><a href="Verificacion_B6.json">Control de malla</a><a href="Contraste.csv">Paños revisados</a><a href="Fuentes.csv">Fuentes y permisos</a><a href="LEEME.md">Informe</a></footer>
+<script>
+const $=id=>document.getElementById(id);
+const q=$('q'),frame=$('frame'),buttons=[...document.querySelectorAll('button[data-q]')];
+function show(v){
+  v=Math.max(0,Math.min(100,Math.round(v)));
+  q.value=v;frame.style.setProperty('--x',v+'%');
+  $('handle').hidden=v===0||v===100;
+  $('a').hidden=v<20;$('b').hidden=v>80;
+  buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===1?v>0&&v<100:v===+b.dataset.q)));
+}
+function move(e){
+  const r=frame.getBoundingClientRect();
+  show((e.clientX-r.left)*100/r.width);
+}
+q.addEventListener('input',()=>show(+q.value));
+buttons.forEach(b=>b.addEventListener('click',()=>show(+b.dataset.q)));
+frame.addEventListener('pointerdown',e=>{frame.setPointerCapture(e.pointerId);move(e)});
+frame.addEventListener('pointermove',e=>{if(frame.hasPointerCapture(e.pointerId)) move(e)});
+show(+q.value)
+</script>
+</html>

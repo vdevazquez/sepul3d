@@ -1,0 +1,91 @@
+{
+  "metodo": "World.step a 60 Hz en metros locales. Sin medir velocidad de dibujo.",
+  "condiciones": {
+    "andar": 1.65,
+    "correr": 4.2,
+    "subir": 1.15,
+    "bajar": 1.36,
+    "ramal": 1.9,
+    "cargada": 1.48,
+    "aceleracion": 5.2,
+    "frenada": 8.4,
+    "giro": 5.1,
+    "radioElvira": 0.275,
+    "radioMula": 0.57,
+    "alcance": 2.65,
+    "distanciaCamara": 3.65,
+    "fovVertical": 56,
+    "ojo": 1.65,
+    "simulacionHz": 60,
+    "horaSolar": 9,
+    "clima": "otoño, suelo húmedo provisional",
+    "escaleras": "ritmo adaptado al perfil LiDAR 2025 o al MDT05 de referencia, sin discretizar peldaños"
+  },
+  "andar": {
+    "velocidad_Objetivo_m_s": 1.65,
+    "segundos_acelerando": 0.3333333333333333,
+    "metros_acelerando": 0.3019444444444481,
+    "aceleracionMax_m_s2": 5.200000000002092,
+    "segundos_frenada": 0.2,
+    "metros_frenada": 0.14849999999999852,
+    "frenadaMax_m_s2": 8.400000000010266,
+    "radioMedioGiro_1_rad_s": 1.6500190973769544,
+    "maxGiroActor_rad_s": 2.297576457223606
+  },
+  "correr": {
+    "velocidad_Objetivo_m_s": 4.2,
+    "segundos_acelerando": 0.8166666666666667,
+    "metros_acelerando": 1.7686666666666682,
+    "aceleracionMax_m_s2": 5.200000000002092,
+    "segundos_frenada": 0.5,
+    "metros_frenada": 1.0150000000000041,
+    "frenadaMax_m_s2": 8.400000000010266,
+    "radioMedioGiro_1_rad_s": 4.200048611504937,
+    "maxGiroActor_rad_s": 1.2532110617968284
+  },
+  "giroRealMax_rad_s": 5.099999999999998,
+  "mula": {
+    "alcance_s": 5.466666666666653,
+    "paso_max_m": 0.02200000000000316,
+    "patio": [
+      31,
+      -36.8
+    ],
+    "soltar_retomar_recargar": true,
+    "subida": {
+      "antes": "Sal de los peldaños. Solo puedes tomar el ramal desde la calle.",
+      "muestras_mula_en_eje_escalera": 0,
+      "metros": 0
+    }
+  },
+  "obstaculos": {
+    "comprobados": 15,
+    "impideSuperponerVehiculo": true
+  },
+  "barbacana": {
+    "caras": 6852,
+    "celdas": 2073,
+    "puntosMuestreados": 102780,
+    "maxErrorZ_m": 5.243805389909539e-12
+  },
+  "camara": {
+    "posiciones": [
+      {
+        "rueda": 1.15,
+        "distancia": 0,
+        "obstaculo": false
+      },
+      {
+        "rueda": 3.65,
+        "distancia": 3.657794088436797,
+        "obstaculo": false
+      },
+      {
+        "rueda": 5.9,
+        "distancia": 5.9054599981088405,
+        "obstaculo": false
+      }
+    ],
+    "alturaVista": 1.6500000000000057
+  }
+}

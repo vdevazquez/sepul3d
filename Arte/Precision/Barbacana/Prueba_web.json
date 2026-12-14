@@ -1,18 +1,20 @@
 {
   "node": "v24.22.3",
   "sha256": {
-    "geo.js": "45c1813c65a7295da4cc3e5e4a4d57a9383af6b977e0c548b03452a3343f6563",
-    "borde.js": "316eef20a5d1358d9faa8e935d1c06a0880c7ca523ec62d921161d29c1f8f64f",
-    "Borde.json": "8b9dcba532cb449f09c4b6d4273d18b8520a82aefcd1b30c0b1ae2d17dcc66e7",
-    "suelo2025.json": "2854263d525eae95228fce7cd4819b48023db3e054a1a74e736ae111c94ab9d7"
+    "geo.js": "ba725e52705a4f00d312e4fae7c1271a8f03cc33d9674fbf6daf4c646a615876",
+    "borde.js": "3d687b9f74db6524fd0579b03d6fe5936c4e55fb3c8ffc7e5383d7f3f00975d6",
+    "Borde.json": "279dc0e448f33a646053852ee8b6e3681ab06a0ab542656dc641ce5ee3f93f9a",
+    "Pie0584.json": "cb26dab363c14426a5a13e630847048e25b1352f2c591c21d6b01054e68c1cc6",
+    "Pie0530B.json": "5e6d21b85705678808e44f269a013ef840e412bef2c811715e46dd4cf73ee786",
+    "suelo2025.json": "6e27eab72dc4c88cae7b9d4fc13fa7200ec1d586fee14f4e99e6b6c73fb74138"
   },
   "malla": {
-    "triangulos": 358,
-    "evaluaciones": 23628,
+    "triangulos": 1022,
+    "evaluaciones": 67452,
     "delta_max_z_m": 0.000003662109378410605,
     "huecos_interiores": 0
   },
-  "puntos_interiores_celdas": 34020,
+  "puntos_interiores_celdas": 43173,
   "recorridos": [
     {
       "nombre": "Elvira",

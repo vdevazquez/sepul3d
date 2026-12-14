@@ -1,0 +1,291 @@
+{
+  "version": 2,
+  "plano": 6,
+  "s": {
+    "version": 1,
+    "dia": 1,
+    "minuto": 1245.000000000382,
+    "revision": 24,
+    "escena": "calle",
+    "hechos": {
+      "InspeccionPrevia": true,
+      "Ocho": true,
+      "Seis": true,
+      "MarcaCorral": true,
+      "Testigo": true,
+      "Confesion": true,
+      "AroAusente": true,
+      "Reparacion": true,
+      "Comparacion": true,
+      "Cubierta": false,
+      "Grano": true,
+      "Huellas": true,
+      "ReconoceFalta": true,
+      "AcusacionFallida": true,
+      "OfertaSol": true
+    },
+    "sacos": {
+      "S1": "corral",
+      "S2": "corral"
+    },
+    "ramal": false,
+    "ovejas": [
+      "oveja1",
+      "oveja2",
+      "oveja3"
+    ],
+    "resolucion": "abierta",
+    "diaDesenlace": null,
+    "pacto": false,
+    "reparacionTardia": false,
+    "diaDevolucionTardia": null,
+    "deuda": {
+      "martin": 1,
+      "elvira": 0,
+      "acreedor": "sol"
+    },
+    "adelanto": "ofrecido",
+    "trabajo": null,
+    "permiso": true,
+    "intrusion": false,
+    "testigos": [],
+    "recuerdos": {},
+    "visitaNocturna": [],
+    "confianza": {
+      "ines": 0,
+      "martin": 0,
+      "domingo": 0,
+      "yusuf": 0,
+      "sancha": 1,
+      "lope": 0,
+      "sol": 0
+    },
+    "leidasPor": {
+      "Ocho": "elvira",
+      "Seis": "elvira"
+    },
+    "auxilio": false,
+    "buscaOvejas": true,
+    "historial": [
+      {
+        "dia": 1,
+        "minuto": 543.760000000002,
+        "id": "mula",
+        "accion": "tomar"
+      },
+      {
+        "dia": 1,
+        "minuto": 543.760000000002,
+        "id": "grano",
+        "accion": "rastro"
+      },
+      {
+        "dia": 1,
+        "minuto": 548.7341666666714,
+        "id": "mula",
+        "accion": "soltar"
+      },
+      {
+        "dia": 1,
+        "minuto": 549.3451666666717,
+        "id": "ines",
+        "accion": "horno"
+      },
+      {
+        "dia": 1,
+        "minuto": 549.3451666666717,
+        "id": "escena",
+        "accion": "ocho"
+      },
+      {
+        "dia": 1,
+        "minuto": 549.3451666666717,
+        "id": "escena",
+        "accion": "volver"
+      },
+      {
+        "dia": 1,
+        "minuto": 557.7111666666763,
+        "id": "huellas",
+        "accion": "seguir"
+      },
+      {
+        "dia": 1,
+        "minuto": 560.5311666666778,
+        "id": "martin",
+        "accion": "permiso"
+      },
+      {
+        "dia": 1,
+        "minuto": 591.3083333333611,
+        "id": "corral",
+        "accion": "marca"
+      },
+      {
+        "dia": 1,
+        "minuto": 598.6716666666985,
+        "id": "cuenta",
+        "accion": "seis"
+      },
+      {
+        "dia": 1,
+        "minuto": 598.6716666666985,
+        "id": "cuenta",
+        "accion": "comparar"
+      },
+      {
+        "dia": 1,
+        "minuto": 599.0633333333653,
+        "id": "domingo",
+        "accion": "molino"
+      },
+      {
+        "dia": 1,
+        "minuto": 599.0633333333653,
+        "id": "escena",
+        "accion": "aro"
+      },
+      {
+        "dia": 1,
+        "minuto": 599.0633333333653,
+        "id": "escena",
+        "accion": "volver"
+      },
+      {
+        "dia": 1,
+        "minuto": 599.0633333333653,
+        "id": "domingo",
+        "accion": "admitir"
+      },
+      {
+        "dia": 1,
+        "minuto": 606.1055000000358,
+        "id": "lope",
+        "accion": "acusar"
+      },
+      {
+        "dia": 1,
+        "minuto": 637.8618333333864,
+        "id": "yusuf",
+        "accion": "reparacion"
+      },
+      {
+        "dia": 1,
+        "minuto": 675.35216666674,
+        "id": "sancha",
+        "accion": "ayuda"
+      },
+      {
+        "dia": 1,
+        "minuto": 678.2896666667416,
+        "id": "oveja1",
+        "accion": "reunir"
+      },
+      {
+        "dia": 1,
+        "minuto": 680.7571666667429,
+        "id": "oveja2",
+        "accion": "reunir"
+      },
+      {
+        "dia": 1,
+        "minuto": 683.961000000078,
+        "id": "oveja3",
+        "accion": "reunir"
+      },
+      {
+        "dia": 1,
+        "minuto": 690.4235000000815,
+        "id": "sancha",
+        "accion": "testigo"
+      },
+      {
+        "dia": 1,
+        "minuto": 727.7180000001017,
+        "id": "martin",
+        "accion": "confesion"
+      },
+      {
+        "dia": 1,
+        "minuto": 728.9791666667691,
+        "id": "sol",
+        "accion": "trato"
+      }
+    ]
+  },
+  "p": [
+    51.507176312359185,
+    -16.711751560795417
+  ],
+  "a": 11.53401931070254,
+  "yaw": -1.0323513036565428,
+  "pitch": 0.22,
+  "zoom": 3.65,
+  "m": [
+    26.763051844039865,
+    -40.35814406106525
+  ],
+  "ma": 1.1122841866630664,
+  "entry": -1,
+  "lab": true,
+  "t": 1499.9999999989645,
+  "trail": [
+    [
+      2.8037584277953096,
+      -42.307685679430875
+    ],
+    [
+      3.533213393293506,
+      -42.62018903408652
+    ],
+    [
+      4.25003138112352,
+      -43.00464300535761
+    ],
+    [
+      4.92698670239925,
+      -43.42040189568573
+    ],
+    [
+      5.762333919119103,
+      -43.66245305609473
+    ],
+    [
+      6.561461838603223,
+      -43.87658649720659
+    ],
+    [
+      7.3073009404088864,
+      -44.15586513269442
+    ],
+    [
+      8.075588635861228,
+      -44.349396484125506
+    ],
+    [
+      8.946235525376698,
+      -44.46523043352284
+    ],
+    [
+      9.761305863522301,
+      -44.571700299553534
+    ],
+    [
+      10.555275611024163,
+      -44.6115327881676
+    ],
+    [
+      11.369848013434053,
+      -44.587644839631515
+    ],
+    [
+      12.198631877423207,
+      -44.61611536829472
+    ]
+  ],
+  "sceneTime": 0,
+  "hilo": {
+    "resta": 0,
+    "distancia": 0.15999999999999762
+  }
+}

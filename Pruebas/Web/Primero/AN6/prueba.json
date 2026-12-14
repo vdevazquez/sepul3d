@@ -1,0 +1,94 @@
+{
+  "html": "ecd6f6d4b35242fcc93c90b420a8fe54563d7f7dbf8cd58efab5014f98206dcc",
+  "lotes": 42,
+  "hilo": "Navegador sin ?qa ni eventos sobre el modelo. Se inyecta W en la página al retirarse el velo de carga y se suelta tras el primer cuadro. El evento blur provoca un guardado en cada lectura. La segunda apertura arranca sin tecla. El tiempo de carga depende de la concurrencia de pruebas y del equipo.",
+  "pruebas": [
+    {
+      "modelos": 42,
+      "errores": [],
+      "cargados": 42,
+      "reloj_ms": 33201.599999997765,
+      "ultima": null,
+      "apertura": {
+        "t": 0,
+        "p": [
+          13.25,
+          -45.59
+        ],
+        "m": [
+          2.07,
+          -41.4
+        ],
+        "grupos": 0,
+        "lab": true,
+        "ramal": false
+      },
+      "sin_qa": true,
+      "siguiente": {
+        "t": 0.016666666666666666,
+        "p": [
+          13.248905338520263,
+          -45.58905759032377
+        ],
+        "m": [
+          2.0894964068091806,
+          -41.41019265036832
+        ],
+        "grupos": 0,
+        "lab": true,
+        "ramal": false
+      }
+    },
+    {
+      "modelos": 42,
+      "errores": [],
+      "cargados": 42,
+      "reloj_ms": 20598.89999999851,
+      "ultima": {
+        "t": 0.966666666666668,
+        "p": [
+          13.04934013029117,
+          -45.41724905704057
+        ],
+        "m": [
+          3.200791594932461,
+          -41.99117372136282
+        ],
+        "grupos": 0,
+        "lab": true,
+        "ramal": false
+      },
+      "apertura": {
+        "t": 0.966666666666668,
+        "p": [
+          13.04934013029117,
+          -45.41724905704057
+        ],
+        "m": [
+          3.200791594932461,
+          -41.99117372136282
+        ],
+        "grupos": 0,
+        "lab": true,
+        "ramal": false
+      },
+      "sin_qa": true,
+      "siguiente": {
+        "t": 0.9833333333333347,
+        "p": [
+          13.04934013029117,
+          -45.41724905704057
+        ],
+        "m": [
+          3.2202880017416406,
+          -42.001366371731145
+        ],
+        "grupos": 0,
+        "lab": true,
+        "ramal": false
+      }
+    }
+  ],
+  "primer_paso_mm": 1.444444,
+  "apto": true
+}

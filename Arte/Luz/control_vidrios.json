@@ -1,0 +1,238 @@
+{
+  "sha256": "204ba01e41baa2747c41182da6b83ea34b24b7b53a75c354ac3b0a9639c36213",
+  "origenes_sha256": {
+    "Ala537_ensayo.glb": "da07f50ec026be49ff7d583e58ca6b2517edcb59389a9e045f463aaff7b0b73c",
+    "Alfonso_ensayo.glb": "233ce3c5d7a56c432ddc18c6283cf012eb6f87b93300fdc2609feaba6927b047",
+    "Azogue_ensayo.glb": "9c7cba6d39e905bbb460581e87ec5e00dd5054d0cd28f0bf23dfcbaaf352fe14",
+    "Bajada_ensayo.glb": "2bd0ce1e4a5a2fdfee73ded55bb4f1f54a7229391ea0bd09bbda6803c04869e5",
+    "Barbacana_ensayo.glb": "442f6c96e6580afb0bc57031e9cfb101c1d932b25b70d0df167bdd8201a85745",
+    "Carcel_ensayo.glb": "e051080cec7032480e0c3c760289f077e83e87cf76b23340ebe388bbedb2c19a",
+    "Castillo_ensayo.glb": "9c926dcf2110e9f785a242827404c812ed8234838b48b14817bbc726d9a1f93a",
+    "Norte_ensayo.glb": "dafe5bbdf75511dc49379836ca6e62ea582d8654e941f74336b44b8e1faf6554",
+    "Remate_ensayo.glb": "8c235f71762423005c1bc57428ac8ea60327e6ab6d0863f1e2c837cb8d9d7d9d",
+    "Santos_ensayo.glb": "ef6895b64d4f35fa2002d703a5f71840d13ca1a498b81c794b6c306b40fcb4e0",
+    "Terraza_ensayo.glb": "edff535d2f126722b978b69c728dab6e56f8f61b634ed026c5e05b968f0fa1ca",
+    "Fueros_ensayo.glb": "968e28eb3dfc5ba91b6d342820981ca552263a14339f1527a0944cd4962a6209",
+    "Merlones_ensayo.glb": "ea61f43bace97fedee163686b0b5d50ccab986b8a8c6c86da6ab9d9c75073ee5",
+    "Cruce_ensayo.glb": "2e40b3be7f7e3bd2f8699406fd7a489e4d5dc24319ff62805598cacab131d58a",
+    "Encuentro_ensayo.glb": "84a97f6b63add8f73def890863d6da4cb69ac7a6506d6b244b98bb3d6b9d0814",
+    "Esquina25_ensayo.glb": "ab9be798a0c3389b21d52070729c0d01ca685a1fe887bb7093cd8a95d8df30e8",
+    "Este11_ensayo.glb": "8275c0319f58761b5be72398766295c1fb39281d5beed3b68e74f61e368de163",
+    "Este9_ensayo.glb": "b11271a0cec9994724681c5c8c9a2b665c1edb85d86c177815f188aaac92eddf",
+    "Fondo_ensayo.glb": "ebc00fafdf8786929d9210003385dedf349ff018ab5edc31cbbdee2a5f693a29",
+    "Ladera_ensayo.glb": "df1a9382e5b91660c1d3a182f0e872f7f01a0b14eda3f2a2a2ea9fa68fc8b07f",
+    "Moviles_ensayo.glb": "bab8602f2f52840336e844b1e10573d875cba5aa798720fdfb88a4a0924a1ac3",
+    "Museo_ensayo.glb": "18ac813b2b6d77dac9e9f85b0e069dd74949918ef89c65022838d4890daa2f06",
+    "Plaza821_ensayo.glb": "e7d9b149a6b9024f80121a19c889443e25cce4d5fa750c247af0a9c510f60741",
+    "Plaza834_ensayo.glb": "e714bfe7dac0a53a9140c6257dfcf2a6bf407c19518b242d4f85b867e8a02d57",
+    "Salvador_ensayo.glb": "59187d3a4c4b2b86ecc898c200239bd4c0508b2b70f95e7dceff0efc220e8956",
+    "Soportales_ensayo.glb": "9a8b7bcffc00f9b4e836399eb829f3de899ba3ef961a465f6e9c73209e517bb5",
+    "Sur13_ensayo.glb": "8a6cf8a1158ff736ea66b2a4481b17e713472dfcb3233f84c198da87c595b2cf",
+    "Sur15_ensayo.glb": "0da052551e7861cd50bd1aa3e1796ce7972b8335c8fe32084edc98a109c977f6",
+    "Sur16_ensayo.glb": "cd4bce14b38e1c231762d55cbc25f15e5567267a3dce0f78b54b8439e4fb14ee",
+    "Sur17_ensayo.glb": "95be9c45b1cd262e6435a320e4e08018e8f83f0cf6bb9528884cca034ae6624d",
+    "Sur18_ensayo.glb": "e8eb34f7f6faf7a6556363ce4f63070683b4a3b3e409d9a55be888ec29008740",
+    "Sur19_ensayo.glb": "fd34ed82d87588672688c7ed462d3331e919fbc315839bf96797c545384cabb6",
+    "Sur24_ensayo.glb": "064453b467c1f740a17885b4b74d98f42b89ae2eae3eb554a28c8a55ea1d9fc7",
+    "Trigo_ensayo.glb": "f5887aa4de14fe8668f19bf6c8420a45782a245cb3e4049b4a4eee7f1a227aa6",
+    "Cierre_ensayo.glb": "5b1d954121409c66a8978ce70fa154ea2964e6546cef71477df2986db9995aa2",
+    "Codo_ensayo.glb": "46a9d0ff932289d4ab1b03af1df6467454b87315c8e82e6dd22a45f6dc399327",
+    "Eulogio_ensayo.glb": "23d41d38edf8220d36549ae6a4dee437c00ea9add04a13b0ade736262f7f2661",
+    "Fernan5_ensayo.glb": "47150d15a491e24044ec487e709bc609a6c7388228670b956930d0f09a1e79f8",
+    "Fernan_ensayo.glb": "2b19f1bd1fd6d54d53f855212ec708b26444066a32ce2141aff99c22ae2222af",
+    "Levante_ensayo.glb": "a77fa5a8f120a11e8b416a9819ddecd090cd87a5b83b26afdf3b4449f2b2fc93",
+    "Pretil_ensayo.glb": "09e6b68c660f123a10adc7dd8668a31e85ab333c4888c2e71033d532891a7ed7",
+    "Teatro_ensayo.glb": "cfd6a99cc9ec538f44a21145abe85491823b911b2a58ad58737b522a4b588a18",
+    "Oeste_ensayo.glb": "62a90c3678ba972ec228f2ab9a0b77b3c638144f2782301729d348f47b8115a1",
+    "Sur_ensayo.glb": "30a3af72dc943ef1560f3c357f218ef1e7680e778b736172dc6fa463e2c5afb1",
+    "Casco_2025.glb": "cd0b4107eafc5795fbedf6d1d589e161c45d65b4bd3b82556f18f74b4b6faa06",
+    "lotes.js": "8f254ef287cc3476ea5c9950f8122bf833dcd88443a46514bbe15b3bf1f250db",
+    "Volumenes_Catastro.json": "f43bcfed8adc9ec4446bc8bda77bdafb8c71d5df9b41f6b69d8c591f14a9df01",
+    "volumenes.json": "039f209ee9d56d832eeb23815b61850c1bf3c90d3bdd58b58a6a9cb649b3c3ad",
+    "suelo2025.json": "6e27eab72dc4c88cae7b9d4fc13fa7200ec1d586fee14f4e99e6b6c73fb74138",
+    "Oclusion.json": "a77755b0be4b9e05e78f7a189658596dee3fb567015569cd17f54557731f4619"
+  },
+  "materiales": {
+    "Cristal · Alfonso_ensayo": {
+      "sondas": 6,
+      "vertices": 216,
+      "asignados": 24
+    },
+    "Cristal · Azogue_ensayo": {
+      "sondas": 6,
+      "vertices": 96,
+      "asignados": 24
+    },
+    "Cristal · Bajada_ensayo": {
+      "sondas": 18,
+      "vertices": 600,
+      "asignados": 76
+    },
+    "Cristal · Barbacana_ensayo": {
+      "sondas": 73,
+      "vertices": 2682,
+      "asignados": 374
+    },
+    "Cristal · Carcel_ensayo": {
+      "sondas": 23,
+      "vertices": 528,
+      "asignados": 92
+    },
+    "Cristal · Castillo_ensayo": {
+      "sondas": 18,
+      "vertices": 336,
+      "asignados": 76
+    },
+    "Cristal · Norte_ensayo": {
+      "sondas": 25,
+      "vertices": 312,
+      "asignados": 100
+    },
+    "Cristal · Remate_ensayo": {
+      "sondas": 1,
+      "vertices": 48,
+      "asignados": 4
+    },
+    "Cristal · Santos_ensayo": {
+      "sondas": 16,
+      "vertices": 792,
+      "asignados": 128
+    },
+    "Cristal · Cruce_ensayo": {
+      "sondas": 17,
+      "vertices": 816,
+      "asignados": 136
+    },
+    "Cristal · Encuentro_ensayo": {
+      "sondas": 3,
+      "vertices": 144,
+      "asignados": 20
+    },
+    "Cristal · Esquina25_ensayo": {
+      "sondas": 7,
+      "vertices": 336,
+      "asignados": 52
+    },
+    "Cristal · Este11_ensayo": {
+      "sondas": 15,
+      "vertices": 720,
+      "asignados": 120
+    },
+    "Cristal · Este9_ensayo": {
+      "sondas": 18,
+      "vertices": 936,
+      "asignados": 148
+    },
+    "Cristal · Ladera_ensayo": {
+      "sondas": 42,
+      "vertices": 888,
+      "asignados": 208
+    },
+    "Cristal · Museo_ensayo": {
+      "sondas": 11,
+      "vertices": 678,
+      "asignados": 129
+    },
+    "Cristal · Plaza821_ensayo": {
+      "sondas": 10,
+      "vertices": 912,
+      "asignados": 152
+    },
+    "Cristal · Plaza834_ensayo": {
+      "sondas": 18,
+      "vertices": 888,
+      "asignados": 288
+    },
+    "Cristal · Soportales_ensayo": {
+      "sondas": 22,
+      "vertices": 1032,
+      "asignados": 200
+    },
+    "Cristal · Sur13_ensayo": {
+      "sondas": 4,
+      "vertices": 216,
+      "asignados": 32
+    },
+    "Cristal · Sur15_ensayo": {
+      "sondas": 12,
+      "vertices": 600,
+      "asignados": 96
+    },
+    "Cristal · Sur16_ensayo": {
+      "sondas": 27,
+      "vertices": 2304,
+      "asignados": 476
+    },
+    "Cristal · Sur17_ensayo": {
+      "sondas": 6,
+      "vertices": 312,
+      "asignados": 48
+    },
+    "Cristal · Sur18_ensayo": {
+      "sondas": 3,
+      "vertices": 192,
+      "asignados": 24
+    },
+    "Cristal · Sur19_ensayo": {
+      "sondas": 6,
+      "vertices": 408,
+      "asignados": 64
+    },
+    "Cristal · Sur24_ensayo": {
+      "sondas": 19,
+      "vertices": 960,
+      "asignados": 148
+    },
+    "Cristal · Trigo_ensayo": {
+      "sondas": 19,
+      "vertices": 1464,
+      "asignados": 256
+    },
+    "Cristal · Codo_ensayo": {
+      "sondas": 3,
+      "vertices": 168,
+      "asignados": 24
+    },
+    "Cristal · Eulogio_estudio": {
+      "sondas": 4,
+      "vertices": 120,
+      "asignados": 32
+    },
+    "Cristal · Fernan5_estudio": {
+      "sondas": 5,
+      "vertices": 144,
+      "asignados": 40
+    },
+    "Cristal · Fernan_ensayo": {
+      "sondas": 18,
+      "vertices": 264,
+      "asignados": 80
+    },
+    "Cristal · Teatro_ensayo": {
+      "sondas": 2,
+      "vertices": 48,
+      "asignados": 8
+    },
+    "Cristal · Oeste_ensayo": {
+      "sondas": 8,
+      "vertices": 384,
+      "asignados": 64
+    },
+    "Cristal · Sur_ensayo": {
+      "sondas": 5,
+      "vertices": 240,
+      "asignados": 40
+    }
+  },
+  "sondas": 490,
+  "malla": [
+    48,
+    26
+  ],
+  "extension_m": 102,
+  "triangulos": 1817456,
+  "rayos": 611520,
+  "aciertos": 468723,
+  "texeles_rg8": 638976,
+  "uso": "Solo reflexión aproximada de arquitectura, luminancia de COLOR_0 y profundidad. Sin fotografías, sin actores, sin vegetación y sin caras interiores. Cámara y colisión intactas."
+}

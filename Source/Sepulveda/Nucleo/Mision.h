@@ -53,6 +53,9 @@ namespace Sep
         std::array<int, Personas> Enterados{}; // Instante individual para evitar cadenas simultáneas.
         std::array<int, Personas> Origen{-1,-1,-1,-1,-1,-1,-1}; // -1 sin noticia, el propio ID para un testigo.
         int Revision = 0;
+        // Fechas de jornada. 0 si no consta. −1 en desenlaces importados sin fecha de decisión.
+        int DiaDesenlace = 0;
+        int DiaDevolucionTardia = 0;
         int DeudaMartin = 1;
         int DeudaElvira = 0;
         bool Pacto = false;
@@ -81,9 +84,17 @@ namespace Sep
             if (Resolucion==Final::Publica) return Hay(Hecho::Trabajo) ? Anticipo::Cobrado : Anticipo::Disponible;
             return Anticipo::Ofrecido;
         }
+        bool DevueltaTarde() const {
+            return Resolucion==Final::Silencio && Hay(Hecho::Reparar) && Cantidad(Ubicacion::Horno)==2;
+        }
+        bool RecuperacionParcial() const {
+            return DevueltaTarde() && DiaDevolucionTardia>0 && Dia>DiaDevolucionTardia;
+        }
         bool Demora() const { return Dia>1 && Abierta() && !Pacto; }
         int Turno(int Columna) const {
             constexpr int T[4][4] = {{5,3,360,1140},{14,1,360,1080},{12,2,420,1020},{3,7,510,660}};
+            constexpr int Recuperacion[4]={8,4,450,840};
+            if (RecuperacionParcial()) return Recuperacion[Columna];
             if (Columna < 2 && Demora()) return 4;
             return T[int(Resolucion)][Columna];
         }
@@ -237,7 +248,9 @@ namespace Sep
             case Acto::DescargarS1:
             case Acto::DescargarS2:
                 E.Sacos[A == Acto::DescargarS1 ? 0 : 1] = U::Horno;
+                if (E.DevueltaTarde()) E.DiaDevolucionTardia=E.Dia;
                 if (E.Cantidad(U::Horno) == 2 && E.Abierta()) {
+                    E.DiaDesenlace=E.Dia;
                     E.Resolucion = Final::Privada;
                     ++E.Confianza[Id(Sitio::Ines)];
                     Amanecer(E);
@@ -286,6 +299,7 @@ namespace Sep
             case Acto::Acusar: Anotar(H::CulpaRechazada); break;
             case Acto::Queja:
                 E.Sacos = {U::Horno, U::Horno};
+                E.DiaDesenlace=E.Dia;
                 E.Resolucion = Final::Publica;
                 ++E.Confianza[Id(Sitio::Ines)];
                 E.Confianza[Id(Sitio::Martin)] -= 2;
@@ -294,6 +308,7 @@ namespace Sep
                 Amanecer(E);
                 break;
             case Acto::Callar:
+                E.DiaDesenlace=E.Dia;
                 E.Resolucion = Final::Silencio;
                 --E.Confianza[Id(Sitio::Ines)];
                 ++E.Confianza[Id(Sitio::Martin)];

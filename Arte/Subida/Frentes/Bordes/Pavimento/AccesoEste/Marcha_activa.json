@@ -1,0 +1,18 @@
+{
+ "fuentes": {
+  "../../../../../../PrototipoWeb/geo.js": "2c1817d92007d7286f561330ca397216ddf9edf32c2233493093fc1403fa6221",
+  "../../../../../../PrototipoWeb/motor.js": "81dcde1853d8bca1382733349679b33ce2c510bddf58f06127721777466fd631",
+  "../../../../../../PrototipoWeb/borde.js": "868943a0ca0d13bf9cedbfa9b88188e41101b8c6402b9d13215663b41c800278",
+  "../../../../../../PrototipoWeb/control.json": "e71b01b925a689911ecfa1f44c44decba7fdbde695955098fa9b475a4146bcf2",
+  "../../../../../../PrototipoWeb/contornos.json": "6c522e2112138d436483f86b7ae8518918e91398a974320db9cf18cf070f85a6",
+  "Encaje_estudio.json": "2817e0e9070adbafd36ae48896974ca85afc17687ccbd10ba43534cef435960e",
+  "Rasante_estudio.json": "277a8147dce9c7bbf8c443e37299e4f1a3ce18a4987f91e79b62b7276bfbf017",
+  "Prismas_estudio.json": "fc08f8fe1d5acc6b16b816a0bff2fa12429ff40a98f29dbc2428d11eb8d5b4a0",
+  "Reserva_estudio.json": "ee00255db27ee80375a7078d914b0fa6f672a9d4e5626e72b5f82217401e6642",
+  "../OpticaPuertas/Geometria.json": "ad39a3609242503c48381a55c302de1b09c8fdd86d2a4fc86c8ab492cfa90a76"
+ },
+ "node": "v24.22.3",
+ "nativo_igual": true,
+ "marchas": 48,
+ "marchas_nativas": 12
+}

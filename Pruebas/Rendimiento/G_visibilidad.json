@@ -1,0 +1,324 @@
+{
+ "proyecto": "2d34b322bfa75857b42623d0c05d96a45529286e0258651d4835807a78c5982d",
+ "gpu": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)",
+ "chromium": "156.0.8078.79",
+ "ancho": 960,
+ "alto": 540,
+ "registro": [
+  {
+   "segundo": 0,
+   "antes": {
+    "calls": 449,
+    "tri": 912858
+   },
+   "despues": {
+    "calls": 400,
+    "tri": 304918
+   },
+   "msAntes": 1719.7999999998137,
+   "msDespues": 519.5,
+   "detalle": {
+    "preparar": 5.2000000001862645,
+    "vista": {
+     "antes": 866966,
+     "tri": 259026,
+     "calls": 300,
+     "caras": 2098,
+     "oclusoras": 1668
+    },
+    "sol": {
+     "antes": 344450,
+     "tri": 102468,
+     "calls": 119,
+     "caras": 1424,
+     "oclusoras": 786
+    }
+   },
+   "diferencias": 0,
+   "maximo": 0,
+   "punto": [],
+   "absoluto": 0,
+   "ruta": "ruta"
+  },
+  {
+   "segundo": 24,
+   "antes": {
+    "calls": 359,
+    "tri": 654506
+   },
+   "despues": {
+    "calls": 227,
+    "tri": 144490
+   },
+   "msAntes": 1458.3999999994412,
+   "msDespues": 484.70000000018626,
+   "detalle": {
+    "preparar": 2.7000000001862645,
+    "vista": {
+     "antes": 624850,
+     "tri": 114834,
+     "calls": 154,
+     "caras": 944,
+     "oclusoras": 768
+    },
+    "sol": {
+     "antes": 653526,
+     "tri": 390432,
+     "calls": 381,
+     "caras": 4453,
+     "oclusoras": 2918
+    }
+   },
+   "diferencias": 0,
+   "maximo": 0,
+   "punto": [],
+   "absoluto": 0,
+   "ruta": "ruta"
+  },
+  {
+   "segundo": 49,
+   "antes": {
+    "calls": 259,
+    "tri": 469308
+   },
+   "despues": {
+    "calls": 242,
+    "tri": 242758
+   },
+   "msAntes": 1247.7000000001863,
+   "msDespues": 628,
+   "detalle": {
+    "preparar": 1.400000000372529,
+    "vista": {
+     "antes": 446478,
+     "tri": 219928,
+     "calls": 204,
+     "caras": 705,
+     "oclusoras": 504
+    },
+    "sol": {
+     "antes": 577854,
+     "tri": 371230,
+     "calls": 313,
+     "caras": 4898,
+     "oclusoras": 3414
+    }
+   },
+   "diferencias": 0,
+   "maximo": 0,
+   "punto": [],
+   "absoluto": 0,
+   "ruta": "ruta"
+  },
+  {
+   "segundo": 76,
+   "antes": {
+    "calls": 221,
+    "tri": 409844
+   },
+   "despues": {
+    "calls": 241,
+    "tri": 191792
+   },
+   "msAntes": 1060.1000000005588,
+   "msDespues": 459,
+   "detalle": {
+    "preparar": 1.6000000005587935,
+    "vista": {
+     "antes": 378700,
+     "tri": 160648,
+     "calls": 188,
+     "caras": 808,
+     "oclusoras": 537
+    },
+    "sol": {
+     "antes": 440254,
+     "tri": 207292,
+     "calls": 186,
+     "caras": 3088,
+     "oclusoras": 2207
+    }
+   },
+   "diferencias": 0,
+   "maximo": 0,
+   "punto": [],
+   "absoluto": 0,
+   "ruta": "ruta"
+  },
+  {
+   "segundo": 93,
+   "antes": {
+    "calls": 250,
+    "tri": 476292
+   },
+   "despues": {
+    "calls": 202,
+    "tri": 124036
+   },
+   "msAntes": 952.8999999994412,
+   "msDespues": 407.79999999981374,
+   "detalle": {
+    "preparar": 3.699999999254942,
+    "vista": {
+     "antes": 453968,
+     "tri": 101712,
+     "calls": 166,
+     "caras": 515,
+     "oclusoras": 296
+    },
+    "sol": {
+     "antes": 340874,
+     "tri": 157912,
+     "calls": 139,
+     "caras": 2667,
+     "oclusoras": 1865
+    }
+   },
+   "diferencias": 0,
+   "maximo": 0,
+   "punto": [],
+   "absoluto": 0,
+   "ruta": "ruta"
+  },
+  {
+   "segundo": 107,
+   "antes": {
+    "calls": 133,
+    "tri": 229412
+   },
+   "despues": {
+    "calls": 131,
+    "tri": 103530
+   },
+   "msAntes": 629.7000000001863,
+   "msDespues": 323.90000000037253,
+   "detalle": {
+    "preparar": 1.400000000372529,
+    "vista": {
+     "antes": 211934,
+     "tri": 86052,
+     "calls": 108,
+     "caras": 720,
+     "oclusoras": 424
+    },
+    "sol": {
+     "antes": 259118,
+     "tri": 133236,
+     "calls": 96,
+     "caras": 2169,
+     "oclusoras": 1438
+    }
+   },
+   "diferencias": 0,
+   "maximo": 0,
+   "punto": [],
+   "absoluto": 0,
+   "ruta": "ruta"
+  },
+  {
+   "segundo": 0,
+   "antes": {
+    "calls": 385,
+    "tri": 700216
+   },
+   "despues": {
+    "calls": 330,
+    "tri": 161688
+   },
+   "msAntes": 1009.4000000003725,
+   "msDespues": 665.2999999998137,
+   "detalle": {
+    "preparar": 3.599999999627471,
+    "vista": {
+     "antes": 656390,
+     "tri": 117862,
+     "calls": 229,
+     "caras": 729,
+     "oclusoras": 375
+    },
+    "sol": {
+     "antes": 573046,
+     "tri": 290208,
+     "calls": 293,
+     "caras": 3146,
+     "oclusoras": 1968
+    }
+   },
+   "diferencias": 0,
+   "maximo": 0,
+   "punto": [],
+   "absoluto": 0,
+   "ruta": "subida"
+  },
+  {
+   "segundo": 45,
+   "antes": {
+    "calls": 209,
+    "tri": 433242
+   },
+   "despues": {
+    "calls": 303,
+    "tri": 218216
+   },
+   "msAntes": 1388.9000000003725,
+   "msDespues": 523.4000000003725,
+   "detalle": {
+    "preparar": 1.5,
+    "vista": {
+     "antes": 419504,
+     "tri": 204478,
+     "calls": 285,
+     "caras": 567,
+     "oclusoras": 296
+    },
+    "sol": {
+     "antes": 284986,
+     "tri": 73280,
+     "calls": 80,
+     "caras": 902,
+     "oclusoras": 428
+    }
+   },
+   "diferencias": 0,
+   "maximo": 0,
+   "punto": [],
+   "absoluto": 0,
+   "ruta": "subida"
+  },
+  {
+   "segundo": 89,
+   "antes": {
+    "calls": 533,
+    "tri": 1151122
+   },
+   "despues": {
+    "calls": 570,
+    "tri": 579918
+   },
+   "msAntes": 2984.300000000745,
+   "msDespues": 1409,
+   "detalle": {
+    "preparar": 3,
+    "vista": {
+     "antes": 1120318,
+     "tri": 549114,
+     "calls": 537,
+     "caras": 922,
+     "oclusoras": 617
+    },
+    "sol": {
+     "antes": 218158,
+     "tri": 71504,
+     "calls": 64,
+     "caras": 887,
+     "oclusoras": 476
+    }
+   },
+   "diferencias": 0,
+   "maximo": 0,
+   "punto": [],
+   "absoluto": 0,
+   "ruta": "subida"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+  "celdasLocales": 145,
+  "rayos": 6420,
+  "adyacentes": 1200,
+  "maxError_mm": 0,
+  "sondas": 986880,
+  "muestrasEnPieza": 862641,
+  "muestrasDeApoyoEnPieza": 1942,
+  "registros": [
+    {
+      "id": "retroceso_andar",
+      "poses": 565,
+      "apoyosEnPieza": 646,
+      "sondas": 271200,
+      "interiores": 271200,
+      "penetracionMaxima_mm": 0,
+      "extremoMaximo_mm": 4.48097
+    },
+    {
+      "id": "giros_altos_andar",
+      "poses": 1075,
+      "apoyosEnPieza": 983,
+      "sondas": 516000,
+      "interiores": 424873,
+      "penetracionMaxima_mm": 0,
+      "extremoMaximo_mm": 12.02796
+    },
+    {
+      "id": "bajar_correr",
+      "poses": 262,
+      "apoyosEnPieza": 223,
+      "sondas": 125760,
+      "interiores": 104002,
+      "penetracionMaxima_mm": 0,
+      "extremoMaximo_mm": 8.08527
+    },
+    {
+      "id": "eje_arriba_correr",
+      "poses": 77,
+      "apoyosEnPieza": 43,
+      "sondas": 36960,
+      "interiores": 31130,
+      "penetracionMaxima_mm": 0,
+      "extremoMaximo_mm": 15.55528
+    },
+    {
+      "id": "eje_abajo_correr",
+      "poses": 77,
+      "apoyosEnPieza": 47,
+      "sondas": 36960,
+      "interiores": 31436,
+      "penetracionMaxima_mm": 0,
+      "extremoMaximo_mm": 7.06706
+    }
+  ]
+}

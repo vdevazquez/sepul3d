@@ -1,0 +1,425 @@
+{
+  "hz": 60,
+  "casos": {
+    "subida_60": {
+      "m_s": 1.15,
+      "lab": false,
+      "divisor": 1,
+      "hz_animacion": 60,
+      "cuadros": 4901,
+      "segundos": 81.7,
+      "distanciaFinal_m": 0.09979,
+      "despegues": [],
+      "giros": [
+        0.18333
+      ],
+      "derivaEnApoyo_mm": {
+        "n": 4891,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0,
+        "segundoMaximo": 61.28333
+      },
+      "desplazamientoPie_mm": {
+        "n": 9800,
+        "p95": 62.13886,
+        "p99": 64.42164,
+        "maximo": 81.7535,
+        "segundoMaximo": 77.95
+      },
+      "segundaDiferenciaPie_mm": {
+        "n": 9798,
+        "p95": 9.86446,
+        "p99": 13.18219,
+        "maximo": 43.48342,
+        "segundoMaximo": 80.68333
+      },
+      "desplazamientoVerticalCintura_mm": {
+        "n": 4900,
+        "p95": 15.10946,
+        "p99": 19.01353,
+        "maximo": 23.94319,
+        "segundoMaximo": 77.91667
+      },
+      "segundaDiferenciaVerticalCintura_mm": {
+        "n": 4899,
+        "p95": 3.42186,
+        "p99": 4.4822,
+        "maximo": 20.04055,
+        "segundoMaximo": 80.68333
+      }
+    },
+    "bajada_60": {
+      "m_s": 1.36,
+      "lab": false,
+      "divisor": 1,
+      "hz_animacion": 60,
+      "cuadros": 4160,
+      "segundos": 69.35,
+      "distanciaFinal_m": 0.11995,
+      "despegues": [],
+      "giros": [],
+      "derivaEnApoyo_mm": {
+        "n": 4125,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0,
+        "segundoMaximo": 38.95
+      },
+      "desplazamientoPie_mm": {
+        "n": 8318,
+        "p95": 73.19954,
+        "p99": 75.82183,
+        "maximo": 93.77889,
+        "segundoMaximo": 2.38333
+      },
+      "segundaDiferenciaPie_mm": {
+        "n": 8316,
+        "p95": 12.74296,
+        "p99": 16.45798,
+        "maximo": 53.33405,
+        "segundoMaximo": 67.1
+      },
+      "desplazamientoVerticalCintura_mm": {
+        "n": 4159,
+        "p95": 16.92618,
+        "p99": 21.86245,
+        "maximo": 30.95339,
+        "segundoMaximo": 0.03333
+      },
+      "segundaDiferenciaVerticalCintura_mm": {
+        "n": 4158,
+        "p95": 5.14066,
+        "p99": 6.37582,
+        "maximo": 24.71056,
+        "segundoMaximo": 0.05
+      }
+    },
+    "recorridoLaboratorio_60": {
+      "m_s": 1.65,
+      "lab": true,
+      "divisor": 1,
+      "hz_animacion": 60,
+      "cuadros": 6862,
+      "segundos": 114.38333,
+      "distanciaFinal_m": 0.10161,
+      "despegues": [],
+      "giros": [
+        0.26667
+      ],
+      "derivaEnApoyo_mm": {
+        "n": 6839,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0,
+        "segundoMaximo": 15.35
+      },
+      "desplazamientoPie_mm": {
+        "n": 13722,
+        "p95": 86.23948,
+        "p99": 87.14224,
+        "maximo": 89.81147,
+        "segundoMaximo": 103.03333
+      },
+      "segundaDiferenciaPie_mm": {
+        "n": 13720,
+        "p95": 14.50783,
+        "p99": 16.484,
+        "maximo": 34.6526,
+        "segundoMaximo": 92.2
+      },
+      "desplazamientoVerticalCintura_mm": {
+        "n": 6861,
+        "p95": 14.444,
+        "p99": 16.8964,
+        "maximo": 30.44497,
+        "segundoMaximo": 0.03333
+      },
+      "segundaDiferenciaVerticalCintura_mm": {
+        "n": 6860,
+        "p95": 5.41948,
+        "p99": 7.0549,
+        "maximo": 24.6618,
+        "segundoMaximo": 0.05
+      }
+    },
+    "subida_30": {
+      "m_s": 1.15,
+      "lab": false,
+      "divisor": 2,
+      "hz_animacion": 30,
+      "cuadros": 2451,
+      "segundos": 81.7,
+      "distanciaFinal_m": 0.09979,
+      "despegues": [],
+      "giros": [
+        0.21667
+      ],
+      "derivaEnApoyo_mm": {
+        "n": 2339,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0,
+        "segundoMaximo": 60.08333
+      },
+      "desplazamientoPie_mm": {
+        "n": 4900,
+        "p95": 124.13379,
+        "p99": 129.32628,
+        "maximo": 164.71107,
+        "segundoMaximo": 77.95
+      },
+      "segundaDiferenciaPie_mm": {
+        "n": 4898,
+        "p95": 37.27202,
+        "p99": 56.85793,
+        "maximo": 119.6812,
+        "segundoMaximo": 80.68333
+      },
+      "desplazamientoVerticalCintura_mm": {
+        "n": 2450,
+        "p95": 29.11505,
+        "p99": 37.46786,
+        "maximo": 46.66277,
+        "segundoMaximo": 78.51667
+      },
+      "segundaDiferenciaVerticalCintura_mm": {
+        "n": 2449,
+        "p95": 12.79055,
+        "p99": 16.90395,
+        "maximo": 39.52526,
+        "segundoMaximo": 80.68333
+      }
+    },
+    "bajada_30": {
+      "m_s": 1.36,
+      "lab": false,
+      "divisor": 2,
+      "hz_animacion": 30,
+      "cuadros": 2080,
+      "segundos": 69.35,
+      "distanciaFinal_m": 0.11995,
+      "despegues": [],
+      "giros": [],
+      "derivaEnApoyo_mm": {
+        "n": 1968,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0,
+        "segundoMaximo": 10.58333
+      },
+      "desplazamientoPie_mm": {
+        "n": 4158,
+        "p95": 146.05491,
+        "p99": 151.37514,
+        "maximo": 185.7654,
+        "segundoMaximo": 2.38333
+      },
+      "segundaDiferenciaPie_mm": {
+        "n": 4156,
+        "p95": 49.40683,
+        "p99": 65.49716,
+        "maximo": 120.39072,
+        "segundoMaximo": 67.11667
+      },
+      "desplazamientoVerticalCintura_mm": {
+        "n": 2079,
+        "p95": 33.33117,
+        "p99": 43.28287,
+        "maximo": 56.08469,
+        "segundoMaximo": 2.15
+      },
+      "segundaDiferenciaVerticalCintura_mm": {
+        "n": 2078,
+        "p95": 17.97311,
+        "p99": 22.10247,
+        "maximo": 40.94115,
+        "segundoMaximo": 68.35
+      }
+    },
+    "recorridoLaboratorio_30": {
+      "m_s": 1.65,
+      "lab": true,
+      "divisor": 2,
+      "hz_animacion": 30,
+      "cuadros": 3431,
+      "segundos": 114.38333,
+      "distanciaFinal_m": 0.10161,
+      "despegues": [],
+      "giros": [],
+      "derivaEnApoyo_mm": {
+        "n": 3287,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0,
+        "segundoMaximo": 89.45
+      },
+      "desplazamientoPie_mm": {
+        "n": 6860,
+        "p95": 172.24527,
+        "p99": 173.96564,
+        "maximo": 177.53445,
+        "segundoMaximo": 32.55
+      },
+      "segundaDiferenciaPie_mm": {
+        "n": 6858,
+        "p95": 54.91836,
+        "p99": 79.51647,
+        "maximo": 98.80995,
+        "segundoMaximo": 103.28333
+      },
+      "desplazamientoVerticalCintura_mm": {
+        "n": 3430,
+        "p95": 27.85979,
+        "p99": 32.47785,
+        "maximo": 37.80925,
+        "segundoMaximo": 42.15
+      },
+      "segundaDiferenciaVerticalCintura_mm": {
+        "n": 3429,
+        "p95": 20.07541,
+        "p99": 27.19465,
+        "maximo": 38.47531,
+        "segundoMaximo": 113.38333
+      }
+    },
+    "subida_15": {
+      "m_s": 1.15,
+      "lab": false,
+      "divisor": 4,
+      "hz_animacion": 15,
+      "cuadros": 1226,
+      "segundos": 81.7,
+      "distanciaFinal_m": 0.09979,
+      "despegues": [],
+      "giros": [],
+      "derivaEnApoyo_mm": {
+        "n": 1075,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0,
+        "segundoMaximo": 77.15
+      },
+      "desplazamientoPie_mm": {
+        "n": 2450,
+        "p95": 246.40638,
+        "p99": 256.30454,
+        "maximo": 331.76468,
+        "segundoMaximo": 78.55
+      },
+      "segundaDiferenciaPie_mm": {
+        "n": 2448,
+        "p95": 145.6004,
+        "p99": 196.74403,
+        "maximo": 277.0494,
+        "segundoMaximo": 80.68333
+      },
+      "desplazamientoVerticalCintura_mm": {
+        "n": 1225,
+        "p95": 55.54812,
+        "p99": 72.50857,
+        "maximo": 88.26914,
+        "segundoMaximo": 78.21667
+      },
+      "segundaDiferenciaVerticalCintura_mm": {
+        "n": 1224,
+        "p95": 38.89672,
+        "p99": 45.67176,
+        "maximo": 51.1619,
+        "segundoMaximo": 80.68333
+      }
+    },
+    "bajada_15": {
+      "m_s": 1.36,
+      "lab": false,
+      "divisor": 4,
+      "hz_animacion": 15,
+      "cuadros": 1040,
+      "segundos": 69.35,
+      "distanciaFinal_m": 0.11995,
+      "despegues": [],
+      "giros": [],
+      "derivaEnApoyo_mm": {
+        "n": 899,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0,
+        "segundoMaximo": 15.41667
+      },
+      "desplazamientoPie_mm": {
+        "n": 2078,
+        "p95": 289.71774,
+        "p99": 297.89038,
+        "maximo": 359.05211,
+        "segundoMaximo": 2.68333
+      },
+      "segundaDiferenciaPie_mm": {
+        "n": 2076,
+        "p95": 181.44593,
+        "p99": 230.44141,
+        "maximo": 295.44777,
+        "segundoMaximo": 68.35
+      },
+      "desplazamientoVerticalCintura_mm": {
+        "n": 1039,
+        "p95": 64.39227,
+        "p99": 83.74814,
+        "maximo": 109.85685,
+        "segundoMaximo": 2.15
+      },
+      "segundaDiferenciaVerticalCintura_mm": {
+        "n": 1038,
+        "p95": 51.17182,
+        "p99": 59.18334,
+        "maximo": 74.45911,
+        "segundoMaximo": 47.41667
+      }
+    },
+    "recorridoLaboratorio_15": {
+      "m_s": 1.65,
+      "lab": true,
+      "divisor": 4,
+      "hz_animacion": 15,
+      "cuadros": 1716,
+      "segundos": 114.38333,
+      "distanciaFinal_m": 0.10161,
+      "despegues": [],
+      "giros": [],
+      "derivaEnApoyo_mm": {
+        "n": 1487,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0,
+        "segundoMaximo": 73.88333
+      },
+      "desplazamientoPie_mm": {
+        "n": 3430,
+        "p95": 342.30216,
+        "p99": 345.5846,
+        "maximo": 395.62437,
+        "segundoMaximo": 92.28333
+      },
+      "segundaDiferenciaPie_mm": {
+        "n": 3428,
+        "p95": 208.20755,
+        "p99": 277.99896,
+        "maximo": 318.94065,
+        "segundoMaximo": 92.28333
+      },
+      "desplazamientoVerticalCintura_mm": {
+        "n": 1715,
+        "p95": 50.92451,
+        "p99": 60.38401,
+        "maximo": 68.4706,
+        "segundoMaximo": 102.95
+      },
+      "segundaDiferenciaVerticalCintura_mm": {
+        "n": 1714,
+        "p95": 49.7297,
+        "p99": 58.82272,
+        "maximo": 67.48889,
+        "segundoMaximo": 27.55
+      }
+    }
+  }
+}

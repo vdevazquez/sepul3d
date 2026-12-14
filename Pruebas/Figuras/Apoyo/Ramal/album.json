@@ -1,0 +1,18 @@
+{
+  "chromium": "156.0.8078.79",
+  "errores": [],
+  "vistas": [
+    {
+      "ancho": 1366,
+      "alto": 884,
+      "fotos": 20,
+      "pares": 10
+    },
+    {
+      "ancho": 390,
+      "alto": 844,
+      "fotos": 20,
+      "pares": 10
+    }
+  ]
+}

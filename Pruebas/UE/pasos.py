@@ -40,11 +40,88 @@ def analizar_borde():
     assert set(reales.values())=={1,2}
     assert math.isclose(area,len(celdas)*.25,abs_tol=1e-5)
     assert len({tuple(sorted(t[:3])) for t in tri})==len(tri)
-    assert len(v)-len(reales)+len(tri)==1
-    assert n==420 and nv==250 and nt==358 and partes=={0:274,1:42,2:42}
+    # Once componentes con Los Fueros y los dos sectores del acceso este. 0583 y 0584 comparten únicamente la esquina
+    # (4, 64.5, 76.26). El pretil, desembarco y perfil lateral están unidos.
+    assert len(v)-len(reales)+len(tri)==11 and len(exteriores)==982
+    assert n==2073 and nv==3928 and nt==6852 and partes=={0:6211,1:599,2:42}
     contorno=[(a[:2],b[:2]) for a,b in exteriores]
     return dict(celdas=n,caras=nt,vertices=nv,aristas_coincidentes=len(exteriores),
                 area_horizontal_m2=area,caras_relieve_total=744200-2*n+nt),contorno
+
+def comprobar_galibo():
+    # Cruce analítico entre las caras horizontales del dintel en SPL1 y las
+    # caras de suelo LDR1. La diferencia de altura en cada región recortada
+    # es afín y alcanza sus extremos en el perímetro. No se muestrea un eje.
+    g=(datos/'Suelo2025.spl').read_bytes()
+    m=(datos/'Maqueta.spl').read_bytes()
+    assert struct.unpack_from('<4sI',g)==(b'LDR1',611)
+    sig,n,version=struct.unpack_from('<4sII',m)
+    assert sig==b'SPL1' and version==0
+    offset=12
+    techos=[]
+    for _ in range(n):
+        k,nv,nt=struct.unpack_from('<iII',m,offset)
+        offset+=12
+        if k==-2:
+            vv=list(struct.iter_unpack('<fff',m[offset:offset+12*nv]))
+            tt=list(struct.iter_unpack('<III',m[offset+12*nv:offset+12*(nv+nt)]))
+            def area(p,q,r):
+                return (q[0]-p[0])*(r[1]-p[1])-(q[1]-p[1])*(r[0]-p[0])
+            zmin=min(z for x,y,z in vv)
+            zmax=max(z for x,y,z in vv)
+            for i,j,h in tt:
+                p,q,r=vv[i],vv[j],vv[h]
+                if p[2]!=q[2] or p[2]!=r[2]: continue
+                # La pieza norte es cóncava. Un abanico desde una esquina
+                # inadecuada invierte un triángulo en cada tapa.
+                assert area(p,q,r)*(1 if p[2]==zmax else -1)>0
+                if zmin<p[2]<zmax: techos.append((r,q,p))
+        offset+=12*(nv+nt)
+    assert offset==len(m) and len(techos)==2
+    assert len({p[2] for t in techos for p in t})==1
+    def vertice(i,j):
+        return (.5*j-152.5,152.5-.5*i,struct.unpack_from('<f',g,8+4*(611*i+j))[0])
+    def recortar(v,p,q):
+        salida=[]
+        for a,b in zip(v,v[1:]+v[:1]):
+            u,vb=area(p,q,a),area(p,q,b)
+            if u>=0: salida.append(a)
+            if u*vb<0:
+                t=u/(u-vb)
+                salida.append(tuple(x+(y-x)*t for x,y in zip(a,b)))
+        return salida
+    def indice(t,f):
+        ar=[f(p) for p in t]
+        return range(math.floor(min(ar)),math.ceil(max(ar)))
+    superficie=0
+    celdas=set()
+    caras=set()
+    cruces=[]
+    for t in techos:
+        for i in indice(t,lambda p:(152.5-p[1])*2):
+            for j in indice(t,lambda p:(p[0]+152.5)*2):
+                no,so,ne,se=(vertice(i+f,j+c) for f,c in [(0,0),(1,0),(0,1),(1,1)])
+                for l,v in enumerate(([no,so,ne],[so,se,ne])):
+                    for p,q in zip(t,t[1:]+t[:1]):
+                        v=recortar(v,p,q)
+                    a=sum(area(v[0],b,c) for b,c in zip(v[1:],v[2:]))/2
+                    if a<1e-12: continue
+                    superficie+=a
+                    celdas.add((i,j))
+                    caras.add((i,j,l))
+                    cruces.extend((t[0][2]-p[2],p) for p in v)
+    assert math.isclose(sum(area(*t)/2 for t in techos),superficie,abs_tol=1e-8)
+    b=(datos/'Borde.spl').read_bytes()
+    n=struct.unpack_from('<I',b,4)[0]
+    assert not celdas.intersection(struct.iter_unpack('<II',b[16:16+8*n]))
+    minimo,p=min(cruces)
+    maximo=max(cruces)[0]
+    assert minimo>1.88
+    return dict(metodo='Intersección en planta de las caras del dintel SPL1 con cada triángulo de la rasante LDR1 bajo él. Extremos de la distancia vertical entre planos en los vértices de cada intersección. Dintel y terreno interpolados, sin comprobación sobre el terreno.',
+                superficie_m2=round(superficie,5),celdas=len(celdas),caras_suelo=len(caras),caras_dintel=len(techos),
+                cota_dintel_local_m=round(techos[0][0][2],4),minimo_m=round(minimo,4),maximo_m=round(maximo,4),
+                punto_minimo_ENU_local_m=[round(c,4) for c in p],margen_capsula_Elvira_170_m=round(minimo-1.70,4),
+                margen_barrido_mula_188_m=round(minimo-1.88,4))
 
 def preparar_obstaculos():
     # Huellas más cercanas por celdas espaciales, respetando los patios interiores.
@@ -105,27 +182,45 @@ def recorrer(p,radio,desde=0,hasta=None):
 borde,perimetro=analizar_borde()
 distancia=preparar_obstaculos()
 r=dict(leer(datos/'EjesOSM.json'))
-camino=eje(r['292739224'],r['32451203'],r['32451172'],r['31729919'][:6])
+ejes=[r[k] for k in ('292739224','32451203','32451172')]
+original=r['31729919'][:6]
+paso=leer(datos/'PasoAzogue.json')
+assert paso['eje']=='31729919' and paso['indice']==2 and original[2]==paso['punto_osm']
+camino_osm=eje(*ejes,original)
+camino=eje(*ejes,original[:2]+paso['umbrales']+original[3:])
 subida=r['292662915'][::-1]
 radio,animal=control['radioElvira'],control['radioMula']
+def correccion_pie(m):
+    x,y=interpolar(subida,m)
+    lateral=.20*max(0,min(1,(6-m)/3))
+    return [x-.4004*lateral,y-.9163*lateral]
+guia_pie=[correccion_pie(m) for m in (0,3,6)]+subida[1:]
 pruebas={
     'trigo_museo':recorrer(camino,radio),
+    'trigo_museo_OSM_integro':recorrer(camino_osm,radio),
+    'umbral_ensayo':recorrer(paso['umbrales'],radio),
     'ida_mula_al_corral':recorrer(camino,animal,20.5,158.),
-    'ronda_lope':recorrer(camino,.257,161.,184.9),
+    'ronda_lope':recorrer(camino,.257,161.,184.9+paso['diferencia_m']),
     'entrada_mula':recorrer(camino,animal,0,20.5),
     'salida_patio':recorrer([interpolar(camino,20.5),[31,-36.8]],animal),
     'subida_OSM_integra':recorrer(subida,radio),
-    'subida_control_web':recorrer([[20.94,2.156]]+subida[1:],radio),
+    'subida_control_anterior':recorrer([[20.94,2.156]]+subida[1:],radio),
+    'subida_objetivos_marcha':recorrer(guia_pie,radio),
     'subida_desde_apoyo':recorrer([[21.21,1.8867]]+subida[1:],radio)
 }
 assert pruebas['subida_OSM_integra']['holgura_m']<0
-assert all(v['holgura_m']>0 for k,v in pruebas.items() if k!='subida_OSM_integra')
+assert pruebas['subida_control_anterior']['holgura_m']<0
+assert pruebas['trigo_museo_OSM_integro']['holgura_m']<0
+assert all(v['holgura_m']>0 for k,v in pruebas.items() if k not in (
+    'subida_OSM_integra','subida_control_anterior','trigo_museo_OSM_integro'))
 assert pruebas['subida_desde_apoyo']['tramo_m']>=pruebas['subida_OSM_integra']['tramo_m']
 assert pruebas['trigo_museo']['distancia_banda_m']>1.10
 for id,f in pruebas.items():
     print(f"{id} · {f['estaciones']} estaciones, holgura de planta {f['holgura_m']:+.3f} m en {f['referencia']}.")
 print('BOR1 ·',borde)
-salida=dict(metodo='Ensayo por el eje en planta cada 5 cm o menos. Incluye huellas, pies provisionales del Azogue, mueble experimental, coches y troncos. Excluye personas, desniveles, tiempo de respuesta y obstáculos móviles. Mínimos muestreados, sin certificación de paso. 10000+ son muebles y 20000+ corresponden al vuelo PNOA.',borde=borde,rutas=pruebas)
+galibo=comprobar_galibo()
+print('Gálibo vertical SPL1–LDR1 ·',galibo)
+salida=dict(metodo='Ensayo por el eje en planta cada 5 cm o menos. Incluye huellas, pies provisionales del Azogue, mueble experimental, coches y troncos. Excluye personas, desniveles, tiempo de respuesta y obstáculos móviles. Mínimos muestreados, sin certificación de paso. 10000+ son muebles y 20000+ corresponden al vuelo PNOA.',borde=borde,galibo=galibo,rutas=pruebas)
 destino=Path(__file__).with_name('pasos.json')
 if '--comprobar' in sys.argv:
     assert leer(destino)==salida
@@ -134,7 +229,7 @@ else: destino.write_text(json.dumps(salida,ensure_ascii=False,indent=2),encoding
 # Lista textual de los mismos puntos para ensayar el seguidor C++ sin Unreal.
 guia=Path(__file__).with_name('guia.txt')
 texto=''
-for linea in [camino,[[21.21,1.8867]]+subida[1:]]:
+for linea in [camino,subida,paso['umbrales']+[coordenadas['ines']]]:
     texto+=str(len(linea))+'\n'+''.join(f'{x:.4f} {y:.4f}\n' for x,y in linea)
 if '--comprobar' in sys.argv:
     assert guia.read_text(encoding='ascii')==texto

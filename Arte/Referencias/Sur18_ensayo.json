@@ -1,0 +1,29 @@
+{
+  "sustituye_visual": [
+    762
+  ],
+  "sobre_parte": [
+    761
+  ],
+  "requiere": "Casco_2025.glb",
+  "mobiliario": "mobiliario_sur18.json",
+  "colision": "Huella DGC, dos soportes y apoyo contiguo en el portal 19. Sin acceso interior.",
+  "lados_m": [
+    8.923
+  ],
+  "planos_z_local_en_50_menos31": [
+    [
+      -0.192665,
+      -0.42509,
+      87.809312
+    ]
+  ],
+  "limites": "Lectura exterior parcial, sin vanos de la planta baja por oclusión. Esgrafiado de interpretación propia. Confirmar fecha y forma exacta del revestimiento, número y posición de los pilares, aleros, fondo de galería y encuentros con 19.",
+  "origen": "EPSG:25830 trasladado. Metros Blender, glTF (x,z,−y).",
+  "referencia": "DGC 40227, 0761 y 0762. PNOA LiDAR 13/09/2025. Franja de esgrafiado junto a España 19 en Luis Rogelio HM, Sepulveda - 037, 30/08/2009, CC BY-SA 4.0. Contraste institucional sin fecha comprobada.",
+  "malla": {
+    "triangulos": 34272,
+    "primitivas": 5,
+    "bytes": 3205272
+  }
+}

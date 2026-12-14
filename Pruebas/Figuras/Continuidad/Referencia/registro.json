@@ -1,0 +1,36 @@
+{
+  "pagina": "839b0ac93a94d91425d0815f169439c7b10a074bc1fa0635fdba84ce6726479e",
+  "fps": 30,
+  "fotos": [
+    {
+      "archivo": "f000016.jpg",
+      "n": 16,
+      "sha256": "6b60d5c263c8c55125c0d1a5b520ff1d1fe685eedd6c41a53a26f734876daaf5"
+    },
+    {
+      "archivo": "f000017.jpg",
+      "n": 17,
+      "sha256": "19f244a6d9085f84ed4f03212cee852ff4ff949b2d221904c59649c14b2c4cad"
+    },
+    {
+      "archivo": "f000029.jpg",
+      "n": 29,
+      "sha256": "f9a30f6b2e3e5f69d771e54cac4a9db589051a29ec467307815584bbb3cb5fe4"
+    },
+    {
+      "archivo": "f000030.jpg",
+      "n": 30,
+      "sha256": "b072ef18b7dc6538f134ca2d91a6c54217b7eebf5cf20befa88b21fa66e01086"
+    },
+    {
+      "archivo": "f001423.jpg",
+      "n": 1423,
+      "sha256": "ea5b059c4efb5e2422f468f9a14ed84e5d2e3dd4e095ff211e79cfc4fb871ff5"
+    },
+    {
+      "archivo": "f001424.jpg",
+      "n": 1424,
+      "sha256": "9b4e8d41690d4a725b42226c2e7a469768b77d1ef185cdf7c89d3bb78e424311"
+    }
+  ]
+}

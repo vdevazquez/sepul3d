@@ -1,0 +1,182 @@
+{
+  "motor": "96b59a8622aeff31049589d9c9c9441c9598976df34db116f7efc8df97a2f8c5",
+  "guion": "7d4dc18157f5a46a04d5eda95a3528e833191ad37cb6bbab049077283f9c40cf",
+  "nota": "Cada nulo omite la cámara de principio a fin. Diferencias en metros y radianes.",
+  "modos": [
+    {
+      "cada": 1,
+      "eye": false,
+      "gentle": false,
+      "emitidas": 6447,
+      "actualizaciones": 6447,
+      "acciones": [
+        [
+          0.9166666666666666,
+          true,
+          "Se calma al oírte. Te seguirá. Suelta el ramal antes de subir escaleras."
+        ],
+        [
+          47,
+          true,
+          "Aflojas el nudo. Puedes volver a tomarla o recuperarla en el descanso."
+        ],
+        [
+          107.45,
+          186.92227112330258,
+          "Fin del recorrido."
+        ]
+      ],
+      "errorManual": 6.938893903907228e-18,
+      "sha256": "8ac7a3dd4fcce2f95afbe9df9bb32b07f2a9a42bee9da0dcfde2c3ed9586519a",
+      "primero": null,
+      "angulo": 0,
+      "metros": 0
+    },
+    {
+      "cada": 2,
+      "eye": false,
+      "gentle": false,
+      "emitidas": 3223,
+      "actualizaciones": 6447,
+      "acciones": [
+        [
+          0.9166666666666666,
+          true,
+          "Se calma al oírte. Te seguirá. Suelta el ramal antes de subir escaleras."
+        ],
+        [
+          47,
+          true,
+          "Aflojas el nudo. Puedes volver a tomarla o recuperarla en el descanso."
+        ],
+        [
+          107.45,
+          186.92227112330258,
+          "Fin del recorrido."
+        ]
+      ],
+      "errorManual": 6.938893903907228e-18,
+      "sha256": "8ac7a3dd4fcce2f95afbe9df9bb32b07f2a9a42bee9da0dcfde2c3ed9586519a",
+      "primero": null,
+      "angulo": 0,
+      "metros": 0
+    },
+    {
+      "cada": 5,
+      "eye": false,
+      "gentle": false,
+      "emitidas": 1289,
+      "actualizaciones": 6447,
+      "acciones": [
+        [
+          0.9166666666666666,
+          true,
+          "Se calma al oírte. Te seguirá. Suelta el ramal antes de subir escaleras."
+        ],
+        [
+          47,
+          true,
+          "Aflojas el nudo. Puedes volver a tomarla o recuperarla en el descanso."
+        ],
+        [
+          107.45,
+          186.92227112330258,
+          "Fin del recorrido."
+        ]
+      ],
+      "errorManual": 6.938893903907228e-18,
+      "sha256": "8ac7a3dd4fcce2f95afbe9df9bb32b07f2a9a42bee9da0dcfde2c3ed9586519a",
+      "primero": null,
+      "angulo": 0,
+      "metros": 0
+    },
+    {
+      "cada": 5,
+      "eye": false,
+      "gentle": true,
+      "emitidas": 1289,
+      "actualizaciones": 6447,
+      "acciones": [
+        [
+          0.9166666666666666,
+          true,
+          "Se calma al oírte. Te seguirá. Suelta el ramal antes de subir escaleras."
+        ],
+        [
+          47,
+          true,
+          "Aflojas el nudo. Puedes volver a tomarla o recuperarla en el descanso."
+        ],
+        [
+          107.45,
+          186.92227112330258,
+          "Fin del recorrido."
+        ]
+      ],
+      "errorManual": 6.938893903907228e-18,
+      "sha256": "8ac7a3dd4fcce2f95afbe9df9bb32b07f2a9a42bee9da0dcfde2c3ed9586519a",
+      "primero": null,
+      "angulo": 0,
+      "metros": 0
+    },
+    {
+      "cada": 5,
+      "eye": true,
+      "gentle": false,
+      "emitidas": 1289,
+      "actualizaciones": 6447,
+      "acciones": [
+        [
+          0.9166666666666666,
+          true,
+          "Se calma al oírte. Te seguirá. Suelta el ramal antes de subir escaleras."
+        ],
+        [
+          47,
+          true,
+          "Aflojas el nudo. Puedes volver a tomarla o recuperarla en el descanso."
+        ],
+        [
+          107.45,
+          186.92227112330258,
+          "Fin del recorrido."
+        ]
+      ],
+      "errorManual": 6.938893903907228e-18,
+      "sha256": "8ac7a3dd4fcce2f95afbe9df9bb32b07f2a9a42bee9da0dcfde2c3ed9586519a",
+      "primero": null,
+      "angulo": 0,
+      "metros": 0
+    },
+    {
+      "cada": null,
+      "eye": false,
+      "gentle": false,
+      "emitidas": 0,
+      "actualizaciones": 6447,
+      "acciones": [
+        [
+          0.9166666666666666,
+          true,
+          "Se calma al oírte. Te seguirá. Suelta el ramal antes de subir escaleras."
+        ],
+        [
+          47,
+          true,
+          "Aflojas el nudo. Puedes volver a tomarla o recuperarla en el descanso."
+        ],
+        [
+          107.45,
+          186.92227112330258,
+          "Fin del recorrido."
+        ]
+      ],
+      "errorManual": 6.938893903907228e-18,
+      "sha256": "8ac7a3dd4fcce2f95afbe9df9bb32b07f2a9a42bee9da0dcfde2c3ed9586519a",
+      "primero": null,
+      "angulo": 0,
+      "metros": 0
+    }
+  ],
+  "identicas": true
+}

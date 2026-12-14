@@ -1,0 +1,686 @@
+{
+ "sha_html": "36fab909060d919ec41d3b27174e271323a273119b8c5d166f3391ae6478214a",
+ "sha_glb": "59187d3a4c4b2b86ecc898c200239bd4c0508b2b70f95e7dceff0efc220e8956",
+ "alcance": "Rayos desde la cámara registrada de AN3. Solo geometría del templo y suelo. Ángulo local de la malla por derivada central de 1 cm. Los radios observan ecos con diferencia de altura menor de 60 cm.",
+ "muestras": [
+  {
+   "vista": "Levante",
+   "nombre": "punta gris",
+   "pixel": [
+    650,
+    461
+   ],
+   "tipo": "suelo",
+   "xyz": [
+    -75.4401,
+    45.569,
+    109.6138
+   ],
+   "grados": 11.30993,
+   "obstaculo": 394,
+   "distancia_a_suelo_m": 3.4377,
+   "eco_mas_proximo": [
+    -72.854,
+    43.304,
+    108.805
+   ],
+   "suelo_menos_eco_m": 0.80879,
+   "radio_50cm": {
+    "n": 0
+   },
+   "radio_100cm": {
+    "n": 0
+   }
+  },
+  {
+   "vista": "Levante",
+   "nombre": "dorso",
+   "pixel": [
+    645,
+    479
+   ],
+   "tipo": "suelo",
+   "xyz": [
+    -75.043,
+    45.2247,
+    109.4211
+   ],
+   "grados": 25.50462,
+   "obstaculo": null,
+   "distancia_a_suelo_m": 2.91218,
+   "eco_mas_proximo": [
+    -72.854,
+    43.304,
+    108.805
+   ],
+   "suelo_menos_eco_m": 0.61606,
+   "radio_50cm": {
+    "n": 0
+   },
+   "radio_100cm": {
+    "n": 0
+   }
+  },
+  {
+   "vista": "Levante",
+   "nombre": "contacto",
+   "pixel": [
+    503,
+    510
+   ],
+   "tipo": "suelo",
+   "xyz": [
+    -75.8613,
+    43.6215,
+    109.027
+   ],
+   "grados": 18.31759,
+   "obstaculo": 396,
+   "distancia_a_suelo_m": 2.3881,
+   "eco_mas_proximo": [
+    -74.548,
+    41.627,
+    109.062
+   ],
+   "suelo_menos_eco_m": -0.03495,
+   "radio_50cm": {
+    "n": 0
+   },
+   "radio_100cm": {
+    "n": 0
+   }
+  },
+  {
+   "vista": "Levante",
+   "nombre": "margen izquierdo",
+   "pixel": [
+    369,
+    540
+   ],
+   "tipo": "suelo",
+   "xyz": [
+    -74.4217,
+    41.8346,
+    109.0119
+   ],
+   "grados": 20.05035,
+   "obstaculo": null,
+   "distancia_a_suelo_m": 0.24301,
+   "eco_mas_proximo": [
+    -74.548,
+    41.627,
+    109.062
+   ],
+   "suelo_menos_eco_m": -0.05013,
+   "radio_50cm": {
+    "n": 1,
+    "pulsos": 1,
+    "clases": {
+     "2": 1
+    },
+    "unicos": 0,
+    "multiples": 1,
+    "intensidad_mediana": 2960,
+    "z": {
+     "n": 1,
+     "cuantiles_0_05_50_95_100": [
+      109.062,
+      109.062,
+      109.062,
+      109.062,
+      109.062
+     ]
+    }
+   },
+   "radio_100cm": {
+    "n": 9,
+    "pulsos": 9,
+    "clases": {
+     "2": 7,
+     "3": 2
+    },
+    "unicos": 5,
+    "multiples": 4,
+    "intensidad_mediana": 8640,
+    "z": {
+     "n": 9,
+     "cuantiles_0_05_50_95_100": [
+      108.772,
+      108.7756,
+      108.827,
+      109.2324,
+      109.314
+     ]
+    }
+   }
+  },
+  {
+   "vista": "Levante",
+   "nombre": "base reja",
+   "pixel": [
+    446,
+    426
+   ],
+   "tipo": "templo",
+   "xyz": [
+    -76.1594,
+    42.912,
+    110.069
+   ]
+  },
+  {
+   "vista": "Levante",
+   "nombre": "banda",
+   "pixel": [
+    685,
+    377
+   ],
+   "tipo": "templo",
+   "xyz": [
+    -74.7193,
+    45.7055,
+    110.674
+   ]
+  },
+  {
+   "vista": "Reja_E",
+   "nombre": "bajo reja",
+   "pixel": [
+    473,
+    535
+   ],
+   "tipo": "suelo",
+   "xyz": [
+    -76.2175,
+    42.4464,
+    108.8421
+   ],
+   "grados": 11.6353,
+   "obstaculo": 396,
+   "distancia_a_suelo_m": 1.85974,
+   "eco_mas_proximo": [
+    -74.548,
+    41.627,
+    109.062
+   ],
+   "suelo_menos_eco_m": -0.21989,
+   "radio_50cm": {
+    "n": 0
+   },
+   "radio_100cm": {
+    "n": 0
+   }
+  },
+  {
+   "vista": "Reja_E",
+   "nombre": "costado",
+   "pixel": [
+    956,
+    427
+   ],
+   "tipo": "suelo",
+   "xyz": [
+    -75.5462,
+    45.451,
+    109.5899
+   ],
+   "grados": 16.07689,
+   "obstaculo": 394,
+   "distancia_a_suelo_m": 3.44351,
+   "eco_mas_proximo": [
+    -72.854,
+    43.304,
+    108.805
+   ],
+   "suelo_menos_eco_m": 0.78493,
+   "radio_50cm": {
+    "n": 0
+   },
+   "radio_100cm": {
+    "n": 0
+   }
+  },
+  {
+   "vista": "Reja_E",
+   "nombre": "zocalo",
+   "pixel": [
+    344,
+    330
+   ],
+   "tipo": "templo",
+   "xyz": [
+    -76.3807,
+    41.591,
+    110.1945
+   ]
+  },
+  {
+   "vista": "Suelo_O",
+   "nombre": "umbral",
+   "pixel": [
+    501,
+    275
+   ],
+   "tipo": "suelo",
+   "xyz": [
+    -96.235,
+    55.9418,
+    111.5089
+   ],
+   "grados": 5.82292,
+   "obstaculo": 396,
+   "distancia_a_suelo_m": 0.05534,
+   "eco_mas_proximo": [
+    -96.181,
+    55.954,
+    111.491
+   ],
+   "suelo_menos_eco_m": 0.01788,
+   "radio_50cm": {
+    "n": 6,
+    "pulsos": 6,
+    "clases": {
+     "2": 6
+    },
+    "unicos": 6,
+    "multiples": 0,
+    "intensidad_mediana": 10736,
+    "z": {
+     "n": 6,
+     "cuantiles_0_05_50_95_100": [
+      111.423,
+      111.4368,
+      111.499,
+      111.5583,
+      111.566
+     ]
+    }
+   },
+   "radio_100cm": {
+    "n": 14,
+    "pulsos": 14,
+    "clases": {
+     "2": 14
+    },
+    "unicos": 14,
+    "multiples": 0,
+    "intensidad_mediana": 10400,
+    "z": {
+     "n": 14,
+     "cuantiles_0_05_50_95_100": [
+      111.423,
+      111.4295,
+      111.499,
+      111.6368,
+      111.653
+     ]
+    }
+   }
+  },
+  {
+   "vista": "Suelo_O",
+   "nombre": "acera",
+   "pixel": [
+    575,
+    400
+   ],
+   "tipo": "suelo",
+   "xyz": [
+    -97.0795,
+    55.3924,
+    111.4678
+   ],
+   "grados": 6.45483,
+   "obstaculo": null,
+   "distancia_a_suelo_m": 0.15387,
+   "eco_mas_proximo": [
+    -96.955,
+    55.302,
+    111.433
+   ],
+   "suelo_menos_eco_m": 0.03475,
+   "radio_50cm": {
+    "n": 4,
+    "pulsos": 4,
+    "clases": {
+     "2": 4
+    },
+    "unicos": 4,
+    "multiples": 0,
+    "intensidad_mediana": 10400,
+    "z": {
+     "n": 4,
+     "cuantiles_0_05_50_95_100": [
+      111.433,
+      111.4351,
+      111.459,
+      111.4778,
+      111.479
+     ]
+    }
+   },
+   "radio_100cm": {
+    "n": 18,
+    "pulsos": 18,
+    "clases": {
+     "2": 18
+    },
+    "unicos": 18,
+    "multiples": 0,
+    "intensidad_mediana": 10400,
+    "z": {
+     "n": 18,
+     "cuantiles_0_05_50_95_100": [
+      111.369,
+      111.3894,
+      111.4785,
+      111.5631,
+      111.564
+     ]
+    }
+   }
+  },
+  {
+   "vista": "Suelo_O",
+   "nombre": "esquina",
+   "pixel": [
+    635,
+    330
+   ],
+   "tipo": "suelo",
+   "xyz": [
+    -96.5057,
+    55.1451,
+    111.4556
+   ],
+   "grados": 3.23769,
+   "obstaculo": 396,
+   "distancia_a_suelo_m": 0.182,
+   "eco_mas_proximo": [
+    -96.355,
+    55.043,
+    111.471
+   ],
+   "suelo_menos_eco_m": -0.01542,
+   "radio_50cm": {
+    "n": 4,
+    "pulsos": 4,
+    "clases": {
+     "2": 4
+    },
+    "unicos": 4,
+    "multiples": 0,
+    "intensidad_mediana": 10624,
+    "z": {
+     "n": 4,
+     "cuantiles_0_05_50_95_100": [
+      111.423,
+      111.4245,
+      111.452,
+      111.4787,
+      111.48
+     ]
+    }
+   },
+   "radio_100cm": {
+    "n": 17,
+    "pulsos": 17,
+    "clases": {
+     "1": 1,
+     "2": 16
+    },
+    "unicos": 15,
+    "multiples": 2,
+    "intensidad_mediana": 10848,
+    "z": {
+     "n": 17,
+     "cuantiles_0_05_50_95_100": [
+      111.369,
+      111.3882,
+      111.471,
+      111.4942,
+      111.507
+     ]
+    }
+   }
+  },
+  {
+   "vista": "Suelo_O",
+   "nombre": "apoyo",
+   "pixel": [
+    367,
+    295
+   ],
+   "tipo": "suelo",
+   "xyz": [
+    -96.7128,
+    56.5569,
+    111.6065
+   ],
+   "grados": 8.28418,
+   "obstaculo": null,
+   "distancia_a_suelo_m": 0.3159,
+   "eco_mas_proximo": [
+    -97.021,
+    56.626,
+    111.629
+   ],
+   "suelo_menos_eco_m": -0.02253,
+   "radio_50cm": {
+    "n": 4,
+    "pulsos": 4,
+    "clases": {
+     "2": 4
+    },
+    "unicos": 4,
+    "multiples": 0,
+    "intensidad_mediana": 10400,
+    "z": {
+     "n": 4,
+     "cuantiles_0_05_50_95_100": [
+      111.536,
+      111.5405,
+      111.597,
+      111.6289,
+      111.629
+     ]
+    }
+   },
+   "radio_100cm": {
+    "n": 16,
+    "pulsos": 16,
+    "clases": {
+     "2": 16
+    },
+    "unicos": 16,
+    "multiples": 0,
+    "intensidad_mediana": 10400,
+    "z": {
+     "n": 16,
+     "cuantiles_0_05_50_95_100": [
+      111.479,
+      111.488,
+      111.6285,
+      111.7083,
+      111.76
+     ]
+    }
+   }
+  },
+  {
+   "vista": "PI47",
+   "nombre": "punta gris",
+   "pixel": [
+    478,
+    273
+   ],
+   "tipo": "suelo",
+   "xyz": [
+    -75.1137,
+    45.6493,
+    109.5919
+   ],
+   "grados": 21.50217,
+   "obstaculo": 394,
+   "distancia_a_suelo_m": 3.25681,
+   "eco_mas_proximo": [
+    -72.854,
+    43.304,
+    108.805
+   ],
+   "suelo_menos_eco_m": 0.78695,
+   "radio_50cm": {
+    "n": 0
+   },
+   "radio_100cm": {
+    "n": 0
+   }
+  },
+  {
+   "vista": "PI47",
+   "nombre": "frente reja",
+   "pixel": [
+    378,
+    297
+   ],
+   "tipo": "suelo",
+   "xyz": [
+    -74.2356,
+    42.531,
+    108.9118
+   ],
+   "grados": 10.26544,
+   "obstaculo": null,
+   "distancia_a_suelo_m": 0.59525,
+   "eco_mas_proximo": [
+    -73.666,
+    42.358,
+    108.832
+   ],
+   "suelo_menos_eco_m": 0.07978,
+   "radio_50cm": {
+    "n": 0
+   },
+   "radio_100cm": {
+    "n": 4,
+    "pulsos": 4,
+    "clases": {
+     "2": 4
+    },
+    "unicos": 1,
+    "multiples": 3,
+    "intensidad_mediana": 3528,
+    "z": {
+     "n": 4,
+     "cuantiles_0_05_50_95_100": [
+      108.797,
+      108.8015,
+      108.8295,
+      109.0275,
+      109.062
+     ]
+    }
+   }
+  },
+  {
+   "vista": "PI47",
+   "nombre": "dorso bajo",
+   "pixel": [
+    480,
+    294
+   ],
+   "tipo": "suelo",
+   "xyz": [
+    -73.7023,
+    45.1645,
+    108.9825
+   ],
+   "grados": 26.02451,
+   "obstaculo": null,
+   "distancia_a_suelo_m": 2.04482,
+   "eco_mas_proximo": [
+    -72.854,
+    43.304,
+    108.805
+   ],
+   "suelo_menos_eco_m": 0.17747,
+   "radio_50cm": {
+    "n": 0
+   },
+   "radio_100cm": {
+    "n": 0
+   }
+  },
+  {
+   "vista": "PI47",
+   "nombre": "banda inferior",
+   "pixel": [
+    600,
+    224
+   ],
+   "tipo": "templo",
+   "xyz": [
+    -70.1314,
+    46.638,
+    110.5727
+   ]
+  },
+  {
+   "vista": "PI47",
+   "nombre": "vano sur",
+   "pixel": [
+    578,
+    81
+   ],
+   "tipo": "templo",
+   "xyz": [
+    -70.5144,
+    46.3027,
+    113.8363
+   ]
+  },
+  {
+   "vista": "PI47",
+   "nombre": "vano oriental",
+   "pixel": [
+    765,
+    79
+   ],
+   "tipo": "templo",
+   "xyz": [
+    -68.1887,
+    49.4906,
+    113.5778
+   ]
+  },
+  {
+   "vista": "PI47",
+   "nombre": "pie pilastra",
+   "pixel": [
+    681,
+    312
+   ],
+   "tipo": "suelo",
+   "xyz": [
+    -68.7116,
+    47.6761,
+    108.6522
+   ],
+   "grados": 11.1433,
+   "obstaculo": null,
+   "distancia_a_suelo_m": 1.40339,
+   "eco_mas_proximo": [
+    -67.327,
+    47.905,
+    108.606
+   ],
+   "suelo_menos_eco_m": 0.04618,
+   "radio_50cm": {
+    "n": 0
+   },
+   "radio_100cm": {
+    "n": 0
+   }
+  }
+ ]
+}

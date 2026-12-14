@@ -1,0 +1,71 @@
+{
+  "origen": "UTM 30N ETRS89 trasladado. Metros Blender, glTF (x,z,−y).",
+  "referencia": "Dirección General del Catastro 40227, uso derivado sin carácter oficial. Observación exterior 13 y 14/04/2015. LiDAR PNOA 13/09/2025. Contraste de las vistas de Alejandro Blanco y Guillermo Herrero del recorrido del 26/09/2026. Información obtenida de la web de la Asociación Cultural “Arco de la Villa” de Sepúlveda. Las fotos se consultan por separado. Sin redistribución ni textura fotográfica.",
+  "sustituye_visual": [
+    532,
+    533,
+    538,
+    584,
+    809,
+    812,
+    813,
+    814,
+    815
+  ],
+  "sobre_parte": [
+    810,
+    585
+  ],
+  "colision": "Huella DGC. La terraza se ensaya aparte en Terraza_ensayo.glb. Sin acceso interior ni paso público verificado.",
+  "lona_0815": "Techos/control_terraza.json",
+  "tramos": "Barbacana/Tramos.csv",
+  "huecos_en_ensayo": 106,
+  "retorno": "F0538-00-002. Interpretación de regidor.jpg de Jl FilpoC, 18/02/2025, CC BY-SA 4.0, ver fichas en Referencias. Encuentro de cubierta no observado por completo.",
+  "limites": "Sin reconstruir el nivel bajo detrás de los viandantes, la franja de 0813 sin vista o un posible nuevo cajero en 0810. Lecturas de 2015, PECH de 2016 y contraste parcial de 2026. Se conserva el cierre opaco. No validar comercios.",
+  "detalle_F0538": {
+    "frente": "F0538-00-000",
+    "fuente": "Observación externa DGC enlazada a Edificios, Barbacana 1, 13/04/2015. Solo hechos de alzado.",
+    "rasgos": "Hiladas de sillería, zócalo, resalto horizontal, alféizar, carpintería tras reja, paños claros en hueco, dos registros opacos y cable.",
+    "sin_cambios": "Hueco y posición de la reja, huella, cubiertas, umbrales, F0537 contigua, ensayo F0813 y colisión.",
+    "certeza": "Reconocibles en la toma de 2015. Permanencia, número de piezas, despiece, planos de fondo y dimensiones sin comprobación actual.",
+    "origen_abscisas_desde_hacia_m": [
+      [
+        43.41,
+        5.76
+      ],
+      [
+        41.16,
+        9.05
+      ]
+    ],
+    "ancho_interpretado_m": 2.27,
+    "ancho_arista_m": 3.9858,
+    "normal_exterior": [
+      0.8254303,
+      0.564504
+    ],
+    "cota_base_m": 77.617,
+    "cota_banda_m": 81.1119,
+    "cota_alfeizar_m": 78.413,
+    "cota_max_interpretacion_m": 85.497,
+    "fondo_max_m": 0.18,
+    "nota": "El relleno de mampostería termina antes del extremo oculto. Los detalles simplificados se apoyan en el mismo plano de maqueta del arco."
+  },
+  "ancho_conjunto_9_m": 16.91033,
+  "longitud_0585_m": 3.575,
+  "numero_placa": [
+    5,
+    8,
+    9,
+    10,
+    12
+  ],
+  "detalle": "La esquina en 0585 es el comienzo del alzado. Dos vanos altos adicionales al fondo. Aunque hay una placa sobre el acceso de 10, su cifra se lee por la dirección y no por la foto.",
+  "malla": {
+    "triangulos": 59284,
+    "primitivas": 7,
+    "bytes": 5577656
+  },
+  "version": "B9",
+  "sha256_variante": "442f6c96e6580afb0bc57031e9cfb101c1d932b25b70d0df167bdd8201a85745"
+}

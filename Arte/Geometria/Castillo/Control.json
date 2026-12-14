@@ -1,0 +1,184 @@
+{
+  "origen": "EPSG:25830 trasladado. Metros Blender, glTF (x,z,−y).",
+  "referencia": "DGC 0539,0540,0542 · castillo.jpg y regidor.jpg · fotointerpretación sin medir · apoyo de cubiertas y torres con PNOA LiDAR 2025 · IGN e ITACyL",
+  "fachada": {
+    "inicio": [
+      47.349998474121094,
+      -20.639999389648438
+    ],
+    "fin": [
+      50.689998626708984,
+      -11.279999732971191
+    ],
+    "ancho_m": 9.9381,
+    "z_local_m": 78.88
+  },
+  "sustituye_visual": [
+    540
+  ],
+  "sobre_parte": [
+    539,
+    542
+  ],
+  "torreones": [
+    {
+      "indices_0539": "38–55",
+      "XY_centro": [
+        37.1613,
+        -25.7067
+      ],
+      "radio_m": 1.6469,
+      "sigma_m": 0.00398,
+      "altura_estimacion_previa_foto_m": 17.6,
+      "altura_ensayo_m": 17.3242
+    },
+    {
+      "indices_0539": "19–37",
+      "XY_centro": [
+        41.7505,
+        -17.4893
+      ],
+      "radio_m": 2.7916,
+      "sigma_m": 0.00683,
+      "altura_estimacion_previa_foto_m": 19.3,
+      "altura_ensayo_m": 18.9817
+    },
+    {
+      "indices_0539": "10–17",
+      "XY_centro": [
+        46.0913,
+        -8.3232
+      ],
+      "radio_m": 2.7655,
+      "sigma_m": 0.00283,
+      "altura_estimacion_previa_foto_m": 16.1,
+      "altura_ensayo_m": 16.864
+    }
+  ],
+  "tambor_norte": "F0539-00-009. Relieve ilustrativo ante el soporte DGC, tambor interior separado 18 mm para evitar solape gráfico.",
+  "cubiertas": {
+    "ajuste": [
+      87.93585,
+      0.00016,
+      -0.3813
+    ],
+    "residuo_absoluto_m": {
+      "n": 117,
+      "mediana": 0.0354,
+      "p95": 0.1151,
+      "p98": 0.1331,
+      "max": 0.2037
+    },
+    "z_observada_m": {
+      "n": 117,
+      "mediana": 88.468,
+      "p95": 89.1508,
+      "p98": 89.1917,
+      "max": 89.23
+    },
+    "coordenadas": "x desde (47.35,−20.64) hacia (50.69,−11.28), y positivo hacia la plaza. z = a+b·x+c·y en faldón frontal bajo.",
+    "rasante_plaza_m": [
+      78.67,
+      78.704,
+      78.726,
+      78.77,
+      78.839,
+      78.88,
+      78.957,
+      78.99,
+      79.006,
+      79.007,
+      78.958
+    ],
+    "torres": [
+      {
+        "centro": [
+          37.1613,
+          -25.7067
+        ],
+        "radio": 1.6469,
+        "z_90a99_m": {
+          "n": 43,
+          "mediana": 95.416,
+          "p95": 96.0944,
+          "p98": 96.2042,
+          "max": 96.237
+        }
+      },
+      {
+        "centro": [
+          41.7505,
+          -17.4893
+        ],
+        "radio": 2.7916,
+        "z_90a99_m": {
+          "n": 123,
+          "mediana": 96.6,
+          "p95": 97.4011,
+          "p98": 97.8617,
+          "max": 98.045
+        }
+      },
+      {
+        "centro": [
+          46.0913,
+          -8.3232
+        ],
+        "radio": 2.7655,
+        "z_90a99_m": {
+          "n": 120,
+          "mediana": 94.2175,
+          "p95": 95.6791,
+          "p98": 95.744,
+          "max": 95.917
+        }
+      }
+    ],
+    "espadana": {
+      "centro_superior_xy_m": [
+        1.624,
+        -4.849
+      ],
+      "z_m": {
+        "n": 18,
+        "mediana": 101.678,
+        "p95": 101.7509,
+        "p98": 101.7605,
+        "max": 101.767
+      }
+    },
+    "cuerpo_posterior": {
+      "area_m2": 460.122,
+      "triangulos_superiores": 1228,
+      "desnivel_local_maximo_m": 2.871,
+      "distancia_ecos_m": {
+        "n": 664,
+        "mediana": 0.1942,
+        "p95": 0.4589,
+        "p98": 0.5745,
+        "max": 0.8806
+      },
+      "z_observada_m": {
+        "n": 2572,
+        "mediana": 95.9895,
+        "p95": 97.4594,
+        "p98": 97.7988,
+        "max": 98.209
+      },
+      "residuo_absoluto_ajuste_m": {
+        "n": 2572,
+        "mediana": 0.0159,
+        "p95": 0.1159,
+        "p98": 0.1881,
+        "max": 2.05
+      }
+    }
+  },
+  "control": "P98 de los ecos de cubierta entre 90 y 99 m en radios DGC y mediana de la coronación de la espadaña. Contraste con hipótesis de cámara 2016, focal 693,4 px. Sin cota de campo.",
+  "estado": "Sustituye Parte_0540 solo en ensayo. Silueta, aleros, espadaña, huecos, balcones y detalles simplificados. Relieve aproximado del escudo. Paño auxiliar de 0542 superficial. Sin interiores.",
+  "malla": {
+    "triangulos": 54352,
+    "primitivas": 7,
+    "bytes": 5251724
+  }
+}

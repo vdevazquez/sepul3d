@@ -26,6 +26,7 @@ https://commons.wikimedia.org/wiki/File:Castillo_de_Fern%C3%A1n_Gonzalez,_Sep%C3
 https://creativecommons.org/licenses/by-sa/4.0/
 
 Casa consistorial, interpretación de huecos y paños sobre la huella 0551.
+Estudio de juntas y tonos de T01 por rectificación de imagen. Se mantienen los recortes y sus hipótesis con CC BY-SA 4.0.
 Referencia de Rastrojo, 11 de octubre de 2025, CC BY-SA 4.0.
 https://commons.wikimedia.org/wiki/File:Casa_consistorial_de_Sep%C3%BAlveda.jpg
 Frente de la antigua cárcel de Sepúlveda. Benjamín Núñez González, 2 de julio de 2016, CC BY-SA 4.0.
@@ -41,10 +42,14 @@ https://commons.wikimedia.org/wiki/File:Sep%C3%BAlveda_-_Puerta_del_Ecce_Homo.jp
 https://commons.wikimedia.org/wiki/File:Puerta_del_Azogue,_Sep%C3%BAlveda.jpg
 Barbacana, plaza de España, Trigo, Teatro y codo de la Subida, estudios con apoyo de datos
 de la Dirección General del Catastro y de LiDAR-PNOA. Contrastes geométricos de 2015 y 2025.
+Parte 0537, flanco de Fernán González 4. Cubierta según LiDAR de 2025 y paño alto según vista de 2015.
 La fachada del Teatro y su paso se interpretan con las reservas descritas en Arte/Subida.
 Copas y vehículos proceden de una lectura gráfica del vuelo PNOA de 2023 con alzados de ensayo.
 Consultar los créditos y enlaces del inventario Fotografias.csv incluido en esta carpeta.
 El archivo Ensayos.json identifica los modelos y sus fichas de implantación en Arte.
+
+Voces animales originales por síntesis propia. Tres balidos, tres resuellos y tres resoplidos,
+a partir del banco de Pruebas/Figuras/Fauna. Sin grabaciones externas.
 
 Las fotografías de control se consultan por separado y no se aplican como textura.
 La documentación de procedencia y licencias acompaña al proyecto en Docs/Fuentes.md

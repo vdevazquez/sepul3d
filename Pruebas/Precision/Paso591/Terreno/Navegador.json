@@ -1,0 +1,675 @@
+{
+ "acciones": [
+  {
+   "caso": "Con los dos sacos de camino al Museo",
+   "id": "descanso",
+   "accion": "callar",
+   "via": "numero",
+   "titulo": "Descanso",
+   "opciones": [
+    "Esperar hasta las nueve de la noche",
+    "Descansar hasta las nueve sin cerrar el caso",
+    "Callar hasta mañana · Perder el adelanto",
+    "Pedir que te traigan la mula",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 540,
+   "revision": 1
+  },
+  {
+   "caso": "Con los dos sacos de camino al Museo",
+   "id": "martin",
+   "accion": "reparar",
+   "via": "numero",
+   "titulo": "Martín · Arriero",
+   "opciones": [
+    "Pedir permiso para mirar en el corral del Azogue",
+    "Ofrecer un porte tardío para liberar la carga",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 553.513,
+   "revision": 2
+  },
+  {
+   "caso": "Con los dos sacos de camino al Museo",
+   "id": "mula",
+   "accion": "tomar",
+   "via": "numero",
+   "titulo": "Mula de Martín",
+   "opciones": [
+    "Tomar el ramal",
+    "Calmar a la mula y mirar la cubierta",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 569.477,
+   "revision": 3
+  },
+  {
+   "caso": "Con los dos sacos de camino al Museo",
+   "id": "corral",
+   "accion": "cargarS2",
+   "via": "numero",
+   "titulo": "Corral · Depósito del Azogue",
+   "opciones": [
+    "Comprobar la marca de los dos sacos",
+    "Cargar el saco de la izquierda",
+    "Cargar el saco de la derecha",
+    "Pedir ayuda con la entrega",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 614.002,
+   "revision": 4
+  },
+  {
+   "caso": "Con los dos sacos de camino al Museo",
+   "id": "corral",
+   "accion": "cargarS1",
+   "via": "numero",
+   "titulo": "Corral · Depósito del Azogue",
+   "opciones": [
+    "Cargar el saco de la izquierda",
+    "Pedir ayuda con la entrega",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 614.002,
+   "revision": 5
+  },
+  {
+   "caso": "Con los dos sacos de camino al Museo",
+   "id": "cuenta",
+   "accion": "seis",
+   "via": "numero",
+   "titulo": "Cuenta del molino",
+   "opciones": [
+    "Examinar la cuenta de recepción",
+    "Examinar la ausencia del aro",
+    "Escena del relato · Ir al molino de Coloma",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 622.187,
+   "revision": 6
+  },
+  {
+   "caso": "Con los dos sacos de camino al Museo",
+   "id": "ines",
+   "accion": "descargarS2",
+   "via": "numero",
+   "titulo": "Puesto de Inés",
+   "opciones": [
+    "Contar las muescas de salida",
+    "Entregar el saco de la izquierda",
+    "Entregar el saco de la derecha",
+    "Pedir ayuda con la entrega",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 674.671,
+   "revision": 7
+  },
+  {
+   "caso": "Con los dos sacos de camino al Museo",
+   "id": "descanso",
+   "accion": "amanecer",
+   "via": "numero",
+   "titulo": "Descanso",
+   "opciones": [
+    "Esperar hasta las nueve de la noche",
+    "Descansar hasta las nueve de la mañana",
+    "Volver junto a la mula cargada",
+    "Pedir ayuda con la entrega",
+    "Seguir andando"
+   ],
+   "dia": 3,
+   "minuto": 540,
+   "revision": 8
+  },
+  {
+   "caso": "Con los dos sacos de camino al Museo",
+   "id": "ines",
+   "accion": "descargarS1",
+   "via": "numero",
+   "titulo": "Inés · Panadera",
+   "opciones": [
+    "Contar las muescas de salida",
+    "Pedir a Inés que lea la cuenta",
+    "Escena del relato · Entrar en el horno",
+    "Entregar el saco de la izquierda",
+    "Volver junto a la mula cargada",
+    "Pedir ayuda con la entrega",
+    "Seguir andando"
+   ],
+   "dia": 3,
+   "minuto": 540,
+   "revision": 9
+  },
+  {
+   "caso": "Con los dos sacos de camino al Museo",
+   "id": "descanso",
+   "accion": "amanecer",
+   "via": "numero",
+   "titulo": "Descanso",
+   "opciones": [
+    "Esperar hasta las nueve de la noche",
+    "Descansar hasta las nueve de la mañana",
+    "Pedir que te traigan la mula",
+    "Seguir andando"
+   ],
+   "dia": 4,
+   "minuto": 540,
+   "revision": 10
+  }
+ ],
+ "entradas": {
+  "h": 3,
+  "5": 1,
+  "1": 7,
+  "t": 3,
+  "3": 4,
+  "e": 8,
+  "2": 4,
+  "Escape": 9,
+  "selector_contexto": 3,
+  "4": 1,
+  "j": 1
+ },
+ "observaciones": [],
+ "capturas": [
+  "01_Llegada.jpg",
+  "02_Al_volver.jpg",
+  "03_Puesto_cerrado.jpg",
+  "04_Aun_falta_un_saco.jpg",
+  "05_El_dia_cuatro.jpg",
+  "06_Diario.jpg"
+ ],
+ "version": "JuegoAM.html",
+ "navegador": "156.0.8078.79",
+ "pantalla": [
+  960,
+  540
+ ],
+ "hashes": {
+  "JuegoAM.html": "bb1949d96a70a55ff0f05b061873a417ade8734702db0208abab021c80209921",
+  "jugador.py": "841c4af50e47d2b8b3f4f983d3ba6780645b290faf30ae16c1735b25550ac262",
+  "recorrer.js": "a53b6387e19a685e066e3678addba6448aead3ea462a54cb9f3eab23b74c1e4e",
+  "partida.py": "d979ca1346df458dbf939bbefc974fbe305be5677b9de1c4babad89bff47663d"
+ },
+ "gpu": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)",
+ "modelos": 40,
+ "opciones": {
+  "eco": false,
+  "porte": true,
+  "scale": 1,
+  "cars": false,
+  "trees": true,
+  "light": true,
+  "debug": false,
+  "names": true,
+  "traces": false,
+  "ortho": false,
+  "gentle": false,
+  "eye": false,
+  "sound": false,
+  "size": 1,
+  "limit": false,
+  "mapPhoto": false,
+  "keys": {
+   "hide": "KeyU",
+   "up": "KeyW",
+   "down": "KeyS",
+   "left": "KeyA",
+   "right": "KeyD",
+   "run": "ShiftLeft",
+   "use": "KeyE",
+   "lead": "KeyR",
+   "map": "KeyM",
+   "book": "KeyJ",
+   "rest": "KeyT",
+   "eye": "KeyV",
+   "settings": "KeyH"
+  }
+ },
+ "tramos": [
+  {
+   "caso": "Con los dos sacos de camino al Museo",
+   "inicio": [
+    19,
+    -43
+   ],
+   "fin": [
+    51.37456011516501,
+    -16.744990391812948
+   ],
+   "objetivo": [
+    51.41639926600155,
+    -16.657528807451314
+   ],
+   "distancia_m": 43.3275,
+   "pasos": 1587,
+   "con_carga_m": 0,
+   "maximo_paso_m": 0.0275,
+   "error": 0.097,
+   "mensaje": "Fin del recorrido.",
+   "alrededor": []
+  },
+  {
+   "caso": "Con los dos sacos de camino al Museo",
+   "inicio": [
+    51.37456011516501,
+    -16.744990391812948
+   ],
+   "fin": [
+    54.412490859959455,
+    -18.450861514783718
+   ],
+   "objetivo": [
+    54.5,
+    -18.5
+   ],
+   "distancia_m": 3.4841,
+   "pasos": 138,
+   "con_carga_m": 0,
+   "maximo_paso_m": 0.0275,
+   "error": 0.1004,
+   "mensaje": "Fin del recorrido.",
+   "alrededor": [
+    "martin"
+   ]
+  },
+  {
+   "caso": "Con los dos sacos de camino al Museo",
+   "inicio": [
+    54.412490859959455,
+    -18.450861514783718
+   ],
+   "fin": [
+    51.49700443932373,
+    -16.705775628072672
+   ],
+   "objetivo": [
+    51.41639926600155,
+    -16.657528807451314
+   ],
+   "distancia_m": 3.3979,
+   "pasos": 135,
+   "con_carga_m": 0,
+   "maximo_paso_m": 0.0275,
+   "error": 0.0939,
+   "mensaje": "Fin del recorrido.",
+   "alrededor": []
+  },
+  {
+   "caso": "Con los dos sacos de camino al Museo",
+   "inicio": [
+    51.49700443932373,
+    -16.705775628072672
+   ],
+   "fin": [
+    10.508217175542377,
+    -44.40153350592136
+   ],
+   "objetivo": [
+    10.41840537504629,
+    -44.153615093655254
+   ],
+   "distancia_m": 52.0236,
+   "pasos": 1903,
+   "con_carga_m": 0,
+   "maximo_paso_m": 0.0275,
+   "error": 0.2637,
+   "mensaje": "Fin del recorrido.",
+   "alrededor": [
+    "mula"
+   ]
+  },
+  {
+   "caso": "Con los dos sacos de camino al Museo",
+   "inicio": [
+    10.508217175542377,
+    -44.40153350592136
+   ],
+   "fin": [
+    8.664905339145815,
+    71.77945860000918
+   ],
+   "objetivo": [
+    8.578705171928139,
+    71.83472919675592
+   ],
+   "distancia_m": 155.9335,
+   "pasos": 5684,
+   "con_carga_m": 0,
+   "maximo_paso_m": 0.0275,
+   "error": 0.1024,
+   "mensaje": "Fin del recorrido.",
+   "alrededor": [
+    "mula",
+    "corral"
+   ]
+  },
+  {
+   "caso": "Con los dos sacos de camino al Museo",
+   "inicio": [
+    8.664905339145815,
+    71.77945860000918
+   ],
+   "fin": [
+    -10.819671621065474,
+    85.70763026867394
+   ],
+   "objetivo": [
+    -10.87664477987852,
+    85.80081061128396
+   ],
+   "distancia_m": 25.539,
+   "pasos": 1045,
+   "con_carga_m": 25.539,
+   "maximo_paso_m": 0.0247,
+   "error": 0.1092,
+   "mensaje": "Fin del recorrido.",
+   "alrededor": [
+    "cuenta",
+    "domingo",
+    "mula"
+   ]
+  },
+  {
+   "caso": "Con los dos sacos de camino al Museo",
+   "inicio": [
+    -10.819671621065474,
+    85.70763026867394
+   ],
+   "fin": [
+    6.806711914729878,
+    72.9676246958687
+   ],
+   "objetivo": [
+    6.895073936735859,
+    72.91425958719657
+   ],
+   "distancia_m": 23.8099,
+   "pasos": 975,
+   "con_carga_m": 23.8099,
+   "maximo_paso_m": 0.0247,
+   "error": 0.1032,
+   "mensaje": "Fin del recorrido.",
+   "alrededor": [
+    "mula"
+   ]
+  },
+  {
+   "caso": "Con los dos sacos de camino al Museo",
+   "inicio": [
+    6.806711914729878,
+    72.9676246958687
+   ],
+   "fin": [
+    28.906023871741024,
+    -39.29172702966739
+   ],
+   "objetivo": [
+    28.818745366912996,
+    -39.33914835064394
+   ],
+   "distancia_m": 138.7556,
+   "pasos": 5636,
+   "con_carga_m": 138.7556,
+   "maximo_paso_m": 0.0247,
+   "error": 0.0993,
+   "mensaje": "Fin del recorrido.",
+   "alrededor": [
+    "mula"
+   ]
+  },
+  {
+   "caso": "Con los dos sacos de camino al Museo",
+   "inicio": [
+    28.906023871741024,
+    -39.29172702966739
+   ],
+   "fin": [
+    27.098896039315775,
+    -38.54107958384687
+   ],
+   "objetivo": [
+    27,
+    -38.5
+   ],
+   "distancia_m": 1.9568,
+   "pasos": 89,
+   "con_carga_m": 1.9568,
+   "maximo_paso_m": 0.0247,
+   "error": 0.1071,
+   "mensaje": "Fin del recorrido.",
+   "alrededor": [
+    "ines",
+    "mula"
+   ]
+  }
+ ],
+ "duracion_porte": [
+  {
+   "accion": "cargarS2",
+   "pasos": 339
+  },
+  {
+   "accion": "cargarS1",
+   "pasos": 448
+  },
+  {
+   "accion": "descargarS2",
+   "pasos": 454
+  },
+  {
+   "accion": "descargarS1",
+   "pasos": 479
+  }
+ ],
+ "copia_manual_entre_cargas_y_llegada": true,
+ "lectura": {
+  "titulo": "Cuenta del molino",
+  "opciones": [
+   "Examinar la cuenta de recepción",
+   "Examinar la ausencia del aro",
+   "Escena del relato · Ir al molino de Coloma",
+   "Seguir andando"
+  ],
+  "detalle": "×\nLOS DOS SACOS / INSPECCIÓN\nCuenta del molino\n\nTablilla de recepción y pieza retirada. Domingo dejó la cuenta a la vista para que cualquiera pudiera comprobarla.\n\n1\nExaminar la cuenta de recepción\n2\nExaminar la ausencia del aro\n3\nEscena del relato · Ir al molino de Coloma\n↩\nSeguir andando",
+  "mensaje": "",
+  "aviso": ""
+ },
+ "puesto_cerrado": {
+  "titulo": "Puesto de Inés",
+  "opciones": [
+   "Contar las muescas de salida",
+   "Entregar el saco de la izquierda",
+   "Entregar el saco de la derecha",
+   "Pedir ayuda con la entrega",
+   "Seguir andando"
+  ],
+  "detalle": "×\nLOS DOS SACOS / CONVERSACIÓN\nPuesto de Inés\n\nInés atiende de 08:30 a 11:00. La tablilla y el lugar de descarga siguen en el puesto.\n\n08:30–11:00 · 0 hogazas · 0 en la fila\n\n1\nContar las muescas de salida\n2\nEntregar el saco de la izquierda\n3\nEntregar el saco de la derecha\n4\nPedir ayuda con la entrega\n↩\nSeguir andando",
+  "mensaje": "",
+  "aviso": ""
+ },
+ "primer_amanecer": {
+  "titulo": "Inés · Panadera",
+  "opciones": [
+   "Contar las muescas de salida",
+   "Pedir a Inés que lea la cuenta",
+   "Escena del relato · Entrar en el horno",
+   "Entregar el saco de la izquierda",
+   "Volver junto a la mula cargada",
+   "Pedir ayuda con la entrega",
+   "Seguir andando"
+  ],
+  "detalle": "×\nLOS DOS SACOS / CONVERSACIÓN\nInés · Panadera\n\nHe apartado pan para quienes ya pagaron. ¿Ves al último de la fila? A él no le llegará. Me guardo el adelanto.\n\n08:30–11:00 · 3 hogazas · 7 en la fila\n\n1\nContar las muescas de salida\n2\nPedir a Inés que lea la cuenta\n3\nEscena del relato · Entrar en el horno\n4\nEntregar el saco de la izquierda\n5\nVolver junto a la mula cargada\n6\nPedir ayuda con la entrega\n↩\nSeguir andando",
+  "mensaje": "",
+  "aviso": ""
+ },
+ "segundo_amanecer": {
+  "titulo": "Inés · Panadera",
+  "opciones": [
+   "Contar las muescas de salida",
+   "Pedir a Inés que lea la cuenta",
+   "Escena del relato · Entrar en el horno",
+   "Seguir andando"
+  ],
+  "detalle": "×\nLOS DOS SACOS / CONVERSACIÓN\nInés · Panadera\n\nMe quedan ocho hogazas y puedo estar aquí hasta las dos. Aún esperan cuatro. El adelanto se fue con otra recua, Elvira.\n\n07:30–14:00 · 8 hogazas · 4 en la fila\n\n1\nContar las muescas de salida\n2\nPedir a Inés que lea la cuenta\n3\nEscena del relato · Entrar en el horno\n↩\nSeguir andando",
+  "mensaje": "",
+  "aviso": ""
+ },
+ "diario": {
+  "titulo": "Los dos sacos",
+  "opciones": [
+   "Consultar el mapa",
+   "Cerrar el cuaderno",
+   "Consultar el Fuero · El aro"
+  ],
+  "detalle": "×\nCUADERNO DE ELVIRA · DÍA 4\nLos dos sacos\n\nDel Trigo al Azogue · Otoño de 1300\n\nHe visto\nSeis llegaron al molino.\nDos sacos del corral llevaban la espiga partida de Inés.\nCallé.\nLa devolución tardía alivió la cola. El adelanto se perdió.\n0 en el corral · 0 en la mula · 2 en el horno.\nMe han dicho\nDebo a Sol un viaje.\nMe falta\nVolver a la plaza y escuchar a los vecinos.\nLa recua\n\nSaco 1 · horno\nSaco 2 · horno\n\nUn viaje pendiente para Sol\n\n1\nConsultar el mapa\n2\nCerrar el cuaderno\nFuentes históricas\n\nLectura opcional de una copia de principios del siglo XVI. Lo que leas aquí queda fuera del testimonio de Elvira.\n\n§\nConsultar el Fuero · El aro",
+  "mensaje": "",
+  "aviso": ""
+ },
+ "llegada": {
+  "dia": 2,
+  "minuto": 674.6706666667396,
+  "resolucion": "silencio",
+  "trabajo": null,
+  "adelanto": "cancelado",
+  "deuda": {
+   "martin": 0,
+   "elvira": 1,
+   "acreedor": "sol"
+  },
+  "sacos": {
+   "S1": "mula",
+   "S2": "mula"
+  },
+  "pan": 0,
+  "cola": 0,
+  "abierto": false,
+  "oferta": "Un viaje pendiente para Sol",
+  "horario": "08:30–11:00",
+  "carga": 2,
+  "p": [
+   27.098896039315775,
+   -38.54107958384687
+  ],
+  "m": [
+   29.23667210281462,
+   -38.57531291358095
+  ],
+  "ramal": true
+ },
+ "primero": {
+  "dia": 3,
+  "minuto": 540,
+  "resolucion": "silencio",
+  "trabajo": null,
+  "adelanto": "cancelado",
+  "deuda": {
+   "martin": 0,
+   "elvira": 1,
+   "acreedor": "sol"
+  },
+  "sacos": {
+   "S1": "mula",
+   "S2": "horno"
+  },
+  "pan": 3,
+  "cola": 7,
+  "abierto": true,
+  "oferta": "Un viaje pendiente para Sol",
+  "horario": "08:30–11:00",
+  "carga": 1,
+  "p": [
+   27.098896039315775,
+   -38.54107958384687
+  ],
+  "m": [
+   29.23667210281462,
+   -38.57531291358095
+  ],
+  "ramal": false
+ },
+ "segundo": {
+  "dia": 3,
+  "minuto": 540,
+  "resolucion": "silencio",
+  "trabajo": null,
+  "adelanto": "cancelado",
+  "deuda": {
+   "martin": 0,
+   "elvira": 1,
+   "acreedor": "sol"
+  },
+  "sacos": {
+   "S1": "horno",
+   "S2": "horno"
+  },
+  "pan": 3,
+  "cola": 7,
+  "abierto": true,
+  "oferta": "Un viaje pendiente para Sol",
+  "horario": "08:30–11:00",
+  "carga": 0,
+  "p": [
+   27.098896039315775,
+   -38.54107958384687
+  ],
+  "m": [
+   29.23667210281462,
+   -38.57531291358095
+  ],
+  "ramal": false
+ },
+ "alba": {
+  "dia": 4,
+  "minuto": 540,
+  "resolucion": "silencio",
+  "trabajo": null,
+  "adelanto": "cancelado",
+  "deuda": {
+   "martin": 0,
+   "elvira": 1,
+   "acreedor": "sol"
+  },
+  "sacos": {
+   "S1": "horno",
+   "S2": "horno"
+  },
+  "pan": 8,
+  "cola": 4,
+  "abierto": true,
+  "oferta": "Un viaje pendiente para Sol",
+  "horario": "07:30–14:00",
+  "carga": 0,
+  "p": [
+   27.098896039315775,
+   -38.54107958384687
+  ],
+  "m": [
+   29.23667210281462,
+   -38.57531291358095
+  ],
+  "ramal": false
+ },
+ "resumen": {
+  "pasos": 17192,
+  "distancia_m": 448.2279,
+  "con_carga_m": 190.0613,
+  "sha256": {
+   "01_Llegada.jpg": "5b0a352c55856eaaf3ebbdbe23a07b5a32902d4750b73f97cede6b916046dd15",
+   "02_Al_volver.jpg": "34f57325a51a243bb7312d2638296a63a25f77e3ec9b8fe2eae16ea514c594a2",
+   "03_Puesto_cerrado.jpg": "91e8df7da75b0f03276a0cdb3d1f9ec70ef1b0f4a04196d47c6d208aae996ea2",
+   "04_Aun_falta_un_saco.jpg": "6b9d274357409bdc6731c90abf39a0a353d549bc70e86cb7a5c919bea96bd8ec",
+   "05_El_dia_cuatro.jpg": "832581afa7ad113e6a72c503b432235ade235b643937b684019c5f5a1d5f3f1d",
+   "06_Diario.jpg": "6a4e82ac0aa88e59a7db3fe32f0368ce52c3ab6e4b318410237334bd007d5f29"
+  }
+ },
+ "errores": []
+}

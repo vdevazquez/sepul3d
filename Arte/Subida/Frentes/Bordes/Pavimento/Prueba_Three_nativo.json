@@ -1,0 +1,220 @@
+{
+  "copia_html_sha256": "36fab909060d919ec41d3b27174e271323a273119b8c5d166f3391ae6478214a",
+  "prueba": "nativo",
+  "tamano": [
+    1024,
+    576
+  ],
+  "modelo": "Motor local con vegetación activa, lectura sincronizada en Chromium y sin interfaz de usuario.",
+  "tomadas": [
+    {
+      "paso": 2714,
+      "ms_marcha": 876.3000000007451,
+      "ms_dibujo": 981.8000000007451,
+      "pose": [
+        -21.24012219135776,
+        29.975943700853943,
+        99.15618594797711,
+        -1.5315742886968715,
+        -0.0
+      ],
+      "dibujos": 231,
+      "triangulos": 283311,
+      "id": "PI26",
+      "modo": "nativo",
+      "pk_m": 51.9906399,
+      "diferencia_maxima_m_o_rad": 4.797711028459162e-08,
+      "png_sha256": "32aeaac041a98c48505d6743b19607655d1e0ac54451a23024a2809736cf5865"
+    },
+    {
+      "paso": 3757,
+      "ms_marcha": 404.80000000074506,
+      "ms_dibujo": 24.099999997764826,
+      "pose": [
+        -41.12320224700255,
+        31.20956867479556,
+        103.5089418984441,
+        -1.1432095034375411,
+        -0.0
+      ],
+      "dibujos": 166,
+      "triangulos": 198987,
+      "id": "PI36",
+      "modo": "nativo",
+      "pk_m": 71.9976891,
+      "diferencia_maxima_m_o_rad": 4.700255118450514e-08,
+      "png_sha256": "39ee106c04c9f57e18be931f4ecf6460a9a42cf27320ac3060f5bd194bcfc019"
+    },
+    {
+      "paso": 4175,
+      "ms_marcha": 59.69999999925494,
+      "ms_dibujo": 47.899999998509884,
+      "pose": [
+        -48.410719645387935,
+        34.53804752633279,
+        105.36613491218645,
+        -1.1418767248158834,
+        -0.0
+      ],
+      "dibujos": 155,
+      "triangulos": 168881,
+      "id": "PI40",
+      "modo": "nativo",
+      "pk_m": 80.0093472,
+      "diferencia_maxima_m_o_rad": 4.538793518804596e-08,
+      "png_sha256": "d73ad8ccfff52e4cc81fdf085429d33faa83cadfcd75491a9d7fac680cba1b93"
+    },
+    {
+      "paso": 4383,
+      "ms_marcha": 46.30000000074506,
+      "ms_dibujo": 19.800000000745058,
+      "pose": [
+        -52.03625652588702,
+        36.19605640424993,
+        106.16965977807371,
+        -1.1418767248049437,
+        -0.0
+      ],
+      "dibujos": 148,
+      "triangulos": 159641,
+      "id": "PI42",
+      "modo": "nativo",
+      "pk_m": 83.9960139,
+      "diferencia_maxima_m_o_rad": 2.5887018750836432e-08,
+      "png_sha256": "9e8d6bfaef96b9fd218df81538ab5758e4121c45b0ab69b01eff63bcd488ae7a"
+    },
+    {
+      "paso": 4592,
+      "ms_marcha": 36.19999999925494,
+      "ms_dibujo": 107.89999999850988,
+      "pose": [
+        -55.67922387214474,
+        37.86203647872425,
+        107.01306066847218,
+        -1.1418767248049435,
+        -0.0
+      ],
+      "dibujos": 155,
+      "triangulos": 153951,
+      "id": "PI44",
+      "modo": "nativo",
+      "pk_m": 88.0018472,
+      "diferencia_maxima_m_o_rad": 3.1527818578069855e-08,
+      "png_sha256": "ff681fbc937385fb5267503bf1078d128345c069632fbbd2d62572b087840134"
+    },
+    {
+      "paso": 4801,
+      "ms_marcha": 62.399999998509884,
+      "ms_dibujo": 7.900000002235174,
+      "pose": [
+        -59.32219121840246,
+        39.528016553198576,
+        109.0931580775404,
+        -1.141876724804982,
+        -0.0
+      ],
+      "dibujos": 142,
+      "triangulos": 136003,
+      "id": "PI46",
+      "modo": "nativo",
+      "pk_m": 92.0076806,
+      "diferencia_maxima_m_o_rad": 4.680142495772088e-08,
+      "png_sha256": "f88ad6725d30155985fd89ab499db3f3d596ea9bac16ca1af8d829a5d818d71e"
+    },
+    {
+      "paso": 4840,
+      "ms_marcha": 26.699999999254942,
+      "ms_dibujo": 14.5,
+      "pose": [
+        -59.98323970132578,
+        39.83032329825983,
+        109.15881087821,
+        -1.1418767248050539,
+        -0.0
+      ],
+      "dibujos": 140,
+      "triangulos": 134563,
+      "id": "PI47",
+      "modo": "nativo",
+      "pk_m": 92.7345743,
+      "diferencia_maxima_m_o_rad": 2.480505378876785e-08,
+      "png_sha256": "839c5f46039368cffbcedff932de5d3fcb1b3afc604fe4d6499415ede475162f"
+    },
+    {
+      "paso": 118,
+      "ms_marcha": 28,
+      "ms_dibujo": 576.3000000007451,
+      "pose": [
+        -57.495747559440794,
+        38.692758244856556,
+        108.2403944194927,
+        1.9997159287848507,
+        -0.0
+      ],
+      "dibujos": 760,
+      "triangulos": 776562,
+      "id": "PV45",
+      "modo": "nativo",
+      "pk_m": 89.9993099,
+      "diferencia_maxima_m_o_rad": 4.485655580310777e-08,
+      "png_sha256": "8ecec113aa1e9f5ee18e1660e10f1b5572209a55c7ea35da876834f65301fcc3"
+    },
+    {
+      "paso": 383,
+      "ms_marcha": 336.80000000074506,
+      "ms_dibujo": 299.0999999977648,
+      "pose": [
+        -52.03319115589893,
+        36.19465456755032,
+        106.16879962814215,
+        1.9997159287848454,
+        -0.0
+      ],
+      "dibujos": 743,
+      "triangulos": 708616,
+      "id": "PV42",
+      "modo": "nativo",
+      "pk_m": 83.9926432,
+      "diferencia_maxima_m_o_rad": 4.410106413388348e-08,
+      "png_sha256": "1f8312a7dbb36a2d6c2278312a88fca09012a0235ac485dd34b2a5d3301c27f8"
+    },
+    {
+      "paso": 559,
+      "ms_marcha": 21.600000001490116,
+      "ms_dibujo": 56.399999998509884,
+      "pose": [
+        -48.40522916713151,
+        34.53553665356582,
+        105.36502409769763,
+        1.9997159287848454,
+        -0.0
+      ],
+      "dibujos": 721,
+      "triangulos": 668620,
+      "id": "PV40",
+      "modo": "nativo",
+      "pk_m": 80.0033099,
+      "diferencia_maxima_m_o_rad": 4.6434180944743275e-08,
+      "png_sha256": "48f7c7f1c65d0c939222cea8aabccfa9eed068dda014d082a04312494281db1e"
+    }
+  ],
+  "gl": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "modelos": 40,
+  "cierre": "5b1d954121409c66a8978ce70fa154ea2964e6546cef71477df2986db9995aa2",
+  "atributos": [
+    "position",
+    "uv",
+    "uv2",
+    "normal",
+    "canalES"
+  ],
+  "vertices": 7150,
+  "caras": 13036,
+  "superficie": {
+    "id": "ES01",
+    "anterior": 27552,
+    "area": 331.7387244579057,
+    "vertical": 0
+  },
+  "version": "156.0.8078.79"
+}

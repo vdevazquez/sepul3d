@@ -1,0 +1,37 @@
+{
+  "escena": "03 · Ensayo arquitectónico · piloto",
+  "coleccion": "Ramaje",
+  "modelo": "Arte/Subida/Frentes/Bordes/Copas/Curva/Ramaje.blend",
+  "sha256_blend": "e0913ec093ec8db369c94baddaf0d70156ff7293be9d676193e96ed0bf8c54b8",
+  "sha256_fuentes": {
+    "ramaje.js": "b97f718d0b01e6e48abc6db887366f68b745839e5591f36a2973958df071fdf5",
+    "Ramaje.json": "971ade52423ef170bce02b29c41f1fd41dd9d1706a16492ae9d99144f838185a"
+  },
+  "mallas": {
+    "Madera": {
+      "vertices": 3568,
+      "triangulos": 5536,
+      "delta_max_xyz_m": 3.81e-06,
+      "sombra": true
+    },
+    "Follaje": {
+      "vertices": 4995,
+      "triangulos": 4440,
+      "delta_max_xyz_m": 3.81e-06,
+      "sombra": true
+    },
+    "Relleno": {
+      "vertices": 9873,
+      "triangulos": 8776,
+      "delta_max_xyz_m": 3.81e-06,
+      "sombra": false
+    }
+  },
+  "vertices": 18436,
+  "triangulos": 18752,
+  "mascara_rgba_incrustada_px": [
+    256,
+    256
+  ],
+  "nota": "Representación interpretativa de copa y ramaje, sin colisión. Se excluye al medir frentes en Presencia y en Atlas."
+}

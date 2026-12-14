@@ -1,0 +1,43 @@
+--- a/PrototipoWeb/motor.js
++++ b/PrototipoWeb/motor.js
+@@ -124,6 +124,11 @@
+    if(!input.look){
+     const focus=line.at(m+direction*Math.min(3,Math.abs(m-end)))
+     let target=bearing(d.p,focus)
++    // El tramo final del Conde conserva el rumbo de la calle al bordear el Teatro.
++    if(line===access&&direction===1&&end===line.length&&m>line.length-2){
++     const u=clamp((m-line.length+2)/1.2,0,1)
++     target+=angle(bearing(line.at(line.length-4.1),line.at(line.length))-target)*u
++    }
+     // El último tramo se orienta hacia el eje real del Conde al llegar al cruce.
+     // Una misma mirada a lo largo de toda la recta terminaría enfocando la esquina 0535.
+     this.panTarget=0
+@@ -242,12 +247,25 @@
+    const h=wall(target,1.35,d.lab,endY)
+    if(h?.id==='Codo')fraction=Math.min(fraction,1-.15*(1-h.d/1.35))
+   }
++  // Acortar la cámara al aproximarse a los dos quiebros. Siempre prevalece la colisión.
++  if(this.follow?.line===access&&this.follow.direction===1){
++   const m=access.near(d.p).m
++   const anticipar=(centro,minimo,radio)=>{
++    const u=clamp((Math.abs(m-centro)-radio)/2.3,0,1)
++    return minimo+(1-minimo)*u*u*(3-2*u)
++   }
++   fraction=Math.min(fraction,anticipar(access.s[7]-.93,.56,.53),anticipar(access.s[10]-.86,.45,1.42))
++  }
+   this.arm=Math.min(fraction,this.arm+(1-this.arm)*Math.min(1,dt*(lowMotion?3.6:6))+(dt>0?.0001:0))
+   const shoulder=this.arm*length<1.17||first
+-  let position=shoulder?d.p:lerp(d.p,target,this.arm)
+-  const z=shoulder?height(d.p)+C.ojo:eye+(endY-eye)*this.arm
++  // Al salir desde el Teatro ocultar el cuerpo cercano y alejar la vista sin el salto al hombro.
++  const cerca=shoulder&&!first&&this.follow?.line===access
++  const factor=cerca?clamp(this.arm*length/1.17,0,1):1
++  const position=shoulder&&!cerca?d.p:lerp(d.p,target,this.arm)
++  const z=shoulder&&!cerca?height(d.p)+C.ojo:eye+(endY-eye)*this.arm+.27*(1-factor)**2
+   const camYaw=shoulder?d.yaw:d.yaw+this.pan-Math.atan2(this.side*.68,Math.max(1,length*Math.cos(pitch)))
+   const framing=clamp((3.45-length*this.arm)*.115,0,.19)
+-  return {position,z,arm:shoulder?0:Math.hypot(dist(position,d.p),z-eye),shoulder,pitch:first?d.pitch-.225:shoulder?Math.min(pitch,.12):pitch-.028+framing,yaw:camYaw}
++  const inclinacion=Math.min(pitch,.12)*(1-factor)+(pitch-.028+framing)*factor
++  return {position,z,arm:shoulder?0:Math.hypot(dist(position,d.p),z-eye),shoulder,pitch:first?d.pitch-.225:shoulder&&!cerca?Math.min(pitch,.12):inclinacion,yaw:camYaw}
+  }
+ }

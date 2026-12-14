@@ -71,5 +71,23 @@ separation=sg.LineString([s['eje'][:2] for s in sections]).distance(border)
 print("Separación al eje",separation);assert separation>1
 metrics={'area_horizontal_m2':float(S),'vertices':len(vertices),'triangulos':len(triangles),'borde_compartido':len(rim),'celdas':len(cut),'minimo_distancia_recorte_eje_m':separation,'minimo_distancia_recorte_0585_m':border.distance(sg.Polygon(r['solape_norte']['huella_local'])),'aristas_libres_interiores':0,'caras_duplicadas':0}
 patch={'version':1,'origen':r['origen'],'crs':r['crs'],'celdas':cut,'vertices':vertices,'triangulos':triangles,'materiales':['terreno','pie a arranque estimado','frente alto medido, material desconocido'],'control':metrics,'credito':r['credito']}
-(src/'Borde.json').write_text(json.dumps(patch,separators=(',',':'),ensure_ascii=False))
-print(metrics)
+# El primer ajuste se conserva en disco. La segunda superficie reutiliza el
+# recorte completo y las secciones de base y coronación.
+import os,subprocess,sys
+import hashlib
+estudio=src.parent/'Geometria'/'Barbacana'
+entrada=estudio/'Borde_referencia.json'
+entrada.write_text(json.dumps(patch,separators=(',',':'),ensure_ascii=False),encoding='utf-8')
+subprocess.run([sys.executable,str(estudio/'arranque.py')],check=True,
+               env={**os.environ,'OPENBLAS_NUM_THREADS':'1','OMP_NUM_THREADS':'1'})
+control=load(estudio/'control_arranque.json')
+datos=(estudio/'Borde_ensayo.json').read_bytes()
+assert control['entrada']==hashlib.sha256(entrada.read_bytes()).hexdigest()
+assert control['salida']==hashlib.sha256(datos).hexdigest()
+g=control['geometria']
+assert g['misma_union'] and g['mismas_secciones_pie_y_coronacion'] and g['mismos_triangulos_material_0_y_cotas']
+assert json.loads(datos)['celdas']==cut
+dest=src/'Borde.json'
+dest.with_suffix('.tmp').write_bytes(datos)
+dest.with_suffix('.tmp').replace(dest)
+print('Calzada y perímetro invariantes',g)

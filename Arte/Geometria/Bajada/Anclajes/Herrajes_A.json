@@ -1,0 +1,59 @@
+{
+  "origen": "UTM 30N ETRS89 trasladado. Metros Blender, glTF (x,z,−y).",
+  "referencia": "DGC INSPIRE Edificios y Direcciones 40227. Contraste de dos vistas exteriores de 13/04/2015 sin redistribución fotográfica. LiDAR de 2025. Sin validación en calle.",
+  "sustituye_visual": [
+    491
+  ],
+  "sobre_parte": [
+    492,
+    493
+  ],
+  "mobiliario": "mobiliario_bajada.json",
+  "tramos": [
+    {
+      "tramo": "F0491-00-002",
+      "alcance": "Dos vanos en cada una de las tres franjas visibles. Balcón corrido y dos balcones menores. Farol observado, reservado en capa oculta hasta medir la rasante."
+    },
+    {
+      "tramo": "F0492-00-003",
+      "alcance": "Balcones de la medianera oeste y ventana baja."
+    },
+    {
+      "tramo": "F0492-00-002",
+      "alcance": "Balconera, respiradero alto, persiana y ventana inferior."
+    },
+    {
+      "tramo": "F0492-00-001",
+      "alcance": "Ventana baja, persianas verdes y balcón al ras del paño alto."
+    },
+    {
+      "tramo": "F0492-00-000",
+      "alcance": "Señal, papelera y extremo del rellano."
+    },
+    {
+      "tramo": "F0493-00-005",
+      "alcance": "Encuentro del rellano y esquina con el cuerpo del número 2."
+    },
+    {
+      "tramo": "F0493-00-004",
+      "alcance": "Acceso bajo el rellano y puerta alta con visera. Arranque de baranda y pequeña ventana alta."
+    },
+    {
+      "tramo": "F0493-00-003",
+      "alcance": "Encuentro de escalera alta y ventana enrejada. Ventanuco de bajo alero."
+    }
+  ],
+  "referencias_tecnicas": [
+    "Techos/control_conexiones.json",
+    "Techos/control_antepecho.json"
+  ],
+  "farol_inferior": "Observado en 2015. Se conserva solo el anclaje en la exportación. Brazo y farol provisional en la colección 03 oculta de Bajada_ensayo.blend. Ver Techos/control_farol_previo.json.",
+  "huecos_en_ensayo": 23,
+  "conjunto_0492_0493": "Conjunto de tres plantas visibles. Puertas de balcón, persianas y reja. PB oculta en parte, tres ventanas bajas y acceso bajo el rellano.",
+  "limites": "Cotas ocultas junto al paso inferior, pretil discontinuo y grosor sin medir. Se ve la envolvente inclinada del acceso. Quedan sin resolver el número de peldaños, el túnel, el nivel bajo y la distribución de los huecos en el primer quiebro del n.º 2. Sin rótulos ni rostros.",
+  "malla": {
+    "triangulos": 22092,
+    "primitivas": 5,
+    "bytes": 2018124
+  }
+}

@@ -1,12 +1,12 @@
 {
   "descripcion": "Figuras y ciclos provisionales. Coordenadas relativas al pivote. Conversión a NEU en cm.",
-  "sha256": "eab784d5e7122c6cdb4ae3309ac70f91ade5ecb733b37bca15da49d00ba8b3fe",
-  "sha256_animacion": "f84f0107e058d64215528b28d3cef2e89a3627728d79e52ea5f9e41f593b01e1",
+  "sha256": "d45711f6dbb1016d8a41d7f28468ca39dd8f73fab5e2ef51a2c23be293707fc6",
+  "sha256_animacion": "67712c3cc5c74e62311c9f002adc59f364e2fc1503c341c8271a07e1acaf01d2",
   "fuentes": [
     {
       "parte": 0,
       "archivo": "Pruebas/Figuras/GLB/ines.glb",
-      "sha256": "8f3a0da028848340a08f1cdf3f1f799cbf37692875807eedbb3d14eae5f0c681",
+      "sha256": "e96d6de35114136cab73e9b04455826fb5086f0c2a3c791b1924df870908419e",
       "vertices": 3239,
       "triangulos": 5088,
       "materiales": [
@@ -26,7 +26,7 @@
     {
       "parte": 1,
       "archivo": "Pruebas/Figuras/GLB/domingo.glb",
-      "sha256": "5b75dfd7d4ee096c3f1575d407a6247551106b09c07e8483135d823e3b4e29ad",
+      "sha256": "1c23479537c4d70df4f04bc08c8e14cc83be115e12d172a5ecbfe16da9acc1ee",
       "vertices": 3407,
       "triangulos": 5360,
       "materiales": [
@@ -46,7 +46,7 @@
     {
       "parte": 2,
       "archivo": "Pruebas/Figuras/GLB/sancha.glb",
-      "sha256": "930f6b43b0f3e7d83f56c37894f0f30489733488fafc802ee736a23de116b070",
+      "sha256": "978c81bb519a7d35481b235a12d500dae94a1e76ba8d4e198b27fd9670100848",
       "vertices": 3559,
       "triangulos": 5664,
       "materiales": [
@@ -66,7 +66,7 @@
     {
       "parte": 3,
       "archivo": "Pruebas/Figuras/GLB/martin.glb",
-      "sha256": "e55e1aeec8d26a4ab7fa3cbf05c3ae2c49198ea8ed0b14e904e3f058832bebee",
+      "sha256": "fb9c4a94f36a31cf7ccad4680bbd901bebb78531c224162f550baa7dea5a68ef",
       "vertices": 3959,
       "triangulos": 6176,
       "materiales": [
@@ -86,7 +86,7 @@
     {
       "parte": 4,
       "archivo": "Pruebas/Figuras/GLB/yusuf.glb",
-      "sha256": "3108daafead9eee468b3f979fccb39f363307797336bb9adea8287c0e89120bc",
+      "sha256": "08f19a94e9debab6ab7a66c6f71e2c5549b18f3d1d9c5cce5f01342b01ca6ec9",
       "vertices": 3573,
       "triangulos": 5572,
       "materiales": [
@@ -106,7 +106,7 @@
     {
       "parte": 5,
       "archivo": "Pruebas/Figuras/GLB/lope.glb",
-      "sha256": "694e9489aeed9a9b491dadce163e5b060e2180219ca71289af569ec71ae1ab4d",
+      "sha256": "29d3e9e928da6a3c60fd870862b3de21ca3dde1b3cdf5278c9cd50cb9237e4ee",
       "vertices": 3437,
       "triangulos": 5352,
       "materiales": [
@@ -127,7 +127,7 @@
     {
       "parte": 6,
       "archivo": "Pruebas/Figuras/GLB/sol.glb",
-      "sha256": "f373c054d392a9465d1bc2c45298b1bcb0c981b8047db5c86b3c739014c5f772",
+      "sha256": "84edd974a2bf548313768048ff0e4cc3994c8ea9d48f6e502b85defea32d2f8f",
       "vertices": 3434,
       "triangulos": 5344,
       "materiales": [
@@ -147,9 +147,9 @@
     {
       "parte": 7,
       "archivo": "Pruebas/Figuras/GLB/mula.glb",
-      "sha256": "8c5446c0e94c371b39db6d475b6264df0da61d7d4bf7291cb1317870eb44598f",
-      "vertices": 4479,
-      "triangulos": 6096,
+      "sha256": "8034746bf7103d64b0020aa741055681393594f19ef18f730dcfde74fef581dd",
+      "vertices": 4597,
+      "triangulos": 6232,
       "materiales": [
         "Color_Vertice"
       ],
@@ -163,26 +163,26 @@
         1.3245984315872192,
         1.8760420083999634
       ],
-      "sha256_ciclo": "33a37d705408fcde99a3f2ce43abda3c24ed25c41f9b906898d350761f07a0d0"
+      "sha256_ciclo": "91ee32bded1254a8ef04ad7db6d7e7d8788f87afbbe17ad92ea4546128db2279"
     },
     {
       "parte": 8,
       "archivo": "Pruebas/Figuras/GLB/grano.glb",
-      "sha256": "76602d853b1f2b26cfeaa0b435fbea48146becf4fd39da7c4de05867cf91ef6c",
-      "vertices": 570,
-      "triangulos": 570,
+      "sha256": "67fabe4d67949e5ede056645a123593b5a52c8bc5c8bc05912033b69e4ac851d",
+      "vertices": 705,
+      "triangulos": 576,
       "materiales": [
         "Color_Vertice"
       ],
       "minimo_ENU_m": [
-        -0.113604836165905,
-        -0.17325343191623688,
-        0.003000000026077032
+        -0.1327945739030838,
+        -0.16762256622314453,
+        0.0
       ],
       "maximo_ENU_m": [
-        0.1286318600177765,
-        0.16871461272239685,
-        0.01899999938905239
+        0.13800868391990662,
+        0.16838912665843964,
+        0.0035095526836812496
       ]
     },
     {
@@ -228,7 +228,7 @@
     {
       "parte": 11,
       "archivo": "Pruebas/Figuras/GLB/oveja1.glb",
-      "sha256": "25816550f3a804715f66189a69bd032b9c736ca31341a412999d345710d11c36",
+      "sha256": "18e6a62f8d32f0060c6d836563154e977d8ca9a91b74d40134c2c5363ed86479",
       "vertices": 1751,
       "triangulos": 2484,
       "materiales": [
@@ -248,7 +248,7 @@
     {
       "parte": 12,
       "archivo": "Pruebas/Figuras/GLB/oveja2.glb",
-      "sha256": "b6f825d33182db530e1caae64238f89d4a369d249df04de9036f9f6984ab5dfb",
+      "sha256": "17dd733519a9691700cfd6cf0197f07135413cd34940361aac1bb8f2dfd889a4",
       "vertices": 1751,
       "triangulos": 2484,
       "materiales": [
@@ -268,7 +268,7 @@
     {
       "parte": 13,
       "archivo": "Pruebas/Figuras/GLB/oveja3.glb",
-      "sha256": "e2eb7b6d3f6968e9db43d32e556de52fbdb826735821cb891cb3a7e5bd593121",
+      "sha256": "ba6694c4680c9e551e0d8a4789bc89a5280a21f6282f0566a968295ca30ecb51",
       "vertices": 1751,
       "triangulos": 2484,
       "materiales": [
@@ -288,27 +288,27 @@
     {
       "parte": 14,
       "archivo": "Pruebas/Figuras/GLB/huellas.glb",
-      "sha256": "0621b56c083ad937eb65640331f8c8039af1c64b3858f7226fa667518ca06f3c",
-      "vertices": 384,
-      "triangulos": 448,
+      "sha256": "77ba6facd7c0fd2045180b5f2b5ae19fa1dc2b43c4375743bd629584355eb3eb",
+      "vertices": 752,
+      "triangulos": 1296,
       "materiales": [
         "Color_Vertice"
       ],
       "minimo_ENU_m": [
-        -0.16291655600070953,
-        -0.6405061483383179,
-        -0.0020000000949949026
+        -0.2332300990819931,
+        -0.5492740273475647,
+        0.0
       ],
       "maximo_ENU_m": [
-        0.1621445119380951,
-        0.5655218362808228,
-        0.014000000432133675
+        0.31679365038871765,
+        0.6072304248809814,
+        0.009600000455975533
       ]
     },
     {
       "parte": 15,
       "archivo": "Pruebas/Figuras/GLB/elvira.glb",
-      "sha256": "65a5e34774d9e4811da5288a15ec20045ae09d5c04fd961ebcc518532a8e20ac",
+      "sha256": "04847a1161dc16d65d968deefe07a945bf24e05f74ffbdf89d1b1345bbed2c70",
       "vertices": 4258,
       "triangulos": 6488,
       "materiales": [
@@ -329,7 +329,7 @@
     {
       "parte": 16,
       "archivo": "Pruebas/Figuras/GLB/vecino.glb",
-      "sha256": "b5aae6be4edb08fb1a1463abe630162707aa6dddf796d92fa9cc68169500bfa4",
+      "sha256": "c9ea63d09874b43094fd0c8ce2b661ed2af57dcf1c9ca9bc0d6a76f3bbc95290",
       "vertices": 3485,
       "triangulos": 5512,
       "materiales": [
@@ -350,7 +350,7 @@
     {
       "parte": 17,
       "archivo": "Pruebas/Figuras/GLB/vecina.glb",
-      "sha256": "202f9a91ef0721e4dd6672c5ac6793563926aa3eb80c87262aa80d8f35bebf57",
+      "sha256": "1a6126844ab0865452c50eddc356184e7d3156b60d043ae510f4871d23d2ab40",
       "vertices": 3317,
       "triangulos": 5240,
       "materiales": [
@@ -411,7 +411,7 @@
     {
       "parte": 20,
       "archivo": "Pruebas/Figuras/GLB/saco1.glb",
-      "sha256": "dba6166279102942cc011e887b9d6688e0b8af9f43d5dc8f67335ff80a8813f3",
+      "sha256": "e77ce8c718d7c781e4acb2bf0f34c71c56e922c5e855b596ac9355520c552f30",
       "vertices": 336,
       "triangulos": 608,
       "materiales": [
@@ -431,7 +431,7 @@
     {
       "parte": 21,
       "archivo": "Pruebas/Figuras/GLB/saco2.glb",
-      "sha256": "6fc53b421ba25df546b4d62622359a930a39b1fbd2c59df48e98f47adadc9cb0",
+      "sha256": "a86bab598f3bba7335340c1e675125f1645655adbe18f392c02c53ee5038afb9",
       "vertices": 336,
       "triangulos": 608,
       "materiales": [

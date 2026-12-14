@@ -2,11 +2,14 @@
   "navegador": "156.0.8078.79",
   "vista": "1280 x 720",
   "modo": "qa con reloj detenido",
-  "prueba": "Ajustes, Importar JSON, comparación completa del estado y dibujo de un cuadro por partida",
+  "prueba": "Ajustes, Importar JSON, cotejo completo del estado y dibujo por partida. Solo la 10 migra del plano 2 al 8 sin mover actores ni cambiar el relato.",
+  "html_sha256": "b12390f76c1128892853c9e2a1b6fa197dc283cf540e0188d57ea77837f79ca2",
   "errores": [],
   "resultados": [
     {
       "partida": "01_Antes_de_la_queja.json",
+      "plano_inicial": 8,
+      "plano_recuperado": 8,
       "estado": "abierta",
       "dia": 1,
       "vecinos": [
@@ -19,6 +22,8 @@
     },
     {
       "partida": "02_Antes_del_pacto.json",
+      "plano_inicial": 8,
+      "plano_recuperado": 8,
       "estado": "abierta",
       "dia": 1,
       "vecinos": [
@@ -31,6 +36,8 @@
     },
     {
       "partida": "03_Tras_acusar_por_el_aro.json",
+      "plano_inicial": 8,
+      "plano_recuperado": 8,
       "estado": "abierta",
       "dia": 1,
       "vecinos": [
@@ -43,6 +50,8 @@
     },
     {
       "partida": "04_Uno_entregado.json",
+      "plano_inicial": 8,
+      "plano_recuperado": 8,
       "estado": "abierta",
       "dia": 1,
       "vecinos": [
@@ -54,6 +63,8 @@
     },
     {
       "partida": "05_Camino_del_Trigo.json",
+      "plano_inicial": 8,
+      "plano_recuperado": 8,
       "estado": "abierta",
       "dia": 1,
       "vecinos": [
@@ -65,6 +76,8 @@
     },
     {
       "partida": "06_Ultima_entrega.json",
+      "plano_inicial": 8,
+      "plano_recuperado": 8,
       "estado": "abierta",
       "dia": 1,
       "vecinos": [
@@ -78,6 +91,8 @@
     },
     {
       "partida": "07_Alba_publica.json",
+      "plano_inicial": 8,
+      "plano_recuperado": 8,
       "estado": "publica",
       "dia": 2,
       "vecinos": [
@@ -89,6 +104,8 @@
     },
     {
       "partida": "08_Alba_privada.json",
+      "plano_inicial": 8,
+      "plano_recuperado": 8,
       "estado": "privada",
       "dia": 2,
       "vecinos": [
@@ -101,6 +118,8 @@
     },
     {
       "partida": "09_Alba_silencio.json",
+      "plano_inicial": 8,
+      "plano_recuperado": 8,
       "estado": "silencio",
       "dia": 2,
       "vecinos": [
@@ -109,6 +128,20 @@
       "pan": 3,
       "cola": 7,
       "hogazas_visibles": 3
+    },
+    {
+      "partida": "10_Alba_reparada.json",
+      "plano_inicial": 2,
+      "plano_recuperado": 8,
+      "estado": "silencio",
+      "dia": 3,
+      "vecinos": [
+        "ines",
+        "mula"
+      ],
+      "pan": 8,
+      "cola": 4,
+      "hogazas_visibles": 8
     }
   ]
 }

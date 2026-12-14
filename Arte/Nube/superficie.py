@@ -56,6 +56,38 @@ def grid(p,sel):
   extremos.append(robust(e,tree,points,values)[0])
  a=np.clip((2.5-transversal[use])/.68,0,1)
  out[use,0]=(1-a)*out[use,0]+a*((1-t)*extremos[0]+t*extremos[1])
+ # En la interpretación de 2025 el paso discurre 1,13 m al sur de la línea
+ # de OSM. Extender la transición longitudinal hasta la nueva jamba. El
+ # apoyo de terreno observado prima sobre la interpolación de las bocas.
+ # Un nodo a más de 75 cm de un retorno no forma parte de su celda de 50 cm.
+ previo=np.round(out[:,0],2)
+ ancho_sur=3.48
+ nueva_faja=(longitudinal>=inicio)&(longitudinal<=fin)&((p-d0)@v>1.82)&((p-d0)@v<ancho_sur)&(out[:,1]>.75)
+ L=longitudinal[nueva_faja];V=(p[nueva_faja]-d0)@v
+ w=np.clip((ancho_sur-V)/.65,0,1)*np.clip((out[nueva_faja,1]-.75)/.36,0,1)
+ w=w*w*(3-2*w)
+ q=(L-inicio)/(fin-inicio)
+ alpha=np.clip((V-1.82)/.7,0,1)
+ # Toma transversal sobre el borde medido. Al enlazar con el centro,
+ # conservar una transición de la anchura de un pie de muro.
+ vbase=.84+alpha*(np.clip(V,.84,2.18)-.84)
+ h0,h1=[robust(d0+u*m+vbase[:,None]*v,tree,points,values)[0] for m in (inicio,fin)]
+ out[nueva_faja,0]+=w*((1-q)*h0+q*h1-out[nueva_faja,0])
+ if sel.all():
+  nuevo=np.round(out[:,0],2);diff=abs(nuevo-previo)
+  cambio=diff>.0001
+  assert cambio.any() and np.min(out[cambio,1])>.75
+  ii,jj=2*(152.5-points[:,1]),2*(152.5+points[:,0])
+  dentro=(ii>=0)&(jj>=0)&(ii<610)&(jj<610)
+  i,j=ii[dentro].astype(int),jj[dentro].astype(int)
+  marca=cambio.reshape((611,611))
+  tocada=marca[i,j]|marca[i+1,j]|marca[i,j+1]|marca[i+1,j+1]
+  assert not np.any(tocada)
+  informe={'desvio_sur_eje_osm_m':1.13,'anchura_caja_m':2.1,'nodos_modificados':int(cambio.sum()),
+    'mayor_correccion_m':round(float(diff.max()),3),'distancia_minima_a_eco_m':round(float(out[cambio,1].min()),4),
+    'celdas_con_eco_alteradas':int(tocada.sum()),'ecos_controlados':int(dentro.sum()),
+    'limites':'Ajuste de interpolación bajo la bóveda de ensayo. No se conoce la sección real del firme interior.'}
+  (root/'control_azogue.json').write_text(json.dumps(informe,indent=2,ensure_ascii=False)+'\n')
  before=np.round(out[:,0],2)
  ajustar_pie_carcel(p,out,points,values)
  if sel.all():

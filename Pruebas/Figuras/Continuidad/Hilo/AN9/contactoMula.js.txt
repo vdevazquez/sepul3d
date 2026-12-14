@@ -1,0 +1,32 @@
+// Envolvente independiente de la cámara y de la pose de dibujo, en metros.
+// Véase Pruebas/Figuras/Continuidad/Hilo/Perfil.json para la medición.
+import {height,closest,dist,lerp,clamp} from './geo.js'
+import C from './control.json' with {type:'json'}
+export const radioTestera=.365,contacto=radioTestera+C.radioElvira
+export function cuello(m,ma){
+ const x=Math.sin(ma),y=Math.cos(ma)
+ const eje=t=>[m[0]+x*t,m[1]+y*t]
+ const dz=height(eje(.35))-height(eje(-.35))
+ // La cabeza avanza al bajar. En pendientes fuertes se limita la estimación
+ // al intervalo medido sobre la malla, para no atravesar la raíz del cuerpo.
+ const t=Math.atan(clamp(dz/.7,-.30,.30)),c=Math.cos(t),s=Math.sin(t)
+ return [eje(.45*c-1.12*s),radioTestera,2.18,{extremo:eje(1.11*c-1.30*s)}]
+}
+export function hueco(p,v){
+ return dist(p,closest(p,v[0],v[3].extremo))-contacto
+}
+// Resolver también la rotación del cuello cuando la mula está parada o
+// trata de orientarse hacia la mano. Si ya había un solape se admite salir.
+export function admitir(d,actual,propuesta,antes){
+ const delta=d.ma-actual
+ const tope=Math.min(.0001,hueco(d.p,antes))
+ if(hueco(d.p,cuello(propuesta,d.ma))>=tope)return propuesta
+ let valido=0,fuera=1
+ for(let i=0;i<11;i++){
+  const u=(valido+fuera)*.5
+  if(hueco(d.p,cuello(lerp(d.m,propuesta,u),actual+delta*u))>=tope)valido=u
+  else fuera=u
+ }
+ d.ma=actual+delta*valido
+ return lerp(d.m,propuesta,valido)
+}

@@ -1,0 +1,126 @@
+{
+  "tramo": "F0817-00-000",
+  "fuente": "castillo.jpg, Jl FilpoC, 18/02/2025, CC BY-SA 4.0. Contraste visual DGC exterior n.º 2, 2015. Sin redistribuir la imagen DGC.",
+  "observacion_px": [
+    903,
+    669
+  ],
+  "propuesta": {
+    "abscisa_m": 0.48,
+    "vuelo_m": 1.0,
+    "z_local_m": 85.12,
+    "centro_XYZ_m": [
+      52.750588,
+      -8.840495,
+      85.12
+    ]
+  },
+  "ensayos": [
+    {
+      "variante": 0,
+      "pixel": [
+        902.999,
+        669.117
+      ],
+      "error_px": 0.117,
+      "sensibilidad": [
+        {
+          "vuelo_m": 0.8,
+          "abscisa_m": -0.7781,
+          "z_local_m": 85.3274
+        },
+        {
+          "vuelo_m": 0.9,
+          "abscisa_m": -0.1487,
+          "z_local_m": 85.2247
+        },
+        {
+          "vuelo_m": 1.0,
+          "abscisa_m": 0.4808,
+          "z_local_m": 85.1221
+        },
+        {
+          "vuelo_m": 1.1,
+          "abscisa_m": 1.1103,
+          "z_local_m": 85.0194
+        },
+        {
+          "vuelo_m": 1.2,
+          "abscisa_m": 1.7397,
+          "z_local_m": 84.9167
+        }
+      ]
+    },
+    {
+      "variante": 1,
+      "pixel": [
+        899.139,
+        671.72
+      ],
+      "error_px": 4.723,
+      "sensibilidad": [
+        {
+          "vuelo_m": 0.8,
+          "abscisa_m": -0.3714,
+          "z_local_m": 85.2998
+        },
+        {
+          "vuelo_m": 0.9,
+          "abscisa_m": 0.2934,
+          "z_local_m": 85.1984
+        },
+        {
+          "vuelo_m": 1.0,
+          "abscisa_m": 0.9583,
+          "z_local_m": 85.097
+        },
+        {
+          "vuelo_m": 1.1,
+          "abscisa_m": 1.6232,
+          "z_local_m": 84.9956
+        },
+        {
+          "vuelo_m": 1.2,
+          "abscisa_m": 2.2881,
+          "z_local_m": 84.8942
+        }
+      ]
+    },
+    {
+      "variante": 2,
+      "pixel": [
+        903.103,
+        667.78
+      ],
+      "error_px": 1.224,
+      "sensibilidad": [
+        {
+          "vuelo_m": 0.8,
+          "abscisa_m": -0.9485,
+          "z_local_m": 85.3249
+        },
+        {
+          "vuelo_m": 0.9,
+          "abscisa_m": -0.2445,
+          "z_local_m": 85.2128
+        },
+        {
+          "vuelo_m": 1.0,
+          "abscisa_m": 0.4594,
+          "z_local_m": 85.1007
+        },
+        {
+          "vuelo_m": 1.1,
+          "abscisa_m": 1.1634,
+          "z_local_m": 84.9886
+        },
+        {
+          "vuelo_m": 1.2,
+          "abscisa_m": 1.8673,
+          "z_local_m": 84.8766
+        }
+      ]
+    }
+  ],
+  "aviso": "Solo posición aparente en una imagen. El vuelo depende de la abscisa supuesta y viceversa. No hay altura o longitud medida en la calle."
+}

@@ -1,0 +1,32 @@
+{
+  "three": "170",
+  "lectura": "GLTFLoader y matriz de UV de Three. Sin sombreado ni lectura de pantalla.",
+  "sha256_paramento": "a0b405650f7a72cf6abea9cb15ae3503037f3c687a18c8494afaac226ce81027",
+  "relieve_m": 0.058,
+  "lotes": {
+    "Remate": {
+      "sha256_glb": "8c235f71762423005c1bc57428ac8ea60327e6ab6d0863f1e2c837cb8d9d7d9d",
+      "primitivas": 6,
+      "tratadas": 1,
+      "vertices_frontales": 122,
+      "error_transformacion_px": 9.094947017729282e-13,
+      "error_metrico_mm": 0.001915006468067304
+    },
+    "Merlones": {
+      "sha256_glb": "ea61f43bace97fedee163686b0b5d50ccab986b8a8c6c86da6ab9d9c75073ee5",
+      "primitivas": 1,
+      "tratadas": 1,
+      "vertices_frontales": 388,
+      "error_transformacion_px": 9.094947017729282e-13,
+      "error_metrico_mm": 0.003814697265625
+    },
+    "Barbacana": {
+      "sha256_glb": "442f6c96e6580afb0bc57031e9cfb101c1d932b25b70d0df167bdd8201a85745",
+      "primitivas": 7,
+      "tratadas": 0,
+      "vertices_frontales": 0,
+      "error_transformacion_px": 0,
+      "error_metrico_mm": 0
+    }
+  }
+}

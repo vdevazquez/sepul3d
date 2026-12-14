@@ -1,0 +1,26 @@
+{
+  "sustituye_visual": [],
+  "sobre_parte": [],
+  "mobiliario": "mobiliario_moviles.json",
+  "colision": "Nueve cajas según huella y tapa de la pieza. No se modifican las calles ni la cota del suelo.",
+  "lectura": "Lectura_moviles.json",
+  "orden": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "T1",
+    "T2"
+  ],
+  "limites": "Ensayo sin medición terrestre. Paso regular estimado en siete bancos, cuarto parcialmente oculto. Contrastar si continúan el banco y la papelera del Trigo de 2015 y 2016, cuya presencia en 2025 queda sin verificar.",
+  "origen": "EPSG:25830 trasladado. Metros Blender, glTF (x,z,−y).",
+  "referencia": "PNOA LiDAR 13/09/2025 · siete bancos de España, comprobación con Rowanwindwhistler, 18/08/2012 y Jl FilpoC, 18/02/2025. Trigo, interpretación de Benjamín Núñez González, 02/07/2016. Ver Fotografias.csv y Espacio_publico.md. No se incluyen texturas fotográficas.",
+  "malla": {
+    "triangulos": 7052,
+    "primitivas": 3,
+    "bytes": 579548
+  }
+}

@@ -1,0 +1,14 @@
+{
+ "archivo": "Ficha_perfil.pdf",
+ "sha256": "3113c5bcc0e1fc47be82f0a1fe7b2cda56d687f41209668552783e1ae681f3b1",
+ "campos_unicos": 76,
+ "paginas": 2,
+ "pruebas": [
+  "Formato A4 y textos dentro del margen",
+  "Campos sin solaparse con palabras ni con otros campos",
+  "Anclas y referencias WGS84 impresas",
+  "Sin enlaces ni acción de carga de fotos",
+  "Relleno sintético en memoria y lectura cruzada de los campos con PyMuPDF y pypdf"
+ ],
+ "nota": "Falta la prueba en el visor del teléfono y la toma de datos in situ."
+}

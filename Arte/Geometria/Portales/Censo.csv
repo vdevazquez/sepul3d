@@ -1,0 +1,71 @@
+﻿via;numero;serie;x;y;arista_DGC;separacion_m;estado;alzado_proximo_mismo_inmueble;distancia_alzado_m;relacion;camaras;cifra;arista_placa;saliente_m;placa_x;placa_y;placa_z;distancia_XY_cifra_m;desfase_longitudinal_m;observacion
+PZ TRIGO;1;principal;31.3215;-47.0505;F0551-00-001;0.499;aproximado;F0551-00-001;0.4986;sobre la arista más próxima;C76 C22 C04;cifra ensayada;F0551-00-001;0.096;34.618939;-45.309038;80.11;3.729;-3.7072;
+PZ TRIGO;2;principal;23.7015;-49.4305;F0549-00-002;0.505;aproximado;F0549-00-002;0.5049;sobre la arista más próxima;C38 C04 C75;sin cifra modelada;;;;;;;;
+PZ TRIGO;3;principal;-4.0085;-30.38;F0547-00-000;1.999;aproximado;F0547-00-000;1.9986;sobre la arista más próxima;C50 C49;sin cifra modelada;;;;;;;;
+PZ TRIGO;4;principal;-0.4385;-35.6;F0544-00-006;1.993;aproximado;F0544-00-006;1.9934;sobre la arista más próxima;C49 C50;sin cifra modelada;;;;;;;;
+PZ TRIGO;5;principal;4.341;-41.2;F0543-00-006;2.007;pendiente;;;sin frente aproximado;;sin cifra modelada;;;;;;;;Restos y vacío en el vuelo de 2025, sin frente actual restituido.
+PZ TRIGO;6;principal;25.2215;-32.1;F0542-00-033;2.001;aproximado;F0542-00-033;2.0008;sobre la arista más próxima;C21 C73 C85;sin cifra modelada;;;;;;;;
+PZ TRIGO;7;principal;38.9703;-30.1249;F0542-00-030;1.094;aproximado;F0542-00-030;1.0945;sobre la arista más próxima;C73 C84;sin cifra modelada;;;;;;;;Cuerpo de fachada documentado. Acceso exacto pendiente.
+PZ TRIGO;8;principal;46.7193;-29.2541;F0748-00-003;0.803;aproximado;F0748-00-003;0.8028;sobre la arista más próxima;C01 C29;sin cifra modelada;;;;;;;;
+PZ TRIGO;9;principal;41.352;-40.2705;F0552-00-000;0.501;aproximado;F0552-00-000;0.5007;sobre la arista más próxima;C29 C01 C22;sin cifra modelada;;;;;;;;
+PZ ESPAÑA;1;principal;51.3425;-15.4;F0540-00-010;1.999;aproximado;F0540-00-010;1.9992;sobre la arista más próxima;C18 C72;sin cifra modelada;;;;;;;;
+PZ ESPAÑA;2;principal;57.973;-8.58;F0817-00-000;0.204;aproximado;F0817-00-000;0.2037;sobre la arista más próxima;C03 C24 C18;sin cifra modelada;;;;;;;;
+PZ ESPAÑA;3;principal;67.653;-12.3605;F0821-00-007;2.009;aproximado;F0821-00-007;2.0089;sobre la arista más próxima;C24 C03 C81;sin cifra modelada;;;;;;;;
+PZ ESPAÑA;4;principal;73.763;-13.1905;F0834-00-004;2.003;aproximado;F0834-00-004;2.0032;sobre la arista más próxima;C24 C81 C03;sin cifra modelada;;;;;;;;
+PZ ESPAÑA;5;principal;82.843;-12.8505;F0832-00-004;2.001;aproximado;F0832-00-004;2.001;sobre la arista más próxima;C59 C37 C81;sin cifra modelada;;;;;;;;
+PZ ESPAÑA;6;principal;90.143;-15.1605;F0831-00-003;1.999;aproximado;F0831-00-003;1.999;sobre la arista más próxima;C37 C59 C39;sin cifra modelada;;;;;;;;
+PZ ESPAÑA;7;principal;98.2425;-15.417;F0829-00-003;0.2;interior o medianera;F0830-00-000;0.2004;otra arista del inmueble;C39;sin cifra modelada;;;;;;;;Soportal. La dirección cae más cerca del fondo que de la cara de los arcos.
+PZ ESPAÑA;8;principal;96.983;-28.6605;F0797-00-000;1.998;aproximado;F0797-00-000;1.9983;sobre la arista más próxima;C44;sin cifra modelada;;;;;;;;
+PZ ESPAÑA;9;principal;104.273;-31.191;F0798-00-003;2.0;aproximado;F0798-00-003;2.0001;sobre la arista más próxima;C40 C44;sin cifra modelada;;;;;;;;
+PZ ESPAÑA;10;principal;113.063;-33.961;F0799-00-001;2.002;aproximado;F0799-00-001;2.0024;sobre la arista más próxima;C40 C44;sin cifra modelada;;;;;;;;
+PZ ESPAÑA;11;principal;121.943;-36.431;F0801-00-006;2.595;aproximado;F0801-00-006;2.5949;sobre la arista más próxima;C40;sin cifra modelada;;;;;;;;
+PZ ESPAÑA;13;principal;125.9043;-58.0429;F0709-00-001;0.32;aproximado;F0709-00-001;0.3204;sobre la arista más próxima;C41 C42;sin cifra modelada;;;;;;;;
+PZ ESPAÑA;14;principal;115.373;-44.971;F0808-00-001;0.495;aproximado;F0808-00-001;0.4945;sobre la arista más próxima;C42 C39 C43;sin cifra modelada;;;;;;;;
+PZ ESPAÑA;15;principal;108.783;-43.881;F0807-00-003;0.503;aproximado;F0807-00-003;0.5035;sobre la arista más próxima;C42 C43;sin cifra modelada;;;;;;;;
+PZ ESPAÑA;16;principal;97.2725;-40.041;F0806-00-002;0.497;aproximado;F0806-00-002;0.4969;sobre la arista más próxima;C43 C42;sin cifra modelada;;;;;;;;
+PZ ESPAÑA;17;principal;85.1156;-40.2571;F0803-00-001;0.201;aproximado;F0803-00-001;0.2014;sobre la arista más próxima;C44 C82 C45;sin cifra modelada;;;;;;;;
+PZ ESPAÑA;18;principal;79.8525;-47.421;F0761-00-002;0.091;interior o medianera;F0762-00-002;0.1874;otra arista del inmueble;C30 C45 C82;sin cifra modelada;;;;;;;;Soportal. Falta confirmar qué puerta le corresponde.
+PZ ESPAÑA;19;principal;74.6625;-43.8905;F0758-00-001;0.513;aproximado;F0758-00-001;0.513;sobre la arista más próxima;C30 C57 C82;sin cifra modelada;;;;;;;;
+PZ ESPAÑA;20;principal;71.1825;-41.4905;F0757-00-001;0.496;aproximado;F0757-00-001;0.4961;sobre la arista más próxima;C30 C57;sin cifra modelada;;;;;;;;
+PZ ESPAÑA;21;principal;68.6825;-36.5305;F0756-00-004;0.499;aproximado;F0756-00-004;0.4993;sobre la arista más próxima;C57 C30 C56;sin cifra modelada;;;;;;;;
+PZ ESPAÑA;22;principal;64.8725;-33.7305;F0753-00-003;0.499;aproximado;F0753-00-003;0.4988;sobre la arista más próxima;C57 C56 C58;sin cifra modelada;;;;;;;;
+PZ ESPAÑA;23;principal;61.5625;-31.9905;F0752-00-001;0.501;aproximado;F0752-00-001;0.5013;sobre la arista más próxima;C57 C58 C56;sin cifra modelada;;;;;;;;
+PZ ESPAÑA;24;principal;59.0125;-31.0105;F0751-00-006;0.505;aproximado;F0751-00-006;0.5054;sobre la arista más próxima;C58 C57;sin cifra modelada;;;;;;;;
+PZ ESPAÑA;25;principal;52.2325;-25.3805;F0750-00-002;0.501;aproximado;F0750-00-002;0.5012;sobre la arista más próxima;C56 C58 C65;sin cifra modelada;;;;;;;;
+CL BARBACANA;1;principal;45.5725;2.01;F0538-00-001;1.062;aproximado;F0538-00-001;1.062;sobre la arista más próxima;C71 C72 C54;sin cifra modelada;;;;;;;;
+CL BARBACANA;2;principal;50.012;8.371;F0815-00-005;0.202;aproximado;F0815-00-005;0.2025;sobre la arista más próxima;C55 C65;sin cifra modelada;;;;;;;;
+CL BARBACANA;3;principal;36.623;16.5105;F0533-00-004;0.875;aproximado;F0533-00-004;0.8747;sobre la arista más próxima;C77 C27 C31;sin cifra modelada;;;;;;;;
+CL BARBACANA;4;principal;41.903;15.1405;F0814-00-003;1.99;aproximado;F0814-00-003;1.9897;sobre la arista más próxima;C06 C26 C71;sin cifra modelada;;;;;;;;
+CL BARBACANA;5;principal;26.083;26.6605;F0532-00-000;1.449;pendiente;F0532-00-001;2.0772;otra arista del inmueble;C31 C27 C05;cifra ensayada;F0532-00-001;0.068;28.41674;23.934027;79.0394;3.5889;-3.5887;El punto cae junto a un quiebro. La placa se ensaya en la arista larga contigua.
+CL BARBACANA;6;principal;36.213;21.7305;F0813-00-000;1.986;aproximado;F0813-00-000;1.9855;sobre la arista más próxima;C26 C71;sin cifra modelada;;;;;;;;
+CL BARBACANA;8;principal;30.553;29.5905;F0812-00-007;2.001;aproximado;F0812-00-007;2.0008;sobre la arista más próxima;C27 C05;cifra ensayada;F0812-00-007;0.146;32.953813;29.273227;78.9036;2.4217;1.557;
+CL BARBACANA;9;principal;10.893;54.401;F0585-00-005;1.068;aproximado;F0585-00-005;1.0682;sobre la arista más próxima;C66 C08 C89;cifra ensayada;F0584-00-003;0.146;7.398524;59.023111;78.627;5.7944;5.7208;Dos partes en un solo paño. La dirección queda cerca de 0585 y la segunda puerta en 0584.
+CL BARBACANA;10;principal;23.553;40.591;F0810-00-005;2.001;aproximado;F0810-00-005;2.0007;sobre la arista más próxima;C86 C28 C88;cifra inferida;F0810-00-005;0.146;23.185916;44.623554;78.8609;4.0492;-3.5995;Hay placa. La cifra resulta del registro de direcciones.
+CL BARBACANA;12;principal;15.513;53.241;F0809-00-000;1.998;aproximado;F0809-00-000;1.9978;sobre la arista más próxima;C88 C28 C23;cifra ensayada;F0809-00-000;0.136;17.029481;54.325955;78.2689;1.8646;-0.1033;
+CL SUBIDA SALVADOR;1;principal;0.7;-10.88;F0510-00-001;1.706;pendiente;;;sin frente aproximado;;sin cifra modelada;;;;;;;;
+CL SUBIDA SALVADOR;3;principal;-17.328;16.921;F0507-00-004;2.001;aproximado;F0507-00-004;2.0008;sobre la arista más próxima;C78 C79 C11;sin cifra modelada;;;;;;;;
+CL SUBIDA SALVADOR;4;principal;0.192;10.8105;F0530-00-006;1.994;aproximado;F0530-00-006;1.9936;sobre la arista más próxima;C32 C11 C80;sin cifra modelada;;;;;;;;
+CL SUBIDA SALVADOR;6;principal;-3.7616;15.8918;F0530-00-000;1.497;pendiente;F0530-00-006;4.2676;otra arista del inmueble;C32 C11 C80;sin cifra modelada;;;;;;;;
+CL SUBIDA SALVADOR;7;principal;-40.4724;27.8314;F0504-00-000;6.302;pendiente;;;sin frente aproximado;;sin cifra modelada;;;;;;;;
+CL SUBIDA SALVADOR;8;principal;-24.448;33.521;F0531-00-000;1.998;pendiente;F0531-00-003;2.8106;otra arista del inmueble;C47 C83 C13;sin cifra modelada;;;;;;;;
+CL SUBIDA SALVADOR;9;principal;-46.2224;29.0814;F0500-00-005;6.296;pendiente;;;sin frente aproximado;;sin cifra modelada;;;;;;;;
+CL SUBIDA SALVADOR;10;principal;-72.2185;36.2515;F0396-00-004;6.159;aproximado;F0396-00-004;6.1591;sobre la arista más próxima;C93 C15;sin cifra modelada;;;;;;;;
+CL SUBIDA SALVADOR;11;principal;-51.9743;30.0321;;;sin cruce;;;sin frente aproximado;;sin cifra modelada;;;;;;;;Sin parte coincidente. Se conserva como dirección sin asignación.
+CL SUBIDA SALVADOR;13;principal;-59.4285;32.3615;F0496-00-001;3.012;pendiente;;;sin frente aproximado;;sin cifra modelada;;;;;;;;
+CL SUBIDA SALVADOR;15;principal;-75.6285;34.6015;F0495-00-003;1.144;pendiente;;;sin frente aproximado;;sin cifra modelada;;;;;;;;
+CL FERNAN GONZALEZ;8;principal;-1.947;60.431;F0583-00-006;1.993;pendiente;F0583-00-004;9.3217;otra arista del inmueble;C48 C28 C05;sin cifra modelada;;;;;;;;
+CL FERNAN GONZALEZ;10;principal;-11.447;63.4015;F0582-00-006;1.993;pendiente;F0582-00-002;10.9919;otra arista del inmueble;C36 C20 C10;sin cifra modelada;;;;;;;;
+CL SANTOS JUSTO Y PASTOR;1;principal;-31.9965;117.092;F0566-00-002;0.504;aproximado;F0566-00-002;0.5044;sobre la arista más próxima;C61;sin cifra modelada;;;;;;;;
+CL SANTOS JUSTO Y PASTOR;2;principal;-9.8465;87.4715;F0590-00-005;2.575;aproximado;F0590-00-005;2.5746;sobre la arista más próxima;C36 C20 C10;sin cifra modelada;;;;;;;;
+CL SANTOS JUSTO Y PASTOR;8;principal;-18.9565;106.262;F0586-00-000;2.0;aproximado;F0586-00-000;2.0002;sobre la arista más próxima;C25 C09;sin cifra modelada;;;;;;;;
+CL SANTOS JUSTO Y PASTOR;2A;principal;-7.1945;100.7015;F0587-00-002;0.594;aproximado;F0587-00-002;0.5936;sobre la arista más próxima;C34;sin cifra modelada;;;;;;;;
+TR CABALLEROS PARDOS;2;principal;-27.867;85.992;F0570-00-004;2.034;aproximado;F0570-00-004;2.0338;sobre la arista más próxima;C64 C07 C48;sin cifra modelada;;;;;;;;
+CL BAJADA SAN ESTEBAN;2;enlace;-19.149;-38.11;F0492-00-002;2.005;aproximado;F0492-00-002;2.0048;sobre la arista más próxima;C68 C69 C02;sin cifra modelada;;;;;;;;
+CL CONDE SEPULVEDA;1;enlace;-17.2888;-27.2749;F0492-00-006;0.416;pendiente;F0492-00-001;6.8383;otra arista del inmueble;C68 C70 C69;sin cifra modelada;;;;;;;;
+CL CONDE SEPULVEDA;2;enlace;-5.3685;-25.44;F0373-00-004;1.997;pendiente;;;sin frente aproximado;;sin cifra modelada;;;;;;;;
+CL FERNAN GONZALEZ;1;enlace;13.939;-12.8976;F0509-00-005;0.494;aproximado;F0509-00-005;0.4943;sobre la arista más próxima;C51;sin cifra modelada;;;;;;;;
+CL FERNAN GONZALEZ;2;enlace;18.992;-8.75;F0539-00-001;0.503;pendiente;F0539-00-057;12.9964;otra arista del inmueble;C21;sin cifra modelada;;;;;;;;
+CL FERNAN GONZALEZ;3;enlace;18.532;-4.4895;F0508-00-004;2.002;aproximado;F0508-00-004;2.002;sobre la arista más próxima;C52 C51;sin cifra modelada;;;;;;;;
+CL FERNAN GONZALEZ;4;enlace;20.0937;4.944;F0535-00-003;0.2;interior o medianera;F0534-00-000;1.4084;otra arista del inmueble;C33;sin cifra modelada;;;;;;;;
+CL VICTORIANO DE LA SERNA;1;enlace;4.8015;-14.5095;F0376-00-000;0.498;pendiente;;;sin frente aproximado;;sin cifra modelada;;;;;;;;
+CL VICTORIANO DE LA SERNA;3;enlace;-4.499;-13.7089;F0373-00-002;0.431;pendiente;;;sin frente aproximado;;sin cifra modelada;;;;;;;;

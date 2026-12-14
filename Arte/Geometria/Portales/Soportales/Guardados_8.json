@@ -1,0 +1,365 @@
+{
+  "plano": 8,
+  "anadido_al_catalogo": true,
+  "muestra": "amplia",
+  "protocolo": "Se eligen guardados que no invaden la versión sin las cajas y sí invaden la banda propuesta. Comparación al cargar con plano 6, plano 5 y modo de referencia. El campo error en el modo de referencia informa de solape hipotético si se activara el laboratorio, sin que aplique a dicha partida.",
+  "sha256": {
+    "geo.js": "2c1817d92007d7286f561330ca397216ddf9edf32c2233493093fc1403fa6221",
+    "continuidad.js": "4372ba4ce471d7c2f61aa9d1ce59c80b571464be7c1c8fab26036f4c40ad5659",
+    "recuperarSoportal.js": "e4d0a83f0697b90ad101002f4a19fc7b1efee9ba9e2b7e90859a95b5fab16b0d",
+    "contornos.json": "6c522e2112138d436483f86b7ae8518918e91398a974320db9cf18cf070f85a6"
+  },
+  "total": {
+    "analizados": 1188,
+    "r6": {
+      "maximo_m": 0.35,
+      "cambio": 1188
+    },
+    "r5": {
+      "maximo_m": 0.35,
+      "cambio": 1188
+    },
+    "base": {
+      "maximo_m": 0,
+      "error": 1188,
+      "ramal": 15
+    }
+  },
+  "recuento": {
+    "Elvira": {
+      "analizados": 521,
+      "r6": {
+        "maximo_m": 0.35,
+        "cambio": 521
+      },
+      "r5": {
+        "maximo_m": 0.35,
+        "cambio": 521
+      },
+      "base": {
+        "maximo_m": 0,
+        "error": 521
+      }
+    },
+    "mula": {
+      "analizados": 518,
+      "r6": {
+        "maximo_m": 0.35,
+        "cambio": 518
+      },
+      "r5": {
+        "maximo_m": 0.35,
+        "cambio": 518
+      },
+      "base": {
+        "maximo_m": 0,
+        "error": 518
+      }
+    },
+    "ramal": {
+      "analizados": 149,
+      "r6": {
+        "maximo_m": 0.25,
+        "cambio": 149
+      },
+      "r5": {
+        "maximo_m": 0.25,
+        "cambio": 149
+      },
+      "base": {
+        "maximo_m": 0,
+        "error": 149,
+        "ramal": 15
+      }
+    }
+  },
+  "primero": {
+    "Elvira": {
+      "modo": "Elvira",
+      "semilla": [
+        0.2507889285714286,
+        0.4045
+      ],
+      "problema": 1,
+      "r6": {
+        "cambio": true,
+        "error": 0,
+        "cruce": false,
+        "par": false,
+        "ramal": false,
+        "estado": true,
+        "delta": 0.15000000000000074,
+        "origen": [
+          [
+            79.1634864374033,
+            -46.714108299929165
+          ],
+          [
+            8.72,
+            -44.08
+          ]
+        ],
+        "fin": [
+          [
+            79.30206836727999,
+            -46.6567057850744
+          ],
+          [
+            8.72,
+            -44.08
+          ]
+        ]
+      },
+      "r5": {
+        "cambio": true,
+        "error": 0,
+        "cruce": false,
+        "par": false,
+        "ramal": false,
+        "estado": true,
+        "delta": 0.15000000000000074,
+        "origen": [
+          [
+            79.1634864374033,
+            -46.714108299929165
+          ],
+          [
+            8.72,
+            -44.08
+          ]
+        ],
+        "fin": [
+          [
+            79.30206836727999,
+            -46.6567057850744
+          ],
+          [
+            8.72,
+            -44.08
+          ]
+        ]
+      },
+      "base": {
+        "cambio": false,
+        "error": 1,
+        "cruce": false,
+        "par": false,
+        "ramal": false,
+        "estado": true,
+        "delta": 0,
+        "origen": [
+          [
+            79.1634864374033,
+            -46.714108299929165
+          ],
+          [
+            8.72,
+            -44.08
+          ]
+        ],
+        "fin": [
+          [
+            79.1634864374033,
+            -46.714108299929165
+          ],
+          [
+            8.72,
+            -44.08
+          ]
+        ]
+      }
+    },
+    "ramal": {
+      "modo": "ramal",
+      "semilla": [
+        0.2507889285714286,
+        0.4045
+      ],
+      "problema": 1,
+      "r6": {
+        "cambio": true,
+        "error": 0,
+        "cruce": false,
+        "par": false,
+        "ramal": false,
+        "estado": true,
+        "delta": 0.15000000000000074,
+        "origen": [
+          [
+            79.1634864374033,
+            -46.714108299929165
+          ],
+          [
+            78.4523397337684,
+            -45.39336585118709
+          ]
+        ],
+        "fin": [
+          [
+            79.30206836727999,
+            -46.6567057850744
+          ],
+          [
+            78.4523397337684,
+            -45.39336585118709
+          ]
+        ]
+      },
+      "r5": {
+        "cambio": true,
+        "error": 0,
+        "cruce": false,
+        "par": false,
+        "ramal": false,
+        "estado": true,
+        "delta": 0.15000000000000074,
+        "origen": [
+          [
+            79.1634864374033,
+            -46.714108299929165
+          ],
+          [
+            78.4523397337684,
+            -45.39336585118709
+          ]
+        ],
+        "fin": [
+          [
+            79.30206836727999,
+            -46.6567057850744
+          ],
+          [
+            78.4523397337684,
+            -45.39336585118709
+          ]
+        ]
+      },
+      "base": {
+        "cambio": false,
+        "error": 1,
+        "cruce": false,
+        "par": false,
+        "ramal": false,
+        "estado": true,
+        "delta": 0,
+        "origen": [
+          [
+            79.1634864374033,
+            -46.714108299929165
+          ],
+          [
+            78.4523397337684,
+            -45.39336585118709
+          ]
+        ],
+        "fin": [
+          [
+            79.1634864374033,
+            -46.714108299929165
+          ],
+          [
+            78.4523397337684,
+            -45.39336585118709
+          ]
+        ]
+      }
+    },
+    "mula": {
+      "modo": "mula",
+      "semilla": [
+        0.3511045,
+        0.7395
+      ],
+      "problema": 2,
+      "r6": {
+        "cambio": true,
+        "error": 0,
+        "cruce": false,
+        "par": false,
+        "ramal": false,
+        "estado": true,
+        "delta": 0.10000000000000486,
+        "origen": [
+          [
+            19,
+            -43
+          ],
+          [
+            79.25012354056756,
+            -46.375313042839664
+          ]
+        ],
+        "fin": [
+          [
+            19,
+            -43
+          ],
+          [
+            79.34251149381869,
+            -46.337044699603155
+          ]
+        ]
+      },
+      "r5": {
+        "cambio": true,
+        "error": 0,
+        "cruce": false,
+        "par": false,
+        "ramal": false,
+        "estado": true,
+        "delta": 0.10000000000000486,
+        "origen": [
+          [
+            19,
+            -43
+          ],
+          [
+            79.25012354056756,
+            -46.375313042839664
+          ]
+        ],
+        "fin": [
+          [
+            19,
+            -43
+          ],
+          [
+            79.34251149381869,
+            -46.337044699603155
+          ]
+        ]
+      },
+      "base": {
+        "cambio": false,
+        "error": 2,
+        "cruce": false,
+        "par": false,
+        "ramal": false,
+        "estado": true,
+        "delta": 0,
+        "origen": [
+          [
+            19,
+            -43
+          ],
+          [
+            79.25012354056756,
+            -46.375313042839664
+          ]
+        ],
+        "fin": [
+          [
+            19,
+            -43
+          ],
+          [
+            79.25012354056756,
+            -46.375313042839664
+          ]
+        ]
+      }
+    }
+  },
+  "excepciones": [],
+  "problemas": []
+}

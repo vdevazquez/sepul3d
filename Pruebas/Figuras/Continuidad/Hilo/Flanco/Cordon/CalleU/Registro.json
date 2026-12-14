@@ -1,0 +1,149 @@
+{
+  "html": "4b541c121e30dfd70577a1c00ee884bfe4e220932833dba83db77ac8eec8609f",
+  "base": "24d5ce502067648b1aeccead9f7d047857603e7c1481ee4a66ea8255cd6fe647",
+  "alternativa": "b1951295b86737e9f0e898f5a1b30e612693f8e31399dccf1e6ec6dd4d1c9711",
+  "visor": "bbf950c8b4384494f4c84938a13fed2a3f807ab12f1a21d0c9ae691926eedbdd",
+  "invertir": false,
+  "planes": {
+    "s2": [
+      66,
+      176,
+      282
+    ]
+  },
+  "tomas": [
+    {
+      "tic": 66,
+      "nombre": "s2",
+      "W": 1280,
+      "H": 720,
+      "comprobacion": {
+        "mundo": 0,
+        "ojo": 1.7763568394002505e-15,
+        "mano": 0,
+        "anilla": 0,
+        "tramos": 0,
+        "apoyos": 4.163336342344337e-17
+      },
+      "prueba": {
+        "mundo": 0,
+        "ojo": 1.7763568394002505e-15,
+        "mano": 0,
+        "anilla": 0,
+        "tramos": 0,
+        "apoyos": 4.163336342344337e-17
+      },
+      "A": {
+        "pixeles": 332,
+        "caja": [
+          541,
+          417,
+          683,
+          457
+        ],
+        "imagen": "s2_0066_A.jpg",
+        "sha": "c5569ee2e230ec3a2b43a94a59a043fa2aa6cc8eb0733b7d36b692fbb53689ff"
+      },
+      "B": {
+        "pixeles": 657,
+        "caja": [
+          524,
+          417,
+          683,
+          468
+        ],
+        "imagen": "s2_0066_B.jpg",
+        "sha": "20ac3fc59dbdc6b9ced150331ac0d48a4fd3b4767bee6a80bfe3e10d3b48aa41"
+      }
+    },
+    {
+      "tic": 176,
+      "nombre": "s2",
+      "W": 1280,
+      "H": 720,
+      "comprobacion": {
+        "mundo": 0,
+        "ojo": 0,
+        "mano": 0,
+        "anilla": 0,
+        "tramos": 0,
+        "apoyos": 0
+      },
+      "prueba": {
+        "mundo": 0,
+        "ojo": 0,
+        "mano": 0,
+        "anilla": 0,
+        "tramos": 0,
+        "apoyos": 0
+      },
+      "A": {
+        "pixeles": 1060,
+        "caja": [
+          525,
+          454,
+          748,
+          649
+        ],
+        "imagen": "s2_0176_A.jpg",
+        "sha": "b1ff69a6699be70d38e847c4524b37caae7260fa0ac4b0ca1974c9b5cc54cad3"
+      },
+      "B": {
+        "pixeles": 1818,
+        "caja": [
+          519,
+          457,
+          758,
+          668
+        ],
+        "imagen": "s2_0176_B.jpg",
+        "sha": "6a85fe45cef36ac9b9c7889d967d821c71b004bb05967ca2f873d41e122bbe64"
+      }
+    },
+    {
+      "tic": 282,
+      "nombre": "s2",
+      "W": 1280,
+      "H": 720,
+      "comprobacion": {
+        "mundo": 0,
+        "ojo": 0,
+        "mano": 0,
+        "anilla": 0,
+        "tramos": 0,
+        "apoyos": 1.1102230246251565e-16
+      },
+      "prueba": {
+        "mundo": 0,
+        "ojo": 0,
+        "mano": 0,
+        "anilla": 0,
+        "tramos": 0,
+        "apoyos": 1.1102230246251565e-16
+      },
+      "A": {
+        "pixeles": 215,
+        "caja": [
+          542,
+          423,
+          651,
+          451
+        ],
+        "imagen": "s2_0282_A.jpg",
+        "sha": "8f9235af4fb9eb5bebedaa3a2e63e86bd327c4021357847e2745080cfa3ae935"
+      },
+      "B": {
+        "pixeles": 523,
+        "caja": [
+          521,
+          423,
+          651,
+          459
+        ],
+        "imagen": "s2_0282_B.jpg",
+        "sha": "5d42e8761c98cebd42e2dbc8ac2b21f911bd681bbcf0c1bc624b97df13c5a7ff"
+      }
+    }
+  ],
+  "errores": []
+}

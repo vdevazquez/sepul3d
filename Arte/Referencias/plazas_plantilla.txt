@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sepúlveda · Bajo los pies</title>
+<style>
+:root{color-scheme:light;--o:#213835;--t:#325750;--mate:#56736b;--crema:#f5f1e7;--pan:#faf9f3;--c:#b54c30;--b:#d2d3c7}
+*{box-sizing:border-box}body{margin:0;background:var(--crema);color:var(--o);font:15px/1.53 system-ui,sans-serif}
+header{background:var(--o);color:#fffce9;border-bottom:3px solid #c97849}
+header>div,main,footer{max-width:1376px;margin:auto;padding:21px 30px}
+header>div{display:flex;align-items:center;justify-content:space-between;gap:12px}
+h1,h2{font:400 2.45em/1.06 Georgia,serif;margin:4px 0 0;letter-spacing:-.03em}h2{font-size:1.75em}
+.eyebrow{font:bold .73rem/1.4 system-ui;letter-spacing:.18em;text-transform:uppercase;color:var(--mate)}
+header .eyebrow{color:#d8b891}header p{max-width:24em;text-align:right;font-size:.95em;color:#dfe4d9;margin:0}
+a{color:inherit;text-underline-offset:.18em;text-decoration-color:#9caba3}a:hover{color:var(--c)}
+header a:hover{color:#f5cb91}main{display:grid;grid-template-columns:1.34fr 1fr;gap:24px;align-items:start}
+section{min-width:0}section+section{padding-left:24px;border-left:1px solid var(--b)}
+nav,.fila{display:flex;align-items:center;justify-content:space-between;gap:10px}
+nav{flex-wrap:wrap;margin:15px 0 12px;justify-content:start;gap:6px}
+button,input{cursor:pointer;accent-color:var(--c)}button{border:1px solid #b8c2ba;background:transparent;color:inherit;padding:9px 13px;font:600 .85rem system-ui;min-height:40px;border-radius:4px}
+button:hover{background:#e5e4d8}button[aria-pressed=true]{background:var(--o);border-color:var(--o);color:var(--pan)}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #cf8037;outline-offset:3px}
+#vista{height:clamp(300px,54vh,560px);position:relative;display:grid;place-items:center;overflow:hidden;background:#162927;isolation:isolate}
+#vista img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none}
+#foto{clip-path:inset(0 calc(100% - var(--x)) 0 0)}#barra{position:absolute;top:0;bottom:0;left:var(--x);width:2px;background:#fffdf0;box-shadow:0 0 4px #20343280;pointer-events:none}
+#barra::after{content:'↔';position:absolute;left:1px;top:50%;transform:translate(-50%,-50%);border-radius:50%;background:#fffdf0;padding:.3em .43em;color:#773520;font-size:1.32em;line-height:1;font-weight:bold}
+#mezcla{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:ew-resize}
+#vista:focus-within{outline:3px solid #ce8843;outline-offset:3px}
+.etiqueta{position:absolute;top:14px;left:13px;font-weight:650;font-size:.73rem;letter-spacing:.07em;color:#fff;background:#142b29e8;padding:5px 10px;pointer-events:none;border-radius:2px}
+.etiqueta+span{left:auto;right:13px}.detalle{font-size:.865rem;color:#475c54;margin:10px 0}
+#credito{font-size:.795rem;color:#526960}#comparar{margin-top:11px;font-size:.83rem}#comparar button{padding:7px 10px;min-height:36px}
+#notas{border-left:3px solid var(--c);padding:4px 0 4px 13px;margin:17px 0 12px;min-height:3em}
+#mapa{display:block;width:100%;margin-top:14px;background:#1d3331}
+.leyenda{display:flex;gap:6px 15px;flex-wrap:wrap;margin:7px 0 0;font-size:.76rem}
+.leyenda label:before{content:'';display:inline-block;width:10px;height:10px;margin-right:6px;background:var(--tono)}
+#medida{font:400 2.25em Georgia,serif;color:#903919;white-space:nowrap;line-height:1}
+#perfil{width:100%;display:block;cursor:pointer;margin-top:3px}
+#paso{width:100%;margin:0;height:24px}
+#perfil text{font:11px system-ui;fill:#536b62}
+.rejilla{display:grid;grid-template-columns:1fr 1fr 1fr;border-top:1px solid #aeb8af;margin-top:12px;gap:10px;padding-top:10px}
+.rejilla b{font:600 1.21rem system-ui;white-space:nowrap;font-variant-numeric:tabular-nums}
+.rejilla small{display:block;color:#546b62}#coord{font-variant-numeric:tabular-nums;background:#e6e5d9;padding:9px 10px;font-size:.82rem;margin-top:12px}
+.km{font:600 .75rem system-ui;letter-spacing:.07em;text-transform:uppercase}
+#ubicacion{font-size:.87rem;font-weight:600;white-space:nowrap}
+#paradas{margin:6px 0;gap:5px}#paradas button{font-size:.74rem;min-height:32px;padding:5px 8px}
+footer{border-top:1px solid var(--b);font-size:.8rem;color:#53675d;padding-top:14px}footer p{margin:0 0 7px}
+@media(min-width:1051px)and(max-width:1210px){main{grid-template-columns:1.12fr 1fr}#vista{height:430px}}
+@media(max-width:1050px){header>div,main,footer{padding:17px 20px}main{grid-template-columns:1fr;max-width:850px}section+section{border-left:none;border-top:1px solid var(--b);padding:18px 0 0}#vista{height:clamp(300px,65vw,550px)}}
+@media(max-width:620px){header>div{display:block}header p{text-align:left;margin:8px 0 0}h1{font-size:2em}h2{font-size:1.58em}header>div,main,footer{padding:15px}#vista{height:max(250px,73vw)}#vista[data-vista=castillo]{height:109vw}nav button{font-size:.764rem;padding:8px 7px}nav:first-of-type:not(#paradas){display:grid;grid-template-columns:1fr 1fr}nav{gap:4px}#comparar{font-size:.76rem}#comparar button{font-size:.7rem;padding:7px}#ayuda{line-height:1.3;text-align:center}.rejilla{gap:4px}.rejilla b{font-size:1.04rem}.rejilla small{font-size:.73rem}#medida{font-size:1.84em}.etiqueta{font-size:.65rem;top:7px;left:7px}.etiqueta+span{right:7px}}
+</style>
+<header><div><div><div class="eyebrow">Sepúlveda · El peso del agua</div><h1>Bajo los pies</h1></div>
+<p>Del Trigo a la Barbacana <span aria-hidden="true">·</span> 65 metros<br><a href="Laminas.html#moviles">Volver al cuaderno de campo</a></p></div></header>
+<main><section><div class="eyebrow">01 &nbsp; / &nbsp; Los bancos y la plaza</div><h2>Comparar la calle con el modelo</h2>
+<nav aria-label="Cambiar fotografía"><button data-f="suelo">Firme · 2012</button><button data-f="norte">Bancos · 2012</button><button data-f="castillo">Reloj · 2025</button><button data-f="carcel">Trigo · 2016</button></nav>
+<div id="vista" style="--x:48%"><img id="modelo" alt="Vista aproximada de Blender"><img id="foto" alt="Fotografía de contraste en Wikimedia Commons"><div id="barra"></div><span class="etiqueta">FOTOGRAFÍA</span><span class="etiqueta">BLENDER</span><input id="mezcla" aria-label="Porcentaje visible de fotografía" type="range" min="0" max="100" step="1" value="48"></div>
+<div class="fila" id="comparar"><button id="soloFoto">Ver foto</button><span id="ayuda">Arrastra la línea o usa las flechas</span><button id="soloModelo">Ver modelo</button></div>
+<p id="notas"></p><p id="credito"></p>
+<p class="detalle">Las cámaras se ajustaron a partir de referencias visibles. El recorte y la óptica limitan la coincidencia. Falta comprobar en campo si el banco del Trigo y la papelera siguen en su sitio.</p>
+</section>
+<section><div class="eyebrow">02 &nbsp; / &nbsp; El recorrido</div>
+<div class="fila"><h2 id="ubicacion">Plaza de España</h2><output id="medida" for="paso"></output></div>
+<svg viewBox="5 0 86 52" id="mapa" role="img" aria-label="Plano local con la ruta blanca, los paños de pavimento y nueve objetos. Norte arriba."></svg>
+<div class="leyenda"><label style="--tono:#aac1ac">Firme claro</label><label style="--tono:#596e68">Adoquín oscuro</label><label style="--tono:#bd6930">Nueve muebles</label><label style="--tono:#213835">Sin paño específico</label></div>
+<p class="detalle">La franja oscura del Trigo queda sin dibujo de juntas. La etiqueta de calzada de 2021 contradice el adoquinado visible en 2016.</p>
+<div class="fila"><b class="km">Perfil de altura</b><span class="detalle">En metros · altura exagerada</span></div>
+<svg id="perfil" viewBox="0 0 490 99" role="img" aria-label="Perfil de la ruta blanca entre 977 y 979 metros de altitud aproximada"></svg>
+<input type="range" id="paso" min="0" max="260" value="183" aria-label="Distancia por la ruta en pasos de 25 centímetros">
+<nav aria-label="Puntos de control" id="paradas"><button data-s="0">Salida</button><button data-s="41">Mínimo</button><button data-s="178">Pendiente lateral</button><button data-s="183">Mayor subida</button><button data-s="224">Cota alta</button></nav>
+<div class="rejilla"><div><small>Cota estimada</small><b id="z"></b></div><div><small>Pendiente</small><b id="pend"></b></div><div><small>Declive lateral</small><b id="per"></b></div></div>
+<div id="coord"></div>
+<p class="detalle" id="fiabilidad"></p>
+</section></main>
+<footer><p>Datos y límites en <a href="Espacio_publico.md">la auditoría</a>, <a href="Perfil_plazas.csv">el perfil completo</a> y <a href="Tomas_plazas.csv">la ficha de campo</a> y <a href="Estacional/Terraza.html">el estudio de terraza</a>. <a href="../../Docs/Fuentes.md">Fuentes y condiciones de uso</a>. Fotografías sin retoque. Interpretación visual y capturas derivadas bajo <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+<p>Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. © Dirección General del Catastro. Huellas simplificadas sin valor oficial. © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · ODbL 1.0.</p></footer>
+<script>
+const datos=/*DATOS*/{}
+const el=id=>document.getElementById(id)
+const num=(x,q=2)=>Number(x).toLocaleString('es-ES',{minimumFractionDigits:q,maximumFractionDigits:q})
+const texto={
+suelo:'La banda clara separa dos paños de adoquín oscuro. Esta segunda cámara usa también los bancos y la esquina del paño central. Cambia a Bancos para comprobar la influencia de esos apoyos sobre el encuadre.', 
+norte:'Sigue los siete bancos de piedra, de izquierda a derecha. La separación media reconstruida es de 4,14 m. La primera prueba de cámara, ajustada solo con fachadas, desvía sus centros unos 20 píxeles de mediana.',
+castillo:'El banco más alejado se reservó para la comprobación. Su centro queda a unos 18 píxeles de la foto en la cámara elegida. Al cambiar los dos apoyos de control, la desviación llega a 43 píxeles.',
+carcel:'Mira el banco bajo la reja y la papelera junto a la esquina derecha. Se reconocen en 2015 y 2016. La miniatura de 330 × 247 protege la privacidad. Las jardineras de entonces quedan pendientes.'}
+function mezclar(q){
+ el('mezcla').value=q;el('vista').style.setProperty('--x',q+'%')
+ el('barra').hidden=(q==0||q==100)
+ document.querySelectorAll('.etiqueta').forEach((a,i)=>a.hidden=(i?q>82:q<18))
+}
+function elegir(f){
+ const ref=f=='suelo'?'norte':f,im=datos.fotos[ref]
+ el('vista').dataset.vista=f
+ el('foto').src='Fotografias/'+ref+'.jpg';el('modelo').src='Capturas/Contexto_'+(f=='carcel'?'Trigo':f)+'.png'
+ el('notas').textContent=texto[f]
+ el('credito').innerHTML='Fotografía de <a href="'+im.url+'">'+im.autor+'</a> · '+im.fecha+' · <a href="'+im.derechos+'">'+im.licencia+'</a> · <a href="'+el('modelo').getAttribute('src')+'">Abrir render</a>'
+ if(f=='castillo') el('credito').innerHTML+=' · <a href="../Geometria/Capturas/Castillo_Conjunto_2025.png">Ver el ajuste alternativo con descentrado</a>'
+ document.querySelectorAll('[data-f]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.f==f)))
+ mezclar(48)
+}
+el('soloFoto').onclick=()=>mezclar(100)
+el('soloModelo').onclick=()=>mezclar(0)
+el('mezcla').oninput=e=>mezclar(+e.target.value)
+document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>elegir(b.dataset.f))
+const pts=p=>p.map(([x,y])=>numPlano(x)+','+numPlano(-y)).join(' ')
+const numPlano=x=>x.toFixed(3)
+const pol=(p,c,d)=>'<polygon points="'+pts(p)+'" fill="'+c+'" stroke="'+d+'" stroke-width=".08"/>'
+function cartografia(){
+ const receptor=el('mapa')
+ let s=datos.plantas.map(q=>pol(q,'#3e5751','#70817a')).join('')
+ s+=datos.firmes.map(q=>pol(q.p,q.tipo=='losa_clara'?'#aac1ac':'#596e68','#3d5c56')).join('')
+ s+=datos.muebles.map(q=>pol(q,'#fbad65','#683b1e')).join('')
+ const camino=pts(datos.eje.map(q=>q.slice(1,3)))
+ s+='<polyline points="'+camino+'" fill="none" stroke="#1b2b26" stroke-width=".76"/><polyline points="'+camino+'" fill="none" stroke="#fff9de" stroke-width=".36"/>'
+ for(let i=0;i<datos.eje.length;i+=40){const [s0,x,y]=datos.eje[i];s+='<circle cx="'+x+'" cy="'+(-y)+'" r=".49" fill="#fff9de" stroke="#203736" stroke-width=".16"/>'}
+ const label=(x,y,n)=>'<text x="'+x+'" y="'+y+'" font-size="2" font-family="system-ui" font-weight="600" fill="#fff7df" stroke="#233c37" stroke-width=".5" paint-order="stroke">'+n+'</text>'
+ s+=label(20,27,'Cárcel')+label(31,47.5,'Trigo')+label(56,20,'España')+label(53.3,6.2,'Barbacana')+label(8.7,5.1,'N')
+ s+='<path d="M9.5 6L8.7 9L9.5 8.4L10.3 9Z" fill="#fff7df"/><path d="M77 46.5V47.5H87V46.5" stroke="#fff7df" fill="none" stroke-width=".23"/>'+label(79.4,46,'10 m')
+ s+='<g id="pos"><circle r="1.75" fill="#c34e25" stroke="#fff7df" stroke-width=".24"/><circle r=".49" fill="#fff7df"/></g>'
+ receptor.innerHTML=s
+ const d=datos.eje.map(q=>(12+q[0]/65*466).toFixed(2)+','+(80-(q[3]-77.2)*38).toFixed(2)).join(' ')
+ el('perfil').innerHTML='<path d="M12,80 L'+d+' L478,80 Z" fill="#c8d6c6"/><polyline points="'+d+'" fill="none" stroke="#34564c" stroke-width="1.7"/><path d="M12 80H478" stroke="#90a398"/><text x="12" y="95">0 m</text><text x="478" y="95" text-anchor="end">65 m</text><g id="cursor"><path d="M0 4V81" stroke="#98432a" stroke-dasharray="3 2"/><circle id="altura" r="4.3" stroke="#fff7df" fill="#a64528" stroke-width="1.5"/></g>'
+}
+const pct=t=>(t>0?'+':'')+num(t,1)+' %'
+function marcar(i){
+ const [s,x,y,z,p,d,a,b,c,k]=datos.eje[i]
+ el('paso').value=i;el('paso').setAttribute('aria-valuetext',num(s)+' metros')
+ el('pos').setAttribute('transform','translate('+x+' '+(-y)+')')
+ el('cursor').setAttribute('transform','translate('+(12+466*s/65)+' 0)')
+ el('altura').setAttribute('cy',80-(z-77.2)*38)
+ el('medida').textContent=num(s)+' m'
+ el('ubicacion').textContent=s<32.16041?'Plaza del Trigo':s<57.30317?'Plaza de España':'Barbacana'
+ el('z').textContent=num(z+900)+' m';el('pend').textContent=pct(p);el('per').textContent=pct(d)
+ el('coord').textContent='UTM 30N · E '+num(x+437250)+' · N '+num(y+4572050)+' · '+(k=='base'?'Firme base':k)
+ el('fiabilidad').textContent='Retorno de suelo más próximo al eje a '+num(a)+' m. '+(Math.max(b,c)>.5?'Al menos un lado de la sección carece de retorno a medio metro. ':'')+'Pendiente sobre '+num(Math.min(s+1,65)-Math.max(s-1,0))+' m. El declive lateral compara el lado izquierdo con el derecho a lo largo de 1,80 m.'
+ document.querySelectorAll('[data-s]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.s===i)))
+}
+el('paso').oninput=e=>marcar(+e.target.value)
+el('perfil').onclick=e=>{const r=el('perfil').getBoundingClientRect();marcar(Math.max(0,Math.min(260,Math.round(((e.clientX-r.left)*490/r.width-12)*260/466))))}
+document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>marcar(+b.dataset.s))
+cartografia();elegir('suelo');marcar(183)
+</script></html>

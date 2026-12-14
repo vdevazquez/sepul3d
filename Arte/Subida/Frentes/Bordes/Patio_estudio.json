@@ -1,0 +1,20 @@
+{
+  "proyecto": "Subida El Salvador · estudio exterior sin activar",
+  "sustituye_visual": [
+    514,
+    515
+  ],
+  "sobre_parte": [],
+  "mobiliario": "prismas_patio.json",
+  "geometria": "Formas.json",
+  "medicion": "Contraste.json",
+  "escala_m": 1.0,
+  "altura_camara_m": 1.65,
+  "limites": "Perfil parcial de las tres bandas elevadas. Suelo medido en ambas huellas, cierre sur junto a 0512, extensión O hasta los retornos altos. El acabado es neutro y provisional. Sin interpretación de interiores, accesos, ventanas ni puertas. No abrir el paso de 0515.",
+  "creditos": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Dirección General del Catastro, 40227, producto derivado sin carácter oficial.",
+  "malla": {
+    "triangulos": 944,
+    "primitivas": 2,
+    "bytes": 118852
+  }
+}

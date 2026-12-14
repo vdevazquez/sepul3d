@@ -12,6 +12,7 @@ namespace Sep
         Porte Encargo=Porte::Ninguno;
         Anticipo Adelanto=Anticipo::Ofrecido;
         int DeudaElvira=0, DeudaMartin=1, Entregas=0;
+        int DiaDesenlace=0, DiaDevolucionTardia=0;
         bool TrabajoMartin=true, ClienteSancha=true, MolinoActivo=false, ReparacionTardia=false;
         bool operator==(const Consecuencias&) const = default;
     };
@@ -24,7 +25,7 @@ namespace Sep
         if (E.DeudaElvira)
             Encargo=E.Hay(Hecho::Trabajo) ? Porte::ConfirmadoSol : Porte::PromesaSol;
         return {E.Resolucion,Encargo,E.Adelanto(),E.DeudaElvira,E.DeudaMartin,E.Cantidad(Ubicacion::Horno),
-                E.TrabajoMartin(),E.ClienteSancha(),!E.Abierta(),E.Hay(Hecho::Reparar)};
+                E.DiaDesenlace,E.DiaDevolucionTardia,E.TrabajoMartin(),E.ClienteSancha(),!E.Abierta(),E.Hay(Hecho::Reparar)};
     }
 
     // Adaptador de prueba para un futuro capítulo. Una investigación abierta o una reparación

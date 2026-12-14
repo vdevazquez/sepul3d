@@ -1,0 +1,128 @@
+{
+  "modelo_fuente": "94e7291cc2fc051ccc0c97a74fa7a943d90e979a2d70feefafebb6c5cee0b8d9",
+  "criterio": "En 0551 cada asiento y maceta usa la cota NO–SE de su centro. Sus pies independientes usan el centro de cada pie. El juego y este control aplican SO–NE. El cambio es la segunda menos la primera. La profundidad bajo rasante compara los apoyos actuales con el suelo de juego en malla de paso máximo 1 cm y en los centros de celda incluidos. La maceta usa el disco exterior a su polígono de apoyo.",
+  "anclajes": [
+    {
+      "objeto": "Banco 1",
+      "punto_xyz_m": [
+        37.86651,
+        -42.75457,
+        77.220365
+      ],
+      "altura_corregida_m": 77.217695,
+      "cambio_mm": -2.67
+    },
+    {
+      "objeto": "Apoyo -1 del banco 1",
+      "punto_xyz_m": [
+        38.23527,
+        -42.50548,
+        77.200438
+      ],
+      "altura_corregida_m": 77.200438,
+      "cambio_mm": 0.0,
+      "diagonales_maximo_absoluto_base_mm": 0.0,
+      "base_bajo_rasante_minimo_mm": 110.698
+    },
+    {
+      "objeto": "Apoyo 1 del banco 1",
+      "punto_xyz_m": [
+        37.49775,
+        -43.00365,
+        77.230348
+      ],
+      "altura_corregida_m": 77.230213,
+      "cambio_mm": -0.135,
+      "diagonales_maximo_absoluto_base_mm": 5.086,
+      "base_bajo_rasante_minimo_mm": 105.525
+    },
+    {
+      "objeto": "Banco 2",
+      "punto_xyz_m": [
+        31.04247,
+        -47.36766,
+        77.149052
+      ],
+      "altura_corregida_m": 77.147353,
+      "cambio_mm": -1.699
+    },
+    {
+      "objeto": "Apoyo -1 del banco 2",
+      "punto_xyz_m": [
+        31.41122,
+        -47.11857,
+        77.147114
+      ],
+      "altura_corregida_m": 77.143563,
+      "cambio_mm": -3.551,
+      "diagonales_maximo_absoluto_base_mm": 7.296,
+      "base_bajo_rasante_minimo_mm": 112.886
+    },
+    {
+      "objeto": "Apoyo 1 del banco 2",
+      "punto_xyz_m": [
+        30.67371,
+        -47.61674,
+        77.152813
+      ],
+      "altura_corregida_m": 77.143474,
+      "cambio_mm": -9.339,
+      "diagonales_maximo_absoluto_base_mm": 20.0,
+      "base_bajo_rasante_minimo_mm": 105.599
+    },
+    {
+      "objeto": "Jardinera 1",
+      "punto_xyz_m": [
+        35.9761,
+        -43.67549,
+        77.20702
+      ],
+      "altura_corregida_m": 77.206064,
+      "cambio_mm": -0.956,
+      "diagonales_maximo_absoluto_base_mm": 10.0,
+      "base_bajo_rasante_minimo_mm": 72.924
+    },
+    {
+      "objeto": "Jardinera 2",
+      "punto_xyz_m": [
+        32.68012,
+        -45.88495,
+        77.176205
+      ],
+      "altura_corregida_m": 77.173904,
+      "cambio_mm": -2.301,
+      "diagonales_maximo_absoluto_base_mm": 10.0,
+      "base_bajo_rasante_minimo_mm": 59.06
+    },
+    {
+      "objeto": "Pie de cámara de estudio 1",
+      "punto_xyz_m": [
+        35.2563,
+        -35.12429,
+        77.425223
+      ],
+      "altura_corregida_m": 77.430195,
+      "cambio_mm": 4.972
+    },
+    {
+      "objeto": "Pie de cámara de estudio 2",
+      "punto_xyz_m": [
+        30.51795,
+        -40.96893,
+        77.38
+      ],
+      "altura_corregida_m": 77.38,
+      "cambio_mm": 0.0
+    },
+    {
+      "objeto": "Pie de cámara de estudio 3",
+      "punto_xyz_m": [
+        28.83781,
+        -36.32345,
+        77.33
+      ],
+      "altura_corregida_m": 77.33,
+      "cambio_mm": 0.0
+    }
+  ]
+}

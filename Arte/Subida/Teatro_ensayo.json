@@ -1,0 +1,21 @@
+{
+  "proyecto": "Subida El Salvador · Teatro Bretón",
+  "sustituye_visual": [
+    534,
+    535
+  ],
+  "sobre_parte": [],
+  "mobiliario": "mobiliario_teatro.json",
+  "formas": "formas_teatro.json",
+  "control": "control_teatro.json",
+  "descripcion": "Dos envolventes. Entrada actual del Teatro y vista del vuelo lateral. Sin enlace probado. En juego se mantienen las dos colisiones originales.",
+  "provisional": "Vanos, relieve municipal, rótulo a mano, farol, bajantes, papelera, carpintería, gálibo e intradós, aleros y unión de las cubiertas. Mantener sin navegación. Los paños no visibles permanecen lisos.",
+  "escala_m": 1,
+  "lectura_pie_camara_m": 1.65,
+  "creditos": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Dirección General del Catastro, 40227, producto derivado sin carácter oficial.",
+  "malla": {
+    "triangulos": 3876,
+    "primitivas": 6,
+    "bytes": 347804
+  }
+}

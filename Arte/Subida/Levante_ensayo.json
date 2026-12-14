@@ -1,0 +1,31 @@
+{
+ "proyecto": "SEPÚLVEDA · El Salvador · seis frentes del acceso oriental",
+ "sustituye_visual": [],
+ "sobre_parte": [
+  394,
+  396
+ ],
+ "mobiliario": "Frentes/Bordes/Pavimento/AccesoEste/Prismas_estudio.json",
+ "reserva_guardado": "Frentes/Bordes/Pavimento/AccesoEste/Reserva_estudio.json",
+ "escala_m": 1.0,
+ "altura_camara_m": 1.65,
+ "geometria": "Frentes/Bordes/Pavimento/OpticaPuertas/Geometria.json",
+ "control": "Frentes/Bordes/Pavimento/AccesoEste/Control_levante.json",
+ "superficies": [
+  "Frentes/Bordes/Pavimento/AccesoEste/Rasante_estudio.json",
+  "Frentes/Bordes/Pavimento/AccesoEste/Encaje_estudio.json"
+ ],
+ "limites": "Seis tabicas observables. Profundidades, laterales, piedra y color provisionales. Se conserva el cierre del pórtico. Última sombra a 23,1 cm del muro. No se prolonga el apoyo hasta la reja.",
+ "credito": "Adaptación de medidas de Rowanwindwhistler 2012, Wamba Wambez 2010 y Borjaanimal 2017, Commons, CC BY-SA 4.0. DGC Edificios 40227. LiDAR-PNOA-cob3 CC BY 4.0 scne.es. © Junta de Castilla y León · ITACyL. Cartografía disponible gratuitamente en www.jcyl.es. Ver Arte/Subida/Frentes/Bordes/Pavimento/OpticaPuertas/LICENCIAS.md.",
+ "sha256_glb": "a77fa5a8f120a11e8b416a9819ddecd090cd87a5b83b26afdf3b4449f2b2fc93",
+ "version_blender": "4.3.2",
+ "malla": {
+  "vertices": 152,
+  "vertices_blender": 40,
+  "triangulos": 76,
+  "primitivas": 1,
+  "bytes": 11240
+ },
+ "desviacion_reimportada_m": 0.0,
+ "estudio_azul": "Frentes/Bordes/Pavimento/AccesoEste/Apoyo_levante.blend"
+}

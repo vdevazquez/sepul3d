@@ -1,0 +1,157 @@
+{
+  "motor": "Chromium 156.0.8078.79",
+  "metodo": "Playwright, rutas interceptadas desde archivos locales, sin red. La prueba a 390 px simula el toque en este navegador.",
+  "html_sha256": "86bf0b2c01ff5a2c5f4f740a5e4455ce7cbd97f68b20c2bfa7dfd2429cbb3d69",
+  "ensayos": [
+    {
+      "ajuste_horizontal": true,
+      "ancho": 1440,
+      "alto": 1080,
+      "vistas": [
+        {
+          "nombre": "Torreón",
+          "imagenes": [
+            "Vistas/Torre_Base.png",
+            "Vistas/Torre_Con.png"
+          ],
+          "extremos": [
+            100,
+            0
+          ],
+          "flecha_derecha": 1,
+          "corte_pct": 36
+        },
+        {
+          "nombre": "Acera opuesta",
+          "imagenes": [
+            "Vistas/Acera_Base.png",
+            "Vistas/Acera_Con.png"
+          ],
+          "extremos": [
+            100,
+            0
+          ],
+          "flecha_derecha": 1,
+          "corte_pct": 36
+        },
+        {
+          "nombre": "Cerca de la entrada",
+          "imagenes": [
+            "Vistas/F05_Base.png",
+            "Vistas/F05_Con.png"
+          ],
+          "extremos": [
+            100,
+            0
+          ],
+          "flecha_derecha": 1,
+          "corte_pct": 36
+        },
+        {
+          "nombre": "Vista de septiembre",
+          "imagenes": [
+            "Vistas/Septiembre_Base.png",
+            "Vistas/Septiembre_Con.png"
+          ],
+          "extremos": [
+            100,
+            0
+          ],
+          "flecha_derecha": 1,
+          "corte_pct": 36
+        },
+        {
+          "nombre": "Aérea",
+          "imagenes": [
+            "Vistas/Aerea_Base.png",
+            "Vistas/Aerea_Con.png"
+          ],
+          "extremos": [
+            100,
+            0
+          ],
+          "flecha_derecha": 1,
+          "corte_pct": 36
+        }
+      ],
+      "imagenes_distintas": 10,
+      "gesto": "arrastre",
+      "errores": []
+    },
+    {
+      "ajuste_horizontal": true,
+      "ancho": 390,
+      "alto": 844,
+      "vistas": [
+        {
+          "nombre": "Torreón",
+          "imagenes": [
+            "Vistas/Torre_Base.png",
+            "Vistas/Torre_Con.png"
+          ],
+          "extremos": [
+            100,
+            0
+          ],
+          "flecha_derecha": 1,
+          "corte_pct": 72
+        },
+        {
+          "nombre": "Acera opuesta",
+          "imagenes": [
+            "Vistas/Acera_Base.png",
+            "Vistas/Acera_Con.png"
+          ],
+          "extremos": [
+            100,
+            0
+          ],
+          "flecha_derecha": 1,
+          "corte_pct": 72
+        },
+        {
+          "nombre": "Cerca de la entrada",
+          "imagenes": [
+            "Vistas/F05_Base.png",
+            "Vistas/F05_Con.png"
+          ],
+          "extremos": [
+            100,
+            0
+          ],
+          "flecha_derecha": 1,
+          "corte_pct": 72
+        },
+        {
+          "nombre": "Vista de septiembre",
+          "imagenes": [
+            "Vistas/Septiembre_Base.png",
+            "Vistas/Septiembre_Con.png"
+          ],
+          "extremos": [
+            100,
+            0
+          ],
+          "flecha_derecha": 1,
+          "corte_pct": 72
+        },
+        {
+          "nombre": "Aérea",
+          "imagenes": [
+            "Vistas/Aerea_Base.png",
+            "Vistas/Aerea_Con.png"
+          ],
+          "extremos": [
+            100,
+            0
+          ],
+          "flecha_derecha": 1,
+          "corte_pct": 72
+        }
+      ],
+      "imagenes_distintas": 10,
+      "gesto": "toque",
+      "errores": []
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "1440": {
+    "longitud": 261,
+    "firmes": 9,
+    "objetos": 9,
+    "con_suelo_a_medio_metro": 261,
+    "vistas": 4,
+    "errores": []
+  },
+  "390": {
+    "longitud": 261,
+    "firmes": 9,
+    "objetos": 9,
+    "con_suelo_a_medio_metro": 261,
+    "vistas": 4,
+    "errores": []
+  },
+  "motor": "156.0.8078.79",
+  "metodo": "Chromium con Playwright sin red. Se recorren todas las estaciones y se alternan fotografía y modelo en cuatro pares.",
+  "sha256": {
+    "Plazas.html": "633e676f3617c16e731c4d861340c787bfa50974ea12255743749c6fcdf508e2",
+    "Perfil_plazas.csv": "a978ac5f0e80517b6168ecaf4c61839b392b46ff9f05a78b10e47facd71dc108",
+    "Capturas/Contexto_suelo.png": "702d04e21bef04e4729450f563c17734856ae87d67949484fb9d5d047e9405e0",
+    "Capturas/Contexto_norte.png": "9bc332f4ccafacbbfd714f49146ad3a0e0a67240615e632ed130d0938378a279",
+    "Capturas/Contexto_Trigo.png": "10c2cd09c6bbc3c9f681e17f2ec5d349d33db8a87e83bff7d053c2d72e8430d0",
+    "Capturas/Contexto_castillo.png": "0e5ab58159ce3a132bc6ef86b2c4d5eb6e1935f5d2506b6adb18a9de71ce1f1b"
+  }
+}

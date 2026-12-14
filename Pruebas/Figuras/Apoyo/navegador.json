@@ -1,0 +1,170 @@
+{
+  "chromium": "156.0.8078.79",
+  "escritorio": [
+    1464,
+    924
+  ],
+  "movil": [
+    390,
+    844
+  ],
+  "tomas": {
+    "retroceso": {
+      "id": "retroceso",
+      "i": 132,
+      "planos": [
+        {
+          "desliz": 222.5505246875748,
+          "angulo": 4.878118268236427,
+          "error": 52.20607497917504,
+          "estado": [
+            "Izq. vuelo",
+            "Der. apoyo"
+          ]
+        },
+        {
+          "desliz": 0,
+          "angulo": 3.3812238517266686,
+          "error": 1.5888218580782548e-11,
+          "estado": [
+            "Izq. vuelo",
+            "Der. apoyo"
+          ]
+        }
+      ]
+    },
+    "cresta": {
+      "id": "cresta",
+      "i": 276,
+      "planos": [
+        {
+          "desliz": 0,
+          "angulo": 0.8288918675885404,
+          "error": 52.205971550441205,
+          "estado": [
+            "Izq. vuelo",
+            "Der. apoyo"
+          ]
+        },
+        {
+          "desliz": 0,
+          "angulo": 0.8288918675885404,
+          "error": 1.004859173557616e-11,
+          "estado": [
+            "Izq. vuelo",
+            "Der. apoyo"
+          ]
+        }
+      ]
+    },
+    "giro": {
+      "id": "giro",
+      "i": 236,
+      "planos": [
+        {
+          "desliz": 0,
+          "angulo": 21.081413150977607,
+          "error": 51.266690531466374,
+          "estado": [
+            "Izq. vuelo",
+            "Der. vuelo"
+          ]
+        },
+        {
+          "desliz": 0,
+          "angulo": 4.734947584955246,
+          "error": 7.105427357601002e-12,
+          "estado": [
+            "Izq. apoyo",
+            "Der. vuelo"
+          ]
+        }
+      ]
+    },
+    "descenso": {
+      "id": "descenso",
+      "i": 157,
+      "planos": [
+        {
+          "desliz": 0,
+          "angulo": 0.8993067073037334,
+          "error": 56.60807685825765,
+          "estado": [
+            "Izq. apoyo",
+            "Der. vuelo"
+          ]
+        },
+        {
+          "desliz": 0,
+          "angulo": 0.8993067073037334,
+          "error": 1.7404671430534634e-11,
+          "estado": [
+            "Izq. apoyo",
+            "Der. vuelo"
+          ]
+        }
+      ]
+    },
+    "freno": {
+      "id": "freno",
+      "i": 315,
+      "planos": [
+        {
+          "desliz": 209.3879277462471,
+          "angulo": 5.621415650443504,
+          "error": 5.148326669479699,
+          "estado": [
+            "Izq. apoyo",
+            "Der. vuelo"
+          ]
+        },
+        {
+          "desliz": 0,
+          "angulo": 3.244818822751244,
+          "error": 1.464821375527116e-11,
+          "estado": [
+            "Izq. apoyo",
+            "Der. vuelo"
+          ]
+        }
+      ]
+    },
+    "carrera": {
+      "id": "carrera",
+      "i": 920,
+      "planos": [
+        {
+          "desliz": 0,
+          "angulo": 25.334351448737866,
+          "error": 43.8461974981573,
+          "estado": [
+            "Izq. vuelo",
+            "Der. apoyo"
+          ]
+        },
+        {
+          "desliz": 0,
+          "angulo": 8.116902097686944,
+          "error": 1.432144669219779e-11,
+          "estado": [
+            "Izq. vuelo",
+            "Der. apoyo"
+          ]
+        }
+      ]
+    }
+  },
+  "fallos": [],
+  "pruebas": [
+    "selección de seis secuencias",
+    "reproducción",
+    "pausa",
+    "avance y retroceso un cuadro",
+    "arrastre",
+    "zoom",
+    "encuadre de cuerpo entero",
+    "restaurar vista",
+    "barra de tiempo",
+    "contraste con los máximos de Node"
+  ]
+}

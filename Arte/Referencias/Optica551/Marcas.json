@@ -1,0 +1,3242 @@
+[
+  {
+    "nombre": "centro_extremo_I",
+    "grupo": "canalon",
+    "uv_4000": [
+      158,
+      172
+    ],
+    "uv_1280": [
+      50.56,
+      55.22
+    ],
+    "sdz_m": [
+      -0.03,
+      0.264,
+      84.739
+    ],
+    "nominal_px": [
+      59.298,
+      66.663
+    ],
+    "error_nominal": 14.4,
+    "conjunto_px": [
+      57.932,
+      65.539
+    ],
+    "error_conjunto": 12.68,
+    "propuesta_s_z_m": [
+      -0.1346,
+      84.8806
+    ],
+    "cambio_s_z_cm": [
+      -10.5,
+      14.2
+    ],
+    "rango_s_z_cm": [
+      7.1,
+      8.3
+    ],
+    "nota": "Centro de la tapa en el empalme o extremo visible."
+  },
+  {
+    "nombre": "centro_extremo_D",
+    "grupo": "canalon",
+    "uv_4000": [
+      3663,
+      246
+    ],
+    "uv_1280": [
+      1172.16,
+      78.9
+    ],
+    "sdz_m": [
+      14.64785,
+      0.264,
+      84.739
+    ],
+    "nominal_px": [
+      1141.765,
+      83.82
+    ],
+    "error_nominal": 30.79,
+    "conjunto_px": [
+      1142.101,
+      84.727
+    ],
+    "error_conjunto": 30.62,
+    "propuesta_s_z_m": [
+      15.1007,
+      84.835
+    ],
+    "cambio_s_z_cm": [
+      45.3,
+      9.6
+    ],
+    "rango_s_z_cm": [
+      13.9,
+      3.0
+    ],
+    "nota": "Centro de la tapa en el empalme o extremo visible."
+  },
+  {
+    "nombre": "emboque_I",
+    "grupo": "canalon",
+    "uv_4000": [
+      209,
+      177
+    ],
+    "uv_1280": [
+      66.88,
+      56.82
+    ],
+    "sdz_m": [
+      0.167,
+      0.279,
+      84.738
+    ],
+    "nominal_px": [
+      74.271,
+      66.412
+    ],
+    "error_nominal": 12.11,
+    "conjunto_px": [
+      72.99,
+      65.32
+    ],
+    "error_conjunto": 10.47,
+    "propuesta_s_z_m": [
+      0.0806,
+      84.8546
+    ],
+    "cambio_s_z_cm": [
+      -8.6,
+      11.7
+    ],
+    "rango_s_z_cm": [
+      6.7,
+      8.0
+    ],
+    "nota": "Eje de bajante prolongado a la mitad del canalón."
+  },
+  {
+    "nombre": "emboque_D",
+    "grupo": "canalon",
+    "uv_4000": [
+      3571,
+      245
+    ],
+    "uv_1280": [
+      1142.72,
+      78.58
+    ],
+    "sdz_m": [
+      14.44385,
+      0.279,
+      84.738
+    ],
+    "nominal_px": [
+      1128.486,
+      83.156
+    ],
+    "error_nominal": 14.95,
+    "conjunto_px": [
+      1128.858,
+      84.043
+    ],
+    "error_conjunto": 14.9,
+    "propuesta_s_z_m": [
+      14.656,
+      84.8239
+    ],
+    "cambio_s_z_cm": [
+      21.2,
+      8.6
+    ],
+    "rango_s_z_cm": [
+      13.2,
+      3.0
+    ],
+    "nota": "Eje de bajante prolongado a la mitad del canalón."
+  },
+  {
+    "nombre": "codo_I",
+    "grupo": "canalon",
+    "uv_4000": [
+      246,
+      313
+    ],
+    "uv_1280": [
+      78.72,
+      100.34
+    ],
+    "sdz_m": [
+      0.167,
+      0.091,
+      84.38
+    ],
+    "nominal_px": [
+      80.323,
+      98.813
+    ],
+    "error_nominal": 2.21,
+    "conjunto_px": [
+      79.098,
+      97.843
+    ],
+    "error_conjunto": 2.53,
+    "propuesta_s_z_m": [
+      0.1651,
+      84.3451
+    ],
+    "cambio_s_z_cm": [
+      -0.2,
+      -3.5
+    ],
+    "rango_s_z_cm": [
+      5.4,
+      7.0
+    ],
+    "nota": "Cambio entre tramo acodado y vertical."
+  },
+  {
+    "nombre": "codo_D",
+    "grupo": "canalon",
+    "uv_4000": [
+      3519,
+      385
+    ],
+    "uv_1280": [
+      1126.08,
+      123.38
+    ],
+    "sdz_m": [
+      14.44385,
+      0.091,
+      84.38
+    ],
+    "nominal_px": [
+      1122.826,
+      113.079
+    ],
+    "error_nominal": 10.8,
+    "conjunto_px": [
+      1123.073,
+      113.942
+    ],
+    "error_conjunto": 9.91,
+    "propuesta_s_z_m": [
+      14.4736,
+      84.2386
+    ],
+    "cambio_s_z_cm": [
+      3.0,
+      -14.1
+    ],
+    "rango_s_z_cm": [
+      10.7,
+      1.7
+    ],
+    "nota": "Cambio entre tramo acodado y vertical."
+  },
+  {
+    "nombre": "codo_bajo_I",
+    "grupo": "bajantes",
+    "uv_4000": [
+      146,
+      1156
+    ],
+    "uv_1280": [
+      46.72,
+      370.1
+    ],
+    "sdz_m": [
+      0.167,
+      0.192,
+      80.655
+    ],
+    "nominal_px": [
+      48.708,
+      377.269
+    ],
+    "error_nominal": 7.44,
+    "conjunto_px": [
+      48.024,
+      377.455
+    ],
+    "error_conjunto": 7.47,
+    "propuesta_s_z_m": [
+      0.1433,
+      80.747
+    ],
+    "cambio_s_z_cm": [
+      -2.4,
+      9.2
+    ],
+    "rango_s_z_cm": [
+      3.8,
+      0.8
+    ],
+    "nota": "Codo junto a la línea del balcón, afectado por cajas técnicas."
+  },
+  {
+    "nombre": "codo_bajo_D",
+    "grupo": "bajantes",
+    "uv_4000": [
+      3621,
+      1157
+    ],
+    "uv_1280": [
+      1158.72,
+      370.42
+    ],
+    "sdz_m": [
+      14.44385,
+      0.192,
+      80.655
+    ],
+    "nominal_px": [
+      1155.934,
+      371.448
+    ],
+    "error_nominal": 2.97,
+    "conjunto_px": [
+      1155.312,
+      372.458
+    ],
+    "error_conjunto": 3.97,
+    "propuesta_s_z_m": [
+      14.4946,
+      80.6824
+    ],
+    "cambio_s_z_cm": [
+      5.1,
+      2.7
+    ],
+    "rango_s_z_cm": [
+      1.4,
+      6.1
+    ],
+    "nota": "Codo junto a la línea del balcón, afectado por cajas técnicas."
+  },
+  {
+    "nombre": "coronacion_I",
+    "grupo": "faroles",
+    "uv_4000": [
+      922,
+      1037
+    ],
+    "uv_1280": [
+      295.04,
+      332.02
+    ],
+    "sdz_m": [
+      3.217,
+      0.563,
+      80.998
+    ],
+    "nominal_px": [
+      291.327,
+      344.003
+    ],
+    "error_nominal": 12.55,
+    "conjunto_px": [
+      291.466,
+      344.454
+    ],
+    "error_conjunto": 12.94,
+    "propuesta_s_z_m": [
+      3.2524,
+      81.1526
+    ],
+    "cambio_s_z_cm": [
+      3.5,
+      15.5
+    ],
+    "rango_s_z_cm": [
+      2.3,
+      2.4
+    ],
+    "nota": "Primer borde oscuro de la tapa."
+  },
+  {
+    "nombre": "coronacion_D",
+    "grupo": "faroles",
+    "uv_4000": [
+      2972,
+      1039
+    ],
+    "uv_1280": [
+      951.04,
+      332.66
+    ],
+    "sdz_m": [
+      11.484,
+      0.563,
+      80.998
+    ],
+    "nominal_px": [
+      950.204,
+      341.995
+    ],
+    "error_nominal": 9.37,
+    "conjunto_px": [
+      950.392,
+      343.002
+    ],
+    "error_conjunto": 10.36,
+    "propuesta_s_z_m": [
+      11.502,
+      81.1331
+    ],
+    "cambio_s_z_cm": [
+      1.8,
+      13.5
+    ],
+    "rango_s_z_cm": [
+      1.5,
+      6.2
+    ],
+    "nota": "Primer borde oscuro de la tapa."
+  },
+  {
+    "nombre": "centro_cubierta_I",
+    "grupo": "faroles",
+    "uv_4000": [
+      917,
+      1103
+    ],
+    "uv_1280": [
+      293.44,
+      353.14
+    ],
+    "sdz_m": [
+      3.217,
+      0.563,
+      80.793
+    ],
+    "nominal_px": [
+      290.48,
+      360.531
+    ],
+    "error_nominal": 7.96,
+    "conjunto_px": [
+      290.637,
+      361.018
+    ],
+    "error_conjunto": 8.36,
+    "propuesta_s_z_m": [
+      3.2457,
+      80.8903
+    ],
+    "cambio_s_z_cm": [
+      2.9,
+      9.7
+    ],
+    "rango_s_z_cm": [
+      2.6,
+      2.6
+    ],
+    "nota": "Centro aparente de las esquinas de la cubierta."
+  },
+  {
+    "nombre": "centro_cubierta_D",
+    "grupo": "faroles",
+    "uv_4000": [
+      2981,
+      1103
+    ],
+    "uv_1280": [
+      953.92,
+      353.14
+    ],
+    "sdz_m": [
+      11.484,
+      0.563,
+      80.793
+    ],
+    "nominal_px": [
+      951.336,
+      357.763
+    ],
+    "error_nominal": 5.3,
+    "conjunto_px": [
+      951.489,
+      358.77
+    ],
+    "error_conjunto": 6.13,
+    "propuesta_s_z_m": [
+      11.5211,
+      80.866
+    ],
+    "cambio_s_z_cm": [
+      3.7,
+      7.3
+    ],
+    "rango_s_z_cm": [
+      1.5,
+      6.3
+    ],
+    "nota": "Centro aparente de las esquinas de la cubierta."
+  },
+  {
+    "nombre": "apoyo_inferior_I",
+    "grupo": "faroles",
+    "uv_4000": [
+      965,
+      1330
+    ],
+    "uv_1280": [
+      308.8,
+      425.78
+    ],
+    "sdz_m": [
+      3.217,
+      0.084,
+      79.988
+    ],
+    "nominal_px": [
+      300.403,
+      429.489
+    ],
+    "error_nominal": 9.18,
+    "conjunto_px": [
+      300.525,
+      429.903
+    ],
+    "error_conjunto": 9.25,
+    "propuesta_s_z_m": [
+      3.3167,
+      80.0392
+    ],
+    "cambio_s_z_cm": [
+      10.0,
+      5.1
+    ],
+    "rango_s_z_cm": [
+      2.4,
+      0.7
+    ],
+    "nota": "Extremo inferior de la ménsula junto a la pared."
+  },
+  {
+    "nombre": "apoyo_inferior_D",
+    "grupo": "faroles",
+    "uv_4000": [
+      2930,
+      1313
+    ],
+    "uv_1280": [
+      937.6,
+      420.34
+    ],
+    "sdz_m": [
+      11.484,
+      0.084,
+      79.988
+    ],
+    "nominal_px": [
+      940.438,
+      423.756
+    ],
+    "error_nominal": 4.44,
+    "conjunto_px": [
+      940.346,
+      424.53
+    ],
+    "error_conjunto": 5.01,
+    "propuesta_s_z_m": [
+      11.4506,
+      80.0437
+    ],
+    "cambio_s_z_cm": [
+      -3.3,
+      5.6
+    ],
+    "rango_s_z_cm": [
+      1.9,
+      4.2
+    ],
+    "nota": "Extremo inferior de la ménsula junto a la pared."
+  },
+  {
+    "nombre": "pasamanos_I",
+    "grupo": "balcon",
+    "uv_4000": [
+      1619,
+      839
+    ],
+    "uv_1280": [
+      518.08,
+      268.66
+    ],
+    "sdz_m": [
+      5.985,
+      0.757,
+      82.078
+    ],
+    "nominal_px": [
+      518.293,
+      254.934
+    ],
+    "error_nominal": 13.73,
+    "conjunto_px": [
+      518.847,
+      255.487
+    ],
+    "error_conjunto": 13.2,
+    "propuesta_s_z_m": [
+      5.977,
+      81.9098
+    ],
+    "cambio_s_z_cm": [
+      -0.8,
+      -16.8
+    ],
+    "rango_s_z_cm": [
+      1.3,
+      3.7
+    ],
+    "nota": "Esquina prolongada al eje del montante tras las banderas."
+  },
+  {
+    "nombre": "pasamanos_D",
+    "grupo": "balcon",
+    "uv_4000": [
+      2330,
+      840
+    ],
+    "uv_1280": [
+      745.6,
+      268.98
+    ],
+    "sdz_m": [
+      8.731,
+      0.757,
+      82.078
+    ],
+    "nominal_px": [
+      737.489,
+      255.625
+    ],
+    "error_nominal": 15.63,
+    "conjunto_px": [
+      738.143,
+      256.432
+    ],
+    "error_conjunto": 14.6,
+    "propuesta_s_z_m": [
+      8.8207,
+      81.9155
+    ],
+    "cambio_s_z_cm": [
+      9.0,
+      -16.2
+    ],
+    "rango_s_z_cm": [
+      1.9,
+      5.0
+    ],
+    "nota": "Esquina prolongada al eje del montante tras las banderas."
+  },
+  {
+    "nombre": "borde_superior_I",
+    "grupo": "balcon",
+    "uv_4000": [
+      1595,
+      1091
+    ],
+    "uv_1280": [
+      510.4,
+      349.3
+    ],
+    "sdz_m": [
+      5.864,
+      0.84,
+      81.038
+    ],
+    "nominal_px": [
+      506.931,
+      336.052
+    ],
+    "error_nominal": 13.69,
+    "conjunto_px": [
+      507.508,
+      336.793
+    ],
+    "error_conjunto": 12.84,
+    "propuesta_s_z_m": [
+      5.9003,
+      80.8843
+    ],
+    "cambio_s_z_cm": [
+      3.6,
+      -15.4
+    ],
+    "rango_s_z_cm": [
+      1.6,
+      5.0
+    ],
+    "nota": "Extremos delanteros del canto superior."
+  },
+  {
+    "nombre": "borde_superior_D",
+    "grupo": "balcon",
+    "uv_4000": [
+      2348,
+      1090
+    ],
+    "uv_1280": [
+      751.36,
+      348.98
+    ],
+    "sdz_m": [
+      8.852,
+      0.84,
+      81.038
+    ],
+    "nominal_px": [
+      751.031,
+      335.432
+    ],
+    "error_nominal": 13.55,
+    "conjunto_px": [
+      751.62,
+      336.384
+    ],
+    "error_conjunto": 12.6,
+    "propuesta_s_z_m": [
+      8.8435,
+      80.8805
+    ],
+    "cambio_s_z_cm": [
+      -0.8,
+      -15.8
+    ],
+    "rango_s_z_cm": [
+      1.0,
+      6.3
+    ],
+    "nota": "Extremos delanteros del canto superior."
+  },
+  {
+    "nombre": "borde_inferior_I",
+    "grupo": "balcon",
+    "uv_4000": [
+      1604,
+      1167
+    ],
+    "uv_1280": [
+      513.28,
+      373.62
+    ],
+    "sdz_m": [
+      5.875,
+      0.805,
+      80.66
+    ],
+    "nominal_px": [
+      507.786,
+      367.311
+    ],
+    "error_nominal": 8.37,
+    "conjunto_px": [
+      508.358,
+      368.083
+    ],
+    "error_conjunto": 7.41,
+    "propuesta_s_z_m": [
+      5.9347,
+      80.5922
+    ],
+    "cambio_s_z_cm": [
+      6.0,
+      -6.8
+    ],
+    "rango_s_z_cm": [
+      1.5,
+      4.9
+    ],
+    "nota": "Rincones de la faja inferior sobre el intradós."
+  },
+  {
+    "nombre": "borde_inferior_D",
+    "grupo": "balcon",
+    "uv_4000": [
+      2339,
+      1163
+    ],
+    "uv_1280": [
+      748.48,
+      372.34
+    ],
+    "sdz_m": [
+      8.841,
+      0.805,
+      80.66
+    ],
+    "nominal_px": [
+      750.659,
+      366.163
+    ],
+    "error_nominal": 6.55,
+    "conjunto_px": [
+      751.204,
+      367.118
+    ],
+    "error_conjunto": 5.89,
+    "propuesta_s_z_m": [
+      8.805,
+      80.5953
+    ],
+    "cambio_s_z_cm": [
+      -3.6,
+      -6.5
+    ],
+    "rango_s_z_cm": [
+      0.9,
+      6.2
+    ],
+    "nota": "Rincones de la faja inferior sobre el intradós."
+  },
+  {
+    "nombre": "pie_mensula_I",
+    "grupo": "balcon",
+    "uv_4000": [
+      1648,
+      1393
+    ],
+    "uv_1280": [
+      527.36,
+      445.94
+    ],
+    "sdz_m": [
+      6.063,
+      0.16,
+      79.81
+    ],
+    "nominal_px": [
+      526.792,
+      440.997
+    ],
+    "error_nominal": 4.98,
+    "conjunto_px": [
+      527.189,
+      441.573
+    ],
+    "error_conjunto": 4.37,
+    "propuesta_s_z_m": [
+      6.0656,
+      79.7547
+    ],
+    "cambio_s_z_cm": [
+      0.3,
+      -5.5
+    ],
+    "rango_s_z_cm": [
+      1.0,
+      2.0
+    ],
+    "nota": "Medio del arranque labrado."
+  },
+  {
+    "nombre": "pie_mensula_D",
+    "grupo": "balcon",
+    "uv_4000": [
+      2281,
+      1386
+    ],
+    "uv_1280": [
+      729.92,
+      443.7
+    ],
+    "sdz_m": [
+      8.653,
+      0.16,
+      79.81
+    ],
+    "nominal_px": [
+      729.09,
+      438.993
+    ],
+    "error_nominal": 4.78,
+    "conjunto_px": [
+      729.394,
+      439.673
+    ],
+    "error_conjunto": 4.06,
+    "propuesta_s_z_m": [
+      8.6583,
+      79.7582
+    ],
+    "cambio_s_z_cm": [
+      0.5,
+      -5.2
+    ],
+    "rango_s_z_cm": [
+      1.1,
+      3.2
+    ],
+    "nota": "Medio del arranque labrado."
+  },
+  {
+    "nombre": "sup_escudo_I",
+    "grupo": "heraldica",
+    "uv_4000": [
+      1608,
+      586
+    ],
+    "uv_1280": [
+      514.56,
+      187.7
+    ],
+    "sdz_m": [
+      5.886,
+      0.052,
+      83.31
+    ],
+    "nominal_px": [
+      516.003,
+      180.893
+    ],
+    "error_nominal": 6.96,
+    "conjunto_px": [
+      516.349,
+      180.956
+    ],
+    "error_conjunto": 6.98,
+    "propuesta_s_z_m": [
+      5.863,
+      83.2151
+    ],
+    "cambio_s_z_cm": [
+      -2.3,
+      -9.5
+    ],
+    "rango_s_z_cm": [
+      1.3,
+      1.8
+    ],
+    "nota": "Mitad de la arista sin leer el blasón."
+  },
+  {
+    "nombre": "sup_escudo_D",
+    "grupo": "heraldica",
+    "uv_4000": [
+      2293,
+      589
+    ],
+    "uv_1280": [
+      733.76,
+      188.66
+    ],
+    "sdz_m": [
+      8.83,
+      0.052,
+      83.31
+    ],
+    "nominal_px": [
+      732.967,
+      182.704
+    ],
+    "error_nominal": 6.01,
+    "conjunto_px": [
+      733.5,
+      183.084
+    ],
+    "error_conjunto": 5.58,
+    "propuesta_s_z_m": [
+      8.8312,
+      83.2305
+    ],
+    "cambio_s_z_cm": [
+      0.1,
+      -8.0
+    ],
+    "rango_s_z_cm": [
+      3.4,
+      0.9
+    ],
+    "nota": "Mitad de la arista sin leer el blasón."
+  },
+  {
+    "nombre": "inf_escudo_I",
+    "grupo": "heraldica",
+    "uv_4000": [
+      1608,
+      815
+    ],
+    "uv_1280": [
+      514.56,
+      260.98
+    ],
+    "sdz_m": [
+      5.886,
+      0.052,
+      82.351
+    ],
+    "nominal_px": [
+      515.342,
+      249.833
+    ],
+    "error_nominal": 11.17,
+    "conjunto_px": [
+      515.692,
+      250.084
+    ],
+    "error_conjunto": 10.95,
+    "propuesta_s_z_m": [
+      5.8725,
+      82.202
+    ],
+    "cambio_s_z_cm": [
+      -1.4,
+      -14.9
+    ],
+    "rango_s_z_cm": [
+      1.2,
+      0.5
+    ],
+    "nota": "El paño de la bandera puede ocultar la punta."
+  },
+  {
+    "nombre": "inf_escudo_D",
+    "grupo": "heraldica",
+    "uv_4000": [
+      2293,
+      818
+    ],
+    "uv_1280": [
+      733.76,
+      261.94
+    ],
+    "sdz_m": [
+      8.83,
+      0.052,
+      82.351
+    ],
+    "nominal_px": [
+      735.153,
+      250.604
+    ],
+    "error_nominal": 11.42,
+    "conjunto_px": [
+      735.616,
+      251.12
+    ],
+    "error_conjunto": 10.98,
+    "propuesta_s_z_m": [
+      8.8002,
+      82.2006
+    ],
+    "cambio_s_z_cm": [
+      -3.0,
+      -15.0
+    ],
+    "rango_s_z_cm": [
+      2.2,
+      1.6
+    ],
+    "nota": "El paño de la bandera puede ocultar la punta."
+  },
+  {
+    "nombre": "asiento_I",
+    "grupo": "asientos",
+    "uv_4000": [
+      946,
+      1956
+    ],
+    "uv_1280": [
+      302.72,
+      626.1
+    ],
+    "sdz_m": [
+      3.237,
+      0.395,
+      77.71237
+    ],
+    "nominal_px": [
+      283.956,
+      619.683
+    ],
+    "error_nominal": 19.83,
+    "conjunto_px": [
+      284.374,
+      620.307
+    ],
+    "error_conjunto": 19.24,
+    "propuesta_s_z_m": [
+      3.4526,
+      77.6413
+    ],
+    "cambio_s_z_cm": [
+      21.6,
+      -7.1
+    ],
+    "rango_s_z_cm": [
+      5.2,
+      2.8
+    ],
+    "nota": "Mitad del plano de asiento y no del frente de la pieza."
+  },
+  {
+    "nombre": "asiento_D",
+    "grupo": "asientos",
+    "uv_4000": [
+      3014,
+      1910
+    ],
+    "uv_1280": [
+      964.48,
+      611.38
+    ],
+    "sdz_m": [
+      11.474,
+      0.392,
+      77.64105
+    ],
+    "nominal_px": [
+      962.77,
+      610.606
+    ],
+    "error_nominal": 1.88,
+    "conjunto_px": [
+      962.3,
+      611.168
+    ],
+    "error_conjunto": 2.19,
+    "propuesta_s_z_m": [
+      11.5016,
+      77.6379
+    ],
+    "cambio_s_z_cm": [
+      2.8,
+      -0.3
+    ],
+    "rango_s_z_cm": [
+      7.6,
+      2.8
+    ],
+    "nota": "Mitad del plano de asiento y no del frente de la pieza."
+  },
+  {
+    "nombre": "labio_I",
+    "grupo": "jardineras",
+    "uv_4000": [
+      1481,
+      1963
+    ],
+    "uv_1280": [
+      473.92,
+      628.34
+    ],
+    "sdz_m": [
+      5.319,
+      0.69,
+      77.78002
+    ],
+    "nominal_px": [
+      458.039,
+      613.273
+    ],
+    "error_nominal": 21.89,
+    "conjunto_px": [
+      458.625,
+      614.013
+    ],
+    "error_conjunto": 20.96,
+    "propuesta_s_z_m": [
+      5.4983,
+      77.6147
+    ],
+    "cambio_s_z_cm": [
+      17.9,
+      -16.5
+    ],
+    "rango_s_z_cm": [
+      2.1,
+      3.3
+    ],
+    "nota": "Centro aparente de la elipse en la arista superior."
+  },
+  {
+    "nombre": "labio_D",
+    "grupo": "jardineras",
+    "uv_4000": [
+      2472,
+      1941
+    ],
+    "uv_1280": [
+      791.04,
+      621.3
+    ],
+    "sdz_m": [
+      9.287,
+      0.704,
+      77.7492
+    ],
+    "nominal_px": [
+      794.442,
+      608.736
+    ],
+    "error_nominal": 13.02,
+    "conjunto_px": [
+      794.591,
+      609.454
+    ],
+    "error_conjunto": 12.37,
+    "propuesta_s_z_m": [
+      9.2385,
+      77.6136
+    ],
+    "cambio_s_z_cm": [
+      -4.8,
+      -13.6
+    ],
+    "rango_s_z_cm": [
+      4.6,
+      3.6
+    ],
+    "nota": "Centro aparente de la elipse en la arista superior."
+  },
+  {
+    "nombre": "maceta_I",
+    "grupo": "tiestos",
+    "uv_4000": [
+      1670,
+      1022
+    ],
+    "uv_1280": [
+      534.4,
+      327.22
+    ],
+    "sdz_m": [
+      6.254,
+      0.523,
+      81.309
+    ],
+    "nominal_px": [
+      540.843,
+      319.446
+    ],
+    "error_nominal": 10.1,
+    "conjunto_px": [
+      541.352,
+      320.053
+    ],
+    "error_conjunto": 9.98,
+    "propuesta_s_z_m": [
+      6.1677,
+      81.2175
+    ],
+    "cambio_s_z_cm": [
+      -8.6,
+      -9.2
+    ],
+    "rango_s_z_cm": [
+      1.2,
+      3.5
+    ],
+    "nota": "Bocas detrás de la baranda, ocultación parcial."
+  },
+  {
+    "nombre": "maceta_D",
+    "grupo": "tiestos",
+    "uv_4000": [
+      2260,
+      1023
+    ],
+    "uv_1280": [
+      723.2,
+      327.54
+    ],
+    "sdz_m": [
+      8.462,
+      0.523,
+      81.309
+    ],
+    "nominal_px": [
+      715.282,
+      319.206
+    ],
+    "error_nominal": 11.5,
+    "conjunto_px": [
+      715.815,
+      319.976
+    ],
+    "error_conjunto": 10.57,
+    "propuesta_s_z_m": [
+      8.554,
+      81.2109
+    ],
+    "cambio_s_z_cm": [
+      9.2,
+      -9.8
+    ],
+    "rango_s_z_cm": [
+      1.0,
+      4.6
+    ],
+    "nota": "Bocas detrás de la baranda, ocultación parcial."
+  },
+  {
+    "nombre": "asta_I",
+    "grupo": "mastiles",
+    "uv_4000": [
+      1632,
+      397
+    ],
+    "uv_1280": [
+      522.24,
+      127.22
+    ],
+    "sdz_m": [
+      5.896,
+      0.959,
+      83.916
+    ],
+    "nominal_px": [
+      511.086,
+      108.224
+    ],
+    "error_nominal": 22.03,
+    "conjunto_px": [
+      511.672,
+      108.39
+    ],
+    "error_conjunto": 21.59,
+    "propuesta_s_z_m": [
+      6.0291,
+      83.6694
+    ],
+    "cambio_s_z_cm": [
+      13.3,
+      -24.7
+    ],
+    "rango_s_z_cm": [
+      1.4,
+      1.6
+    ],
+    "nota": "Tapa del asta. La inclinación y la sujeción son provisionales."
+  },
+  {
+    "nombre": "asta_C",
+    "grupo": "mastiles",
+    "uv_4000": [
+      1868,
+      342
+    ],
+    "uv_1280": [
+      597.76,
+      109.62
+    ],
+    "sdz_m": [
+      7.251,
+      0.959,
+      84.099
+    ],
+    "nominal_px": [
+      619.165,
+      96.054
+    ],
+    "error_nominal": 25.34,
+    "conjunto_px": [
+      619.935,
+      96.356
+    ],
+    "error_conjunto": 25.84,
+    "propuesta_s_z_m": [
+      6.9703,
+      83.917
+    ],
+    "cambio_s_z_cm": [
+      -28.1,
+      -18.2
+    ],
+    "rango_s_z_cm": [
+      2.5,
+      1.9
+    ],
+    "nota": "Tapa del asta. La inclinación y la sujeción son provisionales."
+  },
+  {
+    "nombre": "asta_D",
+    "grupo": "mastiles",
+    "uv_4000": [
+      2294,
+      376
+    ],
+    "uv_1280": [
+      734.08,
+      120.5
+    ],
+    "sdz_m": [
+      8.606,
+      0.959,
+      83.899
+    ],
+    "nominal_px": [
+      725.939,
+      112.371
+    ],
+    "error_nominal": 11.5,
+    "conjunto_px": [
+      726.794,
+      112.91
+    ],
+    "error_conjunto": 10.52,
+    "propuesta_s_z_m": [
+      8.6963,
+      83.7985
+    ],
+    "cambio_s_z_cm": [
+      9.0,
+      -10.1
+    ],
+    "rango_s_z_cm": [
+      4.2,
+      2.1
+    ],
+    "nota": "Tapa del asta. La inclinación y la sujeción son provisionales."
+  },
+  {
+    "nombre": "reja_1_I",
+    "grupo": "barandillas",
+    "uv_4000": [
+      524,
+      887
+    ],
+    "uv_1280": [
+      167.68,
+      284.02
+    ],
+    "sdz_m": [
+      1.3815,
+      0.027,
+      81.886
+    ],
+    "nominal_px": [
+      163.665,
+      284.006
+    ],
+    "error_nominal": 4.01,
+    "conjunto_px": [
+      163.173,
+      283.946
+    ],
+    "error_conjunto": 4.51,
+    "propuesta_s_z_m": [
+      1.4377,
+      81.8851
+    ],
+    "cambio_s_z_cm": [
+      5.6,
+      -0.1
+    ],
+    "rango_s_z_cm": [
+      1.1,
+      1.4
+    ],
+    "nota": "Eje del pasamanos sobre las jambas."
+  },
+  {
+    "nombre": "reja_1_D",
+    "grupo": "barandillas",
+    "uv_4000": [
+      797,
+      890
+    ],
+    "uv_1280": [
+      255.04,
+      284.98
+    ],
+    "sdz_m": [
+      2.5085,
+      0.027,
+      81.886
+    ],
+    "nominal_px": [
+      253.228,
+      284.103
+    ],
+    "error_nominal": 2.01,
+    "conjunto_px": [
+      253.033,
+      284.14
+    ],
+    "error_conjunto": 2.18,
+    "propuesta_s_z_m": [
+      2.5344,
+      81.8749
+    ],
+    "cambio_s_z_cm": [
+      2.6,
+      -1.1
+    ],
+    "rango_s_z_cm": [
+      1.0,
+      1.0
+    ],
+    "nota": "Eje del pasamanos sobre las jambas."
+  },
+  {
+    "nombre": "reja_2_I",
+    "grupo": "barandillas",
+    "uv_4000": [
+      1156,
+      893
+    ],
+    "uv_1280": [
+      369.92,
+      285.94
+    ],
+    "sdz_m": [
+      3.982,
+      0.027,
+      81.886
+    ],
+    "nominal_px": [
+      368.683,
+      284.229
+    ],
+    "error_nominal": 2.11,
+    "conjunto_px": [
+      368.787,
+      284.39
+    ],
+    "error_conjunto": 1.92,
+    "propuesta_s_z_m": [
+      3.9973,
+      81.8653
+    ],
+    "cambio_s_z_cm": [
+      1.5,
+      -2.1
+    ],
+    "rango_s_z_cm": [
+      0.9,
+      0.5
+    ],
+    "nota": "Eje del pasamanos sobre las jambas."
+  },
+  {
+    "nombre": "reja_2_D",
+    "grupo": "barandillas",
+    "uv_4000": [
+      1421,
+      895
+    ],
+    "uv_1280": [
+      454.72,
+      286.58
+    ],
+    "sdz_m": [
+      5.086,
+      0.027,
+      81.886
+    ],
+    "nominal_px": [
+      453.99,
+      284.321
+    ],
+    "error_nominal": 2.37,
+    "conjunto_px": [
+      454.253,
+      284.574
+    ],
+    "error_conjunto": 2.06,
+    "propuesta_s_z_m": [
+      5.0926,
+      81.859
+    ],
+    "cambio_s_z_cm": [
+      0.7,
+      -2.7
+    ],
+    "rango_s_z_cm": [
+      1.1,
+      0.4
+    ],
+    "nota": "Eje del pasamanos sobre las jambas."
+  },
+  {
+    "nombre": "reja_4_I",
+    "grupo": "barandillas",
+    "uv_4000": [
+      2476,
+      896
+    ],
+    "uv_1280": [
+      792.32,
+      286.9
+    ],
+    "sdz_m": [
+      9.6085,
+      0.027,
+      81.886
+    ],
+    "nominal_px": [
+      793.15,
+      284.69
+    ],
+    "error_nominal": 2.36,
+    "conjunto_px": [
+      793.533,
+      285.307
+    ],
+    "error_conjunto": 2.0,
+    "propuesta_s_z_m": [
+      9.591,
+      81.8639
+    ],
+    "cambio_s_z_cm": [
+      -1.7,
+      -2.2
+    ],
+    "rango_s_z_cm": [
+      1.9,
+      2.3
+    ],
+    "nota": "Eje del pasamanos sobre las jambas."
+  },
+  {
+    "nombre": "reja_4_D",
+    "grupo": "barandillas",
+    "uv_4000": [
+      2720,
+      895
+    ],
+    "uv_1280": [
+      870.4,
+      286.58
+    ],
+    "sdz_m": [
+      10.7075,
+      0.027,
+      81.886
+    ],
+    "nominal_px": [
+      873.156,
+      284.776
+    ],
+    "error_nominal": 3.29,
+    "conjunto_px": [
+      873.448,
+      285.48
+    ],
+    "error_conjunto": 3.24,
+    "propuesta_s_z_m": [
+      10.6645,
+      81.8706
+    ],
+    "cambio_s_z_cm": [
+      -4.3,
+      -1.5
+    ],
+    "rango_s_z_cm": [
+      2.1,
+      2.8
+    ],
+    "nota": "Eje del pasamanos sobre las jambas."
+  },
+  {
+    "nombre": "reja_5_I",
+    "grupo": "barandillas",
+    "uv_4000": [
+      3042,
+      895
+    ],
+    "uv_1280": [
+      973.44,
+      286.58
+    ],
+    "sdz_m": [
+      12.1535,
+      0.027,
+      81.886
+    ],
+    "nominal_px": [
+      977.038,
+      284.889
+    ],
+    "error_nominal": 3.98,
+    "conjunto_px": [
+      977.144,
+      285.704
+    ],
+    "error_conjunto": 3.81,
+    "propuesta_s_z_m": [
+      12.1005,
+      81.8736
+    ],
+    "cambio_s_z_cm": [
+      -5.3,
+      -1.2
+    ],
+    "rango_s_z_cm": [
+      2.3,
+      3.4
+    ],
+    "nota": "Eje del pasamanos sobre las jambas."
+  },
+  {
+    "nombre": "reja_5_D",
+    "grupo": "barandillas",
+    "uv_4000": [
+      3287,
+      896
+    ],
+    "uv_1280": [
+      1051.84,
+      286.9
+    ],
+    "sdz_m": [
+      13.2725,
+      0.027,
+      81.886
+    ],
+    "nominal_px": [
+      1056.368,
+      284.975
+    ],
+    "error_nominal": 4.92,
+    "conjunto_px": [
+      1056.281,
+      285.875
+    ],
+    "error_conjunto": 4.56,
+    "propuesta_s_z_m": [
+      13.208,
+      81.8714
+    ],
+    "cambio_s_z_cm": [
+      -6.4,
+      -1.5
+    ],
+    "rango_s_z_cm": [
+      2.9,
+      3.9
+    ],
+    "nota": "Eje del pasamanos sobre las jambas."
+  },
+  {
+    "nombre": "V01_IT",
+    "grupo": "vanos",
+    "uv_4000": [
+      475,
+      1359
+    ],
+    "uv_1280": [
+      152.0,
+      435.06
+    ],
+    "sdz_m": [
+      1.3975,
+      0.0,
+      79.97
+    ],
+    "nominal_px": [
+      154.78,
+      432.757
+    ],
+    "error_nominal": 3.61,
+    "conjunto_px": [
+      154.53,
+      433.062
+    ],
+    "error_conjunto": 3.22,
+    "propuesta_s_z_m": [
+      1.3685,
+      79.9452
+    ],
+    "cambio_s_z_cm": [
+      -2.9,
+      -2.5
+    ],
+    "rango_s_z_cm": [
+      3.9,
+      1.2
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V01_DT",
+    "grupo": "vanos",
+    "uv_4000": [
+      764,
+      1354
+    ],
+    "uv_1280": [
+      244.48,
+      433.46
+    ],
+    "sdz_m": [
+      2.4925,
+      0.0,
+      79.97
+    ],
+    "nominal_px": [
+      244.068,
+      431.945
+    ],
+    "error_nominal": 1.57,
+    "conjunto_px": [
+      244.051,
+      432.298
+    ],
+    "error_conjunto": 1.24,
+    "propuesta_s_z_m": [
+      2.4986,
+      79.9553
+    ],
+    "cambio_s_z_cm": [
+      0.6,
+      -1.5
+    ],
+    "rango_s_z_cm": [
+      3.0,
+      0.7
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V01_DB",
+    "grupo": "vanos",
+    "uv_4000": [
+      730,
+      1871
+    ],
+    "uv_1280": [
+      233.6,
+      598.9
+    ],
+    "sdz_m": [
+      2.4925,
+      0.0,
+      77.954
+    ],
+    "nominal_px": [
+      234.366,
+      596.087
+    ],
+    "error_nominal": 2.92,
+    "conjunto_px": [
+      234.571,
+      596.555
+    ],
+    "error_conjunto": 2.54,
+    "propuesta_s_z_m": [
+      2.4825,
+      77.9262
+    ],
+    "cambio_s_z_cm": [
+      -1.0,
+      -2.8
+    ],
+    "rango_s_z_cm": [
+      5.5,
+      3.3
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V01_IB",
+    "grupo": "vanos",
+    "uv_4000": [
+      455,
+      1878
+    ],
+    "uv_1280": [
+      145.6,
+      601.14
+    ],
+    "sdz_m": [
+      1.3975,
+      0.0,
+      77.954
+    ],
+    "nominal_px": [
+      142.308,
+      597.962
+    ],
+    "error_nominal": 4.58,
+    "conjunto_px": [
+      142.343,
+      598.434
+    ],
+    "error_conjunto": 4.23,
+    "propuesta_s_z_m": [
+      1.4383,
+      77.9211
+    ],
+    "cambio_s_z_cm": [
+      4.1,
+      -3.3
+    ],
+    "rango_s_z_cm": [
+      7.0,
+      3.8
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V02_IT",
+    "grupo": "vanos",
+    "uv_4000": [
+      1131,
+      1347
+    ],
+    "uv_1280": [
+      361.92,
+      431.22
+    ],
+    "sdz_m": [
+      3.99,
+      0.0,
+      79.97
+    ],
+    "nominal_px": [
+      364.424,
+      430.851
+    ],
+    "error_nominal": 2.53,
+    "conjunto_px": [
+      364.633,
+      431.269
+    ],
+    "error_conjunto": 2.71,
+    "propuesta_s_z_m": [
+      3.956,
+      79.9709
+    ],
+    "cambio_s_z_cm": [
+      -3.4,
+      0.1
+    ],
+    "rango_s_z_cm": [
+      2.1,
+      0.6
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V02_DT",
+    "grupo": "vanos",
+    "uv_4000": [
+      1407,
+      1344
+    ],
+    "uv_1280": [
+      450.24,
+      430.26
+    ],
+    "sdz_m": [
+      5.078,
+      0.0,
+      79.97
+    ],
+    "nominal_px": [
+      450.625,
+      430.067
+    ],
+    "error_nominal": 0.43,
+    "conjunto_px": [
+      450.933,
+      430.532
+    ],
+    "error_conjunto": 0.74,
+    "propuesta_s_z_m": [
+      5.0691,
+      79.9736
+    ],
+    "cambio_s_z_cm": [
+      -0.9,
+      0.4
+    ],
+    "rango_s_z_cm": [
+      1.5,
+      1.0
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V02_DB",
+    "grupo": "vanos",
+    "uv_4000": [
+      1395,
+      1849
+    ],
+    "uv_1280": [
+      446.4,
+      591.86
+    ],
+    "sdz_m": [
+      5.078,
+      0.0,
+      77.954
+    ],
+    "nominal_px": [
+      447.203,
+      591.75
+    ],
+    "error_nominal": 0.81,
+    "conjunto_px": [
+      447.575,
+      592.214
+    ],
+    "error_conjunto": 1.23,
+    "propuesta_s_z_m": [
+      5.0634,
+      77.9586
+    ],
+    "cambio_s_z_cm": [
+      -1.5,
+      0.5
+    ],
+    "rango_s_z_cm": [
+      2.1,
+      2.0
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V02_IB",
+    "grupo": "vanos",
+    "uv_4000": [
+      1116,
+      1859
+    ],
+    "uv_1280": [
+      357.12,
+      595.06
+    ],
+    "sdz_m": [
+      3.99,
+      0.0,
+      77.954
+    ],
+    "nominal_px": [
+      358.404,
+      593.559
+    ],
+    "error_nominal": 1.98,
+    "conjunto_px": [
+      358.744,
+      594.024
+    ],
+    "error_conjunto": 1.93,
+    "propuesta_s_z_m": [
+      3.9707,
+      77.9419
+    ],
+    "cambio_s_z_cm": [
+      -1.9,
+      -1.2
+    ],
+    "rango_s_z_cm": [
+      3.5,
+      2.5
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V03_IT",
+    "grupo": "vanos",
+    "uv_4000": [
+      1759,
+      1338
+    ],
+    "uv_1280": [
+      562.88,
+      428.34
+    ],
+    "sdz_m": [
+      6.519,
+      0.0,
+      79.97
+    ],
+    "nominal_px": [
+      563.218,
+      429.044
+    ],
+    "error_nominal": 0.78,
+    "conjunto_px": [
+      563.577,
+      429.571
+    ],
+    "error_conjunto": 1.41,
+    "propuesta_s_z_m": [
+      6.51,
+      79.986
+    ],
+    "cambio_s_z_cm": [
+      -0.9,
+      1.6
+    ],
+    "rango_s_z_cm": [
+      0.7,
+      1.6
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V03_DT",
+    "grupo": "vanos",
+    "uv_4000": [
+      2162,
+      1334
+    ],
+    "uv_1280": [
+      691.84,
+      427.06
+    ],
+    "sdz_m": [
+      8.197,
+      0.0,
+      79.97
+    ],
+    "nominal_px": [
+      692.119,
+      427.872
+    ],
+    "error_nominal": 0.86,
+    "conjunto_px": [
+      692.427,
+      428.471
+    ],
+    "error_conjunto": 1.53,
+    "propuesta_s_z_m": [
+      8.1897,
+      79.9885
+    ],
+    "cambio_s_z_cm": [
+      -0.7,
+      1.9
+    ],
+    "rango_s_z_cm": [
+      0.6,
+      2.4
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V03_DB",
+    "grupo": "vanos",
+    "uv_4000": [
+      2175,
+      2006
+    ],
+    "uv_1280": [
+      696.0,
+      642.1
+    ],
+    "sdz_m": [
+      8.197,
+      0.0,
+      77.297
+    ],
+    "nominal_px": [
+      697.058,
+      640.463
+    ],
+    "error_nominal": 1.95,
+    "conjunto_px": [
+      697.181,
+      640.828
+    ],
+    "error_conjunto": 1.74,
+    "propuesta_s_z_m": [
+      8.1817,
+      77.2819
+    ],
+    "cambio_s_z_cm": [
+      -1.5,
+      -1.5
+    ],
+    "rango_s_z_cm": [
+      3.2,
+      2.0
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V03_IB",
+    "grupo": "vanos",
+    "uv_4000": [
+      1757,
+      2016
+    ],
+    "uv_1280": [
+      562.24,
+      645.3
+    ],
+    "sdz_m": [
+      6.519,
+      0.0,
+      77.297
+    ],
+    "nominal_px": [
+      563.118,
+      643.704
+    ],
+    "error_nominal": 1.82,
+    "conjunto_px": [
+      563.439,
+      644.09
+    ],
+    "error_conjunto": 1.7,
+    "propuesta_s_z_m": [
+      6.5041,
+      77.2828
+    ],
+    "cambio_s_z_cm": [
+      -1.5,
+      -1.4
+    ],
+    "rango_s_z_cm": [
+      0.7,
+      2.8
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V04_IT",
+    "grupo": "vanos",
+    "uv_4000": [
+      2499,
+      1330
+    ],
+    "uv_1280": [
+      799.68,
+      425.78
+    ],
+    "sdz_m": [
+      9.605,
+      0.0,
+      79.97
+    ],
+    "nominal_px": [
+      798.488,
+      426.905
+    ],
+    "error_nominal": 1.64,
+    "conjunto_px": [
+      798.666,
+      427.564
+    ],
+    "error_conjunto": 2.05,
+    "propuesta_s_z_m": [
+      9.6195,
+      79.9934
+    ],
+    "cambio_s_z_cm": [
+      1.5,
+      2.3
+    ],
+    "rango_s_z_cm": [
+      1.3,
+      3.0
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V04_DT",
+    "grupo": "vanos",
+    "uv_4000": [
+      2755,
+      1332
+    ],
+    "uv_1280": [
+      881.6,
+      426.42
+    ],
+    "sdz_m": [
+      10.711,
+      0.0,
+      79.97
+    ],
+    "nominal_px": [
+      880.922,
+      426.155
+    ],
+    "error_nominal": 0.73,
+    "conjunto_px": [
+      880.945,
+      426.862
+    ],
+    "error_conjunto": 0.79,
+    "propuesta_s_z_m": [
+      10.7202,
+      79.9758
+    ],
+    "cambio_s_z_cm": [
+      0.9,
+      0.6
+    ],
+    "rango_s_z_cm": [
+      1.7,
+      3.5
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V04_DB",
+    "grupo": "vanos",
+    "uv_4000": [
+      2789,
+      1815
+    ],
+    "uv_1280": [
+      892.48,
+      580.98
+    ],
+    "sdz_m": [
+      10.711,
+      0.0,
+      77.954
+    ],
+    "nominal_px": [
+      889.997,
+      582.728
+    ],
+    "error_nominal": 3.04,
+    "conjunto_px": [
+      889.715,
+      583.205
+    ],
+    "error_conjunto": 3.55,
+    "propuesta_s_z_m": [
+      10.749,
+      77.9812
+    ],
+    "cambio_s_z_cm": [
+      3.8,
+      2.7
+    ],
+    "rango_s_z_cm": [
+      5.6,
+      1.3
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V04_IB",
+    "grupo": "vanos",
+    "uv_4000": [
+      2519,
+      1819
+    ],
+    "uv_1280": [
+      806.08,
+      582.26
+    ],
+    "sdz_m": [
+      9.605,
+      0.0,
+      77.954
+    ],
+    "nominal_px": [
+      805.23,
+      584.455
+    ],
+    "error_nominal": 2.35,
+    "conjunto_px": [
+      805.178,
+      584.927
+    ],
+    "error_conjunto": 2.82,
+    "propuesta_s_z_m": [
+      9.6182,
+      77.987
+    ],
+    "cambio_s_z_cm": [
+      1.3,
+      3.3
+    ],
+    "rango_s_z_cm": [
+      4.2,
+      0.8
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V05_IT",
+    "grupo": "vanos",
+    "uv_4000": [
+      3085,
+      1331
+    ],
+    "uv_1280": [
+      987.2,
+      426.1
+    ],
+    "sdz_m": [
+      12.122,
+      0.0,
+      79.97
+    ],
+    "nominal_px": [
+      984.687,
+      425.212
+    ],
+    "error_nominal": 2.67,
+    "conjunto_px": [
+      984.447,
+      425.979
+    ],
+    "error_conjunto": 2.76,
+    "propuesta_s_z_m": [
+      12.1597,
+      79.9681
+    ],
+    "cambio_s_z_cm": [
+      3.8,
+      -0.2
+    ],
+    "rango_s_z_cm": [
+      2.5,
+      4.2
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V05_DT",
+    "grupo": "vanos",
+    "uv_4000": [
+      3342,
+      1329
+    ],
+    "uv_1280": [
+      1069.44,
+      425.46
+    ],
+    "sdz_m": [
+      13.304,
+      0.0,
+      79.97
+    ],
+    "nominal_px": [
+      1070.425,
+      424.433
+    ],
+    "error_nominal": 1.42,
+    "conjunto_px": [
+      1069.912,
+      425.249
+    ],
+    "error_conjunto": 0.52,
+    "propuesta_s_z_m": [
+      13.2972,
+      79.9672
+    ],
+    "cambio_s_z_cm": [
+      -0.7,
+      -0.3
+    ],
+    "rango_s_z_cm": [
+      3.1,
+      4.7
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V05_DB",
+    "grupo": "vanos",
+    "uv_4000": [
+      3398,
+      1813
+    ],
+    "uv_1280": [
+      1087.36,
+      580.34
+    ],
+    "sdz_m": [
+      13.304,
+      0.0,
+      77.954
+    ],
+    "nominal_px": [
+      1084.753,
+      578.76
+    ],
+    "error_nominal": 3.05,
+    "conjunto_px": [
+      1083.758,
+      579.251
+    ],
+    "error_conjunto": 3.76,
+    "propuesta_s_z_m": [
+      13.3514,
+      77.9392
+    ],
+    "cambio_s_z_cm": [
+      4.7,
+      -1.5
+    ],
+    "rango_s_z_cm": [
+      9.3,
+      2.4
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V05_IB",
+    "grupo": "vanos",
+    "uv_4000": [
+      3113,
+      1815
+    ],
+    "uv_1280": [
+      996.16,
+      580.98
+    ],
+    "sdz_m": [
+      12.122,
+      0.0,
+      77.954
+    ],
+    "nominal_px": [
+      996.657,
+      580.555
+    ],
+    "error_nominal": 0.65,
+    "conjunto_px": [
+      996.017,
+      581.039
+    ],
+    "error_conjunto": 0.15,
+    "propuesta_s_z_m": [
+      12.124,
+      77.9547
+    ],
+    "cambio_s_z_cm": [
+      0.2,
+      0.1
+    ],
+    "rango_s_z_cm": [
+      7.5,
+      1.9
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V11_IT",
+    "grupo": "vanos",
+    "uv_4000": [
+      552,
+      487
+    ],
+    "uv_1280": [
+      176.64,
+      156.02
+    ],
+    "sdz_m": [
+      1.379,
+      0.0,
+      83.574
+    ],
+    "nominal_px": [
+      173.898,
+      160.442
+    ],
+    "error_nominal": 5.2,
+    "conjunto_px": [
+      173.213,
+      159.899
+    ],
+    "error_conjunto": 5.18,
+    "propuesta_s_z_m": [
+      1.4192,
+      83.6283
+    ],
+    "cambio_s_z_cm": [
+      4.0,
+      5.4
+    ],
+    "rango_s_z_cm": [
+      2.6,
+      4.8
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V11_DT",
+    "grupo": "vanos",
+    "uv_4000": [
+      824,
+      493
+    ],
+    "uv_1280": [
+      263.68,
+      157.94
+    ],
+    "sdz_m": [
+      2.511,
+      0.0,
+      83.574
+    ],
+    "nominal_px": [
+      261.488,
+      161.278
+    ],
+    "error_nominal": 3.99,
+    "conjunto_px": [
+      261.144,
+      160.873
+    ],
+    "error_conjunto": 3.88,
+    "propuesta_s_z_m": [
+      2.5417,
+      83.6153
+    ],
+    "cambio_s_z_cm": [
+      3.1,
+      4.1
+    ],
+    "rango_s_z_cm": [
+      1.6,
+      4.2
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V11_DB",
+    "grupo": "vanos",
+    "uv_4000": [
+      784,
+      1121
+    ],
+    "uv_1280": [
+      250.88,
+      358.9
+    ],
+    "sdz_m": [
+      2.511,
+      0.0,
+      80.913
+    ],
+    "nominal_px": [
+      249.891,
+      358.415
+    ],
+    "error_nominal": 1.1,
+    "conjunto_px": [
+      249.784,
+      358.633
+    ],
+    "error_conjunto": 1.13,
+    "propuesta_s_z_m": [
+      2.5249,
+      80.9095
+    ],
+    "cambio_s_z_cm": [
+      1.4,
+      -0.4
+    ],
+    "rango_s_z_cm": [
+      2.0,
+      0.5
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V11_IB",
+    "grupo": "vanos",
+    "uv_4000": [
+      507,
+      1125
+    ],
+    "uv_1280": [
+      162.24,
+      360.18
+    ],
+    "sdz_m": [
+      1.379,
+      0.0,
+      80.913
+    ],
+    "nominal_px": [
+      158.869,
+      358.782
+    ],
+    "error_nominal": 3.65,
+    "conjunto_px": [
+      158.492,
+      358.927
+    ],
+    "error_conjunto": 3.95,
+    "propuesta_s_z_m": [
+      1.4263,
+      80.8967
+    ],
+    "cambio_s_z_cm": [
+      4.7,
+      -1.6
+    ],
+    "rango_s_z_cm": [
+      2.6,
+      0.9
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V12_IT",
+    "grupo": "vanos",
+    "uv_4000": [
+      1168,
+      504
+    ],
+    "uv_1280": [
+      373.76,
+      161.46
+    ],
+    "sdz_m": [
+      3.9795,
+      0.0,
+      83.574
+    ],
+    "nominal_px": [
+      373.562,
+      162.349
+    ],
+    "error_nominal": 0.91,
+    "conjunto_px": [
+      373.574,
+      162.117
+    ],
+    "error_conjunto": 0.68,
+    "propuesta_s_z_m": [
+      3.9816,
+      83.5833
+    ],
+    "cambio_s_z_cm": [
+      0.2,
+      0.9
+    ],
+    "rango_s_z_cm": [
+      0.9,
+      3.5
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V12_DT",
+    "grupo": "vanos",
+    "uv_4000": [
+      1428,
+      509
+    ],
+    "uv_1280": [
+      456.96,
+      163.06
+    ],
+    "sdz_m": [
+      5.0885,
+      0.0,
+      83.574
+    ],
+    "nominal_px": [
+      457.059,
+      163.146
+    ],
+    "error_nominal": 0.13,
+    "conjunto_px": [
+      457.276,
+      163.044
+    ],
+    "error_conjunto": 0.32,
+    "propuesta_s_z_m": [
+      5.0843,
+      83.5737
+    ],
+    "cambio_s_z_cm": [
+      -0.4,
+      -0.0
+    ],
+    "rango_s_z_cm": [
+      0.7,
+      2.9
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V12_DB",
+    "grupo": "vanos",
+    "uv_4000": [
+      1416,
+      1121
+    ],
+    "uv_1280": [
+      453.12,
+      358.9
+    ],
+    "sdz_m": [
+      5.0885,
+      0.0,
+      80.913
+    ],
+    "nominal_px": [
+      452.974,
+      357.596
+    ],
+    "error_nominal": 1.31,
+    "conjunto_px": [
+      453.256,
+      357.978
+    ],
+    "error_conjunto": 0.93,
+    "propuesta_s_z_m": [
+      5.087,
+      80.9009
+    ],
+    "cambio_s_z_cm": [
+      -0.2,
+      -1.2
+    ],
+    "rango_s_z_cm": [
+      1.3,
+      0.9
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V12_IB",
+    "grupo": "vanos",
+    "uv_4000": [
+      1147,
+      1122
+    ],
+    "uv_1280": [
+      367.04,
+      359.22
+    ],
+    "sdz_m": [
+      3.9795,
+      0.0,
+      80.913
+    ],
+    "nominal_px": [
+      366.296,
+      357.946
+    ],
+    "error_nominal": 1.48,
+    "conjunto_px": [
+      366.447,
+      358.257
+    ],
+    "error_conjunto": 1.13,
+    "propuesta_s_z_m": [
+      3.9875,
+      80.9004
+    ],
+    "cambio_s_z_cm": [
+      0.8,
+      -1.3
+    ],
+    "rango_s_z_cm": [
+      1.5,
+      0.4
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V13_IT",
+    "grupo": "vanos",
+    "uv_4000": [
+      1796,
+      514
+    ],
+    "uv_1280": [
+      574.72,
+      164.66
+    ],
+    "sdz_m": [
+      6.657,
+      0.0,
+      83.574
+    ],
+    "nominal_px": [
+      573.512,
+      164.258
+    ],
+    "error_nominal": 1.27,
+    "conjunto_px": [
+      573.931,
+      164.335
+    ],
+    "error_conjunto": 0.85,
+    "propuesta_s_z_m": [
+      6.6677,
+      83.5695
+    ],
+    "cambio_s_z_cm": [
+      1.1,
+      -0.5
+    ],
+    "rango_s_z_cm": [
+      2.0,
+      2.4
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V13_DT",
+    "grupo": "vanos",
+    "uv_4000": [
+      2113,
+      517
+    ],
+    "uv_1280": [
+      676.16,
+      165.62
+    ],
+    "sdz_m": [
+      8.059,
+      0.0,
+      83.574
+    ],
+    "nominal_px": [
+      676.011,
+      165.237
+    ],
+    "error_nominal": 0.41,
+    "conjunto_px": [
+      676.527,
+      165.471
+    ],
+    "error_conjunto": 0.4,
+    "propuesta_s_z_m": [
+      8.0539,
+      83.5718
+    ],
+    "cambio_s_z_cm": [
+      -0.5,
+      -0.2
+    ],
+    "rango_s_z_cm": [
+      3.2,
+      2.0
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V14_IT",
+    "grupo": "vanos",
+    "uv_4000": [
+      2457,
+      517
+    ],
+    "uv_1280": [
+      786.24,
+      165.62
+    ],
+    "sdz_m": [
+      9.606,
+      0.0,
+      83.574
+    ],
+    "nominal_px": [
+      787.407,
+      166.301
+    ],
+    "error_nominal": 1.35,
+    "conjunto_px": [
+      787.942,
+      166.704
+    ],
+    "error_conjunto": 2.02,
+    "propuesta_s_z_m": [
+      9.5828,
+      83.5894
+    ],
+    "cambio_s_z_cm": [
+      -2.3,
+      1.5
+    ],
+    "rango_s_z_cm": [
+      4.5,
+      1.6
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V14_DT",
+    "grupo": "vanos",
+    "uv_4000": [
+      2699,
+      519
+    ],
+    "uv_1280": [
+      863.68,
+      166.26
+    ],
+    "sdz_m": [
+      10.71,
+      0.0,
+      83.574
+    ],
+    "nominal_px": [
+      865.833,
+      167.05
+    ],
+    "error_nominal": 2.29,
+    "conjunto_px": [
+      866.329,
+      167.571
+    ],
+    "error_conjunto": 2.96,
+    "propuesta_s_z_m": [
+      10.6735,
+      83.5927
+    ],
+    "cambio_s_z_cm": [
+      -3.7,
+      1.9
+    ],
+    "rango_s_z_cm": [
+      5.4,
+      1.3
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V14_DB",
+    "grupo": "vanos",
+    "uv_4000": [
+      2738,
+      1116
+    ],
+    "uv_1280": [
+      876.16,
+      357.3
+    ],
+    "sdz_m": [
+      10.71,
+      0.0,
+      80.913
+    ],
+    "nominal_px": [
+      876.776,
+      355.888
+    ],
+    "error_nominal": 1.54,
+    "conjunto_px": [
+      876.931,
+      356.614
+    ],
+    "error_conjunto": 1.03,
+    "propuesta_s_z_m": [
+      10.6989,
+      80.9037
+    ],
+    "cambio_s_z_cm": [
+      -1.1,
+      -0.9
+    ],
+    "rango_s_z_cm": [
+      0.3,
+      3.5
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V14_IB",
+    "grupo": "vanos",
+    "uv_4000": [
+      2484,
+      1117
+    ],
+    "uv_1280": [
+      794.88,
+      357.62
+    ],
+    "sdz_m": [
+      9.606,
+      0.0,
+      80.913
+    ],
+    "nominal_px": [
+      795.537,
+      356.215
+    ],
+    "error_nominal": 1.55,
+    "conjunto_px": [
+      795.815,
+      356.875
+    ],
+    "error_conjunto": 1.2,
+    "propuesta_s_z_m": [
+      9.5929,
+      80.903
+    ],
+    "cambio_s_z_cm": [
+      -1.3,
+      -1.0
+    ],
+    "rango_s_z_cm": [
+      0.4,
+      3.0
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V15_IT",
+    "grupo": "vanos",
+    "uv_4000": [
+      3011,
+      520
+    ],
+    "uv_1280": [
+      963.52,
+      166.58
+    ],
+    "sdz_m": [
+      12.151,
+      0.0,
+      83.574
+    ],
+    "nominal_px": [
+      966.885,
+      168.015
+    ],
+    "error_nominal": 3.66,
+    "conjunto_px": [
+      967.264,
+      168.689
+    ],
+    "error_conjunto": 4.3,
+    "propuesta_s_z_m": [
+      12.0994,
+      83.6044
+    ],
+    "cambio_s_z_cm": [
+      -5.2,
+      3.0
+    ],
+    "rango_s_z_cm": [
+      6.6,
+      1.2
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V15_DT",
+    "grupo": "vanos",
+    "uv_4000": [
+      3254,
+      523
+    ],
+    "uv_1280": [
+      1041.28,
+      167.54
+    ],
+    "sdz_m": [
+      13.275,
+      0.0,
+      83.574
+    ],
+    "nominal_px": [
+      1044.693,
+      168.758
+    ],
+    "error_nominal": 3.62,
+    "conjunto_px": [
+      1044.932,
+      169.548
+    ],
+    "error_conjunto": 4.17,
+    "propuesta_s_z_m": [
+      13.2244,
+      83.6031
+    ],
+    "cambio_s_z_cm": [
+      -5.1,
+      2.9
+    ],
+    "rango_s_z_cm": [
+      7.5,
+      1.4
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V15_DB",
+    "grupo": "vanos",
+    "uv_4000": [
+      3306,
+      1113
+    ],
+    "uv_1280": [
+      1057.92,
+      356.34
+    ],
+    "sdz_m": [
+      13.275,
+      0.0,
+      80.913
+    ],
+    "nominal_px": [
+      1061.926,
+      355.141
+    ],
+    "error_nominal": 4.18,
+    "conjunto_px": [
+      1061.628,
+      356.019
+    ],
+    "error_conjunto": 3.72,
+    "propuesta_s_z_m": [
+      13.2224,
+      80.9087
+    ],
+    "cambio_s_z_cm": [
+      -5.3,
+      -0.4
+    ],
+    "rango_s_z_cm": [
+      0.7,
+      4.6
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  },
+  {
+    "nombre": "V15_IB",
+    "grupo": "vanos",
+    "uv_4000": [
+      3056,
+      1113
+    ],
+    "uv_1280": [
+      977.92,
+      356.34
+    ],
+    "sdz_m": [
+      12.151,
+      0.0,
+      80.913
+    ],
+    "nominal_px": [
+      981.403,
+      355.466
+    ],
+    "error_nominal": 3.59,
+    "conjunto_px": [
+      981.332,
+      356.278
+    ],
+    "error_conjunto": 3.41,
+    "propuesta_s_z_m": [
+      12.1035,
+      80.9123
+    ],
+    "cambio_s_z_cm": [
+      -4.8,
+      -0.1
+    ],
+    "rango_s_z_cm": [
+      0.3,
+      4.1
+    ],
+    "nota": "Contraste exterior, sin cambiar el hueco."
+  }
+]

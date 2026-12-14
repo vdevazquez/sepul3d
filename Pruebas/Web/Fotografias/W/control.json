@@ -1,0 +1,59 @@
+{
+  "juego_sha256": "83a91b471a94dc923c91a6b813f9c40f92eb1bfac7568e84992646a0964ff9cd",
+  "tomas": [
+    {
+      "id": "F01",
+      "x": 450.625,
+      "y": 92,
+      "w": 538.734375,
+      "h": 697,
+      "superior": 9,
+      "inferior": 9,
+      "cabe": true,
+      "titulo": "Wikimedia Commons · Jl FilpoC · 18/02/2025",
+      "href": "https://commons.wikimedia.org/wiki/File:Castillo_de_Fern%C3%A1n_Gonz%C3%A1lez,_Sep%C3%BAlveda.jpg"
+    },
+    {
+      "id": "F02",
+      "x": 255.328125,
+      "y": 92,
+      "w": 929.328125,
+      "h": 697,
+      "superior": 9,
+      "inferior": 9,
+      "cabe": true,
+      "titulo": "Wikimedia Commons · Rowanwindwhistler · 18/08/2012",
+      "href": "https://commons.wikimedia.org/wiki/File:Ca%C3%B1%C3%B3nDelRiaza20120818173534SAM_0819.jpg"
+    },
+    {
+      "id": "F03",
+      "x": 255.328125,
+      "y": 92,
+      "w": 929.328125,
+      "h": 697,
+      "superior": 9,
+      "inferior": 9,
+      "cabe": true,
+      "titulo": "Wikimedia Commons · Benjamín Núñez González · 02/07/2016",
+      "href": "https://commons.wikimedia.org/wiki/File:Vieja_c%C3%A1rcel_de_Sep%C3%BAlveda,_Segovia,_Espa%C3%B1a,_2016_33.jpg"
+    },
+    {
+      "id": "F04",
+      "x": 458.625,
+      "y": 92,
+      "w": 522.75,
+      "h": 697,
+      "superior": 9,
+      "inferior": 9,
+      "cabe": true,
+      "titulo": "Wikimedia Commons · Jl FilpoC · 18/02/2025",
+      "href": "https://commons.wikimedia.org/wiki/File:Puerta_del_Azogue,_Sep%C3%BAlveda.jpg"
+    }
+  ],
+  "comprobaciones": [
+    "fotos con licencia",
+    "tres horas solares",
+    "encuadre conserva relación de aspecto",
+    "misma partida tras la visita"
+  ]
+}

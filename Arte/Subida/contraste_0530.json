@@ -1,0 +1,386 @@
+{
+ "fecha": "2026-12-14",
+ "origen_local": [
+  437250,
+  4572050,
+  900
+ ],
+ "geometria": "Coordenadas locales en metros sobre ETRS89 / UTM 30N. Añadir 900 a Z para obtener la cota.",
+ "parcelas": {
+  "zip_sha256": "93b5bec20949ade8cf597b66c5ed4b7870129e590d86e04a665a4acf5fa2d465",
+  "fuente": "https://www.catastro.hacienda.gob.es/INSPIRE/CadastralParcels/40/40227-SEPULVEDA/A.ES.SDGC.CP.40227.zip",
+  "cadena_edificio": [
+   [
+    -1.958,
+    15.6905
+   ],
+   [
+    -4.418,
+    20.331
+   ],
+   [
+    -4.238,
+    20.411
+   ],
+   [
+    3.2425,
+    23.5805
+   ]
+  ],
+  "cadena_colindante": [
+   [
+    3.2425,
+    23.5805
+   ],
+   [
+    -4.238,
+    20.411
+   ],
+   [
+    -7.6675,
+    26.671
+   ],
+   [
+    -10.5275,
+    30.931
+   ]
+  ],
+  "diferencia_max_bu_cp_m": 0.00255,
+  "credito": "Dirección General del Catastro, 40227, edición INSPIRE CP y BU de 21/08/2026. Producto derivado sin carácter oficial."
+ },
+ "lidar": {
+  "sha256": "b3045b595c2072013df96e2b82339e80076faafc784068c0cbeb44eec6fb1af8",
+  "signos": "Positivo fuera de la huella respecto a las prolongaciones de las caras F000 y F002. Positivo hacia la calle respecto a la linde del patio.",
+  "pulsos": [
+   {
+    "gps_segundos_ajustados": 441803598.7514125,
+    "fuente": 7531,
+    "canal": 0,
+    "angulo_escaneo_grados": 14.22,
+    "retornos": [
+     {
+      "xyz_local_m": [
+       -3.816,
+       20.939,
+       93.84
+      ],
+      "retorno": 1,
+      "clase": 6,
+      "intensidad": 2544,
+      "distancia_f000_m": -0.8189,
+      "distancia_f002_m": 0.3216,
+      "distancia_linde_m": -0.6238
+     },
+     {
+      "xyz_local_m": [
+       -3.719,
+       20.654,
+       92.737
+      ],
+      "retorno": 2,
+      "clase": 6,
+      "intensidad": 3472,
+      "distancia_f000_m": -0.7711,
+      "distancia_f002_m": 0.0214,
+      "distancia_linde_m": -0.5719
+     },
+     {
+      "xyz_local_m": [
+       -3.613,
+       20.342,
+       91.53
+      ],
+      "retorno": 3,
+      "clase": 2,
+      "intensidad": 3008,
+      "distancia_f000_m": -0.7186,
+      "distancia_f002_m": -0.3073,
+      "distancia_linde_m": -0.515
+     }
+    ]
+   },
+   {
+    "gps_segundos_ajustados": 441803598.75419074,
+    "fuente": 7531,
+    "canal": 0,
+    "angulo_escaneo_grados": 14.64,
+    "retornos": [
+     {
+      "xyz_local_m": [
+       -4.191,
+       21.595,
+       95.671
+      ],
+      "retorno": 1,
+      "clase": 6,
+      "intensidad": 2304,
+      "distancia_f000_m": -0.7949,
+      "distancia_f002_m": 1.0719,
+      "distancia_linde_m": -0.6101
+     },
+     {
+      "xyz_local_m": [
+       -4.022,
+       21.099,
+       93.751
+      ],
+      "retorno": 2,
+      "clase": 6,
+      "intensidad": 3696,
+      "distancia_f000_m": -0.7118,
+      "distancia_f002_m": 0.5493,
+      "distancia_linde_m": -0.52
+     },
+     {
+      "xyz_local_m": [
+       -3.816,
+       20.49,
+       91.395
+      ],
+      "retorno": 3,
+      "clase": 2,
+      "intensidad": 1856,
+      "distancia_f000_m": -0.6086,
+      "distancia_f002_m": -0.0918,
+      "distancia_linde_m": -0.4081
+     }
+    ]
+   }
+  ],
+  "calle_0_1_50": {
+   "n": 9,
+   "clase": {
+    "2": 9
+   },
+   "cotas_m": [
+    993.826,
+    993.876,
+    993.999
+   ],
+   "distancia_al_linde_min_max_m": [
+    0.1493,
+    1.5837
+   ]
+  },
+  "patio_0_1_50": {
+   "n": 9,
+   "clase": {
+    "2": 9
+   },
+   "cotas_m": [
+    991.295,
+    991.384,
+    991.435
+   ],
+   "distancia_al_linde_min_max_m": [
+    -1.4505,
+    -0.4762
+   ]
+  },
+  "separacion_vertical_minima_m": 2.391,
+  "banda_elevada": {
+   "n": 22,
+   "clase": {
+    "4": 1,
+    "5": 14,
+    "6": 7
+   },
+   "cotas_m": [
+    995.624,
+    995.706,
+    995.813
+   ],
+   "distancia_al_linde_min_max_m": [
+    -0.6101,
+    0.2462
+   ]
+  },
+  "nota_banda": "Retornos seleccionados por altura de 995,55 a 995,91 m y por proximidad al límite CP entre S 0 y 5,50 m, con E de −0,65 a 0,29 m. Pueden coexistir cierre, vegetación o salientes. Esta selección no demuestra una coronación, una abertura ni el material del borde.",
+  "nota_pulsos": "Los dos últimos ecos de clase 2 en el interior proyectado de 0530 son terceros retornos. Hay dos niveles de terreno próximos también en el exterior. Se desconoce la posición de la base física de los muros y su sección."
+ },
+ "ensayo": {
+  "sha256_malla": "b61cc8d0069d7ee446171e841740dddc43086c726586e2066e1232dd0274702f",
+  "retirar_un_eco_cada_vez": {
+   "calle": {
+    "n": 8,
+    "mediana": 0.023456,
+    "p95": 0.05039,
+    "maximo": 0.053536
+   },
+   "patio": {
+    "n": 7,
+    "mediana": 0.028927,
+    "p95": 0.107882,
+    "maximo": 0.117435
+   },
+   "total": {
+    "n": 15,
+    "mediana": 0.023732,
+    "p95": 0.095144,
+    "maximo": 0.117435
+   },
+   "casos": [
+    {
+     "xyz": [
+      -4.604,
+      19.609,
+      93.849
+     ],
+     "prediccion_m": 93.804452,
+     "error_m": -0.044547
+    },
+    {
+     "xyz": [
+      -4.583,
+      19.172,
+      93.803
+     ],
+     "prediccion_m": 93.800152,
+     "error_m": -0.002849
+    },
+    {
+     "xyz": [
+      -4.819,
+      19.035,
+      93.781
+     ],
+     "prediccion_m": 93.80473,
+     "error_m": 0.023732
+    },
+    {
+     "xyz": [
+      -4.839,
+      19.469,
+      93.804
+     ],
+     "prediccion_m": 93.839681,
+     "error_m": 0.035681
+    },
+    {
+     "xyz": [
+      -4.856,
+      19.899,
+      93.81
+     ],
+     "prediccion_m": 93.830105,
+     "error_m": 0.020108
+    },
+    {
+     "xyz": [
+      -3.018,
+      21.203,
+      91.295
+     ],
+     "prediccion_m": 91.30732,
+     "error_m": 0.012322
+    },
+    {
+     "xyz": [
+      -3.629,
+      21.12,
+      91.343
+     ],
+     "prediccion_m": 91.346153,
+     "error_m": 0.003151
+    },
+    {
+     "xyz": [
+      -3.611,
+      20.699,
+      91.324
+     ],
+     "prediccion_m": 91.441433,
+     "error_m": 0.117435
+    },
+    {
+     "xyz": [
+      -3.613,
+      20.342,
+      91.53
+     ],
+     "prediccion_m": 91.444407,
+     "error_m": -0.085591
+    },
+    {
+     "xyz": [
+      -3.816,
+      20.49,
+      91.395
+     ],
+     "prediccion_m": 91.362025,
+     "error_m": -0.032972
+    },
+    {
+     "xyz": [
+      -3.829,
+      20.911,
+      91.344
+     ],
+     "prediccion_m": 91.356491,
+     "error_m": 0.012489
+    },
+    {
+     "xyz": [
+      -3.846,
+      21.349,
+      91.342
+     ],
+     "prediccion_m": 91.37093,
+     "error_m": 0.028927
+    },
+    {
+     "xyz": [
+      -4.652,
+      20.856,
+      93.826
+     ],
+     "prediccion_m": 93.879533,
+     "error_m": 0.053536
+    },
+    {
+     "xyz": [
+      -4.877,
+      20.335,
+      93.856
+     ],
+     "prediccion_m": 93.84251,
+     "error_m": -0.013493
+    },
+    {
+     "xyz": [
+      -4.896,
+      20.759,
+      93.874
+     ],
+     "prediccion_m": 93.850819,
+     "error_m": -0.023181
+    }
+   ],
+   "limites": "Cada prueba retira un eco del ajuste de ambos planos y de la triangulación. La malla de contorno sigue procediendo de la superficie compartida, basada en la misma campaña. Son cifras internas de sensibilidad y no una comprobación independiente de la obra."
+  },
+  "cota_ensayo_d470": [
+   993.81088,
+   993.84887
+  ],
+  "distancia_a_eje_m": 3.466,
+  "abscisa_en_eje_m": 31.92939,
+  "distancia_min_recorte_eje_m": 1.94944,
+  "control_1cm": {
+   "n": 63001,
+   "delta_extremos_m": [
+    -1.066797,
+    1.458677
+   ],
+   "max_error_float32_m": 1.61e-05,
+   "error_float32_en_apoyos_m": {
+    "n": 15,
+    "mediana": 0.0,
+    "p95": 0.0,
+    "maximo": 0.0
+   }
+  },
+  "area_ocupada_huella_m2": 1.8519,
+  "area_en_banda_patio_aproximada_m2": 1.25321
+ },
+ "credito": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Dirección General del Catastro, 40227, producto derivado sin carácter oficial."
+}

@@ -1,0 +1,23 @@
+{
+  "referencia": "DGC 40227, partes y observación exterior del 13/04/2015. PNOA MA julio 2023 y expedita LiDAR 13/09/2025. Geometría propia de ensayo sin fotografía incorporada. Ausencia de control terrestre.",
+  "sistema": "EPSG:25830. E − 437250, N − 4572050, cota − 900. Metros. glTF con Y arriba.",
+  "sustituye_visual": [
+    549,
+    550,
+    552
+  ],
+  "sobre_parte": [],
+  "mobiliario": "mobiliario_sur.json",
+  "ajuste": "ajuste.json",
+  "frentes": [
+    "F0549-00-002",
+    "F0550-00-000",
+    "F0552-00-000"
+  ],
+  "limites": "Lectura exterior de 2015. Núm. 2 con dos puertas, dos balcones a distinto nivel, huecos menores, cableado y soporte sin identidad comercial. Núm. 9 con portón, franjas de revoco, persianas, balcón, barandilla, mástil y papelera estimada. Sin acceso. Cubiertas interpoladas a partir del LiDAR 2025. Se conservan 0548, 0551 y 0553. Sin interior, útiles ocultos, matrícula o nombre de particulares.",
+  "malla": {
+    "triangulos": 10336,
+    "primitivas": 5,
+    "bytes": 942064
+  }
+}

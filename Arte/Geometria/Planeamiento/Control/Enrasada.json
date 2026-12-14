@@ -1,0 +1,9 @@
+{
+  "n": 768,
+  "periodo_m": 3,
+  "relieve_m": 0.008,
+  "multiplicador": 1.12,
+  "codificacion": "RGB8 lineal. UV glTF / 3. Multiplicar color por COLOR_0 y 1,12. Altura de sombreado. Alzado de estudio con la junta rebajada.",
+  "color": "ab0f9d636c84f8de2443cb7a2473cc0ce50ee48fa6d62c8630026a3d8b4f61b5",
+  "altura": "85bd0f8f6af07be1921d5fa33cdc38d8f22112d22e4f190a82923303692613a8"
+}

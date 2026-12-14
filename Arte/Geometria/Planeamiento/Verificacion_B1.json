@@ -1,0 +1,49 @@
+{
+  "sha256_control": "4cd6686574fc64bbb4a1bce45e201f1c5d93472605c5422f92269b047cdac440",
+  "sha256_candidata": "c027f6c30240db7aaa3047c70f2c26b50d5f16c5b032381cc7e141f85716890f",
+  "comprobacion": "Coincidencia byte a byte de coordenadas, normales, color, UV e índices preexistentes en cada grupo. Mismos materiales y traslaciones. Sin caras nuevas enlazadas a vértices previos.",
+  "conservados": 55816,
+  "anadidos": 1628,
+  "materiales": {
+    "Barbacana_ensayo · Piedra": {
+      "triangulos_originales": 19200,
+      "nuevos": 1224
+    },
+    "Barbacana_ensayo · Teja": {
+      "triangulos_originales": 1260,
+      "nuevos": 0
+    },
+    "Barbacana_ensayo · Madera": {
+      "triangulos_originales": 14268,
+      "nuevos": 72
+    },
+    "Barbacana_ensayo · Metal": {
+      "triangulos_originales": 19960,
+      "nuevos": 92
+    },
+    "Barbacana_ensayo · Cristal": {
+      "triangulos_originales": 1104,
+      "nuevos": 240
+    },
+    "Barbacana_ensayo · Tejido": {
+      "triangulos_originales": 24,
+      "nuevos": 0
+    }
+  },
+  "vertices_añadidos": 3228,
+  "extension_sobre_frente_m": [
+    -2e-06,
+    2.270287
+  ],
+  "saliente_m": [
+    -0.008001,
+    0.179693
+  ],
+  "z_local_m": [
+    76.967003,
+    85.497002
+  ],
+  "area_min_triangulo_m2": 3.71593e-05,
+  "limite_inferior_distancia_a_eje_m": 3.759,
+  "eje": "OSM 32451172 del adjunto. Mínima separación de proyecciones sobre normales y tangentes de cada tramo frente a la envolvente rectangular de cada adición. No acredita la holgura fuera del eje ni el estado de la vía."
+}

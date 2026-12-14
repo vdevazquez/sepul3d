@@ -1,0 +1,352 @@
+{
+ "fecha": "2026-12-14",
+ "vuelo": "LiDAR PNOA 2025, 13 de septiembre, pasada 7531",
+ "laz_sha256": "b3045b595c2072013df96e2b82339e80076faafc784068c0cbeb44eec6fb1af8",
+ "base_sha256": "f43bcfed8adc9ec4446bc8bda77bdafb8c71d5df9b41f6b69d8c591f14a9df01",
+ "origen_E_N_Z_m": [
+  437250,
+  4572050,
+  900
+ ],
+ "credito": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Dirección General del Catastro, 40227, producto derivado sin carácter oficial.",
+ "metodo": "Primeros retornos clase 6 dentro de la huella con 9,5 cm de margen. Ajuste robusto soft_l1 al intercambio entre faldones y corrección local acotada a 22 cm. Reserva aleatoria del 20 % después de la lectura preliminar del vuelo. Se mide el error de la malla triangular y se muestra también el de todos los ecos sin filtrar por retorno ni solape.",
+ "bandas": {
+  "506": "Desde 98 m locales. Reserva de 1,10 m hacia 0506 desde la medianera con 0504 donde se superponen las dos cubiertas. Se ensaya el retranqueo de la esquina NO sin abrir paso.",
+  "507": "Desde 98 m locales. Franja de 82 cm a lo largo del encuentro sur con 0506, donde se detecta el faldón contiguo a mayor cota.",
+  "527a529": "Desde 93 m locales. Se separan los ecos por encima de 96,70 m hasta 1,20 m de la divisoria de 0530."
+ },
+ "esquina_NO_0506": {
+  "cota_local_min_mediana_max_m": [
+   101.402,
+   101.51,
+   101.746
+  ],
+  "area_separada_m2": 3.77345,
+  "ecos_suelo_en_0506": 25,
+  "ecos_suelo_en_franja": 23,
+  "ecos_suelo_en_resto": 2,
+  "vertices_xy": [
+   [
+    -36.32,
+    25.31
+   ],
+   [
+    -36.9,
+    21.39
+   ],
+   [
+    -37.55,
+    21.42
+   ],
+   [
+    -37.55,
+    25.47
+   ]
+  ],
+  "pendiente": "Contacto exacto con la esquina oeste y naturaleza pública o privada del suelo. Se mantiene la colisión catastral completa."
+ },
+ "506": {
+  "n_bruto": 1002,
+  "segundo_o_posterior": 32,
+  "banda_de_contacto": 54,
+  "ajuste": 916,
+  "reserva_20_pct": {
+   "n": 181,
+   "mediana_m": 0.023,
+   "p95_m": 0.1203,
+   "max_m": 0.4697,
+   "mayor_30_cm": 3
+  },
+  "reserva_espacial_5_grupos": {
+   "n": 916,
+   "mediana_m": 0.03,
+   "p95_m": 0.157,
+   "max_m": 0.6174,
+   "mayor_30_cm": 12
+  },
+  "residuo_ajuste": {
+   "n": 916,
+   "mediana_m": 0.019,
+   "p95_m": 0.1089,
+   "max_m": 0.6711,
+   "mayor_30_cm": 7
+  },
+  "residuo_sin_separar_solapes_ni_retornos": {
+   "n": 1002,
+   "mediana_m": 0.0208,
+   "p95_m": 0.3587,
+   "max_m": 2.9569,
+   "mayor_30_cm": 59
+  },
+  "solo_contacto_vecino": {
+   "n": 54,
+   "mediana_m": 0.5194,
+   "p95_m": 2.1153,
+   "max_m": 2.9569,
+   "mayor_30_cm": 44
+  },
+  "area_cubierta_m2": 187.98385,
+  "xy_nodos": 810,
+  "xy_triangulos": 1465,
+  "altura_malla_min_max_m": [
+   102.4099,
+   105.5014
+  ],
+  "coeficientes": [
+   108.99628826,
+   -0.07210952,
+   -0.33792696,
+   100.95393862,
+   0.07914025,
+   0.39092885,
+   95.49749506,
+   -0.32117801,
+   0.06531093,
+   0.00460028,
+   0.0107573,
+   -0.00661831
+  ]
+ },
+ "507": {
+  "n_bruto": 312,
+  "segundo_o_posterior": 14,
+  "banda_de_contacto": 24,
+  "ajuste": 274,
+  "reserva_20_pct": {
+   "n": 48,
+   "mediana_m": 0.0185,
+   "p95_m": 0.0665,
+   "max_m": 0.0872,
+   "mayor_30_cm": 0
+  },
+  "reserva_espacial_5_grupos": {
+   "n": 274,
+   "mediana_m": 0.0219,
+   "p95_m": 0.0774,
+   "max_m": 2.0321,
+   "mayor_30_cm": 2
+  },
+  "residuo_ajuste": {
+   "n": 274,
+   "mediana_m": 0.0181,
+   "p95_m": 0.0662,
+   "max_m": 2.0244,
+   "mayor_30_cm": 2
+  },
+  "residuo_sin_separar_solapes_ni_retornos": {
+   "n": 312,
+   "mediana_m": 0.021,
+   "p95_m": 1.0744,
+   "max_m": 2.7537,
+   "mayor_30_cm": 29
+  },
+  "solo_contacto_vecino": {
+   "n": 24,
+   "mediana_m": 0.9139,
+   "p95_m": 1.3134,
+   "max_m": 1.4548,
+   "mayor_30_cm": 19
+  },
+  "area_cubierta_m2": 57.81875,
+  "xy_nodos": 272,
+  "xy_triangulos": 464,
+  "altura_malla_min_max_m": [
+   101.3901,
+   105.1342
+  ],
+  "coeficientes": [
+   110.02158285,
+   -0.04649243,
+   -0.35513739,
+   91.12440113,
+   -0.46189906,
+   0.07860375
+  ]
+ },
+ "527": {
+  "n_bruto": 223,
+  "segundo_o_posterior": 19,
+  "banda_de_contacto": 28,
+  "ajuste": 176,
+  "reserva_20_pct": {
+   "n": 37,
+   "mediana_m": 0.033,
+   "p95_m": 0.1119,
+   "max_m": 0.1717,
+   "mayor_30_cm": 0
+  },
+  "reserva_espacial_5_grupos": {
+   "n": 176,
+   "mediana_m": 0.0342,
+   "p95_m": 0.1443,
+   "max_m": 0.2307,
+   "mayor_30_cm": 0
+  },
+  "residuo_ajuste": {
+   "n": 176,
+   "mediana_m": 0.0236,
+   "p95_m": 0.0988,
+   "max_m": 0.1748,
+   "mayor_30_cm": 0
+  },
+  "residuo_sin_separar_solapes_ni_retornos": {
+   "n": 223,
+   "mediana_m": 0.0283,
+   "p95_m": 3.124,
+   "max_m": 4.3829,
+   "mayor_30_cm": 30
+  },
+  "solo_contacto_vecino": {
+   "n": 28,
+   "mediana_m": 3.0582,
+   "p95_m": 3.8692,
+   "max_m": 4.3829,
+   "mayor_30_cm": 28
+  },
+  "area_cubierta_m2": 41.34275,
+  "xy_nodos": 220,
+  "xy_triangulos": 350,
+  "altura_malla_min_max_m": [
+   93.7694,
+   96.2941
+  ],
+  "coeficientes": [
+   102.96665099,
+   -0.36200154,
+   -0.18207188,
+   88.65992924,
+   0.38704099,
+   0.15349779,
+   102.89318846,
+   0.03816282,
+   -0.39341188,
+   90.06076044,
+   -0.07560459,
+   0.3845331
+  ]
+ },
+ "528": {
+  "n_bruto": 253,
+  "segundo_o_posterior": 10,
+  "banda_de_contacto": 26,
+  "ajuste": 217,
+  "reserva_20_pct": {
+   "n": 31,
+   "mediana_m": 0.0141,
+   "p95_m": 0.0965,
+   "max_m": 0.405,
+   "mayor_30_cm": 1
+  },
+  "reserva_espacial_5_grupos": {
+   "n": 217,
+   "mediana_m": 0.0264,
+   "p95_m": 0.1136,
+   "max_m": 0.5306,
+   "mayor_30_cm": 2
+  },
+  "residuo_ajuste": {
+   "n": 217,
+   "mediana_m": 0.0178,
+   "p95_m": 0.0814,
+   "max_m": 0.5507,
+   "mayor_30_cm": 2
+  },
+  "residuo_sin_separar_solapes_ni_retornos": {
+   "n": 253,
+   "mediana_m": 0.0216,
+   "p95_m": 3.4556,
+   "max_m": 3.5239,
+   "mayor_30_cm": 29
+  },
+  "solo_contacto_vecino": {
+   "n": 26,
+   "mediana_m": 3.4558,
+   "p95_m": 3.5014,
+   "max_m": 3.5239,
+   "mayor_30_cm": 26
+  },
+  "area_cubierta_m2": 45.9554,
+  "xy_nodos": 236,
+  "xy_triangulos": 381,
+  "altura_malla_min_max_m": [
+   93.6205,
+   95.5608
+  ],
+  "coeficientes": [
+   102.96665099,
+   -0.36200154,
+   -0.18207188,
+   88.65992924,
+   0.38704099,
+   0.15349779,
+   102.89318846,
+   0.03816282,
+   -0.39341188,
+   90.06076044,
+   -0.07560459,
+   0.3845331
+  ]
+ },
+ "529": {
+  "n_bruto": 419,
+  "segundo_o_posterior": 8,
+  "banda_de_contacto": 8,
+  "ajuste": 403,
+  "reserva_20_pct": {
+   "n": 88,
+   "mediana_m": 0.0166,
+   "p95_m": 0.067,
+   "max_m": 0.306,
+   "mayor_30_cm": 1
+  },
+  "reserva_espacial_5_grupos": {
+   "n": 403,
+   "mediana_m": 0.0234,
+   "p95_m": 0.1009,
+   "max_m": 0.4968,
+   "mayor_30_cm": 5
+  },
+  "residuo_ajuste": {
+   "n": 403,
+   "mediana_m": 0.0181,
+   "p95_m": 0.0765,
+   "max_m": 0.4416,
+   "mayor_30_cm": 3
+  },
+  "residuo_sin_separar_solapes_ni_retornos": {
+   "n": 419,
+   "mediana_m": 0.0191,
+   "p95_m": 0.1167,
+   "max_m": 3.4375,
+   "mayor_30_cm": 13
+  },
+  "solo_contacto_vecino": {
+   "n": 8,
+   "mediana_m": 3.3894,
+   "p95_m": 3.4339,
+   "max_m": 3.4375,
+   "mayor_30_cm": 8
+  },
+  "area_cubierta_m2": 79.4622,
+  "xy_nodos": 385,
+  "xy_triangulos": 646,
+  "altura_malla_min_max_m": [
+   94.1213,
+   96.2818
+  ],
+  "coeficientes": [
+   102.96665099,
+   -0.36200154,
+   -0.18207188,
+   88.65992924,
+   0.38704099,
+   0.15349779,
+   102.89318846,
+   0.03816282,
+   -0.39341188,
+   90.06076044,
+   -0.07560459,
+   0.3845331
+  ]
+ }
+}

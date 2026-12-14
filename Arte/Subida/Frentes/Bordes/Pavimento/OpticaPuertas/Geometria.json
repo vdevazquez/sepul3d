@@ -1,0 +1,500 @@
+{
+ "marco": "EPSG:25830 menos (437250,4572050,900) m. s derecha, e al exterior. Estudio sin validez para tránsito o modificación del suelo.",
+ "creditos": "Rowanwindwhistler 2012, Wamba Wambez 2010, Borjaanimal 2017, Commons, CC BY-SA. Adaptación de medidas CC BY-SA 4.0. DGC BU 40227. LiDAR-PNOA-cob3 CC BY 4.0 scne.es. © Junta de Castilla y León, ITACyL. Ver LICENCIAS.md.",
+ "fuente_glb": "59187d3a4c4b2b86ecc898c200239bd4c0508b2b70f95e7dceff0efc220e8956",
+ "fuentes": {
+  "Ajustes.json": "53d335c857ea2589b6cc09683217ea7729be26577d71dfde6bf5a344ea949841",
+  "Contraste.json": "67e83d95aa56336ee75dea6c404efdddfca97ff4a1ee2e24048f53ebabf0f7eb",
+  "Lectura.json": "a27971f7b63c519230a0b4f5a35847aed258e78c84a11f3a4de30fd45a83f480",
+  "../Portales.json": "e0149cfc012042bcec06a35a5c94c396d94dd4d66534bf9bdeafa0fb25407517"
+ },
+ "poniente": {
+  "s_centro": 0.910111,
+  "ancho": 1.764684,
+  "z_apoyo": 111.478,
+  "z_arranque_arco": 113.541637,
+  "e_reja": -0.32,
+  "radio": 0.882342,
+  "h_canto_aparente": 0.031062,
+  "descripcion": "Ancho por jambas y Z de los siete apoyos retrasados. Retranqueo y paño de referencia mantenidos del ensayo de 0396. Retorno interior por comprobar."
+ },
+ "levante": {
+  "frentes": [
+   {
+    "id": 1,
+    "sur_izq": -1.850464,
+    "norte_der": 2.973512,
+    "e": 2.403078,
+    "z_bajo": 108.795749,
+    "z_alto": 108.949655
+   },
+   {
+    "id": 2,
+    "sur_izq": -1.79417,
+    "norte_der": 2.943388,
+    "e": 2.001392,
+    "z_bajo": 108.949655,
+    "z_alto": 109.133251
+   },
+   {
+    "id": 3,
+    "sur_izq": -1.557656,
+    "norte_der": 2.941915,
+    "e": 1.713952,
+    "z_bajo": 109.133251,
+    "z_alto": 109.307208
+   },
+   {
+    "id": 4,
+    "sur_izq": -1.173135,
+    "norte_der": 2.954411,
+    "e": 1.210536,
+    "z_bajo": 109.307208,
+    "z_alto": 109.486355
+   },
+   {
+    "id": 5,
+    "sur_izq": -0.964262,
+    "norte_der": 2.16084,
+    "e": 0.876974,
+    "z_bajo": 109.486355,
+    "z_alto": 109.661601
+   },
+   {
+    "id": 6,
+    "sur_izq": -0.623453,
+    "norte_der": 1.746358,
+    "e": 0.587211,
+    "z_bajo": 109.661601,
+    "z_alto": 109.856285
+   }
+  ],
+  "e_reserva": 0.231428,
+  "z_sombra_superior": 109.92712,
+  "control_planta": {
+   "superficie_hasta_ultimo_borde": 7.425157,
+   "intersecciones_BU": {
+    "394": 0.0,
+    "395": 0.0,
+    "396": 0.0
+   }
+  }
+ },
+ "controles_terreno": {
+  "E": {
+   "secciones": [
+    {
+     "id": 1,
+     "xys": [
+      [
+       -74.130584,
+       40.477976
+      ],
+      [
+       -73.732127,
+       42.856824
+      ],
+      [
+       -73.333669,
+       45.235672
+      ]
+     ],
+     "z_terreno_extremos_centro": [
+      108.736224,
+      108.846791,
+      108.90437
+     ],
+     "z_terreno_rango": [
+      108.736224,
+      108.90437
+     ],
+     "delta_en_centro": 0.102864,
+     "superficie_sobre_terreno": 0.811193,
+     "frente_totalmente_tapado": 0,
+     "contacto_con_terreno": 82,
+     "obstaculo_actual_a_275mm": {
+      "None": 121
+     }
+    },
+    {
+     "id": 2,
+     "xys": [
+      [
+       -74.517451,
+       40.599854
+      ],
+      [
+       -74.126132,
+       42.936087
+      ],
+      [
+       -73.734813,
+       45.27232
+      ]
+     ],
+     "z_terreno_extremos_centro": [
+      108.772681,
+      108.876516,
+      109.035246
+     ],
+     "z_terreno_rango": [
+      108.772681,
+      109.035246
+     ],
+     "delta_en_centro": 0.256735,
+     "superficie_sobre_terreno": 0.967528,
+     "frente_totalmente_tapado": 0,
+     "contacto_con_terreno": 29,
+     "obstaculo_actual_a_275mm": {
+      "None": 121
+     }
+    },
+    {
+     "id": 3,
+     "xys": [
+      [
+       -74.76187,
+       40.880603
+      ],
+      [
+       -74.390208,
+       43.099477
+      ],
+      [
+       -74.018547,
+       45.318352
+      ]
+     ],
+     "z_terreno_extremos_centro": [
+      108.818997,
+      108.875454,
+      109.158373
+     ],
+     "z_terreno_rango": [
+      108.802707,
+      109.158373
+     ],
+     "delta_en_centro": 0.431754,
+     "superficie_sobre_terreno": 0.998368,
+     "frente_totalmente_tapado": 0,
+     "contacto_con_terreno": 2,
+     "obstaculo_actual_a_275mm": {
+      "None": 121
+     }
+    },
+    {
+     "id": 4,
+     "xys": [
+      [
+       -75.194847,
+       41.343005
+      ],
+      [
+       -74.853914,
+       43.378422
+      ],
+      [
+       -74.512982,
+       45.413839
+      ]
+     ],
+     "z_terreno_extremos_centro": [
+      108.986892,
+      108.833234,
+      109.353057
+     ],
+     "z_terreno_rango": [
+      108.81064,
+      109.353057
+     ],
+     "delta_en_centro": 0.653121,
+     "superficie_sobre_terreno": 0.995512,
+     "frente_totalmente_tapado": 0,
+     "contacto_con_terreno": 4,
+     "obstaculo_actual_a_275mm": {
+      "None": 121
+     }
+    },
+    {
+     "id": 5,
+     "xys": [
+      [
+       -75.48932,
+       41.604112
+      ],
+      [
+       -75.231189,
+       43.145194
+      ],
+      [
+       -74.973058,
+       44.686276
+      ]
+     ],
+     "z_terreno_extremos_centro": [
+      108.890091,
+      108.838391,
+      109.197899
+     ],
+     "z_terreno_rango": [
+      108.825598,
+      109.197899
+     ],
+     "delta_en_centro": 0.82321,
+     "superficie_sobre_terreno": 1.0,
+     "frente_totalmente_tapado": 0,
+     "contacto_con_terreno": 0,
+     "obstaculo_actual_a_275mm": {
+      "None": 121
+     }
+    },
+    {
+     "id": 6,
+     "xys": [
+      [
+       -75.718801,
+       41.988107
+      ],
+      [
+       -75.523056,
+       43.156732
+      ],
+      [
+       -75.327311,
+       44.325357
+      ]
+     ],
+     "z_terreno_extremos_centro": [
+      108.857964,
+      108.873652,
+      109.162229
+     ],
+     "z_terreno_rango": [
+      108.830938,
+      109.162229
+     ],
+     "delta_en_centro": 0.982633,
+     "superficie_sobre_terreno": 1.0,
+     "frente_totalmente_tapado": 0,
+     "contacto_con_terreno": 0,
+     "obstaculo_actual_a_275mm": {
+      "None": 121
+     }
+    }
+   ],
+   "puntos_por_seccion": 121,
+   "delta_regular_max_m": 0.000591
+  },
+  "O": {
+   "secciones": [
+    {
+     "id": "O",
+     "xys": [
+      [
+       -96.365509,
+       55.819493
+      ],
+      [
+       -96.524015,
+       54.951505
+      ],
+      [
+       -96.682522,
+       54.083517
+      ]
+     ],
+     "z_terreno_extremos_centro": [
+      111.499259,
+      111.447109,
+      111.401438
+     ],
+     "z_terreno_rango": [
+      111.401438,
+      111.499259
+     ],
+     "delta_en_centro": 0.030891,
+     "superficie_sobre_terreno": 0.685746,
+     "frente_totalmente_tapado": 16,
+     "contacto_con_terreno": 45,
+     "obstaculo_actual_a_275mm": {
+      "396": 121
+     }
+    }
+   ],
+   "puntos_por_seccion": 121,
+   "delta_regular_max_m": 0.0
+  }
+ },
+ "ejes": {
+  "O": [
+   [
+    -96.36052,
+    55.84681
+   ],
+   [
+    -0.179643,
+    -0.983732
+   ],
+   [
+    -0.983732,
+    0.179643
+   ]
+  ],
+  "E": [
+   [
+    -76.19495,
+    42.7
+   ],
+   [
+    0.165199,
+    0.98626
+   ],
+   [
+    0.98626,
+    -0.165199
+   ]
+  ]
+ },
+ "camaras": {
+  "17": {
+   "xyz": [
+    -109.572379,
+    38.088175,
+    113.239983
+   ],
+   "derecha_abajo_frente": [
+    [
+     0.492772,
+     -0.870123,
+     0.007915
+    ],
+    [
+     0.109975,
+     0.053254,
+     -0.992507
+    ],
+    [
+     0.863181,
+     0.48995,
+     0.121933
+    ]
+   ],
+   "focal_960": 658.778637,
+   "k1": 0.01362,
+   "alto": 720,
+   "lado": "O"
+  },
+  "19": {
+   "xyz": [
+    -111.881068,
+    57.006879,
+    116.169477
+   ],
+   "derecha_abajo_frente": [
+    [
+     -0.136277,
+     -0.990648,
+     -0.006746
+    ],
+    [
+     0.106941,
+     -0.00794,
+     -0.994234
+    ],
+    [
+     0.984882,
+     -0.136212,
+     0.107023
+    ]
+   ],
+   "focal_960": 658.778637,
+   "k1": 0.01362,
+   "alto": 720,
+   "lado": "O"
+  },
+  "25": {
+   "xyz": [
+    -61.897011,
+    37.945775,
+    109.344204
+   ],
+   "derecha_abajo_frente": [
+    [
+     0.639814,
+     0.768404,
+     0.013894
+    ],
+    [
+     -0.272392,
+     0.243639,
+     -0.930829
+    ],
+    [
+     -0.718638,
+     0.591773,
+     0.365191
+    ]
+   ],
+   "focal_960": 658.778637,
+   "k1": 0.01362,
+   "alto": 720,
+   "lado": "E"
+  },
+  "28": {
+   "xyz": [
+    -58.962748,
+    36.887234,
+    108.249207
+   ],
+   "derecha_abajo_frente": [
+    [
+     0.635654,
+     0.771921,
+     0.009085
+    ],
+    [
+     -0.303676,
+     0.260854,
+     -0.916371
+    ],
+    [
+     -0.709736,
+     0.579736,
+     0.400226
+    ]
+   ],
+   "focal_960": 658.778637,
+   "k1": 0.01362,
+   "alto": 720,
+   "lado": "E"
+  },
+  "41": {
+   "xyz": [
+    -59.791392,
+    36.570659,
+    108.250423
+   ],
+   "derecha_abajo_frente": [
+    [
+     0.649407,
+     0.760255,
+     0.016817
+    ],
+    [
+     -0.285398,
+     0.264164,
+     -0.921285
+    ],
+    [
+     -0.704854,
+     0.593489,
+     0.388525
+    ]
+   ],
+   "focal_960": 695.064687,
+   "k1": 0.015458,
+   "alto": 540,
+   "lado": "E"
+  }
+ }
+}

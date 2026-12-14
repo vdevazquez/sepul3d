@@ -1,0 +1,23 @@
+{
+  "documento_sha256": "be9e3e200a4b62b1423dfcad698538b4c0795631bf273a55aa164e5142785ff0",
+  "navegador": "156.0.8078.79",
+  "pruebas": [
+    "Búsqueda por nombre y vía",
+    "Ortofoto y coordenadas",
+    "Foto del Ayuntamiento y frontal 3D con retorno a la ficha",
+    "Exportar una ficha y el apunte de otra en JSON",
+    "Importar, rechazar un archivo ajeno y mantener la nota local en conflicto",
+    "Filtro, selección, zoom y arrastre",
+    "Tres tamaños de móvil sin desbordamientos",
+    "Entrada desde el plano, mando simulado y partida intacta"
+  ],
+  "capturas": [
+    "Inicio",
+    "Trigo",
+    "Consistorio",
+    "Azogue",
+    "Frentes_390",
+    "Frentes_844",
+    "Frentes_320"
+  ]
+}

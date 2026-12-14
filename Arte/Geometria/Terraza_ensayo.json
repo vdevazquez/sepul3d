@@ -1,0 +1,18 @@
+{
+  "origen": "UTM 30N ETRS89 trasladado. Metros Blender, glTF (x,z,−y).",
+  "referencia": "DGC 40227, contraste visual exterior de Barbacana 2, 14/04/2015. Sin redistribuir la imagen ni las inscripciones. Comprobación de la mancha clara de la lona en la ortofoto expedita de 2025.",
+  "sustituye_visual": [],
+  "sobre_parte": [
+    815,
+    817
+  ],
+  "mobiliario": "mobiliario_terraza.json",
+  "control": "Techos/control_terraza.json",
+  "colision": "Dos contornos convexos del sector elevado y una franja baja diferenciada. La altura local de cierre se conserva sobre el recorte Pie0817 en la escena de ensayo.",
+  "limites": "Terraza elevada de Barbacana 2. Reconstrucción provisional del frente y del apoyo de la lona de 0815. Altura y modulación de la piedra y la reja sin medir. La transición al sur de 0817 y los accesos quedan pendientes. Sin mesa, silla, inscripción ni local privado reproducido.",
+  "malla": {
+    "triangulos": 2008,
+    "primitivas": 2,
+    "bytes": 188912
+  }
+}

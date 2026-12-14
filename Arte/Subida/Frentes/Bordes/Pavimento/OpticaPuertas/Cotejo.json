@@ -1,0 +1,595 @@
+{
+ "criterio": "Las observaciones están normalizadas a 960 px. La columna óptica aplica la corrección radial estimada. La columna Blender usa cámara pinhole sin deformar las fotografías. Se conserva la planta de la pared de 0396.",
+ "poniente": {
+  "17": {
+   "original": {
+    "muestras": [
+     {
+      "id": "N umbral",
+      "objetivo": [
+       190.0,
+       500.4
+      ],
+      "optica": [
+       166.195383,
+       536.464806
+      ],
+      "blender": [
+       167.456513,
+       535.755622
+      ],
+      "distancia_optica_px": 43.212614,
+      "distancia_blender_px": 41.931239
+     },
+     {
+      "id": "N arco",
+      "objetivo": [
+       191,
+       430
+      ],
+      "optica": [
+       173.121486,
+       432.886092
+      ],
+      "blender": [
+       174.070764,
+       432.660631
+      ],
+      "distancia_optica_px": 18.109964,
+      "distancia_blender_px": 17.137036
+     },
+     {
+      "id": "S umbral",
+      "objetivo": [
+       221.0,
+       505.9
+      ],
+      "optica": [
+       193.963507,
+       542.194226
+      ],
+      "blender": [
+       194.984917,
+       541.543627
+      ],
+      "distancia_optica_px": 45.257517,
+      "distancia_blender_px": 44.127686
+     },
+     {
+      "id": "S arco",
+      "objetivo": [
+       223,
+       432
+      ],
+      "optica": [
+       200.704547,
+       432.740246
+      ],
+      "blender": [
+       201.428996,
+       432.551569
+      ],
+      "distancia_optica_px": 22.307738,
+      "distancia_blender_px": 21.578054
+     }
+    ],
+    "media_optica": 32.221958,
+    "media_blender": 31.193504
+   },
+   "prueba": {
+    "muestras": [
+     {
+      "id": "N umbral",
+      "objetivo": [
+       190.0,
+       500.4
+      ],
+      "optica": [
+       182.831948,
+       497.882509
+      ],
+      "blender": [
+       183.82285,
+       497.422742
+      ],
+      "distancia_optica_px": 7.597284,
+      "distancia_blender_px": 6.857204
+     },
+     {
+      "id": "N arco",
+      "objetivo": [
+       191,
+       430
+      ],
+      "optica": [
+       187.236768,
+       428.849816
+      ],
+      "blender": [
+       188.060819,
+       428.656022
+      ],
+      "distancia_optica_px": 3.935078,
+      "distancia_blender_px": 3.231882
+     },
+     {
+      "id": "S umbral",
+      "objetivo": [
+       221.0,
+       505.9
+      ],
+      "optica": [
+       212.891181,
+       501.592077
+      ],
+      "blender": [
+       213.650807,
+       501.189406
+      ],
+      "distancia_optica_px": 9.18211,
+      "distancia_blender_px": 8.72928
+     },
+     {
+      "id": "S arco",
+      "objetivo": [
+       223,
+       432
+      ],
+      "optica": [
+       217.140028,
+       428.461481
+      ],
+      "blender": [
+       217.744499,
+       428.304048
+      ],
+      "distancia_optica_px": 6.845464,
+      "distancia_blender_px": 6.424979
+     }
+    ],
+    "media_optica": 6.889984,
+    "media_blender": 6.310836
+   }
+  },
+  "19": {
+   "original": {
+    "muestras": [
+     {
+      "id": "N umbral",
+      "objetivo": [
+       441.0,
+       640.1
+      ],
+      "optica": [
+       400.416614,
+       696.168631
+      ],
+      "blender": [
+       400.711384,
+       694.923494
+      ],
+      "distancia_optica_px": 69.214902,
+      "distancia_blender_px": 68.035198
+     },
+     {
+      "id": "N arco",
+      "objetivo": [
+       440,
+       542
+      ],
+      "optica": [
+       401.446131,
+       551.587628
+      ],
+      "blender": [
+       401.55141,
+       551.330861
+      ],
+      "distancia_optica_px": 39.728118,
+      "distancia_blender_px": 39.564619
+     },
+     {
+      "id": "S umbral",
+      "objetivo": [
+       518.0,
+       642.0
+      ],
+      "optica": [
+       477.096741,
+       696.912575
+      ],
+      "blender": [
+       477.106975,
+       695.724945
+      ],
+      "distancia_optica_px": 68.472385,
+      "distancia_blender_px": 67.517473
+     },
+     {
+      "id": "S arco",
+      "objetivo": [
+       517,
+       542
+      ],
+      "optica": [
+       476.239018,
+       551.631343
+      ],
+      "blender": [
+       476.243339,
+       551.411168
+      ],
+      "distancia_optica_px": 41.883415,
+      "distancia_blender_px": 41.829123
+     }
+    ],
+    "media_optica": 54.824705,
+    "media_blender": 54.236603
+   },
+   "prueba": {
+    "muestras": [
+     {
+      "id": "N umbral",
+      "objetivo": [
+       441.0,
+       640.1
+      ],
+      "optica": [
+       439.930894,
+       639.94328
+      ],
+      "blender": [
+       440.030711,
+       639.245906
+      ],
+      "distancia_optica_px": 1.080532,
+      "distancia_blender_px": 1.291897
+     },
+     {
+      "id": "N arco",
+      "objetivo": [
+       440,
+       542
+      ],
+      "optica": [
+       439.96258,
+       546.239934
+      ],
+      "blender": [
+       440.008022,
+       546.028557
+      ],
+      "distancia_optica_px": 4.240099,
+      "distancia_blender_px": 4.028565
+     },
+     {
+      "id": "S umbral",
+      "objetivo": [
+       518.0,
+       642.0
+      ],
+      "optica": [
+       518.051696,
+       640.477479
+      ],
+      "blender": [
+       517.956738,
+       639.777544
+      ],
+      "distancia_optica_px": 1.523398,
+      "distancia_blender_px": 2.222877
+     },
+     {
+      "id": "S arco",
+      "objetivo": [
+       517,
+       542
+      ],
+      "optica": [
+       516.834638,
+       546.294406
+      ],
+      "blender": [
+       516.793091,
+       546.084279
+      ],
+      "distancia_optica_px": 4.297588,
+      "distancia_blender_px": 4.089516
+     }
+    ],
+    "media_optica": 2.785404,
+    "media_blender": 2.908214
+   }
+  }
+ },
+ "levante": {
+  "25": {
+   "bordes": [
+    {
+     "id": 1,
+     "s_control": 0.5,
+     "optica": [
+      252.983161,
+      641.066548
+     ],
+     "blender": [
+      253.901916,
+      639.929049
+     ],
+     "distancia_vertical_optica": -2.299274,
+     "distancia_vertical_blender": -3.441543,
+     "fuera_lectura": false
+    },
+    {
+     "id": 2,
+     "s_control": 0.5,
+     "optica": [
+      249.279968,
+      628.912444
+     ],
+     "blender": [
+      250.178434,
+      627.86525
+     ],
+     "distancia_vertical_optica": -2.011683,
+     "distancia_vertical_blender": -3.074869,
+     "fuera_lectura": false
+    },
+    {
+     "id": 3,
+     "s_control": 0.5,
+     "optica": [
+      247.126178,
+      618.159053
+     ],
+     "blender": [
+      247.999679,
+      617.190708
+     ],
+     "distancia_vertical_optica": -1.775811,
+     "distancia_vertical_blender": -2.768649,
+     "fuera_lectura": false
+    },
+    {
+     "id": 4,
+     "s_control": 0.5,
+     "optica": [
+      242.601872,
+      607.717034
+     ],
+     "blender": [
+      243.469357,
+      606.811842
+     ],
+     "distancia_vertical_optica": -1.532475,
+     "distancia_vertical_blender": -2.469223,
+     "fuera_lectura": false
+    },
+    {
+     "id": 5,
+     "s_control": 0.5,
+     "optica": [
+      240.231595,
+      598.089315
+     ],
+     "blender": [
+      241.081627,
+      597.245236
+     ],
+     "distancia_vertical_optica": -1.334091,
+     "distancia_vertical_blender": -2.219674,
+     "fuera_lectura": false
+    },
+    {
+     "id": 6,
+     "s_control": 0.5,
+     "optica": [
+      238.59664,
+      587.842073
+     ],
+     "blender": [
+      239.422882,
+      587.062247
+     ],
+     "distancia_vertical_optica": -1.159539,
+     "distancia_vertical_blender": -1.982914,
+     "fuera_lectura": false
+    }
+   ],
+   "mediana_optica_px": -1.654143,
+   "mediana_blender_px": -2.618936
+  },
+  "28": {
+   "bordes": [
+    {
+     "id": 1,
+     "s_control": 0.95,
+     "optica": [
+      276.339796,
+      611.5602
+     ],
+     "blender": [
+      277.002853,
+      610.741195
+     ],
+     "distancia_vertical_optica": -1.20708,
+     "distancia_vertical_blender": -2.053164,
+     "fuera_lectura": false
+    },
+    {
+     "id": 2,
+     "s_control": 0.95,
+     "optica": [
+      272.880487,
+      603.487393
+     ],
+     "blender": [
+      273.538387,
+      602.713973
+     ],
+     "distancia_vertical_optica": -1.157907,
+     "distancia_vertical_blender": -1.964796,
+     "fuera_lectura": false
+    },
+    {
+     "id": 3,
+     "s_control": 0.95,
+     "optica": [
+      270.775827,
+      595.985546
+     ],
+     "blender": [
+      271.42288,
+      595.25573
+     ],
+     "distancia_vertical_optica": -1.115551,
+     "distancia_vertical_blender": -1.884159,
+     "fuera_lectura": false
+    },
+    {
+     "id": 4,
+     "s_control": 0.95,
+     "optica": [
+      266.528658,
+      589.167194
+     ],
+     "blender": [
+      267.179794,
+      588.468182
+     ],
+     "distancia_vertical_optica": -0.933319,
+     "distancia_vertical_blender": -1.671751,
+     "fuera_lectura": false
+    },
+    {
+     "id": 5,
+     "s_control": 0.95,
+     "optica": [
+      264.1908,
+      582.39144
+     ],
+     "blender": [
+      264.835392,
+      581.727188
+     ],
+     "distancia_vertical_optica": -0.920489,
+     "distancia_vertical_blender": -1.629813,
+     "fuera_lectura": false
+    },
+    {
+     "id": 6,
+     "s_control": 0.95,
+     "optica": [
+      262.488268,
+      574.915694
+     ],
+     "blender": [
+      263.120967,
+      574.290546
+     ],
+     "distancia_vertical_optica": -0.813643,
+     "distancia_vertical_blender": -1.486068,
+     "fuera_lectura": false
+    }
+   ],
+   "mediana_optica_px": -1.024435,
+   "mediana_blender_px": -1.777955
+  },
+  "41": {
+   "bordes": [
+    {
+     "id": 1,
+     "s_control": 0.5,
+     "optica": [
+      261.891719,
+      521.813252
+     ],
+     "blender": [
+      262.658089,
+      520.928453
+     ],
+     "distancia_vertical_optica": -12.306955,
+     "distancia_vertical_blender": -13.204997,
+     "fuera_lectura": false
+    },
+    {
+     "id": 2,
+     "s_control": 0.5,
+     "optica": [
+      257.888898,
+      512.978166
+     ],
+     "blender": [
+      258.65117,
+      512.144279
+     ],
+     "distancia_vertical_optica": -11.134286,
+     "distancia_vertical_blender": -11.990904,
+     "fuera_lectura": false
+    },
+    {
+     "id": 3,
+     "s_control": 0.5,
+     "optica": [
+      255.456028,
+      504.78207
+     ],
+     "blender": [
+      256.206732,
+      503.997137
+     ],
+     "distancia_vertical_optica": -9.843644,
+     "distancia_vertical_blender": -10.654867,
+     "fuera_lectura": false
+    },
+    {
+     "id": 4,
+     "s_control": 0.5,
+     "optica": [
+      250.558196,
+      497.347144
+     ],
+     "blender": [
+      251.31655,
+      496.595713
+     ],
+     "distancia_vertical_optica": -8.088049,
+     "distancia_vertical_blender": -8.875215,
+     "fuera_lectura": false
+    },
+    {
+     "id": 5,
+     "s_control": 0.5,
+     "optica": [
+      247.865847,
+      489.967347
+     ],
+     "blender": [
+      248.618109,
+      489.254513
+     ],
+     "distancia_vertical_optica": -6.992801,
+     "distancia_vertical_blender": -7.748706,
+     "fuera_lectura": false
+    },
+    {
+     "id": 6,
+     "s_control": 0.5,
+     "optica": [
+      245.906982,
+      481.832235
+     ],
+     "blender": [
+      246.646492,
+      481.163048
+     ],
+     "distancia_vertical_optica": -6.240244,
+     "distancia_vertical_blender": -6.952852,
+     "fuera_lectura": false
+    }
+   ],
+   "mediana_optica_px": -8.965846,
+   "mediana_blender_px": -9.765041
+  }
+ }
+}

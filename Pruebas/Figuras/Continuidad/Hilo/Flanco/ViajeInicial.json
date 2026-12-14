@@ -1,0 +1,634 @@
+{
+  "firmado": {
+    "motor": "42b6425ea021ef7c3660d4f3e7f72e135482c3476b99aa5c493cb7346f9fd94a",
+    "geo": "2c1817d92007d7286f561330ca397216ddf9edf32c2233493093fc1403fa6221",
+    "contacto": "33eef4c2d70ee6b19853423d9d00bf652caa51f33fb7b984c86838030d4d3d1c",
+    "recorrido": "04178ae948153e44919ada18988485a1f74099bdbb7fabdaef08fb209683a65d"
+  },
+  "recorridos": [
+    {
+      "tics": 32471,
+      "acciones": [
+        [
+          140,
+          "grano",
+          "rastro",
+          true
+        ],
+        [
+          1387,
+          "huellas",
+          "seguir",
+          true
+        ],
+        [
+          1747,
+          "martin",
+          "permiso",
+          true
+        ],
+        [
+          5676,
+          "corral",
+          "marca",
+          true
+        ],
+        [
+          9604,
+          "martin",
+          "confesion",
+          true
+        ],
+        [
+          9765,
+          "sol",
+          "trato",
+          true
+        ],
+        [
+          9765,
+          "sol",
+          "pacto",
+          true
+        ],
+        [
+          9765,
+          "sol",
+          "pacto",
+          true
+        ],
+        [
+          11179,
+          "mula",
+          "tomar",
+          true
+        ],
+        [
+          16092,
+          "corral",
+          "cargarS1",
+          true
+        ],
+        [
+          21742,
+          "ines",
+          "descargarS1",
+          true
+        ],
+        [
+          26821,
+          "corral",
+          "cargarS2",
+          true
+        ],
+        [
+          32471,
+          "ines",
+          "descargarS2",
+          true
+        ],
+        [
+          32471,
+          "ines",
+          "descargarS2",
+          true
+        ]
+      ],
+      "errores": 0,
+      "conRamal": 21292,
+      "distanciaMinima": 0.9106079903233736,
+      "margenCabeza": 0.05057640415724862,
+      "margenPared": 1,
+      "pulsos": 0,
+      "salida": [
+        "privada",
+        854.68,
+        "m",
+        541.18,
+        "s",
+        12,
+        "acciones"
+      ],
+      "camino": "175ba169b3c49f0a4f613c6fef40e51bae3bd1c4aef9238465313f948c03636f"
+    },
+    {
+      "tics": 32471,
+      "acciones": [
+        [
+          140,
+          "grano",
+          "rastro",
+          true
+        ],
+        [
+          1387,
+          "huellas",
+          "seguir",
+          true
+        ],
+        [
+          1747,
+          "martin",
+          "permiso",
+          true
+        ],
+        [
+          5676,
+          "corral",
+          "marca",
+          true
+        ],
+        [
+          9604,
+          "martin",
+          "confesion",
+          true
+        ],
+        [
+          9765,
+          "sol",
+          "trato",
+          true
+        ],
+        [
+          9765,
+          "sol",
+          "pacto",
+          true
+        ],
+        [
+          9765,
+          "sol",
+          "pacto",
+          true
+        ],
+        [
+          11179,
+          "mula",
+          "tomar",
+          true
+        ],
+        [
+          16092,
+          "corral",
+          "cargarS1",
+          true
+        ],
+        [
+          21742,
+          "ines",
+          "descargarS1",
+          true
+        ],
+        [
+          26821,
+          "corral",
+          "cargarS2",
+          true
+        ],
+        [
+          32471,
+          "ines",
+          "descargarS2",
+          true
+        ],
+        [
+          32471,
+          "ines",
+          "descargarS2",
+          true
+        ]
+      ],
+      "errores": 0,
+      "conRamal": 21292,
+      "distanciaMinima": 0.9106079903233736,
+      "margenCabeza": 0.05057640415724862,
+      "margenPared": 1,
+      "pulsos": 0,
+      "salida": [
+        "privada",
+        854.68,
+        "m",
+        541.18,
+        "s",
+        12,
+        "acciones"
+      ],
+      "camino": "663210ddf7b4cdc8aef5e17fc94e60915df6688ac5fa37fb398d2bbd965ab216"
+    },
+    {
+      "tics": 32609,
+      "acciones": [
+        [
+          5372,
+          "corral",
+          "intrusion",
+          true
+        ],
+        [
+          5372,
+          "corral",
+          "marca",
+          true
+        ],
+        [
+          6312,
+          "cuenta",
+          "seis",
+          true
+        ],
+        [
+          6362,
+          "domingo",
+          "molino",
+          true
+        ],
+        [
+          6362,
+          "escena",
+          "aro",
+          true
+        ],
+        [
+          6362,
+          "escena",
+          "volver",
+          true
+        ],
+        [
+          6362,
+          "domingo",
+          "admitir",
+          true
+        ],
+        [
+          11304,
+          "yusuf",
+          "reparacion",
+          true
+        ],
+        [
+          12786,
+          "ines",
+          "ocho",
+          true
+        ],
+        [
+          12786,
+          "ines",
+          "comparar",
+          true
+        ],
+        [
+          16239,
+          "sancha",
+          "ayuda",
+          true
+        ],
+        [
+          16614,
+          "oveja1",
+          "reunir",
+          true
+        ],
+        [
+          16929,
+          "oveja2",
+          "reunir",
+          true
+        ],
+        [
+          17338,
+          "oveja3",
+          "reunir",
+          true
+        ],
+        [
+          18163,
+          "sancha",
+          "testigo",
+          true
+        ],
+        [
+          27472,
+          "lope",
+          "queja",
+          true
+        ],
+        [
+          27472,
+          "lope",
+          "queja",
+          true
+        ],
+        [
+          32609,
+          "ines",
+          "aceptar",
+          true
+        ],
+        [
+          32609,
+          "ines",
+          "aceptar",
+          true
+        ]
+      ],
+      "errores": 0,
+      "conRamal": 0,
+      "distanciaMinima": 99,
+      "margenCabeza": 1,
+      "margenPared": 1,
+      "pulsos": 0,
+      "salida": [
+        "publica",
+        849.05,
+        "m",
+        543.48,
+        "s",
+        17,
+        "acciones"
+      ],
+      "camino": "a3c8de0d301b747c613276444e132467f009d24137644183d39725fd2b365188"
+    },
+    {
+      "tics": 12306,
+      "acciones": [
+        [
+          6301,
+          "cuenta",
+          "aro",
+          true
+        ],
+        [
+          7161,
+          "lope",
+          "acusar",
+          true
+        ],
+        [
+          7161,
+          "lope",
+          "callar",
+          true
+        ],
+        [
+          7161,
+          "lope",
+          "callar",
+          true
+        ],
+        [
+          12306,
+          "ines",
+          "leerOcho",
+          true
+        ],
+        [
+          12306,
+          "ines",
+          "leerOcho",
+          true
+        ]
+      ],
+      "errores": 0,
+      "conRamal": 0,
+      "distanciaMinima": 99,
+      "margenCabeza": 1,
+      "margenPared": 1,
+      "pulsos": 0,
+      "salida": [
+        "silencio",
+        337.03,
+        "m",
+        205.1,
+        "s",
+        4,
+        "acciones"
+      ],
+      "camino": "f6bb1306235a86830cef68640c6e40939adae0926d56f7edf0a0f38ac67ec321"
+    },
+    {
+      "tics": 63259,
+      "acciones": [
+        [
+          140,
+          "grano",
+          "rastro",
+          true
+        ],
+        [
+          487,
+          "mula",
+          "cubierta",
+          true
+        ],
+        [
+          831,
+          "ines",
+          "horno",
+          true
+        ],
+        [
+          831,
+          "escena",
+          "ocho",
+          true
+        ],
+        [
+          831,
+          "escena",
+          "volver",
+          true
+        ],
+        [
+          1899,
+          "huellas",
+          "seguir",
+          true
+        ],
+        [
+          2259,
+          "martin",
+          "permiso",
+          true
+        ],
+        [
+          6188,
+          "corral",
+          "marca",
+          true
+        ],
+        [
+          7128,
+          "cuenta",
+          "seis",
+          true
+        ],
+        [
+          7128,
+          "cuenta",
+          "comparar",
+          true
+        ],
+        [
+          7178,
+          "domingo",
+          "molino",
+          true
+        ],
+        [
+          7178,
+          "escena",
+          "aro",
+          true
+        ],
+        [
+          7178,
+          "escena",
+          "volver",
+          true
+        ],
+        [
+          7178,
+          "domingo",
+          "admitir",
+          true
+        ],
+        [
+          8077,
+          "lope",
+          "acusar",
+          true
+        ],
+        [
+          12131,
+          "yusuf",
+          "reparacion",
+          true
+        ],
+        [
+          16920,
+          "sancha",
+          "ayuda",
+          true
+        ],
+        [
+          17295,
+          "oveja1",
+          "reunir",
+          true
+        ],
+        [
+          17610,
+          "oveja2",
+          "reunir",
+          true
+        ],
+        [
+          18019,
+          "oveja3",
+          "reunir",
+          true
+        ],
+        [
+          18844,
+          "sancha",
+          "testigo",
+          true
+        ],
+        [
+          23608,
+          "martin",
+          "confesion",
+          true
+        ],
+        [
+          23769,
+          "sol",
+          "trato",
+          true
+        ],
+        [
+          23769,
+          "sol",
+          "pacto",
+          true
+        ],
+        [
+          25572,
+          "mula",
+          "tomar",
+          true
+        ],
+        [
+          30873,
+          "corral",
+          "cargarS1",
+          true
+        ],
+        [
+          36523,
+          "ines",
+          "descargarS1",
+          true
+        ],
+        [
+          41602,
+          "corral",
+          "cargarS2",
+          true
+        ],
+        [
+          47252,
+          "ines",
+          "descargarS2",
+          true
+        ],
+        [
+          48843,
+          "sol",
+          "aceptar",
+          true
+        ]
+      ],
+      "errores": 0,
+      "conRamal": 21680,
+      "distanciaMinima": 0.9106079903233734,
+      "margenCabeza": 0.05057640415724585,
+      "margenPared": 1,
+      "pulsos": 0,
+      "salida": [
+        "privada",
+        1661.96,
+        "m",
+        1054.32,
+        "s",
+        30,
+        "acciones"
+      ],
+      "camino": "7a631cff14f3f26056871b7bf72187f0dc1f7cf2751b027d742aa23c10042084"
+    },
+    {
+      "tics": 5725,
+      "acciones": [],
+      "errores": 0,
+      "conRamal": 0,
+      "distanciaMinima": 99,
+      "margenCabeza": 1,
+      "margenPared": 1,
+      "pulsos": 0,
+      "salida": [
+        "abierta",
+        154.15,
+        "m",
+        95.42,
+        "s",
+        0,
+        "acciones"
+      ],
+      "camino": "e436f90b1b198b72bb87d8b2798c372f95157006b7a9ac6cb0e62dcf095af987"
+    }
+  ],
+  "completo": true
+}

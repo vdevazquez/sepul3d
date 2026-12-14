@@ -1,0 +1,57 @@
+{
+ "id": "J01",
+ "tipo": "suelo_de_jardin",
+ "puntos": [
+  [
+   -23.56729,
+   79.7
+  ],
+  [
+   -11.167,
+   77.203
+  ],
+  [
+   -8.74379857,
+   80.29636484
+  ],
+  [
+   -9.68,
+   81.89
+  ],
+  [
+   -9.57231299,
+   81.94075693
+  ],
+  [
+   -10.03728751,
+   82.63231231
+  ],
+  [
+   -16.19437617,
+   91.99404894
+  ],
+  [
+   -16.6465,
+   93.232
+  ],
+  [
+   -19.2365,
+   96.992
+  ],
+  [
+   -26.377,
+   92.172
+  ],
+  [
+   -26.497,
+   85.082
+  ],
+  [
+   -25.717,
+   83.9415
+  ]
+ ],
+ "azimut": 32,
+ "fuente": "Santos Justo y Pastor. Recorte parcial interior a DGC INSPIRE CP, arbolado PNOA MA julio 2023 y LiDAR-PNOA-cob3 13/09/2025. Copas visibles. Estrato inferior sin resolver.",
+ "estado": "Solo material visual de estudio. Ninguna inferencia de cobertura herbácea exacta, pendiente, acceso ni uso público."
+}

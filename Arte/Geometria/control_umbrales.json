@@ -1,0 +1,347 @@
+{
+  "fuente": "azogue2025.jpg · Jl FilpoC, 18/02/2025 · 960 × 1280 · CC BY-SA 4.0",
+  "camara": "C48, estimación en control_restitucion.json",
+  "puntos_visuales": [
+    {
+      "nombre": "Centro del hueco menor",
+      "imagen_px": [
+        448,
+        112
+      ],
+      "modelo_local_m": [
+        1.69805,
+        72.9227,
+        86.68
+      ],
+      "proyeccion_px": [
+        447.17,
+        108.63
+      ],
+      "error_px": 3.48
+    },
+    {
+      "nombre": "Centro de balcón en barandilla alta",
+      "imagen_px": [
+        638,
+        134
+      ],
+      "modelo_local_m": [
+        2.66901,
+        75.13325,
+        86.21
+      ],
+      "proyeccion_px": [
+        639.94,
+        134.15
+      ],
+      "error_px": 1.94
+    },
+    {
+      "nombre": "Arranque derecho del vuelo",
+      "imagen_px": [
+        621,
+        215
+      ],
+      "modelo_local_m": [
+        2.4372,
+        75.05674,
+        85.3
+      ],
+      "proyeccion_px": [
+        624.86,
+        219.21
+      ],
+      "error_px": 5.71
+    },
+    {
+      "nombre": "Remate del farol",
+      "imagen_px": [
+        677,
+        396
+      ],
+      "modelo_local_m": [
+        3.15441,
+        75.32208,
+        82.803
+      ],
+      "proyeccion_px": [
+        675.66,
+        390.26
+      ],
+      "error_px": 5.89
+    },
+    {
+      "nombre": "Cima de la placa",
+      "imagen_px": [
+        686,
+        619
+      ],
+      "modelo_local_m": [
+        2.7495,
+        75.67404,
+        80.183
+      ],
+      "proyeccion_px": [
+        680.64,
+        620.01
+      ],
+      "error_px": 5.45
+    },
+    {
+      "nombre": "Extremo inferior del grifo",
+      "imagen_px": [
+        751,
+        787
+      ],
+      "modelo_local_m": [
+        3.39025,
+        76.22271,
+        78.02423
+      ],
+      "proyeccion_px": [
+        750.83,
+        790.83
+      ],
+      "error_px": 3.83,
+      "antes": {
+        "xyz_local_m": [
+          3.53647,
+          76.61216,
+          77.70979
+        ],
+        "proyeccion_px": [
+          785.55,
+          816.94
+        ],
+        "error_px": 45.72
+      }
+    },
+    {
+      "nombre": "Centro de la boca de papelera",
+      "imagen_px": [
+        857,
+        764
+      ],
+      "modelo_local_m": [
+        3.77606,
+        77.51773,
+        78.22988
+      ],
+      "proyeccion_px": [
+        859.62,
+        773.99
+      ],
+      "error_px": 10.33,
+      "antes": {
+        "xyz_local_m": [
+          3.9163,
+          77.89127,
+          77.96457
+        ],
+        "proyeccion_px": [
+          892.71,
+          795.83
+        ],
+        "error_px": 47.83
+      }
+    },
+    {
+      "nombre": "Ápice de la bóveda exterior",
+      "imagen_px": [
+        487,
+        566
+      ],
+      "modelo_local_m": [
+        0.93855,
+        73.84809,
+        81.22
+      ],
+      "proyeccion_px": [
+        494.0,
+        564.97
+      ],
+      "error_px": 7.08
+    },
+    {
+      "nombre": "Arranque sur del arco bajo",
+      "imagen_px": [
+        374,
+        674
+      ],
+      "modelo_local_m": [
+        0.3319,
+        72.31228,
+        79.66
+      ],
+      "proyeccion_px": [
+        377.06,
+        676.57
+      ],
+      "error_px": 3.99
+    },
+    {
+      "nombre": "Arranque norte del arco bajo",
+      "imagen_px": [
+        596,
+        674
+      ],
+      "modelo_local_m": [
+        1.5452,
+        75.3839,
+        79.66
+      ],
+      "proyeccion_px": [
+        612.07,
+        675.37
+      ],
+      "error_px": 16.13
+    }
+  ],
+  "puntos_firme": [
+    {
+      "letra": "A",
+      "pixel": [
+        302,
+        926
+      ],
+      "xyz_local_m": [
+        4.5142,
+        70.8044,
+        76.8785
+      ],
+      "vertice": [
+        4.5142,
+        70.8044
+      ],
+      "diferencia_con_vertice_m": 3.3e-05
+    },
+    {
+      "letra": "B",
+      "pixel": [
+        722,
+        933
+      ],
+      "xyz_local_m": [
+        5.5409,
+        74.1384,
+        76.7923
+      ],
+      "vertice": [
+        5.5409,
+        74.1384
+      ],
+      "diferencia_con_vertice_m": 5.5e-05
+    },
+    {
+      "letra": "C",
+      "pixel": [
+        635,
+        865
+      ],
+      "xyz_local_m": [
+        3.0676,
+        74.8179,
+        77.1455
+      ],
+      "vertice": [
+        3.0676,
+        74.8179
+      ],
+      "diferencia_con_vertice_m": 4.9e-05
+    },
+    {
+      "letra": "D",
+      "pixel": [
+        246,
+        978
+      ],
+      "xyz_local_m": [
+        5.5043,
+        70.3255,
+        76.712
+      ],
+      "vertice": [
+        5.5043,
+        70.3255
+      ],
+      "diferencia_con_vertice_m": 5.8e-05
+    },
+    {
+      "letra": "E",
+      "pixel": [
+        0,
+        1008
+      ],
+      "xyz_local_m": [
+        5.0268,
+        68.7923,
+        76.5304
+      ],
+      "vertice": [
+        5.0268,
+        68.7923
+      ],
+      "diferencia_con_vertice_m": 1e-05
+    },
+    {
+      "letra": "F",
+      "pixel": [
+        956,
+        1083
+      ],
+      "xyz_local_m": [
+        8.0883,
+        73.5487,
+        76.5121
+      ],
+      "vertice": [
+        8.0883,
+        73.5487
+      ],
+      "diferencia_con_vertice_m": 5e-05
+    },
+    {
+      "letra": "G",
+      "pixel": [
+        0,
+        1280
+      ],
+      "xyz_local_m": [
+        8.1011,
+        69.4966,
+        76.4317
+      ],
+      "vertice": [
+        8.1011,
+        69.4966
+      ],
+      "diferencia_con_vertice_m": 4.3e-05
+    },
+    {
+      "letra": "H",
+      "pixel": [
+        957,
+        1279
+      ],
+      "xyz_local_m": [
+        9.0578,
+        72.2975,
+        76.4031
+      ],
+      "vertice": [
+        9.0578,
+        72.2975
+      ],
+      "diferencia_con_vertice_m": 5.4e-05
+    }
+  ],
+  "residuo_px": {
+    "mediana": 5.58,
+    "maximo": 16.13
+  },
+  "residuo_antes_px": {
+    "mediana": 5.8,
+    "maximo": 47.83
+  },
+  "aviso": "Todos los puntos se leyeron en una sola foto empleada para el modelado. Solo muestran la coherencia interna y las discrepancias con la vista elegida. No se puede deducir precisión transversal o longitudinal desde una toma. El contorno de la calle continúa fuera del encuadre."
+}

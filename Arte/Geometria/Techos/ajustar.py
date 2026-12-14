@@ -185,7 +185,7 @@ def main():
         elif np.max(np.ptp(z0[t],axis=1))>2.65:reason='cambio brusco'
         # Se mantiene la partición de datos de cada parte para que añadir un estudio
         # específico no altere las reservas aleatorias de las piezas posteriores.
-        if i in {534,829}:reason='estudio específico'
+        if i in {507,534,829}:reason='estudio específico'
         floor=min(low0,float(at(vertices).min())-1)
         count=2*len(t)+2*len(edges)
         if not reason:

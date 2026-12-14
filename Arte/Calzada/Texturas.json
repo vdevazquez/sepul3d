@@ -1,0 +1,12 @@
+{
+  "w": 512,
+  "h": 512,
+  "ancho_m": 1.82,
+  "fondo_m": 1.82,
+  "altura_m": 0.0036,
+  "lectura": "BA01 · Color RGB8 sRGB. Altura y rugosidad de gris lineal. En Blender repetir x/1,82 e y/1,82. Fila 0 arriba. En UE V=1−y/1,82. Mezcla suave con el terreno entre 0 y 0,58 m del contorno BA01.borde_difuso. Sin juntas ni marcas inferidas. Grano y tono estimados.",
+  "color": "b383727484032ca61353b8d0af5ff1f4b1edd096a8ade5d2af7f0138ec2386aa",
+  "altura": "87dea5ca1da404bf02903ba748386dc80770926d63f60d8522bc3f72422c629a",
+  "rugosidad": "b532c87fe55d7e1c579475e922ee9a13f256d03c4b0d9299f5a33a09a37ff602",
+  "semilla": 20250913
+}

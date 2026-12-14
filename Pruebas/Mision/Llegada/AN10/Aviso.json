@@ -1,0 +1,28 @@
+{
+ "html": "8f3a29bba6b1305990ac4e40c2db67fced8672609df4749e5f3fb685e3b8ce0e",
+ "panel": {
+  "titulo": "Puesto de Inés",
+  "opciones": [
+   "Con ayuda · Entregar el saco de la derecha",
+   "Seguir andando"
+  ],
+  "detalle": "×\nLOS DOS SACOS / CONVERSACIÓN\nPuesto de Inés\n\nInés atiende de 06:00 a 19:00. La tablilla y el lugar de descarga siguen en el puesto.\n\n06:00–19:00 · 0 hogazas · 0 en la fila\n\n1\nCon ayuda · Entregar el saco de la derecha\n↩\nSeguir andando",
+  "mensaje": "",
+  "aviso": "",
+  "caso": "ramal_20_privada"
+ },
+ "aviso": {
+  "caso": "ramal_20_privada",
+  "causa": "ines.descargarS2",
+  "desde": [
+   1,
+   1182.4743333336814
+  ],
+  "hasta": [
+   2,
+   540
+  ],
+  "minutos": 797.526,
+  "mensaje": "Día 2 · Dejas el segundo saco en el puesto. Inés recogerá el trigo al alba. Martín conserva el porte. Sol aguarda el viaje que le debes."
+ }
+}

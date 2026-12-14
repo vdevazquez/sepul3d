@@ -1,0 +1,67 @@
+{
+  "sha256_juego": "db79d0cee16b2df3a757b4b93d72b2e2d8d1e354a1c6b796110b3834f88bd28b",
+  "navegador": "156.0.8078.79",
+  "vista": [
+    960,
+    540
+  ],
+  "sombras": false,
+  "metodo": "Cinco JPEG del juego a tiempos de simulación separados por 1,25 s. Los tiempos de proceso incluyen el dibujo, la lectura del lienzo y la transferencia. La carga simultánea de otros procesos afecta al resultado.",
+  "carga_s": 20.299,
+  "muestras": [
+    {
+      "t_simulado_s": 0.0,
+      "coste_s": 13.377,
+      "bytes": 121050,
+      "sha256_jpeg": "7079a57eb7362ae884ba744ee73820853d3d3dc6de17cc0da597cd89732ea13a"
+    },
+    {
+      "t_simulado_s": 1.25,
+      "coste_s": 7.307,
+      "bytes": 114309,
+      "sha256_jpeg": "a524bb793dba25b83ebf8aa34ece4e8388f6370aa4d36876f707369877cd3e18"
+    },
+    {
+      "t_simulado_s": 2.5,
+      "coste_s": 9.122,
+      "bytes": 115319,
+      "sha256_jpeg": "d274504ceed046af56049f27fe36f9cee90dc23f744edbb90f55698135ce9ed7"
+    },
+    {
+      "t_simulado_s": 3.75,
+      "coste_s": 9.569,
+      "bytes": 115903,
+      "sha256_jpeg": "1857d3f841454c36324682dbfd1e8b4affb341ed7d4d440c63215cf2bbc863f3"
+    },
+    {
+      "t_simulado_s": 5.0,
+      "coste_s": 8.447,
+      "bytes": 114589,
+      "sha256_jpeg": "e62979dfde18bf96e0a7f10a3efa010b631f6db68772dc5aef7c0ae8dc1c9c8d"
+    }
+  ],
+  "audio": {
+    "frecuencia": 48000,
+    "canales": 2,
+    "muestras": 240000,
+    "tiempoAudio": 4.983333333333333,
+    "pasos": 11,
+    "ultimaCampana": 3.183333333333327,
+    "ultimoTema": 0.016666666666666666,
+    "sha256_pcm_f32le": "499948b93511fbc88652553791d3a0aae89fd876b5f0ca3ff2daa538f37e7055",
+    "trozos": 59,
+    "pico": 0.7407013,
+    "rms_por_canal": [
+      0.1047497,
+      0.0966214
+    ],
+    "rms_minimo_por_trozo": 0.0206621
+  },
+  "eventos": [
+    [
+      0.9166666666666666,
+      true,
+      "Se calma al oírte. Te seguirá. Suelta el ramal antes de subir escaleras."
+    ]
+  ]
+}

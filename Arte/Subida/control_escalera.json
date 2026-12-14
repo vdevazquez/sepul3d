@@ -1,0 +1,316 @@
+{
+  "via_osm": 292662910,
+  "nombre": "Enlace de Los Fueros con el Conde, frente a Trigo 3",
+  "fecha_revision": "2026-12-14",
+  "proyecto": "Estudio aislado. No insertar en tránsito ni colisión.",
+  "nube_sha256": "91988354e39fd8ca79e2304aa1fc19d9b423c1566d20953c25550481db9a2489",
+  "credito": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Dirección General del Catastro, 40227, producto derivado sin carácter oficial. Eje © OpenStreetMap contributors · ODbL 1.0 · https://www.openstreetmap.org/copyright",
+  "xy_local_origen": [
+    437250,
+    4572050,
+    900
+  ],
+  "eje": {
+    "puntos": [
+      [
+        -5.27,
+        -32.15
+      ],
+      [
+        -4.56,
+        -25.63
+      ]
+    ],
+    "longitud_m": 6.55854,
+    "n_ecos_c2_a_menos_de_190cm": 38,
+    "ultimo_apoyo_c2_m": 3.96346,
+    "tramo_superior_sin_apoyo_de_suelo_m": 2.59508,
+    "cota_local_malla_m": [
+      78.2652,
+      79.9206
+    ]
+  },
+  "fachada": {
+    "id": "F0547-00-000",
+    "origen": [
+      -1.77,
+      -30.77
+    ],
+    "direccion_s": [
+      -0.3176936667669417,
+      0.9481934054274874
+    ],
+    "direccion_e": [
+      -0.9481934054274874,
+      -0.3176936667669417
+    ]
+  },
+  "meseta": {
+    "n": 9,
+    "p10_mediana_p90_m": [
+      79.1462,
+      79.182,
+      79.2018
+    ],
+    "coeficientes": [
+      79.010103,
+      0.071654,
+      0.004355
+    ],
+    "centro_puerta_local_z_lectura_210_m": 79.1606,
+    "lectura": "Clase 2 en ventana 1,75 < S < 2,66 y 0 ≤ E < 2,40 m desde la esquina con la fachada. Plano local Z = c + a·S + b·E. La entrada de Trigo 3 se representa como control en S = 2,10 m."
+  },
+  "orientacion": {
+    "coeficientes_plano": [
+      78.2276139,
+      0.5001901,
+      0.0457466
+    ],
+    "factor": 0.09145832392865867,
+    "n": 11,
+    "lectura": "Franja S 0,30–1,60 m y E 0–2,82 m. Tendencia lineal robusta. Distancia parametrizada D = S + factor·E. E positiva hacia la calle. El plano orienta el recorte, sin imponer huellas ni tabicas."
+  },
+  "visual": {
+    "hecho": "Dos lecturas independientes de una misma vista DGC del 13/04/2015 reconocen tres tabicas claras antes de la meseta de la puerta, cinco claras después y tubo oscuro con retorno curvo. El comienzo sale del encuadre y el tramo superior tiene ocultaciones.",
+    "limite": "Se representan únicamente tres cambios como análisis de sensibilidad entre D 0,70 y 2,70 m. Los extremos de la muestra no son juntas comprobadas. La mitad superior y el total permanecen abiertos."
+  },
+  "banda_inferior": {
+    "n": 20,
+    "intervalo_D": [
+      0.7,
+      2.7
+    ],
+    "intervalo_E": [
+      0,
+      2.82
+    ],
+    "resumen": "Particiones ascendentes de cuatro grupos con dos observaciones por grupo como mínimo. Se retienen los dos menores errores locales, con bordes a mitad del vacío entre observaciones. Las cotas son medias del grupo. La proporción de las huellas y contrahuellas es una hipótesis de estudio.",
+    "alternativa_a": {
+      "rmse_local_m": 0.03465,
+      "cotas_locales_m": [
+        78.6762,
+        78.92867,
+        79.0575,
+        79.1713
+      ],
+      "intervalos_entre_ecos_m": [
+        [
+          1.16696,
+          1.25203
+        ],
+        [
+          1.45104,
+          1.68789
+        ],
+        [
+          1.77,
+          1.90179
+        ]
+      ],
+      "bordes_intermedios_m": [
+        1.2095,
+        1.56947,
+        1.83589
+      ],
+      "muestras_por_grupo": [
+        5,
+        3,
+        2,
+        10
+      ],
+      "comparacion_malla_juego_m": {
+        "n": 900,
+        "minimo": -0.1947,
+        "maximo": 0.1385,
+        "p95_abs": 0.1222,
+        "marcas_sobre_7cm": 270
+      }
+    },
+    "alternativa_b": {
+      "rmse_local_m": 0.03818,
+      "cotas_locales_m": [
+        78.63233,
+        78.742,
+        78.958,
+        79.162
+      ],
+      "intervalos_entre_ecos_m": [
+        [
+          0.83001,
+          0.97427
+        ],
+        [
+          1.16696,
+          1.25203
+        ],
+        [
+          1.68789,
+          1.77
+        ]
+      ],
+      "bordes_intermedios_m": [
+        0.90214,
+        1.2095,
+        1.72894
+      ],
+      "muestras_por_grupo": [
+        3,
+        2,
+        4,
+        11
+      ],
+      "comparacion_malla_juego_m": {
+        "n": 900,
+        "minimo": -0.1289,
+        "maximo": 0.1591,
+        "p95_abs": 0.1177,
+        "marcas_sobre_7cm": 177
+      }
+    },
+    "intervalos_retirando_un_eco_m": [
+      [
+        0.90214,
+        1.2095
+      ],
+      [
+        1.2095,
+        1.56947
+      ],
+      [
+        1.61052,
+        1.83904
+      ]
+    ],
+    "amplitud_max_m": 0.35997,
+    "apoyos_s_e_d_z": [
+      [
+        0.61372,
+        1.37844,
+        0.73979,
+        78.628
+      ],
+      [
+        0.57466,
+        2.30062,
+        0.78508,
+        78.619
+      ],
+      [
+        0.6855,
+        1.58008,
+        0.83001,
+        78.65
+      ],
+      [
+        0.74884,
+        2.46479,
+        0.97427,
+        78.712
+      ],
+      [
+        1.05151,
+        1.26234,
+        1.16696,
+        78.772
+      ],
+      [
+        1.0523,
+        2.18383,
+        1.25203,
+        78.897
+      ],
+      [
+        1.29098,
+        0.50081,
+        1.33679,
+        78.947
+      ],
+      [
+        1.23691,
+        2.34134,
+        1.45104,
+        78.942
+      ],
+      [
+        1.49895,
+        2.06581,
+        1.68789,
+        79.046
+      ],
+      [
+        1.7351,
+        0.38154,
+        1.77,
+        79.069
+      ],
+      [
+        1.69842,
+        2.22362,
+        1.90179,
+        79.15
+      ],
+      [
+        1.89786,
+        0.11186,
+        1.90809,
+        79.143
+      ],
+      [
+        1.91746,
+        1.95196,
+        2.09598,
+        79.147
+      ],
+      [
+        2.18902,
+        0.26003,
+        2.2128,
+        79.194
+      ],
+      [
+        2.10744,
+        2.10662,
+        2.30011,
+        79.173
+      ],
+      [
+        2.11694,
+        2.72989,
+        2.36661,
+        79.162
+      ],
+      [
+        2.35352,
+        0.91469,
+        2.43717,
+        79.152
+      ],
+      [
+        2.33565,
+        1.83399,
+        2.50338,
+        79.193
+      ],
+      [
+        2.49263,
+        1.1001,
+        2.59324,
+        79.217
+      ],
+      [
+        2.59045,
+        0.14241,
+        2.60347,
+        79.182
+      ]
+    ]
+  },
+  "solapes": {
+    "soporte_muestra_m2": 4.62,
+    "solape_muestra_adyacentes_m2": 0.0,
+    "margen_tubo_eje_m": 1.0028,
+    "ancho_de_exhibicion_m": 2.34,
+    "lectura": "La banda de visualización se corta dentro de la franja estudiada. La posición del tubo es un recurso de estudio centrado en 2,82 m de recorte. Falta medir su eje, anchura, secciones, anclajes y altura."
+  },
+  "conclusion": "Al retirar una sola observación cambian las aristas de forma material. Ninguna de las dos alternativas se ha aceptado para el juego. La continuidad del paso y los puntos del pasamanos deben comprobarse en calle."
+}

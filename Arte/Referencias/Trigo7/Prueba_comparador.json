@@ -1,0 +1,208 @@
+{
+  "motor": "Chromium 156.0.8078.79",
+  "metodo": "Playwright, rutas interceptadas desde archivos locales, sin red. La prueba a 390 px simula el toque en este navegador.",
+  "html_sha256": "110a08f317cf914dec61b9c403c276dd895036532cbeadb1114b76e5d7ab126c",
+  "foto_contrastada_sha256": "ce82ccc98260c75d8a2976ede35ebc8aa7a6bc7d9ccac62411327d65f39f1c0a",
+  "ensayos": [
+    {
+      "ajuste_horizontal": true,
+      "ancho": 1440,
+      "alto": 1080,
+      "vistas": [
+        {
+          "nombre": "Giro",
+          "imagenes": [
+            "Pruebas/Calle_sin.png",
+            "Pruebas/Calle.png"
+          ],
+          "extremos": [
+            100,
+            0
+          ],
+          "flecha_derecha": 1,
+          "corte_pct": 36
+        },
+        {
+          "nombre": "Portal",
+          "imagenes": [
+            "Pruebas/Calle.png",
+            "Pruebas/Calle_con.png"
+          ],
+          "extremos": [
+            100,
+            0
+          ],
+          "flecha_derecha": 1,
+          "corte_pct": 36
+        },
+        {
+          "nombre": "Alzado",
+          "imagenes": [
+            "Pruebas/Paño.png",
+            "Pruebas/Paño_con.png"
+          ],
+          "extremos": [
+            100,
+            0
+          ],
+          "flecha_derecha": 1,
+          "corte_pct": 36
+        },
+        {
+          "nombre": "Vuelta",
+          "imagenes": [
+            "Pruebas/Vuelta.png",
+            "Pruebas/Vuelta_con.png"
+          ],
+          "extremos": [
+            100,
+            0
+          ],
+          "flecha_derecha": 1,
+          "corte_pct": 36
+        },
+        {
+          "nombre": "Testero",
+          "imagenes": [
+            "Pruebas/Testero.png"
+          ]
+        },
+        {
+          "nombre": "Desde abajo",
+          "imagenes": [
+            "Pruebas/Bajo.png"
+          ]
+        },
+        {
+          "nombre": "Pretil",
+          "imagenes": [
+            "Pruebas/Cresta.png",
+            "Pruebas/Cresta_peto.png"
+          ],
+          "extremos": [
+            100,
+            0
+          ],
+          "flecha_derecha": 1,
+          "corte_pct": 36
+        },
+        {
+          "nombre": "Foto de 2016",
+          "imagenes": [
+            "../Fotografias/carcel.jpg",
+            "Pruebas/Foto.png"
+          ],
+          "extremos": [
+            100,
+            0
+          ],
+          "flecha_derecha": 1,
+          "corte_pct": 36
+        }
+      ],
+      "imagenes_distintas": 13,
+      "gesto": "arrastre",
+      "errores": []
+    },
+    {
+      "ajuste_horizontal": true,
+      "ancho": 390,
+      "alto": 844,
+      "vistas": [
+        {
+          "nombre": "Giro",
+          "imagenes": [
+            "Pruebas/Calle_sin.png",
+            "Pruebas/Calle.png"
+          ],
+          "extremos": [
+            100,
+            0
+          ],
+          "flecha_derecha": 1,
+          "corte_pct": 72
+        },
+        {
+          "nombre": "Portal",
+          "imagenes": [
+            "Pruebas/Calle.png",
+            "Pruebas/Calle_con.png"
+          ],
+          "extremos": [
+            100,
+            0
+          ],
+          "flecha_derecha": 1,
+          "corte_pct": 72
+        },
+        {
+          "nombre": "Alzado",
+          "imagenes": [
+            "Pruebas/Paño.png",
+            "Pruebas/Paño_con.png"
+          ],
+          "extremos": [
+            100,
+            0
+          ],
+          "flecha_derecha": 1,
+          "corte_pct": 72
+        },
+        {
+          "nombre": "Vuelta",
+          "imagenes": [
+            "Pruebas/Vuelta.png",
+            "Pruebas/Vuelta_con.png"
+          ],
+          "extremos": [
+            100,
+            0
+          ],
+          "flecha_derecha": 1,
+          "corte_pct": 72
+        },
+        {
+          "nombre": "Testero",
+          "imagenes": [
+            "Pruebas/Testero.png"
+          ]
+        },
+        {
+          "nombre": "Desde abajo",
+          "imagenes": [
+            "Pruebas/Bajo.png"
+          ]
+        },
+        {
+          "nombre": "Pretil",
+          "imagenes": [
+            "Pruebas/Cresta.png",
+            "Pruebas/Cresta_peto.png"
+          ],
+          "extremos": [
+            100,
+            0
+          ],
+          "flecha_derecha": 1,
+          "corte_pct": 72
+        },
+        {
+          "nombre": "Foto de 2016",
+          "imagenes": [
+            "../Fotografias/carcel.jpg",
+            "Pruebas/Foto.png"
+          ],
+          "extremos": [
+            100,
+            0
+          ],
+          "flecha_derecha": 1,
+          "corte_pct": 72
+        }
+      ],
+      "imagenes_distintas": 13,
+      "gesto": "toque",
+      "errores": []
+    }
+  ]
+}

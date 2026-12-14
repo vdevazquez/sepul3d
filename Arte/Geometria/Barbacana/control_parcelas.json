@@ -1,0 +1,62 @@
+{
+  "fuente": "Dirección General del Catastro, 40227. INSPIRE CP, producto derivado sin carácter oficial.",
+  "sha256_archivo": "93b5bec20949ade8cf597b66c5ed4b7870129e590d86e04a665a4acf5fa2d465",
+  "parcelas": 17570,
+  "piezas": 17570,
+  "piezas_a_menos_de_15m": 11,
+  "cruces_con_arranque": 0,
+  "comparacion": [
+    {
+      "partes_asociadas": [
+        584,
+        585
+      ],
+      "distancia_arranque_m": 1.06484,
+      "longitud_interseccion_m": {
+        "pie": 0.0,
+        "arranque": 0.0,
+        "coronacion": 0.0,
+        "banda": 0.0
+      }
+    },
+    {
+      "partes_asociadas": [
+        532
+      ],
+      "distancia_arranque_m": 1.67158,
+      "longitud_interseccion_m": {
+        "pie": 0.0,
+        "arranque": 0.0,
+        "coronacion": 0.0,
+        "banda": 0.0
+      }
+    },
+    {
+      "partes_asociadas": [
+        535,
+        536,
+        537
+      ],
+      "distancia_arranque_m": 4.61276,
+      "longitud_interseccion_m": {
+        "pie": 0.0,
+        "arranque": 0.0,
+        "coronacion": 0.0,
+        "banda": 0.0
+      }
+    },
+    {
+      "partes_asociadas": [
+        810
+      ],
+      "distancia_arranque_m": 8.24744,
+      "longitud_interseccion_m": {
+        "pie": 0.0,
+        "arranque": 0.0,
+        "coronacion": 0.0,
+        "banda": 0.0
+      }
+    }
+  ],
+  "resultado": "No se puede asociar el arranque a una parcela con imagen de frente. El material del paño queda sin determinar."
+}

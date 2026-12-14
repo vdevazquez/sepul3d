@@ -1,0 +1,140 @@
+{
+  "alcance": "Indicios para buscar dos elementos en campo. La incertidumbre de la óptica, la restitución y los planos de fondo impide usar las coordenadas como emplazamientos medidos.",
+  "metodo": "Intersección de rayos de las cámaras existentes con tres planos paralelos a fachada. El rectángulo aparente se reduce y amplía según la tolerancia y su centro se desplaza en cuatro sentidos. Los extremos no son intervalos de confianza. Ningún plano del PECH sirve de base métrica.",
+  "reloj_sol": {
+    "fuente": "Benjamín Núñez González, 02/07/2016, Wikimedia Commons, versión 1280 × 960. CC BY-SA 4.0. Véase Referencias/Fotografias.csv y la toma de Cárcel.",
+    "frente": "F0542-00-031, encuentro con F0542-00-030",
+    "lectura": "Pieza clara sobre la puerta de la antigua cárcel, junto a la esquina derecha y debajo del canalón. Coincidencia probable con el reloj de sol cuya conservación fue autorizada el 21 de noviembre de 2025.",
+    "contraste": "La pieza se lee en unos 19 por 24 píxeles. La geometría del ángulo y del vuelo del bloque es incierta. En la toma de 2016 no se atribuye una forma de gnomon.",
+    "contraste_2026": "Las fichas RS2, RS5 y RS6 de Fuentes.csv identifican el reloj en la esquina. La memoria RS26 confirma reposición del gnomon el 13/01/2026, 40 cm de parte saliente y 131° respecto al anclaje de 12 cm. La lectura óptica se refiere exclusivamente a la imagen anterior CT16. Las imágenes de 2018 y 2026 distinguen cifras arábigas en el borde inferior pese a la referencia textual a números romanos.",
+    "versiones_camara": [
+      0,
+      1,
+      2
+    ],
+    "control_px": [
+      [
+        1026.0,
+        445.0
+      ],
+      [
+        1045.0,
+        421.0
+      ]
+    ],
+    "desplazamiento_px": 3,
+    "profundidades_m": [
+      0.045,
+      0.16,
+      0.28
+    ],
+    "origen_abscisa_xy_m": [
+      27.53,
+      -28.4
+    ],
+    "longitud_frente_m": 7.67516,
+    "abscisa_crece_hacia": [
+      33.98,
+      -32.56
+    ],
+    "centro_caso_medio_s_z_x_y_m": [
+      7.5638,
+      85.8492,
+      33.7997,
+      -32.6341
+    ],
+    "sensibilidad_min_max": {
+      "centro_abscisa_m": [
+        7.4098,
+        7.7109
+      ],
+      "centro_Z_local_m": [
+        85.6825,
+        86.0268
+      ],
+      "centro_X_m": [
+        33.6052,
+        33.9856
+      ],
+      "centro_Y_m": [
+        -32.7964,
+        -32.47
+      ],
+      "anchura_aparente_m": [
+        0.3541,
+        0.6878
+      ],
+      "altura_aparente_m": [
+        0.4109,
+        0.7824
+      ]
+    }
+  },
+  "resalte": {
+    "fuente": "Jl FilpoC, 18/02/2025, Wikimedia Commons, azogue2025.jpg, 960 × 1280, CC BY-SA 4.0. Véase Referencias/Fotografias.csv.",
+    "frente": "F0591-00-004, a la derecha al mirar desde la Plaza hacia el Museo",
+    "lectura": "Resalte pétreo inmediatamente sobre el farol. La descripción de los dos salmeres en la memoria del PECH orienta la observación. Identificación del resalte con uno de ellos sin demostrar.",
+    "contraste": "Falta comprobar el retorno del resalte al interior y la piedra del apoyo opuesto. La vista no permite cerrar un arco en esa posición.",
+    "versiones_camara": [
+      1
+    ],
+    "control_px": [
+      [
+        609.0,
+        396.0
+      ],
+      [
+        694.0,
+        381.0
+      ]
+    ],
+    "desplazamiento_px": 4,
+    "profundidades_m": [
+      0.0,
+      0.1,
+      0.2
+    ],
+    "origen_abscisa_xy_m": [
+      1.21,
+      71.82
+    ],
+    "longitud_frente_m": 4.51314,
+    "abscisa_crece_hacia": [
+      2.81,
+      76.04
+    ],
+    "centro_caso_medio_s_z_x_y_m": [
+      3.7779,
+      83.0892,
+      2.6428,
+      75.317
+    ],
+    "sensibilidad_min_max": {
+      "centro_abscisa_m": [
+        3.7071,
+        3.8498
+      ],
+      "centro_Z_local_m": [
+        82.9839,
+        83.1956
+      ],
+      "centro_X_m": [
+        2.5389,
+        2.7464
+      ],
+      "centro_Y_m": [
+        75.2154,
+        75.4197
+      ],
+      "anchura_aparente_m": [
+        0.9545,
+        1.1776
+      ],
+      "altura_aparente_m": [
+        0.0766,
+        0.2834
+      ]
+    }
+  },
+  "licencia_lecturas": "CC BY-SA 4.0. https://creativecommons.org/licenses/by-sa/4.0/. Observaciones originales sobre las fotografías citadas. Geometría de referencia DGC sin carácter oficial y PNOA 2025, IGN e ITACyL."
+}

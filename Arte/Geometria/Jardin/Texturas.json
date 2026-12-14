@@ -1,0 +1,15 @@
+{
+  "w": 256,
+  "h": 256,
+  "altura_m": 0.017,
+  "rugosidad_uniforme": 0.96,
+  "modulo_m": 1.86,
+  "fuentes": {
+    "jardin.js": "81c47f93c7e9a68331743400fa9fd82293f35addc68e723e68d72b41c0b5bbc5",
+    "J01.json": "8c06d6396a0887fbe98e73fa75538a3d66b938a2713fcca0693f09285a588028"
+  },
+  "origen": "jardin.js del prototipo. Muestras procedurales de cubierta vegetal, sin levantar especies ni acabado.",
+  "proyeccion": "UV en el plano normal por cada cara abrupta, azimut de la zona en las demás. PNG con origen arriba y motor con muestras desde abajo.",
+  "color": "a3ae2e12f1e6a152a415727076788dc67af8245158d852a5e8bddb48c7915173",
+  "altura": "8ee78a489f48bce17da8962676989555bf851ef55eb367232eba98e25aa44478"
+}

@@ -1,0 +1,214 @@
+{
+  "camara": [
+    12.827607520474887,
+    63.74608200438392,
+    78.12783069128946
+  ],
+  "lente": 56,
+  "real": 84.99999999999646,
+  "punto": [
+    12.511857903115358,
+    67.30451173059836
+  ],
+  "objetos": 1078,
+  "muestras": [
+    {
+      "pixel": [
+        913,
+        226
+      ],
+      "local": [
+        23.894878697193136,
+        80.97353824060038,
+        76.8440084620892
+      ],
+      "distancia": 20.516284731548264,
+      "nombres": [
+        "Sector_+00_+02",
+        "Estudio_356"
+      ],
+      "tipo": "pared",
+      "material": "Cubiertas de ensayo y volumen neutro",
+      "indice": 130,
+      "utm": [
+        437273.8948786972,
+        4572130.97353824,
+        976.8440084620892
+      ],
+      "arista_DGC_proxima": {
+        "m": 2.907580858905071e-06,
+        "tramo": "F0554-00-005"
+      }
+    },
+    {
+      "pixel": [
+        881,
+        207
+      ],
+      "local": [
+        23.170402177268496,
+        81.44767811102105,
+        77.39150003491724
+      ],
+      "distancia": 20.514923564825256,
+      "nombres": [
+        "Sector_+00_+02",
+        "Estudio_356"
+      ],
+      "tipo": "pared",
+      "material": "Cubiertas de ensayo y volumen neutro",
+      "indice": 129,
+      "utm": [
+        437273.17040217726,
+        4572131.447678111,
+        977.3915000349173
+      ],
+      "arista_DGC_proxima": {
+        "m": 6.839673221182419e-07,
+        "tramo": "F0554-00-005"
+      }
+    },
+    {
+      "pixel": [
+        988,
+        274
+      ],
+      "local": [
+        25.473389490047367,
+        79.94046034072446,
+        75.55952548129981
+      ],
+      "distancia": 20.706759354717,
+      "nombres": [
+        "Sector_+00_+02",
+        "Estudio_356"
+      ],
+      "tipo": "pared",
+      "material": "Cubiertas de ensayo y volumen neutro",
+      "indice": 131,
+      "utm": [
+        437275.47338949004,
+        4572129.940460341,
+        975.5595254812998
+      ],
+      "arista_DGC_proxima": {
+        "m": 1.0780843610430312e-06,
+        "tramo": "F0554-00-005"
+      }
+    },
+    {
+      "pixel": [
+        797,
+        175
+      ],
+      "local": [
+        19.33911646565653,
+        78.67749761758643,
+        78.3295459297928
+      ],
+      "distancia": 16.290721592207404,
+      "nombres": [
+        "Alfonso_ensayo_·_Piedra",
+        "Estudio_556"
+      ],
+      "tipo": "pared",
+      "material": "Piedra · Alfonso_ensayo",
+      "indice": 149,
+      "utm": [
+        437269.33911646565,
+        4572128.677497618,
+        978.3295459297929
+      ],
+      "arista_DGC_proxima": {
+        "m": 7.302145561909684e-08,
+        "tramo": "F0556-00-005"
+      }
+    },
+    {
+      "pixel": [
+        645,
+        226
+      ],
+      "local": [
+        15.30143848869127,
+        77.68627203277701,
+        77.05604299431438
+      ],
+      "distancia": 14.198502264478591,
+      "nombres": [
+        "Alfonso_ensayo_·_Metal",
+        "Estudio_556"
+      ],
+      "tipo": "pared",
+      "material": "Metal · Alfonso_ensayo",
+      "indice": 211,
+      "utm": [
+        437265.3014384887,
+        4572127.686272033,
+        977.0560429943143
+      ],
+      "arista_DGC_proxima": {
+        "m": 0.17300354195636702,
+        "tramo": "F0556-00-006"
+      }
+    },
+    {
+      "pixel": [
+        974,
+        179
+      ],
+      "local": [
+        24.93709717707865,
+        80.29144224102336,
+        78.23543461104455
+      ],
+      "distancia": 20.503664640915037,
+      "nombres": [
+        "Sector_+00_+02",
+        "Estudio_356"
+      ],
+      "tipo": "pared",
+      "material": "Cubiertas de ensayo y volumen neutro",
+      "indice": 130,
+      "utm": [
+        437274.9370971771,
+        4572130.291442241,
+        978.2354346110445
+      ],
+      "arista_DGC_proxima": {
+        "m": 9.951135301819478e-08,
+        "tramo": "F0554-00-005"
+      }
+    },
+    {
+      "pixel": [
+        855,
+        270
+      ],
+      "local": [
+        22.768497645038867,
+        81.7107081350017,
+        75.36506306429064
+      ],
+      "distancia": 20.716707591756016,
+      "nombres": [
+        "Sector_+00_+02",
+        "Estudio_356"
+      ],
+      "tipo": "pared",
+      "material": "Cubiertas de ensayo y volumen neutro",
+      "indice": 109,
+      "utm": [
+        437272.76849764504,
+        4572131.710708135,
+        975.3650630642907
+      ],
+      "arista_DGC_proxima": {
+        "m": 4.18411019828614e-07,
+        "tramo": "F0554-00-005"
+      }
+    }
+  ],
+  "html_sha256": "b12390f76c1128892853c9e2a1b6fa197dc283cf540e0188d57ea77837f79ca2",
+  "procedimiento": "Primera malla visible que escribe profundidad. La arista de Catastro más cercana se calcula en planta. Puede estar dentro de otro modelo o a otra cota."
+}

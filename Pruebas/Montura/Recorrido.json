@@ -1,0 +1,3354 @@
+{
+  "unidades": "metros, segundos, radianes. Las pendientes se expresan como razón entre desnivel y distancia horizontal.",
+  "paso": 0.01666667,
+  "camara": 0.03333333,
+  "edificios": [
+    {
+      "archivo": "Plaza821_ensayo.glb",
+      "sha256": "e7d9b149a6b9024f80121a19c889443e25cce4d5fa750c247af0a9c510f60741"
+    },
+    {
+      "archivo": "Plaza834_ensayo.glb",
+      "sha256": "e714bfe7dac0a53a9140c6257dfcf2a6bf407c19518b242d4f85b867e8a02d57"
+    },
+    {
+      "archivo": "Carcel_ensayo.glb",
+      "sha256": "5621bece8bfd937067dba5708ebd8dca6be983d0a47dfee3337b95937d2ab8f9"
+    },
+    {
+      "archivo": "Trigo_ensayo.glb",
+      "sha256": "27f71fe3500a6fc88aa6c80e72d843c75896d7e3b0d22c7f8b5837aa89b30a3c"
+    },
+    {
+      "archivo": "Norte_ensayo.glb",
+      "sha256": "dafe5bbdf75511dc49379836ca6e62ea582d8654e941f74336b44b8e1faf6554"
+    },
+    {
+      "archivo": "Casco_2025.glb",
+      "sha256": "cd0b4107eafc5795fbedf6d1d589e161c45d65b4bd3b82556f18f74b4b6faa06"
+    },
+    {
+      "archivo": "Salvador_ensayo.glb",
+      "sha256": "59187d3a4c4b2b86ecc898c200239bd4c0508b2b70f95e7dceff0efc220e8956"
+    },
+    {
+      "archivo": "Museo_ensayo.glb",
+      "sha256": "18ac813b2b6d77dac9e9f85b0e069dd74949918ef89c65022838d4890daa2f06"
+    },
+    {
+      "archivo": "Castillo_ensayo.glb",
+      "sha256": "babda45314f93c771defc7a48fb05ee3aa5e94b189faacbe01359e9e43a4ed8a"
+    },
+    {
+      "archivo": "Azogue_ensayo.glb",
+      "sha256": "9c7cba6d39e905bbb460581e87ec5e00dd5054d0cd28f0bf23dfcbaaf352fe14"
+    },
+    {
+      "archivo": "Ala537_ensayo.glb",
+      "sha256": "da07f50ec026be49ff7d583e58ca6b2517edcb59389a9e045f463aaff7b0b73c"
+    },
+    {
+      "archivo": "Alfonso_ensayo.glb",
+      "sha256": "233ce3c5d7a56c432ddc18c6283cf012eb6f87b93300fdc2609feaba6927b047"
+    },
+    {
+      "archivo": "Bajada_ensayo.glb",
+      "sha256": "596f93eac7016d3d6dc5b3aed46480a9c0961c2ded79d788ae7ad0999364414a"
+    },
+    {
+      "archivo": "Barbacana_ensayo.glb",
+      "sha256": "c027f6c30240db7aaa3047c70f2c26b50d5f16c5b032381cc7e141f85716890f"
+    },
+    {
+      "archivo": "Remate_ensayo.glb",
+      "sha256": "8b1022fd2d71984ed358f158fb89126b7d64d79c4ae8d21c4ae3d55e94bb1a1f"
+    },
+    {
+      "archivo": "Santos_ensayo.glb",
+      "sha256": "ef6895b64d4f35fa2002d703a5f71840d13ca1a498b81c794b6c306b40fcb4e0"
+    },
+    {
+      "archivo": "Terraza_ensayo.glb",
+      "sha256": "edff535d2f126722b978b69c728dab6e56f8f61b634ed026c5e05b968f0fa1ca"
+    },
+    {
+      "archivo": "Cruce_ensayo.glb",
+      "sha256": "2e40b3be7f7e3bd2f8699406fd7a489e4d5dc24319ff62805598cacab131d58a"
+    },
+    {
+      "archivo": "Encuentro_ensayo.glb",
+      "sha256": "64bced30e4d6d03a48ef1f8cbd3e4ec25e2e98211b677e2dbfce34478e4586dd"
+    },
+    {
+      "archivo": "Esquina25_ensayo.glb",
+      "sha256": "ab9be798a0c3389b21d52070729c0d01ca685a1fe887bb7093cd8a95d8df30e8"
+    },
+    {
+      "archivo": "Este11_ensayo.glb",
+      "sha256": "8275c0319f58761b5be72398766295c1fb39281d5beed3b68e74f61e368de163"
+    },
+    {
+      "archivo": "Este9_ensayo.glb",
+      "sha256": "b11271a0cec9994724681c5c8c9a2b665c1edb85d86c177815f188aaac92eddf"
+    },
+    {
+      "archivo": "Moviles_ensayo.glb",
+      "sha256": "bab8602f2f52840336e844b1e10573d875cba5aa798720fdfb88a4a0924a1ac3"
+    },
+    {
+      "archivo": "Soportales_ensayo.glb",
+      "sha256": "9a8b7bcffc00f9b4e836399eb829f3de899ba3ef961a465f6e9c73209e517bb5"
+    },
+    {
+      "archivo": "Sur13_ensayo.glb",
+      "sha256": "8a6cf8a1158ff736ea66b2a4481b17e713472dfcb3233f84c198da87c595b2cf"
+    },
+    {
+      "archivo": "Sur15_ensayo.glb",
+      "sha256": "0da052551e7861cd50bd1aa3e1796ce7972b8335c8fe32084edc98a109c977f6"
+    },
+    {
+      "archivo": "Sur16_ensayo.glb",
+      "sha256": "cd4bce14b38e1c231762d55cbc25f15e5567267a3dce0f78b54b8439e4fb14ee"
+    },
+    {
+      "archivo": "Sur17_ensayo.glb",
+      "sha256": "95be9c45b1cd262e6435a320e4e08018e8f83f0cf6bb9528884cca034ae6624d"
+    },
+    {
+      "archivo": "Sur18_ensayo.glb",
+      "sha256": "e8eb34f7f6faf7a6556363ce4f63070683b4a3b3e409d9a55be888ec29008740"
+    },
+    {
+      "archivo": "Sur19_ensayo.glb",
+      "sha256": "fd34ed82d87588672688c7ed462d3331e919fbc315839bf96797c545384cabb6"
+    },
+    {
+      "archivo": "Sur24_ensayo.glb",
+      "sha256": "064453b467c1f740a17885b4b74d98f42b89ae2eae3eb554a28c8a55ea1d9fc7"
+    },
+    {
+      "archivo": "Cierre_ensayo.glb",
+      "sha256": "5b1d954121409c66a8978ce70fa154ea2964e6546cef71477df2986db9995aa2"
+    },
+    {
+      "archivo": "Codo_ensayo.glb",
+      "sha256": "46a9d0ff932289d4ab1b03af1df6467454b87315c8e82e6dd22a45f6dc399327"
+    },
+    {
+      "archivo": "Eulogio_ensayo.glb",
+      "sha256": "23d41d38edf8220d36549ae6a4dee437c00ea9add04a13b0ade736262f7f2661"
+    },
+    {
+      "archivo": "Fernan5_ensayo.glb",
+      "sha256": "47150d15a491e24044ec487e709bc609a6c7388228670b956930d0f09a1e79f8"
+    },
+    {
+      "archivo": "Fernan_ensayo.glb",
+      "sha256": "2b19f1bd1fd6d54d53f855212ec708b26444066a32ce2141aff99c22ae2222af"
+    },
+    {
+      "archivo": "Pretil_ensayo.glb",
+      "sha256": "09e6b68c660f123a10adc7dd8668a31e85ab333c4888c2e71033d532891a7ed7"
+    },
+    {
+      "archivo": "Teatro_ensayo.glb",
+      "sha256": "cfd6a99cc9ec538f44a21145abe85491823b911b2a58ad58737b522a4b588a18"
+    },
+    {
+      "archivo": "Oeste_ensayo.glb",
+      "sha256": "672eaf963bc2afb12bf1a1f83d40a9df33dc8b2d872857b0433483acf0f6f039"
+    },
+    {
+      "archivo": "Sur_ensayo.glb",
+      "sha256": "30a3af72dc943ef1560f3c357f218ef1e7680e778b736172dc6fa463e2c5afb1"
+    }
+  ],
+  "caras": 1027000,
+  "indexadas": 467516,
+  "perfiles": [
+    {
+      "nombre": "Castaña a la mano",
+      "x0": -0.646,
+      "x1": 0.646,
+      "z0": -1.665,
+      "z1": 1.47,
+      "h": 2.185
+    },
+    {
+      "nombre": "Elvira en la silla",
+      "x0": -0.646,
+      "x1": 0.646,
+      "z0": -1.665,
+      "z1": 1.47,
+      "h": 2.565
+    },
+    {
+      "nombre": "Subida y descenso",
+      "x0": -1.228,
+      "x1": 0.763,
+      "z0": -1.665,
+      "z1": 1.358,
+      "h": 2.618
+    },
+    {
+      "nombre": "Elvira a pie",
+      "x0": -0.47900000000000004,
+      "x1": 0.47900000000000004,
+      "z0": -0.706,
+      "z1": 0.707,
+      "h": 1.839
+    }
+  ],
+  "galibo": 2.3863559,
+  "escenas": [
+    {
+      "nombre": "Ida",
+      "inicio": "Azogue · subida",
+      "entradas": [
+        "E",
+        [
+          "esperar",
+          406
+        ],
+        "G",
+        [
+          "w",
+          297
+        ],
+        [
+          "esperar",
+          89
+        ],
+        "E",
+        [
+          "esperar",
+          251
+        ],
+        "G",
+        [
+          "w",
+          921
+        ],
+        [
+          "esperar",
+          58
+        ],
+        "R",
+        [
+          "esperar",
+          60
+        ],
+        [
+          "esperar",
+          813
+        ],
+        "E",
+        [
+          "esperar",
+          653
+        ],
+        [
+          "esperar",
+          60
+        ]
+      ],
+      "tiempos": {
+        "llegada": 9.28333333,
+        "subir": 8.33333333,
+        "silla": 7.46666667,
+        "bajar": 4.16666667,
+        "pie": 16.35,
+        "retorno": 14.53333333
+      },
+      "aire": {
+        "En alto": 1.33333333,
+        "Paso": 18.26666667,
+        "Recogiendo": 2.4
+      },
+      "pisadas": {
+        "Paso · 3": 343,
+        "Paso · 2": 753,
+        "Apoyos Mano_I": 24,
+        "Apoyos Pie_D": 24,
+        "Apoyos Mano_D": 24,
+        "Apoyos Pie_I": 24,
+        "Recogiendo · 2": 1
+      },
+      "eventos": [
+        {
+          "id": "Inicio",
+          "t": 0,
+          "modo": "pie",
+          "este": 437260.06596656,
+          "norte": 4572119.13725972,
+          "z": 976.21889464,
+          "rumbo": 0.03436183,
+          "pk": 155.292,
+          "marcha": "En alto",
+          "distancia": 1.55671063,
+          "pendiente": 0.03495347
+        },
+        {
+          "id": "pie → llegada",
+          "t": 0.01666667,
+          "modo": "llegada",
+          "este": 437260.06599908,
+          "norte": 4572119.13825363,
+          "z": 976.21893113,
+          "rumbo": 0.0310535,
+          "pk": 155.2925091,
+          "marcha": "En alto",
+          "distancia": 1.55573568,
+          "pendiente": 0.03532094
+        },
+        {
+          "id": "llegada → subir",
+          "t": 2.6,
+          "modo": "subir",
+          "este": 437260.42228137003,
+          "norte": 4572120.65264342,
+          "z": 976.2223784600001,
+          "rumbo": -1.00063817,
+          "pk": 155.81,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": 0.10440779
+        },
+        {
+          "id": "subir → silla",
+          "t": 6.76666667,
+          "modo": "silla",
+          "este": 437260.42228137003,
+          "norte": 4572120.65264342,
+          "z": 976.2223784600001,
+          "rumbo": -1.00063817,
+          "pk": 155.81,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": 0.10440779
+        },
+        {
+          "id": "Parada ante dintel",
+          "t": 11.71666667,
+          "modo": "silla",
+          "este": 437254.68047629,
+          "norte": 4572123.55734002,
+          "z": 976.9160502,
+          "rumbo": -1.4314425800000001,
+          "pk": 162.41795449,
+          "marcha": "Recogiendo",
+          "distancia": 6.47132424,
+          "pendiente": 0.13323628
+        },
+        {
+          "id": "silla → bajar",
+          "t": 13.21666667,
+          "modo": "bajar",
+          "este": 437254.68047629,
+          "norte": 4572123.55734002,
+          "z": 976.9160502,
+          "rumbo": -1.4314425800000001,
+          "pk": 162.41795449,
+          "marcha": "En alto",
+          "distancia": 6.47132424,
+          "pendiente": 0.13323628
+        },
+        {
+          "id": "bajar → pie",
+          "t": 17.38333333,
+          "modo": "pie",
+          "este": 437254.63502773,
+          "norte": 4572122.74376616,
+          "z": 976.93109315,
+          "rumbo": -0.00644258,
+          "pk": 162.45584421,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": 0.00622965
+        },
+        {
+          "id": "Inicio del paso a pie",
+          "t": 17.38333333,
+          "modo": "pie",
+          "este": 437254.63502773,
+          "norte": 4572122.74376616,
+          "z": 976.93109315,
+          "rumbo": -0.00644258,
+          "pk": 162.45584421,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": 0.00622965
+        },
+        {
+          "id": "Al otro lado",
+          "t": 33.7,
+          "modo": "pie",
+          "este": 437239.89608627,
+          "norte": 4572134.60967345,
+          "z": 979.31489489,
+          "rumbo": -0.57550004,
+          "pk": 182.20625134,
+          "marcha": "En alto",
+          "distancia": 18.4589345,
+          "pendiente": 0.06723708
+        },
+        {
+          "id": "pie → retorno",
+          "t": 33.71666667,
+          "modo": "retorno",
+          "este": 437239.89608627,
+          "norte": 4572134.60967345,
+          "z": 979.31489489,
+          "rumbo": -0.57550004,
+          "pk": 182.20625134,
+          "marcha": "Paso",
+          "distancia": 18.45840869,
+          "pendiente": 0.06723708
+        },
+        {
+          "id": "retorno → pie",
+          "t": 48.25,
+          "modo": "pie",
+          "este": 437239.89608627,
+          "norte": 4572134.60967345,
+          "z": 979.31489489,
+          "rumbo": -0.57550004,
+          "pk": 182.20625134,
+          "marcha": "En alto",
+          "distancia": 2.05694167,
+          "pendiente": 0.06723708
+        },
+        {
+          "id": "Reunión",
+          "t": 48.25,
+          "modo": "pie",
+          "este": 437239.89608627,
+          "norte": 4572134.60967345,
+          "z": 979.31489489,
+          "rumbo": -0.57550004,
+          "pk": 182.20625134,
+          "marcha": "En alto",
+          "distancia": 2.05694167,
+          "pendiente": 0.06723708
+        },
+        {
+          "id": "pie → llegada",
+          "t": 48.26666667,
+          "modo": "llegada",
+          "este": 437239.89608627,
+          "norte": 4572134.60967345,
+          "z": 979.31489489,
+          "rumbo": -0.57880837,
+          "pk": 182.20625134,
+          "marcha": "En alto",
+          "distancia": 2.05694167,
+          "pendiente": 0.06731317
+        },
+        {
+          "id": "llegada → subir",
+          "t": 54.96666667,
+          "modo": "subir",
+          "este": 437241.03025079,
+          "norte": 4572132.8936665,
+          "z": 979.1854552,
+          "rumbo": -0.58403411,
+          "pk": 180.1493299,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": 0.07745528
+        },
+        {
+          "id": "subir → silla",
+          "t": 59.13333333,
+          "modo": "silla",
+          "este": 437241.03025079,
+          "norte": 4572132.8936665,
+          "z": 979.1854552,
+          "rumbo": -0.58403411,
+          "pk": 180.1493299,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": 0.07745528
+        },
+        {
+          "id": "Fin",
+          "t": 60.13333333,
+          "modo": "silla",
+          "este": 437241.03025079,
+          "norte": 4572132.8936665,
+          "z": 979.1854552,
+          "rumbo": -0.58403411,
+          "pk": 180.1493299,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": 0.07745528
+        }
+      ],
+      "extremos": {
+        "cambio_bajada_hombros": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": ""
+        },
+        "bajada_hombros": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": ""
+        },
+        "rapidez": {
+          "valor": 1.482,
+          "t": 7.46666667,
+          "modo": "silla",
+          "id": ""
+        },
+        "giro": {
+          "valor": 0.23433318,
+          "t": 39.566666670000004,
+          "modo": "retorno",
+          "id": ""
+        },
+        "pendiente": {
+          "valor": 0.16601586000000002,
+          "t": 41,
+          "modo": "retorno",
+          "id": ""
+        },
+        "declive": {
+          "valor": 0.07745528,
+          "t": 47.050000000000004,
+          "modo": "retorno",
+          "id": ""
+        },
+        "error_patas": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": ""
+        },
+        "casco_bajo_firme": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": "Mano_I"
+        },
+        "altura_vuelo": {
+          "valor": 0.12893083,
+          "t": 41.050000000000004,
+          "modo": "retorno",
+          "id": "Pie_I"
+        },
+        "rapidez_casco": {
+          "valor": 5.64132434,
+          "t": 7.61666667,
+          "modo": "silla",
+          "id": "Pie_I"
+        },
+        "separacion_casco_apoyado": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": "Mano_I"
+        },
+        "deriva_casco": {
+          "valor": 0,
+          "t": 34.66666667,
+          "modo": "retorno",
+          "id": "Mano_D"
+        },
+        "longitud_segmento_pata": {
+          "valor": 0,
+          "t": 1.23333333,
+          "modo": "llegada",
+          "id": "Pie_D"
+        },
+        "suela_bajo_firme": {
+          "valor": 0,
+          "t": 2.05,
+          "modo": "llegada",
+          "id": "I"
+        },
+        "margen_caballo": {
+          "valor": 0.11735763,
+          "t": 39.13333333,
+          "modo": "retorno",
+          "id": "Castaña"
+        },
+        "margen_caminante": {
+          "valor": 0.12044478,
+          "t": 21,
+          "modo": "pie",
+          "id": "Elvira"
+        },
+        "altura_Castana": {
+          "valor": 2.04517821,
+          "t": 36.9,
+          "modo": "retorno",
+          "id": ""
+        },
+        "altura_caminante": {
+          "valor": 1.67979204,
+          "t": 46.4,
+          "modo": "retorno",
+          "id": ""
+        },
+        "contraste_envolvente": {
+          "valor": 2.6e-7,
+          "t": 32.75,
+          "modo": "pie",
+          "id": "Elvira"
+        },
+        "avance_cabeza_por_tic": {
+          "valor": 0.03116835,
+          "t": 15.450000000000001,
+          "modo": "bajar",
+          "id": ""
+        },
+        "avance_pelvis_por_tic": {
+          "valor": 0.03151018,
+          "t": 15.450000000000001,
+          "modo": "bajar",
+          "id": ""
+        },
+        "giro_cabeza_por_tic": {
+          "valor": 0.05461192,
+          "t": 51,
+          "modo": "llegada",
+          "id": ""
+        },
+        "avance_ojo_por_cuadro": {
+          "valor": 0.23884992,
+          "t": 17.400000000000002,
+          "modo": "pie",
+          "id": ""
+        },
+        "ojo_sobre_suelo": {
+          "valor": 1.09503155,
+          "t": 51.46666667,
+          "modo": "llegada",
+          "id": ""
+        },
+        "brazo": {
+          "valor": 3.4441406100000003,
+          "t": 25.3,
+          "modo": "pie",
+          "id": ""
+        },
+        "interposicion_animal": {
+          "valor": 0,
+          "t": 0.03333333,
+          "modo": "llegada",
+          "id": ""
+        },
+        "cabeza_proyeccion": {
+          "valor": 0.72207193,
+          "t": 38.5,
+          "modo": "retorno",
+          "id": ""
+        },
+        "separacion_bota_apoyada": {
+          "valor": 0,
+          "t": 2.6,
+          "modo": "subir",
+          "id": "I"
+        },
+        "cadena_tobillo": {
+          "valor": 0,
+          "t": 5.3,
+          "modo": "subir",
+          "id": "D"
+        },
+        "cadena_muslo": {
+          "valor": 0,
+          "t": 4.91666667,
+          "modo": "subir",
+          "id": "D"
+        },
+        "cadena_brazo": {
+          "valor": 0,
+          "t": 57.76666667,
+          "modo": "subir",
+          "id": "I"
+        },
+        "correccion_bota_libre": {
+          "valor": 0.012270650000000001,
+          "t": 5.43333333,
+          "modo": "subir",
+          "id": "D"
+        },
+        "margen_maniobra": {
+          "valor": 0.1010055,
+          "t": 58.35,
+          "modo": "subir",
+          "id": "Elvira"
+        },
+        "altura_maniobra": {
+          "valor": 2.35943192,
+          "t": 14.1,
+          "modo": "bajar",
+          "id": ""
+        },
+        "error_rienda": {
+          "valor": 0,
+          "t": 6.33333333,
+          "modo": "subir",
+          "id": "I"
+        },
+        "error_mano_soporte": {
+          "valor": 0,
+          "t": 56.816666670000004,
+          "modo": "subir",
+          "id": "I"
+        },
+        "error_estribo": {
+          "valor": 0,
+          "t": 7.31666667,
+          "modo": "silla",
+          "id": "I"
+        },
+        "error_silla": {
+          "valor": 0,
+          "t": 7.68333333,
+          "modo": "silla",
+          "id": ""
+        },
+        "margen_montada": {
+          "valor": 0.11968271,
+          "t": 8.96666667,
+          "modo": "silla",
+          "id": "Castaña"
+        },
+        "altura_montada": {
+          "valor": 2.33004286,
+          "t": 11.75,
+          "modo": "silla",
+          "id": ""
+        }
+      },
+      "tics": 3608,
+      "cuadros": 1804,
+      "distancia_a_pie": 24.142872360000002,
+      "distancia_caballo": 24.06551404,
+      "cruces_modelos": 0,
+      "cabeza_tapada_por_arquitectura": 0,
+      "cabeza_fuera": 0,
+      "punto_tapado": 0,
+      "sin_apoyos_bajo_1_6": 0,
+      "ultima_barrera": {
+        "tipo": "altura",
+        "disponible": 2.3863559,
+        "necesario": 2.565,
+        "t": 11.71666667,
+        "m": 162.41795449
+      }
+    },
+    {
+      "nombre": "Vuelta",
+      "inicio": "Azogue · regreso",
+      "entradas": [
+        "E",
+        [
+          "esperar",
+          406
+        ],
+        "G",
+        [
+          "w",
+          333
+        ],
+        [
+          "esperar",
+          89
+        ],
+        "E",
+        [
+          "esperar",
+          251
+        ],
+        "G",
+        [
+          "w",
+          922
+        ],
+        [
+          "esperar",
+          58
+        ],
+        "R",
+        [
+          "esperar",
+          60
+        ],
+        [
+          "esperar",
+          811
+        ],
+        "E",
+        [
+          "esperar",
+          653
+        ],
+        [
+          "esperar",
+          60
+        ]
+      ],
+      "tiempos": {
+        "llegada": 9.28333333,
+        "subir": 8.33333333,
+        "silla": 8.06666667,
+        "bajar": 4.16666667,
+        "pie": 16.36666667,
+        "retorno": 14.5
+      },
+      "aire": {
+        "En alto": 1.25,
+        "Paso": 18.91666667,
+        "Recogiendo": 2.4
+      },
+      "pisadas": {
+        "Paso · 3": 358,
+        "Paso · 2": 777,
+        "Apoyos Mano_I": 26,
+        "Apoyos Pie_D": 25,
+        "Apoyos Mano_D": 24,
+        "Apoyos Pie_I": 24,
+        "Recogiendo · 2": 1
+      },
+      "eventos": [
+        {
+          "id": "Inicio",
+          "t": 0,
+          "modo": "pie",
+          "este": 437240.86363795,
+          "norte": 4572135.78641944,
+          "z": 979.33109415,
+          "rumbo": 3.58813592,
+          "pk": 182.648,
+          "marcha": "En alto",
+          "distancia": 1.55671063,
+          "pendiente": -0.046116040000000004
+        },
+        {
+          "id": "pie → llegada",
+          "t": 0.01666667,
+          "modo": "llegada",
+          "este": 437240.86320999,
+          "norte": 4572135.78552179,
+          "z": 979.33104803,
+          "rumbo": 3.5848275800000002,
+          "pk": 182.6474909,
+          "marcha": "En alto",
+          "distancia": 1.55573568,
+          "pendiente": -0.04630204
+        },
+        {
+          "id": "llegada → subir",
+          "t": 2.6,
+          "modo": "subir",
+          "este": 437239.93008845,
+          "norte": 4572134.54069341,
+          "z": 979.30803654,
+          "rumbo": 2.55313592,
+          "pk": 182.13,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": -0.0665766
+        },
+        {
+          "id": "subir → silla",
+          "t": 6.76666667,
+          "modo": "silla",
+          "este": 437239.93008845,
+          "norte": 4572134.54069341,
+          "z": 979.30803654,
+          "rumbo": 2.55313592,
+          "pk": 182.13,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": -0.0665766
+        },
+        {
+          "id": "Parada ante dintel",
+          "t": 12.31666667,
+          "modo": "silla",
+          "este": 437244.16724406,
+          "norte": 4572128.50857838,
+          "z": 978.62713424,
+          "rumbo": 2.47540386,
+          "pk": 174.75372386,
+          "marcha": "Recogiendo",
+          "distancia": 7.46458453,
+          "pendiente": -0.10775864
+        },
+        {
+          "id": "silla → bajar",
+          "t": 13.81666667,
+          "modo": "bajar",
+          "este": 437244.16724406,
+          "norte": 4572128.50857838,
+          "z": 978.62713424,
+          "rumbo": 2.47540386,
+          "pk": 174.75372386,
+          "marcha": "En alto",
+          "distancia": 7.46458453,
+          "pendiente": -0.10775864
+        },
+        {
+          "id": "bajar → pie",
+          "t": 17.98333333,
+          "modo": "pie",
+          "este": 437244.76360079,
+          "norte": 4572129.06385008,
+          "z": 978.62056725,
+          "rumbo": 3.90040386,
+          "pk": 174.82146148,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": -0.01485361
+        },
+        {
+          "id": "Inicio del paso a pie",
+          "t": 17.98333333,
+          "modo": "pie",
+          "este": 437244.76360079,
+          "norte": 4572129.06385008,
+          "z": 978.62056725,
+          "rumbo": 3.90040386,
+          "pk": 174.82146148,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": -0.01485361
+        },
+        {
+          "id": "Al otro lado",
+          "t": 34.316666670000004,
+          "modo": "pie",
+          "este": 437261.28550249,
+          "norte": 4572120.09829041,
+          "z": 976.1234157600001,
+          "rumbo": 2.1437324700000002,
+          "pk": 154.78410653,
+          "marcha": "En alto",
+          "distancia": 19.07269554,
+          "pendiente": -0.09408605
+        },
+        {
+          "id": "pie → retorno",
+          "t": 34.33333333,
+          "modo": "retorno",
+          "este": 437261.28550249,
+          "norte": 4572120.09829041,
+          "z": 976.1234157600001,
+          "rumbo": 2.1437324700000002,
+          "pk": 154.78410653,
+          "marcha": "Paso",
+          "distancia": 19.07215473,
+          "pendiente": -0.09408605
+        },
+        {
+          "id": "retorno → pie",
+          "t": 48.83333333,
+          "modo": "pie",
+          "este": 437261.28550249,
+          "norte": 4572120.09829041,
+          "z": 976.1234157600001,
+          "rumbo": 2.1437324700000002,
+          "pk": 154.78410653,
+          "marcha": "En alto",
+          "distancia": 2.05681212,
+          "pendiente": -0.09408605
+        },
+        {
+          "id": "Reunión",
+          "t": 48.83333333,
+          "modo": "pie",
+          "este": 437261.28550249,
+          "norte": 4572120.09829041,
+          "z": 976.1234157600001,
+          "rumbo": 2.1437324700000002,
+          "pk": 154.78410653,
+          "marcha": "En alto",
+          "distancia": 2.05681212,
+          "pendiente": -0.09408605
+        },
+        {
+          "id": "pie → llegada",
+          "t": 48.85,
+          "modo": "llegada",
+          "este": 437261.28550249,
+          "norte": 4572120.09829041,
+          "z": 976.1234157600001,
+          "rumbo": 2.14042414,
+          "pk": 154.78410653,
+          "marcha": "En alto",
+          "distancia": 2.05681212,
+          "pendiente": -0.09416356000000001
+        },
+        {
+          "id": "llegada → subir",
+          "t": 55.550000000000004,
+          "modo": "subir",
+          "este": 437259.5572445,
+          "norte": 4572121.21345874,
+          "z": 976.3305245500001,
+          "rumbo": 2.14383442,
+          "pk": 156.84091014,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": -0.10433897
+        },
+        {
+          "id": "subir → silla",
+          "t": 59.71666667,
+          "modo": "silla",
+          "este": 437259.5572445,
+          "norte": 4572121.21345874,
+          "z": 976.3305245500001,
+          "rumbo": 2.14383442,
+          "pk": 156.84091014,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": -0.10433897
+        },
+        {
+          "id": "Fin",
+          "t": 60.71666667,
+          "modo": "silla",
+          "este": 437259.5572445,
+          "norte": 4572121.21345874,
+          "z": 976.3305245500001,
+          "rumbo": 2.14383442,
+          "pk": 156.84091014,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": -0.10433897
+        }
+      ],
+      "extremos": {
+        "cambio_bajada_hombros": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": ""
+        },
+        "bajada_hombros": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": ""
+        },
+        "rapidez": {
+          "valor": 1.482,
+          "t": 7.46666667,
+          "modo": "silla",
+          "id": ""
+        },
+        "giro": {
+          "valor": 0.23581754,
+          "t": 37.46666667,
+          "modo": "retorno",
+          "id": ""
+        },
+        "pendiente": {
+          "valor": -0.05816437,
+          "t": 7.5,
+          "modo": "silla",
+          "id": ""
+        },
+        "declive": {
+          "valor": -0.16605928,
+          "t": 35.93333333,
+          "modo": "retorno",
+          "id": ""
+        },
+        "error_patas": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": ""
+        },
+        "casco_bajo_firme": {
+          "valor": 0,
+          "t": 41.25,
+          "modo": "retorno",
+          "id": "Mano_I"
+        },
+        "altura_vuelo": {
+          "valor": 0.12916005,
+          "t": 38,
+          "modo": "retorno",
+          "id": "Pie_D"
+        },
+        "rapidez_casco": {
+          "valor": 5.62915383,
+          "t": 35.18333333,
+          "modo": "retorno",
+          "id": "Pie_I"
+        },
+        "separacion_casco_apoyado": {
+          "valor": 0,
+          "t": 41.25,
+          "modo": "retorno",
+          "id": "Mano_I"
+        },
+        "deriva_casco": {
+          "valor": 0,
+          "t": 34.78333333,
+          "modo": "retorno",
+          "id": "Mano_I"
+        },
+        "longitud_segmento_pata": {
+          "valor": 0,
+          "t": 0.11666667,
+          "modo": "llegada",
+          "id": "Pie_D"
+        },
+        "suela_bajo_firme": {
+          "valor": 0,
+          "t": 25.083333330000002,
+          "modo": "pie",
+          "id": "D"
+        },
+        "margen_caballo": {
+          "valor": 0.11749196,
+          "t": 37.71666667,
+          "modo": "retorno",
+          "id": "Castaña"
+        },
+        "margen_caminante": {
+          "valor": 0.12054629,
+          "t": 31.6,
+          "modo": "pie",
+          "id": "Elvira"
+        },
+        "altura_Castana": {
+          "valor": 1.91266635,
+          "t": 0.98333333,
+          "modo": "llegada",
+          "id": ""
+        },
+        "altura_caminante": {
+          "valor": 1.67979204,
+          "t": 46.4,
+          "modo": "retorno",
+          "id": ""
+        },
+        "contraste_envolvente": {
+          "valor": 1e-7,
+          "t": 24.56666667,
+          "modo": "pie",
+          "id": "Elvira"
+        },
+        "avance_cabeza_por_tic": {
+          "valor": 0.029824780000000002,
+          "t": 11.28333333,
+          "modo": "silla",
+          "id": ""
+        },
+        "avance_pelvis_por_tic": {
+          "valor": 0.02902211,
+          "t": 8.41666667,
+          "modo": "silla",
+          "id": ""
+        },
+        "giro_cabeza_por_tic": {
+          "valor": 0.049224210000000004,
+          "t": 51.6,
+          "modo": "llegada",
+          "id": ""
+        },
+        "avance_ojo_por_cuadro": {
+          "valor": 0.23681596,
+          "t": 49.76666667,
+          "modo": "llegada",
+          "id": ""
+        },
+        "ojo_sobre_suelo": {
+          "valor": 1.09785387,
+          "t": 22.76666667,
+          "modo": "pie",
+          "id": ""
+        },
+        "brazo": {
+          "valor": 3.33392525,
+          "t": 22.73333333,
+          "modo": "pie",
+          "id": ""
+        },
+        "interposicion_animal": {
+          "valor": 0,
+          "t": 0.03333333,
+          "modo": "llegada",
+          "id": ""
+        },
+        "cabeza_proyeccion": {
+          "valor": 0.61160157,
+          "t": 8,
+          "modo": "silla",
+          "id": ""
+        },
+        "separacion_bota_apoyada": {
+          "valor": 0,
+          "t": 55.550000000000004,
+          "modo": "subir",
+          "id": "D"
+        },
+        "cadena_tobillo": {
+          "valor": 0,
+          "t": 5.83333333,
+          "modo": "subir",
+          "id": "D"
+        },
+        "cadena_muslo": {
+          "valor": 0,
+          "t": 4.93333333,
+          "modo": "subir",
+          "id": "D"
+        },
+        "cadena_brazo": {
+          "valor": 0,
+          "t": 58.51666667,
+          "modo": "subir",
+          "id": "I"
+        },
+        "correccion_bota_libre": {
+          "valor": 0.012270650000000001,
+          "t": 58.38333333,
+          "modo": "subir",
+          "id": "D"
+        },
+        "margen_maniobra": {
+          "valor": 0.10745965,
+          "t": 14.56666667,
+          "modo": "bajar",
+          "id": "Elvira"
+        },
+        "altura_maniobra": {
+          "valor": 2.34491067,
+          "t": 5.98333333,
+          "modo": "subir",
+          "id": ""
+        },
+        "error_rienda": {
+          "valor": 0,
+          "t": 3.56666667,
+          "modo": "subir",
+          "id": "I"
+        },
+        "error_mano_soporte": {
+          "valor": 0,
+          "t": 16.78333333,
+          "modo": "bajar",
+          "id": "I"
+        },
+        "error_estribo": {
+          "valor": 0,
+          "t": 7.13333333,
+          "modo": "silla",
+          "id": "I"
+        },
+        "error_silla": {
+          "valor": 0,
+          "t": 10.31666667,
+          "modo": "silla",
+          "id": ""
+        },
+        "margen_montada": {
+          "valor": 0.11757609000000001,
+          "t": 8.55,
+          "modo": "silla",
+          "id": "Castaña"
+        },
+        "altura_montada": {
+          "valor": 2.34118842,
+          "t": 13.8,
+          "modo": "silla",
+          "id": ""
+        }
+      },
+      "tics": 3643,
+      "cuadros": 1821,
+      "distancia_a_pie": 24.106687960000002,
+      "distancia_caballo": 25.01526635,
+      "cruces_modelos": 0,
+      "cabeza_tapada_por_arquitectura": 0,
+      "cabeza_fuera": 0,
+      "punto_tapado": 0,
+      "sin_apoyos_bajo_1_6": 0,
+      "ultima_barrera": {
+        "tipo": "altura",
+        "disponible": 2.3863559,
+        "necesario": 2.565,
+        "t": 12.31666667,
+        "m": 174.75372386
+      }
+    },
+    {
+      "nombre": "Giro",
+      "inicio": "Plaza del Trigo",
+      "entradas": [
+        "E",
+        [
+          "esperar",
+          406
+        ],
+        [
+          "w",
+          134
+        ],
+        [
+          "freno",
+          144
+        ],
+        [
+          "s",
+          95
+        ],
+        [
+          "d",
+          185
+        ],
+        [
+          "a+w+trote",
+          95
+        ],
+        [
+          "freno",
+          130
+        ],
+        [
+          "s",
+          139
+        ],
+        [
+          "esperar",
+          133
+        ],
+        "E",
+        [
+          "esperar",
+          251
+        ],
+        [
+          "esperar",
+          60
+        ]
+      ],
+      "tiempos": {
+        "llegada": 2.58333333,
+        "subir": 4.16666667,
+        "silla": 17.6,
+        "bajar": 4.16666667,
+        "pie": 1.01666667
+      },
+      "aire": {
+        "En alto": 1.71666667,
+        "Paso": 4.2833333300000005,
+        "Recogiendo": 3.66666667,
+        "Atrás": 4.43333333,
+        "Giro": 2.81666667,
+        "Trote": 0.68333333
+      },
+      "pisadas": {
+        "Paso · 3": 80,
+        "Paso · 2": 159,
+        "Apoyos Mano_I": 19,
+        "Apoyos Pie_D": 17,
+        "Apoyos Mano_D": 17,
+        "Apoyos Pie_I": 16,
+        "Atrás · 3": 97,
+        "Atrás · 2": 169,
+        "Giro · 3": 51,
+        "Giro · 2": 118,
+        "Paso · 1": 13,
+        "Paso · 4": 5,
+        "Trote · 3": 13,
+        "Trote · 2": 10,
+        "Trote · 1": 18,
+        "Recogiendo · 3": 2
+      },
+      "eventos": [
+        {
+          "id": "Inicio",
+          "t": 0,
+          "modo": "pie",
+          "este": 437276.50954543,
+          "norte": 4572011.08347211,
+          "z": 977.33167036,
+          "rumbo": 2.11945455,
+          "pk": 19.08903788,
+          "marcha": "En alto",
+          "distancia": 1.55671063,
+          "pendiente": 0.00470908
+        },
+        {
+          "id": "pie → llegada",
+          "t": 0.01666667,
+          "modo": "llegada",
+          "este": 437276.51039477,
+          "norte": 4572011.082954871,
+          "z": 977.3316600200001,
+          "rumbo": 2.11614622,
+          "pk": 19.089585460000002,
+          "marcha": "En alto",
+          "distancia": 1.55573568,
+          "pendiente": 0.00472875
+        },
+        {
+          "id": "llegada → subir",
+          "t": 2.6,
+          "modo": "subir",
+          "este": 437277.65361843,
+          "norte": 4572010.02779935,
+          "z": 977.33558943,
+          "rumbo": 1.08445455,
+          "pk": 19.674,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": 0.02555177
+        },
+        {
+          "id": "subir → silla",
+          "t": 6.76666667,
+          "modo": "silla",
+          "este": 437277.65361843,
+          "norte": 4572010.02779935,
+          "z": 977.33558943,
+          "rumbo": 1.08445455,
+          "pk": 19.674,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": 0.02555177
+        },
+        {
+          "id": "silla → bajar",
+          "t": 24.36666667,
+          "modo": "bajar",
+          "este": 437278.46191237,
+          "norte": 4572009.30107538,
+          "z": 977.34397568,
+          "rumbo": 3.04248537,
+          "pk": 20.03728112,
+          "marcha": "En alto",
+          "distancia": 1.8850227400000001,
+          "pendiente": 0.00772753
+        },
+        {
+          "id": "bajar → pie",
+          "t": 28.53333333,
+          "modo": "pie",
+          "este": 437279.26319953,
+          "norte": 4572009.44908514,
+          "z": 977.3605287,
+          "rumbo": 4.46748537,
+          "pk": 20.812016540000002,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": -0.02022254
+        },
+        {
+          "id": "Fin",
+          "t": 29.53333333,
+          "modo": "pie",
+          "este": 437279.26319953,
+          "norte": 4572009.44908514,
+          "z": 977.3605287,
+          "rumbo": 4.46748537,
+          "pk": 20.812016540000002,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": -0.02022254
+        }
+      ],
+      "extremos": {
+        "cambio_bajada_hombros": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": ""
+        },
+        "bajada_hombros": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": ""
+        },
+        "rapidez": {
+          "valor": 3.06,
+          "t": 17.48333333,
+          "modo": "silla",
+          "id": ""
+        },
+        "giro": {
+          "valor": 1.034,
+          "t": 13.200000000000001,
+          "modo": "silla",
+          "id": ""
+        },
+        "pendiente": {
+          "valor": 0.02555177,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": ""
+        },
+        "declive": {
+          "valor": -0.012172510000000001,
+          "t": 16.56666667,
+          "modo": "silla",
+          "id": ""
+        },
+        "error_patas": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": ""
+        },
+        "casco_bajo_firme": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": "Mano_I"
+        },
+        "altura_vuelo": {
+          "valor": 0.19622438,
+          "t": 17.41666667,
+          "modo": "silla",
+          "id": "Pie_I"
+        },
+        "rapidez_casco": {
+          "valor": 8.6183692,
+          "t": 17.38333333,
+          "modo": "silla",
+          "id": "Mano_D"
+        },
+        "separacion_casco_apoyado": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": "Mano_I"
+        },
+        "deriva_casco": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": "Mano_I"
+        },
+        "longitud_segmento_pata": {
+          "valor": 0,
+          "t": 16.4,
+          "modo": "silla",
+          "id": "Pie_I"
+        },
+        "suela_bajo_firme": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": "I"
+        },
+        "margen_caballo": {
+          "valor": 0.13982482000000002,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": "Castaña"
+        },
+        "margen_caminante": {
+          "valor": 0.125531,
+          "t": 0.28333333,
+          "modo": "llegada",
+          "id": "Elvira"
+        },
+        "altura_Castana": {
+          "valor": 1.96121625,
+          "t": 17.38333333,
+          "modo": "silla",
+          "id": ""
+        },
+        "altura_caminante": {
+          "valor": 1.67851235,
+          "t": 1.23333333,
+          "modo": "llegada",
+          "id": ""
+        },
+        "contraste_envolvente": {
+          "valor": 2e-8,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": "Elvira"
+        },
+        "avance_cabeza_por_tic": {
+          "valor": 0.05401583,
+          "t": 17.400000000000002,
+          "modo": "silla",
+          "id": ""
+        },
+        "avance_pelvis_por_tic": {
+          "valor": 0.05431981,
+          "t": 17.43333333,
+          "modo": "silla",
+          "id": ""
+        },
+        "giro_cabeza_por_tic": {
+          "valor": 0.055704710000000004,
+          "t": 16.48333333,
+          "modo": "silla",
+          "id": ""
+        },
+        "avance_ojo_por_cuadro": {
+          "valor": 0.21355333,
+          "t": 24.8,
+          "modo": "bajar",
+          "id": ""
+        },
+        "ojo_sobre_suelo": {
+          "valor": 1.68378571,
+          "t": 0.03333333,
+          "modo": "llegada",
+          "id": ""
+        },
+        "brazo": {
+          "valor": 4.8420000000000005,
+          "t": 0.03333333,
+          "modo": "llegada",
+          "id": ""
+        },
+        "interposicion_animal": {
+          "valor": 0,
+          "t": 0.03333333,
+          "modo": "llegada",
+          "id": ""
+        },
+        "cabeza_proyeccion": {
+          "valor": 0.53863773,
+          "t": 17.43333333,
+          "modo": "silla",
+          "id": ""
+        },
+        "separacion_bota_apoyada": {
+          "valor": 0,
+          "t": 2.6,
+          "modo": "subir",
+          "id": "I"
+        },
+        "cadena_tobillo": {
+          "valor": 0,
+          "t": 5,
+          "modo": "subir",
+          "id": "D"
+        },
+        "cadena_muslo": {
+          "valor": 0,
+          "t": 26.150000000000002,
+          "modo": "bajar",
+          "id": "D"
+        },
+        "cadena_brazo": {
+          "valor": 0,
+          "t": 20.25,
+          "modo": "silla",
+          "id": "I"
+        },
+        "correccion_bota_libre": {
+          "valor": 0.012270650000000001,
+          "t": 5.43333333,
+          "modo": "subir",
+          "id": "D"
+        },
+        "margen_maniobra": {
+          "valor": 0.10574361,
+          "t": 25.11666667,
+          "modo": "bajar",
+          "id": "Elvira"
+        },
+        "altura_maniobra": {
+          "valor": 2.3474926000000003,
+          "t": 25.16666667,
+          "modo": "bajar",
+          "id": ""
+        },
+        "error_rienda": {
+          "valor": 0,
+          "t": 8.950000000000001,
+          "modo": "silla",
+          "id": "I"
+        },
+        "error_mano_soporte": {
+          "valor": 0,
+          "t": 4.3,
+          "modo": "subir",
+          "id": "D"
+        },
+        "error_estribo": {
+          "valor": 0,
+          "t": 8.18333333,
+          "modo": "silla",
+          "id": "I"
+        },
+        "error_silla": {
+          "valor": 0,
+          "t": 7.05,
+          "modo": "silla",
+          "id": ""
+        },
+        "margen_montada": {
+          "valor": 0.11634954,
+          "t": 16.9,
+          "modo": "silla",
+          "id": "Castaña"
+        },
+        "altura_montada": {
+          "valor": 2.36899243,
+          "t": 17.41666667,
+          "modo": "silla",
+          "id": ""
+        }
+      },
+      "tics": 1772,
+      "cuadros": 886,
+      "distancia_a_pie": 0.79564554,
+      "distancia_caballo": 9.148692800000001,
+      "cruces_modelos": 0,
+      "cabeza_tapada_por_arquitectura": 0,
+      "cabeza_fuera": 0,
+      "punto_tapado": 0,
+      "sin_apoyos_bajo_1_6": 0,
+      "ultima_barrera": null
+    },
+    {
+      "nombre": "Estrecho",
+      "inicio": "Barbacana",
+      "entradas": [
+        "E",
+        [
+          "esperar",
+          271
+        ],
+        [
+          "w+trote",
+          195
+        ],
+        [
+          "w",
+          70
+        ],
+        [
+          "esperar",
+          116
+        ],
+        [
+          "s",
+          156
+        ],
+        [
+          "esperar",
+          132
+        ],
+        "E",
+        [
+          "esperar",
+          251
+        ],
+        [
+          "esperar",
+          60
+        ]
+      ],
+      "tiempos": {
+        "llegada": 0.33333333,
+        "subir": 4.16666667,
+        "silla": 11.16666667,
+        "bajar": 4.16666667,
+        "pie": 1.01666667
+      },
+      "aire": {
+        "En alto": 2.43333333,
+        "Paso": 1.6666666700000001,
+        "Trote": 1.58333333,
+        "Recogiendo": 2.61666667,
+        "Atrás": 2.86666667
+      },
+      "pisadas": {
+        "Paso · 3": 34,
+        "Paso · 2": 63,
+        "Apoyos Mano_I": 11,
+        "Apoyos Pie_D": 10,
+        "Apoyos Mano_D": 9,
+        "Apoyos Pie_I": 9,
+        "Trote · 2": 78,
+        "Trote · 3": 1,
+        "Trote · 1": 13,
+        "Trote · 0": 3,
+        "Paso · 1": 3,
+        "Recogiendo · 2": 2,
+        "Atrás · 3": 63,
+        "Atrás · 2": 109
+      },
+      "eventos": [
+        {
+          "id": "Inicio",
+          "t": 0,
+          "modo": "pie",
+          "este": 437300.68901971,
+          "norte": 4572033.8497155,
+          "z": 978.92532852,
+          "rumbo": 1.6384002100000001,
+          "pk": 54.15865421,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": 0.06492545
+        },
+        {
+          "id": "pie → llegada",
+          "t": 0.01666667,
+          "modo": "llegada",
+          "este": 437300.68901971,
+          "norte": 4572033.8497155,
+          "z": 978.92532852,
+          "rumbo": 1.6384002100000001,
+          "pk": 54.15865421,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": 0.06492545
+        },
+        {
+          "id": "llegada → subir",
+          "t": 0.35000000000000003,
+          "modo": "subir",
+          "este": 437301.497002,
+          "norte": 4572033.74420425,
+          "z": 978.97470648,
+          "rumbo": 0.21340021,
+          "pk": 54.21,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": 0.04030608
+        },
+        {
+          "id": "subir → silla",
+          "t": 4.51666667,
+          "modo": "silla",
+          "este": 437301.497002,
+          "norte": 4572033.74420425,
+          "z": 978.97470648,
+          "rumbo": 0.21340021,
+          "pk": 54.21,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": 0.04030608
+        },
+        {
+          "id": "Falta anchura",
+          "t": 10.86666667,
+          "modo": "silla",
+          "este": 437302.84433074,
+          "norte": 4572039.96169606,
+          "z": 978.93256292,
+          "rumbo": 0.21340021,
+          "pk": 60.477899130000004,
+          "marcha": "En alto",
+          "distancia": 6.4808697,
+          "pendiente": -0.049772170000000004
+        },
+        {
+          "id": "silla → bajar",
+          "t": 15.68333333,
+          "modo": "bajar",
+          "este": 437302.49570571,
+          "norte": 4572038.35290287,
+          "z": 979.00991623,
+          "rumbo": 0.21340021,
+          "pk": 58.87233163,
+          "marcha": "En alto",
+          "distancia": 4.85209344,
+          "pendiente": -0.01198744
+        },
+        {
+          "id": "bajar → pie",
+          "t": 19.85,
+          "modo": "pie",
+          "este": 437301.68772342004,
+          "norte": 4572038.45841413,
+          "z": 978.97917205,
+          "rumbo": 1.6384002100000001,
+          "pk": 58.98516135,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": 0.03449738
+        },
+        {
+          "id": "Fin",
+          "t": 20.85,
+          "modo": "pie",
+          "este": 437301.68772342004,
+          "norte": 4572038.45841413,
+          "z": 978.97917205,
+          "rumbo": 1.6384002100000001,
+          "pk": 58.98516135,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": 0.03449738
+        }
+      ],
+      "extremos": {
+        "cambio_bajada_hombros": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": ""
+        },
+        "bajada_hombros": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": ""
+        },
+        "rapidez": {
+          "valor": 3.12,
+          "t": 5.96666667,
+          "modo": "silla",
+          "id": ""
+        },
+        "giro": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": ""
+        },
+        "pendiente": {
+          "valor": 0.04030608,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": ""
+        },
+        "declive": {
+          "valor": -0.061338130000000005,
+          "t": 11.68333333,
+          "modo": "silla",
+          "id": ""
+        },
+        "error_patas": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": ""
+        },
+        "casco_bajo_firme": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": "Mano_I"
+        },
+        "altura_vuelo": {
+          "valor": 0.19884819,
+          "t": 6.33333333,
+          "modo": "silla",
+          "id": "Pie_D"
+        },
+        "rapidez_casco": {
+          "valor": 8.59467604,
+          "t": 6.63333333,
+          "modo": "silla",
+          "id": "Mano_D"
+        },
+        "separacion_casco_apoyado": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": "Mano_I"
+        },
+        "deriva_casco": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": "Mano_I"
+        },
+        "longitud_segmento_pata": {
+          "valor": 0,
+          "t": 5.95,
+          "modo": "silla",
+          "id": "Mano_I"
+        },
+        "suela_bajo_firme": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": "I"
+        },
+        "margen_caballo": {
+          "valor": 0.13737758,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": "Castaña"
+        },
+        "margen_caminante": {
+          "valor": 0.15950515,
+          "t": 19.85,
+          "modo": "pie",
+          "id": "Elvira"
+        },
+        "altura_Castana": {
+          "valor": 1.97409753,
+          "t": 0.9666666700000001,
+          "modo": "subir",
+          "id": ""
+        },
+        "altura_caminante": {
+          "valor": 1.67949485,
+          "t": 19.85,
+          "modo": "pie",
+          "id": ""
+        },
+        "contraste_envolvente": {
+          "valor": 1e-8,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": "Elvira"
+        },
+        "avance_cabeza_por_tic": {
+          "valor": 0.05822774,
+          "t": 6.33333333,
+          "modo": "silla",
+          "id": ""
+        },
+        "avance_pelvis_por_tic": {
+          "valor": 0.057615030000000005,
+          "t": 5.98333333,
+          "modo": "silla",
+          "id": ""
+        },
+        "giro_cabeza_por_tic": {
+          "valor": 0.02540413,
+          "t": 2.2,
+          "modo": "subir",
+          "id": ""
+        },
+        "avance_ojo_por_cuadro": {
+          "valor": 0.25400069000000003,
+          "t": 0.36666667000000003,
+          "modo": "subir",
+          "id": ""
+        },
+        "ojo_sobre_suelo": {
+          "valor": 1.54387107,
+          "t": 0.03333333,
+          "modo": "llegada",
+          "id": ""
+        },
+        "brazo": {
+          "valor": 3.56895652,
+          "t": 0.03333333,
+          "modo": "llegada",
+          "id": ""
+        },
+        "interposicion_animal": {
+          "valor": 0,
+          "t": 0.03333333,
+          "modo": "llegada",
+          "id": ""
+        },
+        "cabeza_proyeccion": {
+          "valor": 0.6374461,
+          "t": 2.86666667,
+          "modo": "subir",
+          "id": ""
+        },
+        "separacion_bota_apoyada": {
+          "valor": 0,
+          "t": 0.35000000000000003,
+          "modo": "subir",
+          "id": "I"
+        },
+        "cadena_tobillo": {
+          "valor": 0,
+          "t": 16.85,
+          "modo": "bajar",
+          "id": "I"
+        },
+        "cadena_muslo": {
+          "valor": 0,
+          "t": 2.65,
+          "modo": "subir",
+          "id": "D"
+        },
+        "cadena_brazo": {
+          "valor": 0,
+          "t": 5.4,
+          "modo": "silla",
+          "id": "I"
+        },
+        "correccion_bota_libre": {
+          "valor": 0.012270650000000001,
+          "t": 3.18333333,
+          "modo": "subir",
+          "id": "D"
+        },
+        "margen_maniobra": {
+          "valor": 0.10594342,
+          "t": 16.43333333,
+          "modo": "bajar",
+          "id": "Elvira"
+        },
+        "altura_maniobra": {
+          "valor": 2.34757624,
+          "t": 3.68333333,
+          "modo": "subir",
+          "id": ""
+        },
+        "error_rienda": {
+          "valor": 0,
+          "t": 4.16666667,
+          "modo": "subir",
+          "id": "D"
+        },
+        "error_mano_soporte": {
+          "valor": 0,
+          "t": 17.93333333,
+          "modo": "bajar",
+          "id": "D"
+        },
+        "error_estribo": {
+          "valor": 0,
+          "t": 5.5,
+          "modo": "silla",
+          "id": "D"
+        },
+        "error_silla": {
+          "valor": 0,
+          "t": 6.88333333,
+          "modo": "silla",
+          "id": ""
+        },
+        "margen_montada": {
+          "valor": 0.11824821,
+          "t": 7.08333333,
+          "modo": "silla",
+          "id": "Castaña"
+        },
+        "altura_montada": {
+          "valor": 2.37195957,
+          "t": 6.63333333,
+          "modo": "silla",
+          "id": ""
+        }
+      },
+      "tics": 1251,
+      "cuadros": 625,
+      "distancia_a_pie": 0,
+      "distancia_caballo": 8.00793333,
+      "cruces_modelos": 0,
+      "cabeza_tapada_por_arquitectura": 0,
+      "cabeza_fuera": 0,
+      "punto_tapado": 0,
+      "sin_apoyos_bajo_1_6": 0,
+      "ultima_barrera": {
+        "tipo": "anchura",
+        "pieza": 817,
+        "distancia": 0.71719023,
+        "t": 8.93333333,
+        "m": 60.477899130000004
+      }
+    },
+    {
+      "nombre": "Plaza",
+      "inicio": "Plaza de España",
+      "entradas": [
+        "E",
+        [
+          "esperar",
+          406
+        ],
+        "G",
+        [
+          "w+trote",
+          420
+        ],
+        "E",
+        [
+          "esperar",
+          351
+        ],
+        [
+          "esperar",
+          60
+        ]
+      ],
+      "tiempos": {
+        "llegada": 2.58333333,
+        "subir": 4.16666667,
+        "silla": 8.68333333,
+        "bajar": 4.16666667,
+        "pie": 1.01666667
+      },
+      "aire": {
+        "En alto": 0.03333333,
+        "Paso": 7.43333333,
+        "Recogiendo": 1.21666667
+      },
+      "pisadas": {
+        "Paso · 3": 139,
+        "Paso · 2": 307,
+        "Apoyos Mano_I": 10,
+        "Apoyos Pie_D": 10,
+        "Apoyos Mano_D": 10,
+        "Apoyos Pie_I": 10
+      },
+      "eventos": [
+        {
+          "id": "Inicio",
+          "t": 0,
+          "modo": "pie",
+          "este": 437292.10044471,
+          "norte": 4572021.8456811,
+          "z": 978.01985289,
+          "rumbo": 1.7779383,
+          "pk": 38.72986318,
+          "marcha": "En alto",
+          "distancia": 1.55671063,
+          "pendiente": 0.03095572
+        },
+        {
+          "id": "pie → llegada",
+          "t": 0.01666667,
+          "modo": "llegada",
+          "este": 437292.10141823,
+          "norte": 4572021.84547819,
+          "z": 978.0199032,
+          "rumbo": 1.7746299700000001,
+          "pk": 38.73039094,
+          "marcha": "En alto",
+          "distancia": 1.55573568,
+          "pendiente": 0.03112208
+        },
+        {
+          "id": "llegada → subir",
+          "t": 2.6,
+          "modo": "subir",
+          "este": 437293.53200699,
+          "norte": 4572021.23414417,
+          "z": 978.07192594,
+          "rumbo": 0.7429383,
+          "pk": 39.28,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": 0.07976648
+        },
+        {
+          "id": "subir → silla",
+          "t": 6.76666667,
+          "modo": "silla",
+          "este": 437293.53200699,
+          "norte": 4572021.23414417,
+          "z": 978.07192594,
+          "rumbo": 0.7429383,
+          "pk": 39.28,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": 0.07976648
+        },
+        {
+          "id": "silla → bajar",
+          "t": 15.450000000000001,
+          "modo": "bajar",
+          "este": 437299.50184922,
+          "norte": 4572029.47748364,
+          "z": 978.73965873,
+          "rumbo": 0.49779846,
+          "pk": 49.48621858,
+          "marcha": "En alto",
+          "distancia": 10.18405208,
+          "pendiente": 0.04622144
+        },
+        {
+          "id": "bajar → pie",
+          "t": 19.61666667,
+          "modo": "pie",
+          "este": 437298.75592738,
+          "norte": 4572029.80546019,
+          "z": 978.68733492,
+          "rumbo": 1.92279846,
+          "pk": 49.43171368,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": 0.02698493
+        },
+        {
+          "id": "Fin",
+          "t": 20.61666667,
+          "modo": "pie",
+          "este": 437298.75592738,
+          "norte": 4572029.80546019,
+          "z": 978.68733492,
+          "rumbo": 1.92279846,
+          "pk": 49.43171368,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": 0.02698493
+        }
+      ],
+      "extremos": {
+        "cambio_bajada_hombros": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": ""
+        },
+        "bajada_hombros": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": ""
+        },
+        "rapidez": {
+          "valor": 1.482,
+          "t": 7.46666667,
+          "modo": "silla",
+          "id": ""
+        },
+        "giro": {
+          "valor": 0.19942121000000002,
+          "t": 6.81666667,
+          "modo": "silla",
+          "id": ""
+        },
+        "pendiente": {
+          "valor": 0.09877621,
+          "t": 11.1,
+          "modo": "silla",
+          "id": ""
+        },
+        "declive": {
+          "valor": 0.02279625,
+          "t": 9.58333333,
+          "modo": "silla",
+          "id": ""
+        },
+        "error_patas": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": ""
+        },
+        "casco_bajo_firme": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": "Mano_I"
+        },
+        "altura_vuelo": {
+          "valor": 0.14636339,
+          "t": 10.3,
+          "modo": "silla",
+          "id": "Mano_I"
+        },
+        "rapidez_casco": {
+          "valor": 5.57478007,
+          "t": 7.61666667,
+          "modo": "silla",
+          "id": "Pie_I"
+        },
+        "separacion_casco_apoyado": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": "Mano_I"
+        },
+        "deriva_casco": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": "Mano_I"
+        },
+        "longitud_segmento_pata": {
+          "valor": 0,
+          "t": 3.4833333300000002,
+          "modo": "subir",
+          "id": "Pie_D"
+        },
+        "suela_bajo_firme": {
+          "valor": 0,
+          "t": 1.31666667,
+          "modo": "llegada",
+          "id": "I"
+        },
+        "margen_caballo": {
+          "valor": 0.13759103,
+          "t": 19.61666667,
+          "modo": "pie",
+          "id": "Castaña"
+        },
+        "margen_caminante": {
+          "valor": 0.12520733,
+          "t": 0.33333333,
+          "modo": "llegada",
+          "id": "Elvira"
+        },
+        "altura_Castana": {
+          "valor": 2.0085633400000003,
+          "t": 10.81666667,
+          "modo": "silla",
+          "id": ""
+        },
+        "altura_caminante": {
+          "valor": 1.67978264,
+          "t": 19.66666667,
+          "modo": "pie",
+          "id": ""
+        },
+        "contraste_envolvente": {
+          "valor": 2e-8,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": "Elvira"
+        },
+        "avance_cabeza_por_tic": {
+          "valor": 0.047103940000000004,
+          "t": 17.68333333,
+          "modo": "bajar",
+          "id": ""
+        },
+        "avance_pelvis_por_tic": {
+          "valor": 0.04728399,
+          "t": 17.68333333,
+          "modo": "bajar",
+          "id": ""
+        },
+        "giro_cabeza_por_tic": {
+          "valor": 0.03374211,
+          "t": 1.6666666700000001,
+          "modo": "llegada",
+          "id": ""
+        },
+        "avance_ojo_por_cuadro": {
+          "valor": 0.21769202,
+          "t": 6.9,
+          "modo": "silla",
+          "id": ""
+        },
+        "ojo_sobre_suelo": {
+          "valor": 1.5356435,
+          "t": 20.6,
+          "modo": "pie",
+          "id": ""
+        },
+        "brazo": {
+          "valor": 3.92257971,
+          "t": 19.73333333,
+          "modo": "pie",
+          "id": ""
+        },
+        "interposicion_animal": {
+          "valor": 0,
+          "t": 0.03333333,
+          "modo": "llegada",
+          "id": ""
+        },
+        "cabeza_proyeccion": {
+          "valor": 0.5984409900000001,
+          "t": 17.06666667,
+          "modo": "bajar",
+          "id": ""
+        },
+        "separacion_bota_apoyada": {
+          "valor": 0,
+          "t": 2.6,
+          "modo": "subir",
+          "id": "I"
+        },
+        "cadena_tobillo": {
+          "valor": 0,
+          "t": 16.083333330000002,
+          "modo": "bajar",
+          "id": "D"
+        },
+        "cadena_muslo": {
+          "valor": 0,
+          "t": 17.3,
+          "modo": "bajar",
+          "id": "D"
+        },
+        "cadena_brazo": {
+          "valor": 0,
+          "t": 13.766666670000001,
+          "modo": "silla",
+          "id": "I"
+        },
+        "correccion_bota_libre": {
+          "valor": 0.012270650000000001,
+          "t": 5.43333333,
+          "modo": "subir",
+          "id": "D"
+        },
+        "margen_maniobra": {
+          "valor": 0.10686821,
+          "t": 6,
+          "modo": "subir",
+          "id": "Elvira"
+        },
+        "altura_maniobra": {
+          "valor": 2.35705939,
+          "t": 5.91666667,
+          "modo": "subir",
+          "id": ""
+        },
+        "error_rienda": {
+          "valor": 0,
+          "t": 7.56666667,
+          "modo": "silla",
+          "id": "D"
+        },
+        "error_mano_soporte": {
+          "valor": 0,
+          "t": 18.63333333,
+          "modo": "bajar",
+          "id": "I"
+        },
+        "error_estribo": {
+          "valor": 0,
+          "t": 7.3500000000000005,
+          "modo": "silla",
+          "id": "D"
+        },
+        "error_silla": {
+          "valor": 0,
+          "t": 7.46666667,
+          "modo": "silla",
+          "id": ""
+        },
+        "margen_montada": {
+          "valor": 0.10694297,
+          "t": 11.016666670000001,
+          "modo": "silla",
+          "id": "Castaña"
+        },
+        "altura_montada": {
+          "valor": 2.33183169,
+          "t": 6.76666667,
+          "modo": "silla",
+          "id": ""
+        }
+      },
+      "tics": 1237,
+      "cuadros": 618,
+      "distancia_a_pie": 0.79564554,
+      "distancia_caballo": 10.19444981,
+      "cruces_modelos": 0,
+      "cabeza_tapada_por_arquitectura": 0,
+      "cabeza_fuera": 0,
+      "punto_tapado": 0,
+      "sin_apoyos_bajo_1_6": 0,
+      "ultima_barrera": null
+    },
+    {
+      "nombre": "Barbacana",
+      "inicio": "Barbacana",
+      "entradas": [
+        "E",
+        [
+          "esperar",
+          271
+        ],
+        "G",
+        [
+          "w+trote",
+          420
+        ],
+        "E",
+        [
+          "esperar",
+          350
+        ],
+        [
+          "esperar",
+          60
+        ]
+      ],
+      "tiempos": {
+        "llegada": 0.33333333,
+        "subir": 4.16666667,
+        "silla": 8.66666667,
+        "bajar": 4.16666667,
+        "pie": 1.01666667
+      },
+      "aire": {
+        "En alto": 0.03333333,
+        "Paso": 7.43333333,
+        "Recogiendo": 1.2
+      },
+      "pisadas": {
+        "Paso · 3": 136,
+        "Paso · 2": 310,
+        "Apoyos Mano_I": 10,
+        "Apoyos Pie_D": 10,
+        "Apoyos Mano_D": 10,
+        "Apoyos Pie_I": 10
+      },
+      "eventos": [
+        {
+          "id": "Inicio",
+          "t": 0,
+          "modo": "pie",
+          "este": 437300.68901971,
+          "norte": 4572033.8497155,
+          "z": 978.92532852,
+          "rumbo": 1.6384002100000001,
+          "pk": 54.15865421,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": 0.06492545
+        },
+        {
+          "id": "pie → llegada",
+          "t": 0.01666667,
+          "modo": "llegada",
+          "este": 437300.68901971,
+          "norte": 4572033.8497155,
+          "z": 978.92532852,
+          "rumbo": 1.6384002100000001,
+          "pk": 54.15865421,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": 0.06492545
+        },
+        {
+          "id": "llegada → subir",
+          "t": 0.35000000000000003,
+          "modo": "subir",
+          "este": 437301.497002,
+          "norte": 4572033.74420425,
+          "z": 978.97470648,
+          "rumbo": 0.21340021,
+          "pk": 54.21,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": 0.04030608
+        },
+        {
+          "id": "subir → silla",
+          "t": 4.51666667,
+          "modo": "silla",
+          "este": 437301.497002,
+          "norte": 4572033.74420425,
+          "z": 978.97470648,
+          "rumbo": 0.21340021,
+          "pk": 54.21,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": 0.04030608
+        },
+        {
+          "id": "silla → bajar",
+          "t": 13.18333333,
+          "modo": "bajar",
+          "este": 437301.15916645003,
+          "norte": 4572043.84662829,
+          "z": 978.74500485,
+          "rumbo": -0.1948185,
+          "pk": 64.50163329,
+          "marcha": "En alto",
+          "distancia": 10.00796199,
+          "pendiente": -0.0788459
+        },
+        {
+          "id": "bajar → pie",
+          "t": 17.35,
+          "modo": "pie",
+          "este": 437300.37569121004,
+          "norte": 4572043.62272082,
+          "z": 978.72012006,
+          "rumbo": 1.2301815,
+          "pk": 64.48835106,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": 0.017772780000000002
+        },
+        {
+          "id": "Fin",
+          "t": 18.35,
+          "modo": "pie",
+          "este": 437300.37569121004,
+          "norte": 4572043.62272082,
+          "z": 978.72012006,
+          "rumbo": 1.2301815,
+          "pk": 64.48835106,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": 0.017772780000000002
+        }
+      ],
+      "extremos": {
+        "cambio_bajada_hombros": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": ""
+        },
+        "bajada_hombros": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": ""
+        },
+        "rapidez": {
+          "valor": 1.482,
+          "t": 5.21666667,
+          "modo": "silla",
+          "id": ""
+        },
+        "giro": {
+          "valor": 0.13279023,
+          "t": 6.68333333,
+          "modo": "silla",
+          "id": ""
+        },
+        "pendiente": {
+          "valor": 0.04030608,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": ""
+        },
+        "declive": {
+          "valor": -0.0788459,
+          "t": 11.950000000000001,
+          "modo": "silla",
+          "id": ""
+        },
+        "error_patas": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": ""
+        },
+        "casco_bajo_firme": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": "Mano_I"
+        },
+        "altura_vuelo": {
+          "valor": 0.1232153,
+          "t": 8.03333333,
+          "modo": "silla",
+          "id": "Mano_I"
+        },
+        "rapidez_casco": {
+          "valor": 5.58706907,
+          "t": 5.36666667,
+          "modo": "silla",
+          "id": "Pie_I"
+        },
+        "separacion_casco_apoyado": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": "Mano_I"
+        },
+        "deriva_casco": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": "Mano_I"
+        },
+        "longitud_segmento_pata": {
+          "valor": 0,
+          "t": 7.0333333300000005,
+          "modo": "silla",
+          "id": "Pie_I"
+        },
+        "suela_bajo_firme": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": "I"
+        },
+        "margen_caballo": {
+          "valor": 0.13718345,
+          "t": 17.35,
+          "modo": "pie",
+          "id": "Castaña"
+        },
+        "margen_caminante": {
+          "valor": 0.16029919,
+          "t": 17.35,
+          "modo": "pie",
+          "id": "Elvira"
+        },
+        "altura_Castana": {
+          "valor": 1.97409753,
+          "t": 0.9666666700000001,
+          "modo": "subir",
+          "id": ""
+        },
+        "altura_caminante": {
+          "valor": 1.67870081,
+          "t": 17.35,
+          "modo": "pie",
+          "id": ""
+        },
+        "contraste_envolvente": {
+          "valor": 1e-8,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": "Elvira"
+        },
+        "avance_cabeza_por_tic": {
+          "valor": 0.02968385,
+          "t": 11.450000000000001,
+          "modo": "silla",
+          "id": ""
+        },
+        "avance_pelvis_por_tic": {
+          "valor": 0.029018020000000002,
+          "t": 6.15,
+          "modo": "silla",
+          "id": ""
+        },
+        "giro_cabeza_por_tic": {
+          "valor": 0.02540413,
+          "t": 2.2,
+          "modo": "subir",
+          "id": ""
+        },
+        "avance_ojo_por_cuadro": {
+          "valor": 0.25400069000000003,
+          "t": 0.36666667000000003,
+          "modo": "subir",
+          "id": ""
+        },
+        "ojo_sobre_suelo": {
+          "valor": 1.54387107,
+          "t": 0.03333333,
+          "modo": "llegada",
+          "id": ""
+        },
+        "brazo": {
+          "valor": 3.56895652,
+          "t": 0.03333333,
+          "modo": "llegada",
+          "id": ""
+        },
+        "interposicion_animal": {
+          "valor": 0,
+          "t": 0.03333333,
+          "modo": "llegada",
+          "id": ""
+        },
+        "cabeza_proyeccion": {
+          "valor": 0.6374461,
+          "t": 2.86666667,
+          "modo": "subir",
+          "id": ""
+        },
+        "separacion_bota_apoyada": {
+          "valor": 0,
+          "t": 0.35000000000000003,
+          "modo": "subir",
+          "id": "I"
+        },
+        "cadena_tobillo": {
+          "valor": 0,
+          "t": 13.46666667,
+          "modo": "bajar",
+          "id": "D"
+        },
+        "cadena_muslo": {
+          "valor": 0,
+          "t": 2.65,
+          "modo": "subir",
+          "id": "D"
+        },
+        "cadena_brazo": {
+          "valor": 0,
+          "t": 11.450000000000001,
+          "modo": "silla",
+          "id": "D"
+        },
+        "correccion_bota_libre": {
+          "valor": 0.012270650000000001,
+          "t": 3.18333333,
+          "modo": "subir",
+          "id": "D"
+        },
+        "margen_maniobra": {
+          "valor": 0.10886593,
+          "t": 3.75,
+          "modo": "subir",
+          "id": "Elvira"
+        },
+        "altura_maniobra": {
+          "valor": 2.34757624,
+          "t": 3.68333333,
+          "modo": "subir",
+          "id": ""
+        },
+        "error_rienda": {
+          "valor": 0,
+          "t": 9.200000000000001,
+          "modo": "silla",
+          "id": "I"
+        },
+        "error_mano_soporte": {
+          "valor": 0,
+          "t": 1.9000000000000001,
+          "modo": "subir",
+          "id": "D"
+        },
+        "error_estribo": {
+          "valor": 0,
+          "t": 5.2,
+          "modo": "silla",
+          "id": "I"
+        },
+        "error_silla": {
+          "valor": 0,
+          "t": 5.2,
+          "modo": "silla",
+          "id": ""
+        },
+        "margen_montada": {
+          "valor": 0.11824997,
+          "t": 8.75,
+          "modo": "silla",
+          "id": "Castaña"
+        },
+        "altura_montada": {
+          "valor": 2.33262169,
+          "t": 11.96666667,
+          "modo": "silla",
+          "id": ""
+        }
+      },
+      "tics": 1101,
+      "cuadros": 550,
+      "distancia_a_pie": 0,
+      "distancia_caballo": 10.19444936,
+      "cruces_modelos": 0,
+      "cabeza_tapada_por_arquitectura": 0,
+      "cabeza_fuera": 0,
+      "punto_tapado": 0,
+      "sin_apoyos_bajo_1_6": 0,
+      "ultima_barrera": null
+    },
+    {
+      "nombre": "Trote",
+      "inicio": "Plaza del Trigo",
+      "entradas": [
+        "E",
+        [
+          "esperar",
+          406
+        ],
+        "G",
+        [
+          "w+trote",
+          2873
+        ],
+        [
+          "esperar",
+          89
+        ],
+        "E",
+        [
+          "esperar",
+          251
+        ],
+        [
+          "esperar",
+          60
+        ]
+      ],
+      "tiempos": {
+        "llegada": 2.58333333,
+        "subir": 4.16666667,
+        "silla": 49.38333333,
+        "bajar": 4.16666667,
+        "pie": 1.01666667
+      },
+      "aire": {
+        "En alto": 0.36666667000000003,
+        "Paso": 3.93333333,
+        "Trote": 43.91666667,
+        "Recogiendo": 1.1666666700000001
+      },
+      "pisadas": {
+        "Paso · 3": 71,
+        "Paso · 2": 159,
+        "Apoyos Mano_I": 78,
+        "Apoyos Pie_D": 77,
+        "Apoyos Mano_D": 77,
+        "Apoyos Pie_I": 77,
+        "Trote · 2": 2278,
+        "Trote · 3": 1,
+        "Trote · 1": 25,
+        "Trote · 0": 331,
+        "Paso · 1": 6,
+        "Recogiendo · 3": 1
+      },
+      "eventos": [
+        {
+          "id": "Inicio",
+          "t": 0,
+          "modo": "pie",
+          "este": 437276.50954543,
+          "norte": 4572011.08347211,
+          "z": 977.33167036,
+          "rumbo": 2.11945455,
+          "pk": 19.08903788,
+          "marcha": "En alto",
+          "distancia": 1.55671063,
+          "pendiente": 0.00470908
+        },
+        {
+          "id": "pie → llegada",
+          "t": 0.01666667,
+          "modo": "llegada",
+          "este": 437276.51039477,
+          "norte": 4572011.082954871,
+          "z": 977.3316600200001,
+          "rumbo": 2.11614622,
+          "pk": 19.089585460000002,
+          "marcha": "En alto",
+          "distancia": 1.55573568,
+          "pendiente": 0.00472875
+        },
+        {
+          "id": "llegada → subir",
+          "t": 2.6,
+          "modo": "subir",
+          "este": 437277.65361843,
+          "norte": 4572010.02779935,
+          "z": 977.33558943,
+          "rumbo": 1.08445455,
+          "pk": 19.674,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": 0.02555177
+        },
+        {
+          "id": "subir → silla",
+          "t": 6.76666667,
+          "modo": "silla",
+          "este": 437277.65361843,
+          "norte": 4572010.02779935,
+          "z": 977.33558943,
+          "rumbo": 1.08445455,
+          "pk": 19.674,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": 0.02555177
+        },
+        {
+          "id": "Parada ante dintel",
+          "t": 54.65,
+          "modo": "silla",
+          "este": 437254.67041452,
+          "norte": 4572123.54242404,
+          "z": 976.91785425,
+          "rumbo": -1.41751376,
+          "pk": 162.42787729,
+          "marcha": "Recogiendo",
+          "distancia": 115.05866436000001,
+          "pendiente": 0.13326509
+        },
+        {
+          "id": "silla → bajar",
+          "t": 56.15,
+          "modo": "bajar",
+          "este": 437254.67041452,
+          "norte": 4572123.54242404,
+          "z": 976.91785425,
+          "rumbo": -1.41751376,
+          "pk": 162.42787729,
+          "marcha": "En alto",
+          "distancia": 115.05866436000001,
+          "pendiente": 0.13326509
+        },
+        {
+          "id": "bajar → pie",
+          "t": 60.316666670000004,
+          "modo": "pie",
+          "este": 437254.61363861,
+          "norte": 4572122.72956213,
+          "z": 976.93408761,
+          "rumbo": 0.00748624,
+          "pk": 162.47710047,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": 0.00400865
+        },
+        {
+          "id": "Fin",
+          "t": 61.316666670000004,
+          "modo": "pie",
+          "este": 437254.61363861,
+          "norte": 4572122.72956213,
+          "z": 976.93408761,
+          "rumbo": 0.00748624,
+          "pk": 162.47710047,
+          "marcha": "En alto",
+          "distancia": 0.81484232,
+          "pendiente": 0.00400865
+        }
+      ],
+      "extremos": {
+        "cambio_bajada_hombros": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": ""
+        },
+        "bajada_hombros": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": ""
+        },
+        "rapidez": {
+          "valor": 3.12,
+          "t": 8.21666667,
+          "modo": "silla",
+          "id": ""
+        },
+        "giro": {
+          "valor": 0.9686417900000001,
+          "t": 51.16666667,
+          "modo": "silla",
+          "id": ""
+        },
+        "pendiente": {
+          "valor": 0.13326509,
+          "t": 54.63333333,
+          "modo": "silla",
+          "id": ""
+        },
+        "declive": {
+          "valor": -0.11998374,
+          "t": 23.48333333,
+          "modo": "silla",
+          "id": ""
+        },
+        "error_patas": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": ""
+        },
+        "casco_bajo_firme": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": "Mano_I"
+        },
+        "altura_vuelo": {
+          "valor": 0.22853741,
+          "t": 15.66666667,
+          "modo": "silla",
+          "id": "Pie_I"
+        },
+        "rapidez_casco": {
+          "valor": 8.857925250000001,
+          "t": 51.75,
+          "modo": "silla",
+          "id": "Mano_D"
+        },
+        "separacion_casco_apoyado": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": "Mano_I"
+        },
+        "deriva_casco": {
+          "valor": 0,
+          "t": 23.650000000000002,
+          "modo": "silla",
+          "id": "Pie_D"
+        },
+        "longitud_segmento_pata": {
+          "valor": 0,
+          "t": 7.48333333,
+          "modo": "silla",
+          "id": "Mano_I"
+        },
+        "suela_bajo_firme": {
+          "valor": 0,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": "I"
+        },
+        "margen_caballo": {
+          "valor": 0.13804042,
+          "t": 60.316666670000004,
+          "modo": "pie",
+          "id": "Castaña"
+        },
+        "margen_caminante": {
+          "valor": 0.12501555,
+          "t": 0.36666667000000003,
+          "modo": "llegada",
+          "id": "Elvira"
+        },
+        "altura_Castana": {
+          "valor": 2.03028396,
+          "t": 57.83333333,
+          "modo": "bajar",
+          "id": ""
+        },
+        "altura_caminante": {
+          "valor": 1.67770697,
+          "t": 1.3,
+          "modo": "llegada",
+          "id": ""
+        },
+        "contraste_envolvente": {
+          "valor": 2e-8,
+          "t": 0.01666667,
+          "modo": "llegada",
+          "id": "Elvira"
+        },
+        "avance_cabeza_por_tic": {
+          "valor": 0.05978633,
+          "t": 42.43333333,
+          "modo": "silla",
+          "id": ""
+        },
+        "avance_pelvis_por_tic": {
+          "valor": 0.05892349,
+          "t": 53.6,
+          "modo": "silla",
+          "id": ""
+        },
+        "giro_cabeza_por_tic": {
+          "valor": 0.03313112,
+          "t": 1.6666666700000001,
+          "modo": "llegada",
+          "id": ""
+        },
+        "avance_ojo_por_cuadro": {
+          "valor": 0.21490251,
+          "t": 56.6,
+          "modo": "bajar",
+          "id": ""
+        },
+        "ojo_sobre_suelo": {
+          "valor": 1.48947669,
+          "t": 24.43333333,
+          "modo": "silla",
+          "id": ""
+        },
+        "brazo": {
+          "valor": 4.8420000000000005,
+          "t": 0.03333333,
+          "modo": "llegada",
+          "id": ""
+        },
+        "interposicion_animal": {
+          "valor": 0,
+          "t": 0.03333333,
+          "modo": "llegada",
+          "id": ""
+        },
+        "cabeza_proyeccion": {
+          "valor": 0.55259623,
+          "t": 53.03333333,
+          "modo": "silla",
+          "id": ""
+        },
+        "separacion_bota_apoyada": {
+          "valor": 0,
+          "t": 2.6,
+          "modo": "subir",
+          "id": "I"
+        },
+        "cadena_tobillo": {
+          "valor": 0,
+          "t": 32.83333333,
+          "modo": "silla",
+          "id": "I"
+        },
+        "cadena_muslo": {
+          "valor": 0,
+          "t": 4.86666667,
+          "modo": "subir",
+          "id": "I"
+        },
+        "cadena_brazo": {
+          "valor": 0,
+          "t": 7.15,
+          "modo": "silla",
+          "id": "I"
+        },
+        "correccion_bota_libre": {
+          "valor": 0.012270650000000001,
+          "t": 5.43333333,
+          "modo": "subir",
+          "id": "D"
+        },
+        "margen_maniobra": {
+          "valor": 0.10279361000000001,
+          "t": 56.91666667,
+          "modo": "bajar",
+          "id": "Elvira"
+        },
+        "altura_maniobra": {
+          "valor": 2.35888272,
+          "t": 57.03333333,
+          "modo": "bajar",
+          "id": ""
+        },
+        "error_rienda": {
+          "valor": 0,
+          "t": 28.35,
+          "modo": "silla",
+          "id": "I"
+        },
+        "error_mano_soporte": {
+          "valor": 0,
+          "t": 4.3,
+          "modo": "subir",
+          "id": "D"
+        },
+        "error_estribo": {
+          "valor": 0,
+          "t": 8.73333333,
+          "modo": "silla",
+          "id": "D"
+        },
+        "error_silla": {
+          "valor": 0,
+          "t": 21.2,
+          "modo": "silla",
+          "id": ""
+        },
+        "margen_montada": {
+          "valor": 0.11036923,
+          "t": 23.11666667,
+          "modo": "silla",
+          "id": "Castaña"
+        },
+        "altura_montada": {
+          "valor": 2.39191634,
+          "t": 42.11666667,
+          "modo": "silla",
+          "id": ""
+        }
+      },
+      "tics": 3679,
+      "cuadros": 1839,
+      "distancia_a_pie": 0.79564554,
+      "distancia_caballo": 141.49746699,
+      "cruces_modelos": 0,
+      "cabeza_tapada_por_arquitectura": 0,
+      "cabeza_fuera": 0,
+      "punto_tapado": 0,
+      "sin_apoyos_bajo_1_6": 0,
+      "ultima_barrera": {
+        "tipo": "altura",
+        "disponible": 2.3863559,
+        "necesario": 2.565,
+        "t": 54.65,
+        "m": 162.42787729
+      }
+    }
+  ]
+}

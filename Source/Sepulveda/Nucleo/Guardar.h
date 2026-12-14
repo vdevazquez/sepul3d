@@ -3,8 +3,8 @@
 
 namespace Sep
 {
-    constexpr int VersionPartida = 2;
-    using Registro = std::array<std::int32_t, 36 + Personas>;
+    constexpr int VersionPartida = 3;
+    using Registro = std::array<std::int32_t, 38 + Personas>;
     inline Registro Guardar(const Estado& E) {
         Registro Datos{VersionPartida, E.Dia, E.Minuto, E.Tiempo, E.Hechos, E.Leidos, E.Ovejas,
             E.Testigos, E.Saben, E.InstanteIntrusion, E.Revision, E.DeudaMartin, E.DeudaElvira,
@@ -17,6 +17,8 @@ namespace Sep
         }
         Datos[34] = E.Noche;
         Datos[35] = E.LugaresDeNoche;
+        Datos[43] = E.DiaDesenlace;
+        Datos[44] = E.DiaDevolucionTardia;
         return Datos;
     }
 
@@ -54,6 +56,13 @@ namespace Sep
             if (!Sabe && E.Enterados[I]!=0) return false;
             if (Sabe && !Vio && (!(E.Saben & (1<<J)) || E.Enterados[I]-E.Enterados[J]<15)) return false;
         }
+        E.DiaDesenlace = D[43];
+        E.DiaDevolucionTardia = D[44];
+        if (E.Abierta() ? (E.DiaDesenlace!=0) :
+            (E.DiaDesenlace< -1 || E.DiaDesenlace==0 || E.DiaDesenlace>=E.Dia)) return false;
+        if (E.DiaDevolucionTardia<0 || E.DiaDevolucionTardia>E.Dia ||
+            (E.DiaDevolucionTardia && (!E.DevueltaTarde() || E.DiaDevolucionTardia<2 ||
+                                       E.DiaDevolucionTardia<=E.DiaDesenlace))) return false;
         E.Noche = D[34];
         E.LugaresDeNoche = D[35];
         if (E.Noche < -1 || E.Noche > E.Dia || (E.LugaresDeNoche & ~31)) return false;
@@ -74,5 +83,22 @@ namespace Sep
                    (E.Abierta() && E.Cantidad(Ubicacion::Horno) == 2)) return false;
         Destino = E;
         return true;
+    }
+
+    inline bool Recuperar(const std::int32_t* Datos,std::size_t Cantidad,Estado& Destino)
+    {
+        if (!Datos || !Cantidad) return false;
+        Registro D{};
+        const bool Anterior=Datos[0]==2 && Cantidad==43;
+        if (!Anterior && (Datos[0]!=VersionPartida || Cantidad!=D.size())) return false;
+        for (std::size_t I=0;I<Cantidad;++I) D[I]=Datos[I];
+        if (Anterior)
+        {
+            // El registro anterior no fechaba la entrega. Aunque ambos sacos estén en
+            // el horno, no se presume la recuperación ni se infiere una fecha.
+            D[0]=VersionPartida;
+            D[43]=D[16]==int(Final::Abierta) ? 0 : -1;
+        }
+        return Recuperar(D,Destino);
     }
 }

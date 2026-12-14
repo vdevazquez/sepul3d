@@ -1,0 +1,110 @@
+{
+ "eco": {
+  "todo_c2_modificado": {
+   "antes": {
+    "n": 100,
+    "minimo": -0.74486,
+    "mediana": -0.168,
+    "maximo": -0.00056,
+    "p95_abs": 0.594487
+   },
+   "ensayo": {
+    "n": 100,
+    "minimo": -0.743367,
+    "mediana": -0.042478,
+    "maximo": 0.046643,
+    "p95_abs": 0.523948
+   },
+   "peor_aumento": -0.000223
+  },
+  "lateral_c2": {
+   "antes": {
+    "n": 58,
+    "minimo": -0.34412,
+    "mediana": -0.07434,
+    "maximo": 0.02788,
+    "p95_abs": 0.29145
+   },
+   "ensayo": {
+    "n": 58,
+    "minimo": -0.080159,
+    "mediana": -0.005184,
+    "maximo": 0.046643,
+    "p95_abs": 0.052974
+   },
+   "peor_aumento": 0.0
+  },
+  "lateral_solape": {
+   "antes": {
+    "n": 115,
+    "minimo": -0.34244,
+    "mediana": -0.0456,
+    "maximo": 0.0602,
+    "p95_abs": 0.271438
+   },
+   "ensayo": {
+    "n": 115,
+    "minimo": -0.062493,
+    "mediana": 0.01076,
+    "maximo": 0.099242,
+    "p95_abs": 0.073836
+   },
+   "peor_aumento": 0.068461
+  }
+ },
+ "rutas": [
+  {
+   "osm": 35913295,
+   "muestras": 1063,
+   "dmin": 0.357391,
+   "dz_max": 0.0
+  },
+  {
+   "osm": 292739206,
+   "muestras": 843,
+   "dmin": 0.416717,
+   "dz_max": 0.0
+  },
+  {
+   "osm": 1080409808,
+   "muestras": 510,
+   "dmin": 0.350327,
+   "dz_max": 0.0
+  },
+  {
+   "osm": 1080409809,
+   "muestras": 227,
+   "dmin": 1.073589,
+   "dz_max": 0.0
+  }
+ ],
+ "perfil": {
+  "antes": {
+   "desvio_maximo_sobre_linea": 0.441333,
+   "gradiente_maximo_entre_vias": {
+    "n": 54,
+    "minimo": 0.069051,
+    "mediana": 0.099972,
+    "maximo": 0.271032,
+    "p95_abs": 0.126309
+   }
+  },
+  "ensayo": {
+   "desvio_maximo_sobre_linea": 0.146109,
+   "gradiente_maximo_entre_vias": {
+    "n": 54,
+    "minimo": 0.102579,
+    "mediana": 0.160278,
+    "maximo": 0.258293,
+    "p95_abs": 0.255396
+   }
+  }
+ },
+ "nodos_alzados": 69,
+ "nodos_rebajados": 0,
+ "cambio_maximo": 0.343619,
+ "area": 23.25,
+ "celdas": 93,
+ "vertices": 118,
+ "caras": 186
+}

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La esquina de la Cárcel · Sepúlveda</title>
+<style>
+:root{color-scheme:light;--azul:#163c3e;--tinta:#173539;--agua:#206a6a;--fondo:#f4efe5;--papel:#fffdf6;--ocre:#b46a2d;--linea:#c4c6b8;--gris:#4b6061}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fondo);color:var(--tinta);font-family:system-ui,-apple-system,Arial,sans-serif;font-size:15px;line-height:1.47}
+h1,h2,p{margin:0}a{color:var(--agua);text-underline-offset:.2em}
+button,select,input{font:inherit;color:inherit}button,select{cursor:pointer;border:1px solid var(--linea);border-radius:5px;background:var(--papel);padding:7px 12px;min-height:40px}
+button:hover,select:hover{border-color:var(--agua);background:#f6faf1}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #d87520;outline-offset:3px}
+button[aria-pressed=true]{color:var(--papel);background:var(--azul);border-color:var(--azul)}
+button:disabled,select:disabled{opacity:.55;cursor:default}
+[hidden]{display:none!important}
+small{display:block;color:var(--gris);font-size:.84rem}
+header{background:var(--azul);color:var(--papel);border-bottom:3px solid #cd9556}
+.margen{max-width:1280px;width:96%;margin:auto}
+header .margen{padding:20px 7px;display:flex;align-items:center;gap:21px}
+header .nombre{flex:1}
+header svg{display:block;width:75px;height:75px;flex-shrink:0}
+header .titulo{font-size:.72rem;letter-spacing:.21em;font-weight:650;color:#ffcb8f;text-transform:uppercase}
+h1{font:normal clamp(1.7rem,3vw,2.4rem)/1.16 Georgia,serif;margin-top:3px;letter-spacing:-.02em}
+header nav{display:flex;flex-direction:column;gap:7px}
+header a{color:var(--papel);font-size:.86rem}
+main{padding:20px 0 0}
+#camaras{display:grid;grid-template-columns:repeat(8,1fr);gap:7px}
+#camaras button{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:3px;font-size:.92rem;padding:9px 10px 10px;font-weight:600;line-height:1.14}
+#camaras span{font-size:.73rem;letter-spacing:.1em;color:var(--ocre);font-variant-numeric:tabular-nums}
+#camaras [aria-pressed=true] span{color:#f9c390}
+main section{border:1px solid var(--linea);background:var(--papel);margin:14px 0;border-radius:8px;overflow:hidden}
+.panel{padding:12px 18px;display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap}
+.panel label{display:flex;gap:10px;justify-content:space-between;align-items:center;flex:1;min-width:0;font-size:.88rem;color:var(--gris)}
+.panel select{width:100%;flex:1;min-width:0;color:var(--tinta);font-weight:600;font-size:.95rem;background:none}
+#cambiar{min-width:46px;color:var(--agua);font-size:1.4rem;line-height:1;padding:0 12px}
+#fondo{background:#122323;position:relative;display:grid;place-items:center}
+#marco{width:min(100%,var(--max));isolation:isolate;position:relative;aspect-ratio:var(--ratio);overflow:hidden;touch-action:pan-y;cursor:ew-resize;user-select:none;--borde:40%}
+#marco img,.capa,#datos{display:block;position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.capa{background:#142322;overflow:hidden}
+#marco img{object-fit:contain}
+#marco img.ortofoto{width:1216.21621622%;height:2236.02484472%;left:-644.54054054%;top:-1209.62732919%;max-width:none;object-fit:fill;image-rendering:auto}
+#izquierda{clip-path:inset(0 calc(100% - var(--borde)) 0 0)}
+#cursor{position:absolute;pointer-events:none;left:var(--borde);width:2px;box-shadow:0 0 3px #000b;height:100%;top:0;background:#fffefd;transform:translateX(-1px)}
+#cursor b{display:grid;place-items:center;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:var(--papel);color:var(--azul);font-size:22px;border:1px solid var(--azul);width:38px;height:38px;border-radius:50%;box-shadow:0 2px 6px #0005}
+#datos{overflow:visible}
+#datos text{font:600 16px system-ui;paint-order:stroke;stroke-width:3;stroke:#0a2728;fill:#fff}
+.controles{display:flex;gap:12px;padding:10px 18px;align-items:center}
+.controles button{font-size:.88rem;min-height:37px;white-space:nowrap;line-height:1.15}
+input[type=range]{accent-color:var(--agua);min-width:0;cursor:ew-resize}
+#barra{flex:1;min-height:28px}
+#centro{color:var(--agua)}
+#plan{background:#ebeee4;border-top:1px solid var(--linea);padding:13px 18px}
+.fila{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+#plan label{display:flex;gap:8px;align-items:center}
+#elegir{flex:1}
+#eco{flex:1;min-width:65px}
+#numero{font-weight:700;font-variant-numeric:tabular-nums}
+#pie{display:flex;align-items:center;justify-content:space-between;padding-top:10px;gap:12px;border-top:1px solid #c6d3c6;margin-top:10px}
+#coord{font-variant-numeric:tabular-nums;flex:1}
+#leyenda{display:flex;align-items:center;gap:15px;flex-wrap:wrap}
+#leyenda span{display:inline-flex;gap:5px;align-items:center;white-space:nowrap;font-size:.83rem}
+#leyenda i{display:inline-block;width:12px;height:12px;border:1px solid #183739;border-radius:50%}
+#ficha{padding:16px 18px;display:grid;grid-template-columns:1.4fr 1fr;gap:22px;border-top:1px solid var(--linea)}
+h2{font:normal 1.48rem Georgia,serif;margin:0 0 6px}
+#texto{font-size:.96rem}
+#cota{font-weight:700;font-variant-numeric:tabular-nums}
+#nota{display:block;margin-top:4px;color:var(--gris);font-size:.88rem}
+#cifras{border-left:3px solid #bb8247;padding-left:13px}
+footer{padding:0 0 24px;color:var(--gris);font-size:.83rem}
+footer p{margin:6px 0}
+footer a{color:var(--agua)}
+@media(max-width:980px){
+ #camaras{grid-template-columns:repeat(4,1fr)}
+ #camaras button{flex-direction:row;gap:10px;align-items:center}
+ #pie{flex-direction:column;align-items:start}
+ .panel{gap:7px}.panel label{flex-direction:column;gap:3px;align-items:start}.panel select{flex:auto}
+ #cambiar{align-self:end}
+}
+@media(max-width:670px){
+ .margen{width:95%}
+ header .margen{padding:14px 3px;gap:10px;flex-wrap:wrap}
+ header .titulo{letter-spacing:.13em;font-size:.65rem}
+ header svg{width:46px;height:46px}
+ header nav{flex-direction:row;width:100%;justify-content:space-between;gap:7px}
+ header nav a{font-size:.78rem}
+ main{padding-top:10px}
+ #camaras{gap:5px}
+ #camaras button{font-size:.76rem;flex-direction:column;align-items:start;gap:3px;padding:7px 4px;line-height:1.05;min-height:48px}
+ #camaras span{font-size:.68rem}
+ main section{margin:9px 0}
+ .panel,.controles,#ficha,#plan{padding:10px 8px;gap:8px}
+ .panel label{font-size:.77rem}
+ .panel select{padding:4px 2px;font-size:.8rem}
+ #cambiar{min-width:35px;padding:1px;font-size:1.16rem}
+ .controles{gap:7px;flex-wrap:wrap}
+ #centro{order:3}#barra{order:1;flex:0 0 100%;min-height:22px;margin:0}
+ .controles button{font-size:.81rem;padding:6px 8px;flex:1}
+ #anterior{order:2}#siguiente{order:4}
+ #ficha{grid-template-columns:100%}#cifras{margin-top:5px}
+ #texto,#cota,#plan{font-size:.87rem}#nota{font-size:.81rem}
+ h2{font-size:1.28rem}
+ #elegir{flex:0 0 100%}
+ #leyenda{gap:7px}
+ #leyenda span{font-size:.78rem}
+ select{max-width:100%}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="margen">
+ <svg viewBox="0 0 78 78" aria-hidden="true" fill="none" stroke="#f4ba76" stroke-linecap="round">
+ <rect x="7" y="5" width="64" height="68" rx="3"/><path d="M15 14H63V64H15Z" stroke="#96b9ae"/><path d="M39 14L15 23M39 14L15 36M39 14L15 56M39 14L26 64M39 14V64M39 14L52 64M39 14L63 56M39 14L63 36M39 14L63 23"/><path d="M39 14L25 48" stroke="#fff7df" stroke-width="3"/><circle cx="39" cy="14" r="3" fill="#f4ba76"/></svg>
+ <div class="nombre"><div class="titulo">Sepúlveda · El peso del agua</div><h1>La esquina de la Cárcel</h1></div>
+ <nav><a href="LEEME.md">Método y fuentes</a><a href="../Trigo7/Contraste.html">Ensayo del acceso</a><a href="../Optica551/Contraste.html">Casa Consistorial</a></nav>
+ </div>
+</header>
+<main class="margen">
+ <div id="camaras" role="group" aria-label="Puntos de vista"></div>
+ <section aria-label="Superposición de vistas">
+ <div class="panel">
+  <label>Izquierda<select id="op1"></select></label>
+  <button type="button" id="cambiar" title="Intercambiar las vistas" aria-label="Intercambiar las vistas">⇄</button>
+  <label>Derecha<select id="op2"></select></label>
+ </div>
+ <div id="fondo">
+  <div id="marco">
+   <div id="derecha" class="capa"><img id="im2" alt=""></div>
+   <div id="izquierda" class="capa"><img id="im1" alt=""></div>
+   <svg id="datos" viewBox="0 0 1184 644" preserveAspectRatio="none" aria-hidden="true"></svg>
+   <div id="cursor"><b>↔</b></div>
+  </div>
+ </div>
+ <div class="controles">
+  <button id="anterior" type="button">Ver izquierda</button>
+  <input id="barra" type="range" min="0" max="100" step="1" value="41" aria-label="Porcentaje de la imagen izquierda">
+  <button id="siguiente" type="button">Ver derecha</button>
+  <button id="centro" type="button">Mitades</button>
+ </div>
+ <div id="plan" hidden>
+  <div class="fila">
+   <label>Capa<select id="ver"><option value="0">Sin marcas</option><option value="1">Contorno</option><option value="2">Cobertura</option><option value="3">Error de A</option><option value="4" selected>Error de F</option></select></label>
+   <label id="elegir"><output id="numero" for="eco"></output><input type="range" id="eco" min="0" max="612" step="1" aria-label="Elegir retorno de la cubierta"></label>
+   <button id="anormal" type="button">Mayor diferencia en F</button>
+  </div>
+  <div id="pie"><div id="coord"></div><div id="leyenda"></div></div>
+ </div>
+ <div id="ficha" aria-live="polite">
+  <div><h2 id="titulo"></h2><p id="texto"></p></div>
+  <div id="cifras"><p id="cota"></p><p id="nota"></p></div>
+ </div>
+ </section>
+</main>
+<footer class="margen">
+ <p>Arrastra la división o selecciona la barra y usa las flechas. En Planta, elige una ortofoto o consulta las cotas de los retornos de cubierta. Las vistas A–H son reconstrucciones en Blender. Todos los materiales y aparejos son de ensayo.</p>
+ <p>Información obtenida de la web de la Asociación Cultural “Arco de la Villa” de Sepúlveda. <a href="https://elpregonerodesepulveda.es/index.php/reloj-de-sol">Referencia elevada sin fecha acreditada</a>. <a href="https://elpregonerodesepulveda.es/index.php/aviso-legal">Condiciones de uso</a>. No se incorpora su imagen.</p>
+ <p><a href="https://commons.wikimedia.org/wiki/File:Vieja_c%C3%A1rcel_de_Sep%C3%BAlveda,_Segovia,_Espa%C3%B1a,_2016_33.jpg">Vieja cárcel de Sepúlveda</a>, Benjamín Núñez González, 02/07/2016. Miniatura de Wikimedia Commons. Comparaciones y modelos derivados bajo <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+ <p>Obra derivada de PNOA MA 2023 CC BY 4.0 scne.es. Obra derivada de PNOA LiDAR, ortoimágenes expeditas, tercera cobertura 2025, CC BY 4.0 scne.es. Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. © Dirección General del Catastro, producto derivado sin carácter oficial. © OpenStreetMap contributors · ODbL 1.0.</p>
+</footer>
+<script src="Muestras.js"></script>
+<script>
+'use strict'
+const $=id=>document.getElementById(id)
+const variantes={A:'A · Primera versión',B:'B · Borde y reloj',C:'C · Cinco faldones',D:'D · Dos paños de piedra',E:'E · Junta profunda',F:'F · Junta enrasada',G:'G · Anclajes de cable',H:'H · Enrasada final',J:'Foto de 2016',K:'Ortofoto de 2023',L:'Expedita de 2025'}
+const fuentes={J:'../Fotografias/carcel.jpg',K:'../IGN/PNOA_2023_07_25cm.jpg',L:'../../Subida/PNOA_expedita_2025.jpg'}
+const fichas=[
+['Oblicua','Conjunto',1200,602,'ABCDEFGH','A','H','Del Trigo a la plaza de España','Una toma elevada permite distinguir el reloj, las placas y la posición de la bajante. En D, E y F cambian los acabados del paño derecho. G remata cuatro extremos de cable. En H se ha ajustado el contraste de la piedra sobre las tres piezas publicadas.','27 puntos de control · 3,66 px de mediana','El ajuste se hizo sobre 600 × 301 píxeles. La vista se dibuja al doble. La fecha de la fotografía de consulta sigue sin acreditarse.'],
+['Calle','Recorrido',1120,630,'AEF','A','F','La salida del Trigo','Se conserva la cámara del recorrido hacia la Plaza de España. La pared de la izquierda se lee como un único paño con dos paneles y un hueco oscuro estrecho. El testero opuesto conserva sus 10.996 triángulos.','Campo vertical de 56°','La escena estática no incluye personajes, coches o vegetación temporal. Las fachadas conservan las huellas del Catastro.'],
+['Lateral','Lateral',940,824,'ABCEFGH','E','H','El paramento oriental','La toma elevada sitúa la bajante junto al extremo del muro. E muestra una junta profunda, F una enrasada y H el resultado con más contraste. Los dos paneles son volúmenes de estudio sin rótulos ni publicidad.','6,984 m de longitud de paño','El punto de dirección a 5,444 m no demuestra que haya una puerta a esa altura. No se abre un paso ni se ha añadido una barrera.'],
+['Reloj','Reloj',890,720,'ABEF','A','F','El reloj de sol restaurado','La aguja nueva baja hacia el sur. La inclinación reproduce la intervención comunicada en 2026. La forma de la piedra y los trazos de los números se interpretan con prudencia.','40 cm de aguja exterior · 49°','Anclaje de 12 cm. La orientación y el trazado horario siguen pendientes de medida. La varilla no se utiliza para dar la hora en el juego.'],
+['Cenital','Planta',1184,644,'ACEFKL','A','F','Dónde está medida la cubierta','La planta conserva el norte arriba y cubre 37 × 20,125 m. La capa de error compara la cota superior del montaje con cada retorno. Las ortofotos comparten cuadrícula. La expedita puede desplazar las aristas altas.','Mediana del error vertical de 80,60 a 3,39 cm','En F, 610 de 613 diferencias absolutas quedan en 25 cm o menos. Los puntos guiaron la forma de los faldones. El informe detalla la reserva por sectores del mismo vuelo.'],
+['Junta','Canalón',860,550,'ABCEF','A','F','El cambio de dirección del canalón','La banda de tejas ya llega al encuentro entre frentes. En C quedó un faldón de fondo demasiado grueso que ocultaba parte de la cornisa. En E y F se delimita el canto y se conserva la bajante recta.','42 retornos en los dos paños del giro','En F hay superficie bajo los 42 rayos verticales de contraste. En el tramo de sombra la cota del empalme se interpola.'],
+['Esquina','A pie',740,1060,'AEF','A','F','La esquina desde el frente de la Cárcel','El sillar de la esquina presenta una transición distinta de la fábrica del fondo. La placa de piedra orientada al sur deja el gnomon casi de canto desde abajo. La papelera ya pertenecía al equipo de la plaza.','Sin cambios de recorrido ni de colisión','Las placas se apoyan en la pared. El saliente de más de 25 cm más bajo de este alzado conserva unos 3,65 m respecto al suelo del juego.'],
+['Carcel','Foto 2016',1280,960,'JAEF','J','F','El ángulo del verano de 2016','La miniatura de archivo tiene 330 × 247 píxeles. La vista de Blender mantiene una cámara calculada con once apoyos. Se pueden comparar el perfil, las galerías y la esquina. La aguja actual pertenece a una fase posterior.','Benjamín Núñez González · 2 de julio de 2016','La fotografía se muestra íntegra y conserva su proporción. El tamaño de la miniatura impide comparar la talla o el detalle de las juntas.']
+]
+let indice=0,arrastrando=false
+const codigo=$('camaras'),barra=$('barra'),marco=$('marco')
+const cc=lecturas.valores
+const mas=cc.reduce((i,x,k)=>Math.abs(x[4])>Math.abs(cc[i][4])?k:i,0)
+const fmt=(n,d=2)=>Number(n).toLocaleString('es-ES',{minimumFractionDigits:d,maximumFractionDigits:d})
+const X=x=>(x-31.98)*32+592, Y=y=>(-28.50-y)*32+322
+const colores=['#6af6d9','#ffe582','#ff9c49','#ff3748']
+const color=e=>colores[e<.05?0:e<=.1?1:e<=.25?2:3]
+function marcas(){
+ const modo=Number($('ver').value),vista=fichas[indice]
+ const habil=vista[0]==='Cenital'
+ $('plan').hidden=!habil
+ $('datos').style.display=habil?'block':'none'
+ if(!habil)return
+ $('elegir').hidden=modo<3
+ $('anormal').hidden=modo<3
+ $('pie').hidden=modo===0
+ let s='',texto='',leyenda=''
+ if(modo===2){
+  for(const [k,x,y,w] of lecturas.regiones)s+='<rect x="'+X(x)+'" y="'+Y(y)+'" width="'+(w*32)+'" height="3.42" fill="'+(k===1?'#ff8141':'#263750')+'" opacity=".80"/>'
+  texto='En la planta expuesta, 5,12 m² quedan a más de 2 m de un retorno seleccionado. La cuadrícula tiene celdas de 10 cm.'
+  leyenda='<span><i style="background:#ff8141"></i>Mayor separación</span><span><i style="background:#263750"></i>Bajo el Castillo</span>'
+ }else if(modo===1){
+  texto='Huella 0542 · 165,36 m². El vuelo de tejas queda fuera de esta línea.'
+ }
+ if(modo>0){
+  const lista=lecturas.contorno.map(([a,b])=>X(a)+','+Y(b)).join(' ')
+  s+='<polygon points="'+lista+'" stroke="#0f3036" stroke-width="4" fill="none"/><polygon points="'+lista+'" stroke="#fff8d8" stroke-width="1.8" fill="none"/>'
+  s+='<path d="M32 596v10h160v-10M1135 98V46l-10 20 10-5 10 5-10-20" stroke="#0f3036" stroke-width="7" fill="none"/><path d="M32 596v10h160v-10M1135 98V46l-10 20 10-5 10 5-10-20" stroke="#fffffa" stroke-width="3" fill="none"/><text x="32" y="590">5 m</text><text x="1129" y="35">N</text>'
+ }
+ if(modo>2){
+  const m=Number($('eco').value),[x,y,z,a,f]=cc[m]
+  for(const p of cc){
+   let e=Math.abs(p[modo])
+   s+='<circle cx="'+X(p[0])+'" cy="'+Y(p[1])+'" r="'+(e>.25?4.6:3.4)+'" fill="'+color(e)+'" stroke="#0f282c" stroke-width="1.05"/>'
+  }
+  s+='<circle cx="'+X(x)+'" cy="'+Y(y)+'" r="11.5" stroke="#0f282c" stroke-width="6" fill="none"/><circle cx="'+X(x)+'" cy="'+Y(y)+'" r="11.5" stroke="#ffffff" stroke-width="3" fill="none"/>'
+  $('numero').textContent='Punto '+(m+1)+' de 613'
+  const fE=e=>(e>=0?'+':'')+fmt(e*100,1)+' cm'
+  texto='ETRS89 / UTM 30N · E '+fmt(437250+x,3)+' · N '+fmt(4572050+y,3)+' · H '+fmt(z+900,3)+' m. Error en A '+fE(a)+' y en F '+fE(f)+'.'
+  leyenda=['< 5 cm','5 a 10 cm','> 10 a 25 cm','> 25 cm'].map((lbl,i)=>'<span><i style="background:'+colores[i]+'"></i>'+lbl+'</span>').join('')
+ }
+ $('datos').innerHTML=s
+ $('coord').textContent=texto
+ $('leyenda').innerHTML=leyenda
+}
+function elegirEco(i){$('eco').value=i;marcas()}
+function posicion(n){
+ barra.value=n
+ marco.style.setProperty('--borde',barra.value+'%')
+ $('cursor').hidden=Number(barra.value)===0||Number(barra.value)===100
+ barra.setAttribute('aria-valuetext',barra.value+' % de la vista izquierda')
+}
+function mostrar(){
+ const f=fichas[indice]
+ for(const k of [1,2]){
+  const v=$('op'+k).value,im=$('im'+k)
+  im.className='KL'.includes(v)?'ortofoto':''
+  im.alt=f[1]+'. '+variantes[v]
+  im.src=fuentes[v]||('Vistas/'+f[0]+'_'+v+'.png')
+ }
+ marcas()
+}
+function cargar(i){
+ indice=i
+ const f=fichas[i]
+ for(const [j,b] of [...codigo.children].entries())b.setAttribute('aria-pressed',j===i)
+ for(const k of [1,2]){
+  $('op'+k).replaceChildren(...Array.from(f[4],v=>new Option(variantes[v],v)))
+  $('op'+k).value=f[4+k]
+ }
+ marco.style.setProperty('--ratio',f[2]+'/'+f[3])
+ marco.style.setProperty('--max','min('+f[2]+'px, '+(f[2]/f[3]*69)+'vh)')
+ ;['titulo','texto','cota','nota'].forEach((k,j)=>$(k).textContent=f[j+7])
+ posicion(i===0?37:50)
+ mostrar()
+}
+for(const [i,d] of fichas.entries()){
+ const b=document.createElement('button')
+ b.type='button'
+ b.innerHTML='<span>0'+(i+1)+'</span>'+d[1]
+ b.onclick=()=>cargar(i)
+ codigo.append(b)
+}
+function mover(e){
+ const b=marco.getBoundingClientRect()
+ posicion(Math.round(100*(e.clientX-b.left)/b.width))
+}
+marco.onpointerdown=e=>{
+ if(e.button!==0)return
+ arrastrando=true
+ marco.setPointerCapture(e.pointerId)
+ mover(e)
+}
+marco.onpointermove=e=>{if(arrastrando)mover(e)}
+marco.onlostpointercapture=()=>arrastrando=false
+marco.onpointercancel=()=>arrastrando=false
+marco.onpointerup=()=>arrastrando=false
+$('op1').onchange=$('op2').onchange=mostrar
+$('cambiar').onclick=()=>{
+ const tmp=$('op1').value
+ $('op1').value=$('op2').value
+ $('op2').value=tmp
+ posicion(100-barra.value)
+ mostrar()
+}
+$('ver').onchange=marcas
+$('eco').oninput=marcas
+$('anormal').onclick=()=>elegirEco(mas)
+barra.oninput=()=>posicion(barra.value)
+$('anterior').onclick=()=>posicion(100)
+$('siguiente').onclick=()=>posicion(0)
+$('centro').onclick=()=>posicion(50)
+$('eco').value=mas
+const entrada=fichas.findIndex(d=>d[0]===location.hash.slice(1))
+cargar(Math.max(0,entrada))
+</script>
+</body>
+</html>

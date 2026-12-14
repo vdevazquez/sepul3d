@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Puerta del Azogue · Control de imagen</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172e31;--bg:#f4f1e9;--aqua:#1e6c63;--line:#d5d9d4;--mark:#c76a3b;--muted:#4e625d}
+body{margin:0;color:var(--ink);background:var(--bg);font:14px/1.48 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #e7a14b;outline-offset:3px}
+button,input{cursor:pointer;font:inherit;color:inherit}
+input{accent-color:var(--aqua)}
+button{border:none;background:none;padding:0}
+header{height:74px;padding:13px 32px;background:var(--ink);display:flex;align-items:center;justify-content:space-between;color:var(--bg);gap:10px}
+h1,h2,p{margin:0}
+h1,h2{font:normal 30px/1.12 Georgia,serif;letter-spacing:-.7px}
+h2{font-size:26px}
+.em{font-size:10px;font-weight:700;letter-spacing:1.75px;text-transform:uppercase;color:#a05422}
+header .em{color:#f5ca91}
+header nav{display:flex;flex-wrap:wrap;gap:4px 24px;font-size:13px}
+main{width:min(1100px,100%);margin:0 auto;display:grid;grid-template-columns: minmax(0,1.15fr) minmax(370px,1fr);padding:24px 22px 15px;gap:34px}
+#figure{position:relative;display:grid;grid-template-rows:auto 56px}
+#stage{--divider:50%;position:relative;width:min(100%,max(390px,calc((100dvh - 244px)*.75)));aspect-ratio:3/4;overflow:hidden;background:#d7cdb5;touch-action:none;cursor:ew-resize;margin:0 auto}
+#stage img,#stage svg{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;pointer-events:none;user-select:none}
+#foto{clip-path:inset(0 calc(100% - var(--divider)) 0 0)}
+#rule{position:absolute;top:0;bottom:0;left:var(--divider);width:2px;background:#ffe5ad;box-shadow:0 0 1px #362c29}
+#rule::before{content:'‹  ›';font:600 19px/32px system-ui;letter-spacing:2px;box-shadow:0 2px 6px #0005;text-align:center;position:absolute;top:76%;left:-15px;color:#162d30;background:#ffe5ad;border-radius:20px;width:33px;height:33px}
+.tag{position:absolute;top:14px;padding:7px 11px;background:#122d31e5;color:white;font-size:11px;font-weight:700;letter-spacing:.7px;border-radius:3px}
+#mark1{left:10px}
+#mark2{right:10px}
+#bar{display:flex;align-items:center;justify-content:space-between;gap:11px;margin:auto 5px}
+#bar input{flex:1;min-width:55px}
+#bar button{font-weight:550;padding:4px 8px;border:1px solid #21625b;color:#21625b;border-radius:3px;font-size:13px}
+#bar button:hover{background:#e2eee8}
+#notes{align-self:start;padding:22px 24px;background:#fffefa;border:1px solid #deddd1;border-radius:4px}
+#notes p{font-size:13px;color:var(--muted);margin:8px 0 0}
+#metrics{display:flex;justify-content:space-between;gap:7px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0;margin:16px 0 13px}
+#metrics b{display:block;color:var(--aqua);font:normal 28px Georgia,serif;letter-spacing:-.9px}
+#metrics span{font-size:11px;color:var(--muted)}
+#pick{padding:10px 0 5px;font-weight:600;display:flex;gap:5px 16px;flex-wrap:wrap;font-size:12px}
+#pick label{display:flex;gap:7px;align-items:center}
+#pick input{margin:0;width:15px;height:15px}
+#rows{display:grid;gap:1px}
+#rows button{display:flex;text-align:left;justify-content:space-between;align-items:center;width:100%;gap:8px;font-size:12px;padding:4px 7px;border-bottom:1px solid #f0eee6}
+#rows button:hover,#rows button[aria-current=true]{background:#e2eee9}
+#rows b{font:600 12px ui-monospace,monospace;white-space:nowrap}
+#key{display:flex;gap:9px;justify-content:space-between;flex-wrap:wrap;color:var(--muted);font-size:11px;margin:7px 0}
+#key i{display:inline-block;width:10px;height:10px;border:1px solid #193536;margin-right:5px}
+#detail{background:#eff2ed;padding:11px;border-radius:3px;font-size:12px;margin:8px 0 0;min-height:57px}
+#detail strong{color:var(--aqua)}
+footer{max-width:1100px;margin:0 auto;padding:10px 22px 18px;font-size:11px;color:var(--muted);border-top:1px solid var(--line)}
+@media(max-width:850px){main{grid-template-columns:1fr;max-width:620px;gap:5px;padding:10px}#stage{width:min(100%,440px)}header{height:auto;min-height:74px;padding:12px 16px}header h1{font-size:25px}header nav{flex-direction:column;align-items:flex-end;text-align:right;font-size:12px}#notes{padding:17px}footer{padding:15px}#metrics b{font-size:23px}}
+</style>
+<header><div><div class="em">Sepúlveda · Control de imagen</div><h1>Puerta del Azogue</h1></div>
+<nav><a href="Atlas.html">Atlas de frentes</a><a href="../../Docs/Geometria.md">Ficha técnica</a></nav></header>
+<main><div id="figure">
+<div id="stage">
+<img id="blender" src="__C48__" alt="Vista aproximada en Blender desde la cámara C48">
+<img id="foto" src="__FOTO__" alt="Fotografía de febrero de 2025 desde el lado de la plaza">
+<div id="rule"></div><svg id="markers" viewBox="0 0 960 1280" role="img" aria-label="Controles seleccionados y errores de proyección"></svg>
+<span class="tag" id="mark1">FOTO · 2025</span><span class="tag" id="mark2">BLENDER · C48</span></div>
+<div id="bar"><button id="solo1">Foto</button><input id="mix" aria-label="Fracción de la fotografía visible" type="range" min="0" max="100" step="1" value="50"><button id="mix2">Mitad</button><button id="solo2">Modelo</button></div>
+</div>
+<aside id="notes"><div class="em">Parte 0591 · boca de la plaza</div><h2>Una cámara para dos vistas</h2>
+<p>Arrastra la línea para comparar. La cámara se estima desde cinco marcas de esquina, alero y rasante. Las dos imágenes se muestran en el mismo encuadre de 960 × 1280 píxeles.</p>
+<div id="metrics"><div><b id="cam"></b><span>Mediana de cámara</span></div><div><b id="med"></b><span>Mediana de detalles</span></div><div><b id="max"></b><span>Máximo de detalles</span></div></div>
+<div class="em">Diez rasgos en la vista</div>
+<div id="pick"><label><input id="all" type="checkbox">Ver los diez</label><label><input id="prev" type="checkbox">Sobreponer ensayo anterior</label></div>
+<div id="key"><span><i style="border-radius:50%;background:#fff3dc"></i>Lectura de foto</span><span><i style="background:#66e8c1"></i>Proyección actual</span><span id="lgprev"><i style="background:#f99361"></i>Anterior</span></div>
+<div id="rows"></div><div id="detail"></div>
+<p>Elegir un rasgo muestra su posición. La comparación usa la misma toma empleada en el modelado. Las diferencias en píxeles miden coherencia en esta vista. Faltan cotas de campo, materiales, sección de la bóveda y la comprobación desde el lado de la iglesia.</p>
+</aside></main>
+<footer><a href="https://commons.wikimedia.org/wiki/File:Puerta_del_Azogue,_Sep%C3%BAlveda.jpg">Puerta del Azogue, Sepúlveda</a> · Jl FilpoC, 18/02/2025 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Miniatura sin modificar. Imagen de Blender e interpretación bajo CC BY-SA 4.0. Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Dirección General del Catastro 40227, sin carácter oficial. <a href="../../Docs/Fuentes.md">Fuentes y licencias</a></footer>
+<script>
+const opt=__OPTICA__,test=__PRUEBA__,puntos=test.puntos_visuales
+const $=q=>document.getElementById(q)
+const f=n=>n.toLocaleString('es-ES',{minimumFractionDigits:2,maximumFractionDigits:2,useGrouping:false})
+function mix(t){
+ t=Math.max(0,Math.min(100,t))
+ $('stage').style.setProperty('--divider',t+'%')
+ $('mix').value=t
+ $('mark1').hidden=t<23
+ $('mark2').hidden=t>72
+ $('rule').hidden=t<.3||t>99.7
+}
+$('solo1').onclick=()=>mix(100)
+$('solo2').onclick=()=>mix(0)
+$('mix2').onclick=()=>mix(50)
+$('mix').oninput=e=>mix(Number(e.target.value))
+function drag(e){const q=$('stage').getBoundingClientRect();mix(100*(e.clientX-q.left)/q.width)}
+$('stage').onpointerdown=e=>{$('stage').setPointerCapture(e.pointerId);drag(e)}
+$('stage').onpointermove=e=>{if($('stage').hasPointerCapture(e.pointerId))drag(e)}
+$('cam').textContent=f(opt.error_mediano_px)+' px'
+$('med').textContent=f(test.residuo_px.mediana)+' px'
+$('max').textContent=f(test.residuo_px.maximo)+' px'
+puntos[7].antes={proyeccion_px:opt.ensayo_inicial.pixel,error_px:opt.ensayo_inicial.residuo_norma_px}
+const svg=$('markers')
+function shape(name,attr={}){
+ let el=document.createElementNS('http://www.w3.org/2000/svg',name)
+ for(const [k,v]of Object.entries(attr))el.setAttribute(k,v)
+ return svg.appendChild(el)
+}
+let selected=7
+function locate(){
+ svg.replaceChildren()
+ const all=$('all').checked,previous=$('prev').checked
+ $('lgprev').hidden=!previous
+ for(let [i,p]of puntos.entries()){
+   $('rows').children[i].setAttribute('aria-current',String(i===selected))
+   if(i!==selected&&!all)continue
+   const [x,y]=p.imagen_px, [u,v]=p.proyeccion_px
+   if(previous&&p.antes){
+     const [a,b]=p.antes.proyeccion_px
+     shape('line',{x1:x,y1:y,x2:a,y2:b,stroke:'#1b3439','stroke-width':5})
+     shape('line',{x1:x,y1:y,x2:a,y2:b,stroke:'#f99361','stroke-width':3,'stroke-dasharray':'7,6'})
+     shape('rect',{x:a-7,y:b-7,width:14,height:14,fill:'#f99361',stroke:'#182e30','stroke-width':3})
+   }
+   if(i===selected)shape('circle',{cx:x,cy:y,r:25,fill:'none',stroke:'#ffe2ae','stroke-width':3})
+   shape('circle',{cx:x,cy:y,r:11,fill:'#fff3dc',stroke:'#15383b','stroke-width':3})
+   shape('rect',{x:u-5.5,y:v-5.5,width:11,height:11,fill:'#66e8c1',stroke:'#15383b','stroke-width':2})
+ }
+ const p=puntos[selected]
+ $('detail').innerHTML='<strong>'+p.nombre+'</strong><br>Foto ('+p.imagen_px.join(', ')+') · C48 ('+p.proyeccion_px.map(f).join(' / ')+')'+(p.antes?'<br>Antes '+f(p.antes.error_px)+' px · ahora '+f(p.error_px)+' px':'')
+}
+for(let [i,p]of puntos.entries()){
+ let b=document.createElement('button')
+ b.innerHTML='<span>'+p.nombre+'</span><b>'+f(p.error_px)+' px</b>'
+ b.onclick=()=>{selected=i;locate()}
+ $('rows').append(b)
+}
+$('prev').onchange=locate;$('all').onchange=locate
+locate()
+</script></html>

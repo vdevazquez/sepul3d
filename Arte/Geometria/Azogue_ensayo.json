@@ -1,0 +1,40 @@
+{
+  "origen": "EPSG:25830 trasladado. Metros Blender, glTF (x,z,−y).",
+  "referencia": "Parte_0591 · ecce.jpg y azogue2025.jpg, contraste municipal, ver Geometria.md · cubierta ajustada a PNOA LiDAR 2025 · IGN e ITACyL",
+  "cubierta": {
+    "ajuste": [
+      87.80352,
+      0.00895,
+      0.52356,
+      89.80975,
+      -0.01727,
+      -0.3675
+    ],
+    "residuo_absoluto_m": {
+      "n": 116,
+      "mediana": 0.018,
+      "p95": 0.0418,
+      "p98": 0.0542,
+      "max": 0.0674
+    },
+    "z_observada_m": {
+      "n": 116,
+      "mediana": 88.4165,
+      "p95": 88.925,
+      "p98": 88.9632,
+      "max": 88.978
+    },
+    "coordenadas": "x de (1.21,71.82) hacia (2.81,76.04), y hacia el museo perpendicular. z = min(a+b·x+c·y,d+e·x+f·y)."
+  },
+  "paso": "Rasante 2025, interpolación bajo la bóveda de 6,57 m entre apoyos observables. Altura y anchura de las bocas provisionales.",
+  "luz_teorica_cara_plaza_m": 3.295,
+  "semiholgura_minima_hasta_imposta_desde_centro_ensayo_m": 1.4381,
+  "ref_caja": "Desplazamiento de 1,13 m en la normal del eje. Cota de colisión 80,48. Consultar control_restitucion.json.",
+  "lectura": "La sección, el aparejo, la altura y el reparto de la cara este entre 0590 y 0591 son provisionales. Conservar la envolvente rectangular para colisión.",
+  "limite_arquitectonico": "Sin medición de campo. Las dimensiones anteriores describen únicamente la maqueta.",
+  "malla": {
+    "triangulos": 25492,
+    "primitivas": 5,
+    "bytes": 2226680
+  }
+}

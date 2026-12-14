@@ -1,0 +1,234 @@
+{
+ "metodo": "Prueba unitaria de guion. Se reproduce la proximidad de la mula y se adelanta el reloj por la API de misión.",
+ "fuentes": {
+  "./cierre.mjs": "a83186c87b90e1c5451a0e0274c52ba054f328dd24e5423b45b1a25dade34780",
+  "../../../PrototipoWeb/mision.js": "b75edf6162b82ebe88d7d5b527a26898adc15d15d990aaa20fc4b49207eaabd4",
+  "../../../PrototipoWeb/mision.json": "0f207b711af142cfdec4bbb17afc1f3ff857fb27f26d70bee83823dfe0279610"
+ },
+ "series": [
+  {
+   "clase": "pacto",
+   "horaMin": 0,
+   "primero": "S1",
+   "abierto": false,
+   "titulo": "Puesto de Inés",
+   "respuesta": "Dejaste el segundo saco en el puesto. Inés recogió el trigo al alba. Martín conserva el porte. Sol aguarda el viaje que le debes."
+  },
+  {
+   "clase": "pacto",
+   "horaMin": 0,
+   "primero": "S2",
+   "abierto": false,
+   "titulo": "Puesto de Inés",
+   "respuesta": "Dejaste el segundo saco en el puesto. Inés recogió el trigo al alba. Martín conserva el porte. Sol aguarda el viaje que le debes."
+  },
+  {
+   "clase": "pacto",
+   "horaMin": 359.98333333333335,
+   "primero": "S1",
+   "abierto": false,
+   "titulo": "Puesto de Inés",
+   "respuesta": "Dejaste el segundo saco en el puesto. Inés recogió el trigo al alba. Martín conserva el porte. Sol aguarda el viaje que le debes."
+  },
+  {
+   "clase": "pacto",
+   "horaMin": 359.98333333333335,
+   "primero": "S2",
+   "abierto": false,
+   "titulo": "Puesto de Inés",
+   "respuesta": "Dejaste el segundo saco en el puesto. Inés recogió el trigo al alba. Martín conserva el porte. Sol aguarda el viaje que le debes."
+  },
+  {
+   "clase": "pacto",
+   "horaMin": 360,
+   "primero": "S1",
+   "abierto": true,
+   "titulo": "Inés · Panadera",
+   "respuesta": "Inés recibió el segundo saco. Ya hay pan y Martín conserva el porte. Sol aguarda el viaje que le debes."
+  },
+  {
+   "clase": "pacto",
+   "horaMin": 360,
+   "primero": "S2",
+   "abierto": true,
+   "titulo": "Inés · Panadera",
+   "respuesta": "Inés recibió el segundo saco. Ya hay pan y Martín conserva el porte. Sol aguarda el viaje que le debes."
+  },
+  {
+   "clase": "pacto",
+   "horaMin": 1139.9833333333333,
+   "primero": "S1",
+   "abierto": true,
+   "titulo": "Inés · Panadera",
+   "respuesta": "Inés recibió el segundo saco. Ya hay pan y Martín conserva el porte. Sol aguarda el viaje que le debes."
+  },
+  {
+   "clase": "pacto",
+   "horaMin": 1139.9833333333333,
+   "primero": "S2",
+   "abierto": true,
+   "titulo": "Inés · Panadera",
+   "respuesta": "Inés recibió el segundo saco. Ya hay pan y Martín conserva el porte. Sol aguarda el viaje que le debes."
+  },
+  {
+   "clase": "pacto",
+   "horaMin": 1140,
+   "primero": "S1",
+   "abierto": false,
+   "titulo": "Puesto de Inés",
+   "respuesta": "Dejaste el segundo saco en el puesto. Inés recogió el trigo al alba. Martín conserva el porte. Sol aguarda el viaje que le debes."
+  },
+  {
+   "clase": "pacto",
+   "horaMin": 1140,
+   "primero": "S2",
+   "abierto": false,
+   "titulo": "Puesto de Inés",
+   "respuesta": "Dejaste el segundo saco en el puesto. Inés recogió el trigo al alba. Martín conserva el porte. Sol aguarda el viaje que le debes."
+  },
+  {
+   "clase": "pacto",
+   "horaMin": 1182.4743,
+   "primero": "S1",
+   "abierto": false,
+   "titulo": "Puesto de Inés",
+   "respuesta": "Dejaste el segundo saco en el puesto. Inés recogió el trigo al alba. Martín conserva el porte. Sol aguarda el viaje que le debes."
+  },
+  {
+   "clase": "pacto",
+   "horaMin": 1182.4743,
+   "primero": "S2",
+   "abierto": false,
+   "titulo": "Puesto de Inés",
+   "respuesta": "Dejaste el segundo saco en el puesto. Inés recogió el trigo al alba. Martín conserva el porte. Sol aguarda el viaje que le debes."
+  },
+  {
+   "clase": "pacto",
+   "horaMin": 1439.9833333333333,
+   "primero": "S1",
+   "abierto": false,
+   "titulo": "Puesto de Inés",
+   "respuesta": "Dejaste el segundo saco en el puesto. Inés recogió el trigo al alba. Martín conserva el porte. Sol aguarda el viaje que le debes."
+  },
+  {
+   "clase": "pacto",
+   "horaMin": 1439.9833333333333,
+   "primero": "S2",
+   "abierto": false,
+   "titulo": "Puesto de Inés",
+   "respuesta": "Dejaste el segundo saco en el puesto. Inés recogió el trigo al alba. Martín conserva el porte. Sol aguarda el viaje que le debes."
+  },
+  {
+   "clase": "tardia",
+   "horaMin": 0,
+   "primero": "S1",
+   "abierto": false,
+   "titulo": "Puesto de Inés",
+   "respuesta": "Llegaron ambos para la próxima hornada. La cola de hoy y el adelanto perdido quedan en la memoria del Trigo."
+  },
+  {
+   "clase": "tardia",
+   "horaMin": 0,
+   "primero": "S2",
+   "abierto": false,
+   "titulo": "Puesto de Inés",
+   "respuesta": "Llegaron ambos para la próxima hornada. La cola de hoy y el adelanto perdido quedan en la memoria del Trigo."
+  },
+  {
+   "clase": "tardia",
+   "horaMin": 509.98333333333335,
+   "primero": "S1",
+   "abierto": false,
+   "titulo": "Puesto de Inés",
+   "respuesta": "Llegaron ambos para la próxima hornada. La cola de hoy y el adelanto perdido quedan en la memoria del Trigo."
+  },
+  {
+   "clase": "tardia",
+   "horaMin": 509.98333333333335,
+   "primero": "S2",
+   "abierto": false,
+   "titulo": "Puesto de Inés",
+   "respuesta": "Llegaron ambos para la próxima hornada. La cola de hoy y el adelanto perdido quedan en la memoria del Trigo."
+  },
+  {
+   "clase": "tardia",
+   "horaMin": 510,
+   "primero": "S1",
+   "abierto": true,
+   "titulo": "Inés · Panadera",
+   "respuesta": "Llegaron ambos para la próxima hornada. La cola de hoy y el adelanto perdido quedan en la memoria del Trigo."
+  },
+  {
+   "clase": "tardia",
+   "horaMin": 510,
+   "primero": "S2",
+   "abierto": true,
+   "titulo": "Inés · Panadera",
+   "respuesta": "Llegaron ambos para la próxima hornada. La cola de hoy y el adelanto perdido quedan en la memoria del Trigo."
+  },
+  {
+   "clase": "tardia",
+   "horaMin": 659.9833333333333,
+   "primero": "S1",
+   "abierto": true,
+   "titulo": "Inés · Panadera",
+   "respuesta": "Llegaron ambos para la próxima hornada. La cola de hoy y el adelanto perdido quedan en la memoria del Trigo."
+  },
+  {
+   "clase": "tardia",
+   "horaMin": 659.9833333333333,
+   "primero": "S2",
+   "abierto": true,
+   "titulo": "Inés · Panadera",
+   "respuesta": "Llegaron ambos para la próxima hornada. La cola de hoy y el adelanto perdido quedan en la memoria del Trigo."
+  },
+  {
+   "clase": "tardia",
+   "horaMin": 660,
+   "primero": "S1",
+   "abierto": false,
+   "titulo": "Puesto de Inés",
+   "respuesta": "Llegaron ambos para la próxima hornada. La cola de hoy y el adelanto perdido quedan en la memoria del Trigo."
+  },
+  {
+   "clase": "tardia",
+   "horaMin": 660,
+   "primero": "S2",
+   "abierto": false,
+   "titulo": "Puesto de Inés",
+   "respuesta": "Llegaron ambos para la próxima hornada. La cola de hoy y el adelanto perdido quedan en la memoria del Trigo."
+  },
+  {
+   "clase": "tardia",
+   "horaMin": 1182.4743,
+   "primero": "S1",
+   "abierto": false,
+   "titulo": "Puesto de Inés",
+   "respuesta": "Llegaron ambos para la próxima hornada. La cola de hoy y el adelanto perdido quedan en la memoria del Trigo."
+  },
+  {
+   "clase": "tardia",
+   "horaMin": 1182.4743,
+   "primero": "S2",
+   "abierto": false,
+   "titulo": "Puesto de Inés",
+   "respuesta": "Llegaron ambos para la próxima hornada. La cola de hoy y el adelanto perdido quedan en la memoria del Trigo."
+  },
+  {
+   "clase": "tardia",
+   "horaMin": 1439.9833333333333,
+   "primero": "S1",
+   "abierto": false,
+   "titulo": "Puesto de Inés",
+   "respuesta": "Llegaron ambos para la próxima hornada. La cola de hoy y el adelanto perdido quedan en la memoria del Trigo."
+  },
+  {
+   "clase": "tardia",
+   "horaMin": 1439.9833333333333,
+   "primero": "S2",
+   "abierto": false,
+   "titulo": "Puesto de Inés",
+   "respuesta": "Llegaron ambos para la próxima hornada. La cola de hoy y el adelanto perdido quedan en la memoria del Trigo."
+  }
+ ]
+}

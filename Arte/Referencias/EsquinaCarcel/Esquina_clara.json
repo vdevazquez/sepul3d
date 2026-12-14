@@ -1,0 +1,24 @@
+{
+  "sector": "Encuentro del Trigo y España. Reloj solar y cubierta baja del conjunto de la Cárcel.",
+  "sustituye_visual": [],
+  "sobre_parte": [
+    542,
+    747,
+    748
+  ],
+  "frentes": [
+    "F0542-00-030",
+    "F0747-00-000",
+    "F0748-00-008"
+  ],
+  "referencia": "DGC 40227, PNOA 2025, B. Núñez González 02/07/2016 CC BY-SA 4.0. Observaciones de AARS y de la memoria BM 280/2025-99. Información obtenida de la web de la Asociación Cultural “Arco de la Villa” de Sepúlveda. · Ajuste de 0542 con LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es.",
+  "malla": {
+    "triangulos": 21866,
+    "primitivas": 6,
+    "bytes": 1960644
+  },
+  "sha256": "bb2821004d38dd9da7a47d2b0c54bcc3dbd96a6d96d9e08d22d9c343f49ef271",
+  "uso": "Ensayo con las variantes de Carcel31 y Castillo29 sin teja en 0542. Se retiran Encuentro, Carcel y Castillo de la vista. No altera colisiones.",
+  "limites": "Interpolación de la cubierta baja, 2025. No se resuelven huecos interiores ni las zonas ocultas bajo 0539. Hileras de representación, sin medición. Ver LEEME.md.",
+  "material": "Mampostería clara · Esquina_clara. Enrasada, UV en metros y periodo de 3 m, relieve de iluminación. Ver LEEME.md."
+}

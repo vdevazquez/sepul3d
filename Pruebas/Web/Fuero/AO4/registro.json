@@ -1,0 +1,28 @@
+{
+  "juego": "ec01d515274ed0ac0dcacf52c58f4959d4d0e9c06d864a6eb7a55233e2247e23",
+  "lector": "9faa148ae4800bd6625ebcb6f055bc06baf90340f9e1c9d542534943e0702fb1",
+  "casos": [
+    "La entrada del diario muestra el aro en §98, margen 97",
+    "El diario permanece abierto detrás de la consulta",
+    "Correspondencia de la edición y la copia en §98",
+    "La lupa cambia el encuadre en §98",
+    "JPEG íntegro de 20v",
+    "Correspondencia de la edición y la copia en §99",
+    "La lupa cambia el encuadre en §99",
+    "JPEG íntegro de 20v",
+    "Correspondencia de la edición y la copia en §49",
+    "La lupa cambia el encuadre en §49",
+    "JPEG íntegro de 11r",
+    "Correspondencia de la edición y la copia en §35",
+    "La lupa cambia el encuadre en §35",
+    "JPEG íntegro de 07r",
+    "El botón derecho parte del último folio elegido con ratón",
+    "Pasaje visible en una pantalla de 390 píxeles",
+    "Esc devuelve el mismo diario sin adelantar el reloj, las pruebas ni la posición",
+    "Se puede volver a abrir desde el mismo diario",
+    "El botón B vuelve al diario",
+    "Consulta durante la conversación con Lope",
+    "Volver conserva las respuestas de Lope y la acusación fallida",
+    "Sin errores del motor ni de seguridad del navegador"
+  ]
+}

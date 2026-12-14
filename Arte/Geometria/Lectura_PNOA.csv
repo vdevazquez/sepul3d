@@ -1,0 +1,16 @@
+﻿id;tipo_aparente;u_px_desde_borde_O;v_px_desde_borde_N;x_local;y_local;azimut_deg;largo_m;ancho_m;tono_orientativo;indicio;mostrar_en_prueba;huellas_solapadas;actores_proximos;margen_ejes_piloto_m;fuente
+P23-V01;vehiculo;1207.0;1039.0;76.75;-34.75;19;4.0;1.75;#e1e3dc;techo claro, franja oscura y alineación de tres turismos;sí;;;29.58;IGN · PNOA MA · julio 2023 · 0,25 m · CC BY 4.0 scne.es
+P23-V02;vehiculo;1215.0;1045.0;78.75;-36.25;18;3.25;1.75;#a9b0ba;turismo entre dos vehículos, parcialmente en sombra;sí;;;32.08;IGN · PNOA MA · julio 2023 · 0,25 m · CC BY 4.0 scne.es
+P23-V03;vehiculo;1225.0;1052.0;81.25;-38.0;20;4.5;1.75;#ecebed;techo claro y sección oscura transversal;sí;;;35.07;IGN · PNOA MA · julio 2023 · 0,25 m · CC BY 4.0 scne.es
+P23-C04;copa;934.0;723.0;8.5;44.25;127;7.5;6.25;#557045;copa diferenciada junto al borde claro;sí;;;5.25;IGN · PNOA MA · julio 2023 · 0,25 m · CC BY 4.0 scne.es
+P23-C05;copa;819.0;531.0;-20.25;92.25;131;6.25;4.75;#526545;copa en el extremo norte del jardín;sí;;;4.88;IGN · PNOA MA · julio 2023 · 0,25 m · CC BY 4.0 scne.es
+P23-C06;copa;821.0;559.0;-19.75;85.25;6;6.25;4.25;#3f5b39;masa verde delimitada por sombras laterales;sí;;;5.47;IGN · PNOA MA · julio 2023 · 0,25 m · CC BY 4.0 scne.es
+P23-C07;copa;844.0;585.0;-14.0;78.75;66;8.25;6.25;#41583c;corona meridional de vegetación contigua;sí;;;2.39;IGN · PNOA MA · julio 2023 · 0,25 m · CC BY 4.0 scne.es
+P23-C08;copa;958.0;998.0;14.5;-24.5;43;7.75;7.25;#536047;copa en patio visible desde el aire;sí;;;15.6;IGN · PNOA MA · julio 2023 · 0,25 m · CC BY 4.0 scne.es
+P23-C09;copa;1104.0;1110.0;51.0;-52.5;32;4.25;4.0;#425c43;copa circular pequeña;sí;;;20.49;IGN · PNOA MA · julio 2023 · 0,25 m · CC BY 4.0 scne.es
+P23-C10;copa;1102.0;1137.0;50.5;-59.25;78;8.5;6.5;#41543d;copa al sur del módulo circular;sí;;;24.51;IGN · PNOA MA · julio 2023 · 0,25 m · CC BY 4.0 scne.es
+P23-C11;copa;846.0;850.0;-13.5;12.5;20;10.0;7.25;#395444;copa de borde verde junto a la curva;sí;;;3.4;IGN · PNOA MA · julio 2023 · 0,25 m · CC BY 4.0 scne.es
+P23-C12;copa;836.0;713.0;-16.0;46.75;10;5.0;4.0;#566c44;mancha verde singular al norte del eje;sí;;;14.63;IGN · PNOA MA · julio 2023 · 0,25 m · CC BY 4.0 scne.es
+P23-C13;copa;697.0;894.0;-50.75;1.5;171;6.5;6.0;#415a40;copa redondeada al sur del eje;sí;;;27.92;IGN · PNOA MA · julio 2023 · 0,25 m · CC BY 4.0 scne.es
+P23-C14;copa;767.0;705.0;-33.25;48.75;29;7.25;6.0;#5a6547;corona sobre terreno abierto;sí;;;14.78;IGN · PNOA MA · julio 2023 · 0,25 m · CC BY 4.0 scne.es
+P23-C15;copa;813.0;698.0;-21.75;50.5;131;7.25;6.25;#4e6147;corona en sombra parcial;sí;;;17.16;IGN · PNOA MA · julio 2023 · 0,25 m · CC BY 4.0 scne.es

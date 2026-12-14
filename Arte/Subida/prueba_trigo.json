@@ -1,0 +1,23 @@
+{
+  "sha256": "246a4a372966e3accf4353718c50201fe441faebfd3dc48685a828e6d2611987",
+  "herramientas": {
+    "pypdf": "6.21.4",
+    "pymupdf": "1.26.6"
+  },
+  "paginas_A4": 2,
+  "campos_por_hoja": [
+    6,
+    106
+  ],
+  "campos_unicos": 112,
+  "pruebas": [
+    "Áreas de escritura sin solape entre ellas y dentro del A4",
+    "Coordenadas impresas y rumbos opuestos de los extremos del eje",
+    "Orden de tabulación en filas",
+    "Escritura de todos los campos en memoria temporal y lectura cruzada de los valores",
+    "Conservación de caracteres en español y decimales con coma o punto",
+    "Cero explícito, duda y casilla vacía por separado",
+    "Detección de recuentos en conflicto, valores negativos y referencia de foto ausente"
+  ],
+  "limites": "Pruebas con datos sintéticos. No se ha comprobado el lector del teléfono ni se ha recogido una medida en la vía pública."
+}

@@ -1,0 +1,1398 @@
+[
+ {
+  "id": "P01",
+  "paso": 0.083,
+  "comun": 42102,
+  "previo": {
+   "centros": 2954,
+   "area": 290.03974446,
+   "maxZ": 0.00000366,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 42102
+  },
+  "ensayo": {
+   "centros": 2696,
+   "area": 290.03974446,
+   "maxZ": 0.00000366,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 42102
+  },
+  "diferencias": {
+   "z": {
+    "media": 8e-8,
+    "p95": 3.8e-7,
+    "max": 0.00000587
+   },
+   "angulo_grados": {
+    "media": 0.04577251,
+    "p95": 0.27177663,
+    "max": 7.27465544
+   },
+   "mayor_angulo": [
+    78.049299,
+    -31.8500133
+   ],
+   "uv": {
+    "media": 2e-8,
+    "p95": 1.2e-7,
+    "max": 0.00000149
+   },
+   "tono": null,
+   "alfa": null,
+   "canal": null
+  },
+  "funcion": {
+   "previo": null,
+   "ensayo": null,
+   "muestras_en_transicion": 0,
+   "previo_transicion": null,
+   "ensayo_transicion": null
+  }
+ },
+ {
+  "id": "P02",
+  "paso": 0.083,
+  "comun": 46722,
+  "previo": {
+   "centros": 4905,
+   "area": 321.92285156,
+   "maxZ": 0.00000371,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 46722
+  },
+  "ensayo": {
+   "centros": 3195,
+   "area": 321.92285156,
+   "maxZ": 0.00000366,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 46722
+  },
+  "diferencias": {
+   "z": {
+    "media": 2.6e-7,
+    "p95": 0.00000173,
+    "max": 0.00000636
+   },
+   "angulo_grados": {
+    "media": 0.36824966,
+    "p95": 1.89275331,
+    "max": 11.15348003
+   },
+   "mayor_angulo": [
+    73.401299,
+    -14.0050133
+   ],
+   "uv": {
+    "media": 1e-7,
+    "p95": 6.1e-7,
+    "max": 0.00000251
+   },
+   "tono": null,
+   "alfa": null,
+   "canal": null
+  },
+  "funcion": {
+   "previo": null,
+   "ensayo": null,
+   "muestras_en_transicion": 0,
+   "previo_transicion": null,
+   "ensayo_transicion": null
+  }
+ },
+ {
+  "id": "P03",
+  "paso": 0.083,
+  "comun": 1558,
+  "previo": {
+   "centros": 279,
+   "area": 10.79060265,
+   "maxZ": 0.00000322,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 1558
+  },
+  "ensayo": {
+   "centros": 161,
+   "area": 10.79060265,
+   "maxZ": 0.00000285,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 1558
+  },
+  "diferencias": {
+   "z": {
+    "media": 4.7e-7,
+    "p95": 0.0000025,
+    "max": 0.0000055
+   },
+   "angulo_grados": {
+    "media": 0.27041949,
+    "p95": 1.31813353,
+    "max": 3.98255974
+   },
+   "mayor_angulo": [
+    47.588299,
+    -21.1430133
+   ],
+   "uv": {
+    "media": 9e-8,
+    "p95": 4.1e-7,
+    "max": 0.00000111
+   },
+   "tono": null,
+   "alfa": null,
+   "canal": null
+  },
+  "funcion": {
+   "previo": null,
+   "ensayo": null,
+   "muestras_en_transicion": 0,
+   "previo_transicion": null,
+   "ensayo_transicion": null
+  }
+ },
+ {
+  "id": "P04",
+  "paso": 0.083,
+  "comun": 14945,
+  "previo": {
+   "centros": 1900,
+   "area": 102.94730422,
+   "maxZ": 0.00000366,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 14945
+  },
+  "ensayo": {
+   "centros": 1216,
+   "area": 102.94730422,
+   "maxZ": 0.00000366,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 14945
+  },
+  "diferencias": {
+   "z": {
+    "media": 3.5e-7,
+    "p95": 0.00000209,
+    "max": 0.00000639
+   },
+   "angulo_grados": {
+    "media": 0.24970732,
+    "p95": 0.94983151,
+    "max": 6.0242298
+   },
+   "mayor_angulo": [
+    78.132299,
+    -32.0990133
+   ],
+   "uv": {
+    "media": 1.3e-7,
+    "p95": 6.9e-7,
+    "max": 0.0000023
+   },
+   "tono": null,
+   "alfa": null,
+   "canal": null
+  },
+  "funcion": {
+   "previo": null,
+   "ensayo": null,
+   "muestras_en_transicion": 0,
+   "previo_transicion": null,
+   "ensayo_transicion": null
+  }
+ },
+ {
+  "id": "P05",
+  "paso": 0.083,
+  "comun": 14639,
+  "previo": {
+   "centros": 1800,
+   "area": 100.83514429,
+   "maxZ": 0.00000362,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 14639
+  },
+  "ensayo": {
+   "centros": 1120,
+   "area": 100.83514429,
+   "maxZ": 0.00000362,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 14639
+  },
+  "diferencias": {
+   "z": {
+    "media": 4.1e-7,
+    "p95": 0.00000219,
+    "max": 0.00000563
+   },
+   "angulo_grados": {
+    "media": 0.27724077,
+    "p95": 0.97187066,
+    "max": 5.239713
+   },
+   "mayor_angulo": [
+    67.425299,
+    -33.5930133
+   ],
+   "uv": {
+    "media": 1e-7,
+    "p95": 4.8e-7,
+    "max": 0.00000128
+   },
+   "tono": null,
+   "alfa": null,
+   "canal": null
+  },
+  "funcion": {
+   "previo": null,
+   "ensayo": null,
+   "muestras_en_transicion": 0,
+   "previo_transicion": null,
+   "ensayo_transicion": null
+  }
+ },
+ {
+  "id": "P06",
+  "paso": 0.083,
+  "comun": 11388,
+  "previo": {
+   "centros": 2540,
+   "area": 78.44153838,
+   "maxZ": 0.00000387,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 11388
+  },
+  "ensayo": {
+   "centros": 1042,
+   "area": 78.44153838,
+   "maxZ": 0.00000356,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 11388
+  },
+  "diferencias": {
+   "z": {
+    "media": 6.2e-7,
+    "p95": 0.00000277,
+    "max": 0.00000608
+   },
+   "angulo_grados": {
+    "media": 0.78397462,
+    "p95": 2.88639534,
+    "max": 11.21000035
+   },
+   "mayor_angulo": [
+    59.125299,
+    -30.8540133
+   ],
+   "uv": {
+    "media": 2.5e-7,
+    "p95": 9.7e-7,
+    "max": 0.00000243
+   },
+   "tono": null,
+   "alfa": null,
+   "canal": null
+  },
+  "funcion": {
+   "previo": null,
+   "ensayo": null,
+   "muestras_en_transicion": 0,
+   "previo_transicion": null,
+   "ensayo_transicion": null
+  }
+ },
+ {
+  "id": "A01",
+  "paso": 0.083,
+  "comun": 8935,
+  "previo": {
+   "centros": 1682,
+   "area": 61.52660464,
+   "maxZ": 0.00000493,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 8935
+  },
+  "ensayo": {
+   "centros": 732,
+   "area": 61.52660464,
+   "maxZ": 0.00000356,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 8935
+  },
+  "diferencias": {
+   "z": {
+    "media": 6.5e-7,
+    "p95": 0.00000289,
+    "max": 0.00000609
+   },
+   "angulo_grados": {
+    "media": 0.34823808,
+    "p95": 1.30616919,
+    "max": 5.15653944
+   },
+   "mayor_angulo": [
+    -1.962701,
+    73.8919867
+   ],
+   "uv": {
+    "media": 4.8e-7,
+    "p95": 0.00000188,
+    "max": 0.00000408
+   },
+   "tono": null,
+   "alfa": null,
+   "canal": null
+  },
+  "funcion": {
+   "previo": null,
+   "ensayo": null,
+   "muestras_en_transicion": 0,
+   "previo_transicion": null,
+   "ensayo_transicion": null
+  }
+ },
+ {
+  "id": "A02",
+  "paso": 0.083,
+  "comun": 2347,
+  "previo": {
+   "centros": 339,
+   "area": 16.16441694,
+   "maxZ": 0.00000336,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 2347
+  },
+  "ensayo": {
+   "centros": 207,
+   "area": 16.16441694,
+   "maxZ": 0.00000336,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 2347
+  },
+  "diferencias": {
+   "z": {
+    "media": 3.5e-7,
+    "p95": 0.00000209,
+    "max": 0.00000444
+   },
+   "angulo_grados": {
+    "media": 0.16269052,
+    "p95": 0.54226305,
+    "max": 1.11693691
+   },
+   "mayor_angulo": [
+    8.080299,
+    72.4809867
+   ],
+   "uv": {
+    "media": 3.2e-7,
+    "p95": 0.00000165,
+    "max": 0.00000386
+   },
+   "tono": null,
+   "alfa": null,
+   "canal": null
+  },
+  "funcion": {
+   "previo": null,
+   "ensayo": null,
+   "muestras_en_transicion": 0,
+   "previo_transicion": null,
+   "ensayo_transicion": null
+  }
+ },
+ {
+  "id": "A03",
+  "paso": 0.083,
+  "comun": 1994,
+  "previo": {
+   "centros": 377,
+   "area": 13.73159748,
+   "maxZ": 0.00000348,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 1994
+  },
+  "ensayo": {
+   "centros": 197,
+   "area": 13.73159748,
+   "maxZ": 0.00000324,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 1994
+  },
+  "diferencias": {
+   "z": {
+    "media": 7.1e-7,
+    "p95": 0.00000291,
+    "max": 0.00000547
+   },
+   "angulo_grados": {
+    "media": 0.59502697,
+    "p95": 2.46559875,
+    "max": 9.34943226
+   },
+   "mayor_angulo": [
+    3.432299,
+    76.8799867
+   ],
+   "uv": {
+    "media": 2.3e-7,
+    "p95": 8.6e-7,
+    "max": 0.00000188
+   },
+   "tono": null,
+   "alfa": null,
+   "canal": null
+  },
+  "funcion": {
+   "previo": null,
+   "ensayo": null,
+   "muestras_en_transicion": 0,
+   "previo_transicion": null,
+   "ensayo_transicion": null
+  }
+ },
+ {
+  "id": "A05",
+  "paso": 0.083,
+  "comun": 328,
+  "previo": {
+   "centros": 79,
+   "area": 2.28303308,
+   "maxZ": 0.0000036,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 328
+  },
+  "ensayo": {
+   "centros": 49,
+   "area": 2.28303308,
+   "maxZ": 0.00000312,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 328
+  },
+  "diferencias": {
+   "z": {
+    "media": 7.7e-7,
+    "p95": 0.00000319,
+    "max": 0.00000501
+   },
+   "angulo_grados": {
+    "media": 0.52613879,
+    "p95": 1.41611174,
+    "max": 4.39466286
+   },
+   "mayor_angulo": [
+    3.930299,
+    68.9949867
+   ],
+   "uv": {
+    "media": 2.5e-7,
+    "p95": 0.00000115,
+    "max": 0.00000185
+   },
+   "tono": null,
+   "alfa": null,
+   "canal": null
+  },
+  "funcion": {
+   "previo": null,
+   "ensayo": null,
+   "muestras_en_transicion": 0,
+   "previo_transicion": null,
+   "ensayo_transicion": null
+  }
+ },
+ {
+  "id": "A04",
+  "paso": 0.083,
+  "comun": 4383,
+  "previo": {
+   "centros": 555,
+   "area": 30.18180416,
+   "maxZ": 0.00000356,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 4383
+  },
+  "ensayo": {
+   "centros": 345,
+   "area": 30.18180416,
+   "maxZ": 0.00000356,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 4383
+  },
+  "diferencias": {
+   "z": {
+    "media": 4.5e-7,
+    "p95": 0.00000232,
+    "max": 0.00000635
+   },
+   "angulo_grados": {
+    "media": 0.58763192,
+    "p95": 2.41530392,
+    "max": 7.7773095
+   },
+   "mayor_angulo": [
+    -7.938701,
+    99.4559867
+   ],
+   "uv": {
+    "media": 3e-7,
+    "p95": 0.00000151,
+    "max": 0.00000417
+   },
+   "tono": null,
+   "alfa": null,
+   "canal": null
+  },
+  "funcion": {
+   "previo": null,
+   "ensayo": null,
+   "muestras_en_transicion": 0,
+   "previo_transicion": null,
+   "ensayo_transicion": null
+  }
+ },
+ {
+  "id": "T01",
+  "paso": 0.083,
+  "comun": 12894,
+  "previo": {
+   "centros": 2733,
+   "area": 88.80247802,
+   "maxZ": 0.00000488,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 12894
+  },
+  "ensayo": {
+   "centros": 1969,
+   "area": 88.80247802,
+   "maxZ": 0.00000387,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 12894
+  },
+  "diferencias": {
+   "z": {
+    "media": 1.6e-7,
+    "p95": 0.00000118,
+    "max": 0.00000544
+   },
+   "angulo_grados": {
+    "media": 0.17100213,
+    "p95": 0.91993171,
+    "max": 7.43930819
+   },
+   "mayor_angulo": [
+    28.000299,
+    -44.0510133
+   ],
+   "uv": {
+    "media": 1e-8,
+    "p95": 7e-8,
+    "max": 3e-7
+   },
+   "tono": null,
+   "alfa": null,
+   "canal": null
+  },
+  "funcion": {
+   "previo": null,
+   "ensayo": null,
+   "muestras_en_transicion": 0,
+   "previo_transicion": null,
+   "ensayo_transicion": null
+  }
+ },
+ {
+  "id": "T02",
+  "paso": 0.083,
+  "comun": 20128,
+  "previo": {
+   "centros": 2035,
+   "area": 138.61586295,
+   "maxZ": 0.00000366,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 20128
+  },
+  "ensayo": {
+   "centros": 1313,
+   "area": 138.61586295,
+   "maxZ": 0.00000366,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 20128
+  },
+  "diferencias": {
+   "z": {
+    "media": 2.4e-7,
+    "p95": 0.00000162,
+    "max": 0.00000593
+   },
+   "angulo_grados": {
+    "media": 0.23700695,
+    "p95": 1.02801157,
+    "max": 10.17319237
+   },
+   "mayor_angulo": [
+    14.969299,
+    -41.1460133
+   ],
+   "uv": {
+    "media": 6e-8,
+    "p95": 3.2e-7,
+    "max": 0.00000135
+   },
+   "tono": null,
+   "alfa": null,
+   "canal": null
+  },
+  "funcion": {
+   "previo": null,
+   "ensayo": null,
+   "muestras_en_transicion": 0,
+   "previo_transicion": null,
+   "ensayo_transicion": null
+  }
+ },
+ {
+  "id": "T03",
+  "paso": 0.083,
+  "comun": 3381,
+  "previo": {
+   "centros": 688,
+   "area": 23.26675874,
+   "maxZ": 0.00000356,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 3381
+  },
+  "ensayo": {
+   "centros": 324,
+   "area": 23.26675874,
+   "maxZ": 0.00000356,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 3381
+  },
+  "diferencias": {
+   "z": {
+    "media": 6.9e-7,
+    "p95": 0.00000293,
+    "max": 0.00000589
+   },
+   "angulo_grados": {
+    "media": 0.3509529,
+    "p95": 1.12111256,
+    "max": 5.58423687
+   },
+   "mayor_angulo": [
+    43.770299,
+    -34.7550133
+   ],
+   "uv": {
+    "media": 2.1e-7,
+    "p95": 8.1e-7,
+    "max": 0.0000018
+   },
+   "tono": null,
+   "alfa": null,
+   "canal": null
+  },
+  "funcion": {
+   "previo": null,
+   "ensayo": null,
+   "muestras_en_transicion": 0,
+   "previo_transicion": null,
+   "ensayo_transicion": null
+  }
+ },
+ {
+  "id": "M01",
+  "paso": 0.083,
+  "comun": 2006,
+  "previo": {
+   "centros": 413,
+   "area": 13.82774932,
+   "maxZ": 0.00000371,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 2006
+  },
+  "ensayo": {
+   "centros": 215,
+   "area": 13.82774932,
+   "maxZ": 0.00000371,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 2006
+  },
+  "diferencias": {
+   "z": {
+    "media": 6.1e-7,
+    "p95": 0.00000244,
+    "max": 0.00000565
+   },
+   "angulo_grados": {
+    "media": 0.60895981,
+    "p95": 2.78159919,
+    "max": 17.71817785
+   },
+   "mayor_angulo": [
+    -20.471701,
+    105.3489867
+   ],
+   "uv": {
+    "media": 5.5e-7,
+    "p95": 0.00000196,
+    "max": 0.0000042
+   },
+   "tono": null,
+   "alfa": null,
+   "canal": null
+  },
+  "funcion": {
+   "previo": null,
+   "ensayo": null,
+   "muestras_en_transicion": 0,
+   "previo_transicion": null,
+   "ensayo_transicion": null
+  }
+ },
+ {
+  "id": "B01",
+  "paso": 0.083,
+  "comun": 758,
+  "previo": {
+   "centros": 350,
+   "area": 5.22386266,
+   "maxZ": 0.00000327,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 758
+  },
+  "ensayo": {
+   "centros": 196,
+   "area": 5.22386266,
+   "maxZ": 0.00000333,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 758
+  },
+  "diferencias": {
+   "z": {
+    "media": 8.8e-7,
+    "p95": 0.00000314,
+    "max": 0.000006
+   },
+   "angulo_grados": {
+    "media": 0.93283029,
+    "p95": 2.7209839,
+    "max": 8.70083674
+   },
+   "mayor_angulo": [
+    41.529299,
+    9.1519867
+   ],
+   "uv": {
+    "media": 2.3e-7,
+    "p95": 6.9e-7,
+    "max": 0.00000115
+   },
+   "tono": null,
+   "alfa": null,
+   "canal": null
+  },
+  "funcion": {
+   "previo": null,
+   "ensayo": null,
+   "muestras_en_transicion": 0,
+   "previo_transicion": null,
+   "ensayo_transicion": null
+  }
+ },
+ {
+  "id": "B03",
+  "paso": 0.083,
+  "comun": 1221,
+  "previo": {
+   "centros": 510,
+   "area": 8.41419013,
+   "maxZ": 0.00000322,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 1221
+  },
+  "ensayo": {
+   "centros": 290,
+   "area": 8.41419013,
+   "maxZ": 0.0000032,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 1221
+  },
+  "diferencias": {
+   "z": {
+    "media": 0.00000102,
+    "p95": 0.00000305,
+    "max": 0.00000609
+   },
+   "angulo_grados": {
+    "media": 0.68547285,
+    "p95": 2.20705183,
+    "max": 15.00574036
+   },
+   "mayor_angulo": [
+    27.917299,
+    24.9219867
+   ],
+   "uv": {
+    "media": 2e-7,
+    "p95": 5.7e-7,
+    "max": 0.00000124
+   },
+   "tono": null,
+   "alfa": null,
+   "canal": null
+  },
+  "funcion": {
+   "previo": null,
+   "ensayo": null,
+   "muestras_en_transicion": 0,
+   "previo_transicion": null,
+   "ensayo_transicion": null
+  }
+ },
+ {
+  "id": "B04",
+  "paso": 0.083,
+  "comun": 1137,
+  "previo": {
+   "centros": 822,
+   "area": 7.81665166,
+   "maxZ": 0.00000366,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 1137
+  },
+  "ensayo": {
+   "centros": 304,
+   "area": 7.81665166,
+   "maxZ": 0.00000366,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 1137
+  },
+  "diferencias": {
+   "z": {
+    "media": 0.00000122,
+    "p95": 0.00000389,
+    "max": 0.00000666
+   },
+   "angulo_grados": {
+    "media": 0.60621071,
+    "p95": 1.64958327,
+    "max": 4.56002681
+   },
+   "mayor_angulo": [
+    44.102299,
+    15.4599867
+   ],
+   "uv": {
+    "media": 2.8e-7,
+    "p95": 6.7e-7,
+    "max": 0.00000143
+   },
+   "tono": null,
+   "alfa": null,
+   "canal": null
+  },
+  "funcion": {
+   "previo": null,
+   "ensayo": null,
+   "muestras_en_transicion": 0,
+   "previo_transicion": null,
+   "ensayo_transicion": null
+  }
+ },
+ {
+  "id": "B08",
+  "paso": 0.083,
+  "comun": 2117,
+  "previo": {
+   "centros": 1326,
+   "area": 14.59304489,
+   "maxZ": 0.00000366,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 2117
+  },
+  "ensayo": {
+   "centros": 536,
+   "area": 14.59304489,
+   "maxZ": 0.00000366,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 2117
+  },
+  "diferencias": {
+   "z": {
+    "media": 0.00000113,
+    "p95": 0.00000341,
+    "max": 0.00000562
+   },
+   "angulo_grados": {
+    "media": 0.50308531,
+    "p95": 1.4594693,
+    "max": 4.55839502
+   },
+   "mayor_angulo": [
+    23.933299,
+    43.0989867
+   ],
+   "uv": {
+    "media": 2.9e-7,
+    "p95": 7.1e-7,
+    "max": 0.00000159
+   },
+   "tono": null,
+   "alfa": null,
+   "canal": null
+  },
+  "funcion": {
+   "previo": null,
+   "ensayo": null,
+   "muestras_en_transicion": 0,
+   "previo_transicion": null,
+   "ensayo_transicion": null
+  }
+ },
+ {
+  "id": "ES01",
+  "paso": 0.083,
+  "comun": 48158,
+  "previo": {
+   "centros": 13036,
+   "area": 331.73872779,
+   "maxZ": 0.0000044,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 48158
+  },
+  "ensayo": {
+   "centros": 4699,
+   "area": 331.73872779,
+   "maxZ": 0.00000387,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 48158
+  },
+  "diferencias": {
+   "z": {
+    "media": 6.7e-7,
+    "p95": 0.00000282,
+    "max": 0.00000699
+   },
+   "angulo_grados": {
+    "media": 0.61796696,
+    "p95": 1.96149658,
+    "max": 20.87924717
+   },
+   "mayor_angulo": [
+    -2.958701,
+    14.8789867
+   ],
+   "uv": {
+    "media": 1.9e-7,
+    "p95": 8.1e-7,
+    "max": 0.00000367
+   },
+   "tono": null,
+   "alfa": null,
+   "canal": {
+    "media": 0.00011248,
+    "p95": 0.00057602,
+    "max": 0.01315267
+   }
+  },
+  "funcion": {
+   "previo": {
+    "media": 0.00025012,
+    "p95": 0.00145342,
+    "max": 0.00741092
+   },
+   "ensayo": {
+    "media": 0.0002956,
+    "p95": 0.00166614,
+    "max": 0.00780049
+   },
+   "muestras_en_transicion": 0,
+   "previo_transicion": null,
+   "ensayo_transicion": null
+  }
+ },
+ {
+  "id": "LF01",
+  "paso": 0.083,
+  "comun": 7882,
+  "previo": {
+   "centros": 5971,
+   "area": 54.35121453,
+   "maxZ": 0.00000503,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 7882
+  },
+  "ensayo": {
+   "centros": 975,
+   "area": 54.35121453,
+   "maxZ": 0.00000387,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 7882
+  },
+  "diferencias": {
+   "z": {
+    "media": 0.000001,
+    "p95": 0.00000332,
+    "max": 0.00000657
+   },
+   "angulo_grados": {
+    "media": 0.34612144,
+    "p95": 1.1028632,
+    "max": 6.19517445
+   },
+   "mayor_angulo": [
+    3.515299,
+    -46.0430133
+   ],
+   "uv": {
+    "media": 0.00016684,
+    "p95": 0.00065264,
+    "max": 0.00341183
+   },
+   "tono": null,
+   "alfa": null,
+   "canal": null
+  },
+  "funcion": {
+   "previo": {
+    "media": 0.00066733,
+    "p95": 0.00255038,
+    "max": 0.00907603
+   },
+   "ensayo": {
+    "media": 0.00102503,
+    "p95": 0.00336702,
+    "max": 0.01307605
+   },
+   "muestras_en_transicion": 0,
+   "previo_transicion": null,
+   "ensayo_transicion": null
+  }
+ },
+ {
+  "id": "LF02",
+  "paso": 0.083,
+  "comun": 4297,
+  "previo": {
+   "centros": 2331,
+   "area": 29.5967747,
+   "maxZ": 0.00000429,
+   "solapes": 0,
+   "zero": 1,
+   "cuadricula": 4297
+  },
+  "ensayo": {
+   "centros": 515,
+   "area": 29.59677464,
+   "maxZ": 0.00000366,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 4297
+  },
+  "diferencias": {
+   "z": {
+    "media": 8.3e-7,
+    "p95": 0.00000292,
+    "max": 0.00000597
+   },
+   "angulo_grados": {
+    "media": 0.41586901,
+    "p95": 1.48069955,
+    "max": 11.81005533
+   },
+   "mayor_angulo": [
+    4.511299,
+    -47.0390133
+   ],
+   "uv": {
+    "media": 2.5e-7,
+    "p95": 7.7e-7,
+    "max": 0.00000175
+   },
+   "tono": {
+    "media": 0.00141936,
+    "p95": 0.00583985,
+    "max": 0.01526413
+   },
+   "alfa": {
+    "media": 0.011945,
+    "p95": 0.07010816,
+    "max": 0.33600451
+   },
+   "canal": null
+  },
+  "funcion": {
+   "previo": {
+    "media": 0.01640401,
+    "p95": 0.08864987,
+    "max": 0.4608285
+   },
+   "ensayo": {
+    "media": 0.0261245,
+    "p95": 0.13876215,
+    "max": 0.4608285
+   },
+   "muestras_en_transicion": 1211,
+   "previo_transicion": {
+    "media": 0.0504885,
+    "p95": 0.16420587,
+    "max": 0.4608285
+   },
+   "ensayo_transicion": {
+    "media": 0.07814841,
+    "p95": 0.22975696,
+    "max": 0.4608285
+   }
+  }
+ },
+ {
+  "id": "BA01",
+  "paso": 0.083,
+  "comun": 53501,
+  "previo": {
+   "centros": 12274,
+   "area": 368.50000387,
+   "maxZ": 0.00000376,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 53501
+  },
+  "ensayo": {
+   "centros": 3930,
+   "area": 368.50000387,
+   "maxZ": 0.00000369,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 53501
+  },
+  "diferencias": {
+   "z": {
+    "media": 6e-7,
+    "p95": 0.00000266,
+    "max": 0.00000661
+   },
+   "angulo_grados": {
+    "media": 0.28135121,
+    "p95": 0.86445147,
+    "max": 5.4620786
+   },
+   "mayor_angulo": [
+    16.546299,
+    45.9209867
+   ],
+   "uv": {
+    "media": 2e-7,
+    "p95": 7.9e-7,
+    "max": 0.00000264
+   },
+   "tono": {
+    "media": 0.00113736,
+    "p95": 0.00511758,
+    "max": 0.0165343
+   },
+   "alfa": {
+    "media": 0.01789751,
+    "p95": 0.10441258,
+    "max": 0.34445726
+   },
+   "canal": null
+  },
+  "funcion": {
+   "previo": {
+    "media": 0.01827459,
+    "p95": 0.10952375,
+    "max": 0.35372262
+   },
+   "ensayo": {
+    "media": 0.03476814,
+    "p95": 0.17957861,
+    "max": 0.36083593
+   },
+   "muestras_en_transicion": 14509,
+   "previo_transicion": {
+    "media": 0.0527059,
+    "p95": 0.18146919,
+    "max": 0.35372262
+   },
+   "ensayo_transicion": {
+    "media": 0.09495683,
+    "p95": 0.24924444,
+    "max": 0.36083593
+   }
+  }
+ },
+ {
+  "id": "BA02",
+  "paso": 0.083,
+  "comun": 3370,
+  "previo": {
+   "centros": 1817,
+   "area": 23.27164002,
+   "maxZ": 0.00000365,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 3370
+  },
+  "ensayo": {
+   "centros": 477,
+   "area": 23.27164002,
+   "maxZ": 0.00000365,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 3370
+  },
+  "diferencias": {
+   "z": {
+    "media": 0.00000115,
+    "p95": 0.00000355,
+    "max": 0.00000616
+   },
+   "angulo_grados": {
+    "media": 0.35035346,
+    "p95": 0.96254861,
+    "max": 2.25811244
+   },
+   "mayor_angulo": [
+    35.968299,
+    16.6219867
+   ],
+   "uv": {
+    "media": 3.1e-7,
+    "p95": 8.9e-7,
+    "max": 0.00000165
+   },
+   "tono": {
+    "media": 0.00151219,
+    "p95": 0.0052728,
+    "max": 0.01209679
+   },
+   "alfa": {
+    "media": 0.11600232,
+    "p95": 0.37025359,
+    "max": 0.94544924
+   },
+   "canal": null
+  },
+  "funcion": {
+   "previo": {
+    "media": 0.1001114,
+    "p95": 0.35665759,
+    "max": 0.78068975
+   },
+   "ensayo": {
+    "media": 0.20412228,
+    "p95": 0.49497479,
+    "max": 0.94576461
+   },
+   "muestras_en_transicion": 1920,
+   "previo_transicion": {
+    "media": 0.1030709,
+    "p95": 0.3646214,
+    "max": 0.78068975
+   },
+   "ensayo_transicion": {
+    "media": 0.18313535,
+    "p95": 0.49762084,
+    "max": 0.90058024
+   }
+  }
+ },
+ {
+  "id": "J01",
+  "paso": 0.083,
+  "comun": 30734,
+  "previo": {
+   "centros": 2794,
+   "area": 211.70736818,
+   "maxZ": 0.00000865,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 30734
+  },
+  "ensayo": {
+   "centros": 1960,
+   "area": 211.70736818,
+   "maxZ": 0.00000865,
+   "solapes": 0,
+   "zero": 0,
+   "cuadricula": 30734
+  },
+  "diferencias": {
+   "z": {
+    "media": 2.1e-7,
+    "p95": 0.00000148,
+    "max": 0.00001395
+   },
+   "angulo_grados": {
+    "media": 1.10947631,
+    "p95": 5.73492798,
+    "max": 73.15156213
+   },
+   "mayor_angulo": [
+    -19.641701,
+    81.4449867
+   ],
+   "uv": {
+    "media": 1.8e-7,
+    "p95": 0.00000124,
+    "max": 0.00000787
+   },
+   "tono": {
+    "media": 0.00054722,
+    "p95": 0.00385122,
+    "max": 0.01841216
+   },
+   "alfa": null,
+   "canal": null
+  },
+  "funcion": {
+   "previo": null,
+   "ensayo": null,
+   "muestras_en_transicion": 0,
+   "previo_transicion": null,
+   "ensayo_transicion": null
+  }
+ }
+]

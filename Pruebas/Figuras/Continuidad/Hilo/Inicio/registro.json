@@ -1,0 +1,20 @@
+{
+  "motor": "14106b3659e45e4e5bb887e42486720e0a285d47bdd77428e0f66047d06d3995",
+  "figuras": "658253c7223c7929c9103e829de9e1c165eeb5d336fa6a64bb1d88c67e4c9657",
+  "medir": "6391af9fb2fe20a927caa4d6433dba043b7c3f36654e1c0df08a7098f932a489",
+  "guion": "c028605cd2916ef6d1bb589726d2b1af8f131371ec8a098906af1b2696538f96",
+  "hz": 60,
+  "divisor": 2,
+  "cada": 6,
+  "hasta": 84,
+  "lectura": true,
+  "ensayos": [
+    {
+      "caso": "espera",
+      "modo": "tercera",
+      "n": 15,
+      "ocultos": 0,
+      "sha256": "f489ef95a0df332bbc554482b308442fd2fd6fdbc5747f23d0b566052d7979e3"
+    }
+  ]
+}

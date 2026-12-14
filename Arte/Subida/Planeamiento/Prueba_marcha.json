@@ -1,0 +1,300 @@
+{
+ "node": "v24.22.3",
+ "fecha": "2026-12-14",
+ "sha256": {
+  "./Perfil_2.json": "567e74d713e916ee645775e0206f2b08818eaf2b73ae28ecc2cf3a914f381d1a",
+  "./Perfil_3.json": "65dfcae5d880fb551db74a598d1cdc5a8d5edd2fa6b1bebc681b15d02c496f99",
+  "./Tramo_alto.json": "1b64ee849f2a316a3cb88e8e233734cda288758d0ff36d699889d1839d8f3931",
+  "../Desembarco.json": "f64f56e62bf6aa2229561cd44fc300c267d1b1d4208472405ae2988a3447dfa8",
+  "../PiePretil.json": "4a4d64286d0d8ec36261f60ab35bdea62e9e7aa68861671c29307cd72a22fb88",
+  "../medicion_desembarco.json": "1b3c2434e39085aa6349a651e25425207bd0dc4f1e081ad9228e372737cd0476",
+  "../../Nube/suelo2025.json": "6e27eab72dc4c88cae7b9d4fc13fa7200ec1d586fee14f4e99e6b6c73fb74138",
+  "../../../PrototipoWeb/borde.js": "ac6fb8fc83a4ecf4bbe8e987f880308f54b915235bc386682c6481ce78d2585c",
+  "../../../PrototipoWeb/geo.js": "27a4c5dc484eb9881fd72c554a6de9817edfb989aabf85a59a1be6f362efd5a5",
+  "../../../PrototipoWeb/motor.js": "69dd3357d52798b380e4c83d421cbe7013d1058eade20393a700e2100daaf588",
+  "../../../PrototipoWeb/contornos.json": "f288714c2f286b6fc34704828643dc317725b23ef34cf6e57925f07035a5014b",
+  "../../../PrototipoWeb/control.json": "e71b01b925a689911ecfa1f44c44decba7fdbde695955098fa9b475a4146bcf2"
+ },
+ "metodo": "Tres procesos de World.step a 60 Hz. El primero carga el juego actual. En los otros se añade temporalmente una pieza a la lista en memoria de borde.js antes de generar celdas, caras y colisiones. Pruebas a pie y con solicitud de carrera, ambos sentidos y dos cámaras. Vehículos desactivados y árboles activos. Se incluyen controles del pórtico y de la vía lateral.",
+ "observacion": "Tiempos de CPU indicativos, con hardware compartido y sin renderizado. Cada paso comprende lógica, cámara e instrumentación. Ninguna prueba altera la partida.",
+ "archivo": "Marchas.json.gz",
+ "sha256_marchas": "cc7382aa303272f1807a7df879c0ecab466dd6ab06112414b9d10742c0049101",
+ "resultados": {
+  "actual": {
+   "grupos": {
+    "Subida": {
+     "n": 4,
+     "pasos": 17848,
+     "sin_acabar": 0,
+     "contactos": 0,
+     "camara_baja": 0,
+     "inversiones": 0,
+     "max_dz": 0.0164127,
+     "max_delta2_z": 0.0156438,
+     "max_camara_m": 0.0858608,
+     "p95_rms_delta2_z": 0.0005086
+    },
+    "portico": {
+     "n": 4,
+     "pasos": 5418,
+     "sin_acabar": 0,
+     "contactos": 0,
+     "camara_baja": 0,
+     "inversiones": 0,
+     "max_dz": 0.0033149,
+     "max_delta2_z": 0.0023218,
+     "max_camara_m": 0.0428144,
+     "p95_rms_delta2_z": 0.0001861
+    },
+    "lateral": {
+     "n": 4,
+     "pasos": 2276,
+     "sin_acabar": 2,
+     "contactos": 0,
+     "camara_baja": 0,
+     "inversiones": 0,
+     "max_dz": 0.0785931,
+     "max_delta2_z": 0.0701432,
+     "max_camara_m": 0.0927382,
+     "p95_rms_delta2_z": 0.0039265
+    },
+    "paralela": {
+     "n": 128,
+     "pasos": 52576,
+     "sin_acabar": 0,
+     "contactos": 0,
+     "camara_baja": 0,
+     "inversiones": 0,
+     "max_dz": 0.0224825,
+     "max_delta2_z": 0.0067689,
+     "max_camara_m": 0.1246012,
+     "p95_rms_delta2_z": 0.0012792
+    },
+    "cruce": {
+     "n": 120,
+     "pasos": 14340,
+     "sin_acabar": 0,
+     "contactos": 0,
+     "camara_baja": 0,
+     "inversiones": 0,
+     "max_dz": 0.0084423,
+     "max_delta2_z": 0.0057897,
+     "max_camara_m": 0.0667995,
+     "p95_rms_delta2_z": 0.0006374
+    }
+   },
+   "total": {
+    "n": 260,
+    "pasos": 92458,
+    "sin_acabar": 2,
+    "contactos": 0,
+    "camara_baja": 0,
+    "inversiones": 0,
+    "max_dz": 0.0785931,
+    "max_delta2_z": 0.0701432,
+    "max_camara_m": 0.1246012,
+    "p95_rms_delta2_z": 0.0011281
+   },
+   "controles": {
+    "consultas": 75625,
+    "centros": 0,
+    "error_centros_m": 0,
+    "alturaMin": 102.9484,
+    "alturaMax": 105.53
+   },
+   "rendimiento": {
+    "total_ms": 22907.347249,
+    "mediana_ms_paso_manual": 0.1021321,
+    "p95_ms_paso_manual": 0.4404876
+   }
+  },
+  "dos": {
+   "grupos": {
+    "Subida": {
+     "n": 4,
+     "pasos": 17848,
+     "sin_acabar": 0,
+     "contactos": 0,
+     "camara_baja": 0,
+     "inversiones": 0,
+     "max_dz": 0.0164127,
+     "max_delta2_z": 0.0156438,
+     "max_camara_m": 0.0858608,
+     "p95_rms_delta2_z": 0.0005086
+    },
+    "portico": {
+     "n": 4,
+     "pasos": 5418,
+     "sin_acabar": 0,
+     "contactos": 0,
+     "camara_baja": 0,
+     "inversiones": 0,
+     "max_dz": 0.0033149,
+     "max_delta2_z": 0.0023218,
+     "max_camara_m": 0.0428144,
+     "p95_rms_delta2_z": 0.0001861
+    },
+    "lateral": {
+     "n": 4,
+     "pasos": 2276,
+     "sin_acabar": 2,
+     "contactos": 0,
+     "camara_baja": 0,
+     "inversiones": 0,
+     "max_dz": 0.0785931,
+     "max_delta2_z": 0.0701432,
+     "max_camara_m": 0.0927382,
+     "p95_rms_delta2_z": 0.0039265
+    },
+    "paralela": {
+     "n": 128,
+     "pasos": 52576,
+     "sin_acabar": 0,
+     "contactos": 0,
+     "camara_baja": 0,
+     "inversiones": 0,
+     "max_dz": 0.0377352,
+     "max_delta2_z": 0.0129034,
+     "max_camara_m": 0.1246012,
+     "p95_rms_delta2_z": 0.0027433
+    },
+    "cruce": {
+     "n": 120,
+     "pasos": 14342,
+     "sin_acabar": 0,
+     "contactos": 0,
+     "camara_baja": 0,
+     "inversiones": 0,
+     "max_dz": 0.0113232,
+     "max_delta2_z": 0.0069262,
+     "max_camara_m": 0.0668652,
+     "p95_rms_delta2_z": 0.0010357
+    }
+   },
+   "total": {
+    "n": 260,
+    "pasos": 92460,
+    "sin_acabar": 2,
+    "contactos": 0,
+    "camara_baja": 0,
+    "inversiones": 0,
+    "max_dz": 0.0785931,
+    "max_delta2_z": 0.0701432,
+    "max_camara_m": 0.1246012,
+    "p95_rms_delta2_z": 0.002691
+   },
+   "controles": {
+    "consultas": 75625,
+    "centros": 898,
+    "error_centros_m": 1.4210854715202004e-14,
+    "alturaMin": 102.94840209960938,
+    "alturaMax": 105.52999877929688
+   },
+   "rendimiento": {
+    "total_ms": 27528.75703,
+    "mediana_ms_paso_manual": 0.1513944,
+    "p95_ms_paso_manual": 0.6221177
+   },
+   "respecto_actual": {
+    "cambios_en_fin": 0,
+    "recorridos_con_pasos_distintos": 26,
+    "cambio_posicion_final_max_m": 0.0598333,
+    "portico_y_lateral_identicos": true
+   }
+  },
+  "tres": {
+   "grupos": {
+    "Subida": {
+     "n": 4,
+     "pasos": 17848,
+     "sin_acabar": 0,
+     "contactos": 0,
+     "camara_baja": 0,
+     "inversiones": 0,
+     "max_dz": 0.0164127,
+     "max_delta2_z": 0.0156438,
+     "max_camara_m": 0.0858608,
+     "p95_rms_delta2_z": 0.0005086
+    },
+    "portico": {
+     "n": 4,
+     "pasos": 5418,
+     "sin_acabar": 0,
+     "contactos": 0,
+     "camara_baja": 0,
+     "inversiones": 0,
+     "max_dz": 0.0033149,
+     "max_delta2_z": 0.0023218,
+     "max_camara_m": 0.0428144,
+     "p95_rms_delta2_z": 0.0001861
+    },
+    "lateral": {
+     "n": 4,
+     "pasos": 2276,
+     "sin_acabar": 2,
+     "contactos": 0,
+     "camara_baja": 0,
+     "inversiones": 0,
+     "max_dz": 0.0785931,
+     "max_delta2_z": 0.0701432,
+     "max_camara_m": 0.0927382,
+     "p95_rms_delta2_z": 0.0039265
+    },
+    "paralela": {
+     "n": 128,
+     "pasos": 52576,
+     "sin_acabar": 0,
+     "contactos": 0,
+     "camara_baja": 0,
+     "inversiones": 0,
+     "max_dz": 0.0399067,
+     "max_delta2_z": 0.01415,
+     "max_camara_m": 0.1246012,
+     "p95_rms_delta2_z": 0.0028631
+    },
+    "cruce": {
+     "n": 120,
+     "pasos": 14346,
+     "sin_acabar": 0,
+     "contactos": 0,
+     "camara_baja": 0,
+     "inversiones": 0,
+     "max_dz": 0.012269,
+     "max_delta2_z": 0.0081836,
+     "max_camara_m": 0.0666301,
+     "p95_rms_delta2_z": 0.0012347
+    }
+   },
+   "total": {
+    "n": 260,
+    "pasos": 92464,
+    "sin_acabar": 2,
+    "contactos": 0,
+    "camara_baja": 0,
+    "inversiones": 0,
+    "max_dz": 0.0785931,
+    "max_delta2_z": 0.0701432,
+    "max_camara_m": 0.1246012,
+    "p95_rms_delta2_z": 0.00277
+   },
+   "controles": {
+    "consultas": 75625,
+    "centros": 2038,
+    "error_centros_m": 1.4210854715202004e-14,
+    "alturaMin": 102.94840234069902,
+    "alturaMax": 105.52999877929688
+   },
+   "rendimiento": {
+    "total_ms": 32517.352821,
+    "mediana_ms_paso_manual": 0.2654733,
+    "p95_ms_paso_manual": 0.6389637
+   },
+   "respecto_actual": {
+    "cambios_en_fin": 0,
+    "recorridos_con_pasos_distintos": 32,
+    "cambio_posicion_final_max_m": 0.0633334,
+    "portico_y_lateral_identicos": true
+   }
+  }
+ }
+}

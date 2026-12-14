@@ -1,0 +1,188 @@
+{
+  "Inicio": {
+    "ensayo_2025": {
+      "cota_inicial_m": 977.5052,
+      "cota_final_m": 979.719,
+      "cota_min_m": 975.8294,
+      "cota_max_m": 979.719,
+      "desnivel_m": 2.2138,
+      "pendiente_media_neta_pct": 1.184,
+      "longitud_muestreada_xyz_m": 187.4306,
+      "delta_max_mdt_bilineal_m": 2.2714
+    },
+    "longitud_planta_m": 187.02117,
+    "longitud_muestreada_xyz_m": 188.2449,
+    "cota_inicial_m": 977.2782,
+    "cota_final_m": 980.082,
+    "cota_min_m": 975.8418,
+    "cota_max_m": 980.082,
+    "desnivel_m": 2.8038,
+    "pendiente_media_neta_pct": 1.499,
+    "parte_mas_cercana": "Parte_0591",
+    "separacion_m": 0.0,
+    "punto_del_eje": [
+      -2.7985339292785,
+      76.29793434928717
+    ],
+    "punto_de_huella": [
+      -2.7985339292785,
+      76.29793434928717
+    ],
+    "delta_max_muestreo_m": 2.1403
+  },
+  "Subida": {
+    "ensayo_2025": {
+      "cota_inicial_m": 986.6312,
+      "cota_final_m": 1007.5164,
+      "cota_min_m": 986.6312,
+      "cota_max_m": 1007.5164,
+      "desnivel_m": 20.8852,
+      "pendiente_media_neta_pct": 22.498,
+      "longitud_muestreada_xyz_m": 95.5515,
+      "delta_max_mdt_bilineal_m": 1.0325
+    },
+    "longitud_planta_m": 92.82998,
+    "longitud_muestreada_xyz_m": 95.2335,
+    "cota_inicial_m": 986.4632,
+    "cota_final_m": 1006.7576,
+    "cota_min_m": 986.4632,
+    "cota_max_m": 1006.7576,
+    "desnivel_m": 20.2944,
+    "pendiente_media_neta_pct": 21.862,
+    "parte_mas_cercana": "Parte_0535",
+    "separacion_m": 0.21338,
+    "punto_del_eje": [
+      21.29,
+      2.07
+    ],
+    "punto_de_huella": [
+      21.379791228838947,
+      2.2635700360397424
+    ],
+    "delta_max_muestreo_m": 1.1952
+  },
+  "Enlace": {
+    "ensayo_2025": {
+      "cota_inicial_m": 977.5052,
+      "cota_final_m": 986.6312,
+      "cota_min_m": 977.5052,
+      "cota_max_m": 986.6312,
+      "desnivel_m": 9.126,
+      "pendiente_media_neta_pct": 13.082,
+      "longitud_muestreada_xyz_m": 71.1185,
+      "delta_max_mdt_bilineal_m": 1.1774
+    },
+    "longitud_planta_m": 69.75954,
+    "longitud_muestreada_xyz_m": 70.9323,
+    "cota_inicial_m": 977.2782,
+    "cota_final_m": 986.4632,
+    "cota_min_m": 977.1386,
+    "cota_max_m": 986.573,
+    "desnivel_m": 9.185,
+    "pendiente_media_neta_pct": 13.167,
+    "parte_mas_cercana": "Parte_0535",
+    "separacion_m": 0.21338,
+    "punto_del_eje": [
+      21.29,
+      2.07
+    ],
+    "punto_de_huella": [
+      21.379791228838947,
+      2.2635700360397424
+    ],
+    "delta_max_muestreo_m": 1.1974
+  },
+  "Barbacana": {
+    "ensayo_2025": {
+      "cota_inicial_m": 979.018,
+      "cota_final_m": 975.9008,
+      "cota_min_m": 975.8294,
+      "cota_max_m": 979.018,
+      "desnivel_m": -3.1172,
+      "pendiente_media_neta_pct": -3.288,
+      "longitud_muestreada_xyz_m": 94.937,
+      "delta_max_mdt_bilineal_m": 2.2715
+    },
+    "longitud_planta_m": 94.81514,
+    "longitud_muestreada_xyz_m": 95.4826,
+    "cota_inicial_m": 979.0,
+    "cota_final_m": 975.8418,
+    "cota_min_m": 975.8418,
+    "cota_max_m": 979.0,
+    "desnivel_m": -3.1582,
+    "pendiente_media_neta_pct": -3.331,
+    "parte_mas_cercana": "Parte_0817",
+    "separacion_m": 0.70171,
+    "punto_del_eje": [
+      51.76549442545801,
+      -7.870276205949913
+    ],
+    "punto_de_huella": [
+      52.46,
+      -7.77
+    ],
+    "delta_max_muestreo_m": 2.1408
+  },
+  "Museo": {
+    "ensayo_2025": {
+      "cota_inicial_m": 979.719,
+      "cota_final_m": 980.83,
+      "cota_min_m": 979.719,
+      "cota_max_m": 980.8373,
+      "desnivel_m": 1.111,
+      "pendiente_media_neta_pct": 4.821,
+      "longitud_muestreada_xyz_m": 23.0805,
+      "delta_max_mdt_bilineal_m": 0.6536
+    },
+    "longitud_planta_m": 23.04325,
+    "longitud_muestreada_xyz_m": 23.1212,
+    "cota_inicial_m": 980.082,
+    "cota_final_m": 980.9173,
+    "cota_min_m": 980.082,
+    "cota_max_m": 981.0089,
+    "desnivel_m": 0.8353,
+    "pendiente_media_neta_pct": 3.625,
+    "parte_mas_cercana": "Parte_0566",
+    "separacion_m": 1.68603,
+    "punto_del_eje": [
+      -21.453257235849826,
+      102.37939479981624
+    ],
+    "punto_de_huella": [
+      -22.86,
+      101.45
+    ],
+    "delta_max_muestreo_m": 0.7324
+  },
+  "Plaza": {
+    "ensayo_2025": {
+      "cota_inicial_m": 978.9592,
+      "cota_final_m": 979.422,
+      "cota_min_m": 978.9592,
+      "cota_max_m": 979.4307,
+      "desnivel_m": 0.4628,
+      "pendiente_media_neta_pct": 1.621,
+      "longitud_muestreada_xyz_m": 28.5548,
+      "delta_max_mdt_bilineal_m": 0.4307
+    },
+    "longitud_planta_m": 28.54603,
+    "longitud_muestreada_xyz_m": 28.546,
+    "cota_inicial_m": 979.0,
+    "cota_final_m": 979.0,
+    "cota_min_m": 979.0,
+    "cota_max_m": 979.0,
+    "desnivel_m": 0.0,
+    "pendiente_media_neta_pct": 0.0,
+    "parte_mas_cercana": "Parte_0540",
+    "separacion_m": 2.4923,
+    "punto_del_eje": [
+      51.42,
+      -16.65
+    ],
+    "punto_de_huella": [
+      49.07267426178451,
+      -15.812385901106866
+    ],
+    "delta_max_muestreo_m": 0.0
+  }
+}

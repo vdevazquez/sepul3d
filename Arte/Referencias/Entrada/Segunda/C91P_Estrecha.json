@@ -1,0 +1,40 @@
+{
+  "escena_sha256": "e0d3bbd4aecb204ee17c4d7a5ad5d8e8e7644d502832fe6c964ed4c363509219",
+  "nodos_sha256": "eae18ebc3c071a99d6ea8256347c16e3794148eaaa55b487eb5cec2b2e1cba4f",
+  "bpy": "4.3.2",
+  "camara": "C91 · Alzado occidental del Conde",
+  "posicion": [
+    -55.25,
+    -55.997074127197266,
+    76.94500732421875
+  ],
+  "angulo": [
+    1.4137166738510132,
+    -1.0398454719506844e-07,
+    -0.7558211088180542
+  ],
+  "sensor": 36.0,
+  "focal": 11.800000190734863,
+  "nota": "Vista de control con cámara fija. En la segunda toma se elevan vértices del terreno según el ensayo de 2018. Ambas tomas se emiten en memoria sin guardar el .blend.",
+  "porcentaje": 75,
+  "samples": 4,
+  "cambios": [
+    {
+      "objeto": "Rasante de ensayo · 2025 y MDT05",
+      "n": 229,
+      "maximo_m": 0.705664,
+      "minimo_m": 0.0
+    },
+    {
+      "objeto": "Rasante de ensayo · 2025 y MDT05",
+      "n": 6,
+      "maximo_m": 0.0,
+      "minimo_m": -2.264446
+    }
+  ],
+  "archivos": {
+    "C91P_Estrecha.png": "d792fe2738ce6cb7955b0acfa5105cc0b6458024bf713346021ca6f0fd776e21"
+  },
+  "esquina_sha256": "2c4994591ac21bcd8414e256a40c9218173f15e3d56f12d4b1390d432017613e",
+  "nota_esquina": "Prueba del encuentro con otros 6 nodos en el contacto suroeste. Descenso interior provisional, pendiente de comprobar la contención."
+}

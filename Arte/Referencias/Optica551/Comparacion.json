@@ -1,0 +1,859 @@
+{
+  "atribucion": "Rastrojo, 11/10/2025, Casa consistorial de Sepúlveda. Interpretación exterior y controles CC BY-SA 4.0.",
+  "aviso": "Los 23 puntos modificados se miden contra la misma vista que orientó el diseño. Es un ajuste interno del encuadre. F05 usa 1280 × 721 y el modelo de cámara sin distorsión.",
+  "sha256_anterior": "6d426ba0f873b4b9812f802baaf6a2219935b134d2573b5181802cf19648f4ee",
+  "sha256_propuesta": "33588975fd3510a38d23c363dc5f60cef0394e3590253109ab2100b3f808ca13",
+  "sha256_mobiliario": "c70b7aa51e9342e1904dc3cc90c8e7846ec61f803f89dc71120f7ab686a7d380",
+  "alcance": [
+    {
+      "triangulos": 30536,
+      "triangulos_sin_correspondencia": 9032,
+      "region_s_d_z_ajustada_min": [
+        1.3975,
+        -0.0807,
+        77.954
+      ],
+      "region_s_d_z_ajustada_max": [
+        13.304,
+        0.997,
+        84.1004
+      ],
+      "min_z_mas_alla_de_226_mm": 80.194
+    },
+    {
+      "triangulos": 38624,
+      "triangulos_sin_correspondencia": 17120,
+      "region_s_d_z_ajustada_min": [
+        1.3975,
+        -0.0748,
+        77.954
+      ],
+      "region_s_d_z_ajustada_max": [
+        13.304,
+        1.021,
+        83.921
+      ],
+      "min_z_mas_alla_de_226_mm": 80.142
+    }
+  ],
+  "distancia_mayor_de_ancla_al_glb_mm": [
+    3.001,
+    0.004
+  ],
+  "diez_huecos_sin_cambios": true,
+  "todos_exteriores": {
+    "anterior": {
+      "n": 43,
+      "mediana_p95_max": [
+        9.18,
+        22.015,
+        30.791
+      ]
+    },
+    "propuesta": {
+      "n": 43,
+      "mediana_p95_max": [
+        2.361,
+        19.343,
+        30.791
+      ]
+    }
+  },
+  "modificados": {
+    "anterior": {
+      "n": 23,
+      "mediana_p95_max": [
+        10.097,
+        21.388,
+        25.342
+      ]
+    },
+    "propuesta": {
+      "n": 23,
+      "mediana_p95_max": [
+        1.451,
+        4.923,
+        5.38
+      ]
+    }
+  },
+  "sin_cambio": {
+    "anterior": {
+      "n": 20,
+      "mediana_p95_max": [
+        4.467,
+        22.336,
+        30.791
+      ]
+    },
+    "propuesta": {
+      "n": 20,
+      "mediana_p95_max": [
+        4.467,
+        22.336,
+        30.791
+      ]
+    }
+  },
+  "grupos": {
+    "balcon": {
+      "anterior": {
+        "n": 8,
+        "mediana_p95_max": [
+          10.959,
+          14.961,
+          15.625
+        ]
+      },
+      "propuesta": {
+        "n": 8,
+        "mediana_p95_max": [
+          3.096,
+          5.233,
+          5.38
+        ]
+      }
+    },
+    "faroles": {
+      "anterior": {
+        "n": 6,
+        "mediana_p95_max": [
+          8.571,
+          11.752,
+          12.546
+        ]
+      },
+      "propuesta": {
+        "n": 6,
+        "mediana_p95_max": [
+          1.016,
+          1.773,
+          1.881
+        ]
+      }
+    },
+    "heraldica": {
+      "anterior": {
+        "n": 4,
+        "mediana_p95_max": [
+          9.066,
+          11.384,
+          11.421
+        ]
+      },
+      "propuesta": {
+        "n": 4,
+        "mediana_p95_max": [
+          1.446,
+          2.191,
+          2.315
+        ]
+      }
+    },
+    "mastiles": {
+      "anterior": {
+        "n": 3,
+        "mediana_p95_max": [
+          22.028,
+          25.011,
+          25.342
+        ]
+      },
+      "propuesta": {
+        "n": 3,
+        "mediana_p95_max": [
+          1.554,
+          1.96,
+          2.005
+        ]
+      }
+    },
+    "tiestos": {
+      "anterior": {
+        "n": 2,
+        "mediana_p95_max": [
+          10.797,
+          11.426,
+          11.496
+        ]
+      },
+      "propuesta": {
+        "n": 2,
+        "mediana_p95_max": [
+          0.788,
+          1.161,
+          1.203
+        ]
+      }
+    }
+  },
+  "anclas": [
+    {
+      "nombre": "coronacion_I",
+      "medido_px": [
+        295.04,
+        332.02
+      ],
+      "anterior_px": [
+        291.33,
+        344.0
+      ],
+      "propuesta_px": [
+        294.62,
+        333.41
+      ],
+      "posicion_previa": [
+        3.217,
+        0.563,
+        80.998
+      ],
+      "posicion_propuesta": [
+        3.25,
+        0.563,
+        81.13
+      ],
+      "errores_px": [
+        12.546,
+        1.451
+      ]
+    },
+    {
+      "nombre": "coronacion_D",
+      "medido_px": [
+        951.04,
+        332.66
+      ],
+      "anterior_px": [
+        950.2,
+        342.0
+      ],
+      "propuesta_px": [
+        951.22,
+        331.89
+      ],
+      "posicion_previa": [
+        11.484,
+        0.563,
+        80.998
+      ],
+      "posicion_propuesta": [
+        11.507,
+        0.563,
+        81.13
+      ],
+      "errores_px": [
+        9.373,
+        0.795
+      ]
+    },
+    {
+      "nombre": "centro_cubierta_I",
+      "medido_px": [
+        293.44,
+        353.14
+      ],
+      "anterior_px": [
+        290.48,
+        360.53
+      ],
+      "propuesta_px": [
+        293.56,
+        354.22
+      ],
+      "posicion_previa": [
+        3.217,
+        0.563,
+        80.793
+      ],
+      "posicion_propuesta": [
+        3.25,
+        0.563,
+        80.871
+      ],
+      "errores_px": [
+        7.962,
+        1.087
+      ]
+    },
+    {
+      "nombre": "centro_cubierta_D",
+      "medido_px": [
+        953.92,
+        353.14
+      ],
+      "anterior_px": [
+        951.34,
+        357.76
+      ],
+      "propuesta_px": [
+        952.66,
+        351.75
+      ],
+      "posicion_previa": [
+        11.484,
+        0.563,
+        80.793
+      ],
+      "posicion_propuesta": [
+        11.507,
+        0.563,
+        80.871
+      ],
+      "errores_px": [
+        5.296,
+        1.881
+      ]
+    },
+    {
+      "nombre": "apoyo_inferior_I",
+      "medido_px": [
+        308.8,
+        425.78
+      ],
+      "anterior_px": [
+        300.4,
+        429.49
+      ],
+      "propuesta_px": [
+        307.87,
+        425.62
+      ],
+      "posicion_previa": [
+        3.217,
+        0.084,
+        79.988
+      ],
+      "posicion_propuesta": [
+        3.307,
+        0.084,
+        80.036
+      ],
+      "errores_px": [
+        9.18,
+        0.944
+      ]
+    },
+    {
+      "nombre": "apoyo_inferior_D",
+      "medido_px": [
+        937.6,
+        420.34
+      ],
+      "anterior_px": [
+        940.44,
+        423.76
+      ],
+      "propuesta_px": [
+        937.82,
+        420.15
+      ],
+      "posicion_previa": [
+        11.484,
+        0.084,
+        79.988
+      ],
+      "posicion_propuesta": [
+        11.452,
+        0.084,
+        80.036
+      ],
+      "errores_px": [
+        4.441,
+        0.294
+      ]
+    },
+    {
+      "nombre": "pasamanos_I",
+      "medido_px": [
+        518.08,
+        268.66
+      ],
+      "anterior_px": [
+        518.29,
+        254.93
+      ],
+      "propuesta_px": [
+        517.63,
+        265.87
+      ],
+      "posicion_previa": [
+        5.985,
+        0.757,
+        82.078
+      ],
+      "posicion_propuesta": [
+        5.978,
+        0.757,
+        81.938
+      ],
+      "errores_px": [
+        13.727,
+        2.826
+      ]
+    },
+    {
+      "nombre": "pasamanos_D",
+      "medido_px": [
+        745.6,
+        268.98
+      ],
+      "anterior_px": [
+        737.49,
+        255.63
+      ],
+      "propuesta_px": [
+        743.43,
+        266.41
+      ],
+      "posicion_previa": [
+        8.731,
+        0.757,
+        82.078
+      ],
+      "posicion_propuesta": [
+        8.802,
+        0.757,
+        81.938
+      ],
+      "errores_px": [
+        15.625,
+        3.365
+      ]
+    },
+    {
+      "nombre": "borde_superior_I",
+      "medido_px": [
+        510.4,
+        349.3
+      ],
+      "anterior_px": [
+        506.93,
+        336.05
+      ],
+      "propuesta_px": [
+        507.42,
+        344.82
+      ],
+      "posicion_previa": [
+        5.864,
+        0.84,
+        81.038
+      ],
+      "posicion_propuesta": [
+        5.871,
+        0.84,
+        80.93
+      ],
+      "errores_px": [
+        13.695,
+        5.38
+      ]
+    },
+    {
+      "nombre": "borde_superior_D",
+      "medido_px": [
+        751.36,
+        348.98
+      ],
+      "anterior_px": [
+        751.03,
+        335.43
+      ],
+      "propuesta_px": [
+        750.77,
+        344.06
+      ],
+      "posicion_previa": [
+        8.852,
+        0.84,
+        81.038
+      ],
+      "posicion_propuesta": [
+        8.845,
+        0.84,
+        80.93
+      ],
+      "errores_px": [
+        13.552,
+        4.96
+      ]
+    },
+    {
+      "nombre": "borde_inferior_I",
+      "medido_px": [
+        513.28,
+        373.62
+      ],
+      "anterior_px": [
+        507.79,
+        367.31
+      ],
+      "propuesta_px": [
+        509.58,
+        370.9
+      ],
+      "posicion_previa": [
+        5.875,
+        0.805,
+        80.66
+      ],
+      "posicion_propuesta": [
+        5.897,
+        0.805,
+        80.616
+      ],
+      "errores_px": [
+        8.366,
+        4.59
+      ]
+    },
+    {
+      "nombre": "borde_inferior_D",
+      "medido_px": [
+        748.48,
+        372.34
+      ],
+      "anterior_px": [
+        750.66,
+        366.16
+      ],
+      "propuesta_px": [
+        749.01,
+        369.71
+      ],
+      "posicion_previa": [
+        8.841,
+        0.805,
+        80.66
+      ],
+      "posicion_propuesta": [
+        8.819,
+        0.805,
+        80.616
+      ],
+      "errores_px": [
+        6.55,
+        2.683
+      ]
+    },
+    {
+      "nombre": "pie_mensula_I",
+      "medido_px": [
+        527.36,
+        445.94
+      ],
+      "anterior_px": [
+        526.79,
+        441.0
+      ],
+      "propuesta_px": [
+        526.76,
+        445.1
+      ],
+      "posicion_previa": [
+        6.063,
+        0.16,
+        79.81
+      ],
+      "posicion_propuesta": [
+        6.063,
+        0.16,
+        79.758
+      ],
+      "errores_px": [
+        4.975,
+        1.026
+      ]
+    },
+    {
+      "nombre": "pie_mensula_D",
+      "medido_px": [
+        729.92,
+        443.7
+      ],
+      "anterior_px": [
+        729.09,
+        438.99
+      ],
+      "propuesta_px": [
+        729.21,
+        443.04
+      ],
+      "posicion_previa": [
+        8.653,
+        0.16,
+        79.81
+      ],
+      "posicion_propuesta": [
+        8.653,
+        0.16,
+        79.758
+      ],
+      "errores_px": [
+        4.78,
+        0.968
+      ]
+    },
+    {
+      "nombre": "sup_escudo_I",
+      "medido_px": [
+        514.56,
+        187.7
+      ],
+      "anterior_px": [
+        516.0,
+        180.89
+      ],
+      "propuesta_px": [
+        515.94,
+        187.14
+      ],
+      "posicion_previa": [
+        5.886,
+        0.052,
+        83.31
+      ],
+      "posicion_propuesta": [
+        5.886,
+        0.052,
+        83.222
+      ],
+      "errores_px": [
+        6.958,
+        1.49
+      ]
+    },
+    {
+      "nombre": "sup_escudo_D",
+      "medido_px": [
+        733.76,
+        188.66
+      ],
+      "anterior_px": [
+        732.97,
+        182.7
+      ],
+      "propuesta_px": [
+        733.17,
+        188.86
+      ],
+      "posicion_previa": [
+        8.83,
+        0.052,
+        83.31
+      ],
+      "posicion_propuesta": [
+        8.83,
+        0.052,
+        83.222
+      ],
+      "errores_px": [
+        6.008,
+        0.628
+      ]
+    },
+    {
+      "nombre": "inf_escudo_I",
+      "medido_px": [
+        514.56,
+        260.98
+      ],
+      "anterior_px": [
+        515.34,
+        249.83
+      ],
+      "propuesta_px": [
+        515.25,
+        259.76
+      ],
+      "posicion_previa": [
+        5.886,
+        0.052,
+        82.351
+      ],
+      "posicion_propuesta": [
+        5.886,
+        0.052,
+        82.215
+      ],
+      "errores_px": [
+        11.175,
+        1.402
+      ]
+    },
+    {
+      "nombre": "inf_escudo_D",
+      "medido_px": [
+        733.76,
+        261.94
+      ],
+      "anterior_px": [
+        735.15,
+        250.6
+      ],
+      "propuesta_px": [
+        735.47,
+        260.38
+      ],
+      "posicion_previa": [
+        8.83,
+        0.052,
+        82.351
+      ],
+      "posicion_propuesta": [
+        8.83,
+        0.052,
+        82.215
+      ],
+      "errores_px": [
+        11.421,
+        2.315
+      ]
+    },
+    {
+      "nombre": "maceta_I",
+      "medido_px": [
+        534.4,
+        327.22
+      ],
+      "anterior_px": [
+        540.84,
+        319.45
+      ],
+      "propuesta_px": [
+        534.08,
+        327.03
+      ],
+      "posicion_previa": [
+        6.254,
+        0.523,
+        81.309
+      ],
+      "posicion_propuesta": [
+        6.17,
+        0.523,
+        81.212
+      ],
+      "errores_px": [
+        10.097,
+        0.373
+      ]
+    },
+    {
+      "nombre": "maceta_D",
+      "medido_px": [
+        723.2,
+        327.54
+      ],
+      "anterior_px": [
+        715.28,
+        319.21
+      ],
+      "propuesta_px": [
+        722.36,
+        326.67
+      ],
+      "posicion_previa": [
+        8.462,
+        0.523,
+        81.309
+      ],
+      "posicion_propuesta": [
+        8.55,
+        0.523,
+        81.212
+      ],
+      "errores_px": [
+        11.496,
+        1.203
+      ]
+    },
+    {
+      "nombre": "asta_I",
+      "medido_px": [
+        522.24,
+        127.22
+      ],
+      "anterior_px": [
+        511.09,
+        108.22
+      ],
+      "propuesta_px": [
+        520.5,
+        126.23
+      ],
+      "posicion_previa": [
+        5.896,
+        0.959,
+        83.916
+      ],
+      "posicion_propuesta": [
+        6.015,
+        0.959,
+        83.679
+      ],
+      "errores_px": [
+        22.028,
+        2.005
+      ]
+    },
+    {
+      "nombre": "asta_C",
+      "medido_px": [
+        597.76,
+        109.62
+      ],
+      "anterior_px": [
+        619.17,
+        96.05
+      ],
+      "propuesta_px": [
+        597.4,
+        109.01
+      ],
+      "posicion_previa": [
+        7.251,
+        0.959,
+        84.099
+      ],
+      "posicion_propuesta": [
+        6.975,
+        0.959,
+        83.921
+      ],
+      "errores_px": [
+        25.342,
+        0.71
+      ]
+    },
+    {
+      "nombre": "asta_D",
+      "medido_px": [
+        734.08,
+        120.5
+      ],
+      "anterior_px": [
+        725.94,
+        112.37
+      ],
+      "propuesta_px": [
+        732.88,
+        119.51
+      ],
+      "posicion_previa": [
+        8.606,
+        0.959,
+        83.899
+      ],
+      "posicion_propuesta": [
+        8.692,
+        0.959,
+        83.804
+      ],
+      "errores_px": [
+        11.504,
+        1.554
+      ]
+    }
+  ]
+}

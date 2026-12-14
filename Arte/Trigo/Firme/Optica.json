@@ -1,0 +1,629 @@
+{
+  "titulo": "Casa consistorial de Sepúlveda. Rastrojo, 11/10/2025. Lectura geométrica de una fotografía, CC BY-SA 4.0.",
+  "referencia": {
+    "archivo": "Fotografias/casa.jpg",
+    "titulo": "Casa consistorial de Sepúlveda",
+    "autor": "Rastrojo",
+    "fecha_ficha": "2025-10-11",
+    "origen": "https://commons.wikimedia.org/wiki/File:Casa_consistorial_de_Sep%C3%BAlveda.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "condiciones": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "ancho_px": "1280",
+    "alto_px": "721",
+    "sha256": "a938aeac1850ba4e84232c2340f5bf701b5806cef3ed709c9521024e35590d20",
+    "modificacion": "Miniatura de Wikimedia Commons, sin retoque",
+    "lectura": "Plaza del Trigo 1. Cinco ejes, balconeras, banco a cada lado, dos jardineras y dos apliques. Ver Trigo.csv."
+  },
+  "original": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Casa_consistorial_de_Sep%C3%BAlveda.jpg",
+  "original_sha256": "4c917b5303901d850bca1adf1733e4653ebc4df40db92658f1ed80254482d9b7",
+  "exif": {
+    "fecha": "2025:10:11 18:35:25",
+    "focal_mm": 5.4,
+    "equivalente_35_mm": 23,
+    "ancho": 4000,
+    "alto": 2252
+  },
+  "nota": "La focal nominal supone anchura de captura 4:3 y recorte vertical. No se conoce el recorte exacto. Los valores de error son mediana, p95 y máximo. Las 40 esquinas y los elementos de contraste salen de la misma vista. No hay validación exterior de la pose ni de los huecos.",
+  "nominal": {
+    "pose": [
+      28.903737730514692,
+      -35.946784579418136,
+      79.11091490198538,
+      -2.6062158326959484,
+      0.1570352092113431,
+      0.013648929019641856
+    ],
+    "focal_px": 850.5403008786845,
+    "focal_sensor_36_mm": 23.921445962213003,
+    "altura_m": 1.779850593573741,
+    "angulo_local": [
+      -149.3251677136513,
+      8.997454722763868,
+      0.7820260276991107
+    ],
+    "ajuste_px": [
+      1.848,
+      4.129,
+      5.535
+    ],
+    "control_px": [
+      15.82,
+      27.196,
+      31.53
+    ],
+    "controles": [
+      {
+        "nombre": "remate_farol_izquierdo",
+        "xyz_m": [
+          37.78905,
+          -42.60415,
+          80.998
+        ],
+        "uv_medidos": [
+          294.7,
+          331.7
+        ],
+        "uv_malla": [
+          291.33,
+          344.0
+        ],
+        "error_px": 12.76
+      },
+      {
+        "nombre": "remate_farol_derecho",
+        "xyz_m": [
+          30.93846,
+          -47.23155,
+          80.998
+        ],
+        "uv_medidos": [
+          951.7,
+          332.3
+        ],
+        "uv_malla": [
+          950.2,
+          342.0
+        ],
+        "error_px": 9.81
+      },
+      {
+        "nombre": "balcon_superior_izquierdo",
+        "xyz_m": [
+          35.38671,
+          -43.99276,
+          82.078
+        ],
+        "uv_medidos": [
+          509,
+          267
+        ],
+        "uv_malla": [
+          518.29,
+          254.93
+        ],
+        "error_px": 15.23
+      },
+      {
+        "nombre": "balcon_superior_derecho",
+        "xyz_m": [
+          33.11119,
+          -45.52982,
+          82.078
+        ],
+        "uv_medidos": [
+          747,
+          269
+        ],
+        "uv_malla": [
+          737.49,
+          255.63
+        ],
+        "error_px": 16.41
+      },
+      {
+        "nombre": "asiento_izquierdo",
+        "xyz_m": [
+          37.86651,
+          -42.75457,
+          77.7097
+        ],
+        "uv_medidos": [
+          303,
+          629
+        ],
+        "uv_malla": [
+          283.94,
+          619.92
+        ],
+        "error_px": 21.11
+      },
+      {
+        "nombre": "asiento_derecho",
+        "xyz_m": [
+          31.04247,
+          -47.36766,
+          77.63935
+        ],
+        "uv_medidos": [
+          965,
+          614
+        ],
+        "uv_malla": [
+          962.78,
+          610.75
+        ],
+        "error_px": 3.94
+      },
+      {
+        "nombre": "jardinera_izquierda",
+        "xyz_m": [
+          35.9761,
+          -43.67549,
+          77.76006
+        ],
+        "uv_medidos": [
+          474,
+          630
+        ],
+        "uv_malla": [
+          458.0,
+          615.04
+        ],
+        "error_px": 21.9
+      },
+      {
+        "nombre": "jardinera_derecha",
+        "xyz_m": [
+          32.68012,
+          -45.88495,
+          77.7279
+        ],
+        "uv_medidos": [
+          791,
+          623
+        ],
+        "uv_malla": [
+          794.52,
+          610.58
+        ],
+        "error_px": 12.91
+      },
+      {
+        "nombre": "canalon_izquierdo",
+        "xyz_m": [
+          40.58079,
+          -41.07922,
+          84.739
+        ],
+        "uv_medidos": [
+          50.2,
+          55.1
+        ],
+        "uv_malla": [
+          65.66,
+          66.76
+        ],
+        "error_px": 19.37
+      },
+      {
+        "nombre": "canalon_derecho",
+        "xyz_m": [
+          28.51223,
+          -49.23123,
+          84.739
+        ],
+        "uv_medidos": [
+          1170,
+          76
+        ],
+        "uv_malla": [
+          1139.44,
+          83.78
+        ],
+        "error_px": 31.53
+      }
+    ]
+  },
+  "sensibilidad": [
+    {
+      "pose": [
+        29.150535291205188,
+        -36.4264418091087,
+        79.26488035786488,
+        -2.603400009606643,
+        0.15059470948189474,
+        0.012996396082886537
+      ],
+      "focal_px": 808.0132858347503,
+      "focal_sensor_36_mm": 22.725373664102353,
+      "altura_m": 1.934880357864884,
+      "angulo_local": [
+        -149.16383293477864,
+        8.62844127031133,
+        0.7446386444297538
+      ],
+      "ajuste_px": [
+        1.873,
+        3.884,
+        5.263
+      ],
+      "control_px": [
+        15.68,
+        26.868,
+        31.13
+      ],
+      "controles": [
+        {
+          "nombre": "remate_farol_izquierdo",
+          "xyz_m": [
+            37.78905,
+            -42.60415,
+            80.998
+          ],
+          "uv_medidos": [
+            294.7,
+            331.7
+          ],
+          "uv_malla": [
+            290.34,
+            344.25
+          ],
+          "error_px": 13.28
+        },
+        {
+          "nombre": "remate_farol_derecho",
+          "xyz_m": [
+            30.93846,
+            -47.23155,
+            80.998
+          ],
+          "uv_medidos": [
+            951.7,
+            332.3
+          ],
+          "uv_malla": [
+            950.86,
+            342.12
+          ],
+          "error_px": 9.85
+        },
+        {
+          "nombre": "balcon_superior_izquierdo",
+          "xyz_m": [
+            35.38671,
+            -43.99276,
+            82.078
+          ],
+          "uv_medidos": [
+            509,
+            267
+          ],
+          "uv_malla": [
+            517.81,
+            254.85
+          ],
+          "error_px": 15.0
+        },
+        {
+          "nombre": "balcon_superior_derecho",
+          "xyz_m": [
+            33.11119,
+            -45.52982,
+            82.078
+          ],
+          "uv_medidos": [
+            747,
+            269
+          ],
+          "uv_malla": [
+            737.73,
+            255.51
+          ],
+          "error_px": 16.36
+        },
+        {
+          "nombre": "asiento_izquierdo",
+          "xyz_m": [
+            37.86651,
+            -42.75457,
+            77.7097
+          ],
+          "uv_medidos": [
+            303,
+            629
+          ],
+          "uv_malla": [
+            282.9,
+            620.94
+          ],
+          "error_px": 21.66
+        },
+        {
+          "nombre": "asiento_derecho",
+          "xyz_m": [
+            31.04247,
+            -47.36766,
+            77.63935
+          ],
+          "uv_medidos": [
+            965,
+            614
+          ],
+          "uv_malla": [
+            963.23,
+            611.58
+          ],
+          "error_px": 3.0
+        },
+        {
+          "nombre": "jardinera_izquierda",
+          "xyz_m": [
+            35.9761,
+            -43.67549,
+            77.76006
+          ],
+          "uv_medidos": [
+            474,
+            630
+          ],
+          "uv_malla": [
+            456.99,
+            616.6
+          ],
+          "error_px": 21.66
+        },
+        {
+          "nombre": "jardinera_derecha",
+          "xyz_m": [
+            32.68012,
+            -45.88495,
+            77.7279
+          ],
+          "uv_medidos": [
+            791,
+            623
+          ],
+          "uv_malla": [
+            794.8,
+            612.05
+          ],
+          "error_px": 11.59
+        },
+        {
+          "nombre": "canalon_izquierdo",
+          "xyz_m": [
+            40.58079,
+            -41.07922,
+            84.739
+          ],
+          "uv_medidos": [
+            50.2,
+            55.1
+          ],
+          "uv_malla": [
+            65.54,
+            66.54
+          ],
+          "error_px": 19.13
+        },
+        {
+          "nombre": "canalon_derecho",
+          "xyz_m": [
+            28.51223,
+            -49.23123,
+            84.739
+          ],
+          "uv_medidos": [
+            1170,
+            76
+          ],
+          "uv_malla": [
+            1139.77,
+            83.44
+          ],
+          "error_px": 31.13
+        }
+      ]
+    },
+    {
+      "pose": [
+        28.66056866529375,
+        -35.466968727463254,
+        78.95469469843394,
+        -2.6090278612572604,
+        0.1630824557041709,
+        0.014309600481482452
+      ],
+      "focal_px": 893.0673159226188,
+      "focal_sensor_36_mm": 25.117518260323656,
+      "altura_m": 1.6127128220817326,
+      "angulo_local": [
+        -149.48628508208472,
+        9.34393642447819,
+        0.8198797141073152
+      ],
+      "ajuste_px": [
+        1.952,
+        4.375,
+        5.828
+      ],
+      "control_px": [
+        15.955,
+        27.524,
+        31.84
+      ],
+      "controles": [
+        {
+          "nombre": "remate_farol_izquierdo",
+          "xyz_m": [
+            37.78905,
+            -42.60415,
+            80.998
+          ],
+          "uv_medidos": [
+            294.7,
+            331.7
+          ],
+          "uv_malla": [
+            292.21,
+            343.78
+          ],
+          "error_px": 12.33
+        },
+        {
+          "nombre": "remate_farol_derecho",
+          "xyz_m": [
+            30.93846,
+            -47.23155,
+            80.998
+          ],
+          "uv_medidos": [
+            951.7,
+            332.3
+          ],
+          "uv_malla": [
+            949.64,
+            341.89
+          ],
+          "error_px": 9.81
+        },
+        {
+          "nombre": "balcon_superior_izquierdo",
+          "xyz_m": [
+            35.38671,
+            -43.99276,
+            82.078
+          ],
+          "uv_medidos": [
+            509,
+            267
+          ],
+          "uv_malla": [
+            518.72,
+            254.99
+          ],
+          "error_px": 15.45
+        },
+        {
+          "nombre": "balcon_superior_derecho",
+          "xyz_m": [
+            33.11119,
+            -45.52982,
+            82.078
+          ],
+          "uv_medidos": [
+            747,
+            269
+          ],
+          "uv_malla": [
+            737.28,
+            255.72
+          ],
+          "error_px": 16.46
+        },
+        {
+          "nombre": "asiento_izquierdo",
+          "xyz_m": [
+            37.86651,
+            -42.75457,
+            77.7097
+          ],
+          "uv_medidos": [
+            303,
+            629
+          ],
+          "uv_malla": [
+            284.93,
+            618.96
+          ],
+          "error_px": 20.67
+        },
+        {
+          "nombre": "asiento_derecho",
+          "xyz_m": [
+            31.04247,
+            -47.36766,
+            77.63935
+          ],
+          "uv_medidos": [
+            965,
+            614
+          ],
+          "uv_malla": [
+            962.38,
+            609.98
+          ],
+          "error_px": 4.8
+        },
+        {
+          "nombre": "jardinera_izquierda",
+          "xyz_m": [
+            35.9761,
+            -43.67549,
+            77.76006
+          ],
+          "uv_medidos": [
+            474,
+            630
+          ],
+          "uv_malla": [
+            458.96,
+            613.61
+          ],
+          "error_px": 22.25
+        },
+        {
+          "nombre": "jardinera_derecha",
+          "xyz_m": [
+            32.68012,
+            -45.88495,
+            77.7279
+          ],
+          "uv_medidos": [
+            791,
+            623
+          ],
+          "uv_malla": [
+            794.28,
+            609.23
+          ],
+          "error_px": 14.15
+        },
+        {
+          "nombre": "canalon_izquierdo",
+          "xyz_m": [
+            40.58079,
+            -41.07922,
+            84.739
+          ],
+          "uv_medidos": [
+            50.2,
+            55.1
+          ],
+          "uv_malla": [
+            65.66,
+            66.93
+          ],
+          "error_px": 19.46
+        },
+        {
+          "nombre": "canalon_derecho",
+          "xyz_m": [
+            28.51223,
+            -49.23123,
+            84.739
+          ],
+          "uv_medidos": [
+            1170,
+            76
+          ],
+          "uv_malla": [
+            1139.21,
+            84.07
+          ],
+          "error_px": 31.84
+        }
+      ]
+    }
+  ]
+}

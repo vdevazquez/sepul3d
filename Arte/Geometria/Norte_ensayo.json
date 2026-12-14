@@ -1,0 +1,104 @@
+{
+  "origen": "EPSG:25830 trasladado. Metros Blender, glTF (x,z,−y).",
+  "referencia": "0817 y 0819 · norte.jpg de 2012, contraste de 2016, cubierta LiDAR 2025. Ensayo provisional.",
+  "estado": "Sustituye 0817 y 0819 únicamente en ensayo. Fachada superficial. Tres filas de tres balconeras y tres huecos en planta baja. Pie de fachada, remates, materiales y cerrajería aproximados. Sin interiores, identificadores comerciales ni medición actual.",
+  "derivacion": "Interpretación de norte.jpg, Rowanwindwhistler, 2012, CC BY-SA 3.0. Contraste de 2016. Consulta las condiciones en Docs/Fuentes.md.",
+  "sustituye_visual": [
+    817,
+    819
+  ],
+  "sobre_parte": [],
+  "aplique_izquierdo": "control_aplique.json",
+  "fachada": {
+    "fuente": "norte.jpg · Rowanwindwhistler, 2012-08-18, CC BY-SA 3.0. Ver Fuentes.md.",
+    "control_px": [
+      [
+        298,
+        308
+      ],
+      [
+        422,
+        275
+      ],
+      [
+        424,
+        505
+      ],
+      [
+        293,
+        506
+      ]
+    ],
+    "XY_tramos_local": [
+      [
+        52.46,
+        -7.77
+      ],
+      [
+        59.56,
+        -9.08
+      ],
+      [
+        62.63,
+        -9.64
+      ],
+      [
+        63.83,
+        -9.81
+      ]
+    ],
+    "altura_rectificacion_m": 13.679999999999993,
+    "ancho_m": 11.5525,
+    "homografia_px_a_m": [
+      [
+        0.2217289937518809,
+        0.005599217013936415,
+        -67.79979897835292
+      ],
+      [
+        -0.0010732443339743895,
+        -0.14059500775065395,
+        71.45553451168539
+      ],
+      [
+        0.002823533035258562,
+        0.0006270215311249594,
+        1.0
+      ]
+    ],
+    "rasante_referencia_m": 78.9,
+    "nota": "La esquina inferior está ocluida. La rasante varía de un extremo a otro. Sin control independiente de dimensiones de huecos."
+  },
+  "cubierta": {
+    "area_m2": 134.332,
+    "triangulos_superiores": 634,
+    "desnivel_local_maximo_m": 0.601,
+    "distancia_ecos_m": {
+      "n": 361,
+      "mediana": 0.195,
+      "p95": 0.4005,
+      "p98": 0.4796,
+      "max": 0.7286
+    },
+    "z_observada_m": {
+      "n": 787,
+      "mediana": 93.352,
+      "p95": 94.4275,
+      "p98": 94.5353,
+      "max": 95.223
+    },
+    "residuo_absoluto_ajuste_m": {
+      "n": 787,
+      "mediana": 0.0157,
+      "p95": 0.0659,
+      "p98": 0.1213,
+      "max": 1.7545
+    },
+    "excluidos_bajo_91_5_m": 3
+  },
+  "malla": {
+    "triangulos": 18700,
+    "primitivas": 6,
+    "bytes": 1746968
+  }
+}

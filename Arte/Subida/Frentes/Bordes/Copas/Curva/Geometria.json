@@ -1,0 +1,526 @@
+{
+ "lectura": "Comparación dependiente de la misma nube empleada para el volumen. Registra el primer contacto, sin simular la energía ni el diámetro del haz. La textura usa el texel más próximo de la máscara del juego. La geometría se comprueba por vértices.",
+ "fuentes": "Obra derivada de LiDAR-PNOA-cob3 2022–2025 y ortoimágenes PNOA MA julio de 2023 y PNOA expedita 2025, CC BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Dirección General del Catastro 40227, producto derivado sin carácter oficial.",
+ "modelo": "Curva",
+ "sha256_json": "971ade52423ef170bce02b29c41f1fd41dd9d1706a16492ae9d99144f838185a",
+ "sha256_js": "b97f718d0b01e6e48abc6db887366f68b745839e5591f36a2973958df071fdf5",
+ "pendiente": {
+  "n": 186,
+  "intervalo_dX_dY_por_m_ascendente": [
+   [
+    -0.0883069,
+    0.2562724
+   ],
+   [
+    -0.0880043,
+    0.2564732
+   ],
+   [
+    -0.0877009,
+    0.2572856
+   ],
+   [
+    -0.0873699,
+    0.2582579
+   ],
+   [
+    -0.0870432,
+    0.2590548
+   ]
+  ]
+ },
+ "criterio": "Análisis de los primeros ecos en la vecindad de 80 cm del grupo vegetal proyectado a cota local 103 m. Positivo si la clase es 4 o 5 en el sector de Lectura.json. Los negativos se restringen a 1, 2 o 6 situados 30 cm por debajo de un positivo próximo. Se descartan los impactos simulados por detrás del primer negativo.",
+ "sectores": "El primer eco se asigna al tramo del positivo más próximo en la proyección. Los intervalos son los de Lectura.json.",
+ "madera": {
+  "vertices": 3568,
+  "x_min_m": -35.04835,
+  "x_antes_de_menos_35_25": 0,
+  "dentro_bu": 0,
+  "dentro_muro": 0,
+  "hasta_coronacion_m": 1.25611,
+  "altura_mas_baja_interior_m": -0.08388,
+  "altura_mas_baja_exterior_m": 2.31693,
+  "puntos_exteriores_bajo_2m": 0,
+  "distancia_minima_horizontal_eje_m": 0.82076,
+  "ojos": 192,
+  "distancia_minima_al_ojo_m": 1.0817
+ },
+ "ramaje_triangulos": 5536,
+ "cobertura_opaca_hoja_pct": 47.38,
+ "niveles": [
+  {
+   "rayos": 432,
+   "positivos": 296,
+   "bloqueados_modelo": 280,
+   "porosidad_observada_pct": 31.48,
+   "porosidad_modelo_pct": 35.19,
+   "tp": 260,
+   "fp": 20,
+   "fn": 36,
+   "tn": 116,
+   "coincidencia_bruta_pct": 87.04,
+   "interseccion_sobre_union_pct": 82.28,
+   "error_altura_contacto_m": {
+    "n": 260,
+    "cuantiles_0_05_50_95_100": [
+     -2.6947,
+     -0.4857,
+     -0.1207,
+     1.0674,
+     4.0842
+    ]
+   },
+   "tramos": [
+    {
+     "rayos": 55,
+     "positivos": 32,
+     "bloqueados_modelo": 28,
+     "porosidad_observada_pct": 41.82,
+     "porosidad_modelo_pct": 49.09,
+     "tp": 24,
+     "fp": 4,
+     "fn": 8,
+     "tn": 19,
+     "coincidencia_bruta_pct": 78.18,
+     "interseccion_sobre_union_pct": 66.67,
+     "error_altura_contacto_m": {
+      "n": 24,
+      "cuantiles_0_05_50_95_100": [
+       -2.6947,
+       -0.7844,
+       -0.101,
+       1.7287,
+       3.0004
+      ]
+     }
+    },
+    {
+     "rayos": 125,
+     "positivos": 87,
+     "bloqueados_modelo": 86,
+     "porosidad_observada_pct": 30.4,
+     "porosidad_modelo_pct": 31.2,
+     "tp": 80,
+     "fp": 6,
+     "fn": 7,
+     "tn": 32,
+     "coincidencia_bruta_pct": 89.6,
+     "interseccion_sobre_union_pct": 86.02,
+     "error_altura_contacto_m": {
+      "n": 80,
+      "cuantiles_0_05_50_95_100": [
+       -1.8114,
+       -0.5069,
+       -0.1028,
+       1.2418,
+       1.8768
+      ]
+     }
+    },
+    {
+     "rayos": 46,
+     "positivos": 26,
+     "bloqueados_modelo": 27,
+     "porosidad_observada_pct": 43.48,
+     "porosidad_modelo_pct": 41.3,
+     "tp": 23,
+     "fp": 4,
+     "fn": 3,
+     "tn": 16,
+     "coincidencia_bruta_pct": 84.78,
+     "interseccion_sobre_union_pct": 76.67,
+     "error_altura_contacto_m": {
+      "n": 23,
+      "cuantiles_0_05_50_95_100": [
+       -0.5827,
+       -0.3578,
+       -0.0592,
+       0.4168,
+       0.4293
+      ]
+     }
+    },
+    {
+     "rayos": 79,
+     "positivos": 56,
+     "bloqueados_modelo": 58,
+     "porosidad_observada_pct": 29.11,
+     "porosidad_modelo_pct": 26.58,
+     "tp": 54,
+     "fp": 4,
+     "fn": 2,
+     "tn": 19,
+     "coincidencia_bruta_pct": 92.41,
+     "interseccion_sobre_union_pct": 90.0,
+     "error_altura_contacto_m": {
+      "n": 54,
+      "cuantiles_0_05_50_95_100": [
+       -1.1714,
+       -0.387,
+       -0.1906,
+       0.8368,
+       1.7539
+      ]
+     }
+    },
+    {
+     "rayos": 127,
+     "positivos": 95,
+     "bloqueados_modelo": 81,
+     "porosidad_observada_pct": 25.2,
+     "porosidad_modelo_pct": 36.22,
+     "tp": 79,
+     "fp": 2,
+     "fn": 16,
+     "tn": 30,
+     "coincidencia_bruta_pct": 85.83,
+     "interseccion_sobre_union_pct": 81.44,
+     "error_altura_contacto_m": {
+      "n": 79,
+      "cuantiles_0_05_50_95_100": [
+       -2.5562,
+       -0.4258,
+       -0.1229,
+       0.4947,
+       4.0842
+      ]
+     }
+    }
+   ],
+   "triangulos": 18752,
+   "hojas": 1652,
+   "contacto_solo_rama": 3,
+   "distancia": 0,
+   "seguridad": {
+    "vertices": 14868,
+    "x_min_m": -35.21921,
+    "x_antes_de_menos_35_25": 0,
+    "dentro_bu": 0,
+    "dentro_muro": 0,
+    "hasta_coronacion_m": 0.16611,
+    "altura_mas_baja_interior_m": 0.37591,
+    "altura_mas_baja_exterior_m": 2.15435,
+    "puntos_exteriores_bajo_2m": 0,
+    "distancia_minima_horizontal_eje_m": 0.36659,
+    "ojos": 192,
+    "distancia_minima_al_ojo_m": 0.85356
+   }
+  },
+  {
+   "rayos": 432,
+   "positivos": 296,
+   "bloqueados_modelo": 271,
+   "porosidad_observada_pct": 31.48,
+   "porosidad_modelo_pct": 37.27,
+   "tp": 253,
+   "fp": 18,
+   "fn": 43,
+   "tn": 118,
+   "coincidencia_bruta_pct": 85.88,
+   "interseccion_sobre_union_pct": 80.57,
+   "error_altura_contacto_m": {
+    "n": 253,
+    "cuantiles_0_05_50_95_100": [
+     -2.5562,
+     -0.4647,
+     -0.14,
+     1.053,
+     4.0577
+    ]
+   },
+   "tramos": [
+    {
+     "rayos": 55,
+     "positivos": 32,
+     "bloqueados_modelo": 25,
+     "porosidad_observada_pct": 41.82,
+     "porosidad_modelo_pct": 54.55,
+     "tp": 22,
+     "fp": 3,
+     "fn": 10,
+     "tn": 20,
+     "coincidencia_bruta_pct": 76.36,
+     "interseccion_sobre_union_pct": 62.86,
+     "error_altura_contacto_m": {
+      "n": 22,
+      "cuantiles_0_05_50_95_100": [
+       -0.578,
+       -0.5167,
+       -0.1229,
+       2.2691,
+       2.995
+      ]
+     }
+    },
+    {
+     "rayos": 125,
+     "positivos": 87,
+     "bloqueados_modelo": 83,
+     "porosidad_observada_pct": 30.4,
+     "porosidad_modelo_pct": 33.6,
+     "tp": 78,
+     "fp": 5,
+     "fn": 9,
+     "tn": 33,
+     "coincidencia_bruta_pct": 88.8,
+     "interseccion_sobre_union_pct": 84.78,
+     "error_altura_contacto_m": {
+      "n": 78,
+      "cuantiles_0_05_50_95_100": [
+       -1.707,
+       -0.587,
+       -0.0379,
+       1.0772,
+       1.4452
+      ]
+     }
+    },
+    {
+     "rayos": 46,
+     "positivos": 26,
+     "bloqueados_modelo": 29,
+     "porosidad_observada_pct": 43.48,
+     "porosidad_modelo_pct": 36.96,
+     "tp": 26,
+     "fp": 3,
+     "fn": 0,
+     "tn": 17,
+     "coincidencia_bruta_pct": 93.48,
+     "interseccion_sobre_union_pct": 89.66,
+     "error_altura_contacto_m": {
+      "n": 26,
+      "cuantiles_0_05_50_95_100": [
+       -0.3511,
+       -0.2984,
+       -0.1074,
+       0.1885,
+       0.2507
+      ]
+     }
+    },
+    {
+     "rayos": 79,
+     "positivos": 56,
+     "bloqueados_modelo": 55,
+     "porosidad_observada_pct": 29.11,
+     "porosidad_modelo_pct": 30.38,
+     "tp": 50,
+     "fp": 5,
+     "fn": 6,
+     "tn": 18,
+     "coincidencia_bruta_pct": 86.08,
+     "interseccion_sobre_union_pct": 81.97,
+     "error_altura_contacto_m": {
+      "n": 50,
+      "cuantiles_0_05_50_95_100": [
+       -0.5069,
+       -0.4655,
+       -0.2225,
+       1.1495,
+       1.7319
+      ]
+     }
+    },
+    {
+     "rayos": 127,
+     "positivos": 95,
+     "bloqueados_modelo": 79,
+     "porosidad_observada_pct": 25.2,
+     "porosidad_modelo_pct": 37.8,
+     "tp": 77,
+     "fp": 2,
+     "fn": 18,
+     "tn": 30,
+     "coincidencia_bruta_pct": 84.25,
+     "interseccion_sobre_union_pct": 79.38,
+     "error_altura_contacto_m": {
+      "n": 77,
+      "cuantiles_0_05_50_95_100": [
+       -2.5562,
+       -0.4184,
+       -0.1594,
+       0.3915,
+       4.0577
+      ]
+     }
+    }
+   ],
+   "triangulos": 12200,
+   "hojas": 833,
+   "contacto_solo_rama": 2,
+   "distancia": 26,
+   "seguridad": {
+    "vertices": 7497,
+    "x_min_m": -35.21921,
+    "x_antes_de_menos_35_25": 0,
+    "dentro_bu": 0,
+    "dentro_muro": 0,
+    "hasta_coronacion_m": 0.20141,
+    "altura_mas_baja_interior_m": 0.3597,
+    "altura_mas_baja_exterior_m": 2.15435,
+    "puntos_exteriores_bajo_2m": 0,
+    "distancia_minima_horizontal_eje_m": 0.42203,
+    "ojos": 192,
+    "distancia_minima_al_ojo_m": 0.85356
+   }
+  },
+  {
+   "rayos": 432,
+   "positivos": 296,
+   "bloqueados_modelo": 267,
+   "porosidad_observada_pct": 31.48,
+   "porosidad_modelo_pct": 38.19,
+   "tp": 246,
+   "fp": 21,
+   "fn": 50,
+   "tn": 115,
+   "coincidencia_bruta_pct": 83.56,
+   "interseccion_sobre_union_pct": 77.6,
+   "error_altura_contacto_m": {
+    "n": 246,
+    "cuantiles_0_05_50_95_100": [
+     -1.6157,
+     -0.5735,
+     -0.1607,
+     1.0966,
+     4.0347
+    ]
+   },
+   "tramos": [
+    {
+     "rayos": 55,
+     "positivos": 32,
+     "bloqueados_modelo": 28,
+     "porosidad_observada_pct": 41.82,
+     "porosidad_modelo_pct": 49.09,
+     "tp": 23,
+     "fp": 5,
+     "fn": 9,
+     "tn": 18,
+     "coincidencia_bruta_pct": 74.55,
+     "interseccion_sobre_union_pct": 62.16,
+     "error_altura_contacto_m": {
+      "n": 23,
+      "cuantiles_0_05_50_95_100": [
+       -1.4556,
+       -0.5652,
+       -0.1301,
+       2.1905,
+       2.995
+      ]
+     }
+    },
+    {
+     "rayos": 125,
+     "positivos": 87,
+     "bloqueados_modelo": 85,
+     "porosidad_observada_pct": 30.4,
+     "porosidad_modelo_pct": 32.0,
+     "tp": 78,
+     "fp": 7,
+     "fn": 9,
+     "tn": 31,
+     "coincidencia_bruta_pct": 87.2,
+     "interseccion_sobre_union_pct": 82.98,
+     "error_altura_contacto_m": {
+      "n": 78,
+      "cuantiles_0_05_50_95_100": [
+       -1.6157,
+       -0.6369,
+       -0.1006,
+       1.045,
+       1.6282
+      ]
+     }
+    },
+    {
+     "rayos": 46,
+     "positivos": 26,
+     "bloqueados_modelo": 27,
+     "porosidad_observada_pct": 43.48,
+     "porosidad_modelo_pct": 41.3,
+     "tp": 25,
+     "fp": 2,
+     "fn": 1,
+     "tn": 18,
+     "coincidencia_bruta_pct": 93.48,
+     "interseccion_sobre_union_pct": 89.29,
+     "error_altura_contacto_m": {
+      "n": 25,
+      "cuantiles_0_05_50_95_100": [
+       -0.5208,
+       -0.4631,
+       -0.156,
+       0.133,
+       0.2768
+      ]
+     }
+    },
+    {
+     "rayos": 79,
+     "positivos": 56,
+     "bloqueados_modelo": 53,
+     "porosidad_observada_pct": 29.11,
+     "porosidad_modelo_pct": 32.91,
+     "tp": 48,
+     "fp": 5,
+     "fn": 8,
+     "tn": 18,
+     "coincidencia_bruta_pct": 83.54,
+     "interseccion_sobre_union_pct": 78.69,
+     "error_altura_contacto_m": {
+      "n": 48,
+      "cuantiles_0_05_50_95_100": [
+       -0.7024,
+       -0.5632,
+       -0.244,
+       1.0122,
+       2.1292
+      ]
+     }
+    },
+    {
+     "rayos": 127,
+     "positivos": 95,
+     "bloqueados_modelo": 74,
+     "porosidad_observada_pct": 25.2,
+     "porosidad_modelo_pct": 41.73,
+     "tp": 72,
+     "fp": 2,
+     "fn": 23,
+     "tn": 30,
+     "coincidencia_bruta_pct": 80.31,
+     "interseccion_sobre_union_pct": 74.23,
+     "error_altura_contacto_m": {
+      "n": 72,
+      "cuantiles_0_05_50_95_100": [
+       -0.5748,
+       -0.4401,
+       -0.1329,
+       0.4404,
+       4.0347
+      ]
+     }
+    }
+   ],
+   "triangulos": 9528,
+   "hojas": 499,
+   "contacto_solo_rama": 2,
+   "distancia": 53,
+   "seguridad": {
+    "vertices": 4491,
+    "x_min_m": -35.21921,
+    "x_antes_de_menos_35_25": 0,
+    "dentro_bu": 0,
+    "dentro_muro": 0,
+    "hasta_coronacion_m": 0.22235,
+    "altura_mas_baja_interior_m": 0.3597,
+    "altura_mas_baja_exterior_m": 2.15435,
+    "puntos_exteriores_bajo_2m": 0,
+    "distancia_minima_horizontal_eje_m": 0.42203,
+    "ojos": 192,
+    "distancia_minima_al_ojo_m": 0.91245
+   }
+  }
+ ]
+}

@@ -4,7 +4,7 @@
 
 ## Fuentes contrastadas
 
-Consultadas el 13 de diciembre de 2026. Las referencias a páginas corresponden a la paginación impresa. Entre paréntesis se indica la página de archivo contando desde 1 en [la descarga de la Biblioteca Virtual Miguel de Cervantes](https://www.cervantesvirtual.com/descargaPdf/los-fueros-de-sepulveda-estudio-linguistico-y-vocabulario-1374523/). El PDF incluye el estudio lingüístico y vocabulario de Manuel Alvar y el estudio territorial de Atilano G. Ruiz-Zorrilla. La digitalización presenta errores de reconocimiento de texto. Las formulaciones de esta tabla son resúmenes propios. El cotejo del códice original queda pendiente.
+Consultadas el 13 y el 14 de diciembre de 2026. Las referencias a páginas corresponden a la paginación impresa. Entre paréntesis se indica la página de archivo contando desde 1 en [la descarga de la Biblioteca Virtual Miguel de Cervantes](https://www.cervantesvirtual.com/descargaPdf/los-fueros-de-sepulveda-estudio-linguistico-y-vocabulario-1374523/). El PDF incluye el estudio lingüístico y vocabulario de Manuel Alvar y el estudio territorial de Atilano G. Ruiz-Zorrilla. La digitalización presenta errores de reconocimiento de texto. Las formulaciones de esta tabla son resúmenes propios. El cotejo del códice original queda pendiente.
 
 | Elemento | Fecha | Fuente y localizador | Clasificación y certeza | Decisión en juego |
 |---|---|---|---|---|
@@ -25,6 +25,19 @@ Consultadas el 13 de diciembre de 2026. Las referencias a páginas corresponden 
 | Otoño, crecida, reparaciones pagadas por Sol, acreedores, oficios e identidades concretas | Ficción de 1300 | Orden de producción, §§01, 05 y 07. Dossier, pp. 1, 4 y 6 | Inventada, decisión de guion | Ninguna identidad religiosa da ventajas o desventajas. Evitar asociar el relato a un establecimiento contemporáneo. |
 | Ocho sacos enviados, seis recibidos, dos retenidos por Martín, cubierta reutilizada y decisión de Domingo de parar | Ficción de 1300 | Orden §05 y dossier p. 5 | Inventada, verdad interna invariable | La cuenta del horno y la del molino acreditan una diferencia. La marca y una vía de atribución sostienen la queja pública. |
 | Lona, muescas, espiga partida, testimonio, confesión, promesa de transporte, restitución y consecuencias | Ficción de 1300 | Orden §05, muestra narrativa y dossier pp. 4–5 | Inventada, diseño de misión | El pacto y la demora mantienen costes distintos. La fórmula de atribución es una regla lúdica. |
+
+## El pasaje que puede consultar el jugador
+
+En **J → Consultar el Fuero** se abre una lupa sobre la copia conservada en la [Biblioteca Histórica de Santa Cruz de la Universidad de Valladolid](https://uvadoc.uva.es/handle/10324/316), *Fuero de Sepúlveda y otros papeles*, U/Bc Ms 158. La biblioteca sitúa la letra a principios del siglo XVI. La recopilación romanceada se sitúa en 1300. Las dos fechas corresponden a hechos distintos. La ayuda histórica se puede cerrar y continuar la partida. No registra hechos en el diario de Elvira.
+
+| Elemento | Fecha | Fuente y localizador | Clasificación y certeza | Decisión en juego |
+|---|---|---|---|---|
+| Aro y obligación del molinero, §98 en la edición de 1953 | Copia de principios del XVI | U/Bc Ms 158, 20v, página 44 del PDF, número marginal 97. Alvar p. 650 y voz ARO | Documentada, alta para la lectura del pago de un maravedí | Se limita el alcance de la sanción al supuesto observado. La forma del aro y la interpretación métrica de la referencia al pulgar permanecen abiertas. |
+| Medidas de los alcaldes, §99 | Misma copia | 20v, debajo del pasaje del aro, número marginal 98 | Documentada, alta para la distinción de ambas rúbricas | Los cortes de la cuenta del porte pertenecen a la ficción. |
+| Muerte de palomas, §49 | Misma copia | 11r, página 25 del PDF, margen 49. Véase también la voz TIENE en Alvar, p. 798 | Documentada, alta para el tema y el comienzo del circuito | Se puede consultar la rúbrica y distinguir la extensión de una delimitación de una prueba de posesión. Localización moderna incompleta. |
+| Comparecencia a medianedo, §35 | Misma copia | 7r, página 17 del PDF, margen 35 | Documentada, alta para el término | El encuentro ficticio de la campaña pertenece a otro contexto. No se asigna a una plaza de la villa por esta mención. |
+
+El lector permite comparar las cifras del margen con los números de referencia de 1953. La correspondencia se establece cotejando la rúbrica y el contenido. Las breves lecturas modernizan la grafía y la acentuación. Consultar [el facsímil y sus datos de procedencia](../Arte/Coloma/Manuscrito/Procedencia.json) y [los cuatro pasajes](../Arte/Coloma/Manuscrito/Pasajes.json). Las caras completas se conservan en su JPEG original. Las indicaciones de lectura y el resalte se dibujan aparte.
 
 ## Criterios para el diálogo y las siguientes revisiones
 

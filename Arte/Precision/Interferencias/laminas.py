@@ -1,5 +1,5 @@
 """Láminas de contraste de la Subida y el Trigo. No modifica la ortofoto ni el juego."""
-from examinar import D,leer,v,dom,ejes,sha,SUELO
+from examinar import D,leer,v,dom,ejes,sha,SUELO,PIE,PIE_A
 import numpy as np
 import matplotlib
 matplotlib.use('Agg')
@@ -87,7 +87,7 @@ def alcance():
     remate(fig)
     fig.savefig(D/'Apoyo.png',dpi=135)
 def frente():
-    fig=iniciar('La muesca junto a Parte_0530','SUBIDA EL SALVADOR    /    F0530-00-000')
+    fig=iniciar('La muesca junto a Parte_0530','MALLA REGULAR    /    ANTES DEL AJUSTE')
     a=paño(fig,[.07,.277,.344,.47])
     b=paño(fig,[.507,.277,.44,.47])
     planta(a,-6.8,-1.0,16.9,21.5)
@@ -121,9 +121,116 @@ def frente():
     fig.text(.05,.792,'01    Retornos de suelo a ambos lados de la esquina',size=12.4,weight='bold')
     fig.text(.485,.792,'02    Tres perfiles de la misma malla',size=12.4,weight='bold')
     fig.text(.05,.179,'El nodo situado 21,65 cm dentro de la huella interviene en triángulos con dos retornos bajos de clase suelo. Al exterior aparecen cotas unos 2,4 m más altas.',size=11)
-    fig.text(.05,.133,'La malla interpola entre ambas alturas. Para conocer el encuentro hacen falta perfiles de campo a los dos lados de la esquina. La prueba conserva el terreno intacto.',size=10.4)
+    fig.text(.05,.133,'La malla interpola entre ambas alturas. Para conocer el encuentro hacen falta perfiles de campo a los dos lados de la esquina. La prueba conserva la referencia inicial.',size=10.4)
     remate(fig)
     fig.savefig(D/'Contacto_0530.png',dpi=135)
+def comparar():
+    datos=leer(D/'Prueba_web.json')
+    cp=leer(D.parents[1]/'Subida'/'contraste_0530.json')['parcelas']['cadena_colindante']
+    integrado=leer(D/'Control_integrado.json')
+    assert datos['sha256'][PIE.name]==integrado['sha256_pie0530']==sha(PIE)
+    fig=iniciar('Qué cambia junto a la fachada 0530','SUBIDA EL SALVADOR   /   ENSAYOS A Y B')
+    fig.text(.05,.817,'01    Cota del terreno al pie de F0530-00-000',size=13,weight='bold')
+    fig.text(.57,.817,'02    Los primeros 2,20 m de la linde',size=13,weight='bold')
+    a=paño(fig,[.092,.344,.414,.42])
+    b=paño(fig,[.592,.344,.343,.42])
+    for sufijo,color,titulo in [('',arcilla,'Malla de 50 cm'),('_integrado',verde,'B integrado')]:
+        d=np.loadtxt(D/('Contacto_0530'+sufijo+'.csv'),delimiter=';',skiprows=1)
+        a.plot(d[:,0],d[:,3],lw=2.3,c=color,label=titulo)
+        a.plot(d[:,0],d[:,7],lw=1.6,c=color,ls='--')
+    a.set(xlim=(3.0,5.25),ylim=(992.66,994.03),xlabel='Distancia desde el extremo sur de la fachada (m)',ylabel='Cota del terreno (m)')
+    a.legend(loc='lower left',frameon=False,fontsize=11)
+    a.annotate('',(4.70,993.8109),(4.70,992.8082),arrowprops=dict(arrowstyle='<->',color=tinta,lw=1.4))
+    a.annotate('+1,003 m en la fachada',xy=(4.70,993.24),xytext=(3.39,993.19),arrowprops=dict(arrowstyle='-',color=tinta),weight='bold',size=11)
+    a.text(3.045,993.95,'Trazo continuo en fachada   /   Discontinuo a 50 cm',size=10)
+    planta(b,-6.61,-2.62,19.3,22.26)
+    i,j=np.array(leer(PIE)['celdas']).T
+    x=j/2-152.5
+    y=152.5-i/2
+    corte=sh.union_all(sh.box(x,y-.5,x+.5,y))
+    iz=sh.intersection(corte,sh.LineString([(-7,19.73),(0,19.73)])).bounds[0]
+    b.add_patch(Polygon(corte.exterior.coords,facecolor=verde,alpha=.09,lw=0))
+    b.plot(*np.array(corte.exterior.coords).T,color=verde,lw=1.1,ls='--')
+    o=np.asarray(cp[1])
+    vdir=np.asarray(cp[2])-o
+    t=vdir/np.linalg.norm(vdir)
+    n=np.array([-t[1],t[0]])
+    b.plot(*np.array([o,o+t*2.35]).T,color=azul,lw=1.5)
+    b.text(-3.87,19.89,'Parte_0530',weight='bold',size=10)
+    b.text(-4.06,21.05,'Linde',size=10,color=azul)
+    b.annotate('',xy=o+t*.68,xytext=(-4.09,21.09),arrowprops=dict(arrowstyle='-',lw=1.1,color=azul))
+    ensayos=datos['antecedente']['control_linde'][1]['pruebas']
+    for e in ensayos:
+        if e['modo']=='marcha' or e['sentido']==-1:continue
+        trayectoria=np.array([o+t*q+n*e['distancia_m'] for q in [.45,2.2]])
+        b.plot(*trayectoria.T,lw=.6,c=tinta,alpha=.5)
+    xy=np.array([e['freno']['xy'] for e in ensayos if e['freno']])
+    if len(xy):b.scatter(*xy.T,c=arcilla,s=31,zorder=5,edgecolor=papel,lw=.45)
+    b.text(-3.79,22.035,'●  Bloqueo en A' if len(xy) else 'Carreras completas',size=10,weight='bold',color=arcilla if len(xy) else verde)
+    b.text(-6.48,19.45,'B integrado',size=10,weight='bold',color=verde)
+    b.annotate('',xy=(iz,19.73),xytext=(-5.82,19.54),arrowprops=dict(arrowstyle='-',lw=1.1,color=verde))
+    for p in (a,b):
+        for eje in (p.xaxis,p.yaxis):eje.set_major_formatter(lambda x,_:f'{x:.2f}'.replace('.',','))
+    fig.text(.05,.222,'Fachada    /    De 7 a 0 bloqueos en 14 carreras',size=13.3,color=verde,weight='bold')
+    fig.text(.05,.164,'Se probaron siete distancias a la fachada en ambos sentidos.\nEl cambio de cota en medio metro pasa de 100,6 a 3,8 cm en d = 4,70 m.',size=10.6,linespacing=1.5)
+    prev=datos['referencia']['control_linde'][1]['bloqueos']['carrera']
+    actual=datos['control_linde'][1]['bloqueos']['carrera']
+    fig.text(.57,.222,f'Linde    /    De {prev} a {actual} bloqueos en 20 carreras',size=13.3,color=verde,weight='bold')
+    fig.text(.57,.164,'El primer ensayo A aún dejaba 13 bloqueos en carrera.\nEl ensayo B completa todos estos pasos a pie y en carrera.',size=10.6,linespacing=1.5)
+    fig.text(.05,.104,'Control de simulación a 60 Hz. La línea de parcela orienta el ensayo. La posición real del muro y el ancho transitable siguen pendientes de medición.',size=10)
+    remate(fig)
+    fig.savefig(D/'Comparacion_0530.png',dpi=135)
+def linde():
+    datos=leer(D/'Prueba_web.json')
+    cp=np.array(leer(D.parents[1]/'Subida'/'contraste_0530.json')['parcelas']['cadena_colindante'][1:])
+    fig=iniciar('Movimiento junto a la linde y límite del ensayo','SUBIDA EL SALVADOR    /    PRUEBA DE MOVIMIENTO')
+    fig.text(.05,.817,'01    Las dos superficies ensayadas',size=13,weight='bold')
+    fig.text(.544,.817,'02    Límite del recorrido tras el giro',size=13,weight='bold')
+    a=paño(fig,[.052,.318,.43,.456])
+    b=paño(fig,[.571,.318,.385,.456])
+    planta(a,-13.75,.65,18,30.2)
+    planta(b,-10.65,-8.13,27.34,29.24)
+    ap=np.loadtxt(D/'Apoyos_0530.csv',delimiter=';',skiprows=1)
+    g=datos['diagnostico_giro']
+    par=g['segundo_tramo'][1]
+    recta=g['recta_hasta_950']
+    for ax in (a,b):
+        for pie,color in [(PIE,verde),(PIE_A,azul)]:
+            i,j=np.array(leer(pie)['celdas']).T
+            x=j/2-152.5
+            y=152.5-i/2
+            cont=sh.union_all(sh.box(x,y-.5,x+.5,y)).exterior.coords
+            ax.add_patch(Polygon(cont,facecolor=color,lw=0,alpha=.12))
+            ax.plot(*np.array(cont).T,color=color,lw=1.15)
+        ax.plot(*cp.T,c=tinta,ls='--',lw=1.4)
+        ax.scatter(*ap[:,:2].T,s=14 if ax==a else 30,c=verde,lw=.5,edgecolor=papel,zorder=3)
+        for q,forma,color in [(recta,'o',arcilla),(par,'D',azul)]:
+            xy=np.array([p['freno']['xy'] for p in q['pruebas'] if p['freno'] and p['modo']=='marcha'])
+            ax.scatter(*xy.T,s=16 if ax==a else 40,c=color,marker=forma,lw=.65,edgecolor=papel,zorder=4)
+        for eje in (ax.xaxis,ax.yaxis):
+            eje.set_major_formatter(lambda x,_:f'{x:.1f}'.replace('.',','))
+    b.yaxis.set_major_formatter(lambda x,_:f'{x:.2f}'.replace('.',','))
+    a.plot(*np.array(ejes['Subida'].coords).T,c=azul,lw=1.2,ls='-.')
+    a.text(-13.42,19.2,'Eje OSM',color=azul,fontsize=10)
+    a.annotate('',xy=(-11.25,22.0),xytext=(-12.55,19.60),arrowprops=dict(arrowstyle='->',lw=.8,color=azul))
+    a.annotate('Giro de parcela',xy=cp[1],xytext=(-5.8,28.5),size=10,weight='bold',arrowprops=dict(arrowstyle='-',lw=1,color=tinta))
+    a.text(-3.52,20.80,'A',size=13,color=azul,weight='bold')
+    a.text(-7.12,26.01,'B',size=13,color=verde,weight='bold')
+    a.text(-3.62,19.69,'Parte_0530',size=10,weight='bold')
+    a.text(-5.4,29.43,'●   Apoyos LiDAR',size=10.4,color=verde,weight='bold')
+    b.text(-10.56,29.076,'●   Rumbo inicial',size=10.2,color=arcilla,weight='bold')
+    b.text(-9.05,29.076,'◆   Segundo tramo',size=10.2,color=azul,weight='bold')
+    b.text(-9.44,27.52,'Lado de la calle',color=verde,size=11,weight='bold')
+    b.annotate('Linde',xy=(-8.61,28.075),xytext=(-8.55,28.36),size=10,arrowprops=dict(arrowstyle='-',lw=1,color=tinta))
+    fig.text(.05,.211,'A    25 celdas y 15 apoyos      /      B    104 celdas y 55 apoyos',size=12.8,color=verde,weight='bold')
+    fig.text(.05,.157,'El ensayo B utiliza 26 m² de terreno. Los dos niveles siguen\nlas observaciones del vuelo. El eje de la subida queda fuera del recorte.',size=10.6,linespacing=1.5)
+    fig.text(.544,.211,'Elvira se detiene a unos 6 m del eje de la calle',size=12.8,color=arcilla,weight='bold')
+    fig.text(.544,.157,'El mapa señala los bloqueos a pie al prolongar el rumbo inicial\nhasta 9,50 m y al seguir el segundo tramo de la parcela hasta 3 m.',size=10.6,linespacing=1.5)
+    fig.text(.05,.102,'Los controles de movimiento son ensayos del juego. La linde catastral y las trayectorias paralelas no acreditan el paso público.',size=10)
+    remate(fig)
+    fig.savefig(D/'Linde_0530.png',dpi=135)
 if __name__=='__main__':
     alcance()
     frente()
+    comparar()
+    linde()

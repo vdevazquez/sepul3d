@@ -22,6 +22,8 @@ const casos={
   viaje: 'martin.permiso corral.marca martin.confesion sol.pacto mula.tomar corral.cargarS1 ines.descargarS1 mula.soltar descanso.noche descanso.pedirAyuda corral.cargarS2 ines.descargarS2 sol.aceptar avanzar.480 descanso.amanecer',
   demora: 'ines.horno escena.ocho escena.volver descanso.noche cuenta.molino escena.seis escena.comparar escena.aro escena.reparacion escena.volver descanso.amanecer martin.permiso corral.marca martin.confesion lope.queja',
   silencio: 'cuenta.aro lope.acusar descanso.callar martin.reparar corral.cargarS2 corral.cargarS1 ines.descargarS1 ines.descargarS2 avanzar.120 descanso.amanecer',
+  medianoche: 'descanso.callar martin.reparar corral.cargarS1 corral.cargarS2 ines.descargarS1 avanzar.750 ines.descargarS2 avanzar.149 avanzar.1 avanzar.449 avanzar.1 avanzar.389 avanzar.1 descanso.amanecer',
+  aplazada: 'descanso.amanecer descanso.callar martin.reparar corral.cargarS1 ines.descargarS1 descanso.amanecer corral.cargarS2 ines.descargarS2 avanzar.120 descanso.amanecer descanso.amanecer',
   rumor: 'corral.intrusion avanzar.14 avanzar.1 contacto.lope-domingo avanzar.15 contacto.domingo-ines corral.marca martin.confesion sol.trato sol.pacto descanso.amanecer corral.cargarS1 corral.cargarS2 ines.descargarS2 ines.descargarS1',
   corral: 'huellas.seguir grano.rastro mula.cubierta sancha.ayuda oveja2.reunir oveja1.reunir oveja3.reunir sancha.testigo martin.confesion sol.pacto corral.marca descanso.recuperar corral.cargarS1 corral.cargarS2 ines.descargarS1 ines.descargarS2',
   noche: 'ines.leerOcho domingo.leerSeis domingo.molino escena.aro escena.volver domingo.admitir yusuf.reparacion avanzar.690 descanso.noche corral.intrusion avanzar.200 descanso.amanecer descanso.callar'
@@ -45,7 +47,7 @@ for(const [nombre,ordenes] of Object.entries(casos)){
       s.trabajo!==null,bulto(s.sacos.S1),bulto(s.sacos.S2),s.ramal,s.auxilio,s.pacto,s.reparacionTardia,
       s.permiso,s.intrusion,mascara(s.testigos),mascara(Object.keys(s.recuerdos)),m.atribucion,
       indice(['calle','molino','horno'],s.escena),s.ovejas.length,...vecinos.map(id=>s.confianza[id]),
-      ...vecinos.map(id=>s.recuerdos[id]?indice(vecinos,s.recuerdos[id].origen==='vista'?id:s.recuerdos[id].origen):-1)];
+      ...vecinos.map(id=>s.recuerdos[id]?indice(vecinos,s.recuerdos[id].origen==='vista'?id:s.recuerdos[id].origen):-1),s.diaDesenlace||0,s.diaDevolucionTardia||0];
     const menus=[true,false].flatMap(cerca=>lugares.map(id=>
       mascara(ficha(s,id,cercania(cerca)).opciones.map(op=>op.id),acciones)));
     filas.push([nombre,quien,accion,...estado.map(Number),...menus].join(' '));

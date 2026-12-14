@@ -1,0 +1,41 @@
+{
+  "archivo": "Sepulveda_Ruta.mp4",
+  "bytes": 9800705,
+  "sha256": "bf309c489c4d3b608aff3fac9d7e3cbd18afcad53ce5b1566e82ac5fe3791564",
+  "juego_sha256": "839b0ac93a94d91425d0815f169439c7b10a074bc1fa0635fdba84ce6726479e",
+  "original_sha256": "9a62df17118c77d56f75f276530aac1b4f6ab1ed44fa34e0004b690b7448c2fb",
+  "cuadros": 3224,
+  "Hz_simulacion": 60,
+  "fps_salida": 30,
+  "maximo_desvio_del_reloj_s": 3.333333467026023e-07,
+  "LUFS_integrados": -19.1,
+  "pico_real_dBTP": -1.5,
+  "ffprobe": [
+    {
+      "index": 0,
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 960,
+      "height": 540,
+      "avg_frame_rate": "30/1",
+      "start_time": "0.000000",
+      "duration": "107.466667",
+      "nb_frames": "3224",
+      "side_data_list": [
+        {}
+      ]
+    },
+    {
+      "index": 1,
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "avg_frame_rate": "0/0",
+      "start_time": "0.000000",
+      "duration": "107.466000",
+      "nb_frames": "5039"
+    }
+  ],
+  "alcance": "Compresión de la toma fija para el visor. Se conservan el orden y la duración de cada cuadro. No representa los fps reales."
+}

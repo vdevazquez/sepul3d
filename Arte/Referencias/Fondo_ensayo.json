@@ -1,0 +1,26 @@
+{
+  "origen": "EPSG 25830. Blender (E−437250,N−4572050,H−900). GLB (X,Z,−Y).",
+  "referencia": "DGC 40227, 12 partes propias de la maqueta recibida. Cubiertas ajustadas con retornos LiDAR de septiembre de 2025, IGN e ITACyL, CC BY 4.0 scne.es. Control en Arte/Referencias/Lucernarios/Fondo. Sin huecos inferidos.",
+  "sustituye_visual": [
+    280,
+    442,
+    444,
+    479,
+    480,
+    487,
+    726,
+    727,
+    732,
+    744,
+    779,
+    781
+  ],
+  "sobre_parte": [],
+  "colision": "Huellas de cada parte DGC intactas. No se incorporan pasos, vuelos ni mobiliario.",
+  "limite": "Estudio de cubiertas y alturas exteriores. Acabados de ensayo. Sin alzados fotográficos, instalaciones ni vanos inventados. Revisar las máscaras laterales de 0744 y los retornos de 0779.",
+  "malla": {
+    "triangulos": 1280,
+    "primitivas": 2,
+    "bytes": 140244
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "firma": "38576ce45dbd354818db61c1a323c90592e8c8c96720fca1a7022be3aa548115",
+  "registros": [
+    {
+      "toma": "C06",
+      "luz": "540",
+      "h": "78.04556600000001",
+      "estado": "Mismo suelo · LiDAR 2025 + MDT05   /   31 de 31 modelos",
+      "pie": "437284.87 E · 4572072.22 N · 976.40 m   /   26 mm   /   Ojo a 1,65 m",
+      "cambio_mayor_8_sobre_255_pct": 70.264
+    },
+    {
+      "toma": "C08",
+      "luz": "540",
+      "h": "77.70134800000001",
+      "estado": "Mismo suelo · LiDAR 2025 + MDT05   /   31 de 31 modelos",
+      "pie": "437261.95 E · 4572119.68 N · 976.05 m   /   26 mm   /   Ojo a 1,65 m",
+      "cambio_mayor_8_sobre_255_pct": 47.83
+    },
+    {
+      "toma": "C23",
+      "luz": "540",
+      "h": "77.6174",
+      "estado": "Mismo suelo · LiDAR 2025 + MDT05   /   31 de 31 modelos",
+      "pie": "437271.53 E · 4572089.60 N · 975.97 m   /   27 mm   /   Ojo a 1,65 m",
+      "cambio_mayor_8_sobre_255_pct": 30.518
+    },
+    {
+      "toma": "C26",
+      "luz": "540",
+      "h": "78.4642",
+      "estado": "Mismo suelo · LiDAR 2025 + MDT05   /   31 de 31 modelos",
+      "pie": "437290.24 E · 4572063.43 N · 976.81 m   /   22 mm   /   Ojo a 1,65 m",
+      "cambio_mayor_8_sobre_255_pct": 60.259
+    },
+    {
+      "toma": "C27",
+      "luz": "540",
+      "h": "77.75800000000001",
+      "estado": "Mismo suelo · LiDAR 2025 + MDT05   /   31 de 31 modelos",
+      "pie": "437274.95 E · 4572083.30 N · 976.11 m   /   22 mm   /   Ojo a 1,65 m",
+      "cambio_mayor_8_sobre_255_pct": 61.183
+    },
+    {
+      "toma": "C12",
+      "luz": "540",
+      "h": "88.89799000000001",
+      "estado": "Mismo suelo · LiDAR 2025 + MDT05   /   31 de 31 modelos",
+      "pie": "437267.62 E · 4572053.67 N · 987.25 m   /   26 mm   /   Ojo a 1,65 m",
+      "cambio_mayor_8_sobre_255_pct": 96.553
+    },
+    {
+      "toma": "C01",
+      "luz": "540",
+      "h": "78.96203600000001",
+      "estado": "Mismo suelo · LiDAR 2025 + MDT05   /   31 de 31 modelos",
+      "pie": "437270.60 E · 4572007.06 N · 977.31 m   /   26 mm   /   Ojo a 1,65 m",
+      "cambio_mayor_8_sobre_255_pct": 81.693
+    }
+  ],
+  "comprobaciones": [
+    "acceso desde el mapa",
+    "ida y vuelta",
+    "cambio de vista",
+    "divisor por puntero y C",
+    "luz a mediodía",
+    "descarga PNG",
+    "barras en 390 × 844",
+    "sin cambio de posición, tiempo ni estado del relato"
+  ],
+  "navegador": "156.0.8078.79"
+}

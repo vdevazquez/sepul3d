@@ -1,0 +1,618 @@
+[
+ {
+  "clases_intermedias": {
+   "3": 1
+  },
+  "parte": 493,
+  "arista": 3,
+  "A": [
+   -6.42,
+   -28.61
+  ],
+  "B": [
+   -8.13,
+   -29.7
+  ],
+  "l": 2.027856,
+  "distancia_eje": 7.793006,
+  "ecos_tras_alero": 10,
+  "techo_z": {
+   "n": 10,
+   "minimo": 86.818,
+   "mediana": 87.2245,
+   "maximo": 87.367,
+   "p95_abs": 87.3607
+  },
+  "ecos_borde": 1,
+  "ecos_intermedios": 1,
+  "cobertura_05m": 1,
+  "al_pie": 0,
+  "desvio_planta": {
+   "n": 1,
+   "minimo": 0.609481,
+   "mediana": 0.609481,
+   "maximo": 0.609481,
+   "p95_abs": 0.609481
+  },
+  "interiores_6": {
+   "n": 64,
+   "minimo": 84.561,
+   "mediana": 87.248,
+   "maximo": 87.971,
+   "p95_abs": 87.88535
+  }
+ },
+ {
+  "clases_intermedias": {},
+  "parte": 493,
+  "arista": 4,
+  "A": [
+   -8.13,
+   -29.7
+  ],
+  "B": [
+   -9.99,
+   -30.87
+  ],
+  "l": 2.197385,
+  "distancia_eje": 6.756521,
+  "ecos_tras_alero": 12,
+  "techo_z": {
+   "n": 12,
+   "minimo": 87.137,
+   "mediana": 87.556,
+   "maximo": 87.893,
+   "p95_abs": 87.86495
+  },
+  "ecos_borde": 3,
+  "ecos_intermedios": 0,
+  "cobertura_05m": 0,
+  "al_pie": 0,
+  "desvio_planta": null,
+  "interiores_6": {
+   "n": 64,
+   "minimo": 84.561,
+   "mediana": 87.248,
+   "maximo": 87.971,
+   "p95_abs": 87.88535
+  }
+ },
+ {
+  "clases_intermedias": {},
+  "parte": 492,
+  "arista": 0,
+  "A": [
+   -10.31,
+   -31.07
+  ],
+  "B": [
+   -12.2,
+   -32.27
+  ],
+  "l": 2.238772,
+  "distancia_eje": 5.789387,
+  "ecos_tras_alero": 15,
+  "techo_z": {
+   "n": 15,
+   "minimo": 86.841,
+   "mediana": 87.345,
+   "maximo": 87.74,
+   "p95_abs": 87.7106
+  },
+  "ecos_borde": 8,
+  "ecos_intermedios": 0,
+  "cobertura_05m": 0,
+  "al_pie": 0,
+  "desvio_planta": null,
+  "interiores_6": {
+   "n": 576,
+   "minimo": 83.76,
+   "mediana": 87.603,
+   "maximo": 89.435,
+   "p95_abs": 88.534
+  }
+ },
+ {
+  "clases_intermedias": {},
+  "parte": 492,
+  "arista": 1,
+  "A": [
+   -12.2,
+   -32.27
+  ],
+  "B": [
+   -16.23,
+   -34.51
+  ],
+  "l": 4.610694,
+  "distancia_eje": 4.771252,
+  "ecos_tras_alero": 32,
+  "techo_z": {
+   "n": 32,
+   "minimo": 86.871,
+   "mediana": 87.2435,
+   "maximo": 89.435,
+   "p95_abs": 87.5998
+  },
+  "ecos_borde": 16,
+  "ecos_intermedios": 0,
+  "cobertura_05m": 0,
+  "al_pie": 0,
+  "desvio_planta": null,
+  "interiores_6": {
+   "n": 576,
+   "minimo": 83.76,
+   "mediana": 87.603,
+   "maximo": 89.435,
+   "p95_abs": 88.534
+  }
+ },
+ {
+  "clases_intermedias": {},
+  "parte": 492,
+  "arista": 2,
+  "A": [
+   -16.23,
+   -34.51
+  ],
+  "B": [
+   -20.18,
+   -36.38
+  ],
+  "l": 4.370286,
+  "distancia_eje": 4.55135,
+  "ecos_tras_alero": 27,
+  "techo_z": {
+   "n": 27,
+   "minimo": 86.827,
+   "mediana": 87.061,
+   "maximo": 87.334,
+   "p95_abs": 87.3216
+  },
+  "ecos_borde": 13,
+  "ecos_intermedios": 0,
+  "cobertura_05m": 0,
+  "al_pie": 0,
+  "desvio_planta": null,
+  "interiores_6": {
+   "n": 576,
+   "minimo": 83.76,
+   "mediana": 87.603,
+   "maximo": 89.435,
+   "p95_abs": 88.534
+  }
+ },
+ {
+  "clases_intermedias": {},
+  "parte": 492,
+  "arista": 3,
+  "A": [
+   -20.18,
+   -36.38
+  ],
+  "B": [
+   -23.43,
+   -37.36
+  ],
+  "l": 3.39454,
+  "distancia_eje": 4.551426,
+  "ecos_tras_alero": 26,
+  "techo_z": {
+   "n": 26,
+   "minimo": 86.821,
+   "mediana": 87.001,
+   "maximo": 87.386,
+   "p95_abs": 87.338
+  },
+  "ecos_borde": 12,
+  "ecos_intermedios": 0,
+  "cobertura_05m": 0,
+  "al_pie": 0,
+  "desvio_planta": null,
+  "interiores_6": {
+   "n": 576,
+   "minimo": 83.76,
+   "mediana": 87.603,
+   "maximo": 89.435,
+   "p95_abs": 88.534
+  }
+ },
+ {
+  "clases_intermedias": {},
+  "parte": 491,
+  "arista": 2,
+  "A": [
+   -23.43,
+   -37.36
+  ],
+  "B": [
+   -29.1,
+   -38.7
+  ],
+  "l": 5.826191,
+  "distancia_eje": 5.056662,
+  "ecos_tras_alero": 42,
+  "techo_z": {
+   "n": 42,
+   "minimo": 86.368,
+   "mediana": 86.6565,
+   "maximo": 92.262,
+   "p95_abs": 91.51685
+  },
+  "ecos_borde": 24,
+  "ecos_intermedios": 0,
+  "cobertura_05m": 0,
+  "al_pie": 0,
+  "desvio_planta": null,
+  "interiores_6": {
+   "n": 274,
+   "minimo": 86.331,
+   "mediana": 87.472,
+   "maximo": 92.941,
+   "p95_abs": 91.73695
+  }
+ },
+ {
+  "clases_intermedias": {},
+  "parte": 490,
+  "arista": 5,
+  "A": [
+   -28.28,
+   -41.65
+  ],
+  "B": [
+   -44.58,
+   -49.64
+  ],
+  "l": 18.152964,
+  "distancia_eje": 2.671566,
+  "ecos_tras_alero": 141,
+  "techo_z": {
+   "n": 141,
+   "minimo": 89.874,
+   "mediana": 90.146,
+   "maximo": 90.584,
+   "p95_abs": 90.504
+  },
+  "ecos_borde": 111,
+  "ecos_intermedios": 0,
+  "cobertura_05m": 0,
+  "al_pie": 0,
+  "desvio_planta": null,
+  "interiores_6": {
+   "n": 2213,
+   "minimo": 79.987,
+   "mediana": 90.946,
+   "maximo": 93.767,
+   "p95_abs": 92.6432
+  }
+ },
+ {
+  "clases_intermedias": {
+   "5": 1
+  },
+  "parte": 490,
+  "arista": 6,
+  "A": [
+   -44.58,
+   -49.64
+  ],
+  "B": [
+   -55.93,
+   -52.16
+  ],
+  "l": 11.626388,
+  "distancia_eje": 2.671566,
+  "ecos_tras_alero": 93,
+  "techo_z": {
+   "n": 93,
+   "minimo": 89.807,
+   "mediana": 90.07,
+   "maximo": 91.56,
+   "p95_abs": 91.4828
+  },
+  "ecos_borde": 71,
+  "ecos_intermedios": 1,
+  "cobertura_05m": 1,
+  "al_pie": 0,
+  "desvio_planta": {
+   "n": 1,
+   "minimo": 0.346634,
+   "mediana": 0.346634,
+   "maximo": 0.346634,
+   "p95_abs": 0.346634
+  },
+  "interiores_6": {
+   "n": 2213,
+   "minimo": 79.987,
+   "mediana": 90.946,
+   "maximo": 93.767,
+   "p95_abs": 92.6432
+  }
+ },
+ {
+  "clases_intermedias": {
+   "6": 3
+  },
+  "parte": 489,
+  "arista": 4,
+  "A": [
+   -69.96,
+   -56.56
+  ],
+  "B": [
+   -79.65,
+   -56.71
+  ],
+  "l": 9.691161,
+  "distancia_eje": 3.293983,
+  "ecos_tras_alero": 82,
+  "techo_z": {
+   "n": 82,
+   "minimo": 74.66,
+   "mediana": 84.4315,
+   "maximo": 84.835,
+   "p95_abs": 84.75085
+  },
+  "ecos_borde": 30,
+  "ecos_intermedios": 3,
+  "cobertura_05m": 1,
+  "al_pie": 3,
+  "desvio_planta": {
+   "n": 3,
+   "minimo": -0.584973,
+   "mediana": -0.448312,
+   "maximo": -0.11958,
+   "p95_abs": 0.571307
+  },
+  "interiores_6": {
+   "n": 1171,
+   "minimo": 74.006,
+   "mediana": 85.048,
+   "maximo": 86.771,
+   "p95_abs": 86.161
+  }
+ },
+ {
+  "clases_intermedias": {},
+  "parte": 488,
+  "arista": 4,
+  "A": [
+   -82.29,
+   -56.85
+  ],
+  "B": [
+   -88.56,
+   -57.4
+  ],
+  "l": 6.294077,
+  "distancia_eje": 6.569894,
+  "ecos_tras_alero": 55,
+  "techo_z": {
+   "n": 55,
+   "minimo": 75.729,
+   "mediana": 84.547,
+   "maximo": 84.973,
+   "p95_abs": 84.8863
+  },
+  "ecos_borde": 21,
+  "ecos_intermedios": 0,
+  "cobertura_05m": 0,
+  "al_pie": 5,
+  "desvio_planta": null,
+  "interiores_6": {
+   "n": 652,
+   "minimo": 75.582,
+   "mediana": 84.871,
+   "maximo": 86.303,
+   "p95_abs": 85.8648
+  }
+ },
+ {
+  "clases_intermedias": {},
+  "parte": 324,
+  "arista": 3,
+  "A": [
+   -106.92,
+   -65.26
+  ],
+  "B": [
+   -128.98,
+   -71.68
+  ],
+  "l": 22.975204,
+  "distancia_eje": 5.970701,
+  "ecos_tras_alero": 203,
+  "techo_z": {
+   "n": 203,
+   "minimo": 88.487,
+   "mediana": 88.761,
+   "maximo": 90.486,
+   "p95_abs": 89.2823
+  },
+  "ecos_borde": 94,
+  "ecos_intermedios": 0,
+  "cobertura_05m": 0,
+  "al_pie": 0,
+  "desvio_planta": null,
+  "interiores_6": {
+   "n": 999,
+   "minimo": 78.379,
+   "mediana": 89.097,
+   "maximo": 91.167,
+   "p95_abs": 89.999
+  }
+ },
+ {
+  "clases_intermedias": {
+   "12": 139
+  },
+  "parte": 291,
+  "arista": 4,
+  "A": [
+   -185.83,
+   -92.06
+  ],
+  "B": [
+   -190.96,
+   -94.27
+  ],
+  "l": 5.585786,
+  "distancia_eje": 2.683926,
+  "ecos_tras_alero": 26,
+  "techo_z": {
+   "n": 26,
+   "minimo": 84.0,
+   "mediana": 84.407,
+   "maximo": 84.79,
+   "p95_abs": 84.70725
+  },
+  "ecos_borde": 12,
+  "ecos_intermedios": 139,
+  "cobertura_05m": 11,
+  "al_pie": 0,
+  "desvio_planta": {
+   "n": 139,
+   "minimo": -0.457726,
+   "mediana": -0.14287,
+   "maximo": 0.563854,
+   "p95_abs": 0.392137
+  },
+  "interiores_6": {
+   "n": 286,
+   "minimo": 80.445,
+   "mediana": 84.564,
+   "maximo": 86.262,
+   "p95_abs": 85.29875
+  }
+ },
+ {
+  "clases_intermedias": {
+   "12": 142
+  },
+  "parte": 291,
+  "arista": 5,
+  "A": [
+   -190.96,
+   -94.27
+  ],
+  "B": [
+   -195.92,
+   -96.82
+  ],
+  "l": 5.577105,
+  "distancia_eje": 3.175467,
+  "ecos_tras_alero": 29,
+  "techo_z": {
+   "n": 29,
+   "minimo": 84.028,
+   "mediana": 84.32,
+   "maximo": 84.679,
+   "p95_abs": 84.6232
+  },
+  "ecos_borde": 13,
+  "ecos_intermedios": 142,
+  "cobertura_05m": 10,
+  "al_pie": 0,
+  "desvio_planta": {
+   "n": 142,
+   "minimo": -0.511722,
+   "mediana": -0.185607,
+   "maximo": 0.54753,
+   "p95_abs": 0.462864
+  },
+  "interiores_6": {
+   "n": 286,
+   "minimo": 80.445,
+   "mediana": 84.564,
+   "maximo": 86.262,
+   "p95_abs": 85.29875
+  }
+ },
+ {
+  "clases_intermedias": {
+   "12": 218
+  },
+  "parte": 290,
+  "arista": 8,
+  "A": [
+   -195.61,
+   -97.76
+  ],
+  "B": [
+   -203.51,
+   -102.83
+  ],
+  "l": 9.386954,
+  "distancia_eje": 2.460393,
+  "ecos_tras_alero": 48,
+  "techo_z": {
+   "n": 48,
+   "minimo": 84.567,
+   "mediana": 84.88,
+   "maximo": 85.214,
+   "p95_abs": 85.182
+  },
+  "ecos_borde": 34,
+  "ecos_intermedios": 218,
+  "cobertura_05m": 18,
+  "al_pie": 0,
+  "desvio_planta": {
+   "n": 218,
+   "minimo": -0.353599,
+   "mediana": 0.069673,
+   "maximo": 0.554676,
+   "p95_abs": 0.22687
+  },
+  "interiores_6": {
+   "n": 357,
+   "minimo": 79.348,
+   "mediana": 85.346,
+   "maximo": 87.484,
+   "p95_abs": 87.1232
+  }
+ },
+ {
+  "clases_intermedias": {
+   "12": 235
+  },
+  "parte": 289,
+  "arista": 0,
+  "A": [
+   -203.51,
+   -102.83
+  ],
+  "B": [
+   -212.72,
+   -108.89
+  ],
+  "l": 11.024867,
+  "distancia_eje": 2.283837,
+  "ecos_tras_alero": 57,
+  "techo_z": {
+   "n": 57,
+   "minimo": 84.566,
+   "mediana": 84.909,
+   "maximo": 86.966,
+   "p95_abs": 86.2294
+  },
+  "ecos_borde": 38,
+  "ecos_intermedios": 235,
+  "cobertura_05m": 22,
+  "al_pie": 0,
+  "desvio_planta": {
+   "n": 235,
+   "minimo": -0.38229,
+   "mediana": 0.08999,
+   "maximo": 0.500931,
+   "p95_abs": 0.313885
+  },
+  "interiores_6": {
+   "n": 301,
+   "minimo": 78.129,
+   "mediana": 84.925,
+   "maximo": 87.121,
+   "p95_abs": 85.964
+  }
+ }
+]

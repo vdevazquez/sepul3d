@@ -1,0 +1,288 @@
+{
+  "parte": 585,
+  "origen": [
+    9.32,
+    55.09
+  ],
+  "tangente": [
+    0.46762568151144235,
+    -0.8839265931008972
+  ],
+  "interior": [
+    -0.8839265931008972,
+    -0.46762568151144235
+  ],
+  "referencia": "DGC 40227, Barbacana 9 de 14/04/2015. Solo borde izquierdo visible. Fábrica de piedra al fondo y una porción baja revocada con remate de teja. No se pueden contar los vanos de la parte 0585. LiDAR PNOA 13/09/2025 y ortofoto expedita.",
+  "convencion": "u medido hacia el sur desde (9,32 55,09) sobre F0585-00-005, w positivo hacia el interior. Planos z=a+bu+cw, paramento w=a+bu y plataforma z=a+bu.",
+  "superficie_m2": 18.4838,
+  "retornos_en_huella": 164,
+  "clase6_en_huella": 15,
+  "clase6_u_en_huella": {
+    "n": 15,
+    "min_p05_p50_p95_max_m": [
+      0.10904,
+      0.17801,
+      0.86728,
+      1.98741,
+      2.52389
+    ]
+  },
+  "alero": {
+    "coeficientes": [
+      84.19471224,
+      -0.17999342,
+      0.18773358
+    ],
+    "ajuste": {
+      "n": 33,
+      "min_p05_p50_p95_max_m": [
+        0.00485,
+        0.00937,
+        0.07628,
+        0.1937,
+        0.29161
+      ]
+    },
+    "cinco_bandas": {
+      "n": 33,
+      "min_p05_p50_p95_max_m": [
+        0.00154,
+        0.01248,
+        0.1194,
+        0.32332,
+        0.4478
+      ]
+    },
+    "u_m": {
+      "n": 33,
+      "min_p05_p50_p95_max_m": [
+        0.06477,
+        0.16816,
+        1.49723,
+        2.91623,
+        2.96784
+      ]
+    },
+    "w_m": {
+      "n": 33,
+      "min_p05_p50_p95_max_m": [
+        -0.46588,
+        -0.31775,
+        0.51547,
+        1.38236,
+        1.50387
+      ]
+    },
+    "z_local_m": {
+      "n": 33,
+      "min_p05_p50_p95_max_m": [
+        83.688,
+        83.736,
+        83.966,
+        84.39,
+        84.429
+      ]
+    },
+    "clases": {
+      "2": 1,
+      "3": 1,
+      "4": 5,
+      "5": 3,
+      "6": 23
+    }
+  },
+  "bajo": {
+    "coeficientes": [
+      79.10199696,
+      -0.1295774,
+      0.48900732
+    ],
+    "ajuste": {
+      "n": 33,
+      "min_p05_p50_p95_max_m": [
+        0.00562,
+        0.01359,
+        0.05471,
+        0.22525,
+        0.24785
+      ]
+    },
+    "cinco_bandas": {
+      "n": 33,
+      "min_p05_p50_p95_max_m": [
+        0.02807,
+        0.03129,
+        0.11801,
+        0.25763,
+        0.27699
+      ]
+    },
+    "u_m": {
+      "n": 33,
+      "min_p05_p50_p95_max_m": [
+        4.18204,
+        4.23884,
+        6.03626,
+        8.60814,
+        8.82972
+      ]
+    },
+    "w_m": {
+      "n": 33,
+      "min_p05_p50_p95_max_m": [
+        -0.50386,
+        -0.35676,
+        0.34555,
+        0.86674,
+        0.92089
+      ]
+    },
+    "z_local_m": {
+      "n": 33,
+      "min_p05_p50_p95_max_m": [
+        77.84,
+        77.9126,
+        78.472,
+        78.8242,
+        78.866
+      ]
+    },
+    "clases": {
+      "1": 10,
+      "3": 9,
+      "4": 14
+    }
+  },
+  "paramento": {
+    "coeficientes": [
+      1.43847817,
+      -0.03374208
+    ],
+    "ajuste": {
+      "n": 42,
+      "min_p05_p50_p95_max_m": [
+        0.00413,
+        0.00869,
+        0.09816,
+        0.43213,
+        0.62865
+      ]
+    },
+    "cinco_bandas": {
+      "n": 42,
+      "min_p05_p50_p95_max_m": [
+        0.01422,
+        0.01886,
+        0.14578,
+        0.49595,
+        0.55396
+      ]
+    },
+    "u_m": {
+      "n": 42,
+      "min_p05_p50_p95_max_m": [
+        3.42204,
+        3.53944,
+        5.38202,
+        8.89448,
+        9.23708
+      ]
+    },
+    "w_m": {
+      "n": 42,
+      "min_p05_p50_p95_max_m": [
+        0.66678,
+        0.84473,
+        1.21243,
+        1.49856,
+        1.62077
+      ]
+    },
+    "z_local_m": {
+      "n": 42,
+      "min_p05_p50_p95_max_m": [
+        79.552,
+        79.81355,
+        81.863,
+        85.03945,
+        85.542
+      ]
+    },
+    "clases": {
+      "1": 14,
+      "2": 6,
+      "3": 6,
+      "4": 11,
+      "5": 5
+    }
+  },
+  "plataforma": {
+    "coeficientes": [
+      86.33522923,
+      -0.02531928
+    ],
+    "ajuste": {
+      "n": 28,
+      "min_p05_p50_p95_max_m": [
+        0.00018,
+        0.00078,
+        0.00867,
+        0.0271,
+        0.02778
+      ]
+    },
+    "cinco_bandas": {
+      "n": 28,
+      "min_p05_p50_p95_max_m": [
+        8e-05,
+        0.00076,
+        0.01189,
+        0.02666,
+        0.03536
+      ]
+    },
+    "u_m": {
+      "n": 28,
+      "min_p05_p50_p95_max_m": [
+        3.36302,
+        3.52935,
+        5.3233,
+        7.44889,
+        7.61515
+      ]
+    },
+    "w_m": {
+      "n": 28,
+      "min_p05_p50_p95_max_m": [
+        2.30856,
+        2.36787,
+        2.84391,
+        3.42477,
+        3.47595
+      ]
+    },
+    "z_local_m": {
+      "n": 28,
+      "min_p05_p50_p95_max_m": [
+        86.116,
+        86.13545,
+        86.1945,
+        86.25465,
+        86.268
+      ]
+    },
+    "clases": {
+      "2": 28
+    }
+  },
+  "salto_ensayado_u": 3.575,
+  "intervalo_sin_seccion_u": [
+    2.96784,
+    4.18204
+  ],
+  "desviacion_planta_m2": 2.0499904758420305e-08,
+  "pie_ensayo_local": 75.245,
+  "aviso": "Solo 15 retornos de clase 6 dentro de la huella y todos en la franja septentrional. La proyección baja se evalúa con las clases 1, 3 y 4. Faltan sección terrestre, borde de fábrica, juntas y vanos. El corte vertical en la zona de transición conserva una incertidumbre de más de un metro.",
+  "credito": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Dirección General del Catastro, 40227, producto derivado sin carácter oficial.",
+  "nube_sha256": "91988354e39fd8ca79e2304aa1fc19d9b423c1566d20953c25550481db9a2489"
+}

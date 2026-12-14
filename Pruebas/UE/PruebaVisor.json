@@ -1,0 +1,21 @@
+{
+  "navegador": "Chromium 156.0.8078.79",
+  "sha256": "f1843a35424daafd9952483a435fa196977e7165954716528b2dd20dbdc796da",
+  "vistas": 90,
+  "controles_acabados": 44,
+  "verificaciones": [
+    "Apertura directa en C08 y vuelta a C01",
+    "Códigos, títulos, distancias focales y profundidades A/B de la muestra 160 por 90 en todas las estaciones",
+    "C77, paño de 0537 en la muestra 149 por 60",
+    "C47, C78 y C79, cara del cierre en la Subida El Salvador",
+    "C81 y C82, paños P02, P01 y P05 y banco E3 mediante el puntero",
+    "C90 a C92, Ladera de Los Fueros y Bajada. C93, pórtico, rasante y pretil",
+    "P y botón de vegetación y vehículos en C16, C30, C82 y C83",
+    "Cuatro modos de visualización y 44 puntos de control de acabados y superficies",
+    "Límites y posición intermedia de la división",
+    "Flechas y selección con puntero",
+    "Anchuras de 360, 390, 820, 1024 y 1920 px"
+  ],
+  "errores": [],
+  "alcance": "HTML de control de geometrías del cliente. Sin Unreal ni medición en la calle."
+}

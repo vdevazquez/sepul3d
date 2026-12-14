@@ -1,0 +1,22 @@
+{
+  "proyecto": "Subida El Salvador · cierre de lectura frente a 0506 y 0507",
+  "sustituye_visual": [],
+  "sobre_parte": [
+    506,
+    507
+  ],
+  "mobiliario": "Frentes/Bordes/prismas_cierre.json",
+  "geometria": "Frentes/Bordes/Formas.json",
+  "medicion": "Frentes/Bordes/Contraste.json",
+  "escala_m": 1.0,
+  "altura_camara_m": 1.65,
+  "limites": "El alzado de prueba incorpora el testero de cota mediana 101,827 m sin afirmar el material. El trazado sigue la tendencia de las secciones de retorno y el linde CP. Se mantiene una hipótesis continua entre ellas. Sin fuente, accesos, relleno, copa ni peldaños. El grado de certeza disminuye en las bandas O3, L2 y G.",
+  "creditos": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Dirección General del Catastro, 40227, producto derivado sin carácter oficial.",
+  "malla": {
+    "triangulos": 18924,
+    "primitivas": 1,
+    "bytes": 2278576
+  },
+  "comprobacion": "Frentes/Bordes/Cierre/Vistas_estudio.json",
+  "recinto": "Frentes/Bordes/Recinto.json"
+}

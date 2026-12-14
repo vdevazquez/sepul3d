@@ -1,0 +1,152 @@
+[
+  {
+    "id": "P01",
+    "triangulos": 2696,
+    "area_horizontal_m2": 290.03974,
+    "diferencia_absoluta_m2": 8.5e-06
+  },
+  {
+    "id": "P02",
+    "triangulos": 3195,
+    "area_horizontal_m2": 321.92286,
+    "diferencia_absoluta_m2": 6.6e-06
+  },
+  {
+    "id": "P03",
+    "triangulos": 161,
+    "area_horizontal_m2": 10.7906,
+    "diferencia_absoluta_m2": 2e-06
+  },
+  {
+    "id": "P04",
+    "triangulos": 1216,
+    "area_horizontal_m2": 102.94731,
+    "diferencia_absoluta_m2": 5.5e-06
+  },
+  {
+    "id": "P05",
+    "triangulos": 1120,
+    "area_horizontal_m2": 100.83514,
+    "diferencia_absoluta_m2": 8.1e-06
+  },
+  {
+    "id": "P06",
+    "triangulos": 1042,
+    "area_horizontal_m2": 78.44154,
+    "diferencia_absoluta_m2": 8.2e-06
+  },
+  {
+    "id": "A01",
+    "triangulos": 732,
+    "area_horizontal_m2": 61.52661,
+    "diferencia_absoluta_m2": 5.2e-06
+  },
+  {
+    "id": "A02",
+    "triangulos": 207,
+    "area_horizontal_m2": 16.16442,
+    "diferencia_absoluta_m2": 2.6e-06
+  },
+  {
+    "id": "A03",
+    "triangulos": 197,
+    "area_horizontal_m2": 13.7316,
+    "diferencia_absoluta_m2": 3.3e-06
+  },
+  {
+    "id": "A05",
+    "triangulos": 49,
+    "area_horizontal_m2": 2.28303,
+    "diferencia_absoluta_m2": 3.4e-06
+  },
+  {
+    "id": "A04",
+    "triangulos": 345,
+    "area_horizontal_m2": 30.1818,
+    "diferencia_absoluta_m2": 2.8e-06
+  },
+  {
+    "id": "T01",
+    "triangulos": 1969,
+    "area_horizontal_m2": 88.80248,
+    "diferencia_absoluta_m2": 7e-07
+  },
+  {
+    "id": "T02",
+    "triangulos": 1313,
+    "area_horizontal_m2": 138.61586,
+    "diferencia_absoluta_m2": 4.3e-06
+  },
+  {
+    "id": "T03",
+    "triangulos": 324,
+    "area_horizontal_m2": 23.26676,
+    "diferencia_absoluta_m2": 4.9e-06
+  },
+  {
+    "id": "M01",
+    "triangulos": 215,
+    "area_horizontal_m2": 13.82775,
+    "diferencia_absoluta_m2": 3.6e-06
+  },
+  {
+    "id": "B01",
+    "triangulos": 196,
+    "area_horizontal_m2": 5.22386,
+    "diferencia_absoluta_m2": 4e-07
+  },
+  {
+    "id": "B03",
+    "triangulos": 290,
+    "area_horizontal_m2": 8.41419,
+    "diferencia_absoluta_m2": 1.9e-06
+  },
+  {
+    "id": "B04",
+    "triangulos": 304,
+    "area_horizontal_m2": 7.81665,
+    "diferencia_absoluta_m2": 3e-06
+  },
+  {
+    "id": "B08",
+    "triangulos": 536,
+    "area_horizontal_m2": 14.59305,
+    "diferencia_absoluta_m2": 3.6e-06
+  },
+  {
+    "id": "ES01",
+    "triangulos": 4698,
+    "area_horizontal_m2": 331.73873,
+    "diferencia_absoluta_m2": 4.8e-06
+  },
+  {
+    "id": "J01",
+    "triangulos": 1960,
+    "area_horizontal_m2": 211.70737,
+    "diferencia_absoluta_m2": 3.4e-06
+  },
+  {
+    "id": "LF01",
+    "triangulos": 975,
+    "area_horizontal_m2": 54.35121,
+    "diferencia_absoluta_m2": 1.01e-05
+  },
+  {
+    "id": "LF02",
+    "triangulos": 521,
+    "area_horizontal_m2": 29.59678,
+    "diferencia_absoluta_m2": 2.6e-06
+  },
+  {
+    "id": "BA01",
+    "triangulos": 3930,
+    "area_horizontal_m2": 368.50001,
+    "diferencia_absoluta_m2": 6.5e-06
+  },
+  {
+    "id": "BA02",
+    "triangulos": 477,
+    "area_horizontal_m2": 23.27164,
+    "diferencia_absoluta_m2": 5e-07
+  }
+]

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>El ramal en la vuelta del Trigo · Sepúlveda</title>
+<style>
+:root{--lino:#f6f2e4;--pino:#173e34;--gris:#536159;--oro:#dfac45;--borde:#b7b9a8;--fr:.38}
+*{box-sizing:border-box}
+body{background:var(--lino);color:var(--pino);font:16px/1.42 'DejaVu Sans',sans-serif;margin:0}
+main{max-width:1330px;margin:auto;padding:20px 34px}
+header,.fila,nav,.medidas,footer{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--borde);padding:0 0 13px}header p{font-size:14px;max-width:470px;color:var(--gris)}
+h1,h2,p,figure{margin:0}h1,h2,output{font:normal 39px/1.1 'DejaVu Serif',serif;letter-spacing:-.035em}
+.serie{font-size:11px;font-weight:700;letter-spacing:2px;margin:0 0 6px}
+h2{font-size:22px}output{font-size:32px}
+.fila{margin:14px 0}nav{justify-content:flex-start;gap:6px}
+button{font:inherit;font-size:14px;cursor:pointer;border-radius:18px;border:1px solid var(--borde);background:transparent;color:inherit;padding:5px 13px}
+button[aria-pressed=true]{background:var(--pino);color:white;border-color:var(--pino)}
+input:focus-visible,button:focus-visible{outline:3px solid var(--oro);outline-offset:2px}
+#marco{position:relative;background:#393d39;aspect-ratio:16/9;overflow:hidden;isolation:isolate}
+#marco img{position:absolute;width:100%;height:100%;display:block;transform-origin:50% 68%;pointer-events:none}
+#corte{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+#marca{position:absolute;inset:0;left:var(--p);width:2px;background:var(--lino);box-shadow:0 0 4px #0005;transform:translateX(-50%)}
+#marca:after{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);content:"‹ ›";background:var(--lino);border-radius:50%;font-size:18px;white-space:nowrap;padding:3px 8px}
+#banda{display:flex;justify-content:space-between;position:absolute;inset:8px 12px auto;pointer-events:none}
+#banda span{background:#14251fce;color:white;font-weight:600;padding:5px 10px;border-radius:4px;font-size:12px}
+#marco.zoom img{transform:scale(1.92)}
+#separa{vertical-align:middle;accent-color:var(--pino);width:100%;margin:0}
+#marco{cursor:ew-resize;touch-action:pan-y}
+.ensayo{display:grid;gap:26px;grid-template-columns:minmax(0,1fr) 284px}
+aside p,figcaption,.ayuda,footer{font-size:13px;color:var(--gris)}
+.medidas{margin:19px 0 2px;border-block:1px solid var(--borde);padding:10px 0 13px}
+.medidas p{font-size:12px}.medidas output{display:block;color:var(--pino)}
+aside h2{margin:8px 0 10px}aside p{margin:8px 0}.inicial{font-weight:bold;color:var(--pino)}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:12px}th,td{text-align:right;padding:6px 0;border-bottom:1px solid var(--borde);font-variant-numeric:tabular-nums}
+th:first-child,td:first-child{text-align:left}
+footer{margin-top:16px;border-top:1px solid var(--borde);padding-top:9px;font-size:12px}
+a{color:var(--pino)}.ayuda{text-align:right}
+@media(max-width:950px){.ensayo{grid-template-columns:1fr;gap:4px}main{padding:16px}h1{font-size:30px}header p{max-width:90%}}
+</style>
+<main>
+<header>
+ <div><p class="serie">SEPÚLVEDA &nbsp; / &nbsp; LOS DOS SACOS &nbsp; / &nbsp; H05</p><h1>La vuelta con el segundo saco</h1></div>
+ <p>Elvira lleva el ramal en la izquierda. Al girar, el cabo rodea el manto y la carga. Las dos vistas conservan cámara, anclajes y apoyos.</p>
+</header>
+<div class="fila">
+ <nav id="tomas" aria-label="Momento del giro"><button>Acercamiento</button><button>Giro</button><button>Paso de costado</button></nav>
+ <nav aria-label="Vista"><button id="previo">Antes</button><button id="mitad">Comparar</button><button id="actual">H05</button><button id="detalle" aria-pressed="false">Ampliar</button></nav>
+</div>
+<div class="ensayo">
+ <figure>
+  <div id="marco">
+   <img id="b" alt="Ramal de H05 trazado desde la mano hasta la anilla">
+   <div id="corte"><img id="a" alt="Ramal anterior, en el mismo instante"></div>
+   <div id="marca"></div>
+   <div id="banda"><span id="etA">Antes</span><span id="etB">H05</span></div>
+  </div>
+  <input id="separa" type="range" min="0" max="1000" value="500" aria-label="Mover la línea de comparación">
+  <figcaption>Arrastra la línea o usa las flechas sobre el control. Puedes ver la imagen entera con los botones Antes y H05.</figcaption>
+ </figure>
+ <aside>
+  <p class="serie" id="instante"></p>
+  <h2 id="titulo"></h2>
+  <p id="explica" aria-live="polite"></p>
+  <div class="medidas"><p><output id="A"></output>píxeles antes</p><p><output id="B"></output>píxeles H05</p></div>
+  <p>Se cuenta cada píxel que cambia al ocultar únicamente el ramal, con un umbral de 12 niveles en al menos un canal de color.</p>
+  <h2>Contacto con figuras</h2>
+  <p>Cuadros con penetración fuera del agarre, a 60 Hz de simulación y 30 Hz de dibujo.</p>
+  <table><thead><tr><th>Ensayo</th><th>Antes</th><th>H05</th><th>Total</th></tr></thead>
+   <tbody><tr><td>Marcha</td><td>972</td><td>1</td><td>4.216</td></tr>
+    <tr><td>Giros cerrados</td><td>500</td><td>28</td><td>1.239</td></tr>
+    <tr><td>Contra muro</td><td>3.189</td><td>1.040</td><td>6.400</td></tr></tbody></table>
+  <p>En los rincones forzados persisten cruces. El recuento incluye los cuadros sin ramal dibujado. La prueba mide el eje de cada tramo.</p>
+ </aside>
+</div>
+<footer><span>Capturas de Three.js · 1280 × 720 · Cámara en tercera persona · Los edificios lejanos son volúmenes provisionales.</span>
+<nav><a href="LEEME.md">Método</a><a href="Control.json">Datos</a><a href="Encuadres.json">Cámaras</a></nav></footer>
+</main>
+<script>
+const lista=__DATOS__
+const id=s=>document.getElementById(s)
+const titulos=['Elvira se acerca a la mula','El saco queda entre ambas','El animal recupera el paso']
+const notas=['El cabo pasa por detrás de la saya. Se conserva un pequeño recodo lateral al salir de la mano.',
+ 'La cuerda se tensa al pasar junto a la carga. Sigue el tramo que va por el exterior de la rodilla hasta el pecho de la mula.',
+ 'Con Elvira de costado, la cuerda se separa del manto. La vuelta junto a los dedos todavía puede verse demasiado rígida.']
+let indice=1
+function ajustar(p){
+ p=Math.round(Math.min(1000,Math.max(0,p)))
+ id('separa').value=p
+ id('marco').style.setProperty('--p',p/10+'%')
+ id('marca').hidden=p===1000||p===0
+ id('etA').style.visibility=p>130?'visible':'hidden'
+ id('etB').style.visibility=p<870?'visible':'hidden'
+ for(const k of ['previo','mitad','actual'])id(k).setAttribute('aria-pressed',String(k===(p===1000?'previo':p===0?'actual':'mitad')))
+}
+function elegir(i){
+ indice=i
+ for(const [k,b]of Array.from(id('tomas').children).entries())b.setAttribute('aria-pressed',String(k===i))
+ const f=lista[i]
+ id('a').src='CalleH05/'+f.A.imagen
+ id('b').src='CalleH05/'+f.B.imagen
+ id('instante').textContent='TIC '+f.tic+'  /  '+(f.tic/60).toFixed(2).replace('.',',')+' s'
+ id('titulo').textContent=titulos[i];id('explica').textContent=notas[i]
+ for(const k of ['A','B'])id(k).textContent=f[k].pixeles.toLocaleString('es-ES')
+}
+const m=id('marco')
+id('detalle').onclick=e=>e.target.setAttribute('aria-pressed',String(m.classList.toggle('zoom')))
+function mover(e){const r=m.getBoundingClientRect();ajustar(1000*(e.clientX-r.left)/r.width)}
+m.onpointerdown=e=>{m.setPointerCapture(e.pointerId);mover(e)}
+m.onpointermove=e=>{if(m.hasPointerCapture(e.pointerId))mover(e)}
+id('separa').oninput=e=>ajustar(e.target.value)
+id('previo').onclick=()=>ajustar(1000)
+id('actual').onclick=()=>ajustar(0)
+id('mitad').onclick=()=>ajustar(500)
+for(const [i,b]of Array.from(id('tomas').children).entries())b.onclick=()=>elegir(i)
+elegir(1);ajustar(500)
+</script>
+</html>

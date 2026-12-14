@@ -1,0 +1,66 @@
+{
+  "sha256": "12023bedd65a4de8d6a7ed45b3e505e149aa2b1d64a228a239c418488942f722",
+  "vinculos": {
+    "Comparar.html": 23,
+    "LEEME.md": 22,
+    "Segunda/LEEME.md": 29
+  },
+  "pruebas": "Carga local, imágenes, ancho sin desborde, enlaces, selección de vista, tres botones de corte, teclado y arrastre directo.",
+  "resoluciones": {
+    "1440x1010": [
+      {
+        "titulo": "Entre la plaza y la ladera",
+        "ancho": 988.0,
+        "alto": 555.8
+      },
+      {
+        "titulo": "Alzar la vista",
+        "ancho": 988.0,
+        "alto": 617.5
+      },
+      {
+        "titulo": "El relieve central",
+        "ancho": 988.0,
+        "alto": 617.5
+      },
+      {
+        "titulo": "El pie del muro",
+        "ancho": 988.0,
+        "alto": 617.5
+      },
+      {
+        "titulo": "El coste de abrir más",
+        "ancho": 988.0,
+        "alto": 617.5
+      }
+    ],
+    "390x844": [
+      {
+        "titulo": "Entre la plaza y la ladera",
+        "ancho": 366.6,
+        "alto": 206.2
+      },
+      {
+        "titulo": "Alzar la vista",
+        "ancho": 366.6,
+        "alto": 229.1
+      },
+      {
+        "titulo": "El relieve central",
+        "ancho": 366.6,
+        "alto": 229.1
+      },
+      {
+        "titulo": "El pie del muro",
+        "ancho": 366.6,
+        "alto": 229.1
+      },
+      {
+        "titulo": "El coste de abrir más",
+        "ancho": 366.6,
+        "alto": 229.1
+      }
+    ]
+  },
+  "chromium": "156.0.8078.79"
+}

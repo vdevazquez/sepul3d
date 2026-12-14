@@ -2,12 +2,12 @@
   "tipo": "World.step · simulación física determinista sin render",
   "hz": 60,
   "recorridos": {
-    "privada": {
+    "privada_original": {
       "vanoExperimental": false,
-      "distancia_m": 853.58,
-      "tiempo_s": 540.47,
-      "carga_m": 277.03,
-      "separacionMax_m": 2.24,
+      "distancia_m": 854.65,
+      "tiempo_s": 541.17,
+      "carga_m": 277.67,
+      "separacionMax_m": 2.31,
       "recargas": 1,
       "interacciones": [
         {
@@ -77,9 +77,9 @@
           "clave": "mula.tomar",
           "t": 186.32,
           "x": 30.7,
-          "y": -37.95,
+          "y": -37.96,
           "z": 77.37,
-          "distancia": 1.19,
+          "distancia": 1.2,
           "mula": 0
         },
         {
@@ -93,7 +93,7 @@
         },
         {
           "clave": "ines.descargarS1",
-          "t": 362.13,
+          "t": 362.35,
           "x": 27.1,
           "y": -38.54,
           "z": 77.34,
@@ -102,7 +102,7 @@
         },
         {
           "clave": "corral.cargarS2",
-          "t": 446.53,
+          "t": 447.02,
           "x": 8.67,
           "y": 71.78,
           "z": 76.44,
@@ -111,7 +111,7 @@
         },
         {
           "clave": "ines.descargarS2",
-          "t": 540.47,
+          "t": 541.17,
           "x": 27.09,
           "y": -38.54,
           "z": 77.34,
@@ -126,22 +126,22 @@
           "nombre": "02_Antes_del_pacto"
         },
         {
-          "t": 362.13,
+          "t": 362.35,
           "detalle": "Copia jugable",
           "nombre": "04_Uno_entregado"
         },
         {
-          "t": 446.53,
+          "t": 447.02,
           "detalle": "Copia jugable",
           "nombre": "05_Camino_del_Trigo"
         },
         {
-          "t": 540.47,
+          "t": 541.17,
           "detalle": "Copia jugable",
           "nombre": "06_Ultima_entrega"
         },
         {
-          "t": 540.47,
+          "t": 541.17,
           "detalle": "Copia jugable",
           "nombre": "08_Alba_privada"
         }
@@ -262,47 +262,371 @@
         {
           "nombre": "ruta blanca",
           "inicio": 268.2,
-          "fin": 360.65,
+          "fin": 360.87,
           "desde": 157.91,
           "hasta": 21,
           "error": 0.1
         },
         {
           "nombre": "aproximación",
-          "inicio": 360.65,
-          "fin": 362.13,
+          "inicio": 360.87,
+          "fin": 362.35,
           "desde": 0,
           "hasta": 2.06,
           "error": 0.11
         },
         {
           "nombre": "aproximación",
-          "inicio": 362.13,
-          "fin": 363.42,
+          "inicio": 362.35,
+          "fin": 363.72,
           "desde": 0,
           "hasta": 1.9,
-          "error": 0.09
+          "error": 0.18
         },
         {
           "nombre": "ruta blanca",
-          "inicio": 363.42,
-          "fin": 446.53,
-          "desde": 20.94,
+          "inicio": 363.72,
+          "fin": 447.02,
+          "desde": 20.82,
           "hasta": 158,
           "error": 0.1
         },
         {
           "nombre": "ruta blanca",
-          "inicio": 446.53,
-          "fin": 538.97,
+          "inicio": 447.02,
+          "fin": 539.67,
           "desde": 157.9,
           "hasta": 21,
           "error": 0.11
         },
         {
           "nombre": "aproximación",
-          "inicio": 538.97,
-          "fin": 540.47,
+          "inicio": 539.67,
+          "fin": 541.17,
+          "desde": 0,
+          "hasta": 2.07,
+          "error": 0.09
+        }
+      ],
+      "resultado": {
+        "dia": 2,
+        "minuto": 540,
+        "resolucion": "privada",
+        "sacos": {
+          "S1": "horno",
+          "S2": "horno"
+        },
+        "deuda": {
+          "martin": 0,
+          "elvira": 1,
+          "acreedor": "sol"
+        },
+        "pan": 12,
+        "cola": 2,
+        "oferta": "Un viaje pendiente para Sol"
+      }
+    },
+    "privada": {
+      "vanoExperimental": true,
+      "distancia_m": 854.65,
+      "tiempo_s": 541.17,
+      "carga_m": 277.67,
+      "separacionMax_m": 2.31,
+      "recargas": 1,
+      "interacciones": [
+        {
+          "clave": "grano.rastro",
+          "t": 2.33,
+          "x": 22.43,
+          "y": -42.43,
+          "z": 77.33,
+          "distancia": 0.06,
+          "mula": 10.84
+        },
+        {
+          "clave": "huellas.seguir",
+          "t": 23.12,
+          "x": 48.76,
+          "y": -21.93,
+          "z": 78.64,
+          "distancia": 0.3,
+          "mula": 27.04
+        },
+        {
+          "clave": "martin.permiso",
+          "t": 29.12,
+          "x": 54.41,
+          "y": -18.45,
+          "z": 79.05,
+          "distancia": 1.47,
+          "mula": 33.17
+        },
+        {
+          "clave": "corral.marca",
+          "t": 94.6,
+          "x": 8.67,
+          "y": 71.78,
+          "z": 76.44,
+          "distancia": 2.42,
+          "mula": 112.58
+        },
+        {
+          "clave": "martin.confesion",
+          "t": 160.07,
+          "x": 54.41,
+          "y": -18.44,
+          "z": 79.05,
+          "distancia": 1.48,
+          "mula": 29.41
+        },
+        {
+          "clave": "sol.trato",
+          "t": 162.75,
+          "x": 58.5,
+          "y": -18.01,
+          "z": 79.21,
+          "distancia": 1.8,
+          "mula": 34.03
+        },
+        {
+          "clave": "sol.pacto",
+          "t": 162.75,
+          "x": 58.5,
+          "y": -18.01,
+          "z": 79.21,
+          "distancia": 1.8,
+          "mula": 34.03
+        },
+        {
+          "clave": "mula.tomar",
+          "t": 186.32,
+          "x": 30.7,
+          "y": -37.96,
+          "z": 77.37,
+          "distancia": 1.2,
+          "mula": 0
+        },
+        {
+          "clave": "corral.cargarS1",
+          "t": 268.2,
+          "x": 8.66,
+          "y": 71.78,
+          "z": 76.44,
+          "distancia": 2.42,
+          "mula": 3.43
+        },
+        {
+          "clave": "ines.descargarS1",
+          "t": 362.35,
+          "x": 27.1,
+          "y": -38.54,
+          "z": 77.34,
+          "distancia": 1.74,
+          "mula": 2.86
+        },
+        {
+          "clave": "corral.cargarS2",
+          "t": 447.02,
+          "x": 8.67,
+          "y": 71.78,
+          "z": 76.44,
+          "distancia": 2.42,
+          "mula": 3.44
+        },
+        {
+          "clave": "ines.descargarS2",
+          "t": 541.17,
+          "x": 27.09,
+          "y": -38.54,
+          "z": 77.34,
+          "distancia": 1.74,
+          "mula": 2.84
+        }
+      ],
+      "eventos": [
+        {
+          "t": 162.75,
+          "detalle": "Copia jugable",
+          "nombre": "02_Antes_del_pacto"
+        },
+        {
+          "t": 362.35,
+          "detalle": "Copia jugable",
+          "nombre": "04_Uno_entregado"
+        },
+        {
+          "t": 447.02,
+          "detalle": "Copia jugable",
+          "nombre": "05_Camino_del_Trigo"
+        },
+        {
+          "t": 541.17,
+          "detalle": "Copia jugable",
+          "nombre": "06_Ultima_entrega"
+        },
+        {
+          "t": 541.17,
+          "detalle": "Copia jugable",
+          "nombre": "08_Alba_privada"
+        }
+      ],
+      "tramos": [
+        {
+          "nombre": "ruta blanca",
+          "inicio": 0,
+          "fin": 2.33,
+          "desde": 10.44,
+          "hasta": 14,
+          "error": 0.1
+        },
+        {
+          "nombre": "ruta blanca",
+          "inicio": 2.33,
+          "fin": 23.12,
+          "desde": 13.9,
+          "hasta": 48,
+          "error": 0.11
+        },
+        {
+          "nombre": "ruta blanca",
+          "inicio": 23.12,
+          "fin": 26.82,
+          "desde": 47.89,
+          "hasta": 53.8,
+          "error": 0.11
+        },
+        {
+          "nombre": "aproximación",
+          "inicio": 26.82,
+          "fin": 29.12,
+          "desde": 0,
+          "hasta": 3.58,
+          "error": 0.1
+        },
+        {
+          "nombre": "aproximación",
+          "inicio": 29.12,
+          "fin": 31.37,
+          "desde": 0,
+          "hasta": 3.49,
+          "error": 0.09
+        },
+        {
+          "nombre": "ruta blanca",
+          "inicio": 31.37,
+          "fin": 94.6,
+          "desde": 53.79,
+          "hasta": 158,
+          "error": 0.1
+        },
+        {
+          "nombre": "ruta blanca",
+          "inicio": 94.6,
+          "fin": 157.75,
+          "desde": 157.9,
+          "hasta": 53.8,
+          "error": 0.1
+        },
+        {
+          "nombre": "aproximación",
+          "inicio": 157.75,
+          "fin": 160.07,
+          "desde": 0,
+          "hasta": 3.63,
+          "error": 0.11
+        },
+        {
+          "nombre": "aproximación",
+          "inicio": 160.07,
+          "fin": 162.75,
+          "desde": 0,
+          "hasta": 4.22,
+          "error": 0.1
+        },
+        {
+          "nombre": "aproximación",
+          "inicio": 162.75,
+          "fin": 167.47,
+          "desde": 0,
+          "hasta": 7.62,
+          "error": 0.1
+        },
+        {
+          "nombre": "ruta blanca",
+          "inicio": 167.47,
+          "fin": 182.02,
+          "desde": 53.79,
+          "hasta": 30,
+          "error": 0.1
+        },
+        {
+          "nombre": "aproximación",
+          "inicio": 182.02,
+          "fin": 186.32,
+          "desde": 0,
+          "hasta": 6.89,
+          "error": 0.11
+        },
+        {
+          "nombre": "aproximación",
+          "inicio": 186.32,
+          "fin": 189.9,
+          "desde": 0,
+          "hasta": 5.7,
+          "error": 0.1
+        },
+        {
+          "nombre": "ruta blanca",
+          "inicio": 189.9,
+          "fin": 268.2,
+          "desde": 28.9,
+          "hasta": 158,
+          "error": 0.09
+        },
+        {
+          "nombre": "ruta blanca",
+          "inicio": 268.2,
+          "fin": 360.87,
+          "desde": 157.91,
+          "hasta": 21,
+          "error": 0.1
+        },
+        {
+          "nombre": "aproximación",
+          "inicio": 360.87,
+          "fin": 362.35,
+          "desde": 0,
+          "hasta": 2.06,
+          "error": 0.11
+        },
+        {
+          "nombre": "aproximación",
+          "inicio": 362.35,
+          "fin": 363.72,
+          "desde": 0,
+          "hasta": 1.9,
+          "error": 0.18
+        },
+        {
+          "nombre": "ruta blanca",
+          "inicio": 363.72,
+          "fin": 447.02,
+          "desde": 20.82,
+          "hasta": 158,
+          "error": 0.1
+        },
+        {
+          "nombre": "ruta blanca",
+          "inicio": 447.02,
+          "fin": 539.67,
+          "desde": 157.9,
+          "hasta": 21,
+          "error": 0.11
+        },
+        {
+          "nombre": "aproximación",
+          "inicio": 539.67,
+          "fin": 541.17,
           "desde": 0,
           "hasta": 2.07,
           "error": 0.09
@@ -328,8 +652,8 @@
     },
     "publica": {
       "vanoExperimental": true,
-      "distancia_m": 848.2,
-      "tiempo_s": 543.5,
+      "distancia_m": 849.05,
+      "tiempo_s": 543.48,
       "carga_m": 0,
       "separacionMax_m": 0,
       "recargas": 0,
@@ -354,16 +678,16 @@
         },
         {
           "clave": "cuenta.seis",
-          "t": 104.85,
-          "x": -10.83,
-          "y": 85.72,
+          "t": 105.2,
+          "x": -10.82,
+          "y": 85.71,
           "z": 79.43,
-          "distancia": 1.76,
+          "distancia": 1.75,
           "mula": 129.08
         },
         {
           "clave": "domingo.molino",
-          "t": 105.68,
+          "t": 106.03,
           "x": -11.67,
           "y": 86.36,
           "z": 79.5,
@@ -372,7 +696,7 @@
         },
         {
           "clave": "escena.aro",
-          "t": 105.68,
+          "t": 106.03,
           "x": -11.67,
           "y": 86.36,
           "z": 79.5,
@@ -381,7 +705,7 @@
         },
         {
           "clave": "escena.volver",
-          "t": 105.68,
+          "t": 106.03,
           "x": -11.67,
           "y": 86.36,
           "z": 79.5,
@@ -390,7 +714,7 @@
         },
         {
           "clave": "domingo.admitir",
-          "t": 105.68,
+          "t": 106.03,
           "x": -11.67,
           "y": 86.36,
           "z": 79.5,
@@ -399,7 +723,7 @@
         },
         {
           "clave": "yusuf.reparacion",
-          "t": 187.7,
+          "t": 188.4,
           "x": 56.39,
           "y": -15.62,
           "z": 79.17,
@@ -408,7 +732,7 @@
         },
         {
           "clave": "ines.ocho",
-          "t": 212.4,
+          "t": 213.1,
           "x": 27.09,
           "y": -38.54,
           "z": 77.34,
@@ -417,7 +741,7 @@
         },
         {
           "clave": "ines.comparar",
-          "t": 212.4,
+          "t": 213.1,
           "x": 27.09,
           "y": -38.54,
           "z": 77.34,
@@ -426,7 +750,7 @@
         },
         {
           "clave": "sancha.ayuda",
-          "t": 269.95,
+          "t": 270.65,
           "x": 20.77,
           "y": 0.46,
           "z": 86.59,
@@ -435,16 +759,16 @@
         },
         {
           "clave": "oveja1.reunir",
-          "t": 276.33,
+          "t": 276.9,
           "x": 15.52,
-          "y": 4.59,
+          "y": 4.58,
           "z": 87.69,
-          "distancia": 1.49,
+          "distancia": 1.5,
           "mula": 45.35
         },
         {
           "clave": "oveja2.reunir",
-          "t": 281.58,
+          "t": 282.15,
           "x": 10.12,
           "y": 6.95,
           "z": 88.68,
@@ -453,7 +777,7 @@
         },
         {
           "clave": "oveja3.reunir",
-          "t": 288.4,
+          "t": 288.97,
           "x": 3.06,
           "y": 10.04,
           "z": 90.45,
@@ -462,25 +786,25 @@
         },
         {
           "clave": "sancha.testigo",
-          "t": 302.17,
-          "x": 19.99,
-          "y": 2.61,
-          "z": 86.68,
-          "distancia": 1.78,
+          "t": 302.72,
+          "x": 19.93,
+          "y": 2.45,
+          "z": 86.67,
+          "distancia": 1.62,
           "mula": 39.23
         },
         {
           "clave": "lope.queja",
-          "t": 457.88,
-          "x": 6.97,
+          "t": 457.87,
+          "x": 6.99,
           "y": 72.86,
           "z": 76.64,
-          "distancia": 2.64,
-          "mula": 113.89
+          "distancia": 2.65,
+          "mula": 113.57
         },
         {
           "clave": "ines.aceptar",
-          "t": 543.5,
+          "t": 543.48,
           "x": 27.09,
           "y": -38.54,
           "z": 77.34,
@@ -490,17 +814,17 @@
       ],
       "eventos": [
         {
-          "t": 443.42,
+          "t": 443.83,
           "detalle": "Esperar a lope",
-          "duracion": 14.47
+          "duracion": 14.03
         },
         {
-          "t": 457.88,
+          "t": 457.87,
           "detalle": "Copia jugable",
           "nombre": "01_Antes_de_la_queja"
         },
         {
-          "t": 543.5,
+          "t": 543.48,
           "detalle": "Copia jugable",
           "nombre": "07_Alba_publica"
         }
@@ -517,146 +841,146 @@
         {
           "nombre": "ruta blanca",
           "inicio": 89.53,
-          "fin": 104.85,
+          "fin": 105.2,
           "desde": 157.9,
           "hasta": 183,
           "error": 0.1
         },
         {
           "nombre": "aproximación",
-          "inicio": 104.85,
-          "fin": 105.68,
+          "inicio": 105.2,
+          "fin": 106.03,
           "desde": 0,
-          "hasta": 1.16,
+          "hasta": 1.17,
           "error": 0.1
         },
         {
           "nombre": "ruta blanca",
-          "inicio": 105.68,
-          "fin": 184.5,
-          "desde": 183.89,
+          "inicio": 106.03,
+          "fin": 185.2,
+          "desde": 183.88,
           "hasta": 54,
           "error": 0.1
         },
         {
           "nombre": "aproximación",
-          "inicio": 184.5,
-          "fin": 187.7,
+          "inicio": 185.2,
+          "fin": 188.4,
           "desde": 0,
           "hasta": 5.08,
           "error": 0.11
         },
         {
           "nombre": "aproximación",
-          "inicio": 187.7,
-          "fin": 190.87,
+          "inicio": 188.4,
+          "fin": 191.57,
           "desde": 0,
           "hasta": 5.01,
           "error": 0.1
         },
         {
           "nombre": "ruta blanca",
-          "inicio": 190.87,
-          "fin": 211.02,
+          "inicio": 191.57,
+          "fin": 211.72,
           "desde": 54.03,
           "hasta": 21,
           "error": 0.1
         },
         {
           "nombre": "aproximación",
-          "inicio": 211.02,
-          "fin": 212.4,
+          "inicio": 211.72,
+          "fin": 213.1,
           "desde": 0,
           "hasta": 2.07,
           "error": 0.1
         },
         {
           "nombre": "aproximación",
-          "inicio": 212.4,
-          "fin": 213.68,
+          "inicio": 213.1,
+          "fin": 214.38,
           "desde": 0,
           "hasta": 1.91,
           "error": 0.1
         },
         {
           "nombre": "ruta blanca",
-          "inicio": 213.68,
-          "fin": 226.5,
+          "inicio": 214.38,
+          "fin": 227.2,
           "desde": 20.94,
           "hasta": 0,
           "error": 0.1
         },
         {
           "nombre": "acceso",
-          "inicio": 226.5,
-          "fin": 269.95,
+          "inicio": 227.2,
+          "fin": 270.65,
           "desde": 0,
           "hasta": 68.16,
           "error": 0.1
         },
         {
           "nombre": "subida",
-          "inicio": 269.95,
-          "fin": 276.33,
+          "inicio": 270.65,
+          "fin": 276.9,
           "desde": 0,
           "hasta": 6.4,
           "error": 0.11
         },
         {
           "nombre": "subida",
-          "inicio": 276.33,
-          "fin": 281.58,
+          "inicio": 276.9,
+          "fin": 282.15,
           "desde": 6.29,
           "hasta": 12.3,
           "error": 0.11
         },
         {
           "nombre": "subida",
-          "inicio": 281.58,
-          "fin": 288.4,
+          "inicio": 282.15,
+          "fin": 288.97,
           "desde": 12.19,
           "hasta": 20,
           "error": 0.11
         },
         {
           "nombre": "subida",
-          "inicio": 288.4,
-          "fin": 302.17,
+          "inicio": 288.97,
+          "fin": 302.72,
           "desde": 19.89,
           "hasta": 1.3,
-          "error": 0.11
+          "error": 0.22
         },
         {
           "nombre": "acceso",
-          "inicio": 302.17,
-          "fin": 346.33,
-          "desde": 69.76,
+          "inicio": 302.72,
+          "fin": 346.77,
+          "desde": 69.7,
           "hasta": 0,
-          "error": 0.1
-        },
-        {
-          "nombre": "ruta blanca",
-          "inicio": 346.33,
-          "fin": 443.42,
-          "desde": 0,
-          "hasta": 160,
           "error": 0.09
         },
         {
           "nombre": "ruta blanca",
-          "inicio": 457.88,
-          "fin": 542.12,
-          "desde": 159.91,
+          "inicio": 346.77,
+          "fin": 443.83,
+          "desde": 0,
+          "hasta": 160,
+          "error": 0.11
+        },
+        {
+          "nombre": "ruta blanca",
+          "inicio": 457.87,
+          "fin": 542.1,
+          "desde": 159.89,
           "hasta": 21,
           "error": 0.1
         },
         {
           "nombre": "aproximación",
-          "inicio": 542.12,
-          "fin": 543.5,
+          "inicio": 542.1,
+          "fin": 543.48,
           "desde": 0,
-          "hasta": 2.07,
-          "error": 0.1
+          "hasta": 2.06,
+          "error": 0.09
         }
       ],
       "resultado": {
@@ -679,42 +1003,42 @@
     },
     "silencio": {
       "vanoExperimental": true,
-      "distancia_m": 335.83,
-      "tiempo_s": 204.37,
+      "distancia_m": 337.03,
+      "tiempo_s": 205.1,
       "carga_m": 0,
       "separacionMax_m": 0,
       "recargas": 0,
       "interacciones": [
         {
           "clave": "cuenta.aro",
-          "t": 104.65,
-          "x": -10.82,
-          "y": 85.71,
+          "t": 105.02,
+          "x": -10.83,
+          "y": 85.72,
           "z": 79.43,
-          "distancia": 1.75,
+          "distancia": 1.76,
           "mula": 129.08
         },
         {
           "clave": "lope.acusar",
-          "t": 118.63,
-          "x": 6.81,
-          "y": 72.96,
+          "t": 119.35,
+          "x": 6.8,
+          "y": 72.97,
           "z": 76.66,
           "distancia": 1.34,
           "mula": 111.54
         },
         {
           "clave": "lope.callar",
-          "t": 118.63,
-          "x": 6.81,
-          "y": 72.96,
+          "t": 119.35,
+          "x": 6.8,
+          "y": 72.97,
           "z": 76.66,
           "distancia": 1.34,
           "mula": 111.54
         },
         {
           "clave": "ines.leerOcho",
-          "t": 204.37,
+          "t": 205.1,
           "x": 27.09,
           "y": -38.54,
           "z": 77.34,
@@ -724,12 +1048,12 @@
       ],
       "eventos": [
         {
-          "t": 118.63,
+          "t": 119.35,
           "detalle": "Copia jugable",
           "nombre": "03_Tras_acusar_por_el_aro"
         },
         {
-          "t": 204.37,
+          "t": 205.1,
           "detalle": "Copia jugable",
           "nombre": "09_Alba_silencio"
         }
@@ -738,39 +1062,39 @@
         {
           "nombre": "ruta blanca",
           "inicio": 0,
-          "fin": 104.65,
+          "fin": 105.02,
           "desde": 10.44,
           "hasta": 183,
+          "error": 0.1
+        },
+        {
+          "nombre": "ruta blanca",
+          "inicio": 105.02,
+          "fin": 119.35,
+          "desde": 182.9,
+          "hasta": 160,
           "error": 0.11
         },
         {
           "nombre": "ruta blanca",
-          "inicio": 104.65,
-          "fin": 118.63,
-          "desde": 182.89,
-          "hasta": 160,
+          "inicio": 119.35,
+          "fin": 203.72,
+          "desde": 160.11,
+          "hasta": 21,
           "error": 0.09
         },
         {
-          "nombre": "ruta blanca",
-          "inicio": 118.63,
-          "fin": 202.98,
-          "desde": 160.09,
-          "hasta": 21,
-          "error": 0.1
-        },
-        {
           "nombre": "aproximación",
-          "inicio": 202.98,
-          "fin": 204.37,
+          "inicio": 203.72,
+          "fin": 205.1,
           "desde": 0,
-          "hasta": 2.07,
-          "error": 0.1
+          "hasta": 2.06,
+          "error": 0.09
         }
       ],
       "resultado": {
         "dia": 2,
-        "minuto": 580.29,
+        "minuto": 580.3,
         "resolucion": "silencio",
         "sacos": {
           "S1": "corral",
@@ -788,10 +1112,10 @@
     },
     "investigacion": {
       "vanoExperimental": true,
-      "distancia_m": 1657.04,
-      "tiempo_s": 1051.33,
-      "carga_m": 276.99,
-      "separacionMax_m": 2.24,
+      "distancia_m": 1662,
+      "tiempo_s": 1054.35,
+      "carga_m": 277.67,
+      "separacionMax_m": 2.31,
       "recargas": 1,
       "interacciones": [
         {
@@ -868,7 +1192,7 @@
         },
         {
           "clave": "cuenta.seis",
-          "t": 118.45,
+          "t": 118.8,
           "x": -10.82,
           "y": 85.71,
           "z": 79.43,
@@ -877,7 +1201,7 @@
         },
         {
           "clave": "cuenta.comparar",
-          "t": 118.45,
+          "t": 118.8,
           "x": -10.82,
           "y": 85.71,
           "z": 79.43,
@@ -886,7 +1210,7 @@
         },
         {
           "clave": "domingo.molino",
-          "t": 119.28,
+          "t": 119.63,
           "x": -11.67,
           "y": 86.36,
           "z": 79.5,
@@ -895,7 +1219,7 @@
         },
         {
           "clave": "escena.aro",
-          "t": 119.28,
+          "t": 119.63,
           "x": -11.67,
           "y": 86.36,
           "z": 79.5,
@@ -904,7 +1228,7 @@
         },
         {
           "clave": "escena.volver",
-          "t": 119.28,
+          "t": 119.63,
           "x": -11.67,
           "y": 86.36,
           "z": 79.5,
@@ -913,7 +1237,7 @@
         },
         {
           "clave": "domingo.admitir",
-          "t": 119.28,
+          "t": 119.63,
           "x": -11.67,
           "y": 86.36,
           "z": 79.5,
@@ -922,7 +1246,7 @@
         },
         {
           "clave": "lope.acusar",
-          "t": 133.92,
+          "t": 134.62,
           "x": 6.81,
           "y": 72.97,
           "z": 76.66,
@@ -931,7 +1255,7 @@
         },
         {
           "clave": "yusuf.reparacion",
-          "t": 201.48,
+          "t": 202.18,
           "x": 56.39,
           "y": -15.62,
           "z": 79.17,
@@ -940,26 +1264,26 @@
         },
         {
           "clave": "sancha.ayuda",
-          "t": 280.97,
+          "t": 281.98,
           "x": 20.77,
-          "y": 0.45,
+          "y": 0.46,
           "z": 86.59,
           "distancia": 0.94,
           "mula": 44.11
         },
         {
           "clave": "oveja1.reunir",
-          "t": 287.35,
+          "t": 288.23,
           "x": 15.52,
-          "y": 4.59,
+          "y": 4.58,
           "z": 87.69,
-          "distancia": 1.49,
+          "distancia": 1.5,
           "mula": 49.39
         },
         {
           "clave": "oveja2.reunir",
-          "t": 292.6,
-          "x": 10.11,
+          "t": 293.48,
+          "x": 10.12,
           "y": 6.95,
           "z": 88.68,
           "distancia": 0.94,
@@ -967,8 +1291,8 @@
         },
         {
           "clave": "oveja3.reunir",
-          "t": 299.42,
-          "x": 3.05,
+          "t": 300.3,
+          "x": 3.06,
           "y": 10.04,
           "z": 90.45,
           "distancia": 0.97,
@@ -976,16 +1300,16 @@
         },
         {
           "clave": "sancha.testigo",
-          "t": 313.2,
-          "x": 20,
-          "y": 2.6,
-          "z": 86.68,
-          "distancia": 1.77,
+          "t": 314.05,
+          "x": 19.93,
+          "y": 2.45,
+          "z": 86.67,
+          "distancia": 1.62,
           "mula": 44.11
         },
         {
           "clave": "martin.confesion",
-          "t": 392.43,
+          "t": 393.47,
           "x": 54.41,
           "y": -18.45,
           "z": 79.05,
@@ -994,7 +1318,7 @@
         },
         {
           "clave": "sol.trato",
-          "t": 395.12,
+          "t": 396.15,
           "x": 58.5,
           "y": -18.01,
           "z": 79.21,
@@ -1003,7 +1327,7 @@
         },
         {
           "clave": "sol.pacto",
-          "t": 395.12,
+          "t": 396.15,
           "x": 58.5,
           "y": -18.01,
           "z": 79.21,
@@ -1012,57 +1336,57 @@
         },
         {
           "clave": "mula.tomar",
-          "t": 425.08,
-          "x": 21.02,
-          "y": -42.83,
+          "t": 426.2,
+          "x": 21.14,
+          "y": -43.28,
           "z": 77.32,
-          "distancia": 1.71,
+          "distancia": 1.77,
           "mula": 0
         },
         {
           "clave": "corral.cargarS1",
-          "t": 513.35,
+          "t": 514.55,
           "x": 8.67,
           "y": 71.78,
           "z": 76.44,
           "distancia": 2.42,
-          "mula": 3.45
+          "mula": 3.44
         },
         {
           "clave": "ines.descargarS1",
-          "t": 607.27,
-          "x": 27.1,
+          "t": 608.7,
+          "x": 27.09,
           "y": -38.54,
           "z": 77.34,
           "distancia": 1.74,
-          "mula": 2.86
+          "mula": 2.84
         },
         {
           "clave": "corral.cargarS2",
-          "t": 691.65,
+          "t": 693.37,
           "x": 8.67,
           "y": 71.78,
           "z": 76.44,
           "distancia": 2.42,
-          "mula": 3.45
+          "mula": 3.44
         },
         {
           "clave": "ines.descargarS2",
-          "t": 785.57,
-          "x": 27.1,
+          "t": 787.52,
+          "x": 27.09,
           "y": -38.54,
           "z": 77.34,
           "distancia": 1.74,
-          "mula": 2.86
+          "mula": 2.84
         },
         {
           "clave": "sol.aceptar",
-          "t": 811.87,
+          "t": 814.07,
           "x": 58.5,
           "y": -18.01,
           "z": 79.21,
           "distancia": 1.79,
-          "mula": 36.46
+          "mula": 36.48
         }
       ],
       "eventos": [
@@ -1072,37 +1396,37 @@
           "duracion": 5.78
         },
         {
-          "t": 785.57,
+          "t": 787.52,
           "detalle": "ines",
           "dialogo": "Las dos hornadas a tiempo. Toma la hogaza de la punta, Elvira. El porte de buena paga ya ha salido. Sol tenía tu palabra antes que yo."
         },
         {
-          "t": 809.18,
+          "t": 811.38,
           "detalle": "martin",
           "dialogo": "Me han dejado la recua. ¿Cómo voy a pagarte el viaje que debes por mí? En cuanto vuelva, te arreglo el aparejo."
         },
         {
-          "t": 811.87,
+          "t": 814.07,
           "detalle": "sol",
           "dialogo": "Tu hermano ya no me debe nada. Hoy vas tú. He dejado tu carro listo. Antes de que baje el sol quiero la carga en camino."
         },
         {
-          "t": 813.9,
+          "t": 816.1,
           "detalle": "yusuf",
           "dialogo": "La pieza quedó en su sitio. Ayer me preguntabas por la madera. Hoy, si puedes, busca quién me paga la que llevé al camino tras la crecida."
         },
         {
-          "t": 881.43,
+          "t": 883.63,
           "detalle": "lope",
           "dialogo": "No se presentó reclamación por el porte. De la falta que vi en el molino hay cuenta desde ayer."
         },
         {
-          "t": 896.37,
+          "t": 898.93,
           "detalle": "domingo",
           "dialogo": "Hoy la piedra vuelve a trabajar. Me quitarían más el sueño los clientes perdidos que la sanción del alcalde."
         },
         {
-          "t": 1051.33,
+          "t": 1054.35,
           "detalle": "sancha",
           "dialogo": "Pasó la recua de tu hermano antes de que yo bajara la primera oveja. Hoy apenas se le oían las esquilas."
         }
@@ -1183,295 +1507,295 @@
         {
           "nombre": "ruta blanca",
           "inicio": 103.13,
-          "fin": 118.45,
+          "fin": 118.8,
           "desde": 157.9,
           "hasta": 183,
-          "error": 0.1
-        },
-        {
-          "nombre": "aproximación",
-          "inicio": 118.45,
-          "fin": 119.28,
-          "desde": 0,
-          "hasta": 1.16,
-          "error": 0.1
-        },
-        {
-          "nombre": "ruta blanca",
-          "inicio": 119.28,
-          "fin": 133.92,
-          "desde": 183.88,
-          "hasta": 160,
-          "error": 0.1
-        },
-        {
-          "nombre": "ruta blanca",
-          "inicio": 133.92,
-          "fin": 198.28,
-          "desde": 160.1,
-          "hasta": 54,
-          "error": 0.1
-        },
-        {
-          "nombre": "aproximación",
-          "inicio": 198.28,
-          "fin": 201.48,
-          "desde": 0,
-          "hasta": 5.08,
           "error": 0.11
         },
         {
           "nombre": "aproximación",
-          "inicio": 201.48,
-          "fin": 204.65,
-          "desde": 0,
-          "hasta": 5.01,
-          "error": 0.1
-        },
-        {
-          "nombre": "ruta blanca",
-          "inicio": 204.65,
-          "fin": 237.52,
-          "desde": 54.03,
-          "hasta": 0,
-          "error": 0.11
-        },
-        {
-          "nombre": "acceso",
-          "inicio": 237.52,
-          "fin": 280.97,
-          "desde": 0,
-          "hasta": 68.16,
-          "error": 0.1
-        },
-        {
-          "nombre": "subida",
-          "inicio": 280.97,
-          "fin": 287.35,
-          "desde": 0,
-          "hasta": 6.4,
-          "error": 0.1
-        },
-        {
-          "nombre": "subida",
-          "inicio": 287.35,
-          "fin": 292.6,
-          "desde": 6.3,
-          "hasta": 12.3,
-          "error": 0.1
-        },
-        {
-          "nombre": "subida",
-          "inicio": 292.6,
-          "fin": 299.42,
-          "desde": 12.2,
-          "hasta": 20,
-          "error": 0.1
-        },
-        {
-          "nombre": "subida",
-          "inicio": 299.42,
-          "fin": 313.2,
-          "desde": 19.9,
-          "hasta": 1.3,
-          "error": 0.1
-        },
-        {
-          "nombre": "acceso",
-          "inicio": 313.2,
-          "fin": 357.35,
-          "desde": 69.76,
-          "hasta": 0,
-          "error": 0.11
-        },
-        {
-          "nombre": "ruta blanca",
-          "inicio": 357.35,
-          "fin": 390.13,
-          "desde": 0,
-          "hasta": 53.8,
-          "error": 0.11
-        },
-        {
-          "nombre": "aproximación",
-          "inicio": 390.13,
-          "fin": 392.43,
-          "desde": 0,
-          "hasta": 3.58,
-          "error": 0.1
-        },
-        {
-          "nombre": "aproximación",
-          "inicio": 392.43,
-          "fin": 395.12,
-          "desde": 0,
-          "hasta": 4.21,
-          "error": 0.1
-        },
-        {
-          "nombre": "aproximación",
-          "inicio": 395.12,
-          "fin": 399.83,
-          "desde": 0,
-          "hasta": 7.63,
-          "error": 0.11
-        },
-        {
-          "nombre": "ruta blanca",
-          "inicio": 399.83,
-          "fin": 425.08,
-          "desde": 53.79,
-          "hasta": 12.32,
-          "error": 0.11
-        },
-        {
-          "nombre": "ruta blanca",
-          "inicio": 425.08,
-          "fin": 513.35,
-          "desde": 12.43,
-          "hasta": 158,
-          "error": 0.11
-        },
-        {
-          "nombre": "ruta blanca",
-          "inicio": 513.35,
-          "fin": 605.78,
-          "desde": 157.89,
-          "hasta": 21,
-          "error": 0.1
-        },
-        {
-          "nombre": "aproximación",
-          "inicio": 605.78,
-          "fin": 607.27,
-          "desde": 0,
-          "hasta": 2.07,
-          "error": 0.11
-        },
-        {
-          "nombre": "aproximación",
-          "inicio": 607.27,
-          "fin": 608.53,
-          "desde": 0,
-          "hasta": 1.89,
-          "error": 0.11
-        },
-        {
-          "nombre": "ruta blanca",
-          "inicio": 608.53,
-          "fin": 691.65,
-          "desde": 20.93,
-          "hasta": 158,
-          "error": 0.11
-        },
-        {
-          "nombre": "ruta blanca",
-          "inicio": 691.65,
-          "fin": 784.08,
-          "desde": 157.89,
-          "hasta": 21,
-          "error": 0.1
-        },
-        {
-          "nombre": "aproximación",
-          "inicio": 784.08,
-          "fin": 785.57,
-          "desde": 0,
-          "hasta": 2.07,
-          "error": 0.11
-        },
-        {
-          "nombre": "aproximación",
-          "inicio": 785.57,
-          "fin": 786.83,
-          "desde": 0,
-          "hasta": 1.89,
-          "error": 0.11
-        },
-        {
-          "nombre": "ruta blanca",
-          "inicio": 786.83,
-          "fin": 806.88,
-          "desde": 20.93,
-          "hasta": 53.8,
-          "error": 0.09
-        },
-        {
-          "nombre": "aproximación",
-          "inicio": 806.88,
-          "fin": 809.18,
-          "desde": 0,
-          "hasta": 3.58,
-          "error": 0.1
-        },
-        {
-          "nombre": "aproximación",
-          "inicio": 809.18,
-          "fin": 811.87,
-          "desde": 0,
-          "hasta": 4.21,
-          "error": 0.1
-        },
-        {
-          "nombre": "aproximación",
-          "inicio": 811.87,
-          "fin": 813.9,
-          "desde": 0,
-          "hasta": 3.13,
-          "error": 0.09
-        },
-        {
-          "nombre": "aproximación",
-          "inicio": 813.9,
-          "fin": 817.15,
-          "desde": 0,
-          "hasta": 5.16,
-          "error": 0.11
-        },
-        {
-          "nombre": "ruta blanca",
-          "inicio": 817.15,
-          "fin": 881.43,
-          "desde": 54.04,
-          "hasta": 160,
-          "error": 0.1
-        },
-        {
-          "nombre": "ruta blanca",
-          "inicio": 881.43,
-          "fin": 895.53,
-          "desde": 159.9,
-          "hasta": 183,
-          "error": 0.11
-        },
-        {
-          "nombre": "aproximación",
-          "inicio": 895.53,
-          "fin": 896.37,
+          "inicio": 118.8,
+          "fin": 119.63,
           "desde": 0,
           "hasta": 1.17,
           "error": 0.1
         },
         {
           "nombre": "ruta blanca",
-          "inicio": 896.37,
-          "fin": 1007.88,
+          "inicio": 119.63,
+          "fin": 134.62,
           "desde": 183.88,
+          "hasta": 160,
+          "error": 0.1
+        },
+        {
+          "nombre": "ruta blanca",
+          "inicio": 134.62,
+          "fin": 198.98,
+          "desde": 160.1,
+          "hasta": 54,
+          "error": 0.1
+        },
+        {
+          "nombre": "aproximación",
+          "inicio": 198.98,
+          "fin": 202.18,
+          "desde": 0,
+          "hasta": 5.08,
+          "error": 0.11
+        },
+        {
+          "nombre": "aproximación",
+          "inicio": 202.18,
+          "fin": 205.35,
+          "desde": 0,
+          "hasta": 5.01,
+          "error": 0.1
+        },
+        {
+          "nombre": "ruta blanca",
+          "inicio": 205.35,
+          "fin": 238.53,
+          "desde": 54.03,
+          "hasta": 0,
+          "error": 0.1
+        },
+        {
+          "nombre": "acceso",
+          "inicio": 238.53,
+          "fin": 281.98,
+          "desde": 0,
+          "hasta": 68.16,
+          "error": 0.09
+        },
+        {
+          "nombre": "subida",
+          "inicio": 281.98,
+          "fin": 288.23,
+          "desde": 0,
+          "hasta": 6.4,
+          "error": 0.11
+        },
+        {
+          "nombre": "subida",
+          "inicio": 288.23,
+          "fin": 293.48,
+          "desde": 6.29,
+          "hasta": 12.3,
+          "error": 0.11
+        },
+        {
+          "nombre": "subida",
+          "inicio": 293.48,
+          "fin": 300.3,
+          "desde": 12.19,
+          "hasta": 20,
+          "error": 0.1
+        },
+        {
+          "nombre": "subida",
+          "inicio": 300.3,
+          "fin": 314.05,
+          "desde": 19.9,
+          "hasta": 1.3,
+          "error": 0.22
+        },
+        {
+          "nombre": "acceso",
+          "inicio": 314.05,
+          "fin": 358.1,
+          "desde": 69.7,
+          "hasta": 0,
+          "error": 0.09
+        },
+        {
+          "nombre": "ruta blanca",
+          "inicio": 358.1,
+          "fin": 391.17,
+          "desde": 0,
+          "hasta": 53.8,
+          "error": 0.1
+        },
+        {
+          "nombre": "aproximación",
+          "inicio": 391.17,
+          "fin": 393.47,
+          "desde": 0,
+          "hasta": 3.58,
+          "error": 0.1
+        },
+        {
+          "nombre": "aproximación",
+          "inicio": 393.47,
+          "fin": 396.15,
+          "desde": 0,
+          "hasta": 4.21,
+          "error": 0.1
+        },
+        {
+          "nombre": "aproximación",
+          "inicio": 396.15,
+          "fin": 400.87,
+          "desde": 0,
+          "hasta": 7.63,
+          "error": 0.11
+        },
+        {
+          "nombre": "ruta blanca",
+          "inicio": 400.87,
+          "fin": 426.2,
+          "desde": 53.79,
+          "hasta": 12.32,
+          "error": 0.48
+        },
+        {
+          "nombre": "ruta blanca",
+          "inicio": 426.2,
+          "fin": 514.55,
+          "desde": 12.42,
+          "hasta": 158,
+          "error": 0.1
+        },
+        {
+          "nombre": "ruta blanca",
+          "inicio": 514.55,
+          "fin": 607.2,
+          "desde": 157.9,
+          "hasta": 21,
+          "error": 0.11
+        },
+        {
+          "nombre": "aproximación",
+          "inicio": 607.2,
+          "fin": 608.7,
+          "desde": 0,
+          "hasta": 2.07,
+          "error": 0.09
+        },
+        {
+          "nombre": "aproximación",
+          "inicio": 608.7,
+          "fin": 610.07,
+          "desde": 0,
+          "hasta": 1.91,
+          "error": 0.19
+        },
+        {
+          "nombre": "ruta blanca",
+          "inicio": 610.07,
+          "fin": 693.37,
+          "desde": 20.81,
+          "hasta": 158,
+          "error": 0.1
+        },
+        {
+          "nombre": "ruta blanca",
+          "inicio": 693.37,
+          "fin": 786.02,
+          "desde": 157.9,
+          "hasta": 21,
+          "error": 0.11
+        },
+        {
+          "nombre": "aproximación",
+          "inicio": 786.02,
+          "fin": 787.52,
+          "desde": 0,
+          "hasta": 2.07,
+          "error": 0.09
+        },
+        {
+          "nombre": "aproximación",
+          "inicio": 787.52,
+          "fin": 788.83,
+          "desde": 0,
+          "hasta": 1.91,
+          "error": 0.16
+        },
+        {
+          "nombre": "ruta blanca",
+          "inicio": 788.83,
+          "fin": 809.08,
+          "desde": 20.84,
+          "hasta": 53.8,
+          "error": 0.1
+        },
+        {
+          "nombre": "aproximación",
+          "inicio": 809.08,
+          "fin": 811.38,
+          "desde": 0,
+          "hasta": 3.58,
+          "error": 0.1
+        },
+        {
+          "nombre": "aproximación",
+          "inicio": 811.38,
+          "fin": 814.07,
+          "desde": 0,
+          "hasta": 4.21,
+          "error": 0.1
+        },
+        {
+          "nombre": "aproximación",
+          "inicio": 814.07,
+          "fin": 816.1,
+          "desde": 0,
+          "hasta": 3.13,
+          "error": 0.09
+        },
+        {
+          "nombre": "aproximación",
+          "inicio": 816.1,
+          "fin": 819.35,
+          "desde": 0,
+          "hasta": 5.16,
+          "error": 0.11
+        },
+        {
+          "nombre": "ruta blanca",
+          "inicio": 819.35,
+          "fin": 883.63,
+          "desde": 54.04,
+          "hasta": 160,
+          "error": 0.1
+        },
+        {
+          "nombre": "ruta blanca",
+          "inicio": 883.63,
+          "fin": 898.1,
+          "desde": 159.9,
+          "hasta": 183,
+          "error": 0.09
+        },
+        {
+          "nombre": "aproximación",
+          "inicio": 898.1,
+          "fin": 898.93,
+          "desde": 0,
+          "hasta": 1.16,
+          "error": 0.1
+        },
+        {
+          "nombre": "ruta blanca",
+          "inicio": 898.93,
+          "fin": 1010.9,
+          "desde": 183.89,
           "hasta": 0,
           "error": 0.11
         },
         {
           "nombre": "acceso",
-          "inicio": 1007.88,
-          "fin": 1051.33,
+          "inicio": 1010.9,
+          "fin": 1054.35,
           "desde": 0,
           "hasta": 68.16,
-          "error": 0.1
+          "error": 0.11
         }
       ],
       "resultado": {
         "dia": 2,
-        "minuto": 664.91,
+        "minuto": 665.41,
         "resolucion": "privada",
         "sacos": {
           "S1": "horno",

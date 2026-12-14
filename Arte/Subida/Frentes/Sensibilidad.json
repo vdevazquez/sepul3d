@@ -1,0 +1,280 @@
+{
+ "saliente_NO_0506": {
+  "ensayo": "Cierre de la cubierta en el perímetro completo, con la misma máscara y ajuste. Comparación de la altura extrapolada con los ecos de terreno y de la esquina vecina. Los casos con vuelo superior no implican acceso.",
+  "n_suelo": 23,
+  "n_suelo_primer_retorno": 23,
+  "n_suelo_unico_retorno": 23,
+  "cubierta_si_se_incluye_m": [
+   103.2295,
+   103.621,
+   104.2389
+  ],
+  "altura_sobre_suelo_observado_m": [
+   1.7636,
+   2.1348,
+   2.4929
+  ],
+  "variacion_sobre_nodos_comunes_m": {
+   "n": 810,
+   "mediana_m": 0.0,
+   "p95_m": 0.0017,
+   "max_m": 0.0539,
+   "mayor_30_cm": 0
+  },
+  "n_eco_nuevo_ajuste": 6,
+  "n_primero_clase6": 5,
+  "exceso_primero_cota_103": 5,
+  "retornos_primero_clase6_xyzc": [
+   [
+    -36.679,
+    23.397,
+    103.266,
+    6.0
+   ],
+   [
+    -36.685,
+    23.057,
+    103.504,
+    6.0
+   ],
+   [
+    -36.929,
+    21.404,
+    104.767,
+    6.0
+   ],
+   [
+    -36.876,
+    21.618,
+    103.975,
+    6.0
+   ],
+   [
+    -37.53,
+    21.63,
+    104.582,
+    6.0
+   ]
+  ],
+  "areas": [
+   {
+    "desplazamiento_oeste_m": -0.2,
+    "suelo_en_franja": 25,
+    "cubierta_superior_103_primer_retorno": 10
+   },
+   {
+    "desplazamiento_oeste_m": -0.1,
+    "suelo_en_franja": 25,
+    "cubierta_superior_103_primer_retorno": 8
+   },
+   {
+    "desplazamiento_oeste_m": 0.0,
+    "suelo_en_franja": 23,
+    "cubierta_superior_103_primer_retorno": 5
+   },
+   {
+    "desplazamiento_oeste_m": 0.1,
+    "suelo_en_franja": 19,
+    "cubierta_superior_103_primer_retorno": 1
+   },
+   {
+    "desplazamiento_oeste_m": 0.2,
+    "suelo_en_franja": 17,
+    "cubierta_superior_103_primer_retorno": 1
+   }
+  ]
+ },
+ "reparto_0507": {
+  "n_bruto": 312,
+  "segundo_o_posterior": 14,
+  "banda_de_contacto": 24,
+  "ajuste": 274,
+  "medicion": "Ecos de la clase 6 por encima de 98 m en la huella contraída 9,5 cm. Distancia perpendicular al encuentro con 0506 desde la arista F0507-00-000.",
+  "segundos_residuo_absoluto": {
+   "n": 14,
+   "mediana_m": 1.4627,
+   "p95_m": 2.7141,
+   "max_m": 2.7551,
+   "mayor_30_cm": 8
+  },
+  "pulsos_pareados": 11,
+  "sin_primero_en_recorte_depurado": 3,
+  "segundos_50cm_por_debajo": 6,
+  "diferencia_altura_primero_menos_segundo_m": [
+   2.439,
+   2.538,
+   1.438,
+   2.175,
+   2.389,
+   3.111,
+   1.867,
+   1.583,
+   2.573,
+   2.767,
+   1.193
+  ],
+  "franja_contacto_mas_de_30cm_por_encima": 19,
+  "franja_contacto_mas_de_30cm_por_debajo": 0,
+  "sobre_faldon_0507": {
+   "n": 24,
+   "mediana_m": 0.9139,
+   "p95_m": 1.312,
+   "max_m": 1.4528,
+   "mayor_30_cm": 19
+  },
+  "sobre_prolongacion_0506": {
+   "n": 24,
+   "mediana_m": 0.1043,
+   "p95_m": 0.8617,
+   "max_m": 0.9463,
+   "mayor_30_cm": 7
+  },
+  "compatible_con_0506_a_20cm": 15,
+  "cortes": [
+   {
+    "distancia_m": 0,
+    "n": 298,
+    "residuo_ajuste": {
+     "n": 298,
+     "mediana_m": 0.0191,
+     "p95_m": 0.7291,
+     "max_m": 2.0118,
+     "mayor_30_cm": 21
+    },
+    "variacion_nodos": {
+     "n": 272,
+     "mediana_m": 0.0011,
+     "p95_m": 0.0544,
+     "max_m": 0.0913,
+     "mayor_30_cm": 0
+    }
+   },
+   {
+    "distancia_m": 0.45,
+    "n": 290,
+    "residuo_ajuste": {
+     "n": 290,
+     "mediana_m": 0.0186,
+     "p95_m": 0.1563,
+     "max_m": 2.0129,
+     "mayor_30_cm": 14
+    },
+    "variacion_nodos": {
+     "n": 272,
+     "mediana_m": 0.0007,
+     "p95_m": 0.0408,
+     "max_m": 0.0792,
+     "mayor_30_cm": 0
+    }
+   },
+   {
+    "distancia_m": 0.6,
+    "n": 284,
+    "residuo_ajuste": {
+     "n": 284,
+     "mediana_m": 0.0172,
+     "p95_m": 0.0694,
+     "max_m": 2.0162,
+     "mayor_30_cm": 10
+    },
+    "variacion_nodos": {
+     "n": 272,
+     "mediana_m": 0.0004,
+     "p95_m": 0.0233,
+     "max_m": 0.0502,
+     "mayor_30_cm": 0
+    }
+   },
+   {
+    "distancia_m": 0.72,
+    "n": 279,
+    "residuo_ajuste": {
+     "n": 279,
+     "mediana_m": 0.017,
+     "p95_m": 0.0646,
+     "max_m": 2.0165,
+     "mayor_30_cm": 6
+    },
+    "variacion_nodos": {
+     "n": 272,
+     "mediana_m": 0.0002,
+     "p95_m": 0.0091,
+     "max_m": 0.0275,
+     "mayor_30_cm": 0
+    }
+   },
+   {
+    "distancia_m": 0.82,
+    "n": 274,
+    "residuo_ajuste": {
+     "n": 274,
+     "mediana_m": 0.0167,
+     "p95_m": 0.0536,
+     "max_m": 2.0246,
+     "mayor_30_cm": 2
+    },
+    "variacion_nodos": {
+     "n": 272,
+     "mediana_m": 0.0,
+     "p95_m": 0.0,
+     "max_m": 0.0,
+     "mayor_30_cm": 0
+    }
+   },
+   {
+    "distancia_m": 0.95,
+    "n": 269,
+    "residuo_ajuste": {
+     "n": 269,
+     "mediana_m": 0.0166,
+     "p95_m": 0.0483,
+     "max_m": 2.0231,
+     "mayor_30_cm": 2
+    },
+    "variacion_nodos": {
+     "n": 272,
+     "mediana_m": 0.0001,
+     "p95_m": 0.0216,
+     "max_m": 0.0292,
+     "mayor_30_cm": 0
+    }
+   },
+   {
+    "distancia_m": 1.1,
+    "n": 261,
+    "residuo_ajuste": {
+     "n": 261,
+     "mediana_m": 0.0165,
+     "p95_m": 0.0497,
+     "max_m": 2.029,
+     "mayor_30_cm": 2
+    },
+    "variacion_nodos": {
+     "n": 272,
+     "mediana_m": 0.0002,
+     "p95_m": 0.0266,
+     "max_m": 0.0387,
+     "mayor_30_cm": 0
+    }
+   },
+   {
+    "distancia_m": 1.3,
+    "n": 256,
+    "residuo_ajuste": {
+     "n": 256,
+     "mediana_m": 0.0161,
+     "p95_m": 0.0487,
+     "max_m": 1.1767,
+     "mayor_30_cm": 1
+    },
+    "variacion_nodos": {
+     "n": 272,
+     "mediana_m": 0.0004,
+     "p95_m": 0.0389,
+     "max_m": 0.0517,
+     "mayor_30_cm": 0
+    }
+   }
+  ]
+ }
+}

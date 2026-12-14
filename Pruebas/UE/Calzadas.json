@@ -1,0 +1,47 @@
+{
+  "Losa": {
+    "material": "M_Adoquin_Losa",
+    "tipo": "losa_clara",
+    "periodo_m": 3.25,
+    "fuente_sha256": "773e416c76bc350a8cc164554b1e61e7fe65643d2351b8087fe0031dd29992e5",
+    "altura_mm": 4,
+    "rgba8": "6f4e86963f82df88a3f2e2d8689177f4aa0fec93df2939db5c3e709a466061f5",
+    "normal_rgb8": "eef2879286a6cc65dc5feb7263a3f4a048bd56e30ef8dcf4a8048ec397e1cecb"
+  },
+  "Azogue": {
+    "material": "M_Adoquin_Azogue",
+    "tipo": "adoquin_azogue",
+    "periodo_m": 1.86,
+    "fuente_sha256": "af234b5e1575131356fdd1d935b865c898bfb25d69c1e0381b2e9ff9e06969f7",
+    "altura_mm": 12,
+    "rgba8": "5d49f87f7c20d62545fa29842023fa0d3b2c27a453c10cfa920867e74036de00",
+    "normal_rgb8": "10fcbb532c5a795a6f6de7ff303e0dd7914620bafb18a7d42823938b74c1b054"
+  },
+  "Plaza": {
+    "material": "M_Adoquin_Plaza",
+    "tipo": "adoquin_plaza",
+    "periodo_m": 1.86,
+    "fuente_sha256": "0a41d82591c228fcbfc61b72b7c5bb57f88a2723dc88ae69744cff86c5d1df3f",
+    "altura_mm": 12,
+    "rgba8": "dd6cfb3520256fc27f1886df37dbad6e34dceebbe566daa6d0e909c6dbf6f73b",
+    "normal_rgb8": "6616173f884c515cfd424daf53bdadc0e1c25d5ab26008373376c6be5e5ed0bf"
+  },
+  "Tono": {
+    "material": "M_Tono_LF02",
+    "tipo": "tono_intermedio",
+    "periodo_m": 1.82,
+    "fuente_sha256": "2da1af1112202bba9ffc26eaf9d0f9a5f26044cd079ffb0569f800789fb84d49",
+    "altura_mm": 4.2,
+    "rgba8": "f3cf343ad7bcd4c36e37acdb8da368624e4635a2062511753ee3da3c35c3b1a1",
+    "normal_rgb8": "28eaa445cc176640c64ee243365ebea4650b8df7e53ccb1ff8fc77009c17028f"
+  },
+  "Calzada": {
+    "material": "M_Calzada",
+    "tipo": "calzada",
+    "periodo_m": 1.82,
+    "fuente_sha256": "80a93c3db0ee29c97b7899db121fdaaab93f57abfa51e0ccec9627a4d1a42956",
+    "altura_mm": 3.6,
+    "rgba8": "1cdf0ffeff766f84dd8d5ddc2f4a273a41b6a964b737a2fac4b708d2d9a312f1",
+    "normal_rgb8": "c494256d99eb18b7b7b4f940fe0f6d34b47afb701bb56635bf9bf5660279f304"
+  }
+}

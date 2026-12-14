@@ -1,0 +1,1194 @@
+{
+  "motor": "96b59a8622aeff31049589d9c9c9441c9598976df34db116f7efc8df97a2f8c5",
+  "ramal": "d50aec128502e75a0ffa380d9040713f703d007db2950ec618afa6af6a04126d",
+  "partida": "672c00c0176672f85e09b98c10706a3e04a5a6fde498574251b4d2dab9c1f4b5",
+  "hz": 60,
+  "unidades": "Distancias en metros, tiempo en tics físicos de 1/60 s.",
+  "casos": [
+    {
+      "caso": "parada",
+      "cada": 1,
+      "carga": 1,
+      "acciones": [
+        {
+          "i": 60,
+          "accion": "soltar",
+          "ok": true,
+          "dMano": 0.00005557054477630371,
+          "dBoca": 0.0004508809153758976
+        },
+        {
+          "i": 113,
+          "accion": "tomar",
+          "ok": true,
+          "dMano": 0.0000022292097840409855,
+          "dBoca": 0.000939995067110597
+        }
+      ],
+      "tics": 203,
+      "cuadros": 203,
+      "comparados": 1218,
+      "muestrasCuerda": 25701,
+      "agarres": 150,
+      "caidas": 53,
+      "matrices": 0,
+      "eventos": 4,
+      "anilla": 2.0175535360778957e-14,
+      "mano": 2.0175535360778957e-14,
+      "juntas": 4.0351070721557915e-14,
+      "altura": 0.07493442514154935,
+      "distanciaOjo": 3.429305688314693,
+      "pausa": 0,
+      "visible": 203,
+      "picos": {
+        "mano": 5,
+        "altura": 93,
+        "distanciaOjo": 0,
+        "juntas": 111,
+        "anilla": 106
+      },
+      "shaPropuesta": "4bcaa67f1898240c22af8a62b61c604ee687eb74499635ef52c37937f590d83b",
+      "shaControl": "4bcaa67f1898240c22af8a62b61c604ee687eb74499635ef52c37937f590d83b"
+    },
+    {
+      "caso": "parada",
+      "cada": 2,
+      "carga": 1,
+      "acciones": [
+        {
+          "i": 60,
+          "accion": "soltar",
+          "ok": true,
+          "dMano": 0.00010983692729996535,
+          "dBoca": 0.0007435746852594133
+        },
+        {
+          "i": 113,
+          "accion": "tomar",
+          "ok": true,
+          "dMano": 0.0000015457147840721826,
+          "dBoca": 0.0011382380770943437
+        }
+      ],
+      "tics": 203,
+      "cuadros": 102,
+      "comparados": 612,
+      "muestrasCuerda": 12909,
+      "agarres": 75,
+      "caidas": 27,
+      "matrices": 0,
+      "eventos": 4,
+      "anilla": 2.0097183471152322e-14,
+      "mano": 2.0175535360778957e-14,
+      "juntas": 4.023360010629817e-14,
+      "altura": 0.07455356945654046,
+      "distanciaOjo": 3.4576403080408795,
+      "pausa": 0,
+      "visible": 102,
+      "picos": {
+        "mano": 202,
+        "altura": 92,
+        "distanciaOjo": 0,
+        "juntas": 156,
+        "anilla": 14
+      },
+      "shaPropuesta": "0cde2e221997c41466ce8a78bf22c424419eee63dc9072bf73162724c5f04e06",
+      "shaControl": "0cde2e221997c41466ce8a78bf22c424419eee63dc9072bf73162724c5f04e06"
+    },
+    {
+      "caso": "parada",
+      "cada": 5,
+      "carga": 1,
+      "acciones": [
+        {
+          "i": 60,
+          "accion": "soltar",
+          "ok": true,
+          "dMano": 0.0002639681768476631,
+          "dBoca": 0.002013939596912675
+        },
+        {
+          "i": 113,
+          "accion": "tomar",
+          "ok": true,
+          "dMano": 0.000011128299483152596,
+          "dBoca": 0.0016496312037051109
+        }
+      ],
+      "tics": 203,
+      "cuadros": 41,
+      "comparados": 246,
+      "muestrasCuerda": 5187,
+      "agarres": 30,
+      "caidas": 11,
+      "matrices": 0,
+      "eventos": 4,
+      "anilla": 2.0097183471152322e-14,
+      "mano": 2.0175535360778957e-14,
+      "juntas": 3.197442310920451e-14,
+      "altura": 0.07382561170827273,
+      "distanciaOjo": 3.5333897094940423,
+      "pausa": 0,
+      "visible": 41,
+      "picos": {
+        "mano": 5,
+        "altura": 90,
+        "distanciaOjo": 0,
+        "juntas": 0,
+        "anilla": 165
+      },
+      "shaPropuesta": "c08ad5043104cedfaefbd57c9fe393f1943318914602c78f56e870b79b505f8e",
+      "shaControl": "c08ad5043104cedfaefbd57c9fe393f1943318914602c78f56e870b79b505f8e"
+    },
+    {
+      "caso": "rapida",
+      "cada": 1,
+      "carga": 1,
+      "acciones": [
+        {
+          "i": 60,
+          "accion": "soltar",
+          "ok": true,
+          "dMano": 0.00005557054477630371,
+          "dBoca": 0.0004508809153758976
+        },
+        {
+          "i": 66,
+          "accion": "tomar",
+          "ok": true,
+          "dMano": 0.00006207937067444559,
+          "dBoca": 0.0005684754607252377
+        },
+        {
+          "i": 72,
+          "accion": "soltar",
+          "ok": true,
+          "dMano": 0.00006417787971366039,
+          "dBoca": 0.0002907851995550624
+        },
+        {
+          "i": 79,
+          "accion": "tomar",
+          "ok": true,
+          "dMano": 0.00006546574813139841,
+          "dBoca": 0.00034327177668390916
+        },
+        {
+          "i": 85,
+          "accion": "soltar",
+          "ok": true,
+          "dMano": 0.00005874444531181457,
+          "dBoca": 0.0001904211717690053
+        },
+        {
+          "i": 114,
+          "accion": "tomar",
+          "ok": true,
+          "dMano": 6.835100769142843e-7,
+          "dBoca": 0.000500203597285701
+        }
+      ],
+      "tics": 156,
+      "cuadros": 156,
+      "comparados": 936,
+      "muestrasCuerda": 19734,
+      "agarres": 114,
+      "caidas": 42,
+      "matrices": 0,
+      "eventos": 4,
+      "anilla": 2.0175535360778957e-14,
+      "mano": 2.0175535360778957e-14,
+      "juntas": 4.0194366942304644e-14,
+      "altura": 0.03905027322768717,
+      "distanciaOjo": 3.429305688314693,
+      "pausa": 0,
+      "visible": 156,
+      "picos": {
+        "mano": 5,
+        "altura": 113,
+        "distanciaOjo": 0,
+        "juntas": 68,
+        "anilla": 123
+      },
+      "shaPropuesta": "6e553cec68e45f1450599d6b64f1320731f7ff57a0327ad51417a9af36bccaf7",
+      "shaControl": "6e553cec68e45f1450599d6b64f1320731f7ff57a0327ad51417a9af36bccaf7"
+    },
+    {
+      "caso": "rapida",
+      "cada": 2,
+      "carga": 1,
+      "acciones": [
+        {
+          "i": 60,
+          "accion": "soltar",
+          "ok": true,
+          "dMano": 0.00010983692729996535,
+          "dBoca": 0.0007435746852594133
+        },
+        {
+          "i": 66,
+          "accion": "tomar",
+          "ok": true,
+          "dMano": 0.00012250118848757666,
+          "dBoca": 0.0003871467702609315
+        },
+        {
+          "i": 72,
+          "accion": "soltar",
+          "ok": true,
+          "dMano": 0.00012785960550034588,
+          "dBoca": 0.0004747800374712247
+        },
+        {
+          "i": 79,
+          "accion": "tomar",
+          "ok": true,
+          "dMano": 0.0001296619340221815,
+          "dBoca": 0.0003404933322853624
+        },
+        {
+          "i": 85,
+          "accion": "soltar",
+          "ok": true,
+          "dMano": 0.00011675933328244847,
+          "dBoca": 0.00018695588455588298
+        },
+        {
+          "i": 114,
+          "accion": "tomar",
+          "ok": true,
+          "dMano": 0.0000015457147840721826,
+          "dBoca": 0.0006492911878958117
+        }
+      ],
+      "tics": 156,
+      "cuadros": 78,
+      "comparados": 468,
+      "muestrasCuerda": 9867,
+      "agarres": 57,
+      "caidas": 21,
+      "matrices": 0,
+      "eventos": 4,
+      "anilla": 2.0175535360778957e-14,
+      "mano": 2.0097183471152322e-14,
+      "juntas": 4.0194366942304644e-14,
+      "altura": 0.03584386443438348,
+      "distanciaOjo": 3.4576403080408795,
+      "pausa": 0,
+      "visible": 78,
+      "picos": {
+        "mano": 20,
+        "altura": 112,
+        "distanciaOjo": 0,
+        "juntas": 152,
+        "anilla": 118
+      },
+      "shaPropuesta": "63e7eb771e0d0ac310d4a9791617696cbdf76636fb0bc8a82ebc303ee8a3c004",
+      "shaControl": "63e7eb771e0d0ac310d4a9791617696cbdf76636fb0bc8a82ebc303ee8a3c004"
+    },
+    {
+      "caso": "rapida",
+      "cada": 5,
+      "carga": 1,
+      "acciones": [
+        {
+          "i": 60,
+          "accion": "soltar",
+          "ok": true,
+          "dMano": 0.0002639681768476631,
+          "dBoca": 0.002013939596912675
+        },
+        {
+          "i": 66,
+          "accion": "tomar",
+          "ok": true,
+          "dMano": 0.0003160561508195531,
+          "dBoca": 0.0015235345894219993
+        },
+        {
+          "i": 72,
+          "accion": "soltar",
+          "ok": true,
+          "dMano": 0.0003228009057290204,
+          "dBoca": 0.00043045003243062635
+        },
+        {
+          "i": 79,
+          "accion": "tomar",
+          "ok": true,
+          "dMano": 0.0003171903361166565,
+          "dBoca": 0.0007278090171840931
+        },
+        {
+          "i": 85,
+          "accion": "soltar",
+          "ok": true,
+          "dMano": 0.0002995596021681977,
+          "dBoca": 0.0008414222320822978
+        },
+        {
+          "i": 114,
+          "accion": "tomar",
+          "ok": true,
+          "dMano": 0.000011128299483152596,
+          "dBoca": 0.0010974572900509798
+        }
+      ],
+      "tics": 156,
+      "cuadros": 32,
+      "comparados": 192,
+      "muestrasCuerda": 4043,
+      "agarres": 23,
+      "caidas": 9,
+      "matrices": 0,
+      "eventos": 4,
+      "anilla": 2.0097183471152322e-14,
+      "mano": 2.0175535360778957e-14,
+      "juntas": 3.197442310920451e-14,
+      "altura": 0.02579871889838614,
+      "distanciaOjo": 3.5333897094940423,
+      "pausa": 0,
+      "visible": 32,
+      "picos": {
+        "mano": 5,
+        "altura": 110,
+        "distanciaOjo": 0,
+        "juntas": 0,
+        "anilla": 90
+      },
+      "shaPropuesta": "95112d76562c8994600abe94efef71940b3520d37e3ba1f2f952a25cb0548fa5",
+      "shaControl": "95112d76562c8994600abe94efef71940b3520d37e3ba1f2f952a25cb0548fa5"
+    },
+    {
+      "caso": "marcha",
+      "cada": 1,
+      "carga": 1,
+      "acciones": [
+        {
+          "i": 195,
+          "accion": "soltar",
+          "ok": true,
+          "dMano": 0.027153376848008916,
+          "dBoca": 0.031130593953794732
+        },
+        {
+          "i": 225,
+          "accion": "tomar",
+          "ok": true,
+          "dMano": 0.02673363188696497,
+          "dBoca": 0.03253050454763521
+        }
+      ],
+      "tics": 315,
+      "cuadros": 180,
+      "comparados": 1080,
+      "muestrasCuerda": 23010,
+      "agarres": 150,
+      "caidas": 30,
+      "matrices": 0,
+      "eventos": 18,
+      "anilla": 2.0175535360778957e-14,
+      "mano": 2.0097183471152322e-14,
+      "juntas": 4.0194366942304644e-14,
+      "altura": 0.057308223990204965,
+      "distanciaOjo": 3.8484556579924245,
+      "pausa": 0,
+      "visible": 180,
+      "picos": {
+        "altura": 224,
+        "distanciaOjo": 218,
+        "juntas": 169,
+        "anilla": 306,
+        "mano": 144
+      },
+      "shaPropuesta": "18a478b44081a7cccdb57ac6db3170ab70ba70c0eae48e7eff7629545345e7ad",
+      "shaControl": "18a478b44081a7cccdb57ac6db3170ab70ba70c0eae48e7eff7629545345e7ad"
+    },
+    {
+      "caso": "marcha",
+      "cada": 2,
+      "carga": 1,
+      "acciones": [
+        {
+          "i": 195,
+          "accion": "soltar",
+          "ok": true,
+          "dMano": 0.05510025890594078,
+          "dBoca": 0.031153152892460945
+        },
+        {
+          "i": 225,
+          "accion": "tomar",
+          "ok": true,
+          "dMano": 0.05236044625822842,
+          "dBoca": 0.04647875567191107
+        }
+      ],
+      "tics": 315,
+      "cuadros": 90,
+      "comparados": 540,
+      "muestrasCuerda": 11505,
+      "agarres": 75,
+      "caidas": 15,
+      "matrices": 0,
+      "eventos": 18,
+      "anilla": 2.0175535360778957e-14,
+      "mano": 2.0097183471152322e-14,
+      "juntas": 3.197442310920451e-14,
+      "altura": 0.05802446119990634,
+      "distanciaOjo": 3.8497393717225745,
+      "pausa": 0,
+      "visible": 90,
+      "picos": {
+        "altura": 224,
+        "distanciaOjo": 218,
+        "juntas": 154,
+        "mano": 144,
+        "anilla": 306
+      },
+      "shaPropuesta": "02dab8701985fd018b1107417537e4275e189123e6f4e905fdbb4c85b2abda20",
+      "shaControl": "02dab8701985fd018b1107417537e4275e189123e6f4e905fdbb4c85b2abda20"
+    },
+    {
+      "caso": "marcha",
+      "cada": 5,
+      "carga": 1,
+      "acciones": [
+        {
+          "i": 195,
+          "accion": "soltar",
+          "ok": true,
+          "dMano": 0.128915358594232,
+          "dBoca": 0.08948618498356561
+        },
+        {
+          "i": 225,
+          "accion": "tomar",
+          "ok": true,
+          "dMano": 0.13631281169586362,
+          "dBoca": 0.03198398120117463
+        }
+      ],
+      "tics": 315,
+      "cuadros": 36,
+      "comparados": 216,
+      "muestrasCuerda": 4602,
+      "agarres": 30,
+      "caidas": 6,
+      "matrices": 0,
+      "eventos": 18,
+      "anilla": 2.0097183471152322e-14,
+      "mano": 1.432144669219779e-14,
+      "juntas": 3.197442310920451e-14,
+      "altura": 0.041524298319416175,
+      "distanciaOjo": 3.8032426275669904,
+      "pausa": 0,
+      "visible": 36,
+      "picos": {
+        "altura": 220,
+        "distanciaOjo": 215,
+        "juntas": 270,
+        "anilla": 155,
+        "mano": 185
+      },
+      "shaPropuesta": "ad886253cf6eaa10e44c8a46c4383bfff7d2f253d65ec59cb4c96fb61d5f9c2c",
+      "shaControl": "ad886253cf6eaa10e44c8a46c4383bfff7d2f253d65ec59cb4c96fb61d5f9c2c"
+    },
+    {
+      "caso": "salida",
+      "cada": 1,
+      "carga": 1,
+      "acciones": [
+        {
+          "i": 720,
+          "accion": "soltar",
+          "ok": true,
+          "dMano": 0.026436498867161866,
+          "dBoca": 0.03395095549611289
+        },
+        {
+          "i": 750,
+          "accion": "tomar",
+          "ok": true,
+          "dMano": 0.0299161410166425,
+          "dBoca": 0.03469494013489241
+        }
+      ],
+      "tics": 840,
+      "cuadros": 180,
+      "comparados": 1080,
+      "muestrasCuerda": 23010,
+      "agarres": 150,
+      "caidas": 30,
+      "matrices": 0,
+      "eventos": 22,
+      "anilla": 2.0097183471152322e-14,
+      "mano": 2.0116800053149086e-14,
+      "juntas": 4.02041788225783e-14,
+      "altura": 0.08453683278135316,
+      "distanciaOjo": 2.414691691653882,
+      "pausa": 0,
+      "visible": 180,
+      "picos": {
+        "altura": 749,
+        "distanciaOjo": 749,
+        "juntas": 778,
+        "anilla": 660,
+        "mano": 760
+      },
+      "shaPropuesta": "07e3823bec3fbfd5d13daf1b607ce0684d5b80276cf5d78eebf6a14fa44b9aef",
+      "shaControl": "07e3823bec3fbfd5d13daf1b607ce0684d5b80276cf5d78eebf6a14fa44b9aef"
+    },
+    {
+      "caso": "salida",
+      "cada": 1,
+      "carga": 2,
+      "acciones": [
+        {
+          "i": 720,
+          "accion": "soltar",
+          "ok": true,
+          "dMano": 0.026436498867161866,
+          "dBoca": 0.033228660735993586
+        },
+        {
+          "i": 750,
+          "accion": "tomar",
+          "ok": true,
+          "dMano": 0.0299161410166425,
+          "dBoca": 0.03421060644758379
+        }
+      ],
+      "tics": 840,
+      "cuadros": 180,
+      "comparados": 1080,
+      "muestrasCuerda": 23010,
+      "agarres": 150,
+      "caidas": 30,
+      "matrices": 0,
+      "eventos": 22,
+      "anilla": 2.010208941128915e-14,
+      "mano": 2.010208941128915e-14,
+      "juntas": 4.02041788225783e-14,
+      "altura": 0.06960842695272618,
+      "distanciaOjo": 2.4264355272504883,
+      "pausa": 0,
+      "visible": 180,
+      "picos": {
+        "mano": 689,
+        "altura": 749,
+        "distanciaOjo": 749,
+        "juntas": 821,
+        "anilla": 707
+      },
+      "shaPropuesta": "517a7bc633e62544c1483ce8d1c8e0cd767be38ba5152e6a750ca6e2fcaaf122",
+      "shaControl": "517a7bc633e62544c1483ce8d1c8e0cd767be38ba5152e6a750ca6e2fcaaf122"
+    },
+    {
+      "caso": "salida",
+      "cada": 2,
+      "carga": 1,
+      "acciones": [
+        {
+          "i": 720,
+          "accion": "soltar",
+          "ok": true,
+          "dMano": 0.05165399253126875,
+          "dBoca": 0.05268074723460501
+        },
+        {
+          "i": 750,
+          "accion": "tomar",
+          "ok": true,
+          "dMano": 0.060237998838231666,
+          "dBoca": 0.03459663057713639
+        }
+      ],
+      "tics": 840,
+      "cuadros": 90,
+      "comparados": 540,
+      "muestrasCuerda": 11505,
+      "agarres": 75,
+      "caidas": 15,
+      "matrices": 0,
+      "eventos": 22,
+      "anilla": 2.010208941128915e-14,
+      "mano": 2.0116800053149086e-14,
+      "juntas": 4.02041788225783e-14,
+      "altura": 0.07635538584131041,
+      "distanciaOjo": 2.4362819621978336,
+      "pausa": 0,
+      "visible": 90,
+      "picos": {
+        "altura": 748,
+        "distanciaOjo": 750,
+        "juntas": 778,
+        "anilla": 730,
+        "mano": 788
+      },
+      "shaPropuesta": "1aeb40336b2af7f86d0d5fc1040cacdf9f960269d25f6399940edc8892c4074b",
+      "shaControl": "1aeb40336b2af7f86d0d5fc1040cacdf9f960269d25f6399940edc8892c4074b"
+    },
+    {
+      "caso": "salida",
+      "cada": 2,
+      "carga": 2,
+      "acciones": [
+        {
+          "i": 720,
+          "accion": "soltar",
+          "ok": true,
+          "dMano": 0.05165399253126875,
+          "dBoca": 0.05210748827955345
+        },
+        {
+          "i": 750,
+          "accion": "tomar",
+          "ok": true,
+          "dMano": 0.060237998838231666,
+          "dBoca": 0.03411430517593219
+        }
+      ],
+      "tics": 840,
+      "cuadros": 90,
+      "comparados": 540,
+      "muestrasCuerda": 11505,
+      "agarres": 75,
+      "caidas": 15,
+      "matrices": 0,
+      "eventos": 22,
+      "anilla": 2.0097183471152322e-14,
+      "mano": 2.009841006845403e-14,
+      "juntas": 4.0194366942304644e-14,
+      "altura": 0.061702226715723896,
+      "distanciaOjo": 2.4478732018550655,
+      "pausa": 0,
+      "visible": 90,
+      "picos": {
+        "mano": 660,
+        "altura": 748,
+        "distanciaOjo": 750,
+        "juntas": 730,
+        "anilla": 676
+      },
+      "shaPropuesta": "e675edd6093bf5671987779e73e1bbc565b0a4e2e878697bcc0acb8afff5e9b3",
+      "shaControl": "e675edd6093bf5671987779e73e1bbc565b0a4e2e878697bcc0acb8afff5e9b3"
+    },
+    {
+      "caso": "salida",
+      "cada": 5,
+      "carga": 1,
+      "acciones": [
+        {
+          "i": 720,
+          "accion": "soltar",
+          "ok": true,
+          "dMano": 0.12812963440057523,
+          "dBoca": 0.11824283510017101
+        },
+        {
+          "i": 750,
+          "accion": "tomar",
+          "ok": true,
+          "dMano": 0.1474940361945469,
+          "dBoca": 0.034335609354410754
+        }
+      ],
+      "tics": 840,
+      "cuadros": 36,
+      "comparados": 216,
+      "muestrasCuerda": 4602,
+      "agarres": 30,
+      "caidas": 6,
+      "matrices": 0,
+      "eventos": 22,
+      "anilla": 2.0097183471152322e-14,
+      "mano": 2.0097183471152322e-14,
+      "juntas": 4.0194366942304644e-14,
+      "altura": 0.05271185669229794,
+      "distanciaOjo": 2.4741011504153194,
+      "pausa": 0,
+      "visible": 36,
+      "picos": {
+        "altura": 745,
+        "distanciaOjo": 750,
+        "juntas": 660,
+        "anilla": 660,
+        "mano": 835
+      },
+      "shaPropuesta": "df3164b5fe2eec64f02d52b8c229d829446bb1a91d9ec06fb0283eafd445a4fa",
+      "shaControl": "df3164b5fe2eec64f02d52b8c229d829446bb1a91d9ec06fb0283eafd445a4fa"
+    },
+    {
+      "caso": "salida",
+      "cada": 5,
+      "carga": 2,
+      "acciones": [
+        {
+          "i": 720,
+          "accion": "soltar",
+          "ok": true,
+          "dMano": 0.12812963440057523,
+          "dBoca": 0.11794064909279128
+        },
+        {
+          "i": 750,
+          "accion": "tomar",
+          "ok": true,
+          "dMano": 0.1474940361945469,
+          "dBoca": 0.03385875231803847
+        }
+      ],
+      "tics": 840,
+      "cuadros": 36,
+      "comparados": 216,
+      "muestrasCuerda": 4602,
+      "agarres": 30,
+      "caidas": 6,
+      "matrices": 0,
+      "eventos": 22,
+      "anilla": 2.0097183471152322e-14,
+      "mano": 2.009841006845403e-14,
+      "juntas": 4.0194366942304644e-14,
+      "altura": 0.039568671425783464,
+      "distanciaOjo": 2.486358508864868,
+      "pausa": 0,
+      "visible": 36,
+      "picos": {
+        "mano": 660,
+        "altura": 745,
+        "distanciaOjo": 750,
+        "juntas": 790,
+        "anilla": 790
+      },
+      "shaPropuesta": "d053b163a7e76e13855527e59b59e0bbe50245b956e824aeb953dbb3c9c96e58",
+      "shaControl": "d053b163a7e76e13855527e59b59e0bbe50245b956e824aeb953dbb3c9c96e58"
+    },
+    {
+      "caso": "entrada",
+      "cada": 1,
+      "carga": 1,
+      "acciones": [
+        {
+          "i": 720,
+          "accion": "soltar",
+          "ok": true,
+          "dMano": 0.0269961433793724,
+          "dBoca": 0.031128641670462205
+        },
+        {
+          "i": 750,
+          "accion": "tomar",
+          "ok": true,
+          "dMano": 0.02656459700245423,
+          "dBoca": 0.03428082776833034
+        }
+      ],
+      "tics": 840,
+      "cuadros": 180,
+      "comparados": 1080,
+      "muestrasCuerda": 23010,
+      "agarres": 150,
+      "caidas": 30,
+      "matrices": 0,
+      "eventos": 23,
+      "anilla": 2.0116800053149086e-14,
+      "mano": 2.0116800053149086e-14,
+      "juntas": 4.0194366942304644e-14,
+      "altura": 0.02200000000000557,
+      "distanciaOjo": 1.9485699803425098,
+      "pausa": 0,
+      "visible": 180,
+      "picos": {
+        "altura": 748,
+        "distanciaOjo": 751,
+        "juntas": 708,
+        "mano": 766,
+        "anilla": 828
+      },
+      "shaPropuesta": "bde1beaba4f2a147667c6ae5c31a6ad3d4bad6d31768873948d3a1ac673af397",
+      "shaControl": "bde1beaba4f2a147667c6ae5c31a6ad3d4bad6d31768873948d3a1ac673af397"
+    },
+    {
+      "caso": "entrada",
+      "cada": 1,
+      "carga": 2,
+      "acciones": [
+        {
+          "i": 720,
+          "accion": "soltar",
+          "ok": true,
+          "dMano": 0.0269961433793724,
+          "dBoca": 0.030511283728963473
+        },
+        {
+          "i": 750,
+          "accion": "tomar",
+          "ok": true,
+          "dMano": 0.02656459700245423,
+          "dBoca": 0.033816604654637476
+        }
+      ],
+      "tics": 840,
+      "cuadros": 180,
+      "comparados": 1080,
+      "muestrasCuerda": 23010,
+      "agarres": 150,
+      "caidas": 30,
+      "matrices": 0,
+      "eventos": 23,
+      "anilla": 2.0116800053149086e-14,
+      "mano": 2.0116800053149086e-14,
+      "juntas": 4.0194366942304644e-14,
+      "altura": 0.022893352864841177,
+      "distanciaOjo": 1.958544261071481,
+      "pausa": 0,
+      "visible": 180,
+      "picos": {
+        "mano": 762,
+        "altura": 748,
+        "distanciaOjo": 751,
+        "juntas": 664,
+        "anilla": 801
+      },
+      "shaPropuesta": "7666ee720d181bf439c16267e9bb5841653fe62621c9c75d9f8632d26b5d33ed",
+      "shaControl": "7666ee720d181bf439c16267e9bb5841653fe62621c9c75d9f8632d26b5d33ed"
+    },
+    {
+      "caso": "entrada",
+      "cada": 2,
+      "carga": 1,
+      "acciones": [
+        {
+          "i": 720,
+          "accion": "soltar",
+          "ok": true,
+          "dMano": 0.05342398863433933,
+          "dBoca": 0.04846405828064656
+        },
+        {
+          "i": 750,
+          "accion": "tomar",
+          "ok": true,
+          "dMano": 0.05464440107390094,
+          "dBoca": 0.034162843418695917
+        }
+      ],
+      "tics": 840,
+      "cuadros": 90,
+      "comparados": 540,
+      "muestrasCuerda": 11505,
+      "agarres": 75,
+      "caidas": 15,
+      "matrices": 0,
+      "eventos": 23,
+      "anilla": 2.0116800053149086e-14,
+      "mano": 2.0116800053149086e-14,
+      "juntas": 4.0194366942304644e-14,
+      "altura": 0.023226224313376065,
+      "distanciaOjo": 2.00743133510038,
+      "pausa": 0,
+      "visible": 90,
+      "picos": {
+        "altura": 748,
+        "distanciaOjo": 752,
+        "juntas": 708,
+        "mano": 766,
+        "anilla": 828
+      },
+      "shaPropuesta": "ade1713d01cc185a3411b60342eab1925e9e05d4950a6ec20ca7c4c5727dd36c",
+      "shaControl": "ade1713d01cc185a3411b60342eab1925e9e05d4950a6ec20ca7c4c5727dd36c"
+    },
+    {
+      "caso": "entrada",
+      "cada": 2,
+      "carga": 2,
+      "acciones": [
+        {
+          "i": 720,
+          "accion": "soltar",
+          "ok": true,
+          "dMano": 0.05342398863433933,
+          "dBoca": 0.04804568139520907
+        },
+        {
+          "i": 750,
+          "accion": "tomar",
+          "ok": true,
+          "dMano": 0.05464440107390094,
+          "dBoca": 0.0337000419132631
+        }
+      ],
+      "tics": 840,
+      "cuadros": 90,
+      "comparados": 540,
+      "muestrasCuerda": 11505,
+      "agarres": 75,
+      "caidas": 15,
+      "matrices": 0,
+      "eventos": 23,
+      "anilla": 2.010208941128915e-14,
+      "mano": 2.0097183471152322e-14,
+      "juntas": 4.019682013690806e-14,
+      "altura": 0.021317400949669718,
+      "distanciaOjo": 2.016689911298538,
+      "pausa": 0,
+      "visible": 90,
+      "picos": {
+        "mano": 670,
+        "altura": 748,
+        "distanciaOjo": 752,
+        "juntas": 744,
+        "anilla": 710
+      },
+      "shaPropuesta": "98bae9c19d17b8d4053d251e703754609f0bbb92f1378e8fec1a2dd951d2435b",
+      "shaControl": "98bae9c19d17b8d4053d251e703754609f0bbb92f1378e8fec1a2dd951d2435b"
+    },
+    {
+      "caso": "entrada",
+      "cada": 5,
+      "carga": 1,
+      "acciones": [
+        {
+          "i": 720,
+          "accion": "soltar",
+          "ok": true,
+          "dMano": 0.13943399185805017,
+          "dBoca": 0.11240418432456305
+        },
+        {
+          "i": 750,
+          "accion": "tomar",
+          "ok": true,
+          "dMano": 0.13853337090596893,
+          "dBoca": 0.03384822516665482
+        }
+      ],
+      "tics": 840,
+      "cuadros": 36,
+      "comparados": 216,
+      "muestrasCuerda": 4602,
+      "agarres": 30,
+      "caidas": 6,
+      "matrices": 0,
+      "eventos": 23,
+      "anilla": 2.010208941128915e-14,
+      "mano": 2.0116800053149086e-14,
+      "juntas": 3.178884740892812e-14,
+      "altura": 0.02143656667469429,
+      "distanciaOjo": 2.090009374437133,
+      "pausa": 0,
+      "visible": 36,
+      "picos": {
+        "altura": 745,
+        "distanciaOjo": 750,
+        "juntas": 675,
+        "mano": 785,
+        "anilla": 770
+      },
+      "shaPropuesta": "551ba166e66c7568d7583033b5b176aac737fa7566d348b7bf6ac75ac0d77962",
+      "shaControl": "551ba166e66c7568d7583033b5b176aac737fa7566d348b7bf6ac75ac0d77962"
+    },
+    {
+      "caso": "entrada",
+      "cada": 5,
+      "carga": 2,
+      "acciones": [
+        {
+          "i": 720,
+          "accion": "soltar",
+          "ok": true,
+          "dMano": 0.13943399185805017,
+          "dBoca": 0.11221772027358598
+        },
+        {
+          "i": 750,
+          "accion": "tomar",
+          "ok": true,
+          "dMano": 0.13853337090596893,
+          "dBoca": 0.03338929999685147
+        }
+      ],
+      "tics": 840,
+      "cuadros": 36,
+      "comparados": 216,
+      "muestrasCuerda": 4602,
+      "agarres": 30,
+      "caidas": 6,
+      "matrices": 0,
+      "eventos": 23,
+      "anilla": 2.0116800053149086e-14,
+      "mano": 2.0097183471152322e-14,
+      "juntas": 3.178884740892812e-14,
+      "altura": 0.02102541523353807,
+      "distanciaOjo": 2.0974405307365704,
+      "pausa": 0,
+      "visible": 36,
+      "picos": {
+        "mano": 670,
+        "altura": 745,
+        "distanciaOjo": 750,
+        "juntas": 715,
+        "anilla": 805
+      },
+      "shaPropuesta": "952d9a5317e5449518f7488c1aed8ecf84aa5c5216cc51c3391f4bfb6292861e",
+      "shaControl": "952d9a5317e5449518f7488c1aed8ecf84aa5c5216cc51c3391f4bfb6292861e"
+    },
+    {
+      "caso": "trigo",
+      "cada": 1,
+      "carga": 0,
+      "acciones": [
+        {
+          "i": 55,
+          "accion": "tomar",
+          "ok": true,
+          "dMano": 0.029390166786213003,
+          "dBoca": 0.08119567760920385
+        },
+        {
+          "i": 2820,
+          "accion": "soltar",
+          "ok": true,
+          "dMano": 0.028758999164076284,
+          "dBoca": 0.03590102317036984
+        },
+        {
+          "i": 2850,
+          "accion": "tomar",
+          "ok": true,
+          "dMano": 0.02748310733446831,
+          "dBoca": 0.05184799587731305
+        }
+      ],
+      "tics": 2940,
+      "cuadros": 295,
+      "comparados": 1770,
+      "muestrasCuerda": 30810,
+      "agarres": 210,
+      "caidas": 30,
+      "matrices": 0,
+      "eventos": 39,
+      "anilla": 1.5987211554602254e-14,
+      "mano": 1.6280579355608324e-14,
+      "juntas": 3.197442310920451e-14,
+      "altura": 0.028539497795662783,
+      "distanciaOjo": 3.557688650084947,
+      "pausa": 0,
+      "visible": 295,
+      "picos": {
+        "mano": 2939,
+        "altura": 2849,
+        "distanciaOjo": 2849,
+        "juntas": 102,
+        "anilla": 2838
+      },
+      "shaPropuesta": "cd32ba9b23da14c45292173ba4adc121078ce79c5d1242ada3d4d7a15022b884",
+      "shaControl": "cd32ba9b23da14c45292173ba4adc121078ce79c5d1242ada3d4d7a15022b884"
+    },
+    {
+      "caso": "trigo",
+      "cada": 2,
+      "carga": 0,
+      "acciones": [
+        {
+          "i": 55,
+          "accion": "tomar",
+          "ok": true,
+          "dMano": 0.058199983215834555,
+          "dBoca": 0.1612237440255611
+        },
+        {
+          "i": 2820,
+          "accion": "soltar",
+          "ok": true,
+          "dMano": 0.056757890094763876,
+          "dBoca": 0.057567698988364994
+        },
+        {
+          "i": 2850,
+          "accion": "tomar",
+          "ok": true,
+          "dMano": 0.05507506226496158,
+          "dBoca": 0.0517728018889384
+        }
+      ],
+      "tics": 2940,
+      "cuadros": 148,
+      "comparados": 888,
+      "muestrasCuerda": 15405,
+      "agarres": 105,
+      "caidas": 15,
+      "matrices": 0,
+      "eventos": 39,
+      "anilla": 1.5987211554602254e-14,
+      "mano": 1.5987211554602254e-14,
+      "juntas": 3.197442310920451e-14,
+      "altura": 0.02200000000000557,
+      "distanciaOjo": 3.562189769709306,
+      "pausa": 0,
+      "visible": 148,
+      "picos": {
+        "mano": 2792,
+        "altura": 2848,
+        "distanciaOjo": 2850,
+        "juntas": 102,
+        "anilla": 2874
+      },
+      "shaPropuesta": "147da3b499a405fbdc8b82497b64db258741cea08bb6c64f1f03cd9352ad1ba3",
+      "shaControl": "147da3b499a405fbdc8b82497b64db258741cea08bb6c64f1f03cd9352ad1ba3"
+    },
+    {
+      "caso": "trigo",
+      "cada": 5,
+      "carga": 0,
+      "acciones": [
+        {
+          "i": 55,
+          "accion": "tomar",
+          "ok": true,
+          "dMano": 0.13969057007190328,
+          "dBoca": 0.1697897750108193
+        },
+        {
+          "i": 2820,
+          "accion": "soltar",
+          "ok": true,
+          "dMano": 0.1379707377768593,
+          "dBoca": 0.13375637641407526
+        },
+        {
+          "i": 2850,
+          "accion": "tomar",
+          "ok": true,
+          "dMano": 0.13966354766472014,
+          "dBoca": 0.051567980419157985
+        }
+      ],
+      "tics": 2940,
+      "cuadros": 59,
+      "comparados": 354,
+      "muestrasCuerda": 6162,
+      "agarres": 42,
+      "caidas": 6,
+      "matrices": 0,
+      "eventos": 39,
+      "anilla": 1.5888218580782548e-14,
+      "mano": 1.5888218580782548e-14,
+      "juntas": 3.1776437161565096e-14,
+      "altura": 0.02200000000000557,
+      "distanciaOjo": 3.563554163853862,
+      "pausa": 0,
+      "visible": 59,
+      "picos": {
+        "mano": 90,
+        "altura": 2845,
+        "distanciaOjo": 2850,
+        "juntas": 2760,
+        "anilla": 2920
+      },
+      "shaPropuesta": "ae9f213b83ec87bc5c55946774901f1d69bdd05201383e316b754f57c3b2bc87",
+      "shaControl": "ae9f213b83ec87bc5c55946774901f1d69bdd05201383e316b754f57c3b2bc87"
+    }
+  ]
+}

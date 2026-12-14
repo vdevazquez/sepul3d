@@ -1,0 +1,221 @@
+{
+  "sha256": "9c558f94403cad0a4f1dd5719befd6d20e95051677131a3e999f687e423e3a4e",
+  "triangulos": 448,
+  "area_minima_tri_m2": 8.567715271561709e-05,
+  "area_huella_m2": 1.81051,
+  "altura_vertices_sobre_suelo": [
+    -2.61846,
+    1.23416,
+    2.20288,
+    2.24876
+  ],
+  "orden_estadisticos": "Mínimo, mediana, P95 y máximo.",
+  "hipotesis": {
+    "orden_ajuste": [
+      "altura_origen",
+      "pendiente",
+      "desplazamiento",
+      "radio",
+      "giro"
+    ],
+    "n": 11,
+    "ajuste": [
+      79.08234,
+      -0.30777,
+      0.11171,
+      0.324,
+      -0.01766
+    ],
+    "error_vertical_m": [
+      0.006,
+      0.01461,
+      0.06155,
+      0.08777
+    ],
+    "alternativa_con_radio_maximo_045": [
+      79.06745,
+      -0.30047,
+      0.12569,
+      0.44352,
+      0.00909
+    ],
+    "error_vertical_alterna_m": [
+      0.0008,
+      0.00865,
+      0.04965,
+      0.06514
+    ],
+    "reajuste_omitiendo_un_dato": [
+      [
+        79.06748,
+        -0.32721,
+        0.08414,
+        0.324,
+        -0.04
+      ],
+      [
+        79.08274,
+        -0.30817,
+        0.11054,
+        0.324,
+        -0.01709
+      ],
+      [
+        79.10095,
+        -0.29982,
+        0.14235,
+        0.324,
+        -0.00592
+      ],
+      [
+        79.11729,
+        -0.29729,
+        0.14815,
+        0.324,
+        -0.00424
+      ]
+    ],
+    "distancias_espaciales_a_mesh_m": [
+      0.00398,
+      0.01086,
+      0.03415,
+      0.03964
+    ],
+    "distancias_espaciales_al_testero_solo_m": [
+      0.02476,
+      1.51367,
+      2.3511,
+      2.41046
+    ],
+    "aviso": "Se fuerza la hipótesis de sección semicircular en una ventana escogida. El radio de la solución alcanza el límite impuesto. Ni la base ni su anchura se observaron directamente. No interpretar los residuos como precisión exterior."
+  },
+  "contactos": {
+    "OSM": 292739242,
+    "edicion": "2025-11-02",
+    "longitud_de_cruce_m": 1.1311,
+    "extremos_de_cruce_xy_m": [
+      [
+        41.13106,
+        -36.03417
+      ],
+      [
+        42.246,
+        -36.22474
+      ]
+    ],
+    "contacto_DGC_m2": {
+      "747": 0.01166
+    },
+    "distancia_eje_65_m": 3.44045,
+    "distancia_actores_m": 13.7544,
+    "mueble_proximo": "mobiliario_esquina25.json",
+    "indice_desde_cero": 3,
+    "distancia_mueble_m": 0.0999
+  },
+  "perfiles_adyacentes": [
+    {
+      "desfase_normal_m": 0.9,
+      "extremos_xy_m": [
+        [
+          44.148,
+          -35.853
+        ],
+        [
+          41.274,
+          -37.246
+        ]
+      ],
+      "altura_m": [
+        75.7116,
+        76.23271,
+        76.75145,
+        76.80607
+      ],
+      "pendiente_tramos_de_medio_metro_pct": [
+        15.55497,
+        37.01142,
+        46.70475,
+        49.21054
+      ],
+      "puntos_nube_distintos_proximos": 9,
+      "distancia_en_planta_a_ecos": [
+        0.08171,
+        0.20108,
+        0.36143,
+        0.41508
+      ],
+      "distancia_huella_m": 0.4617,
+      "distancia_DGC_m": 0.4353
+    },
+    {
+      "desfase_normal_m": 1.43,
+      "extremos_xy_m": [
+        [
+          44.379,
+          -36.33
+        ],
+        [
+          41.505,
+          -37.723
+        ]
+      ],
+      "altura_m": [
+        75.64903,
+        76.23052,
+        76.68469,
+        76.73199
+      ],
+      "pendiente_tramos_de_medio_metro_pct": [
+        25.84877,
+        32.62338,
+        44.69733,
+        45.63616
+      ],
+      "puntos_nube_distintos_proximos": 9,
+      "distancia_en_planta_a_ecos": [
+        0.00446,
+        0.14302,
+        0.32186,
+        0.37353
+      ],
+      "distancia_huella_m": 0.9916,
+      "distancia_DGC_m": 0.7639
+    },
+    {
+      "desfase_normal_m": 1.96,
+      "extremos_xy_m": [
+        [
+          44.61,
+          -36.807
+        ],
+        [
+          41.736,
+          -38.2
+        ]
+      ],
+      "altura_m": [
+        75.67773,
+        76.24254,
+        76.68029,
+        76.71812
+      ],
+      "pendiente_tramos_de_medio_metro_pct": [
+        25.18678,
+        33.82667,
+        40.62891,
+        40.94545
+      ],
+      "puntos_nube_distintos_proximos": 11,
+      "distancia_en_planta_a_ecos": [
+        0.05667,
+        0.18798,
+        0.33805,
+        0.40423
+      ],
+      "distancia_huella_m": 1.5215,
+      "distancia_DGC_m": 1.0925
+    }
+  ],
+  "lectura": "Tres secciones longitudinales de análisis bajo el testero, sobre suelo2025 con pendiente elevada y junto a posibles escalones. No forman un eje de sustitución. Hay retornos en la banda meridional de forma no resuelta. No se asigna colisión.",
+  "credito": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Dirección General del Catastro, 40227, producto derivado sin carácter oficial. © OpenStreetMap contributors · ODbL 1.0."
+}

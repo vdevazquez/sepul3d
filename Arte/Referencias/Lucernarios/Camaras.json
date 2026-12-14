@@ -1,0 +1,107 @@
+{
+  "F05": {
+    "pose": [
+      28.903737730514692,
+      -35.946784579418136,
+      79.11091490198538,
+      -2.6062158326959484,
+      0.1570352092113431,
+      0.013648929019641856
+    ],
+    "focal_px": 850.5403008786845,
+    "tamano_px": [
+      1280,
+      721
+    ],
+    "descripcion": "Ajuste de los huecos en la foto de Rastrojo, 11/10/2025.",
+    "distancia_al_frente_m": 11.0532,
+    "altura_sobre_suelo_m": 1.7799
+  },
+  "Septiembre": {
+    "pose": [
+      23.6178912618,
+      -31.7148528865,
+      79.7757532682,
+      -2.3876540406,
+      -0.001576674,
+      -0.0054302829
+    ],
+    "focal_px": 427.2415651069,
+    "tamano_px": [
+      600,
+      450
+    ],
+    "descripcion": "Pose estimada desde el borde opuesto, por encima de la vista peatonal. No representa una posición medida.",
+    "contraste": {
+      "anclajes_de_fachada": 21,
+      "anclajes_de_cumbrera": 2,
+      "mediana_p95_max_21_px": [
+        1.107,
+        2.575,
+        2.824
+      ],
+      "centros_cubierta_fuera_de_ajuste": 5,
+      "mediana_p95_max_5_px": [
+        1.77,
+        5.052,
+        5.41
+      ]
+    },
+    "distancia_al_frente_m": 17.5188,
+    "altura_sobre_suelo_m": 2.2124
+  },
+  "Acera": {
+    "pose": [
+      23.6178912618,
+      -31.7148528865,
+      79.21334511703401,
+      -2.4604992155873626,
+      0.14810856327892255,
+      0.0
+    ],
+    "focal_px": 677.0615275246795,
+    "tamano_px": [
+      1280,
+      720
+    ],
+    "descripcion": "Mismo punto en planta, cámara de juego a 1,65 m apuntando al edificio.",
+    "distancia_al_frente_m": 17.5188,
+    "altura_sobre_suelo_m": 1.65
+  },
+  "Torre": {
+    "pose": [
+      37.1613,
+      -25.7067,
+      97.8542,
+      3.056116180405119,
+      -0.5690988231258023,
+      0.0
+    ],
+    "focal_px": 677.0615275246795,
+    "tamano_px": [
+      1280,
+      720
+    ],
+    "descripcion": "Vista hipotética sobre el eje del torreón sur, 1,65 m sobre su P98 interior. No implica acceso real.",
+    "distancia_al_frente_m": 14.9167,
+    "altura_sobre_suelo_m": 19.4955
+  },
+  "Aerea": {
+    "pose": [
+      27.61186231952328,
+      -43.943184015667214,
+      99.1,
+      -1.9957944207720673,
+      -0.9217747166379127,
+      0.0
+    ],
+    "focal_px": 913.9132424391506,
+    "tamano_px": [
+      1280,
+      720
+    ],
+    "descripcion": "Punto de estudio en el aire a 99,10 m de Z local. Apertura vertical 43°.",
+    "distancia_al_frente_m": 5.15,
+    "altura_sobre_suelo_m": 21.7988
+  }
+}

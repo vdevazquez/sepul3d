@@ -1,0 +1,116 @@
+{
+  "escena": "a9ee96ab7434c98e430f62a96a84c8edb7b66601975d19fbf5b496d976d51c84",
+  "ladera": "4ccddd64288cffb49506c2ce32e57e255e31797670a4550d6f87359137140e88",
+  "oeste": "62a90c3678ba972ec228f2ab9a0b77b3c638144f2782301729d348f47b8115a1",
+  "criterio": "Primer impacto opaco. Blender, escena 03. Se añade en memoria el estado de Oeste indicado. Sin personajes. Los dos cuerpos menores se cuentan como una unidad.",
+  "prueba": {
+    "Entrada": {
+      "ancho": 1152,
+      "alto": 648,
+      "pixeles_previo": 26578,
+      "pixeles_lote": 55195,
+      "porcentaje_imagen": 7.3939,
+      "cubierta": 331,
+      "oculta_px_oeste": 0,
+      "oculta_px_bajada_o_pretil": 1,
+      "detalle_mayor_0490_px": 55195,
+      "detalle_menor_0488_0489_px": 0
+    },
+    "Arranque": {
+      "ancho": 1152,
+      "alto": 648,
+      "pixeles_previo": 27671,
+      "pixeles_lote": 58054,
+      "porcentaje_imagen": 7.7769,
+      "cubierta": 483,
+      "oculta_px_oeste": 0,
+      "oculta_px_bajada_o_pretil": 1,
+      "detalle_mayor_0490_px": 55836,
+      "detalle_menor_0488_0489_px": 2218
+    },
+    "Valle": {
+      "ancho": 2000,
+      "alto": 1333,
+      "pixeles_previo": 77566,
+      "pixeles_lote": 132269,
+      "porcentaje_imagen": 4.9613,
+      "cubierta": 22953,
+      "oculta_px_oeste": 0,
+      "oculta_px_bajada_o_pretil": 555,
+      "detalle_mayor_0490_px": 84695,
+      "detalle_menor_0488_0489_px": 47574
+    },
+    "Esquina": {
+      "ancho": 1280,
+      "alto": 720,
+      "pixeles_previo": 253878,
+      "pixeles_lote": 318928,
+      "porcentaje_imagen": 34.6059,
+      "cubierta": 0,
+      "oculta_px_oeste": 0,
+      "oculta_px_bajada_o_pretil": 32,
+      "detalle_mayor_0490_px": 318928,
+      "detalle_menor_0488_0489_px": 0
+    },
+    "Balcones": {
+      "ancho": 1280,
+      "alto": 720,
+      "pixeles_previo": 458344,
+      "pixeles_lote": 501815,
+      "porcentaje_imagen": 54.4504,
+      "cubierta": 77,
+      "oculta_px_oeste": 0,
+      "oculta_px_bajada_o_pretil": 0,
+      "detalle_mayor_0490_px": 497601,
+      "detalle_menor_0488_0489_px": 4214
+    },
+    "DosAlas": {
+      "ancho": 1280,
+      "alto": 720,
+      "pixeles_previo": 486042,
+      "pixeles_lote": 507388,
+      "porcentaje_imagen": 55.0551,
+      "cubierta": 80,
+      "oculta_px_oeste": 0,
+      "oculta_px_bajada_o_pretil": 0,
+      "detalle_mayor_0490_px": 0,
+      "detalle_menor_0488_0489_px": 507388
+    },
+    "Regreso": {
+      "ancho": 1280,
+      "alto": 720,
+      "pixeles_previo": 282004,
+      "pixeles_lote": 310094,
+      "porcentaje_imagen": 33.6474,
+      "cubierta": 0,
+      "oculta_px_oeste": 495,
+      "oculta_px_bajada_o_pretil": 0,
+      "detalle_mayor_0490_px": 310094,
+      "detalle_menor_0488_0489_px": 0
+    },
+    "Remates": {
+      "ancho": 1280,
+      "alto": 720,
+      "pixeles_previo": 175993,
+      "pixeles_lote": 246355,
+      "porcentaje_imagen": 26.7312,
+      "cubierta": 85242,
+      "oculta_px_oeste": 0,
+      "oculta_px_bajada_o_pretil": 7942,
+      "detalle_mayor_0490_px": 167693,
+      "detalle_menor_0488_0489_px": 78662
+    },
+    "Frente": {
+      "ancho": 1280,
+      "alto": 720,
+      "pixeles_previo": 289332,
+      "pixeles_lote": 513439,
+      "porcentaje_imagen": 55.7117,
+      "cubierta": 19798,
+      "oculta_px_oeste": 0,
+      "oculta_px_bajada_o_pretil": 11260,
+      "detalle_mayor_0490_px": 501853,
+      "detalle_menor_0488_0489_px": 11586
+    }
+  }
+}

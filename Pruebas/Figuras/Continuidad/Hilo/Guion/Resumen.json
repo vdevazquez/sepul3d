@@ -1,0 +1,1206 @@
+{
+  "unidades": "Metros y porcentajes. Tics de 1/60 de segundo. Las diferencias entre muestras se miden en el paso de dibujo especificado.",
+  "cada": 2,
+  "divisor": 2,
+  "fuente": "25bffa56b2bd2e292f34df7d9f0fd9ff7f79b7945a3f12612c150d93ace329c9",
+  "casos": {
+    "espera_tercera": {
+      "n": 361,
+      "acciones": [],
+      "hilo": "12ebada9f39d42f1b72b2aa54272ef60fdc4b4c62366cbadf69a1493d9211e6e",
+      "grupos": 19,
+      "oculta_en_campo": 0,
+      "cambios": [],
+      "interposicion_cabeza": [],
+      "cabeza_completa": [],
+      "solape_mula": [
+        [
+          376,
+          520
+        ]
+      ],
+      "ojoMula": {
+        "valor": 3.9258974,
+        "tic": 646
+      },
+      "ojoCabeza": {
+        "valor": 3.99518138,
+        "tic": 622
+      },
+      "distancia": {
+        "valor": 1.50315432,
+        "tic": 526
+      },
+      "dCamara": {
+        "valor": 0.03682561,
+        "tic": 2
+      },
+      "dBoca": {
+        "valor": 0.07739523,
+        "tic": 2
+      },
+      "dCostura": {
+        "valor": 0.05316579,
+        "tic": 322
+      },
+      "mula": {
+        "valor": 7.30599,
+        "tic": 608
+      },
+      "testera": {
+        "valor": 1.41016,
+        "tic": 580
+      },
+      "elviraCabeza": {
+        "valor": 0,
+        "tic": 0
+      },
+      "elvira": {
+        "valor": 0,
+        "tic": 0
+      },
+      "mulaTapada": {
+        "valor": 36.86039,
+        "tic": 448
+      },
+      "testeraTapada": {
+        "valor": 21.96921,
+        "tic": 394
+      },
+      "dMano": {
+        "valor": 0.0021173,
+        "tic": 178
+      }
+    },
+    "espera_suave": {
+      "n": 361,
+      "acciones": [],
+      "hilo": "12ebada9f39d42f1b72b2aa54272ef60fdc4b4c62366cbadf69a1493d9211e6e",
+      "grupos": 19,
+      "oculta_en_campo": 0,
+      "cambios": [],
+      "interposicion_cabeza": [],
+      "cabeza_completa": [],
+      "solape_mula": [
+        [
+          376,
+          520
+        ]
+      ],
+      "ojoMula": {
+        "valor": 3.92438328,
+        "tic": 646
+      },
+      "ojoCabeza": {
+        "valor": 3.99554208,
+        "tic": 620
+      },
+      "distancia": {
+        "valor": 1.50315432,
+        "tic": 526
+      },
+      "dCamara": {
+        "valor": 0.01958728,
+        "tic": 2
+      },
+      "dBoca": {
+        "valor": 0.07739523,
+        "tic": 2
+      },
+      "dCostura": {
+        "valor": 0.05316579,
+        "tic": 322
+      },
+      "mula": {
+        "valor": 7.30642,
+        "tic": 608
+      },
+      "testera": {
+        "valor": 1.41146,
+        "tic": 580
+      },
+      "elviraCabeza": {
+        "valor": 0,
+        "tic": 0
+      },
+      "elvira": {
+        "valor": 0,
+        "tic": 0
+      },
+      "mulaTapada": {
+        "valor": 36.43159,
+        "tic": 450
+      },
+      "testeraTapada": {
+        "valor": 21.34965,
+        "tic": 394
+      },
+      "dMano": {
+        "valor": 0.0021173,
+        "tic": 178
+      }
+    },
+    "espera_primera": {
+      "n": 361,
+      "acciones": [],
+      "hilo": "12ebada9f39d42f1b72b2aa54272ef60fdc4b4c62366cbadf69a1493d9211e6e",
+      "grupos": 19,
+      "oculta_en_campo": 0,
+      "cambios": [],
+      "interposicion_cabeza": [],
+      "cabeza_completa": [],
+      "solape_mula": [],
+      "ojoMula": {
+        "valor": 1.50315432,
+        "tic": 526
+      },
+      "ojoCabeza": {
+        "valor": 1.47768827,
+        "tic": 486
+      },
+      "distancia": {
+        "valor": 1.50315432,
+        "tic": 526
+      },
+      "dCamara": {
+        "valor": 0,
+        "tic": 0
+      },
+      "dBoca": {
+        "valor": 0.07739523,
+        "tic": 2
+      },
+      "dCostura": {
+        "valor": 0.05316579,
+        "tic": 322
+      },
+      "mula": {
+        "valor": 23.83594,
+        "tic": 476
+      },
+      "testera": {
+        "valor": 8.21918,
+        "tic": 468
+      },
+      "elviraCabeza": {
+        "valor": 0,
+        "tic": 0
+      },
+      "elvira": {
+        "valor": 0,
+        "tic": 0
+      },
+      "mulaTapada": {
+        "valor": 0,
+        "tic": 0
+      },
+      "testeraTapada": {
+        "valor": 0,
+        "tic": 0
+      }
+    },
+    "espera_primeraSuave": {
+      "n": 361,
+      "acciones": [],
+      "hilo": "12ebada9f39d42f1b72b2aa54272ef60fdc4b4c62366cbadf69a1493d9211e6e",
+      "grupos": 19,
+      "oculta_en_campo": 0,
+      "cambios": [],
+      "interposicion_cabeza": [],
+      "cabeza_completa": [],
+      "solape_mula": [],
+      "ojoMula": {
+        "valor": 1.50315432,
+        "tic": 526
+      },
+      "ojoCabeza": {
+        "valor": 1.47768827,
+        "tic": 486
+      },
+      "distancia": {
+        "valor": 1.50315432,
+        "tic": 526
+      },
+      "dCamara": {
+        "valor": 0,
+        "tic": 0
+      },
+      "dBoca": {
+        "valor": 0.07739523,
+        "tic": 2
+      },
+      "dCostura": {
+        "valor": 0.05316579,
+        "tic": 322
+      },
+      "mula": {
+        "valor": 23.83594,
+        "tic": 476
+      },
+      "testera": {
+        "valor": 8.21918,
+        "tic": 468
+      },
+      "elviraCabeza": {
+        "valor": 0,
+        "tic": 0
+      },
+      "elvira": {
+        "valor": 0,
+        "tic": 0
+      },
+      "mulaTapada": {
+        "valor": 0,
+        "tic": 0
+      },
+      "testeraTapada": {
+        "valor": 0,
+        "tic": 0
+      }
+    },
+    "andar_tercera": {
+      "n": 361,
+      "acciones": [],
+      "hilo": "2ac26b7e223da7888ffa0d425fb60b17ee72408f9672cac722d11198751952f0",
+      "grupos": 19,
+      "oculta_en_campo": 0,
+      "cambios": [],
+      "interposicion_cabeza": [],
+      "cabeza_completa": [],
+      "solape_mula": [],
+      "ojoMula": {
+        "valor": 1.03535048,
+        "tic": 616
+      },
+      "ojoCabeza": {
+        "valor": 1.95862533,
+        "tic": 580
+      },
+      "distancia": {
+        "valor": 1.97971398,
+        "tic": 424
+      },
+      "dCamara": {
+        "valor": 0.06085225,
+        "tic": 630
+      },
+      "dBoca": {
+        "valor": 0.1422005,
+        "tic": 270
+      },
+      "dCostura": {
+        "valor": 0.06160103,
+        "tic": 502
+      },
+      "mula": {
+        "valor": 6.98047,
+        "tic": 432
+      },
+      "testera": {
+        "valor": 4.3763,
+        "tic": 430
+      },
+      "elviraCabeza": {
+        "valor": 0,
+        "tic": 0
+      },
+      "elvira": {
+        "valor": 0,
+        "tic": 0
+      },
+      "mulaTapada": {
+        "valor": 0.0064,
+        "tic": 598
+      },
+      "testeraTapada": {
+        "valor": 0.02643,
+        "tic": 556
+      },
+      "dMano": {
+        "valor": 0.10388562,
+        "tic": 44
+      }
+    },
+    "andar_suave": {
+      "n": 361,
+      "acciones": [],
+      "hilo": "2ac26b7e223da7888ffa0d425fb60b17ee72408f9672cac722d11198751952f0",
+      "grupos": 19,
+      "oculta_en_campo": 0,
+      "cambios": [],
+      "interposicion_cabeza": [],
+      "cabeza_completa": [],
+      "solape_mula": [],
+      "ojoMula": {
+        "valor": 1.02027315,
+        "tic": 614
+      },
+      "ojoCabeza": {
+        "valor": 1.9952279,
+        "tic": 580
+      },
+      "distancia": {
+        "valor": 1.97971398,
+        "tic": 424
+      },
+      "dCamara": {
+        "valor": 0.06084855,
+        "tic": 630
+      },
+      "dBoca": {
+        "valor": 0.1422005,
+        "tic": 270
+      },
+      "dCostura": {
+        "valor": 0.06160103,
+        "tic": 502
+      },
+      "mula": {
+        "valor": 6.93229,
+        "tic": 432
+      },
+      "testera": {
+        "valor": 4.35156,
+        "tic": 430
+      },
+      "elviraCabeza": {
+        "valor": 0,
+        "tic": 0
+      },
+      "elvira": {
+        "valor": 0,
+        "tic": 0
+      },
+      "mulaTapada": {
+        "valor": 0.02036,
+        "tic": 594
+      },
+      "testeraTapada": {
+        "valor": 0.0064,
+        "tic": 4
+      },
+      "dMano": {
+        "valor": 0.10388562,
+        "tic": 44
+      }
+    },
+    "andar_primera": {
+      "n": 361,
+      "acciones": [],
+      "hilo": "2ac26b7e223da7888ffa0d425fb60b17ee72408f9672cac722d11198751952f0",
+      "grupos": 19,
+      "oculta_en_campo": 0,
+      "cambios": [],
+      "interposicion_cabeza": [],
+      "cabeza_completa": [],
+      "solape_mula": [],
+      "ojoMula": {
+        "valor": 1.97971398,
+        "tic": 424
+      },
+      "ojoCabeza": {
+        "valor": 2.03583228,
+        "tic": 390
+      },
+      "distancia": {
+        "valor": 1.97971398,
+        "tic": 424
+      },
+      "dCamara": {
+        "valor": 0.05502526,
+        "tic": 48
+      },
+      "dBoca": {
+        "valor": 0.1422005,
+        "tic": 270
+      },
+      "dCostura": {
+        "valor": 0.06160103,
+        "tic": 502
+      },
+      "mula": {
+        "valor": 4.19965,
+        "tic": 176
+      },
+      "testera": {
+        "valor": 0.98351,
+        "tic": 160
+      },
+      "elviraCabeza": {
+        "valor": 0,
+        "tic": 0
+      },
+      "elvira": {
+        "valor": 0,
+        "tic": 0
+      },
+      "mulaTapada": {
+        "valor": 0,
+        "tic": 0
+      },
+      "testeraTapada": {
+        "valor": 0,
+        "tic": 0
+      }
+    },
+    "andar_primeraSuave": {
+      "n": 361,
+      "acciones": [],
+      "hilo": "2ac26b7e223da7888ffa0d425fb60b17ee72408f9672cac722d11198751952f0",
+      "grupos": 19,
+      "oculta_en_campo": 0,
+      "cambios": [],
+      "interposicion_cabeza": [],
+      "cabeza_completa": [],
+      "solape_mula": [],
+      "ojoMula": {
+        "valor": 1.97971398,
+        "tic": 424
+      },
+      "ojoCabeza": {
+        "valor": 2.03583228,
+        "tic": 390
+      },
+      "distancia": {
+        "valor": 1.97971398,
+        "tic": 424
+      },
+      "dCamara": {
+        "valor": 0.05502526,
+        "tic": 48
+      },
+      "dBoca": {
+        "valor": 0.1422005,
+        "tic": 270
+      },
+      "dCostura": {
+        "valor": 0.06160103,
+        "tic": 502
+      },
+      "mula": {
+        "valor": 4.19965,
+        "tic": 176
+      },
+      "testera": {
+        "valor": 0.98351,
+        "tic": 160
+      },
+      "elviraCabeza": {
+        "valor": 0,
+        "tic": 0
+      },
+      "elvira": {
+        "valor": 0,
+        "tic": 0
+      },
+      "mulaTapada": {
+        "valor": 0,
+        "tic": 0
+      },
+      "testeraTapada": {
+        "valor": 0,
+        "tic": 0
+      }
+    },
+    "correr_tercera": {
+      "n": 361,
+      "acciones": [],
+      "hilo": "26749c90da137a022d7a1a326830bbda67cfcbcacf5c12b5c8ca692b3ec31a85",
+      "grupos": 19,
+      "oculta_en_campo": 0,
+      "cambios": [],
+      "interposicion_cabeza": [],
+      "cabeza_completa": [],
+      "solape_mula": [],
+      "ojoMula": {
+        "valor": 0.38897576,
+        "tic": 394
+      },
+      "ojoCabeza": {
+        "valor": 1.81801284,
+        "tic": 324
+      },
+      "distancia": {
+        "valor": 1.78272176,
+        "tic": 218
+      },
+      "dCamara": {
+        "valor": 0.14111535,
+        "tic": 100
+      },
+      "dBoca": {
+        "valor": 0.07739523,
+        "tic": 2
+      },
+      "dCostura": {
+        "valor": 0.05316579,
+        "tic": 322
+      },
+      "mula": {
+        "valor": 7.01866,
+        "tic": 246
+      },
+      "testera": {
+        "valor": 4.67882,
+        "tic": 242
+      },
+      "elviraCabeza": {
+        "valor": 0,
+        "tic": 0
+      },
+      "elvira": {
+        "valor": 0,
+        "tic": 0
+      },
+      "mulaTapada": {
+        "valor": 0.00233,
+        "tic": 4
+      },
+      "testeraTapada": {
+        "valor": 0.0064,
+        "tic": 0
+      },
+      "dMano": {
+        "valor": 0.27841336,
+        "tic": 136
+      }
+    },
+    "correr_suave": {
+      "n": 361,
+      "acciones": [],
+      "hilo": "26749c90da137a022d7a1a326830bbda67cfcbcacf5c12b5c8ca692b3ec31a85",
+      "grupos": 19,
+      "oculta_en_campo": 0,
+      "cambios": [],
+      "interposicion_cabeza": [],
+      "cabeza_completa": [],
+      "solape_mula": [],
+      "ojoMula": {
+        "valor": 0.38377962,
+        "tic": 394
+      },
+      "ojoCabeza": {
+        "valor": 1.83346397,
+        "tic": 324
+      },
+      "distancia": {
+        "valor": 1.78272176,
+        "tic": 218
+      },
+      "dCamara": {
+        "valor": 0.14035887,
+        "tic": 100
+      },
+      "dBoca": {
+        "valor": 0.07739523,
+        "tic": 2
+      },
+      "dCostura": {
+        "valor": 0.05316579,
+        "tic": 322
+      },
+      "mula": {
+        "valor": 6.97396,
+        "tic": 244
+      },
+      "testera": {
+        "valor": 4.62934,
+        "tic": 242
+      },
+      "elviraCabeza": {
+        "valor": 0,
+        "tic": 0
+      },
+      "elvira": {
+        "valor": 0,
+        "tic": 0
+      },
+      "mulaTapada": {
+        "valor": 0.00242,
+        "tic": 6
+      },
+      "testeraTapada": {
+        "valor": 0.02286,
+        "tic": 292
+      },
+      "dMano": {
+        "valor": 0.27841336,
+        "tic": 136
+      }
+    },
+    "correr_primera": {
+      "n": 361,
+      "acciones": [],
+      "hilo": "26749c90da137a022d7a1a326830bbda67cfcbcacf5c12b5c8ca692b3ec31a85",
+      "grupos": 19,
+      "oculta_en_campo": 0,
+      "cambios": [],
+      "interposicion_cabeza": [],
+      "cabeza_completa": [],
+      "solape_mula": [],
+      "ojoMula": {
+        "valor": 1.78272176,
+        "tic": 218
+      },
+      "ojoCabeza": {
+        "valor": 1.79561502,
+        "tic": 172
+      },
+      "distancia": {
+        "valor": 1.78272176,
+        "tic": 218
+      },
+      "dCamara": {
+        "valor": 0.14039081,
+        "tic": 96
+      },
+      "dBoca": {
+        "valor": 0.07739523,
+        "tic": 2
+      },
+      "dCostura": {
+        "valor": 0.05316579,
+        "tic": 322
+      },
+      "mula": {
+        "valor": 3.38845,
+        "tic": 90
+      },
+      "testera": {
+        "valor": 0.80208,
+        "tic": 88
+      },
+      "elviraCabeza": {
+        "valor": 0,
+        "tic": 0
+      },
+      "elvira": {
+        "valor": 0,
+        "tic": 0
+      },
+      "mulaTapada": {
+        "valor": 0,
+        "tic": 0
+      },
+      "testeraTapada": {
+        "valor": 0,
+        "tic": 0
+      }
+    },
+    "correr_primeraSuave": {
+      "n": 361,
+      "acciones": [],
+      "hilo": "26749c90da137a022d7a1a326830bbda67cfcbcacf5c12b5c8ca692b3ec31a85",
+      "grupos": 19,
+      "oculta_en_campo": 0,
+      "cambios": [],
+      "interposicion_cabeza": [],
+      "cabeza_completa": [],
+      "solape_mula": [],
+      "ojoMula": {
+        "valor": 1.78272176,
+        "tic": 218
+      },
+      "ojoCabeza": {
+        "valor": 1.79561502,
+        "tic": 172
+      },
+      "distancia": {
+        "valor": 1.78272176,
+        "tic": 218
+      },
+      "dCamara": {
+        "valor": 0.14039081,
+        "tic": 96
+      },
+      "dBoca": {
+        "valor": 0.07739523,
+        "tic": 2
+      },
+      "dCostura": {
+        "valor": 0.05316579,
+        "tic": 322
+      },
+      "mula": {
+        "valor": 3.38845,
+        "tic": 90
+      },
+      "testera": {
+        "valor": 0.80208,
+        "tic": 88
+      },
+      "elviraCabeza": {
+        "valor": 0,
+        "tic": 0
+      },
+      "elvira": {
+        "valor": 0,
+        "tic": 0
+      },
+      "mulaTapada": {
+        "valor": 0,
+        "tic": 0
+      },
+      "testeraTapada": {
+        "valor": 0,
+        "tic": 0
+      }
+    },
+    "ramal_tercera": {
+      "n": 361,
+      "acciones": [
+        [
+          480,
+          "tomar",
+          true,
+          "Se calma al oírte. Te seguirá. Suelta el ramal antes de subir escaleras."
+        ],
+        [
+          612,
+          "soltar",
+          true,
+          "Aflojas el nudo. Puedes volver a tomarla o recuperarla en el descanso."
+        ]
+      ],
+      "hilo": "f6b25f897376f37d8ff2fe7ac093e5ad2c80b8fb3b0598c8439e29af53e0bed2",
+      "grupos": 13,
+      "oculta_en_campo": 0,
+      "cambios": [],
+      "interposicion_cabeza": [
+        [
+          546,
+          720
+        ]
+      ],
+      "cabeza_completa": [
+        [
+          562,
+          678
+        ],
+        [
+          682,
+          684
+        ],
+        [
+          688,
+          690
+        ],
+        [
+          696,
+          704
+        ],
+        [
+          708,
+          720
+        ]
+      ],
+      "solape_mula": [
+        [
+          376,
+          720
+        ]
+      ],
+      "ojoMula": {
+        "valor": 4.35969377,
+        "tic": 720
+      },
+      "ojoCabeza": {
+        "valor": 3.68224521,
+        "tic": 720
+      },
+      "distancia": {
+        "valor": 0.8451,
+        "tic": 570
+      },
+      "dCamara": {
+        "valor": 0.09016366,
+        "tic": 614
+      },
+      "dBoca": {
+        "valor": 0.11838317,
+        "tic": 484
+      },
+      "dCostura": {
+        "valor": 0.06373573,
+        "tic": 482
+      },
+      "mula": {
+        "valor": 2.33724,
+        "tic": 710
+      },
+      "testera": {
+        "valor": 0.80078,
+        "tic": 718
+      },
+      "elviraCabeza": {
+        "valor": 100,
+        "tic": 562
+      },
+      "elvira": {
+        "valor": 24.39769,
+        "tic": 584
+      },
+      "mulaTapada": {
+        "valor": 36.86039,
+        "tic": 448
+      },
+      "testeraTapada": {
+        "valor": 29.36941,
+        "tic": 546
+      },
+      "dMano": {
+        "valor": 0.05711111,
+        "tic": 572
+      },
+      "extremos": 0,
+      "en_toma": {
+        "tic": 482,
+        "visible": 1,
+        "hombro": 0,
+        "atada": 1,
+        "carga": 0,
+        "grupos": 12,
+        "vuelo": 1,
+        "ojoMula": 5.42685024,
+        "ojoCabeza": 4.85555401,
+        "eleva": 2.20816179,
+        "dCamara": 0.08333707,
+        "dBoca": 0.10702473,
+        "dMano": 0.0001176,
+        "dCostura": 0.06373573,
+        "mula": 1.72786,
+        "testera": 0.49089,
+        "saco": 0,
+        "elviraCabeza": 0,
+        "elvira": 0,
+        "caja": [
+          608,
+          280,
+          818,
+          518
+        ],
+        "mulaTapada": 26.55001,
+        "testeraTapada": 0,
+        "tramo": 1,
+        "anclajeMano": 0,
+        "anclajeBoca": 0,
+        "hilo": null,
+        "piso": null,
+        "lote": null,
+        "distancia": 1.82605693,
+        "manoBoca": 1.63773951,
+        "sale": null,
+        "altura": 0.15,
+        "pk": -1
+      }
+    },
+    "ramal_suave": {
+      "n": 361,
+      "acciones": [
+        [
+          480,
+          "tomar",
+          true,
+          "Se calma al oírte. Te seguirá. Suelta el ramal antes de subir escaleras."
+        ],
+        [
+          612,
+          "soltar",
+          true,
+          "Aflojas el nudo. Puedes volver a tomarla o recuperarla en el descanso."
+        ]
+      ],
+      "hilo": "f6b25f897376f37d8ff2fe7ac093e5ad2c80b8fb3b0598c8439e29af53e0bed2",
+      "grupos": 13,
+      "oculta_en_campo": 0,
+      "cambios": [],
+      "interposicion_cabeza": [
+        [
+          544,
+          720
+        ]
+      ],
+      "cabeza_completa": [
+        [
+          562,
+          678
+        ],
+        [
+          682,
+          684
+        ],
+        [
+          688,
+          690
+        ],
+        [
+          696,
+          704
+        ],
+        [
+          708,
+          720
+        ]
+      ],
+      "solape_mula": [
+        [
+          376,
+          720
+        ]
+      ],
+      "ojoMula": {
+        "valor": 4.35810606,
+        "tic": 720
+      },
+      "ojoCabeza": {
+        "valor": 3.68204337,
+        "tic": 720
+      },
+      "distancia": {
+        "valor": 0.8451,
+        "tic": 570
+      },
+      "dCamara": {
+        "valor": 0.08875857,
+        "tic": 614
+      },
+      "dBoca": {
+        "valor": 0.11838317,
+        "tic": 484
+      },
+      "dCostura": {
+        "valor": 0.06373573,
+        "tic": 482
+      },
+      "mula": {
+        "valor": 2.33724,
+        "tic": 710
+      },
+      "testera": {
+        "valor": 0.80165,
+        "tic": 720
+      },
+      "elviraCabeza": {
+        "valor": 100,
+        "tic": 562
+      },
+      "elvira": {
+        "valor": 24.53719,
+        "tic": 584
+      },
+      "mulaTapada": {
+        "valor": 36.43159,
+        "tic": 450
+      },
+      "testeraTapada": {
+        "valor": 30.14519,
+        "tic": 544
+      },
+      "dMano": {
+        "valor": 0.05711111,
+        "tic": 572
+      },
+      "extremos": 0,
+      "en_toma": {
+        "tic": 482,
+        "visible": 1,
+        "hombro": 0,
+        "atada": 1,
+        "carga": 0,
+        "grupos": 12,
+        "vuelo": 1,
+        "ojoMula": 5.42464443,
+        "ojoCabeza": 4.85546942,
+        "eleva": 2.21780248,
+        "dCamara": 0.08292712,
+        "dBoca": 0.10702473,
+        "dMano": 0.0001176,
+        "dCostura": 0.06373573,
+        "mula": 1.73134,
+        "testera": 0.49175,
+        "saco": 0,
+        "elviraCabeza": 0,
+        "elvira": 0,
+        "caja": [
+          608,
+          280,
+          818,
+          516
+        ],
+        "mulaTapada": 26.51055,
+        "testeraTapada": 0.00071,
+        "tramo": 1,
+        "anclajeMano": 0,
+        "anclajeBoca": 0,
+        "hilo": null,
+        "piso": null,
+        "lote": null,
+        "distancia": 1.82605693,
+        "manoBoca": 1.63773951,
+        "sale": null,
+        "altura": 0.15,
+        "pk": -1
+      }
+    },
+    "ramal_primera": {
+      "n": 361,
+      "acciones": [
+        [
+          480,
+          "tomar",
+          true,
+          "Se calma al oírte. Te seguirá. Suelta el ramal antes de subir escaleras."
+        ],
+        [
+          612,
+          "soltar",
+          true,
+          "Aflojas el nudo. Puedes volver a tomarla o recuperarla en el descanso."
+        ]
+      ],
+      "hilo": "f6b25f897376f37d8ff2fe7ac093e5ad2c80b8fb3b0598c8439e29af53e0bed2",
+      "grupos": 13,
+      "oculta_en_campo": 88,
+      "cambios": [
+        [
+          546,
+          1,
+          37.32986,
+          0,
+          41.59809
+        ]
+      ],
+      "interposicion_cabeza": [],
+      "cabeza_completa": [],
+      "solape_mula": [],
+      "ojoMula": {
+        "valor": 0.8451,
+        "tic": 570
+      },
+      "ojoCabeza": {
+        "valor": 0.14682305,
+        "tic": 594
+      },
+      "distancia": {
+        "valor": 0.8451,
+        "tic": 570
+      },
+      "dCamara": {
+        "valor": 0.03851531,
+        "tic": 526
+      },
+      "dBoca": {
+        "valor": 0.11838317,
+        "tic": 484
+      },
+      "dCostura": {
+        "valor": 0.06373573,
+        "tic": 482
+      },
+      "mula": {
+        "valor": 37.32986,
+        "tic": 544
+      },
+      "testera": {
+        "valor": 37.32986,
+        "tic": 544
+      },
+      "elviraCabeza": {
+        "valor": 0,
+        "tic": 0
+      },
+      "elvira": {
+        "valor": 0,
+        "tic": 0
+      },
+      "mulaTapada": {
+        "valor": 0,
+        "tic": 0
+      },
+      "testeraTapada": {
+        "valor": 0,
+        "tic": 0
+      }
+    },
+    "ramal_primeraSuave": {
+      "n": 361,
+      "acciones": [
+        [
+          480,
+          "tomar",
+          true,
+          "Se calma al oírte. Te seguirá. Suelta el ramal antes de subir escaleras."
+        ],
+        [
+          612,
+          "soltar",
+          true,
+          "Aflojas el nudo. Puedes volver a tomarla o recuperarla en el descanso."
+        ]
+      ],
+      "hilo": "f6b25f897376f37d8ff2fe7ac093e5ad2c80b8fb3b0598c8439e29af53e0bed2",
+      "grupos": 13,
+      "oculta_en_campo": 88,
+      "cambios": [
+        [
+          546,
+          1,
+          37.32986,
+          0,
+          41.59809
+        ]
+      ],
+      "interposicion_cabeza": [],
+      "cabeza_completa": [],
+      "solape_mula": [],
+      "ojoMula": {
+        "valor": 0.8451,
+        "tic": 570
+      },
+      "ojoCabeza": {
+        "valor": 0.14682305,
+        "tic": 594
+      },
+      "distancia": {
+        "valor": 0.8451,
+        "tic": 570
+      },
+      "dCamara": {
+        "valor": 0.03851531,
+        "tic": 526
+      },
+      "dBoca": {
+        "valor": 0.11838317,
+        "tic": 484
+      },
+      "dCostura": {
+        "valor": 0.06373573,
+        "tic": 482
+      },
+      "mula": {
+        "valor": 37.32986,
+        "tic": 544
+      },
+      "testera": {
+        "valor": 37.32986,
+        "tic": 544
+      },
+      "elviraCabeza": {
+        "valor": 0,
+        "tic": 0
+      },
+      "elvira": {
+        "valor": 0,
+        "tic": 0
+      },
+      "mulaTapada": {
+        "valor": 0,
+        "tic": 0
+      },
+      "testeraTapada": {
+        "valor": 0,
+        "tic": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,939 @@
+{
+  "vistas": 90,
+  "ancho": 320,
+  "alto": 180,
+  "muestras": 10368000,
+  "sha256": {
+    "Maqueta.spl": "aab69892fffa4e09b97ce54bd2a54ce885627dd64513d728d72a119850b560e7",
+    "Ensayos.spl": "a33b698e008f092818d51248549a760b947be2ac9ebcc0653cbcfec695edb515",
+    "Suelo2025.spl": "64d1bbae661881ab9fded8973fd3c4f307c2d57133ed9c46ac4f2e50a1d440d9",
+    "Borde.spl": "d843be5a2bc8a103987b9477335b69f879eb99d75ebb7af11442e61704f486f9",
+    "Camaras.spl": "07cb930c553b3cab55b4dd9ea02f2e7be7162dd398f63630f804807e6db9fd4a",
+    "mobiliario_lotes.json": "a039686a950129f65dcd60f4f6e76f3f8f2248fca8416935223cde551a4758c5",
+    "Recorte.spl": "a262f7a2a0b9111d2b8ceb15e324e332d2e6f1d573b946bffb82c2f3e3437f75",
+    "Sustituidas.json": "171084d7c5676080b75aa4b825c650696a91325859acbb527f42b360ec45ec27"
+  },
+  "muestras_adicionales": 10368000,
+  "comprobaciones_vuelo": [
+    {
+      "camara": "C16",
+      "muestra": [
+        160,
+        90
+      ],
+      "superficies": [
+        "Plaza de Eulogio Horcajo",
+        "Ramaje de la Subida · 2025",
+        "Ramaje de la Subida · 2025"
+      ],
+      "profundidades_m": [
+        38.34,
+        27.92,
+        27.92
+      ],
+      "grupos": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "camara": "C30",
+      "muestra": [
+        178,
+        128
+      ],
+      "superficies": [
+        "España 19",
+        "España 19",
+        "Vehículos de 2023"
+      ],
+      "profundidades_m": [
+        16.15,
+        16.15,
+        8.18
+      ],
+      "grupos": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "camara": "C82",
+      "muestra": [
+        100,
+        47
+      ],
+      "superficies": [
+        "Pavimento P05",
+        "Pavimento P05",
+        "Vehículos de 2023"
+      ],
+      "profundidades_m": [
+        14.88,
+        14.88,
+        12.92
+      ],
+      "grupos": [
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "camara": "C83",
+      "muestra": [
+        78,
+        19
+      ],
+      "superficies": [
+        "El Salvador",
+        "Ramaje de la Subida · 2025",
+        "Ramaje de la Subida · 2025"
+      ],
+      "profundidades_m": [
+        65.48,
+        6.3,
+        6.3
+      ],
+      "grupos": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "cambios_al_ocultar_vegetacion": 51316,
+  "cambios_al_anadir_coches": 19603,
+  "comprobaciones_plaza": [
+    {
+      "camara": "C81",
+      "muestra": [
+        160,
+        90
+      ],
+      "superficie": "Pavimento P02",
+      "codigo": "P02",
+      "profundidad_m": 5.07,
+      "este_m": 437318.421,
+      "norte_m": 4572033.359,
+      "cota_m": 979.36,
+      "muestras_del_lote": 6987
+    },
+    {
+      "camara": "C81",
+      "muestra": [
+        160,
+        130
+      ],
+      "superficie": "Pavimento P01",
+      "codigo": "P01",
+      "profundidad_m": 3.12,
+      "este_m": 437316.955,
+      "norte_m": 4572031.919,
+      "cota_m": 979.377,
+      "muestras_del_lote": 28256
+    },
+    {
+      "camara": "C81",
+      "muestra": [
+        190,
+        73
+      ],
+      "superficie": "Mobiliario de las plazas",
+      "codigo": "E3",
+      "profundidad_m": 5.85,
+      "este_m": 437319.712,
+      "norte_m": 4572033.34,
+      "cota_m": 979.599,
+      "muestras_del_lote": 1703
+    },
+    {
+      "camara": "C82",
+      "muestra": [
+        160,
+        90
+      ],
+      "superficie": "Pavimento P05",
+      "codigo": "P05",
+      "profundidad_m": 5.33,
+      "este_m": 437321.508,
+      "norte_m": 4572013.37,
+      "cota_m": 979.119,
+      "muestras_del_lote": 24761
+    }
+  ],
+  "comprobaciones_tapia": [
+    {
+      "camara": "C47",
+      "muestra": [
+        64,
+        99
+      ],
+      "superficie": "Tapia de El Salvador",
+      "codigo": "M39",
+      "tramo": 39,
+      "profundidad_m": 7.1,
+      "este_m": 437233.591,
+      "norte_m": 4572074.389,
+      "cota_m": 996.993,
+      "distancia_mm": 7.056,
+      "muestras_del_lote": 4592
+    },
+    {
+      "camara": "C78",
+      "muestra": [
+        305,
+        119
+      ],
+      "superficie": "Tapia de El Salvador",
+      "codigo": "M47",
+      "tramo": 47,
+      "profundidad_m": 8.19,
+      "este_m": 437231.867,
+      "norte_m": 4572070.523,
+      "cota_m": 996.27,
+      "distancia_mm": 4.19,
+      "muestras_del_lote": 1310
+    },
+    {
+      "camara": "C79",
+      "muestra": [
+        305,
+        128
+      ],
+      "superficie": "Tapia de El Salvador",
+      "codigo": "M46",
+      "tramo": 46,
+      "profundidad_m": 4.98,
+      "este_m": 437232.467,
+      "norte_m": 4572070.669,
+      "cota_m": 996.268,
+      "distancia_mm": 0.171,
+      "muestras_del_lote": 4286
+    }
+  ],
+  "comprobaciones_acabados": [
+    {
+      "camara": "C01",
+      "muestra": [
+        104,
+        153
+      ],
+      "superficie": "Pavimento T02",
+      "codigo": "F104_153",
+      "grupo": 9,
+      "acabado": "Losa clara",
+      "profundidad_m": 7.98,
+      "este_m": 437277.35,
+      "norte_m": 4572011.959,
+      "cota_m": 977.348,
+      "muestras_de_la_seccion": 5261
+    },
+    {
+      "camara": "C02",
+      "muestra": [
+        44,
+        160
+      ],
+      "superficie": "Pavimento LF01",
+      "codigo": "F44_160",
+      "grupo": 9,
+      "acabado": "Losa clara",
+      "profundidad_m": 7.06,
+      "este_m": 437264.02,
+      "norte_m": 4572002.47,
+      "cota_m": 977.36,
+      "muestras_de_la_seccion": 2234
+    },
+    {
+      "camara": "C02",
+      "muestra": [
+        72,
+        140
+      ],
+      "superficie": "Tono de la calzada LF02",
+      "codigo": "F72_140",
+      "grupo": 12,
+      "acabado": "Tono intermedio",
+      "profundidad_m": 10.97,
+      "este_m": 437260.244,
+      "norte_m": 4572001.255,
+      "cota_m": 977.42,
+      "muestras_de_la_seccion": 1600
+    },
+    {
+      "camara": "C03",
+      "muestra": [
+        133,
+        157
+      ],
+      "superficie": "Pavimento P02",
+      "codigo": "F133_157",
+      "grupo": 9,
+      "acabado": "Losa clara",
+      "profundidad_m": 7.76,
+      "este_m": 437299.948,
+      "norte_m": 4572032.185,
+      "cota_m": 978.797,
+      "muestras_de_la_seccion": 10446
+    },
+    {
+      "camara": "C05",
+      "muestra": [
+        108,
+        97
+      ],
+      "superficie": "Talud de Barbacana",
+      "codigo": "F108_97",
+      "grupo": 6,
+      "acabado": "Muralla de Barbacana",
+      "profundidad_m": 15.52,
+      "este_m": 437271.711,
+      "norte_m": 4572081.153,
+      "cota_m": 978.219,
+      "muestras_de_la_seccion": 39
+    },
+    {
+      "camara": "C05",
+      "muestra": [
+        106,
+        39
+      ],
+      "superficie": "Talud de Barbacana",
+      "codigo": "F106_39",
+      "grupo": 6,
+      "acabado": "Muralla de Barbacana",
+      "profundidad_m": 16.45,
+      "este_m": 437270.942,
+      "norte_m": 4572081.46,
+      "cota_m": 982.354,
+      "muestras_de_la_seccion": 281
+    },
+    {
+      "camara": "C06",
+      "muestra": [
+        251,
+        162
+      ],
+      "superficie": "Tono de la calzada BA02",
+      "codigo": "F251_162",
+      "grupo": 12,
+      "acabado": "Tono intermedio",
+      "profundidad_m": 6.42,
+      "este_m": 437287.596,
+      "norte_m": 4572065.702,
+      "cota_m": 976.699,
+      "muestras_de_la_seccion": 1822
+    },
+    {
+      "camara": "C07",
+      "muestra": [
+        63,
+        169
+      ],
+      "superficie": "Pavimento A02",
+      "codigo": "F63_169",
+      "grupo": 11,
+      "acabado": "Adoquín regular",
+      "profundidad_m": 5.61,
+      "este_m": 437255.746,
+      "norte_m": 4572120.817,
+      "cota_m": 976.73,
+      "muestras_de_la_seccion": 3736
+    },
+    {
+      "camara": "C09",
+      "muestra": [
+        54,
+        150
+      ],
+      "superficie": "Jardín J01",
+      "codigo": "F54_150",
+      "grupo": 8,
+      "acabado": "Suelo de jardín",
+      "profundidad_m": 7.85,
+      "este_m": 437231.936,
+      "norte_m": 4572140.977,
+      "cota_m": 980.609,
+      "muestras_de_la_seccion": 6842
+    },
+    {
+      "camara": "C10",
+      "muestra": [
+        286,
+        153
+      ],
+      "superficie": "Jardín J01",
+      "codigo": "F286_153",
+      "grupo": 8,
+      "acabado": "Suelo de jardín",
+      "profundidad_m": 5.05,
+      "este_m": 437239.701,
+      "norte_m": 4572130.094,
+      "cota_m": 979.612,
+      "muestras_de_la_seccion": 3974
+    },
+    {
+      "camara": "C10",
+      "muestra": [
+        112,
+        161
+      ],
+      "superficie": "Pavimento A01",
+      "codigo": "F112_161",
+      "grupo": 10,
+      "acabado": "Adoquín del Azogue",
+      "profundidad_m": 6.87,
+      "este_m": 437244.165,
+      "norte_m": 4572130.977,
+      "cota_m": 978.844,
+      "muestras_de_la_seccion": 4713
+    },
+    {
+      "camara": "C13",
+      "muestra": [
+        136,
+        153
+      ],
+      "superficie": "Pavimento ES01",
+      "codigo": "F136_153",
+      "grupo": 7,
+      "acabado": "Canal de la Subida",
+      "profundidad_m": 7.53,
+      "este_m": 437226.17,
+      "norte_m": 4572079.681,
+      "cota_m": 998.083,
+      "muestras_de_la_seccion": 7860
+    },
+    {
+      "camara": "C16",
+      "muestra": [
+        204,
+        152
+      ],
+      "superficie": "Pavimento ES01",
+      "codigo": "F204_152",
+      "grupo": 7,
+      "acabado": "Canal de la Subida",
+      "profundidad_m": 8.21,
+      "este_m": 437199.744,
+      "norte_m": 4572083.644,
+      "cota_m": 1003.903,
+      "muestras_de_la_seccion": 8386
+    },
+    {
+      "camara": "C23",
+      "muestra": [
+        67,
+        94
+      ],
+      "superficie": "Talud de Barbacana",
+      "codigo": "F67_94",
+      "grupo": 6,
+      "acabado": "Muralla de Barbacana",
+      "profundidad_m": 5.89,
+      "este_m": 437265.591,
+      "norte_m": 4572091.728,
+      "cota_m": 977.866,
+      "muestras_de_la_seccion": 313
+    },
+    {
+      "camara": "C23",
+      "muestra": [
+        113,
+        17
+      ],
+      "superficie": "Talud de Barbacana",
+      "codigo": "F113_17",
+      "grupo": 6,
+      "acabado": "Muralla de Barbacana",
+      "profundidad_m": 8.76,
+      "este_m": 437263.924,
+      "norte_m": 4572093.924,
+      "cota_m": 980.793,
+      "muestras_de_la_seccion": 368
+    },
+    {
+      "camara": "C29",
+      "muestra": [
+        203,
+        168
+      ],
+      "superficie": "Cubiertas al sur",
+      "codigo": "F203_168",
+      "grupo": 0,
+      "acabado": "",
+      "profundidad_m": 55.64,
+      "este_m": 437332.277,
+      "norte_m": 4571975.935,
+      "cota_m": 969.638,
+      "muestras_de_la_seccion": 169
+    },
+    {
+      "camara": "C47",
+      "muestra": [
+        126,
+        150
+      ],
+      "superficie": "Pavimento ES01",
+      "codigo": "F126_150",
+      "grupo": 7,
+      "acabado": "Canal de la Subida",
+      "profundidad_m": 5.17,
+      "este_m": 437236.628,
+      "norte_m": 4572074.752,
+      "cota_m": 995.376,
+      "muestras_de_la_seccion": 10388
+    },
+    {
+      "camara": "C65",
+      "muestra": [
+        284,
+        151
+      ],
+      "superficie": "Calzada de Barbacana BA01",
+      "codigo": "F284_151",
+      "grupo": 13,
+      "acabado": "Asfalto",
+      "profundidad_m": 4.16,
+      "este_m": 437296.872,
+      "norte_m": 4572054.679,
+      "cota_m": 977.694,
+      "muestras_de_la_seccion": 12708
+    },
+    {
+      "camara": "C71",
+      "muestra": [
+        57,
+        57
+      ],
+      "superficie": "Castillo",
+      "codigo": "F57_57",
+      "grupo": 1,
+      "acabado": "Junta profunda",
+      "profundidad_m": 2.81,
+      "este_m": 437297.7,
+      "norte_m": 4572041.42,
+      "cota_m": 981.695,
+      "muestras_de_la_seccion": 21182
+    },
+    {
+      "camara": "C75",
+      "muestra": [
+        144,
+        134
+      ],
+      "superficie": "Pavimento T01",
+      "codigo": "F144_134",
+      "grupo": 4,
+      "acabado": "Losas T01",
+      "profundidad_m": 4.29,
+      "este_m": 437286.897,
+      "norte_m": 4572010.88,
+      "cota_m": 977.385,
+      "muestras_de_la_seccion": 19508
+    },
+    {
+      "camara": "C77",
+      "muestra": [
+        143,
+        62
+      ],
+      "superficie": "Fernán González 4",
+      "codigo": "F143_62",
+      "grupo": 1,
+      "acabado": "Junta profunda",
+      "profundidad_m": 11.5,
+      "este_m": 437290.753,
+      "norte_m": 4572061.42,
+      "cota_m": 989.052,
+      "muestras_de_la_seccion": 1700
+    },
+    {
+      "camara": "C81",
+      "muestra": [
+        267,
+        131
+      ],
+      "superficie": "Pavimento P01",
+      "codigo": "F267_131",
+      "grupo": 2,
+      "acabado": "Adoquín P01",
+      "profundidad_m": 3.06,
+      "este_m": 437318.118,
+      "norte_m": 4572030.659,
+      "cota_m": 979.393,
+      "muestras_de_la_seccion": 28256
+    },
+    {
+      "camara": "C82",
+      "muestra": [
+        82,
+        120
+      ],
+      "superficie": "Pavimento P05",
+      "codigo": "F82_120",
+      "grupo": 3,
+      "acabado": "Adoquín P05",
+      "profundidad_m": 3.62,
+      "este_m": 437321.255,
+      "norte_m": 4572015.618,
+      "cota_m": 979.164,
+      "muestras_de_la_seccion": 24761
+    },
+    {
+      "camara": "C83",
+      "muestra": [
+        33,
+        63
+      ],
+      "superficie": "Tapia de El Salvador",
+      "codigo": "F33_63",
+      "grupo": 0,
+      "acabado": "",
+      "profundidad_m": 6.03,
+      "este_m": 437233.467,
+      "norte_m": 4572071.517,
+      "cota_m": 996.499,
+      "muestras_de_la_seccion": 7766
+    },
+    {
+      "camara": "C83",
+      "muestra": [
+        180,
+        31
+      ],
+      "superficie": "Codo de la Subida",
+      "codigo": "F180_31",
+      "grupo": 0,
+      "acabado": "",
+      "profundidad_m": 16.05,
+      "este_m": 437230.64,
+      "norte_m": 4572082.746,
+      "cota_m": 1000.642,
+      "muestras_de_la_seccion": 7700
+    },
+    {
+      "camara": "C83",
+      "muestra": [
+        78,
+        19
+      ],
+      "superficie": "Ramaje de la Subida · 2025",
+      "codigo": "F78_19",
+      "grupo": 0,
+      "acabado": "",
+      "profundidad_m": 6.3,
+      "este_m": 437234.229,
+      "norte_m": 4572072.635,
+      "cota_m": 998.011,
+      "muestras_de_la_seccion": 2905
+    },
+    {
+      "camara": "C83",
+      "muestra": [
+        180,
+        131
+      ],
+      "superficie": "Pavimento ES01",
+      "codigo": "F180_131",
+      "grupo": 7,
+      "acabado": "Canal de la Subida",
+      "profundidad_m": 3.74,
+      "este_m": 437238.263,
+      "norte_m": 4572072.988,
+      "cota_m": 994.824,
+      "muestras_de_la_seccion": 25753
+    },
+    {
+      "camara": "C84",
+      "muestra": [
+        99,
+        66
+      ],
+      "superficie": "Castillo",
+      "codigo": "F99_66",
+      "grupo": 5,
+      "acabado": "Junta enrasada",
+      "profundidad_m": 6.27,
+      "este_m": 437290.682,
+      "norte_m": 4572022.767,
+      "cota_m": 983.892,
+      "muestras_de_la_seccion": 8321
+    },
+    {
+      "camara": "C84",
+      "muestra": [
+        21,
+        84
+      ],
+      "superficie": "Encuentro de Trigo 7 y 8",
+      "codigo": "F21_84",
+      "grupo": 5,
+      "acabado": "Junta enrasada",
+      "profundidad_m": 6.19,
+      "este_m": 437286.899,
+      "norte_m": 4572019.61,
+      "cota_m": 982.795,
+      "muestras_de_la_seccion": 7301
+    },
+    {
+      "camara": "C84",
+      "muestra": [
+        117,
+        16
+      ],
+      "superficie": "Castillo",
+      "codigo": "F117_16",
+      "grupo": 1,
+      "acabado": "Junta profunda",
+      "profundidad_m": 11.59,
+      "este_m": 437288.499,
+      "norte_m": 4572023.328,
+      "cota_m": 992.665,
+      "muestras_de_la_seccion": 566
+    },
+    {
+      "camara": "C85",
+      "muestra": [
+        209,
+        83
+      ],
+      "superficie": "Antigua cárcel",
+      "codigo": "F209_83",
+      "grupo": 5,
+      "acabado": "Junta enrasada",
+      "profundidad_m": 5.99,
+      "este_m": 437278.899,
+      "norte_m": 4572020.679,
+      "cota_m": 981.002,
+      "muestras_de_la_seccion": 36256
+    },
+    {
+      "camara": "C86",
+      "muestra": [
+        16,
+        35
+      ],
+      "superficie": "Talud de Barbacana",
+      "codigo": "F16_35",
+      "grupo": 6,
+      "acabado": "Muralla de Barbacana",
+      "profundidad_m": 5.47,
+      "este_m": 437273.012,
+      "norte_m": 4572077.778,
+      "cota_m": 980.917,
+      "muestras_de_la_seccion": 1436
+    },
+    {
+      "camara": "C86",
+      "muestra": [
+        138,
+        26
+      ],
+      "superficie": "Remate alto de Barbacana",
+      "codigo": "F138_26",
+      "grupo": 6,
+      "acabado": "Muralla de Barbacana",
+      "profundidad_m": 15.31,
+      "este_m": 437268.645,
+      "norte_m": 4572085.519,
+      "cota_m": 987.186,
+      "muestras_de_la_seccion": 879
+    },
+    {
+      "camara": "C87",
+      "muestra": [
+        271,
+        159
+      ],
+      "superficie": "Pavimento A02",
+      "codigo": "F271_159",
+      "grupo": 11,
+      "acabado": "Adoquín regular",
+      "profundidad_m": 26.02,
+      "este_m": 437257.309,
+      "norte_m": 4572123.696,
+      "cota_m": 976.613,
+      "muestras_de_la_seccion": 150
+    },
+    {
+      "camara": "C88",
+      "muestra": [
+        200,
+        154
+      ],
+      "superficie": "Barbacana",
+      "codigo": "F200_154",
+      "grupo": 1,
+      "acabado": "Junta profunda",
+      "profundidad_m": 2.84,
+      "este_m": 437268.035,
+      "norte_m": 4572102.916,
+      "cota_m": 977.396,
+      "muestras_de_la_seccion": 6231
+    },
+    {
+      "camara": "C89",
+      "muestra": [
+        28,
+        51
+      ],
+      "superficie": "Remate 0585",
+      "codigo": "F28_51",
+      "grupo": 6,
+      "acabado": "Muralla de Barbacana",
+      "profundidad_m": 6.64,
+      "este_m": 437261.496,
+      "norte_m": 4572098.451,
+      "cota_m": 981.926,
+      "muestras_de_la_seccion": 9014
+    },
+    {
+      "camara": "C90",
+      "muestra": [
+        223,
+        94
+      ],
+      "superficie": "Ladera de Los Fueros",
+      "codigo": "F223_94",
+      "grupo": 0,
+      "acabado": "",
+      "profundidad_m": 6.8,
+      "este_m": 437174.779,
+      "norte_m": 4571993.25,
+      "cota_m": 977.735,
+      "muestras_de_la_seccion": 31411
+    },
+    {
+      "camara": "C91",
+      "muestra": [
+        84,
+        106
+      ],
+      "superficie": "Ladera de Los Fueros",
+      "codigo": "F84_106",
+      "grupo": 5,
+      "acabado": "Junta enrasada",
+      "profundidad_m": 3.46,
+      "este_m": 437195.048,
+      "norte_m": 4571997.95,
+      "cota_m": 978.619,
+      "muestras_de_la_seccion": 14949
+    },
+    {
+      "camara": "C92",
+      "muestra": [
+        275,
+        63
+      ],
+      "superficie": "Bajada",
+      "codigo": "F275_63",
+      "grupo": 0,
+      "acabado": "",
+      "profundidad_m": 4.44,
+      "este_m": 437222.413,
+      "norte_m": 4572011.567,
+      "cota_m": 982.398,
+      "muestras_de_la_seccion": 11951
+    },
+    {
+      "camara": "C92",
+      "muestra": [
+        184,
+        130
+      ],
+      "superficie": "Ladera de Los Fueros",
+      "codigo": "F184_130",
+      "grupo": 5,
+      "acabado": "Junta enrasada",
+      "profundidad_m": 4.05,
+      "este_m": 437220.55,
+      "norte_m": 4572007.66,
+      "cota_m": 979.902,
+      "muestras_de_la_seccion": 8778
+    },
+    {
+      "camara": "C93",
+      "muestra": [
+        176,
+        164
+      ],
+      "superficie": "Apoyo oriental del pórtico",
+      "codigo": "F176_164",
+      "grupo": 0,
+      "acabado": "",
+      "profundidad_m": 5.59,
+      "este_m": 437175.713,
+      "norte_m": 4572093.712,
+      "cota_m": 1009.288,
+      "muestras_de_la_seccion": 4614
+    },
+    {
+      "camara": "C93",
+      "muestra": [
+        24,
+        166
+      ],
+      "superficie": "Pretil de El Salvador",
+      "codigo": "F24_166",
+      "grupo": 0,
+      "acabado": "",
+      "profundidad_m": 6.53,
+      "este_m": 437173.051,
+      "norte_m": 4572089.135,
+      "cota_m": 1009.107,
+      "muestras_de_la_seccion": 727
+    },
+    {
+      "camara": "C93",
+      "muestra": [
+        236,
+        177
+      ],
+      "superficie": "Acceso este de El Salvador",
+      "codigo": "F236_177",
+      "grupo": 0,
+      "acabado": "",
+      "profundidad_m": 5.92,
+      "este_m": 437175.904,
+      "norte_m": 4572095.675,
+      "cota_m": 1008.853,
+      "muestras_de_la_seccion": 11
+    },
+    {
+      "camara": "C93",
+      "muestra": [
+        202,
+        85
+      ],
+      "superficie": "El Salvador",
+      "codigo": "F202_85",
+      "grupo": 0,
+      "acabado": "",
+      "profundidad_m": 8.28,
+      "este_m": 437174.303,
+      "norte_m": 4572095.659,
+      "cota_m": 1012.319,
+      "muestras_de_la_seccion": 38625
+    }
+  ],
+  "maxima_diferencia_ojos_c01_c16_blender_m": 4.77e-05,
+  "maxima_diferencia_xyz_blender_mm": 0.046145,
+  "maxima_diferencia_eje_blender_grados": 0.000134,
+  "levante_c93": {
+    "muestras": 4614,
+    "maxima_distancia_mm": 5.6691,
+    "por_prisma": [
+      163,
+      1426,
+      1262,
+      845,
+      518,
+      400
+    ]
+  },
+  "metodo": "Comparación catastral A y estudios B a igual cota de rasante 2025 y ojo a 1,65 m. Sensor 36 mm. Caras opacas por ambas caras, centro de celda, umbral >0,5 m de cambio axial o contacto que aparece o desaparece. Intervalo de registro 0,04 a 655,35 m, se satura la profundidad en el límite superior. Se identifican los sectores con mapas de piedra y pavimento. Sin render, evaluación de materiales, personajes ni aceptación topográfica."
+}

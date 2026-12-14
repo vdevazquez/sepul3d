@@ -1,0 +1,197 @@
+{
+  "hz": 60,
+  "casos": {
+    "barbacanaPie": {
+      "m_s": 1.65,
+      "despegues": [],
+      "desplazamientoPie_mm": {
+        "n": 6892,
+        "p95": 86.12994,
+        "p99": 86.95365,
+        "maximo": 88.08869,
+        "segundoMaximo": 56.58333
+      },
+      "segundaDiferenciaPie_mm": {
+        "n": 6890,
+        "p95": 14.30856,
+        "p99": 16.10824,
+        "maximo": 25.44528,
+        "segundoMaximo": 15.63333
+      },
+      "desplazamientoVerticalCintura_mm": {
+        "n": 3446,
+        "p95": 13.01561,
+        "p99": 15.21928,
+        "maximo": 18.18448,
+        "segundoMaximo": 6.06667
+      },
+      "segundaDiferenciaVerticalCintura_mm": {
+        "n": 3445,
+        "p95": 5.7912,
+        "p99": 8.8767,
+        "maximo": 12.74871,
+        "segundoMaximo": 6.1
+      }
+    },
+    "barbacanaCarrera": {
+      "m_s": 4.2,
+      "despegues": [],
+      "desplazamientoPie_mm": {
+        "n": 2706,
+        "p95": 154.99517,
+        "p99": 156.26271,
+        "maximo": 157.86745,
+        "segundoMaximo": 20.81667
+      },
+      "segundaDiferenciaPie_mm": {
+        "n": 2704,
+        "p95": 29.48008,
+        "p99": 36.13431,
+        "maximo": 52.10285,
+        "segundoMaximo": 22.2
+      },
+      "desplazamientoVerticalCintura_mm": {
+        "n": 1353,
+        "p95": 21.01893,
+        "p99": 25.94629,
+        "maximo": 30.92108,
+        "segundoMaximo": 2.98333
+      },
+      "segundaDiferenciaVerticalCintura_mm": {
+        "n": 1352,
+        "p95": 11.51387,
+        "p99": 15.47544,
+        "maximo": 22.7962,
+        "segundoMaximo": 2.53333
+      }
+    },
+    "barbacanaMula": {
+      "m_s": 1.48,
+      "despegues": [],
+      "desplazamientoPie_mm": {
+        "n": 15368,
+        "p95": 81.39852,
+        "p99": 82.26174,
+        "maximo": 84.48616,
+        "segundoMaximo": 63.01667
+      },
+      "segundaDiferenciaPie_mm": {
+        "n": 15364,
+        "p95": 10.02278,
+        "p99": 10.87999,
+        "maximo": 20.64907,
+        "segundoMaximo": 63.06667
+      },
+      "desplazamientoVerticalCintura_mm": {
+        "n": 3842,
+        "p95": 4.45633,
+        "p99": 5.73167,
+        "maximo": 7.1009,
+        "segundoMaximo": 7.15
+      },
+      "segundaDiferenciaVerticalCintura_mm": {
+        "n": 3841,
+        "p95": 0.64779,
+        "p99": 0.86193,
+        "maximo": 1.47627,
+        "segundoMaximo": 16.78333
+      }
+    },
+    "subidaElSalvador": {
+      "m_s": 1.15,
+      "despegues": [],
+      "desplazamientoPie_mm": {
+        "n": 9684,
+        "p95": 62.16902,
+        "p99": 64.52058,
+        "maximo": 82.15383,
+        "segundoMaximo": 77.58333
+      },
+      "segundaDiferenciaPie_mm": {
+        "n": 9682,
+        "p95": 9.8252,
+        "p99": 13.03537,
+        "maximo": 29.1469,
+        "segundoMaximo": 77.81667
+      },
+      "desplazamientoVerticalCintura_mm": {
+        "n": 4842,
+        "p95": 15.74103,
+        "p99": 19.79452,
+        "maximo": 24.22536,
+        "segundoMaximo": 78.78333
+      },
+      "segundaDiferenciaVerticalCintura_mm": {
+        "n": 4841,
+        "p95": 3.70955,
+        "p99": 4.92091,
+        "maximo": 9.15588,
+        "segundoMaximo": 24.95
+      }
+    },
+    "bajadaElSalvador": {
+      "m_s": 1.36,
+      "despegues": [],
+      "desplazamientoPie_mm": {
+        "n": 8188,
+        "p95": 73.19998,
+        "p99": 75.95853,
+        "maximo": 93.66165,
+        "segundoMaximo": 2.58333
+      },
+      "segundaDiferenciaPie_mm": {
+        "n": 8186,
+        "p95": 12.77591,
+        "p99": 16.30895,
+        "maximo": 24.64092,
+        "segundoMaximo": 2.38333
+      },
+      "desplazamientoVerticalCintura_mm": {
+        "n": 4094,
+        "p95": 17.28712,
+        "p99": 22.57219,
+        "maximo": 28.31917,
+        "segundoMaximo": 47.25
+      },
+      "segundaDiferenciaVerticalCintura_mm": {
+        "n": 4093,
+        "p95": 6.0513,
+        "p99": 8.94752,
+        "maximo": 14.76498,
+        "segundoMaximo": 1.21667
+      }
+    },
+    "trigoAzogue": {
+      "m_s": 1.65,
+      "despegues": [],
+      "desplazamientoPie_mm": {
+        "n": 13598,
+        "p95": 86.2914,
+        "p99": 87.23415,
+        "maximo": 97.43168,
+        "segundoMaximo": 92.83333
+      },
+      "segundaDiferenciaPie_mm": {
+        "n": 13596,
+        "p95": 14.52403,
+        "p99": 16.66915,
+        "maximo": 53.95085,
+        "segundoMaximo": 92.26667
+      },
+      "desplazamientoVerticalCintura_mm": {
+        "n": 6799,
+        "p95": 14.55979,
+        "p99": 17.0189,
+        "maximo": 28.35514,
+        "segundoMaximo": 92.71667
+      },
+      "segundaDiferenciaVerticalCintura_mm": {
+        "n": 6798,
+        "p95": 5.68793,
+        "p99": 8.30613,
+        "maximo": 24.32864,
+        "segundoMaximo": 92.75
+      }
+    }
+  }
+}

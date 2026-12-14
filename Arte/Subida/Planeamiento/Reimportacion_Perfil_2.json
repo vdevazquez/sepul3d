@@ -1,0 +1,9 @@
+{
+ "fuente": "Perfil_2.glb",
+ "sha256": "4bf0b6557e3b4c00d32a2baec6bc56c3e044edd29cf393da7b7213184bb4f8a6",
+ "blender": "4.3.2",
+ "nodos_gltf_con_normales": 2348,
+ "nodos_distintos": 485,
+ "triangulos_misma_orientacion": 898,
+ "error_max_m": 3.8112453069061303e-06
+}

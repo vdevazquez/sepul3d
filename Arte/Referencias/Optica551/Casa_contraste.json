@@ -1,0 +1,24 @@
+{
+  "origen": "EPSG:25830 trasladado. Metros Blender, glTF (x,z,−y).",
+  "referencia": "Parte_0551, DGC 40227. Vuelo LiDAR 13/09/2025. Interpretación de Casa consistorial de Sepúlveda, Rastrojo, 11/10/2025, Wikimedia Commons, CC BY-SA 4.0. Ver Fotografias.csv y LEEME.md. Estudio sujeto a medición.",
+  "sustituye_visual": [
+    551
+  ],
+  "colision": "Huella 0551 y polígonos mobiliario_trigo.json. Sin acceso interior.",
+  "ancho_frente_m": 14.614,
+  "espesor_alzado_m": 0.35,
+  "ejes_desde_extremo_este_m": [
+    1.945,
+    4.534,
+    7.358,
+    10.158,
+    12.713
+  ],
+  "cota_local_umbral_m": 77.298,
+  "limites": "Lectura de una foto. Heráldica y enseñas simplificadas. Alzado, materiales, despiece y mobiliario pendientes de medición. Testeros y trasera sin desarrollar.",
+  "malla": {
+    "triangulos": 38624,
+    "primitivas": 7,
+    "bytes": 3442792
+  }
+}

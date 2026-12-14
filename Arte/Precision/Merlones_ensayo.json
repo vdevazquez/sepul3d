@@ -1,0 +1,322 @@
+{
+ "sobre_parte": [],
+ "sustituye_visual": [],
+ "origen": "EPSG:25830, metros locales E−437250 N−4572050 H−900",
+ "referencia": "Alzado provisional. Banda LiDAR PNOA 2025, huella y terreno de estudio. 75 ecos altos y 56 bajos. Sin asumir uniformidad, material preciso ni remate de los extremos.",
+ "mobiliario": "mobiliario_merlones.json",
+ "creditos": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL. Cartografía gratuita en www.jcyl.es. Ejes © OpenStreetMap contributors ODbL 1.0. Dirección General del Catastro.",
+ "malla": {
+  "triangulos": 624,
+  "primitivas": 1,
+  "bytes": 39888
+ },
+ "control": {
+  "volumen_m3": 20.39559,
+  "euler": 2,
+  "cerrada": true,
+  "testeros": "Dos cortes de estudio, U 0,5 y 21,5"
+ },
+ "tramos": [
+  {
+   "tipo": "entre",
+   "id": "B00",
+   "a": 0.5,
+   "b": 0.523,
+   "z": 86.5355,
+   "n": 2
+  },
+  {
+   "tipo": "alto",
+   "id": "M01",
+   "a": 0.523,
+   "b": 1.574,
+   "z": 87.841,
+   "n": 5,
+   "cotas_arista_izq": [
+    0.214,
+    0.832
+   ],
+   "cotas_arista_der": [
+    1.377,
+    1.771
+   ],
+   "corte_extremo": false
+  },
+  {
+   "tipo": "entre",
+   "id": "B01",
+   "a": 1.574,
+   "b": 2.3515,
+   "z": 86.6015,
+   "n": 4
+  },
+  {
+   "tipo": "alto",
+   "id": "M02",
+   "a": 2.3515,
+   "b": 3.4415,
+   "z": 87.8515,
+   "n": 6,
+   "cotas_arista_izq": [
+    2.179,
+    2.524
+   ],
+   "cotas_arista_der": [
+    3.433,
+    3.45
+   ],
+   "corte_extremo": false
+  },
+  {
+   "tipo": "entre",
+   "id": "B02",
+   "a": 3.4415,
+   "b": 4.32,
+   "z": 86.6315,
+   "n": 4
+  },
+  {
+   "tipo": "alto",
+   "id": "M03",
+   "a": 4.32,
+   "b": 5.3275,
+   "z": 87.861,
+   "n": 5,
+   "cotas_arista_izq": [
+    4.141,
+    4.499
+   ],
+   "cotas_arista_der": [
+    5.122,
+    5.533
+   ],
+   "corte_extremo": false
+  },
+  {
+   "tipo": "entre",
+   "id": "B03",
+   "a": 5.3275,
+   "b": 6.063,
+   "z": 86.57,
+   "n": 3
+  },
+  {
+   "tipo": "alto",
+   "id": "M04",
+   "a": 6.063,
+   "b": 7.19,
+   "z": 87.8885,
+   "n": 6,
+   "cotas_arista_izq": [
+    5.876,
+    6.25
+   ],
+   "cotas_arista_der": [
+    7.149,
+    7.231
+   ],
+   "corte_extremo": false
+  },
+  {
+   "tipo": "entre",
+   "id": "B04",
+   "a": 7.19,
+   "b": 7.8935,
+   "z": 86.5515,
+   "n": 4
+  },
+  {
+   "tipo": "alto",
+   "id": "M05",
+   "a": 7.8935,
+   "b": 8.9775,
+   "z": 87.906,
+   "n": 5,
+   "cotas_arista_izq": [
+    7.713,
+    8.074
+   ],
+   "cotas_arista_der": [
+    8.939,
+    9.016
+   ],
+   "corte_extremo": false
+  },
+  {
+   "tipo": "entre",
+   "id": "B05",
+   "a": 8.9775,
+   "b": 9.912,
+   "z": 86.6,
+   "n": 5
+  },
+  {
+   "tipo": "alto",
+   "id": "M06",
+   "a": 9.912,
+   "b": 10.9835,
+   "z": 87.886,
+   "n": 6,
+   "cotas_arista_izq": [
+    9.907,
+    9.917
+   ],
+   "cotas_arista_der": [
+    10.94,
+    11.027
+   ],
+   "corte_extremo": false
+  },
+  {
+   "tipo": "entre",
+   "id": "B06",
+   "a": 10.9835,
+   "b": 11.5455,
+   "z": 86.657,
+   "n": 4
+  },
+  {
+   "tipo": "alto",
+   "id": "M07",
+   "a": 11.5455,
+   "b": 12.758,
+   "z": 87.889,
+   "n": 7,
+   "cotas_arista_izq": [
+    11.4,
+    11.691
+   ],
+   "cotas_arista_der": [
+    12.728,
+    12.788
+   ],
+   "corte_extremo": false
+  },
+  {
+   "tipo": "entre",
+   "id": "B07",
+   "a": 12.758,
+   "b": 13.3355,
+   "z": 86.7035,
+   "n": 4
+  },
+  {
+   "tipo": "alto",
+   "id": "M08",
+   "a": 13.3355,
+   "b": 14.661,
+   "z": 87.9095,
+   "n": 8,
+   "cotas_arista_izq": [
+    13.181,
+    13.49
+   ],
+   "cotas_arista_der": [
+    14.647,
+    14.675
+   ],
+   "corte_extremo": false
+  },
+  {
+   "tipo": "entre",
+   "id": "B08",
+   "a": 14.661,
+   "b": 15.2795,
+   "z": 86.6705,
+   "n": 4
+  },
+  {
+   "tipo": "alto",
+   "id": "M09",
+   "a": 15.2795,
+   "b": 16.598,
+   "z": 87.964,
+   "n": 6,
+   "cotas_arista_izq": [
+    15.103,
+    15.456
+   ],
+   "cotas_arista_der": [
+    16.547,
+    16.649
+   ],
+   "corte_extremo": false
+  },
+  {
+   "tipo": "entre",
+   "id": "B09",
+   "a": 16.598,
+   "b": 17.3285,
+   "z": 86.701,
+   "n": 4
+  },
+  {
+   "tipo": "alto",
+   "id": "M10",
+   "a": 17.3285,
+   "b": 18.353,
+   "z": 87.985,
+   "n": 6,
+   "cotas_arista_izq": [
+    17.322,
+    17.335
+   ],
+   "cotas_arista_der": [
+    18.319,
+    18.387
+   ],
+   "corte_extremo": false
+  },
+  {
+   "tipo": "entre",
+   "id": "B10",
+   "a": 18.353,
+   "b": 19.202,
+   "z": 86.789,
+   "n": 5
+  },
+  {
+   "tipo": "alto",
+   "id": "M11",
+   "a": 19.202,
+   "b": 20.204,
+   "z": 88.016,
+   "n": 7,
+   "cotas_arista_izq": [
+    19.13,
+    19.274
+   ],
+   "cotas_arista_der": [
+    20.159,
+    20.249
+   ],
+   "corte_extremo": false
+  },
+  {
+   "tipo": "entre",
+   "id": "B11",
+   "a": 20.204,
+   "b": 20.8725,
+   "z": 86.8155,
+   "n": 4
+  },
+  {
+   "tipo": "alto",
+   "id": "M12",
+   "a": 20.8725,
+   "b": 21.5,
+   "z": 88.0445,
+   "n": 8,
+   "cotas_arista_izq": [
+    20.791,
+    20.954
+   ],
+   "cotas_arista_der": [
+    22.012,
+    22.138
+   ],
+   "corte_extremo": true
+  }
+ ],
+ "ancho_transversal": "Variable, borde exterior según el terreno y cara posterior limitada por los apoyos interiores de suelo. Aristas y aparejo pendientes de medición."
+}

@@ -1,12 +1,20 @@
 {
   "archivo": "Sepulveda_UE5.zip",
-  "sha256": "5eb404c0ce5a74da89d9cb713c7100a63abbdde074fec193a7dca82c8c07aedb",
-  "bytes": 34823392,
+  "sha256": "f96288bf81ca8de92ced8a6ef3a24278ae5113750e006fdf332481ad6f93e701",
+  "bytes": 91870512,
   "partes": {
-    "Sepulveda_UE5.zip.001": "d8b9a7c9842747f9d4322c9cad708551fafaa4f8484b95cde9c980e54a6fa839",
-    "Sepulveda_UE5.zip.002": "dbd06228968f1be88e0080dce5bd881a7ed00f5de60bf29296675fafc66a8636",
-    "Sepulveda_UE5.zip.003": "afbefca31b7d3be2e3cedc6a6580207a311e965a15b31ffef22bb1ea5f5785f3",
-    "Sepulveda_UE5.zip.004": "52f95ceb6c9155ccb52a0ee8ea2059c35714a749c6d6f819bc87ade4980dc1e9",
-    "Sepulveda_UE5.zip.005": "2d209dd7c67ee65922043800a380908dc87978828204a0768e5bb11e7a574d54"
+    "Sepulveda_UE5.zip.001": "f21cbd46b52cb8aba2de27ada95866b0e6e448db8b0e316763b171f748836a8f",
+    "Sepulveda_UE5.zip.002": "1edda5ca605b4bce38edaa630b75a828e1f65540de598e5a8784e2ab2cfea2c7",
+    "Sepulveda_UE5.zip.003": "dbcbde999dff0f9f0df4a03dd78284668ce128470395dbe120be248c6a3cf5eb",
+    "Sepulveda_UE5.zip.004": "4e086d4b52a279e0d17ef5330356e5bf5476b4f0546fcaa9f61150f0de546b6b",
+    "Sepulveda_UE5.zip.005": "c3cee4e01977ac323e2ffe8dcf700f447d290ae29b7790cda1576f2d8c9cce84",
+    "Sepulveda_UE5.zip.006": "a249460c0b7c3926436c5c4afaeb88abc44858ef6f3ccbe0293b9759b82ff222",
+    "Sepulveda_UE5.zip.007": "375f66b4c4d27f12b7524a60dc26262b4e90750e8aa7be609ce7d408cf926d57",
+    "Sepulveda_UE5.zip.008": "37cc3c7edc567af713d8e3697139254fa38992d5351c98c57177cad9c76df477",
+    "Sepulveda_UE5.zip.009": "8c274e481929b0d4341403443a7c845be16e42b20792dce6720723f39d2fd104",
+    "Sepulveda_UE5.zip.010": "13d49fd08b76e269b73f048a2135a63c7ec4edbe22dd574487ab0f412f4c1112",
+    "Sepulveda_UE5.zip.011": "a9d4d722166a3f745e6b7eb82571f310176a48214465fe9910bfdcf242e5fd22",
+    "Sepulveda_UE5.zip.012": "31740b8fc205390da9142814739d3236b6c62b40cacc828298ec431d38f7e34f",
+    "Sepulveda_UE5.zip.013": "4caf00c798eaa23ff30a34af6994db2e147f2496e09dd792ed9e24d40a48c341"
   }
 }

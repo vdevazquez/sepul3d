@@ -1,0 +1,56 @@
+{
+  "unidades": "m, ENU local. Signo de diferencia igual a terreno menos pieza.",
+  "fuentes": {
+    "Merlones_ensayo.glb": "ea61f43bace97fedee163686b0b5d50ccab986b8a8c6c86da6ab9d9c75073ee5",
+    "Borde.json": "279dc0e448f33a646053852ee8b6e3681ab06a0ab542656dc641ce5ee3f93f9a",
+    "roturas.json": "21be74382593fe7061ddba28cd80e1d57e150c1c1bc027e278c31b2ee1118369"
+  },
+  "fundamento": "Extremos de las diferencias de altura en vértices de intersección de los triángulos proyectados. Control adicional en sus centroides. La exactitud de contacto interno no certifica la posición real de la fábrica.",
+  "triangulos": 624,
+  "apoyo": {
+    "caras_glb": 88,
+    "pares": 196,
+    "area_m2": 14.221275,
+    "vertices_recortados": 898,
+    "malla_m": [
+      0.076157,
+      0.088318
+    ],
+    "rayos": 88,
+    "rayos_m": [
+      0.080707,
+      0.08755
+    ]
+  },
+  "techo": {
+    "caras_glb": 88,
+    "pares": 196,
+    "area_m2": 14.221275,
+    "vertices_recortados": 898,
+    "malla_m": [
+      -1.994305,
+      -0.300605
+    ],
+    "rayos": 88,
+    "rayos_m": [
+      -1.992478,
+      -0.303374
+    ]
+  },
+  "distancia_0585_en_planta_m": 1.064888,
+  "mallas_de_estudio": {
+    "Barbacana": {
+      "sha256": "442f6c96e6580afb0bc57031e9cfb101c1d932b25b70d0df167bdd8201a85745",
+      "distancia_cuerpo_en_planta_m": 1.610322
+    },
+    "Remate": {
+      "sha256": "8c235f71762423005c1bc57428ac8ea60327e6ab6d0863f1e2c837cb8d9d7d9d",
+      "distancia_cuerpo_en_planta_m": 1.042887,
+      "distancia_a_revestimiento_m": 0.0002133,
+      "interseccion_XY_con_revestimiento_m2": 0.0,
+      "holgura_u_con_revestimiento_m": 0.00021,
+      "caras_de_revestimiento": 92,
+      "desviacion_maxima_m": 4.14e-06
+    }
+  }
+}

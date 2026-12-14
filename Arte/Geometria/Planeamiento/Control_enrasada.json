@@ -1,0 +1,128 @@
+{
+  "protocolo": "Ensayo de malla de los tres lotes de 0542. Comprobación de las UV en metros sobre cada fondo de muro. Los cercos interrumpen la textura y algunas juntas se rematan antes de cada esquina.",
+  "atribucion": "Procedencia del volumen catastral en Docs/Geometria.md. Superficie gráfica sintética de estudio, sin medición del aparejo.",
+  "material": {
+    "n": 768,
+    "periodo_m": 3,
+    "relieve_m": 0.008,
+    "multiplicador": 1.12,
+    "codificacion": "RGB8 lineal. UV glTF / 3. Multiplicar color por COLOR_0 y 1,12. Altura de sombreado. Alzado de estudio con la junta rebajada.",
+    "color": "ab0f9d636c84f8de2443cb7a2473cc0ce50ee48fa6d62c8630026a3d8b4f61b5",
+    "altura": "85bd0f8f6af07be1921d5fa33cdc38d8f22112d22e4f190a82923303692613a8"
+  },
+  "error_xy_aproximacion_541_542_m": 0.004464978051742191,
+  "tramo": {
+    "F0542-00-033": {
+      "archivo": "Carcel31F.glb",
+      "caras_de_cierre": 2,
+      "u_esquinas_m": [
+        -20.178949,
+        -14.516991
+      ],
+      "u_min_max_revestido_m": [
+        -20.17894744873047,
+        -14.518990516662598
+      ],
+      "error_max_UV_m": [
+        9.581777007383607e-07,
+        0.0
+      ]
+    },
+    "F0542-00-032": {
+      "archivo": "Carcel31F.glb",
+      "caras_de_cierre": 2,
+      "u_esquinas_m": [
+        -14.516991,
+        -12.986435
+      ],
+      "u_min_max_revestido_m": [
+        -14.514991760253906,
+        -12.988435745239258
+      ],
+      "error_max_UV_m": [
+        6.990320446931264e-07,
+        0.0
+      ]
+    },
+    "F0542-00-031": {
+      "archivo": "Carcel31F.glb",
+      "caras_de_cierre": 2,
+      "u_esquinas_m": [
+        -12.986435,
+        -5.311274
+      ],
+      "u_min_max_revestido_m": [
+        -12.98443603515625,
+        -5.313275337219238
+      ],
+      "error_max_UV_m": [
+        7.499487235662627e-07,
+        0.0
+      ]
+    },
+    "F0542-00-030": {
+      "archivo": "Esquina_clara.glb",
+      "caras_de_cierre": 2,
+      "u_esquinas_m": [
+        -5.311274,
+        1.673001
+      ],
+      "u_min_max_revestido_m": [
+        -5.309271812438965,
+        1.6690055131912231
+      ],
+      "error_max_UV_m": [
+        3.072568475204207e-06,
+        0.0
+      ]
+    },
+    "F0542-00-029": {
+      "archivo": "Castillo29F.glb",
+      "caras_de_cierre": 2,
+      "u_esquinas_m": [
+        1.673001,
+        12.633603
+      ],
+      "u_min_max_revestido_m": [
+        1.6730027198791504,
+        12.63360595703125
+      ],
+      "error_max_UV_m": [
+        2.006427500589325e-06,
+        0.0
+      ]
+    }
+  },
+  "modelos": {
+    "Carcel31F.glb": {
+      "material": "Mampostería clara · Carcel_ensayo",
+      "triangulos_material": 36,
+      "triangulos_malla": 34964,
+      "malla_anterior": "Carcel31E.glb",
+      "sha256": "e051080cec7032480e0c3c760289f077e83e87cf76b23340ebe388bbedb2c19a",
+      "sha256_anterior": "e85b9b0cdba0f081c294907a8ae9317a276fbbf1741ef15b16e508d2ed85f176",
+      "error_metrico_max_m": 1.8001997350580723e-06,
+      "misma_geometria": true
+    },
+    "Esquina_clara.glb": {
+      "material": "Mampostería clara · Esquina_clara",
+      "triangulos_material": 12,
+      "triangulos_malla": 21866,
+      "malla_anterior": "Esquina_caliza.glb",
+      "sha256": "bb2821004d38dd9da7a47d2b0c54bcc3dbd96a6d96d9e08d22d9c343f49ef271",
+      "sha256_anterior": "d7d939aab6006f0602d9fcf4c9ccbb430f1f8d2ae7d0151ea6bb0344f8a200e1",
+      "error_metrico_max_m": 5.070012463193052e-07,
+      "misma_geometria": true
+    },
+    "Castillo29F.glb": {
+      "material": "Mampostería clara · Castillo_ensayo",
+      "triangulos_material": 12,
+      "triangulos_malla": 56660,
+      "malla_anterior": "Castillo29D.glb",
+      "sha256": "2a93e8fe091f17b3a543e6044a3ebbd1b46c671beed87ac9eb75bfb9270c8881",
+      "sha256_anterior": "31b654e8da5961ec5c66500bc60970c53bb8c6f0839e717607c5e7d03370237a",
+      "error_metrico_max_m": 7.284645298000214e-05,
+      "misma_geometria": true
+    }
+  }
+}

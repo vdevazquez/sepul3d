@@ -1,0 +1,150 @@
+{
+ "area_m2": 54.351219,
+ "solapes": {
+  "T01": [
+   0.0,
+   3.428102
+  ]
+ },
+ "interior_eje": 120,
+ "eje_muestreos": 120,
+ "distancia_osm_m": 1.576361,
+ "dentro": {
+  "n": 304,
+  "minimo": 3808.0,
+  "mediana": 9280.0,
+  "maximo": 14272.0,
+  "p95_abs": 12812.0
+ },
+ "fuera": {
+  "n": 330,
+  "minimo": 1904.0,
+  "mediana": 4768.0,
+  "maximo": 10016.0,
+  "p95_abs": 7144.8
+ },
+ "pulso_interior_superior_6500": 0.914474,
+ "pulso_exterior_inferior_6500": 0.89697,
+ "ultimo_x_pegado_al_pretil": 1.345627,
+ "cortes": 126,
+ "usados": 119,
+ "variacion": [
+  {
+   "titulo": "bajo",
+   "umbral": 6150.0,
+   "n": 116,
+   "desvios_inferior": {
+    "n": 100,
+    "minimo": 0.054885,
+    "mediana": 0.114309,
+    "maximo": 0.190291,
+    "p95_abs": 0.173472
+   },
+   "desvios_superior": {
+    "n": 180,
+    "minimo": -0.298732,
+    "mediana": -0.094206,
+    "maximo": 0.11857,
+    "p95_abs": 0.28395
+   }
+  },
+  {
+   "titulo": "alto",
+   "umbral": 7600.0,
+   "n": 119,
+   "desvios_inferior": {
+    "n": 100,
+    "minimo": -0.187414,
+    "mediana": -0.069046,
+    "maximo": 0.12165,
+    "p95_abs": 0.164945
+   },
+   "desvios_superior": {
+    "n": 180,
+    "minimo": 0.008533,
+    "mediana": 0.065025,
+    "maximo": 0.180416,
+    "p95_abs": 0.153831
+   }
+  },
+  {
+   "titulo": "ángulo pequeño",
+   "umbral": 7010.0,
+   "n": 121,
+   "desvios_inferior": {
+    "n": 100,
+    "minimo": 0.032493,
+    "mediana": 0.066252,
+    "maximo": 0.125795,
+    "p95_abs": 0.117941
+   },
+   "desvios_superior": {
+    "n": 180,
+    "minimo": -0.277581,
+    "mediana": -0.031036,
+    "maximo": 0.310319,
+    "p95_abs": 0.225225
+   },
+   "retirados": {
+    "total": 223,
+    "dentro": {
+     "n": 102,
+     "minimo": 3808.0,
+     "mediana": 8336.0,
+     "maximo": 12384.0,
+     "p95_abs": 11172.0
+    },
+    "fuera": {
+     "n": 121,
+     "minimo": 2864.0,
+     "mediana": 4768.0,
+     "maximo": 9536.0,
+     "p95_abs": 7152.0
+    }
+   }
+  },
+  {
+   "titulo": "ángulo grande",
+   "umbral": 7010.0,
+   "n": 121,
+   "desvios_inferior": {
+    "n": 100,
+    "minimo": -0.571044,
+    "mediana": -0.044351,
+    "maximo": 0.401191,
+    "p95_abs": 0.514968
+   },
+   "desvios_superior": {
+    "n": 180,
+    "minimo": -0.030354,
+    "mediana": 0.01779,
+    "maximo": 0.095827,
+    "p95_abs": 0.094896
+   },
+   "retirados": {
+    "total": 224,
+    "dentro": {
+     "n": 91,
+     "minimo": 4048.0,
+     "mediana": 8816.0,
+     "maximo": 13328.0,
+     "p95_abs": 12272.0
+    },
+    "fuera": {
+     "n": 133,
+     "minimo": 2624.0,
+     "mediana": 5712.0,
+     "maximo": 10016.0,
+     "p95_abs": 8528.0
+    }
+   }
+  }
+ ],
+ "umbral": 7010.0,
+ "fuentes_sha256": {
+  "Arte/Precision/Fueros/4573.csv": "8aab50e1216f90a59e4b1ef9af5168209bdd5b7a1fbd2a5f7d110dfe9a2caebc",
+  "Arte/Precision/Fueros/Perfil.json": "c5df96b833e1c730c74ee2b0fc4f26e57687a30d95f8b76a7049958ae2699684",
+  "Arte/Referencias/IGN/PNOA_2023_07_25cm.jpg": "d6f5f8befa9fa6b645a0ec58ce5a5969aca354b1280071113e003475c1983134",
+  "Arte/Geometria/firmes.json": "d1609ea5251ea402f96e0b37bcc7faf01a021d54adbef574616d2197ae89826e"
+ }
+}

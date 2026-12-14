@@ -1,0 +1,21 @@
+{
+  "proyecto": "Subida El Salvador · codo",
+  "sustituye_visual": [
+    530,
+    531
+  ],
+  "sobre_parte": [],
+  "mobiliario": "mobiliario_codo.json",
+  "formas": "formas.json",
+  "control": "control.json",
+  "descripcion": "Dos cuerpos, frente de dos balcones, cubierta de torre, árbol, poste, conexiones y tramo de pretil. Sin número ni posición de peldaños inferidos. Los puntos obtienen Z desde el recorte de clase 2 o desde la cobertura de 2025.",
+  "provisional": "Vanos, acabados, vuelos, brazo del farol, bajantes, cableado, ancho de pretil, posición del poste y pie de árbol. Los paños no visibles permanecen lisos.",
+  "escala_m": 1,
+  "lectura_pie_camara_m": 1.65,
+  "creditos": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Dirección General del Catastro, 40227, producto derivado sin carácter oficial.",
+  "malla": {
+    "triangulos": 49092,
+    "primitivas": 7,
+    "bytes": 4346152
+  }
+}

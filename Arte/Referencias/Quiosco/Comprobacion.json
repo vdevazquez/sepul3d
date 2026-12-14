@@ -1,0 +1,15 @@
+{
+  "estado": "Estudio sin integrar",
+  "blender": "4.3.2",
+  "sha256_Ajuste": "945a2f40c98113c24149cd65fea3f37d6d34d760d4cab302a90f55ccef10a7c8",
+  "sha256_suelo": "6e27eab72dc4c88cae7b9d4fc13fa7200ec1d586fee14f4e99e6b6c73fb74138",
+  "area_m2": 16.504697,
+  "control_malla_juego_nodos": 146,
+  "maximo_terreno_m": 5.80702419483714e-09,
+  "controles_camara": 16,
+  "maximo_camara_px": 0.0013401641186972023,
+  "huella_m": 0.296860526,
+  "contrahuella_m": 0.170987329,
+  "escalones": 4,
+  "base_corte_grafico": 78.06
+}

@@ -1,0 +1,559 @@
+{
+ "html": "JuegoAO4.html",
+ "archivo_sha256": "ec01d515274ed0ac0dcacf52c58f4959d4d0e9c06d864a6eb7a55233e2247e23",
+ "sesion": {
+  "gpu": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)",
+  "modelos": 43,
+  "resolucion": [
+   960,
+   540
+  ],
+  "opciones": {
+   "eco": false,
+   "porte": true,
+   "scale": 1,
+   "cars": false,
+   "trees": true,
+   "light": true,
+   "debug": false,
+   "names": true,
+   "traces": false,
+   "ortho": false,
+   "gentle": false,
+   "eye": false,
+   "sound": false,
+   "size": 1,
+   "limit": false,
+   "mapPhoto": false,
+   "keys": {
+    "hide": "KeyU",
+    "up": "KeyW",
+    "down": "KeyS",
+    "left": "KeyA",
+    "right": "KeyD",
+    "run": "ShiftLeft",
+    "use": "KeyE",
+    "lead": "KeyR",
+    "map": "KeyM",
+    "book": "KeyJ",
+    "rest": "KeyT",
+    "eye": "KeyV",
+    "settings": "KeyH"
+   },
+   "solar": 540
+  },
+  "navegador": "156.0.8078.79"
+ },
+ "capturas": {
+  "01_LosFueros": {
+   "t": 0,
+   "p": [
+    13.25,
+    -45.59
+   ],
+   "camara": {
+    "position": [
+     13.25,
+     -45.59
+    ],
+    "z": 79.025,
+    "arm": 0,
+    "shoulder": true,
+    "pitch": 0.625,
+    "yaw": -3.0423184783957233
+   },
+   "fov": 56,
+   "pk": 4.379041798177197,
+   "subida": 0,
+   "triangulos": 139761,
+   "entrada": {
+    "paso": null,
+    "mirar": [
+     13.0,
+     -48.1
+    ],
+    "inclinacion": 0.85
+   },
+   "sha256": "26244d22415cc74843c98d50951da8188b4bae8c2fb296b6a10efeb004146a82",
+   "framebuffer": "42f56bcbe53f22f095d359ec07205cfdd5020a3cdffabfa31aab58063a2b8bdb",
+   "clase": "curva"
+  },
+  "02_Juntas": {
+   "t": 0,
+   "p": [
+    13.25,
+    -45.59
+   ],
+   "camara": {
+    "position": [
+     13.25,
+     -45.59
+    ],
+    "z": 79.025,
+    "arm": 0,
+    "shoulder": true,
+    "pitch": 0.535,
+    "yaw": -2.225260643192567
+   },
+   "fov": 56,
+   "pk": 4.379041798177197,
+   "subida": 0,
+   "triangulos": 190087,
+   "entrada": {
+    "paso": null,
+    "mirar": [
+     10.5,
+     -47.7
+    ],
+    "inclinacion": 0.76
+   },
+   "sha256": "fc16df5bc3f31a21b3a1317f5c9f148c2bbd602424cfd859101e7d063be4c33a",
+   "framebuffer": "12782913b849d02f005281c73da804c4bdeb5426ed5285fc95b276adb0d50997",
+   "clase": "curva"
+  },
+  "03_Empalme": {
+   "t": 2.8666666666666614,
+   "p": [
+    23.29244064425441,
+    -42.04113892604005
+   ],
+   "camara": {
+    "position": [
+     23.29244064425441,
+     -42.04113892604005
+    ],
+    "z": 78.97415118711491,
+    "arm": 0,
+    "shoulder": true,
+    "pitch": 0.525,
+    "yaw": 2.337107214035388
+   },
+   "fov": 56,
+   "pk": 14.846482672673584,
+   "subida": 0,
+   "triangulos": 47720,
+   "entrada": {
+    "paso": 172,
+    "mirar": [
+     25.66,
+     -44.32
+    ],
+    "inclinacion": 0.75
+   },
+   "sha256": "de841ca4685a5510c05fe24c3b0bbaeac596989e37a690f07a65bbb1c68eca80",
+   "framebuffer": "57a69319eb83efb619b1073d009c51809683aac879c005635f26303f22609c6e",
+   "clase": "ruta"
+  },
+  "04_Trigo": {
+   "t": 9.750000000000064,
+   "p": [
+    33.39167274925356,
+    -36.85452447176457
+   ],
+   "camara": {
+    "position": [
+     33.39167274925356,
+     -36.85452447176457
+    ],
+    "z": 79.08275739940545,
+    "arm": 0,
+    "shoulder": true,
+    "pitch": 0.5650000000000001,
+    "yaw": 2.752982499011032
+   },
+   "fov": 56,
+   "pk": 26.204327109594256,
+   "subida": 0,
+   "triangulos": 44014,
+   "entrada": {
+    "paso": 585,
+    "mirar": [
+     34.7,
+     -40.05
+    ],
+    "inclinacion": 0.79
+   },
+   "sha256": "543e3f0ac8f614caa4a494969e88c78f7cc876f9f5a035b48e9c9f7959d3781e",
+   "framebuffer": "8b36c758e2cc2dbe024b98b5fcad49193139db49eac03e03db5a3406e41911ff",
+   "clase": "ruta"
+  },
+  "05_Barbacana": {
+   "t": 37.16666666666584,
+   "p": [
+    49.591755590425265,
+    0.6338744746286927
+   ],
+   "camara": {
+    "position": [
+     49.591755590425265,
+     0.6338744746286927
+    ],
+    "z": 79.77395299977115,
+    "arm": 0,
+    "shoulder": true,
+    "pitch": 0.625,
+    "yaw": -0.42855283568467434
+   },
+   "fov": 56,
+   "pk": 71.4650799030212,
+   "subida": 0,
+   "triangulos": 51256,
+   "entrada": {
+    "paso": 2230,
+    "mirar": [
+     46.4,
+     7.62
+    ],
+    "inclinacion": 0.85
+   },
+   "sha256": "11601984bcae1f9480aca6e9cf1ca44984e46f0255bdcb2a87920493774f362a",
+   "framebuffer": "b9ec8df83c41216539b7cb336c9765b74ba6692fe6160140929f623720f4d7c0",
+   "clase": "ruta"
+  },
+  "06_Transicion": {
+   "t": 48.4166666666652,
+   "p": [
+    40.37568523797495,
+    16.462649088022165
+   ],
+   "camara": {
+    "position": [
+     40.37568523797495,
+     16.462649088022165
+    ],
+    "z": 78.31652144599812,
+    "arm": 0,
+    "shoulder": true,
+    "pitch": 0.595,
+    "yaw": -2.973467834689982
+   },
+   "fov": 56,
+   "pk": 90.03446914884906,
+   "subida": 0,
+   "triangulos": 217291,
+   "entrada": {
+    "paso": 2905,
+    "mirar": [
+     39.9,
+     13.66
+    ],
+    "inclinacion": 0.82
+   },
+   "sha256": "44ebd9994675f2dc8434e7c68d687a651d8ce5742014146e80cf720c362e1834",
+   "framebuffer": "a8260f0ae99b736433249e19f42ca923ed1915149bab96dfa909c842b46d8799",
+   "clase": "ruta"
+  },
+  "07_Asfalto": {
+   "t": 57.666666666664675,
+   "p": [
+    29.86947639674209,
+    27.529906847061277
+   ],
+   "camara": {
+    "position": [
+     29.86947639674209,
+     27.529906847061277
+    ],
+    "z": 77.85880372611754,
+    "arm": 0,
+    "shoulder": true,
+    "pitch": 0.685,
+    "yaw": 2.222345154485524
+   },
+   "fov": 56,
+   "pk": 105.29730020486218,
+   "subida": 2.3318625931316896,
+   "triangulos": 48131,
+   "entrada": {
+    "paso": 3460,
+    "mirar": [
+     32.4,
+     25.6
+    ],
+    "inclinacion": 0.91
+   },
+   "sha256": "0eaaa59d84914343869395ea342105b4066f88d5c98e2ec3c7a05e8f84c3da99",
+   "framebuffer": "bd8032cdcdac7c7f5d22f2ff980f208429eb3f40e0938e09db3c93e3d65bd021",
+   "clase": "ruta"
+  },
+  "08_Puerta": {
+   "t": 92.999999999996,
+   "p": [
+    3.376625258053149,
+    73.6323191504826
+   ],
+   "camara": {
+    "position": [
+     6.9261028056596095,
+     72.99370763464466
+    ],
+    "z": 79.05135902853989,
+    "arm": 3.6507261966772915,
+    "shoulder": false,
+    "pitch": 0.12790005436792215,
+    "yaw": -1.3863236279268614
+   },
+   "fov": 56,
+   "pk": 163.6183997582812,
+   "subida": 49.768854963435416,
+   "triangulos": 166077,
+   "entrada": {
+    "paso": 5580,
+    "mirar": null,
+    "inclinacion": null
+   },
+   "sha256": "347df18494e642cacd8cb3c91a350aecad20ad676227995b1b390f133da0f0eb",
+   "framebuffer": "2d799d9dcc585fe1707b23bed7d56b3802c88edaf28bab7564b6e2ebf298b302",
+   "clase": "ruta"
+  },
+  "09_Adoquin": {
+   "t": 96.1666666666625,
+   "p": [
+    -1.6865413059679624,
+    74.76692862833211
+   ],
+   "camara": {
+    "position": [
+     -1.6865413059679624,
+     74.76692862833211
+    ],
+    "z": 79.49679292796881,
+    "arm": 0,
+    "shoulder": true,
+    "pitch": 0.665,
+    "yaw": -0.6800853292465093
+   },
+   "fov": 56,
+   "pk": 168.78961731092454,
+   "subida": 49.768854963435416,
+   "triangulos": 27531,
+   "entrada": {
+    "paso": 5770,
+    "mirar": [
+     -3.8,
+     77.38
+    ],
+    "inclinacion": 0.89
+   },
+   "sha256": "8931cebde24664c053923c6c8eb0b775738bee5893edac0c216469a18fae49c1",
+   "framebuffer": "c8271eb2e38c26513fb014e9cf52e04affb4b8adc62c13e51ebc722886bd1bc9",
+   "clase": "ruta"
+  },
+  "10_Jardin": {
+   "t": 101.9999999999955,
+   "p": [
+    -8.121277370369814,
+    81.62114641124342
+   ],
+   "camara": {
+    "position": [
+     -8.121277370369814,
+     81.62114641124342
+    ],
+    "z": 80.68939652171159,
+    "arm": 0,
+    "shoulder": true,
+    "pitch": 0.605,
+    "yaw": -1.9116716686134718
+   },
+   "fov": 56,
+   "pk": 177.99308969462103,
+   "subida": 49.768854963435416,
+   "triangulos": 32921,
+   "entrada": {
+    "paso": 6120,
+    "mirar": [
+     -11,
+     80.6
+    ],
+    "inclinacion": 0.83
+   },
+   "sha256": "cd3c70e9891ba40e661210be5e41ba8c1e968306b404503898cd8aec33a1bf95",
+   "framebuffer": "59a71f5ee594dd6439b1dd5b33195779c071fe4a8c9b445f473ceee035e7df4c",
+   "clase": "ruta"
+  },
+  "11_Verja": {
+   "t": 104.49999999999535,
+   "p": [
+    -10.411163210036133,
+    85.05218806116721
+   ],
+   "camara": {
+    "position": [
+     -10.411163210036133,
+     85.05218806116721
+    ],
+    "z": 81.0078010762722,
+    "arm": 0,
+    "shoulder": true,
+    "pitch": 0.495,
+    "yaw": -1.8134442203130123
+   },
+   "fov": 56,
+   "pk": 182.11808956256033,
+   "subida": 49.768854963435416,
+   "triangulos": 95673,
+   "entrada": {
+    "paso": 6270,
+    "mirar": [
+     -13.45,
+     84.3
+    ],
+    "inclinacion": 0.72
+   },
+   "sha256": "83edea296b9890a7d41ccb44afede33181be9596e116c47c4d0f0b06b2606a4b",
+   "framebuffer": "46a399f92518b63dce110414e62a5b9ba077b4da35ced18cc2063a467fc88630",
+   "clase": "ruta"
+  },
+  "12_Museo": {
+   "t": 107.44999999999519,
+   "p": [
+    -12.859990393849,
+    89.18467688231735
+   ],
+   "camara": {
+    "position": [
+     -10.823648911223868,
+     86.2245798567252
+    ],
+    "z": 81.7883007760827,
+    "arm": 3.659248556739482,
+    "shoulder": false,
+    "pitch": 0.16322183494643155,
+    "yaw": -0.5794489474716545
+   },
+   "fov": 56,
+   "pk": 186.92227112330258,
+   "subida": 49.768854963435416,
+   "triangulos": 140605,
+   "entrada": {
+    "paso": 6447,
+    "mirar": null,
+    "inclinacion": null
+   },
+   "sha256": "fa54e7ed37e0e014de55999884f34477b348e8b2b8de0be8c269d04442090bae",
+   "framebuffer": "3fcdc5005c9544985311ec120fbbf67e59b49e62bd09755035abb9aada2c2697",
+   "clase": "ruta"
+  },
+  "13_Comienzo": {
+   "t": 7.583333333333312,
+   "p": [
+    13.406529708089368,
+    5.514452764580378
+   ],
+   "camara": {
+    "position": [
+     13.406529708089368,
+     5.514452764580378
+    ],
+    "z": 89.77013933484017,
+    "arm": 0,
+    "shoulder": true,
+    "pitch": 0.665,
+    "yaw": -1.1588238044090835
+   },
+   "fov": 56,
+   "pk": 100.9717307076756,
+   "subida": 8.603101689860242,
+   "triangulos": 34414,
+   "entrada": {
+    "paso": 455,
+    "mirar": 1.72,
+    "inclinacion": 0.89
+   },
+   "sha256": "b053702bda1ef23f5efbfb2a3a4d2072525935f5f1b441c8562224d6fc6c4e5e",
+   "framebuffer": "26b8c136e7fb3315e9929145b87badeee53a1f2c89aab4c8352bf90708611f49",
+   "clase": "subida"
+  },
+  "14_Canal": {
+   "t": 21.50000000000006,
+   "p": [
+    -0.9594146031549567,
+    12.41156573594593
+   ],
+   "camara": {
+    "position": [
+     -0.9594146031549567,
+     12.41156573594593
+    ],
+    "z": 93.05323909047601,
+    "arm": 0,
+    "shoulder": true,
+    "pitch": 0.645,
+    "yaw": -0.8498352831297724
+   },
+   "fov": 56,
+   "pk": 110.94753881130569,
+   "subida": 24.61750864068688,
+   "triangulos": 67979,
+   "entrada": {
+    "paso": 1290,
+    "mirar": 1.67,
+    "inclinacion": 0.87
+   },
+   "sha256": "364efb1fbcbc3729f2066fdc3f7e4054a346162cadaf4e7403b6c832c30f3166",
+   "framebuffer": "cbc97305c4edbfeda78c20dc000090c34661da9511dcfcd77b59a0bf6061fce7",
+   "clase": "subida"
+  },
+  "15_Giro": {
+   "t": 36.916666666665854,
+   "p": [
+    -13.844894253435609,
+    24.57047269786844
+   ],
+   "camara": {
+    "position": [
+     -13.844894253435609,
+     24.57047269786844
+    ],
+    "z": 97.09264079852613,
+    "arm": 0,
+    "shoulder": true,
+    "pitch": 0.625,
+    "yaw": -0.7716375641757368
+   },
+   "fov": 56,
+   "pk": 125.41790677509698,
+   "subida": 42.347326131298004,
+   "triangulos": 131791,
+   "entrada": {
+    "paso": 2215,
+    "mirar": 1.74,
+    "inclinacion": 0.85
+   },
+   "sha256": "095a3133d0654bc0997261294b91d03f0336f37993e7306d1f65aef20c1413b1",
+   "framebuffer": "8832edd097999648b1bd024040d83fa5bb7a625e33f472c282ec9d368e4fbfa0",
+   "clase": "subida"
+  },
+  "16_Cumbre": {
+   "t": 50.1666666666651,
+   "p": [
+    -26.889965329303926,
+    30.197011015345083
+   ],
+   "camara": {
+    "position": [
+     -26.889965329303926,
+     30.197011015345083
+    ],
+    "z": 100.40035602733016,
+    "arm": 0,
+    "shoulder": true,
+    "pitch": 0.665,
+    "yaw": -1.5318056307798125
+   },
+   "fov": 56,
+   "pk": 131.38321000713,
+   "subida": 57.644806337586296,
+   "triangulos": 75183,
+   "entrada": {
+    "paso": 3010,
+    "mirar": 1.96,
+    "inclinacion": 0.89
+   },
+   "sha256": "c96dda168b74cc5acfd1d1754614926e9bada1f158b265132871f228a4947a33",
+   "framebuffer": "7302aa16da7fbad320206642186957a5c4eccec319a730094539d4a5971b1fc7",
+   "clase": "subida"
+  }
+ }
+}

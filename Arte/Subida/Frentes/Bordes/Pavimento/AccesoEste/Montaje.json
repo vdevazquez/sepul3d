@@ -1,0 +1,21 @@
+{
+ "original": "db7970daefe576e5373ed3e36cb6932fffc3ac046a81f6ee39a9c0c35f78c9ee",
+ "fuentes": {
+  "Rasante_estudio.json": "277a8147dce9c7bbf8c443e37299e4f1a3ce18a4987f91e79b62b7276bfbf017",
+  "Encaje_estudio.json": "2817e0e9070adbafd36ae48896974ca85afc17687ccbd10ba43534cef435960e",
+  "Prismas_estudio.json": "fc08f8fe1d5acc6b16b816a0bff2fa12429ff40a98f29dbc2428d11eb8d5b4a0",
+  "Reserva_estudio.json": "ee00255db27ee80375a7078d914b0fa6f672a9d4e5626e72b5f82217401e6642",
+  "Apoyo_levante.blend": "88856cd43099d732f84977895c9e8bb6d7e2ae9916336aef05fc56162e70ef75",
+  "Apoyo_levante.glb": "797ed48756aa401235c5f59e83455c1c7bb367cf09e0938e27cea552f783d998"
+ },
+ "terreno": {
+  "antes": 40672,
+  "despues": 40700,
+  "celdas": 141,
+  "perimetro": 576
+ },
+ "blender": "4.3.2",
+ "vertices": 40,
+ "triangulos": 76,
+ "primitivas": 3
+}

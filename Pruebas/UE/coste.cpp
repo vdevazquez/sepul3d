@@ -1,10 +1,13 @@
 // Costes de funciones aisladas y geometría potencial en campo de visión. Sin UE ni dispositivo gráfico.
 #include "Nucleo/Animacion.h"
 #include "Nucleo/Guia.h"
+#include "Nucleo/Caliza.h"
+#include "rasante.h"
 #include "Nucleo/Relieve.h"
 #include "Nucleo/Medicion.h"
 #include <cassert>
 #include <chrono>
+#include <ctime>
 #include <fstream>
 #include <iomanip>
 #include <iostream>
@@ -44,19 +47,11 @@ static bool Fuera(const Cubo& C,V Ojo,V Plano)
     return Punto(Extremo,Plano)<Punto(Ojo,Plano);
 }
 static double MediaPorcentaje(const std::vector<Cubo>& Sectores,const SepGeo::Guia& Eje,
-                              const Datos& Lidar,int Sentido)
+                              const Rasante& Suelo,int Sentido)
 {
     const double Vertical=std::tan(28.*3.141592653589793/180.);
     const double Horizontal=Vertical*16./9.;
     const double Inclinacion=12.9*3.141592653589793/180.;
-    const auto Altura=[&](V P)
-    {
-        const double I=(15250-P.X)/50.,J=(15250+P.Y)/50.;
-        const double X=J-int(J),Y=I-int(I);
-        const auto Base=8+4*(611*int(I)+int(J));
-        const auto Z=[&](int K) { return 100.*SepGeo::Escalar<float>(Lidar.data()+Base+4*K); };
-        return (X+Y<=1.) ? Z(0)*(1.-X-Y)+Z(1)*X+Z(611)*Y : Z(612)*(X+Y-1.)+Z(1)*(1.-Y)+Z(611)*(1.-X);
-    };
     double Suma=0.;
     std::size_t Numero=0;
     std::size_t Tri=0;
@@ -69,7 +64,7 @@ static double MediaPorcentaje(const std::vector<Cubo>& Sectores,const SepGeo::Gu
         const V X{std::cos(Rumbo)*std::cos(Inclinacion),std::sin(Rumbo)*std::cos(Inclinacion),-std::sin(Inclinacion)};
         const V Y{-std::sin(Rumbo),std::cos(Rumbo),0};
         const V Z{std::cos(Rumbo)*std::sin(Inclinacion),std::sin(Rumbo)*std::sin(Inclinacion),std::cos(Inclinacion)};
-        const V Ojo=Sumar(Sumar({P.X,P.Y,Altura(P)+151.},X,-365.),Y,26.);
+        const V Ojo=Sumar(Sumar({P.X,P.Y,Suelo.Leer(P).Altura+151.},X,-365.),Y,26.);
         const V Laterales[]={Sumar(Y,X,Horizontal),Sumar({-Y.X,-Y.Y,-Y.Z},X,Horizontal),
                               Sumar(Z,X,Vertical),Sumar({-Z.X,-Z.Y,-Z.Z},X,Vertical)};
         std::size_t Dentro=0;
@@ -88,15 +83,30 @@ template<typename F> static double Medir(const char* Nombre,int Pasadas,F Operac
 {
     double Testigo=Operacion(0);
     std::vector<double> Intervalos;
+#if defined(__linux__)
+    std::vector<double> Trabajo;
+#endif
     for (int I=1; I<=Pasadas; ++I)
     {
+#if defined(__linux__)
+        const auto Primero=std::clock();
+#endif
         const auto Antes=Reloj::now();
         Testigo+=Operacion(I);
         const auto Despues=Reloj::now();
+#if defined(__linux__)
+        const auto Fin=std::clock();
+        assert(Fin>=Primero && Primero>=0);
+        Trabajo.push_back(1000.*double(Fin-Primero)/CLOCKS_PER_SEC);
+#endif
         Intervalos.push_back(std::chrono::duration<double,std::milli>(Despues-Antes).count());
     }
     const auto R=SepMedir::Resumir(Intervalos.data(),Intervalos.size());
     std::cout<<Nombre<<" · "<<Pasadas<<" iteraciones · mediana "<<R.Mediana<<" ms · p95 "<<R.P95<<" ms · p99 "<<R.P99<<" ms\n";
+#if defined(__linux__)
+    const auto CPU=SepMedir::Resumir(Trabajo.data(),Trabajo.size());
+    std::cout<<"   CPU del proceso · mediana "<<CPU.Mediana<<" ms · p95 "<<CPU.P95<<" ms · p99 "<<CPU.P99<<" ms\n";
+#endif
     return Testigo;
 }
 
@@ -107,7 +117,10 @@ int main()
     std::cout<<"Sin creación de componentes, Chaos, copia a GPU ni renderizado. Rendimiento de UE y FPS sin medir.\n";
     const auto Vistas=Archivo("Content/Datos/Ensayos.spl"),Cuerpos=Archivo("Content/Datos/Figuras.spl"),
                Mov=Archivo("Content/Datos/Movimientos.spl"),Lidar=Archivo("Content/Datos/Suelo2025.spl");
+    Rasante Suelo;
+    Suelo.Cargar(Lidar,Archivo("Content/Datos/Borde.spl"));
     std::vector<Cubo> Sectores;
+    std::vector<SepGeo::Visual> Especiales;
     std::vector<SepGeo::Visual> Modelos;
     std::vector<SepGeo::Ciclo> Ciclos;
     Cubo Conjunto;
@@ -116,6 +129,7 @@ int main()
         for (std::uint32_t I=0; I<M.N; ++I) Caja.Anadir(M.Vertice(I).P);
         Caja.Triangulos=M.Tri;
         Sectores.push_back(Caja);
+        if (M.Caliza() || M.Muro() || M.FirmeConMapa()) Especiales.push_back(M);
         Conjunto.Triangulos+=M.Tri;
         Conjunto.Anadir(Caja.Menor);
         Conjunto.Anadir(Caja.Mayor);
@@ -127,6 +141,22 @@ int main()
         double N=0;
         assert(SepGeo::LeerEnsayo(Vistas.data(),Vistas.size(),[&](const SepGeo::Visual& M){N+=M.N;}));
         return N;
+    });
+    Control+=Medir("Base tangente y canales UV de la piedra y del pavimento",40,[&](int){
+        double Suma=0.;
+        for (const auto& M:Especiales)
+        {
+            const double Periodo=M.Caliza()?SepCaliza::Periodo:1.;
+            std::vector<SepCaliza::Derivadas> Base(M.N);
+            assert(SepCaliza::Tangentes(M,Base.data(),Base.size(),[&](std::uint32_t I,V U,bool Invertir,bool Plano)
+            {
+                const auto Q=M.Vertice(I);
+                const auto EjeU=SepCaliza::Desdoblar(float(Q.U/Periodo),M.Atlas());
+                const auto EjeV=SepCaliza::Desdoblar(float(Q.V/Periodo),M.Atlas());
+                Suma+=U.X+U.Y+U.Z+Invertir+Plano+EjeU.Grueso+EjeV.Grueso+EjeU.Fino+EjeV.Fino;
+            }));
+        }
+        return Suma;
     });
     Control+=Medir("Interpolación de cinco ciclos y transformación de posiciones y normales",900,[&](int I){
         double Suma=0.;
@@ -152,7 +182,7 @@ int main()
     assert(std::isfinite(Control));
     std::cout<<"Suma de control "<<Control<<".\n";
     std::cout<<"Estimación geométrica sobre VIS1 con todas las capas visibles. Porcentaje de triángulos en cajas que tocan el campo visual.\n";
-    std::cout<<"Muestras cada 0,5 m, cámara de control a 3,65 m, inclinación de 12,9 grados, campo vertical 56 grados y relación 16/9.\n";
+    std::cout<<"Muestras cada 0,5 m en la rasante con los ajustes de terreno. Cámara de control a 3,65 m, inclinación de 12,9 grados, campo vertical 56 grados y relación 16/9.\n";
     std::cout<<"Sin oclusión, maniobras, objetos móviles ni acortamiento del brazo. No se estiman milisegundos de GPU con esta prueba.\n";
     std::ifstream F("Pruebas/UE/guia.txt");
     for (int N=0; N<2; ++N)
@@ -169,8 +199,8 @@ int main()
         for (int Dir:{1,-1})
         {
             if (N==0 && Dir<0) continue;
-            const auto A=MediaPorcentaje({Conjunto},G,Lidar,Dir);
-            const auto B=MediaPorcentaje(Sectores,G,Lidar,Dir);
+            const auto A=MediaPorcentaje({Conjunto},G,Suelo,Dir);
+            const auto B=MediaPorcentaje(Sectores,G,Suelo,Dir);
             assert(B<=A && B>0.);
             std::cout<<(N==0?"Trigo al Museo":Dir>0?"Subida":"Bajada")<<" · caja única "<<A<<" % · cajas por sección "<<B<<" %\n";
         }

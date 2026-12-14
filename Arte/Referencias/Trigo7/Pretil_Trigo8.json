@@ -1,0 +1,35 @@
+{
+  "referencia": "Hipótesis provisional a partir de PNOA 13/09/2025, DGC 40227, contraste visual PECH 2016 y lectura de fachada DGC de 2015. Sin texturas de terceros. Ver LEEME.md.",
+  "uso": "Comparación. Excluir de la escena, cruza el eje secundario 292739242. No es obstáculo jugable.",
+  "malla": {
+    "triangulos": 448,
+    "primitivas": 1,
+    "bytes": 38096
+  },
+  "perimetro_estimado_xy_m": [
+    [
+      43.75189,
+      -34.81385
+    ],
+    [
+      43.56634,
+      -35.07244
+    ],
+    [
+      44.13785,
+      -35.34914
+    ],
+    [
+      41.41067,
+      -36.61135
+    ],
+    [
+      41.12816,
+      -36.02818
+    ]
+  ],
+  "altura_superior_local_m": [
+    79.11157,
+    78.26675
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "documento_sha256": "c5e1b94b8be7d5b7b9a4824845ccbf7b87de54464fed95732f638a2120423482",
+  "navegador": "156.0.8078.79",
+  "pruebas": [
+    "Búsqueda por nombre y vía",
+    "Ortofoto y coordenadas",
+    "Exportar una ficha y el apunte de otra en JSON",
+    "Importar, rechazar un archivo ajeno y mantener la nota local en conflicto",
+    "Filtro, selección, zoom y arrastre",
+    "Tres tamaños de móvil sin desbordamientos"
+  ],
+  "capturas": [
+    "Inicio",
+    "Trigo",
+    "Consistorio",
+    "Azogue",
+    "Frentes_390",
+    "Frentes_844",
+    "Frentes_320"
+  ]
+}

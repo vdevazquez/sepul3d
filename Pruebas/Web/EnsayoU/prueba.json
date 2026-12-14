@@ -1,0 +1,180 @@
+{
+  "zip": "Sepulveda_Comparador.zip",
+  "sha256": "227f8f0be0141e7c6db92b5595ff3927d91235e27acf0146e5f1d53a669d9ab1",
+  "controles": [
+    "ZIP íntegro",
+    "Manifiesto SHA-256 completo",
+    "Los 35 modelos recuperados en Chromium tienen el SHA-256 del GLB de Blender",
+    "Oclusión por vértice de Blender en 1711184 muestras",
+    "ruta completa con movimiento a 60 Hz",
+    "Tomar y soltar la mula",
+    "subida completa con movimiento a 60 Hz",
+    "Cargar 10 partidas sin modificar trama, hora ni coordenadas",
+    "Cancelación sin entregar S2",
+    "Entrega completa S2, día 2, una deuda",
+    "Estado idéntico al instante de abandonar la página",
+    "Decisión del autoguardado intacta al recargar",
+    "Sin errores de JavaScript o shaders"
+  ],
+  "navegador": "156.0.8078.79",
+  "sumasGLB": {
+    "356": "8ef0fc923cf62c73ae694c8ce77d25b30494d7fcadebae595609dad9b673a117",
+    "394": "59187d3a4c4b2b86ecc898c200239bd4c0508b2b70f95e7dceff0efc220e8956",
+    "491": "596f93eac7016d3d6dc5b3aed46480a9c0961c2ded79d788ae7ad0999364414a",
+    "508": "2b19f1bd1fd6d54d53f855212ec708b26444066a32ce2141aff99c22ae2222af",
+    "530": "46a9d0ff932289d4ab1b03af1df6467454b87315c8e82e6dd22a45f6dc399327",
+    "532": "4cd6686574fc64bbb4a1bce45e201f1c5d93472605c5422f92269b047cdac440",
+    "534": "cfd6a99cc9ec538f44a21145abe85491823b911b2a58ad58737b522a4b588a18",
+    "540": "d4a974145809b20fe15ca425b474127d9cfc98368e3696ea09666f9062c18c37",
+    "543": "672eaf963bc2afb12bf1a1f83d40a9df33dc8b2d872857b0433483acf0f6f039",
+    "549": "30a3af72dc943ef1560f3c357f218ef1e7680e778b736172dc6fa463e2c5afb1",
+    "551": "6d426ba0f873b4b9812f802baaf6a2219935b134d2573b5181802cf19648f4ee",
+    "556": "233ce3c5d7a56c432ddc18c6283cf012eb6f87b93300fdc2609feaba6927b047",
+    "566": "2e40b3be7f7e3bd2f8699406fd7a489e4d5dc24319ff62805598cacab131d58a",
+    "585": "8b1022fd2d71984ed358f158fb89126b7d64d79c4ae8d21c4ae3d55e94bb1a1f",
+    "586": "6df9edb665a0200e2921c29feb18921417c5100e1748b444fd7ff81fc3b8053e",
+    "590": "ef6895b64d4f35fa2002d703a5f71840d13ca1a498b81c794b6c306b40fcb4e0",
+    "591": "9c7cba6d39e905bbb460581e87ec5e00dd5054d0cd28f0bf23dfcbaaf352fe14",
+    "706": "8a6cf8a1158ff736ea66b2a4481b17e713472dfcb3233f84c198da87c595b2cf",
+    "747": "ab9be798a0c3389b21d52070729c0d01ca685a1fe887bb7093cd8a95d8df30e8",
+    "751": "064453b467c1f740a17885b4b74d98f42b89ae2eae3eb554a28c8a55ea1d9fc7",
+    "758": "fd34ed82d87588672688c7ed462d3331e919fbc315839bf96797c545384cabb6",
+    "762": "e8eb34f7f6faf7a6556363ce4f63070683b4a3b3e409d9a55be888ec29008740",
+    "797": "b11271a0cec9994724681c5c8c9a2b665c1edb85d86c177815f188aaac92eddf",
+    "799": "8275c0319f58761b5be72398766295c1fb39281d5beed3b68e74f61e368de163",
+    "803": "95be9c45b1cd262e6435a320e4e08018e8f83f0cf6bb9528884cca034ae6624d",
+    "806": "cd4bce14b38e1c231762d55cbc25f15e5567267a3dce0f78b54b8439e4fb14ee",
+    "817": "dafe5bbdf75511dc49379836ca6e62ea582d8654e941f74336b44b8e1faf6554",
+    "821": "e7d9b149a6b9024f80121a19c889443e25cce4d5fa750c247af0a9c510f60741",
+    "829": "9a8b7bcffc00f9b4e836399eb829f3de899ba3ef961a465f6e9c73209e517bb5",
+    "carcel": "5621bece8bfd937067dba5708ebd8dca6be983d0a47dfee3337b95937d2ab8f9",
+    "este834": "e714bfe7dac0a53a9140c6257dfcf2a6bf407c19518b242d4f85b867e8a02d57",
+    "Terraza": "edff535d2f126722b978b69c728dab6e56f8f61b634ed026c5e05b968f0fa1ca",
+    "Moviles": "bab8602f2f52840336e844b1e10573d875cba5aa798720fdfb88a4a0924a1ac3",
+    "Sur15": "0da052551e7861cd50bd1aa3e1796ce7972b8335c8fe32084edc98a109c977f6",
+    "Pretil": "09e6b68c660f123a10adc7dd8668a31e85ab333c4888c2e71033d532891a7ed7"
+  },
+  "modelos": [
+    "Estudio_356",
+    "Estudio_394",
+    "Estudio_491",
+    "Estudio_508",
+    "Estudio_530",
+    "Estudio_532",
+    "Estudio_534",
+    "Estudio_540",
+    "Estudio_543",
+    "Estudio_549",
+    "Estudio_551",
+    "Estudio_556",
+    "Estudio_566",
+    "Estudio_585",
+    "Estudio_586",
+    "Estudio_590",
+    "Estudio_591",
+    "Estudio_706",
+    "Estudio_747",
+    "Estudio_751",
+    "Estudio_758",
+    "Estudio_762",
+    "Estudio_797",
+    "Estudio_799",
+    "Estudio_803",
+    "Estudio_806",
+    "Estudio_817",
+    "Estudio_821",
+    "Estudio_829",
+    "Estudio_carcel",
+    "Estudio_este834",
+    "Estudio_Terraza",
+    "Estudio_Moviles",
+    "Estudio_Sur15",
+    "Estudio_Pretil"
+  ],
+  "ruta": [
+    [
+      0.9166666666666666,
+      true,
+      "Se calma al oírte. Te seguirá. Suelta el ramal antes de subir escaleras."
+    ],
+    [
+      47,
+      true,
+      "Aflojas el nudo. Puedes volver a tomarla o recuperarla en el descanso."
+    ],
+    [
+      107.45,
+      186.92227112330258,
+      "Fin del recorrido."
+    ]
+  ],
+  "subida": [
+    [
+      80.68333333333334,
+      92.73457429078567,
+      "Fin del recorrido."
+    ],
+    [
+      148.88333333333333,
+      0.104948198226837,
+      "Fin del recorrido."
+    ]
+  ],
+  "partidas": [
+    {
+      "f": "Partidas/01_Antes_de_la_queja.json",
+      "pan": 5,
+      "cola": 3
+    },
+    {
+      "f": "Partidas/02_Antes_del_pacto.json",
+      "pan": 5,
+      "cola": 3
+    },
+    {
+      "f": "Partidas/03_Tras_acusar_por_el_aro.json",
+      "pan": 5,
+      "cola": 3
+    },
+    {
+      "f": "Partidas/04_Uno_entregado.json",
+      "pan": 5,
+      "cola": 3
+    },
+    {
+      "f": "Partidas/05_Camino_del_Trigo.json",
+      "pan": 5,
+      "cola": 3
+    },
+    {
+      "f": "Partidas/06_Ultima_entrega.json",
+      "pan": 5,
+      "cola": 3
+    },
+    {
+      "f": "Partidas/07_Alba_publica.json",
+      "pan": 14,
+      "cola": 1
+    },
+    {
+      "f": "Partidas/08_Alba_privada.json",
+      "pan": 12,
+      "cola": 2
+    },
+    {
+      "f": "Partidas/09_Alba_silencio.json",
+      "pan": 3,
+      "cola": 7
+    },
+    {
+      "f": "Partidas/10_Alba_reparada.json",
+      "pan": 8,
+      "cola": 4
+    }
+  ],
+  "guardado": {
+    "instante_accion": 540,
+    "ultimo_instante": 540.0626666666667,
+    "recargado": 540.0626666666667
+  }
+}

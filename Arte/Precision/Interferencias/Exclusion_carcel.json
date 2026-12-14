@@ -1,0 +1,24 @@
+{
+  "uso": "Se mantiene la misma máscara de análisis en ambas pruebas. No interviene en la geometría del juego.",
+  "fuente": "Arte/Geometria/control_pie_carcel.json · estudio previo del frente de Parte_0542",
+  "sha256_fuente": "5932b5619a57d6cddbb9254569ef1f769e8b5608c54694a5917c96ea265cc2c9",
+  "frente_muestreado_m": [
+    [
+      13.97,
+      -39.7
+    ],
+    [
+      26.02,
+      -28.65
+    ],
+    [
+      27.53,
+      -28.4
+    ],
+    [
+      28.78,
+      -29.205
+    ]
+  ],
+  "radio_m": 2.25
+}

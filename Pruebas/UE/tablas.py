@@ -32,13 +32,16 @@ assert set(s[:7])==set(m['personas'])
 assert set(a)==set(m['acciones'])
 assert set(s[:-2])|{'elvira','puesto'}==set(p)
 for k,v in m['personas'].items():
-    assert all(v[f] for f in ('nombre','oficio','tarea','saludo','publica','privada','silencio'))
+    assert all(v[f] for f in ('nombre','oficio','tarea','saludo','publica','privada','silencio','devuelta','recuperacion'))
     assert 0<=v['inicio']<v['fin']<1440
 assert all(v['etiqueta'] and v['respuesta'] for v in m['acciones'].values())
 for xy in p.values():
     assert len(xy)==2 and all(abs(v)<745 for v in xy)
 r=leer(datos/'EjesOSM.json')
 assert len(r)==17
+original=leer(root/'BaseOriginal'/'Base_Sepulveda'/'Calles_OSM.json')
+conde=next(e[2] for e in original if e[5]=='292662908')
+assert conde[:2]==[dict(r)['292662915'][-1],[17.59,-9.37]]
 assert {i for i,_ in r}>={'292739224','32451203','32451172','31729919','292662915'}
 assert leer(root/'Sepulveda.uproject')['Modules'][0]['Name']=='Sepulveda'
 print('14 OK ',len(a),'acciones,',len(m['personas']),'personas,',len(p),'posiciones,',len(r),'ejes. JSON de misión y lugares coincidentes entre web y UE.')
@@ -68,10 +71,14 @@ print('16 OK  Sintaxis Python de conversores, pruebas y generación de mapas. AP
 fuente='\n'.join(f.read_text(encoding="utf-8") for f in (root/'Source'/'Sepulveda').glob('*.cpp'))
 archivos=set(re.findall(r'(?:RutaDatos|LeerJSON)\(TEXT\("([A-Za-z0-9_]+\.(?:json|spl))"\)',fuente))
 assert archivos and all((datos/f).is_file() and (datos/f).stat().st_size>0 for f in archivos)
-assert archivos==set('Maqueta.spl Borde.spl Suelo2025.spl Puntos.spl Ensayos.spl Figuras.spl Movimientos.spl Sustituidas.json firmes.json objetos_pnoa.json cotasVuelo.json mobiliario_museo.json mobiliario_trigo.json mobiliario_lotes.json mision.json control.json lugares.json EjesOSM.json'.split()),archivos
-assert not any(f in fuente for f in ['PrototipoWeb','Arte/Geometria','BaseOriginal','FPlatformProcess::CreateProc'])
+assert archivos==set('Maqueta.spl Borde.spl Fauna.spl Hilos.spl Camaras.spl Recorte.spl Suelo2025.spl Puntos.spl Ensayos.spl Figuras.spl Movimientos.spl Sustituidas.json firmes.json objetos_pnoa.json cotasVuelo.json mobiliario_museo.json mobiliario_trigo.json mobiliario_lotes.json mision.json control.json lugares.json EjesOSM.json PasoAzogue.json'.split()),archivos
+assert not any(f in fuente for f in ['PrototipoWeb','Arte/Geometria','BaseOriginal','FPlatformProcess::CreateProc',
+                                     'FPlatformProcess::LaunchURL','WebBrowser'])
+img=set(re.findall(r'"(Ms158_[0-9]{2}[vr]\.jpg)"',(root/'Source/Sepulveda/Nucleo/Pasajes.inl').read_text(encoding="utf-8")))
+assert img=={'Ms158_07r.jpg','Ms158_11r.jpg','Ms158_20v.jpg'}
+assert all((root/'Content'/'Historia'/f).is_file() for f in img)
 assert '+DirectoriesToAlwaysStageAsUFS=(Path="Datos")' in (root/'Config'/'DefaultGame.ini').read_text(encoding="utf-8")
 plugins=leer(root/'Sepulveda.uproject')['Plugins']
 assert all(p.get('TargetAllowList')==['Editor'] for p in plugins if p['Name'] in ['PythonScriptPlugin','EditorScriptingUtilities'])
 assert {p['Name'] for p in plugins if 'TargetAllowList' not in p}=={'EnhancedInput','ProceduralMeshComponent'}
-print('17 OK ',len(archivos),'archivos locales de ejecución detectados y presentes en la ruta declarada UFS. Python limitado al editor. Cocinado pendiente.')
+print('17 OK ',len(archivos)+len(img),'archivos locales de ejecución detectados y presentes en la ruta declarada UFS. Python limitado al editor. Cocinado pendiente.')

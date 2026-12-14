@@ -1,0 +1,700 @@
+{
+ "archivo": "../observaciones_lateral.json",
+ "sha256": "798bd39ace57b910b9a760a40919b4015cc2190bc8f40f5f5d981df2a439d37c",
+ "aviso": "Ensayo de cobertura. Ninguna arista de este grafo se incorpora al juego ni acredita un camino.",
+ "pruebas": [
+  {
+   "radio_corredor_m": 1.5,
+   "separacion_huellas_m": 0.0,
+   "n": 181,
+   "origen": [
+    0,
+    1,
+    11,
+    13,
+    14,
+    996
+   ],
+   "destino": [
+    237,
+    259,
+    280,
+    281,
+    282,
+    283,
+    296,
+    297,
+    298,
+    299,
+    300,
+    302,
+    319,
+    320,
+    321,
+    332,
+    335
+   ],
+   "pruebas": [
+    {
+     "distancia_m": 0.75,
+     "pendiente": 0.95,
+     "n_aristas": 541,
+     "entre_niveles": false,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 1.1,
+     "pendiente": 0.95,
+     "n_aristas": 1271,
+     "entre_niveles": false,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 1.5,
+     "pendiente": 0.95,
+     "n_aristas": 2009,
+     "entre_niveles": false,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 1.1,
+     "pendiente": 1.25,
+     "n_aristas": 1271,
+     "entre_niveles": false,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 1.1,
+     "pendiente": 2.0,
+     "n_aristas": 1271,
+     "entre_niveles": false,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 1.1,
+     "pendiente": 4.0,
+     "n_aristas": 1271,
+     "entre_niveles": false,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 2.0,
+     "pendiente": 2.0,
+     "n_aristas": 3191,
+     "entre_niveles": true,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    }
+   ],
+   "distancia_minima_admitida_a_pendiente_095": {
+    "valor": 2.20399,
+    "unidad": "m",
+    "indices_del_enlace": [
+     962,
+     982
+    ],
+    "distancia_m": 2.203987,
+    "desnivel_m": 2.07,
+    "pendiente": 0.939207
+   },
+   "pendiente_minima_admitida_a_distancia_110": null
+  },
+  {
+   "radio_corredor_m": 1.5,
+   "separacion_huellas_m": 0.275,
+   "n": 181,
+   "origen": [
+    0,
+    1,
+    11,
+    13,
+    14,
+    996
+   ],
+   "destino": [
+    237,
+    259,
+    280,
+    281,
+    282,
+    283,
+    296,
+    297,
+    298,
+    299,
+    300,
+    302,
+    319,
+    320,
+    321,
+    332,
+    335
+   ],
+   "pruebas": [
+    {
+     "distancia_m": 0.75,
+     "pendiente": 0.95,
+     "n_aristas": 541,
+     "entre_niveles": false,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 1.1,
+     "pendiente": 0.95,
+     "n_aristas": 1271,
+     "entre_niveles": false,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 1.5,
+     "pendiente": 0.95,
+     "n_aristas": 2009,
+     "entre_niveles": false,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 1.1,
+     "pendiente": 1.25,
+     "n_aristas": 1271,
+     "entre_niveles": false,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 1.1,
+     "pendiente": 2.0,
+     "n_aristas": 1271,
+     "entre_niveles": false,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 1.1,
+     "pendiente": 4.0,
+     "n_aristas": 1271,
+     "entre_niveles": false,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 2.0,
+     "pendiente": 2.0,
+     "n_aristas": 3189,
+     "entre_niveles": true,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    }
+   ],
+   "distancia_minima_admitida_a_pendiente_095": {
+    "valor": 2.20399,
+    "unidad": "m",
+    "indices_del_enlace": [
+     962,
+     982
+    ],
+    "distancia_m": 2.203987,
+    "desnivel_m": 2.07,
+    "pendiente": 0.939207
+   },
+   "pendiente_minima_admitida_a_distancia_110": null
+  },
+  {
+   "radio_corredor_m": 2.5,
+   "separacion_huellas_m": 0.0,
+   "n": 230,
+   "origen": [
+    0,
+    1,
+    11,
+    13,
+    14,
+    984,
+    996,
+    997
+   ],
+   "destino": [
+    237,
+    259,
+    280,
+    281,
+    282,
+    283,
+    296,
+    297,
+    298,
+    299,
+    300,
+    302,
+    319,
+    320,
+    321,
+    332,
+    335
+   ],
+   "pruebas": [
+    {
+     "distancia_m": 0.75,
+     "pendiente": 0.95,
+     "n_aristas": 695,
+     "entre_niveles": false,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 1.1,
+     "pendiente": 0.95,
+     "n_aristas": 1666,
+     "entre_niveles": false,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 1.5,
+     "pendiente": 0.95,
+     "n_aristas": 2629,
+     "entre_niveles": false,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 1.1,
+     "pendiente": 1.25,
+     "n_aristas": 1666,
+     "entre_niveles": false,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 1.1,
+     "pendiente": 2.0,
+     "n_aristas": 1667,
+     "entre_niveles": true,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 1.1,
+     "pendiente": 4.0,
+     "n_aristas": 1667,
+     "entre_niveles": true,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 2.0,
+     "pendiente": 2.0,
+     "n_aristas": 4343,
+     "entre_niveles": true,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    }
+   ],
+   "distancia_minima_admitida_a_pendiente_095": {
+    "valor": 1.93501,
+    "unidad": "m",
+    "indices_del_enlace": [
+     940,
+     945
+    ],
+    "distancia_m": 1.935006,
+    "desnivel_m": 1.81,
+    "pendiente": 0.935397
+   },
+   "pendiente_minima_admitida_a_distancia_110": {
+    "valor": 1.64649,
+    "unidad": "m/m",
+    "indices_del_enlace": [
+     940,
+     948
+    ],
+    "distancia_m": 1.092627,
+    "desnivel_m": 1.799,
+    "pendiente": 1.646491
+   }
+  },
+  {
+   "radio_corredor_m": 2.5,
+   "separacion_huellas_m": 0.275,
+   "n": 227,
+   "origen": [
+    0,
+    1,
+    11,
+    13,
+    14,
+    984,
+    996,
+    997
+   ],
+   "destino": [
+    237,
+    259,
+    280,
+    281,
+    282,
+    283,
+    296,
+    297,
+    298,
+    299,
+    300,
+    302,
+    319,
+    320,
+    321,
+    332,
+    335
+   ],
+   "pruebas": [
+    {
+     "distancia_m": 0.75,
+     "pendiente": 0.95,
+     "n_aristas": 684,
+     "entre_niveles": false,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 1.1,
+     "pendiente": 0.95,
+     "n_aristas": 1633,
+     "entre_niveles": false,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 1.5,
+     "pendiente": 0.95,
+     "n_aristas": 2568,
+     "entre_niveles": false,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 1.1,
+     "pendiente": 1.25,
+     "n_aristas": 1633,
+     "entre_niveles": false,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 1.1,
+     "pendiente": 2.0,
+     "n_aristas": 1634,
+     "entre_niveles": true,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 1.1,
+     "pendiente": 4.0,
+     "n_aristas": 1634,
+     "entre_niveles": true,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 2.0,
+     "pendiente": 2.0,
+     "n_aristas": 4219,
+     "entre_niveles": true,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    }
+   ],
+   "distancia_minima_admitida_a_pendiente_095": {
+    "valor": 1.93501,
+    "unidad": "m",
+    "indices_del_enlace": [
+     940,
+     945
+    ],
+    "distancia_m": 1.935006,
+    "desnivel_m": 1.81,
+    "pendiente": 0.935397
+   },
+   "pendiente_minima_admitida_a_distancia_110": {
+    "valor": 1.64649,
+    "unidad": "m/m",
+    "indices_del_enlace": [
+     940,
+     948
+    ],
+    "distancia_m": 1.092627,
+    "desnivel_m": 1.799,
+    "pendiente": 1.646491
+   }
+  },
+  {
+   "radio_corredor_m": 3.5,
+   "separacion_huellas_m": 0.0,
+   "n": 251,
+   "origen": [
+    0,
+    1,
+    11,
+    13,
+    14,
+    984,
+    996,
+    997
+   ],
+   "destino": [
+    237,
+    259,
+    280,
+    281,
+    282,
+    283,
+    296,
+    297,
+    298,
+    299,
+    300,
+    302,
+    319,
+    320,
+    321,
+    332,
+    335
+   ],
+   "pruebas": [
+    {
+     "distancia_m": 0.75,
+     "pendiente": 0.95,
+     "n_aristas": 764,
+     "entre_niveles": false,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 1.1,
+     "pendiente": 0.95,
+     "n_aristas": 1842,
+     "entre_niveles": false,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 1.5,
+     "pendiente": 0.95,
+     "n_aristas": 2895,
+     "entre_niveles": false,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 1.1,
+     "pendiente": 1.25,
+     "n_aristas": 1842,
+     "entre_niveles": false,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 1.1,
+     "pendiente": 2.0,
+     "n_aristas": 1843,
+     "entre_niveles": true,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 1.1,
+     "pendiente": 4.0,
+     "n_aristas": 1843,
+     "entre_niveles": true,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 2.0,
+     "pendiente": 2.0,
+     "n_aristas": 4809,
+     "entre_niveles": true,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    }
+   ],
+   "distancia_minima_admitida_a_pendiente_095": {
+    "valor": 1.6894,
+    "unidad": "m",
+    "indices_del_enlace": [
+     925,
+     929
+    ],
+    "distancia_m": 1.689403,
+    "desnivel_m": 1.477,
+    "pendiente": 0.874273
+   },
+   "pendiente_minima_admitida_a_distancia_110": {
+    "valor": 1.64649,
+    "unidad": "m/m",
+    "indices_del_enlace": [
+     940,
+     948
+    ],
+    "distancia_m": 1.092627,
+    "desnivel_m": 1.799,
+    "pendiente": 1.646491
+   }
+  },
+  {
+   "radio_corredor_m": 3.5,
+   "separacion_huellas_m": 0.275,
+   "n": 248,
+   "origen": [
+    0,
+    1,
+    11,
+    13,
+    14,
+    984,
+    996,
+    997
+   ],
+   "destino": [
+    237,
+    259,
+    280,
+    281,
+    282,
+    283,
+    296,
+    297,
+    298,
+    299,
+    300,
+    302,
+    319,
+    320,
+    321,
+    332,
+    335
+   ],
+   "pruebas": [
+    {
+     "distancia_m": 0.75,
+     "pendiente": 0.95,
+     "n_aristas": 753,
+     "entre_niveles": false,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 1.1,
+     "pendiente": 0.95,
+     "n_aristas": 1809,
+     "entre_niveles": false,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 1.5,
+     "pendiente": 0.95,
+     "n_aristas": 2834,
+     "entre_niveles": false,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 1.1,
+     "pendiente": 1.25,
+     "n_aristas": 1809,
+     "entre_niveles": false,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 1.1,
+     "pendiente": 2.0,
+     "n_aristas": 1810,
+     "entre_niveles": true,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 1.1,
+     "pendiente": 4.0,
+     "n_aristas": 1810,
+     "entre_niveles": true,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    },
+    {
+     "distancia_m": 2.0,
+     "pendiente": 2.0,
+     "n_aristas": 4685,
+     "entre_niveles": true,
+     "control_este_superior": true,
+     "control_lateral_inferior": true
+    }
+   ],
+   "distancia_minima_admitida_a_pendiente_095": {
+    "valor": 1.6894,
+    "unidad": "m",
+    "indices_del_enlace": [
+     925,
+     929
+    ],
+    "distancia_m": 1.689403,
+    "desnivel_m": 1.477,
+    "pendiente": 0.874273
+   },
+   "pendiente_minima_admitida_a_distancia_110": {
+    "valor": 1.64649,
+    "unidad": "m/m",
+    "indices_del_enlace": [
+     940,
+     948
+    ],
+    "distancia_m": 1.092627,
+    "desnivel_m": 1.799,
+    "pendiente": 1.646491
+   }
+  }
+ ],
+ "portal": {
+  "xy_local_m": [
+   -89.2971,
+   31.9439
+  ],
+  "desde_giro_y_lateral_m": [
+   6.82594,
+   -0.935237
+  ],
+  "distancia_al_frente_0354_m": 0.788389,
+  "distancia_al_punto_R_m": 1.026886,
+  "region_de_3_por_095_m_proxima_al_portal": {
+   "clases": {
+    "4": 14
+   },
+   "indices": [
+    316,
+    317,
+    318,
+    333,
+    336,
+    337,
+    339,
+    352,
+    353,
+    354,
+    356,
+    367,
+    368,
+    369
+   ]
+  }
+ }
+}

@@ -1,0 +1,1111 @@
+{
+  "hz": 60,
+  "metodo": "Controlador de porte y transacción en copias de las posiciones 05 y 06. Tiempo JS en Node sin GPU ni dibujo del mapa.",
+  "partidas": {
+    "05_Camino_del_Trigo": "672c00c0176672f85e09b98c10706a3e04a5a6fde498574251b4d2dab9c1f4b5",
+    "06_Ultima_entrega": "ccfba0643d88530c02c2cb2749d8948b59688f0f161dbc06899ede43603a438f"
+  },
+  "tiempoJS_ms": {
+    "n": 6976,
+    "mediana": 0.20796,
+    "p95": 1.09471,
+    "p99": 11.38158,
+    "maximo": 158.86415,
+    "porcentajeSobre16_67": 0.74541
+  },
+  "casos": [
+    {
+      "accion": "cargarS1",
+      "anchoAlto": 1.77778,
+      "auxiliar": "corral",
+      "origen": [
+        10.345577262238296,
+        70.37711677148417
+      ],
+      "rumbo": -0.87543,
+      "duracion_s": 7.53702,
+      "muestras": 454,
+      "margen": 0.46,
+      "ruta": [
+        [
+          10.385676470020426,
+          72.98929531961143
+        ],
+        [
+          8.557483173434521,
+          71.3090607234389
+        ],
+        [
+          8.505840239168387,
+          70.62281513522694
+        ],
+        [
+          9.897043749414483,
+          69.62480551279452
+        ]
+      ],
+      "contactoPalmas": 772,
+      "puntosFuera5mm": 0,
+      "errorPalmas_mm": 0,
+      "contactoMalla_mm": {
+        "n": 194,
+        "min": -2.21975,
+        "mediana": -2.04081,
+        "max": -1.79016
+      },
+      "bloqueos": {
+        "saco": 0,
+        "cara": 0,
+        "palmas": 1,
+        "rayos": 228
+      },
+      "impedimentos": {
+        "Carro y pértigas": 1
+      },
+      "errorOrigen_mm": 0,
+      "errorDestino_mm": 0,
+      "sacoRecorrido_m": 8.06732,
+      "saltoSaco_mm": 54.94376,
+      "maxDerivaPie_mm": 0.00008,
+      "maxPenetracionPie_mm": 0,
+      "maxXproyectada": 0.17256,
+      "maxYproyectada": 0.73451,
+      "rayosCortados": 0,
+      "muestrasDentroDeMuro": 0,
+      "saltoCamara_mm": 49.62092,
+      "tiempoJS_ms": {
+        "crear": 101.32906,
+        "mediana": 0.30403,
+        "p95": 5.80077,
+        "p99": 19.01108,
+        "maximo": 158.86415,
+        "porcentajeSobre16_67": 1.54185
+      }
+    },
+    {
+      "accion": "cargarS1",
+      "anchoAlto": 1.77778,
+      "auxiliar": "mula",
+      "origen": [
+        10.345577262238296,
+        70.37711677148417
+      ],
+      "rumbo": -0.87543,
+      "duracion_s": 7.5383,
+      "muestras": 454,
+      "margen": 0.46,
+      "ruta": [
+        [
+          10.385676470020426,
+          72.98929531961143
+        ],
+        [
+          8.557483173434521,
+          71.3090607234389
+        ],
+        [
+          8.505840239168387,
+          70.62281513522694
+        ],
+        [
+          9.914276675174381,
+          69.64399262006464
+        ]
+      ],
+      "contactoPalmas": 772,
+      "puntosFuera5mm": 0,
+      "errorPalmas_mm": 0,
+      "contactoMalla_mm": {
+        "n": 194,
+        "min": -2.2343,
+        "mediana": -2.04081,
+        "max": -1.80809
+      },
+      "bloqueos": {
+        "saco": 0,
+        "cara": 0,
+        "palmas": 1,
+        "rayos": 228
+      },
+      "impedimentos": {
+        "Carro y pértigas": 1
+      },
+      "errorOrigen_mm": 0,
+      "errorDestino_mm": 0,
+      "sacoRecorrido_m": 8.06909,
+      "saltoSaco_mm": 55.44119,
+      "maxDerivaPie_mm": 0.00008,
+      "maxPenetracionPie_mm": 0,
+      "maxXproyectada": 0.17256,
+      "maxYproyectada": 0.73451,
+      "rayosCortados": 0,
+      "muestrasDentroDeMuro": 0,
+      "saltoCamara_mm": 49.88994,
+      "tiempoJS_ms": {
+        "crear": 120.65296,
+        "mediana": 0.33879,
+        "p95": 6.7172,
+        "p99": 26.7095,
+        "maximo": 34.18739,
+        "porcentajeSobre16_67": 1.32159
+      }
+    },
+    {
+      "accion": "cargarS2",
+      "anchoAlto": 1.77778,
+      "auxiliar": "corral",
+      "origen": [
+        10.345577262238296,
+        70.37711677148417
+      ],
+      "rumbo": -0.87543,
+      "duracion_s": 5.63571,
+      "muestras": 340,
+      "margen": 0.46,
+      "ruta": [
+        [
+          9.832983479103813,
+          72.99611802984062
+        ],
+        [
+          11.005391768332787,
+          70.95313704857912
+        ]
+      ],
+      "contactoPalmas": 544,
+      "puntosFuera5mm": 0,
+      "errorPalmas_mm": 0.00065,
+      "contactoMalla_mm": {
+        "n": 136,
+        "min": -2.36139,
+        "mediana": -2.04132,
+        "max": -1.84111
+      },
+      "bloqueos": {
+        "saco": 0,
+        "cara": 0,
+        "palmas": 2,
+        "rayos": 172
+      },
+      "impedimentos": {
+        "Carro y pértigas": 1,
+        "Lona móvil": 1
+      },
+      "errorOrigen_mm": 0,
+      "errorDestino_mm": 0,
+      "sacoRecorrido_m": 5.05207,
+      "saltoSaco_mm": 44.71398,
+      "maxDerivaPie_mm": 0.00028,
+      "maxPenetracionPie_mm": 0,
+      "maxXproyectada": 0.19384,
+      "maxYproyectada": 0.73451,
+      "rayosCortados": 0,
+      "muestrasDentroDeMuro": 0,
+      "saltoCamara_mm": 25.63236,
+      "tiempoJS_ms": {
+        "crear": 62.08203,
+        "mediana": 0.23441,
+        "p95": 4.905,
+        "p99": 24.29723,
+        "maximo": 40.16834,
+        "porcentajeSobre16_67": 1.17647
+      }
+    },
+    {
+      "accion": "cargarS2",
+      "anchoAlto": 1.77778,
+      "auxiliar": "mula",
+      "origen": [
+        10.345577262238296,
+        70.37711677148417
+      ],
+      "rumbo": -0.87543,
+      "duracion_s": 5.64239,
+      "muestras": 340,
+      "margen": 0.46,
+      "ruta": [
+        [
+          9.832983479103813,
+          72.99611802984062
+        ],
+        [
+          10.989601323372336,
+          70.93274634815977
+        ]
+      ],
+      "contactoPalmas": 544,
+      "puntosFuera5mm": 0,
+      "errorPalmas_mm": 0,
+      "contactoMalla_mm": {
+        "n": 136,
+        "min": -2.33276,
+        "mediana": -2.04149,
+        "max": -1.80977
+      },
+      "bloqueos": {
+        "saco": 0,
+        "cara": 0,
+        "palmas": 2,
+        "rayos": 172
+      },
+      "impedimentos": {
+        "Carro y pértigas": 1,
+        "Lona móvil": 1
+      },
+      "errorOrigen_mm": 0,
+      "errorDestino_mm": 0,
+      "sacoRecorrido_m": 5.05892,
+      "saltoSaco_mm": 44.53505,
+      "maxDerivaPie_mm": 0.00028,
+      "maxPenetracionPie_mm": 0,
+      "maxXproyectada": 0.19384,
+      "maxYproyectada": 0.73451,
+      "rayosCortados": 0,
+      "muestrasDentroDeMuro": 0,
+      "saltoCamara_mm": 25.49367,
+      "tiempoJS_ms": {
+        "crear": 44.55748,
+        "mediana": 0.19567,
+        "p95": 0.7277,
+        "p99": 12.78149,
+        "maximo": 22.45836,
+        "porcentajeSobre16_67": 0.58824
+      }
+    },
+    {
+      "accion": "descargarS1",
+      "anchoAlto": 1.77778,
+      "auxiliar": "mula",
+      "origen": [
+        29.239376506101692,
+        -38.57414892150116
+      ],
+      "rumbo": 4.72756,
+      "duracion_s": 7.96997,
+      "muestras": 480,
+      "margen": 0.46,
+      "ruta": [
+        [
+          29.24301888917237,
+          -39.439303795881
+        ],
+        [
+          30.264234625952852,
+          -39.579815781935146
+        ],
+        [
+          30.517240620209268,
+          -39.3836322788817
+        ],
+        [
+          30.541215356588925,
+          -37.80381418428488
+        ],
+        [
+          28.171,
+          -35.491
+        ]
+      ],
+      "contactoPalmas": 824,
+      "puntosFuera5mm": 0,
+      "errorPalmas_mm": 0,
+      "contactoMalla_mm": {
+        "n": 206,
+        "min": -2.25899,
+        "mediana": -2.04005,
+        "max": -1.79014
+      },
+      "bloqueos": {
+        "saco": 0,
+        "cara": 0,
+        "palmas": 1,
+        "rayos": 240
+      },
+      "impedimentos": {
+        "Puesto de Inés · ocho muescas": 1
+      },
+      "errorOrigen_mm": 0,
+      "errorDestino_mm": 0,
+      "sacoRecorrido_m": 8.79787,
+      "saltoSaco_mm": 48.38016,
+      "maxDerivaPie_mm": 0,
+      "maxPenetracionPie_mm": 0,
+      "maxXproyectada": 0.14884,
+      "maxYproyectada": 0.67876,
+      "rayosCortados": 0,
+      "muestrasDentroDeMuro": 0,
+      "saltoCamara_mm": 36.70234,
+      "tiempoJS_ms": {
+        "crear": 220.03843,
+        "mediana": 0.21712,
+        "p95": 4.67689,
+        "p99": 11.38158,
+        "maximo": 28.7216,
+        "porcentajeSobre16_67": 0.83333
+      }
+    },
+    {
+      "accion": "descargarS1",
+      "anchoAlto": 1.77778,
+      "auxiliar": "horno",
+      "origen": [
+        29.239376506101692,
+        -38.57414892150116
+      ],
+      "rumbo": 4.72756,
+      "duracion_s": 7.96674,
+      "muestras": 480,
+      "margen": 0.46,
+      "ruta": [
+        [
+          29.242821448345715,
+          -39.464831393392444
+        ],
+        [
+          30.264234625952852,
+          -39.579815781935146
+        ],
+        [
+          30.517240620209268,
+          -39.3836322788817
+        ],
+        [
+          30.541215356588925,
+          -37.80381418428488
+        ],
+        [
+          28.171,
+          -35.491
+        ]
+      ],
+      "contactoPalmas": 822,
+      "puntosFuera5mm": 0,
+      "errorPalmas_mm": 0,
+      "contactoMalla_mm": {
+        "n": 206,
+        "min": -2.25814,
+        "mediana": -2.04234,
+        "max": -1.7807
+      },
+      "bloqueos": {
+        "saco": 0,
+        "cara": 0,
+        "palmas": 1,
+        "rayos": 240
+      },
+      "impedimentos": {
+        "Puesto de Inés · ocho muescas": 1
+      },
+      "errorOrigen_mm": 0,
+      "errorDestino_mm": 0,
+      "sacoRecorrido_m": 8.77752,
+      "saltoSaco_mm": 47.49393,
+      "maxDerivaPie_mm": 0,
+      "maxPenetracionPie_mm": 0,
+      "maxXproyectada": 0.14884,
+      "maxYproyectada": 0.67876,
+      "rayosCortados": 0,
+      "muestrasDentroDeMuro": 0,
+      "saltoCamara_mm": 36.33017,
+      "tiempoJS_ms": {
+        "crear": 400.84813,
+        "mediana": 0.21812,
+        "p95": 1.28226,
+        "p99": 13.26678,
+        "maximo": 26.99775,
+        "porcentajeSobre16_67": 0.83333
+      }
+    },
+    {
+      "accion": "descargarS2",
+      "anchoAlto": 1.77778,
+      "auxiliar": "mula",
+      "origen": [
+        29.239376506101692,
+        -38.57414892150116
+      ],
+      "rumbo": 4.72756,
+      "duracion_s": 7.80831,
+      "muestras": 470,
+      "margen": 0.328,
+      "ruta": [
+        [
+          29.269269708119715,
+          -37.709502970784484
+        ],
+        [
+          27.431573410895183,
+          -37.7566234057148
+        ],
+        [
+          26.02,
+          -36.83
+        ],
+        [
+          25.399,
+          -35.831
+        ],
+        [
+          25.829,
+          -35.491
+        ]
+      ],
+      "contactoPalmas": 804,
+      "puntosFuera5mm": 0,
+      "errorPalmas_mm": 0,
+      "contactoMalla_mm": {
+        "n": 202,
+        "min": -2.25252,
+        "mediana": -2.03579,
+        "max": -1.78023
+      },
+      "bloqueos": {
+        "saco": 0,
+        "cara": 0,
+        "palmas": 1,
+        "rayos": 236
+      },
+      "impedimentos": {
+        "Puesto de Inés · ocho muescas": 1
+      },
+      "errorOrigen_mm": 0,
+      "errorDestino_mm": 0,
+      "sacoRecorrido_m": 7.86742,
+      "saltoSaco_mm": 36.96139,
+      "maxDerivaPie_mm": 0,
+      "maxPenetracionPie_mm": 0,
+      "maxXproyectada": 0.14724,
+      "maxYproyectada": 0.67876,
+      "rayosCortados": 0,
+      "muestrasDentroDeMuro": 0,
+      "saltoCamara_mm": 41.65288,
+      "tiempoJS_ms": {
+        "crear": 192.59074,
+        "mediana": 0.20679,
+        "p95": 0.67133,
+        "p99": 5.04212,
+        "maximo": 28.46177,
+        "porcentajeSobre16_67": 0.21277
+      }
+    },
+    {
+      "accion": "descargarS2",
+      "anchoAlto": 1.77778,
+      "auxiliar": "horno",
+      "origen": [
+        29.239376506101692,
+        -38.57414892150116
+      ],
+      "rumbo": 4.72756,
+      "duracion_s": 7.80856,
+      "muestras": 470,
+      "margen": 0.328,
+      "ruta": [
+        [
+          29.2698469746173,
+          -37.683981137367255
+        ],
+        [
+          27.431573410895183,
+          -37.7566234057148
+        ],
+        [
+          26.02,
+          -36.83
+        ],
+        [
+          25.399,
+          -35.831
+        ],
+        [
+          25.829,
+          -35.491
+        ]
+      ],
+      "contactoPalmas": 804,
+      "puntosFuera5mm": 0,
+      "errorPalmas_mm": 0,
+      "contactoMalla_mm": {
+        "n": 202,
+        "min": -2.26327,
+        "mediana": -2.03571,
+        "max": -1.78958
+      },
+      "bloqueos": {
+        "saco": 0,
+        "cara": 0,
+        "palmas": 1,
+        "rayos": 236
+      },
+      "impedimentos": {
+        "Puesto de Inés · ocho muescas": 1
+      },
+      "errorOrigen_mm": 0,
+      "errorDestino_mm": 0,
+      "sacoRecorrido_m": 7.86999,
+      "saltoSaco_mm": 37.29697,
+      "maxDerivaPie_mm": 0,
+      "maxPenetracionPie_mm": 0,
+      "maxXproyectada": 0.14724,
+      "maxYproyectada": 0.67876,
+      "rayosCortados": 0,
+      "muestrasDentroDeMuro": 0,
+      "saltoCamara_mm": 41.65355,
+      "tiempoJS_ms": {
+        "crear": 84.42111,
+        "mediana": 0.19886,
+        "p95": 0.36143,
+        "p99": 4.17092,
+        "maximo": 28.40014,
+        "porcentajeSobre16_67": 0.21277
+      }
+    },
+    {
+      "accion": "cargarS1",
+      "anchoAlto": 0.5625,
+      "auxiliar": "corral",
+      "origen": [
+        10.345577262238296,
+        70.37711677148417
+      ],
+      "rumbo": -0.87543,
+      "duracion_s": 7.53702,
+      "muestras": 454,
+      "margen": 0.46,
+      "ruta": [
+        [
+          10.385676470020426,
+          72.98929531961143
+        ],
+        [
+          8.557483173434521,
+          71.3090607234389
+        ],
+        [
+          8.505840239168387,
+          70.62281513522694
+        ],
+        [
+          9.897043749414483,
+          69.62480551279452
+        ]
+      ],
+      "contactoPalmas": 772,
+      "puntosFuera5mm": 0,
+      "errorPalmas_mm": 0,
+      "contactoMalla_mm": {
+        "n": 194,
+        "min": -2.21975,
+        "mediana": -2.04081,
+        "max": -1.79016
+      },
+      "bloqueos": {
+        "saco": 0,
+        "cara": 0,
+        "palmas": 1,
+        "rayos": 228
+      },
+      "impedimentos": {
+        "Carro y pértigas": 1
+      },
+      "errorOrigen_mm": 0,
+      "errorDestino_mm": 0,
+      "sacoRecorrido_m": 8.06732,
+      "saltoSaco_mm": 54.94376,
+      "maxDerivaPie_mm": 0.00008,
+      "maxPenetracionPie_mm": 0,
+      "maxXproyectada": 0.53273,
+      "maxYproyectada": 0.71991,
+      "rayosCortados": 0,
+      "muestrasDentroDeMuro": 0,
+      "saltoCamara_mm": 40.27578,
+      "tiempoJS_ms": {
+        "crear": 17.17812,
+        "mediana": 0.19967,
+        "p95": 0.80314,
+        "p99": 21.44356,
+        "maximo": 60.72473,
+        "porcentajeSobre16_67": 1.32159
+      }
+    },
+    {
+      "accion": "cargarS1",
+      "anchoAlto": 0.5625,
+      "auxiliar": "mula",
+      "origen": [
+        10.345577262238296,
+        70.37711677148417
+      ],
+      "rumbo": -0.87543,
+      "duracion_s": 7.5383,
+      "muestras": 454,
+      "margen": 0.46,
+      "ruta": [
+        [
+          10.385676470020426,
+          72.98929531961143
+        ],
+        [
+          8.557483173434521,
+          71.3090607234389
+        ],
+        [
+          8.505840239168387,
+          70.62281513522694
+        ],
+        [
+          9.914276675174381,
+          69.64399262006464
+        ]
+      ],
+      "contactoPalmas": 772,
+      "puntosFuera5mm": 0,
+      "errorPalmas_mm": 0,
+      "contactoMalla_mm": {
+        "n": 194,
+        "min": -2.2343,
+        "mediana": -2.04081,
+        "max": -1.80809
+      },
+      "bloqueos": {
+        "saco": 0,
+        "cara": 0,
+        "palmas": 1,
+        "rayos": 228
+      },
+      "impedimentos": {
+        "Carro y pértigas": 1
+      },
+      "errorOrigen_mm": 0,
+      "errorDestino_mm": 0,
+      "sacoRecorrido_m": 8.06909,
+      "saltoSaco_mm": 55.44119,
+      "maxDerivaPie_mm": 0.00008,
+      "maxPenetracionPie_mm": 0,
+      "maxXproyectada": 0.53273,
+      "maxYproyectada": 0.71991,
+      "rayosCortados": 0,
+      "muestrasDentroDeMuro": 0,
+      "saltoCamara_mm": 40.5426,
+      "tiempoJS_ms": {
+        "crear": 115.24503,
+        "mediana": 0.20039,
+        "p95": 0.36848,
+        "p99": 4.5353,
+        "maximo": 51.83459,
+        "porcentajeSobre16_67": 0.66079
+      }
+    },
+    {
+      "accion": "cargarS2",
+      "anchoAlto": 0.5625,
+      "auxiliar": "corral",
+      "origen": [
+        10.345577262238296,
+        70.37711677148417
+      ],
+      "rumbo": -0.87543,
+      "duracion_s": 5.63571,
+      "muestras": 340,
+      "margen": 0.46,
+      "ruta": [
+        [
+          9.832983479103813,
+          72.99611802984062
+        ],
+        [
+          11.005391768332787,
+          70.95313704857912
+        ]
+      ],
+      "contactoPalmas": 544,
+      "puntosFuera5mm": 0,
+      "errorPalmas_mm": 0.00065,
+      "contactoMalla_mm": {
+        "n": 136,
+        "min": -2.36139,
+        "mediana": -2.04132,
+        "max": -1.84111
+      },
+      "bloqueos": {
+        "saco": 0,
+        "cara": 0,
+        "palmas": 2,
+        "rayos": 172
+      },
+      "impedimentos": {
+        "Carro y pértigas": 1,
+        "Lona móvil": 1
+      },
+      "errorOrigen_mm": 0,
+      "errorDestino_mm": 0,
+      "sacoRecorrido_m": 5.05207,
+      "saltoSaco_mm": 44.71398,
+      "maxDerivaPie_mm": 0.00028,
+      "maxPenetracionPie_mm": 0,
+      "maxXproyectada": 0.59818,
+      "maxYproyectada": 0.71991,
+      "rayosCortados": 0,
+      "muestrasDentroDeMuro": 0,
+      "saltoCamara_mm": 28.35686,
+      "tiempoJS_ms": {
+        "crear": 6.92207,
+        "mediana": 0.19303,
+        "p95": 0.31146,
+        "p99": 4.28274,
+        "maximo": 24.62002,
+        "porcentajeSobre16_67": 0.58824
+      }
+    },
+    {
+      "accion": "cargarS2",
+      "anchoAlto": 0.5625,
+      "auxiliar": "mula",
+      "origen": [
+        10.345577262238296,
+        70.37711677148417
+      ],
+      "rumbo": -0.87543,
+      "duracion_s": 5.64239,
+      "muestras": 340,
+      "margen": 0.46,
+      "ruta": [
+        [
+          9.832983479103813,
+          72.99611802984062
+        ],
+        [
+          10.989601323372336,
+          70.93274634815977
+        ]
+      ],
+      "contactoPalmas": 544,
+      "puntosFuera5mm": 0,
+      "errorPalmas_mm": 0,
+      "contactoMalla_mm": {
+        "n": 136,
+        "min": -2.33276,
+        "mediana": -2.04149,
+        "max": -1.80977
+      },
+      "bloqueos": {
+        "saco": 0,
+        "cara": 0,
+        "palmas": 2,
+        "rayos": 172
+      },
+      "impedimentos": {
+        "Carro y pértigas": 1,
+        "Lona móvil": 1
+      },
+      "errorOrigen_mm": 0,
+      "errorDestino_mm": 0,
+      "sacoRecorrido_m": 5.05892,
+      "saltoSaco_mm": 44.53505,
+      "maxDerivaPie_mm": 0.00028,
+      "maxPenetracionPie_mm": 0,
+      "maxXproyectada": 0.59818,
+      "maxYproyectada": 0.71991,
+      "rayosCortados": 0,
+      "muestrasDentroDeMuro": 0,
+      "saltoCamara_mm": 28.35608,
+      "tiempoJS_ms": {
+        "crear": 5.37642,
+        "mediana": 0.19218,
+        "p95": 0.35573,
+        "p99": 4.60507,
+        "maximo": 18.69569,
+        "porcentajeSobre16_67": 0.29412
+      }
+    },
+    {
+      "accion": "descargarS1",
+      "anchoAlto": 0.5625,
+      "auxiliar": "mula",
+      "origen": [
+        29.239376506101692,
+        -38.57414892150116
+      ],
+      "rumbo": 4.72756,
+      "duracion_s": 7.96997,
+      "muestras": 480,
+      "margen": 0.46,
+      "ruta": [
+        [
+          29.24301888917237,
+          -39.439303795881
+        ],
+        [
+          30.264234625952852,
+          -39.579815781935146
+        ],
+        [
+          30.517240620209268,
+          -39.3836322788817
+        ],
+        [
+          30.541215356588925,
+          -37.80381418428488
+        ],
+        [
+          28.171,
+          -35.491
+        ]
+      ],
+      "contactoPalmas": 824,
+      "puntosFuera5mm": 0,
+      "errorPalmas_mm": 0,
+      "contactoMalla_mm": {
+        "n": 206,
+        "min": -2.25899,
+        "mediana": -2.04005,
+        "max": -1.79014
+      },
+      "bloqueos": {
+        "saco": 0,
+        "cara": 0,
+        "palmas": 1,
+        "rayos": 240
+      },
+      "impedimentos": {
+        "Puesto de Inés · ocho muescas": 1
+      },
+      "errorOrigen_mm": 0,
+      "errorDestino_mm": 0,
+      "sacoRecorrido_m": 8.79787,
+      "saltoSaco_mm": 48.38016,
+      "maxDerivaPie_mm": 0,
+      "maxPenetracionPie_mm": 0,
+      "maxXproyectada": 0.48132,
+      "maxYproyectada": 0.68886,
+      "rayosCortados": 0,
+      "muestrasDentroDeMuro": 0,
+      "saltoCamara_mm": 36.70234,
+      "tiempoJS_ms": {
+        "crear": 21.59928,
+        "mediana": 0.21289,
+        "p95": 0.88971,
+        "p99": 6.61432,
+        "maximo": 22.88473,
+        "porcentajeSobre16_67": 0.625
+      }
+    },
+    {
+      "accion": "descargarS1",
+      "anchoAlto": 0.5625,
+      "auxiliar": "horno",
+      "origen": [
+        29.239376506101692,
+        -38.57414892150116
+      ],
+      "rumbo": 4.72756,
+      "duracion_s": 7.96674,
+      "muestras": 480,
+      "margen": 0.46,
+      "ruta": [
+        [
+          29.242821448345715,
+          -39.464831393392444
+        ],
+        [
+          30.264234625952852,
+          -39.579815781935146
+        ],
+        [
+          30.517240620209268,
+          -39.3836322788817
+        ],
+        [
+          30.541215356588925,
+          -37.80381418428488
+        ],
+        [
+          28.171,
+          -35.491
+        ]
+      ],
+      "contactoPalmas": 822,
+      "puntosFuera5mm": 0,
+      "errorPalmas_mm": 0,
+      "contactoMalla_mm": {
+        "n": 206,
+        "min": -2.25814,
+        "mediana": -2.04234,
+        "max": -1.7807
+      },
+      "bloqueos": {
+        "saco": 0,
+        "cara": 0,
+        "palmas": 1,
+        "rayos": 240
+      },
+      "impedimentos": {
+        "Puesto de Inés · ocho muescas": 1
+      },
+      "errorOrigen_mm": 0,
+      "errorDestino_mm": 0,
+      "sacoRecorrido_m": 8.77752,
+      "saltoSaco_mm": 47.49393,
+      "maxDerivaPie_mm": 0,
+      "maxPenetracionPie_mm": 0,
+      "maxXproyectada": 0.47676,
+      "maxYproyectada": 0.68886,
+      "rayosCortados": 0,
+      "muestrasDentroDeMuro": 0,
+      "saltoCamara_mm": 36.33017,
+      "tiempoJS_ms": {
+        "crear": 47.75644,
+        "mediana": 0.20792,
+        "p95": 0.62786,
+        "p99": 4.42123,
+        "maximo": 28.53996,
+        "porcentajeSobre16_67": 0.625
+      }
+    },
+    {
+      "accion": "descargarS2",
+      "anchoAlto": 0.5625,
+      "auxiliar": "mula",
+      "origen": [
+        29.239376506101692,
+        -38.57414892150116
+      ],
+      "rumbo": 4.72756,
+      "duracion_s": 7.80831,
+      "muestras": 470,
+      "margen": 0.328,
+      "ruta": [
+        [
+          29.269269708119715,
+          -37.709502970784484
+        ],
+        [
+          27.431573410895183,
+          -37.7566234057148
+        ],
+        [
+          26.02,
+          -36.83
+        ],
+        [
+          25.399,
+          -35.831
+        ],
+        [
+          25.829,
+          -35.491
+        ]
+      ],
+      "contactoPalmas": 804,
+      "puntosFuera5mm": 0,
+      "errorPalmas_mm": 0,
+      "contactoMalla_mm": {
+        "n": 202,
+        "min": -2.25252,
+        "mediana": -2.03579,
+        "max": -1.78023
+      },
+      "bloqueos": {
+        "saco": 1,
+        "cara": 0,
+        "palmas": 8,
+        "rayos": 236
+      },
+      "impedimentos": {
+        "Puesto de Inés · ocho muescas": 9
+      },
+      "errorOrigen_mm": 0,
+      "errorDestino_mm": 0,
+      "sacoRecorrido_m": 7.86742,
+      "saltoSaco_mm": 36.96139,
+      "maxDerivaPie_mm": 0,
+      "maxPenetracionPie_mm": 0,
+      "maxXproyectada": 0.4376,
+      "maxYproyectada": 0.68886,
+      "rayosCortados": 0,
+      "muestrasDentroDeMuro": 0,
+      "saltoCamara_mm": 31.89454,
+      "tiempoJS_ms": {
+        "crear": 24.1712,
+        "mediana": 0.19851,
+        "p95": 0.42765,
+        "p99": 7.48728,
+        "maximo": 26.49165,
+        "porcentajeSobre16_67": 0.6383
+      }
+    },
+    {
+      "accion": "descargarS2",
+      "anchoAlto": 0.5625,
+      "auxiliar": "horno",
+      "origen": [
+        29.239376506101692,
+        -38.57414892150116
+      ],
+      "rumbo": 4.72756,
+      "duracion_s": 7.80856,
+      "muestras": 470,
+      "margen": 0.328,
+      "ruta": [
+        [
+          29.2698469746173,
+          -37.683981137367255
+        ],
+        [
+          27.431573410895183,
+          -37.7566234057148
+        ],
+        [
+          26.02,
+          -36.83
+        ],
+        [
+          25.399,
+          -35.831
+        ],
+        [
+          25.829,
+          -35.491
+        ]
+      ],
+      "contactoPalmas": 804,
+      "puntosFuera5mm": 0,
+      "errorPalmas_mm": 0,
+      "contactoMalla_mm": {
+        "n": 202,
+        "min": -2.26327,
+        "mediana": -2.03571,
+        "max": -1.78958
+      },
+      "bloqueos": {
+        "saco": 1,
+        "cara": 0,
+        "palmas": 9,
+        "rayos": 236
+      },
+      "impedimentos": {
+        "Cabeza y tocado": 1,
+        "Puesto de Inés · ocho muescas": 9
+      },
+      "errorOrigen_mm": 0,
+      "errorDestino_mm": 0,
+      "sacoRecorrido_m": 7.86999,
+      "saltoSaco_mm": 37.29697,
+      "maxDerivaPie_mm": 0,
+      "maxPenetracionPie_mm": 0,
+      "maxXproyectada": 0.43223,
+      "maxYproyectada": 0.68886,
+      "rayosCortados": 0,
+      "muestrasDentroDeMuro": 0,
+      "saltoCamara_mm": 32.05355,
+      "tiempoJS_ms": {
+        "crear": 23.91137,
+        "mediana": 0.20024,
+        "p95": 0.42771,
+        "p99": 4.95865,
+        "maximo": 30.52258,
+        "porcentajeSobre16_67": 0.42553
+      }
+    }
+  ]
+}

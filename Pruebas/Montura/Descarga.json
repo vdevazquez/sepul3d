@@ -1,0 +1,52 @@
+{
+  "archivo": "Montura.zip",
+  "bytes": 8774389,
+  "sha256": "38bee8e3ab5867d1e8373b4182d0aae07c2f1728ba2c717a72e488916b00b20d",
+  "archivos": [
+    {
+      "nombre": "Montar.html",
+      "bytes": 12353766,
+      "sha256": "165307cd859471b273d18d0d10fcb0e2962b047b95784651d12e4b434f01519c"
+    },
+    {
+      "nombre": "MONTAR.txt",
+      "bytes": 3076,
+      "sha256": "19d03eaced61d66fb317037f61071e069bfc922691bbc3bf7dd47a519af0f771"
+    },
+    {
+      "nombre": "FUENTES.txt",
+      "bytes": 3049,
+      "sha256": "400115b0381da5f1b23fe594b5f5ca30d96cdeb14099fc8f7c9cff14f7a7caef"
+    },
+    {
+      "nombre": "THREE-LICENSE.txt",
+      "bytes": 1081,
+      "sha256": "4c40a1ef62450b857c3b2aaf294936304cd552d965fbcd9d32d4c5bcf4ba4454"
+    },
+    {
+      "nombre": "FZSTD-LICENSE.txt",
+      "bytes": 1069,
+      "sha256": "62249119bb7df6e54300f37a37145c26a6d4420410aac8881a119c5b427cf751"
+    },
+    {
+      "nombre": "Datos_OSM/Calles_OSM.json",
+      "bytes": 47643,
+      "sha256": "88e05e3684408baacef68416c66cb259e4b17b65622bea66aaa7f6bf10168d7c"
+    },
+    {
+      "nombre": "Datos_OSM/Hitos_OSM.json",
+      "bytes": 528,
+      "sha256": "100daf446ee9e3d57286b9dd01a4b2c10d59b761c3c556b9856a0d6b6dbd34f7"
+    },
+    {
+      "nombre": "Datos_OSM/Atributos_OSM.json",
+      "bytes": 75825,
+      "sha256": "e2b070b491452ce3cd77f43bdb8e5d3080592f600f950d38f2d23791c4df535a"
+    },
+    {
+      "nombre": "Fuentes_web.json",
+      "bytes": 5448,
+      "sha256": "389b9cb773fd81c830601168f9a3bb0eb9e0f1ce16b28a75ba6fa4385e70a14e"
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+ "25": {
+  "sha256": "a6ab32c0ca64859f4c03467d49c8e28b7c4e7be5957e342a207ed624fd9705b0",
+  "lineas": {
+   "0": {
+    "x": [
+     110,
+     375
+    ],
+    "ordenada_x240": 654.370154,
+    "pendiente": -0.01652352,
+    "signo": 1,
+    "perfiles": 301,
+    "mediana_error_px": 0.4254
+   },
+   "1": {
+    "x": [
+     110,
+     374
+    ],
+    "ordenada_x240": 643.298401,
+    "pendiente": 0.00519293,
+    "signo": -1,
+    "perfiles": 335,
+    "mediana_error_px": 0.15633
+   },
+   "2": {
+    "x": [
+     117,
+     369
+    ],
+    "ordenada_x240": 630.758953,
+    "pendiente": 0.01779895,
+    "signo": -1,
+    "perfiles": 319,
+    "mediana_error_px": 0.32706
+   },
+   "3": {
+    "x": [
+     135,
+     359
+    ],
+    "ordenada_x240": 619.735056,
+    "pendiente": 0.02803866,
+    "signo": -1,
+    "perfiles": 275,
+    "mediana_error_px": 0.29585
+   },
+   "4": {
+    "x": [
+     153,
+     324
+    ],
+    "ordenada_x240": 609.154861,
+    "pendiente": 0.03637689,
+    "signo": -1,
+    "perfiles": 216,
+    "mediana_error_px": 0.16997
+   },
+   "5": {
+    "x": [
+     169,
+     310
+    ],
+    "ordenada_x240": 599.412099,
+    "pendiente": 0.04882575,
+    "signo": -1,
+    "perfiles": 171,
+    "mediana_error_px": 0.14977
+   },
+   "6": {
+    "x": [
+     180,
+     300
+    ],
+    "ordenada_x240": 589.07558,
+    "pendiente": 0.05270794,
+    "signo": 1,
+    "perfiles": 141,
+    "mediana_error_px": 0.09543
+   },
+   "7": {
+    "x": [
+     180,
+     299
+    ],
+    "ordenada_x240": 586.001674,
+    "pendiente": 0.04760823,
+    "signo": 1,
+    "perfiles": 143,
+    "mediana_error_px": 0.08701
+   }
+  }
+ },
+ "28": {
+  "sha256": "c68c9884edfd29ba3e711e71bfa93807e9d294ce9457fc84adeaedff1f6da698",
+  "lineas": {
+   "0": {
+    "x": [
+     247,
+     357
+    ],
+    "ordenada_x240": 618.776379,
+    "pendiente": 0.03929567,
+    "signo": 1,
+    "perfiles": 114,
+    "mediana_error_px": 0.15474
+   },
+   "1": {
+    "x": [
+     244,
+     350
+    ],
+    "ordenada_x240": 611.28324,
+    "pendiente": 0.04083789,
+    "signo": -1,
+    "perfiles": 135,
+    "mediana_error_px": 0.10474
+   },
+   "2": {
+    "x": [
+     244,
+     345
+    ],
+    "ordenada_x240": 602.972525,
+    "pendiente": 0.05087437,
+    "signo": -1,
+    "perfiles": 128,
+    "mediana_error_px": 0.16544
+   },
+   "3": {
+    "x": [
+     244,
+     338
+    ],
+    "ordenada_x240": 595.256061,
+    "pendiente": 0.05995082,
+    "signo": -1,
+    "perfiles": 118,
+    "mediana_error_px": 0.12002
+   },
+   "4": {
+    "x": [
+     244,
+     308
+    ],
+    "ordenada_x240": 588.494461,
+    "pendiente": 0.06054025,
+    "signo": -1,
+    "perfiles": 76,
+    "mediana_error_px": 0.16671
+   },
+   "5": {
+    "x": [
+     244,
+     300
+    ],
+    "ordenada_x240": 581.620431,
+    "pendiente": 0.0699232,
+    "signo": -1,
+    "perfiles": 65,
+    "mediana_error_px": 0.15277
+   },
+   "6": {
+    "x": [
+     244,
+     291
+    ],
+    "ordenada_x240": 574.048938,
+    "pendiente": 0.07472335,
+    "signo": 1,
+    "perfiles": 60,
+    "mediana_error_px": 0.07086
+   },
+   "7": {
+    "x": [
+     246,
+     290
+    ],
+    "ordenada_x240": 572.475919,
+    "pendiente": 0.06394922,
+    "signo": 1,
+    "perfiles": 48,
+    "mediana_error_px": 0.0773
+   }
+  }
+ },
+ "41": {
+  "sha256": "b64abd40bdbfb2b4ea5c38e89dd71c4958251dfc8dc2fe856b82cda30846047c",
+  "lineas": {
+   "1": {
+    "x": [
+     142,
+     365
+    ],
+    "ordenada_x240": 533.74194,
+    "pendiente": 0.01727903,
+    "signo": -1,
+    "perfiles": 356,
+    "mediana_error_px": 0.16914
+   },
+   "2": {
+    "x": [
+     145,
+     358
+    ],
+    "ordenada_x240": 523.578999,
+    "pendiente": 0.02982032,
+    "signo": -1,
+    "perfiles": 336,
+    "mediana_error_px": 0.26297
+   },
+   "3": {
+    "x": [
+     145,
+     351
+    ],
+    "ordenada_x240": 514.084433,
+    "pendiente": 0.03502068,
+    "signo": -1,
+    "perfiles": 309,
+    "mediana_error_px": 0.20964
+   },
+   "4": {
+    "x": [
+     164,
+     320
+    ],
+    "ordenada_x240": 504.937675,
+    "pendiente": 0.0471215,
+    "signo": -1,
+    "perfiles": 214,
+    "mediana_error_px": 0.1106
+   },
+   "5": {
+    "x": [
+     180,
+     306
+    ],
+    "ordenada_x240": 496.509785,
+    "pendiente": 0.05725548,
+    "signo": -1,
+    "perfiles": 201,
+    "mediana_error_px": 0.14883
+   },
+   "6": {
+    "x": [
+     187,
+     292
+    ],
+    "ordenada_x240": 487.72565,
+    "pendiente": 0.05871516,
+    "signo": 1,
+    "perfiles": 158,
+    "mediana_error_px": 0.06286
+   }
+  }
+ }
+}

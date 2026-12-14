@@ -1,0 +1,96 @@
+{
+  "firma": "ab8f30b7d6dfcc73ed06080255fdcf232938e7554cbf93eb681d9f32716e10a6",
+  "registros": [
+    {
+      "toma": "C77",
+      "luz": "540",
+      "h": "78.384",
+      "estado": "Mismo suelo · LiDAR 2025 + MDT05   /   37 de 37 modelos",
+      "pie": "437291.90 E · 4572066.05 N · 976.73 m suelo   /   20 mm   /   Ojo a 1,65 m",
+      "cambio_mayor_8_sobre_255_pct": 44.808
+    },
+    {
+      "toma": "C75",
+      "luz": "540",
+      "h": "79.05208",
+      "estado": "Mismo suelo · LiDAR 2025 + MDT05   /   37 de 37 modelos",
+      "pie": "437290.18 E · 4572013.31 N · 977.40 m suelo   /   22 mm   /   Ojo a 1,65 m",
+      "cambio_mayor_8_sobre_255_pct": 69.581
+    },
+    {
+      "toma": "C74",
+      "luz": "540",
+      "h": "78.76536029052734",
+      "estado": "Mismo suelo · LiDAR 2025 + MDT05   /   37 de 37 modelos",
+      "pie": "437288.87 E · 4572011.23 N · 977.12 m suelo   /   23.8 mm   /   Ojo a 1,65 m",
+      "cambio_mayor_8_sobre_255_pct": 78.308
+    },
+    {
+      "toma": "C73",
+      "luz": "540",
+      "h": "78.84656000000001",
+      "estado": "Mismo suelo · LiDAR 2025 + MDT05   /   37 de 37 modelos",
+      "pie": "437291.90 E · 4572014.00 N · 977.20 m suelo   /   21.483 mm   /   Ojo a 1,65 m",
+      "cambio_mayor_8_sobre_255_pct": 86.586
+    },
+    {
+      "toma": "C24",
+      "luz": "540",
+      "h": "80.8822",
+      "estado": "Mismo suelo · LiDAR 2025 + MDT05   /   37 de 37 modelos",
+      "pie": "437312.87 E · 4572021.03 N · 979.23 m suelo   /   24 mm   /   Ojo a 1,65 m",
+      "cambio_mayor_8_sobre_255_pct": 74.024
+    },
+    {
+      "toma": "C32",
+      "luz": "540",
+      "h": "90.80600000000001",
+      "estado": "Mismo suelo · LiDAR 2025 + MDT05   /   37 de 37 modelos",
+      "pie": "437258.09 E · 4572055.39 N · 989.16 m suelo   /   22 mm   /   Ojo a 1,65 m",
+      "cambio_mayor_8_sobre_255_pct": 60.782
+    },
+    {
+      "toma": "C45",
+      "luz": "540",
+      "h": "80.89404",
+      "estado": "Mismo suelo · LiDAR 2025 + MDT05   /   37 de 37 modelos",
+      "pie": "437335.77 E · 4572015.63 N · 979.24 m suelo   /   23 mm   /   Ojo a 1,65 m",
+      "cambio_mayor_8_sobre_255_pct": 86.17
+    },
+    {
+      "toma": "C59",
+      "luz": "540",
+      "h": "81.02486000000002",
+      "estado": "Mismo suelo · LiDAR 2025 + MDT05   /   37 de 37 modelos",
+      "pie": "437325.41 E · 4572029.34 N · 979.37 m suelo   /   24 mm   /   Ojo a 1,65 m",
+      "cambio_mayor_8_sobre_255_pct": 86.276
+    },
+    {
+      "toma": "C18",
+      "luz": "540",
+      "h": "81.02000000000001",
+      "estado": "Mismo suelo · LiDAR 2025 + MDT05   /   37 de 37 modelos",
+      "pie": "437323.90 E · 4572022.80 N · 979.37 m suelo   /   26 mm   /   Ojo a 1,65 m",
+      "cambio_mayor_8_sobre_255_pct": 75.694
+    },
+    {
+      "toma": "C14",
+      "luz": "540",
+      "h": "97.916982",
+      "estado": "Mismo suelo · LiDAR 2025 + MDT05   /   37 de 37 modelos",
+      "pie": "437233.61 E · 4572077.19 N · 996.27 m suelo   /   26 mm   /   Ojo a 1,65 m",
+      "cambio_mayor_8_sobre_255_pct": 57.768
+    }
+  ],
+  "comprobaciones": [
+    "acceso desde el mapa",
+    "ida y vuelta",
+    "cambio de vista",
+    "divisor por puntero y C",
+    "luz a mediodía",
+    "descarga PNG",
+    "barras en 390 × 844",
+    "sin cambio de posición, tiempo ni estado del relato"
+  ],
+  "navegador": "156.0.8078.79"
+}

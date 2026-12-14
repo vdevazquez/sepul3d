@@ -1,0 +1,249 @@
+{
+  "sistema": "EPSG:25830 trasladado. Metros. E − 437250, N − 4572050, H − 900.",
+  "estadisticos": "Todos los grupos de cuatro números corresponden a mínimo, mediana, percentil 95 y máximo.",
+  "limites": "13/09/2025. Ventanas exploratorias elegidas sobre la misma nube empleada para interpretar los aleros y el balcón. La distancia mínima a la superficie del GLB no estima la precisión de las fachadas. La fotografía tampoco es un control de campo independiente.",
+  "referencia": "Benjamín Núñez González, 02/07/2016, CC BY-SA 4.0, ver Fotografias.csv. Focal y pose en Geometria/control_carcel.json, 1280 × 960 píxeles.",
+  "credito": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Dirección General del Catastro, 40227, producto derivado sin carácter oficial.",
+  "huellas_sha256": {
+    "Encuentro_Trigo7": "1c8230ac7ca0dedb9e2b684e2ec390a38716085103f31d59e92308b7b6bd9b86",
+    "Esquina25": "ab9be798a0c3389b21d52070729c0d01ca685a1fe887bb7093cd8a95d8df30e8",
+    "Carcel": "5621bece8bfd937067dba5708ebd8dca6be983d0a47dfee3337b95937d2ab8f9",
+    "Castillo": "babda45314f93c771defc7a48fb05ee3aa5e94b189faacbe01359e9e43a4ed8a"
+  },
+  "triangulos": 25028,
+  "area_minima_m2": 1.5643308870494366e-08,
+  "portal_en_glb": false,
+  "F0542_30": {
+    "inicio_xy_m": [
+      33.98,
+      -32.56
+    ],
+    "fin_xy_m": [
+      39.53,
+      -28.32
+    ],
+    "ancho_m": 6.98428,
+    "z_suelo_extremos_m": [
+      77.2668,
+      77.8664
+    ],
+    "desnivel_extremos_m": 0.5996,
+    "alero": {
+      "n": 11,
+      "z_m": [
+        87.823,
+        87.961,
+        87.9905,
+        88.001
+      ],
+      "distancia_3d_m": [
+        0.0003,
+        0.0149,
+        0.0517,
+        0.0539
+      ],
+      "abscisa_m": [
+        0.5067,
+        2.7952,
+        4.7699,
+        4.9025
+      ]
+    },
+    "fachada_entre_78_y_87_m": 0,
+    "punto_direccion": {
+      "longitud_en_fachada_m": 5.4438,
+      "distancia_al_muro_m": 1.0945,
+      "advertencia": "Es una dirección. La posición longitudinal orienta el estudio del acceso. No determina los bordes, la profundidad ni la cota del umbral."
+    },
+    "foto_2016": [
+      {
+        "id": "apoyo del farol",
+        "local_xyz_m": [
+          34.16416,
+          -32.53256,
+          81.224
+        ],
+        "lectura_px": [
+          1066,
+          614
+        ],
+        "estimacion_px": [
+          1066.69,
+          614.03
+        ],
+        "diferencia_px": 0.69,
+        "variacion_max_focal_5pct_px": 6.14
+      },
+      {
+        "id": "cuerpo del farol",
+        "local_xyz_m": [
+          34.64011,
+          -33.15556,
+          81.654
+        ],
+        "lectura_px": [
+          1098,
+          594
+        ],
+        "estimacion_px": [
+          1098.83,
+          594.15
+        ],
+        "diferencia_px": 0.84,
+        "variacion_max_focal_5pct_px": 5.92
+      },
+      {
+        "id": "bajante en sombra",
+        "local_xyz_m": [
+          36.56501,
+          -30.79278,
+          86.203
+        ],
+        "lectura_px": [
+          1069,
+          435
+        ],
+        "estimacion_px": [
+          1071.73,
+          445.23
+        ],
+        "diferencia_px": 10.59,
+        "variacion_max_focal_5pct_px": 4.5
+      },
+      {
+        "id": "canto de la esquina de piedra",
+        "local_xyz_m": [
+          34.10589,
+          -32.54688,
+          85.846
+        ],
+        "lectura_px": [
+          1036,
+          432
+        ],
+        "estimacion_px": [
+          1043.16,
+          434.82
+        ],
+        "diferencia_px": 7.69,
+        "variacion_max_focal_5pct_px": 3.63
+      },
+      {
+        "id": "hipótesis de barandilla, solo colección 03",
+        "local_xyz_m": [
+          38.6636,
+          -29.72311,
+          81.718
+        ],
+        "lectura_px": [
+          1122,
+          606
+        ],
+        "estimacion_px": [
+          1124.55,
+          607.71
+        ],
+        "diferencia_px": 3.07,
+        "variacion_max_focal_5pct_px": 7.61
+      }
+    ]
+  },
+  "F0747_0_y_F0748_8": {
+    "inicio_xy_m": [
+      43.55,
+      -35.08
+    ],
+    "fin_xy_m": [
+      51.54,
+      -38.93
+    ],
+    "ancho_m": 8.86919,
+    "z_suelo_extremos_m": [
+      77.5524,
+      74.3518
+    ],
+    "desnivel_extremos_m": -3.2006,
+    "alero": {
+      "n": 20,
+      "z_m": [
+        85.37,
+        85.4465,
+        85.502,
+        85.502
+      ],
+      "distancia_3d_m": [
+        0.0012,
+        0.0164,
+        0.0409,
+        0.0677
+      ],
+      "distancia_a_Esquina25_sin_testero_m": [
+        0.0265,
+        0.085,
+        0.1932,
+        0.2034
+      ]
+    },
+    "tablero_alto": {
+      "n": 10,
+      "z_m": [
+        82.683,
+        82.7965,
+        82.8927,
+        82.921
+      ],
+      "distancia_3d_m": [
+        0.003,
+        0.0095,
+        0.0587,
+        0.087
+      ],
+      "distancia_a_Esquina25_sin_testero_m": [
+        0.1376,
+        0.7092,
+        0.8914,
+        0.9266
+      ],
+      "abscisa_m": [
+        0.1263,
+        4.6654,
+        7.2552,
+        7.5215
+      ],
+      "vuelo_m": [
+        0.1378,
+        0.7104,
+        0.8938,
+        0.9287
+      ]
+    },
+    "indicios_inferiores": {
+      "n": 2,
+      "z_m": [
+        79.054,
+        79.056,
+        79.0578,
+        79.058
+      ],
+      "distancia_3d_m": [
+        0.0248,
+        0.0934,
+        0.1552,
+        0.162
+      ],
+      "distancia_a_Esquina25_sin_testero_m": [
+        0.011,
+        0.0592,
+        0.1026,
+        0.1074
+      ]
+    },
+    "muestreo_vertices_holgura_vertical_mas_025_m": 3.121
+  },
+  "F0541": {
+    "arista_0": "Tramo compartido con F0543-00-003. Datos insuficientes para interpretar huecos en la medianera.",
+    "longitud_m": 3.2925,
+    "desviacion_DGC_m": 0.0,
+    "arista_5": "Ya cubierta por Carcel_ensayo."
+  }
+}

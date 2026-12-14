@@ -1,0 +1,5078 @@
+{
+  "metodo": "comienzo, World, 60 Hz. La espera es tiempo simulado sin pulsar teclas. Las conversaciones no consumen tiempo de mundo.",
+  "hz": 60,
+  "archivos": {
+    "motor.js": "42b6425ea021ef7c3660d4f3e7f72e135482c3476b99aa5c493cb7346f9fd94a",
+    "mision.js": "a4723764d8f63446e66b860deff365364b4d896eb72ca29c8b26ddcb7bfce350",
+    "mision.json": "fa117bab5bf9e697d7eab6359ee02de1fc5d51a309b00122202e8ba2195e6bb7",
+    "geo.js": "dccaca20e3b39eeead5ee278cca78f8091da8e16654ffcc5e966d46d8845bd3e",
+    "llegada.js": "a7d5aac54fba5982665f339ba72d5807cb43eb09616a0e788a06aa92fc3d8e9b",
+    "borde.js": "47cb5f48dc9a297d23f77d58b7660282231140f503fd94c2c946d0aa8ed46405",
+    "transeuntes.js": "55ef779dc706d919c836572458634e1d7c5145f6897e4f3454d1109f4799cfaa",
+    "canon.mjs": "7cc936cce35bd98cba993ad45419be26a7f2762bf93b2366b2aa5ad94d811652"
+  },
+  "casos": [
+    {
+      "inicio": "ramal",
+      "investigacion": {
+        "distancia": 631.7747888584953,
+        "conCarga": 0,
+        "recargas": [
+          {
+            "paso": 180,
+            "rev": 0,
+            "sha256": "315b31d02d0bfb4299f9b36c65f5c863957fa9d25bb56cdf88cffad5810e8605"
+          },
+          {
+            "paso": 480,
+            "rev": 1,
+            "sha256": "ec111c5e3eff2044b5ec1c1334340ef7ed80a0d8cdc99c802d0b84cd2db02b4d"
+          }
+        ],
+        "acciones": [
+          {
+            "entrada": "mula.tomar",
+            "paso": 480,
+            "opciones": [
+              "tomar",
+              "cubierta"
+            ],
+            "rev": 1,
+            "dia": 1,
+            "minuto": 543.76
+          },
+          {
+            "entrada": "grano.rastro",
+            "paso": 480,
+            "opciones": [
+              "rastro"
+            ],
+            "rev": 2,
+            "dia": 1,
+            "minuto": 543.76
+          },
+          {
+            "entrada": "mula.soltar",
+            "paso": 1115,
+            "opciones": [
+              "soltar",
+              "cubierta"
+            ],
+            "rev": 3,
+            "dia": 1,
+            "minuto": 548.7342
+          },
+          {
+            "entrada": "ines.horno",
+            "paso": 1193,
+            "opciones": [
+              "ocho",
+              "leerOcho",
+              "horno"
+            ],
+            "rev": 4,
+            "dia": 1,
+            "minuto": 549.3452
+          },
+          {
+            "entrada": "escena.ocho",
+            "paso": 1193,
+            "opciones": [
+              "ocho",
+              "volver"
+            ],
+            "rev": 5,
+            "dia": 1,
+            "minuto": 549.3452
+          },
+          {
+            "entrada": "escena.volver",
+            "paso": 1193,
+            "opciones": [
+              "volver"
+            ],
+            "rev": 6,
+            "dia": 1,
+            "minuto": 549.3452
+          },
+          {
+            "entrada": "huellas.seguir",
+            "paso": 2261,
+            "opciones": [
+              "seguir"
+            ],
+            "rev": 7,
+            "dia": 1,
+            "minuto": 557.7112
+          },
+          {
+            "entrada": "martin.permiso",
+            "paso": 2621,
+            "opciones": [
+              "permiso"
+            ],
+            "rev": 8,
+            "dia": 1,
+            "minuto": 560.5312
+          },
+          {
+            "entrada": "corral.marca",
+            "paso": 6550,
+            "opciones": [
+              "marca"
+            ],
+            "rev": 9,
+            "dia": 1,
+            "minuto": 591.3083
+          },
+          {
+            "entrada": "cuenta.seis",
+            "paso": 7490,
+            "opciones": [
+              "seis",
+              "aro",
+              "molino"
+            ],
+            "rev": 10,
+            "dia": 1,
+            "minuto": 598.6717
+          },
+          {
+            "entrada": "cuenta.comparar",
+            "paso": 7490,
+            "opciones": [
+              "comparar",
+              "aro",
+              "molino"
+            ],
+            "rev": 11,
+            "dia": 1,
+            "minuto": 598.6717
+          },
+          {
+            "entrada": "domingo.molino",
+            "paso": 7540,
+            "opciones": [
+              "molino"
+            ],
+            "rev": 12,
+            "dia": 1,
+            "minuto": 599.0633
+          },
+          {
+            "entrada": "escena.aro",
+            "paso": 7540,
+            "opciones": [
+              "aro",
+              "reparacion",
+              "volver"
+            ],
+            "rev": 13,
+            "dia": 1,
+            "minuto": 599.0633
+          },
+          {
+            "entrada": "escena.volver",
+            "paso": 7540,
+            "opciones": [
+              "reparacion",
+              "volver"
+            ],
+            "rev": 14,
+            "dia": 1,
+            "minuto": 599.0633
+          },
+          {
+            "entrada": "domingo.admitir",
+            "paso": 7540,
+            "opciones": [
+              "molino",
+              "admitir"
+            ],
+            "rev": 15,
+            "dia": 1,
+            "minuto": 599.0633
+          },
+          {
+            "entrada": "lope.acusar",
+            "paso": 8439,
+            "opciones": [
+              "acusar",
+              "callar"
+            ],
+            "rev": 16,
+            "dia": 1,
+            "minuto": 606.1055
+          },
+          {
+            "entrada": "yusuf.reparacion",
+            "paso": 12493,
+            "opciones": [
+              "reparacion"
+            ],
+            "rev": 17,
+            "dia": 1,
+            "minuto": 637.8618
+          },
+          {
+            "entrada": "sancha.ayuda",
+            "paso": 17279,
+            "opciones": [
+              "ayuda"
+            ],
+            "rev": 18,
+            "dia": 1,
+            "minuto": 675.3522
+          },
+          {
+            "entrada": "oveja1.reunir",
+            "paso": 17654,
+            "opciones": [
+              "reunir"
+            ],
+            "rev": 19,
+            "dia": 1,
+            "minuto": 678.2897
+          },
+          {
+            "entrada": "oveja2.reunir",
+            "paso": 17969,
+            "opciones": [
+              "reunir"
+            ],
+            "rev": 20,
+            "dia": 1,
+            "minuto": 680.7572
+          },
+          {
+            "entrada": "oveja3.reunir",
+            "paso": 18378,
+            "opciones": [
+              "reunir"
+            ],
+            "rev": 21,
+            "dia": 1,
+            "minuto": 683.961
+          },
+          {
+            "entrada": "sancha.testigo",
+            "paso": 19203,
+            "opciones": [
+              "testigo"
+            ],
+            "rev": 22,
+            "dia": 1,
+            "minuto": 690.4235
+          },
+          {
+            "entrada": "martin.confesion",
+            "paso": 23964,
+            "opciones": [
+              "confesion"
+            ],
+            "rev": 23,
+            "dia": 1,
+            "minuto": 727.718
+          },
+          {
+            "entrada": "sol.trato",
+            "paso": 24125,
+            "opciones": [
+              "trato",
+              "pacto"
+            ],
+            "rev": 24,
+            "dia": 1,
+            "minuto": 728.9792
+          }
+        ],
+        "tramos": [
+          {
+            "tipo": "espera",
+            "inicio": 0,
+            "fin": 180
+          },
+          {
+            "tipo": "espera",
+            "inicio": 180,
+            "fin": 480
+          },
+          {
+            "tipo": "tronco",
+            "inicio": 480,
+            "fin": 1115,
+            "distancia": 17.1525,
+            "hasta": 21,
+            "error": 0.102
+          },
+          {
+            "tipo": "aproximación",
+            "inicio": 1115,
+            "fin": 1193,
+            "distancia": 1.8374,
+            "hasta": 1.9436,
+            "error": 0.1062
+          },
+          {
+            "tipo": "aproximación",
+            "inicio": 1193,
+            "fin": 1270,
+            "distancia": 1.8029,
+            "hasta": 1.8969,
+            "error": 0.094
+          },
+          {
+            "tipo": "tronco",
+            "inicio": 1270,
+            "fin": 2261,
+            "distancia": 26.9449,
+            "hasta": 48,
+            "error": 0.1068
+          },
+          {
+            "tipo": "tronco",
+            "inicio": 2261,
+            "fin": 2483,
+            "distancia": 5.7985,
+            "hasta": 53.8,
+            "error": 0.1081
+          },
+          {
+            "tipo": "aproximación",
+            "inicio": 2483,
+            "fin": 2621,
+            "distancia": 3.4838,
+            "hasta": 3.5838,
+            "error": 0.0999
+          },
+          {
+            "tipo": "aproximación",
+            "inicio": 2621,
+            "fin": 2756,
+            "distancia": 3.398,
+            "hasta": 3.4923,
+            "error": 0.0942
+          },
+          {
+            "tipo": "tronco",
+            "inicio": 2756,
+            "fin": 6550,
+            "distancia": 103.9589,
+            "hasta": 158,
+            "error": 0.1029
+          },
+          {
+            "tipo": "tronco",
+            "inicio": 6550,
+            "fin": 7490,
+            "distancia": 25.5426,
+            "hasta": 183,
+            "error": 0.1065
+          },
+          {
+            "tipo": "aproximación",
+            "inicio": 7490,
+            "fin": 7540,
+            "distancia": 1.0658,
+            "hasta": 1.1692,
+            "error": 0.1034
+          },
+          {
+            "tipo": "tronco",
+            "inicio": 7540,
+            "fin": 8439,
+            "distancia": 24.4118,
+            "hasta": 160,
+            "error": 0.1045
+          },
+          {
+            "tipo": "tronco",
+            "inicio": 8439,
+            "fin": 12301,
+            "distancia": 105.8276,
+            "hasta": 54,
+            "error": 0.1001
+          },
+          {
+            "tipo": "aproximación",
+            "inicio": 12301,
+            "fin": 12493,
+            "distancia": 4.9736,
+            "hasta": 5.0818,
+            "error": 0.1082
+          },
+          {
+            "tipo": "aproximación",
+            "inicio": 12493,
+            "fin": 12683,
+            "distancia": 4.9118,
+            "hasta": 5.0082,
+            "error": 0.0964
+          },
+          {
+            "tipo": "tronco",
+            "inicio": 12683,
+            "fin": 14672,
+            "distancia": 54.3843,
+            "hasta": 0,
+            "error": 0.1058
+          },
+          {
+            "tipo": "acceso",
+            "inicio": 14672,
+            "fin": 17279,
+            "distancia": 67.8099,
+            "hasta": 68.1595,
+            "error": 0.095
+          },
+          {
+            "tipo": "subida",
+            "inicio": 17279,
+            "fin": 17654,
+            "distancia": 7.2065,
+            "hasta": 6.4,
+            "error": 0.1071
+          },
+          {
+            "tipo": "subida",
+            "inicio": 17654,
+            "fin": 17969,
+            "distancia": 5.9001,
+            "hasta": 12.3,
+            "error": 0.1067
+          },
+          {
+            "tipo": "subida",
+            "inicio": 17969,
+            "fin": 18378,
+            "distancia": 7.7016,
+            "hasta": 20,
+            "error": 0.1051
+          },
+          {
+            "tipo": "subida",
+            "inicio": 18378,
+            "fin": 19203,
+            "distancia": 18.501,
+            "hasta": 1.3,
+            "error": 0.2231
+          },
+          {
+            "tipo": "acceso",
+            "inicio": 19203,
+            "fin": 21846,
+            "distancia": 69.9493,
+            "hasta": 0,
+            "error": 0.0945
+          },
+          {
+            "tipo": "tronco",
+            "inicio": 21846,
+            "fin": 23826,
+            "distancia": 54.1387,
+            "hasta": 53.8,
+            "error": 0.1032
+          },
+          {
+            "tipo": "aproximación",
+            "inicio": 23826,
+            "fin": 23964,
+            "distancia": 3.484,
+            "hasta": 3.5841,
+            "error": 0.1001
+          },
+          {
+            "tipo": "aproximación",
+            "inicio": 23964,
+            "fin": 24125,
+            "distancia": 4.1146,
+            "hasta": 4.2116,
+            "error": 0.097
+          },
+          {
+            "tipo": "aproximación",
+            "inicio": 24125,
+            "fin": 24408,
+            "distancia": 7.4747,
+            "hasta": 7.6255,
+            "error": 0.1057
+          }
+        ],
+        "origen": {
+          "paso": 0,
+          "dia": 1,
+          "minuto": 540,
+          "p": [
+            13.25,
+            -45.59,
+            77.375
+          ],
+          "m": [
+            2.07,
+            -41.4
+          ],
+          "ramal": false,
+          "grupos": 0,
+          "entry": 0,
+          "revision": 0,
+          "resolucion": "abierta",
+          "trabajo": null,
+          "adelanto": "ofrecido",
+          "sacos": {
+            "S1": "corral",
+            "S2": "corral"
+          },
+          "deuda": {
+            "martin": 1,
+            "elvira": 0,
+            "acreedor": "sol"
+          },
+          "cola": 3,
+          "pan": 5,
+          "horario": "06:00–19:00",
+          "activos": [
+            "ines",
+            "martin",
+            "domingo",
+            "yusuf",
+            "sancha",
+            "lope",
+            "sol"
+          ]
+        },
+        "curva": {
+          "paso": 480,
+          "dia": 1,
+          "minuto": 543.76,
+          "p": [
+            13.25,
+            -45.59,
+            77.375
+          ],
+          "m": [
+            12.0809,
+            -44.1873
+          ],
+          "ramal": true,
+          "grupos": 12,
+          "entry": -1,
+          "revision": 2,
+          "resolucion": "abierta",
+          "trabajo": null,
+          "adelanto": "ofrecido",
+          "sacos": {
+            "S1": "corral",
+            "S2": "corral"
+          },
+          "deuda": {
+            "martin": 1,
+            "elvira": 0,
+            "acreedor": "sol"
+          },
+          "cola": 3,
+          "pan": 5,
+          "horario": "06:00–19:00",
+          "activos": [
+            "ines",
+            "martin",
+            "domingo",
+            "yusuf",
+            "sancha",
+            "lope",
+            "sol"
+          ]
+        },
+        "pruebas": {
+          "paso": 24408,
+          "dia": 1,
+          "minuto": 731.196,
+          "p": [
+            51.5072,
+            -16.7118,
+            78.962
+          ],
+          "m": [
+            26.7631,
+            -40.3581
+          ],
+          "ramal": false,
+          "grupos": 13,
+          "entry": -1,
+          "revision": 24,
+          "resolucion": "abierta",
+          "trabajo": null,
+          "adelanto": "ofrecido",
+          "sacos": {
+            "S1": "corral",
+            "S2": "corral"
+          },
+          "deuda": {
+            "martin": 1,
+            "elvira": 0,
+            "acreedor": "sol"
+          },
+          "cola": 3,
+          "pan": 5,
+          "horario": "06:00–19:00",
+          "activos": [
+            "ines",
+            "martin",
+            "domingo",
+            "yusuf",
+            "sancha",
+            "lope",
+            "sol"
+          ]
+        },
+        "diario": {
+          "visto": [
+            "Ocho sacos salieron del horno.",
+            "Seis llegaron al molino.",
+            "Al cotejar las dos cuentas quedan dos sin entregar.",
+            "Las huellas remontan Barbacana hacia la puerta del Azogue.",
+            "Dos sacos del corral llevaban la espiga partida de Inés.",
+            "El rastro seguía a la mula de Martín.",
+            "En la inspección faltaba el aro. Lope ya dio cuenta de ello.",
+            "El encargo de Yúsuf precede al viaje."
+          ],
+          "dicho": [
+            "A Inés le faltan dos sacos. Mi hermano Martín respondía del porte.",
+            "Domingo paró la molienda por decisión propia.",
+            "Sancha vio a Martín apartar dos sacos.",
+            "Martín los dejó en prenda de un viaje que debía a Sol.",
+            "Sol acepta un viaje por la prenda.",
+            "Lope pide pruebas sobre la carga, aparte del aro."
+          ],
+          "falta": [
+            "Lope escucha la queja pública en el Azogue.",
+            "Puedo ofrecer un viaje a Sol en la Plaza de España a cambio de la prenda.",
+            "También puedo callar hasta mañana en Descanso."
+          ]
+        }
+      },
+      "controles": [
+        {
+          "min": 15,
+          "estado": {
+            "paso": 54000,
+            "dia": 1,
+            "minuto": 963,
+            "p": [
+              51.5072,
+              -16.7118,
+              78.962
+            ],
+            "m": [
+              26.7631,
+              -40.3581
+            ],
+            "ramal": false,
+            "grupos": 13,
+            "entry": -1,
+            "revision": 24,
+            "resolucion": "abierta",
+            "trabajo": null,
+            "adelanto": "ofrecido",
+            "sacos": {
+              "S1": "corral",
+              "S2": "corral"
+            },
+            "deuda": {
+              "martin": 1,
+              "elvira": 0,
+              "acreedor": "sol"
+            },
+            "cola": 3,
+            "pan": 5,
+            "horario": "06:00–19:00",
+            "activos": [
+              "ines",
+              "martin",
+              "domingo",
+              "yusuf",
+              "sancha",
+              "lope",
+              "sol"
+            ]
+          },
+          "archivo": "ramal_15.json",
+          "sha256": "5056333194ed2802cf96a176872b1af46ffe205bf2f4701565de6f6ca2e9bd49",
+          "espera": {
+            "distancia": 0,
+            "conCarga": 0,
+            "recargas": [
+              {
+                "paso": 54000,
+                "rev": 24,
+                "sha256": "5056333194ed2802cf96a176872b1af46ffe205bf2f4701565de6f6ca2e9bd49"
+              }
+            ],
+            "acciones": [],
+            "tramos": [
+              {
+                "tipo": "espera",
+                "inicio": 24408,
+                "fin": 54000
+              }
+            ]
+          },
+          "finales": {
+            "silencio": {
+              "distancia": 0,
+              "conCarga": 0,
+              "recargas": [
+                {
+                  "paso": 54000,
+                  "rev": 24,
+                  "sha256": "5056333194ed2802cf96a176872b1af46ffe205bf2f4701565de6f6ca2e9bd49"
+                },
+                {
+                  "paso": 54000,
+                  "rev": 25,
+                  "sha256": "640536853ad3c378d9b2f2a4e8a1c2861a60874569c02b0fa299aa5079d66219"
+                }
+              ],
+              "acciones": [
+                {
+                  "entrada": "descanso.callar",
+                  "paso": 54000,
+                  "opciones": [
+                    "noche",
+                    "amanecer",
+                    "callar",
+                    "recuperar"
+                  ],
+                  "rev": 25,
+                  "dia": 2,
+                  "minuto": 540,
+                  "elipsis_minutos": 1017
+                }
+              ],
+              "tramos": [],
+              "origen": {
+                "paso": 54000,
+                "dia": 1,
+                "minuto": 963,
+                "p": [
+                  51.5072,
+                  -16.7118,
+                  78.962
+                ],
+                "m": [
+                  26.7631,
+                  -40.3581
+                ],
+                "ramal": false,
+                "grupos": 13,
+                "entry": -1,
+                "revision": 24,
+                "resolucion": "abierta",
+                "trabajo": null,
+                "adelanto": "ofrecido",
+                "sacos": {
+                  "S1": "corral",
+                  "S2": "corral"
+                },
+                "deuda": {
+                  "martin": 1,
+                  "elvira": 0,
+                  "acreedor": "sol"
+                },
+                "cola": 3,
+                "pan": 5,
+                "horario": "06:00–19:00",
+                "activos": [
+                  "ines",
+                  "martin",
+                  "domingo",
+                  "yusuf",
+                  "sancha",
+                  "lope",
+                  "sol"
+                ]
+              },
+              "final": {
+                "paso": 54000,
+                "dia": 2,
+                "minuto": 540,
+                "p": [
+                  51.5072,
+                  -16.7118,
+                  78.962
+                ],
+                "m": [
+                  26.7631,
+                  -40.3581
+                ],
+                "ramal": false,
+                "grupos": 13,
+                "entry": -1,
+                "revision": 25,
+                "resolucion": "silencio",
+                "trabajo": null,
+                "adelanto": "cancelado",
+                "sacos": {
+                  "S1": "corral",
+                  "S2": "corral"
+                },
+                "deuda": {
+                  "martin": 1,
+                  "elvira": 0,
+                  "acreedor": "sol"
+                },
+                "cola": 7,
+                "pan": 3,
+                "horario": "08:30–11:00",
+                "activos": [
+                  "ines",
+                  "martin",
+                  "domingo",
+                  "yusuf",
+                  "sancha",
+                  "lope",
+                  "sol"
+                ]
+              },
+              "diario": {
+                "visto": [
+                  "Ocho sacos salieron del horno.",
+                  "Seis llegaron al molino.",
+                  "Al cotejar las dos cuentas quedan dos sin entregar.",
+                  "Las huellas remontan Barbacana hacia la puerta del Azogue.",
+                  "Dos sacos del corral llevaban la espiga partida de Inés.",
+                  "El rastro seguía a la mula de Martín.",
+                  "En la inspección faltaba el aro. Lope ya dio cuenta de ello.",
+                  "El encargo de Yúsuf precede al viaje.",
+                  "Callé. Hay menos pan y perdí el adelanto."
+                ],
+                "dicho": [
+                  "Domingo paró la molienda por decisión propia.",
+                  "Sancha vio a Martín apartar dos sacos.",
+                  "Martín los dejó en prenda de un viaje que debía a Sol.",
+                  "Sol acepta un viaje por la prenda.",
+                  "Lope pide pruebas sobre la carga, aparte del aro."
+                ],
+                "falta": [
+                  "Todavía puedo ofrecer un viaje a Martín.",
+                  "Volver a la plaza y escuchar a los vecinos."
+                ]
+              }
+            },
+            "publica": {
+              "distancia": 246.60781688976033,
+              "conCarga": 0,
+              "recargas": [
+                {
+                  "paso": 54000,
+                  "rev": 24,
+                  "sha256": "5056333194ed2802cf96a176872b1af46ffe205bf2f4701565de6f6ca2e9bd49"
+                },
+                {
+                  "paso": 63250,
+                  "rev": 26,
+                  "sha256": "d06c81e4dbe6af1749ac708e37b58432db7ae721919c611878adcfe2ade4e499"
+                }
+              ],
+              "acciones": [
+                {
+                  "entrada": "lope.queja",
+                  "paso": 58111,
+                  "opciones": [
+                    "queja",
+                    "callar"
+                  ],
+                  "rev": 25,
+                  "dia": 2,
+                  "minuto": 540,
+                  "elipsis_minutos": 984.7972
+                },
+                {
+                  "entrada": "ines.aceptar",
+                  "paso": 63250,
+                  "opciones": [
+                    "horno",
+                    "aceptar"
+                  ],
+                  "rev": 26,
+                  "dia": 2,
+                  "minuto": 580.2555
+                }
+              ],
+              "tramos": [
+                {
+                  "tipo": "tronco",
+                  "inicio": 54000,
+                  "fin": 57867,
+                  "distancia": 105.9665,
+                  "hasta": 160,
+                  "error": 0.0992
+                },
+                {
+                  "tipo": "espera",
+                  "id": "lope",
+                  "inicio": 57867,
+                  "fin": 58111
+                },
+                {
+                  "tipo": "tronco",
+                  "inicio": 58111,
+                  "fin": 63165,
+                  "distancia": 138.6178,
+                  "hasta": 21,
+                  "error": 0.1235
+                },
+                {
+                  "tipo": "aproximación",
+                  "inicio": 63165,
+                  "fin": 63250,
+                  "distancia": 2.0236,
+                  "hasta": 2.1187,
+                  "error": 0.0952
+                }
+              ],
+              "origen": {
+                "paso": 54000,
+                "dia": 1,
+                "minuto": 963,
+                "p": [
+                  51.5072,
+                  -16.7118,
+                  78.962
+                ],
+                "m": [
+                  26.7631,
+                  -40.3581
+                ],
+                "ramal": false,
+                "grupos": 13,
+                "entry": -1,
+                "revision": 24,
+                "resolucion": "abierta",
+                "trabajo": null,
+                "adelanto": "ofrecido",
+                "sacos": {
+                  "S1": "corral",
+                  "S2": "corral"
+                },
+                "deuda": {
+                  "martin": 1,
+                  "elvira": 0,
+                  "acreedor": "sol"
+                },
+                "cola": 3,
+                "pan": 5,
+                "horario": "06:00–19:00",
+                "activos": [
+                  "ines",
+                  "martin",
+                  "domingo",
+                  "yusuf",
+                  "sancha",
+                  "lope",
+                  "sol"
+                ]
+              },
+              "final": {
+                "paso": 63250,
+                "dia": 2,
+                "minuto": 580.2555,
+                "p": [
+                  27.0872,
+                  -38.5381,
+                  77.34
+                ],
+                "m": [
+                  26.7631,
+                  -40.3581
+                ],
+                "ramal": false,
+                "grupos": 13,
+                "entry": -1,
+                "revision": 26,
+                "resolucion": "publica",
+                "trabajo": "Porte de Inés con adelanto cobrado",
+                "adelanto": "cobrado",
+                "sacos": {
+                  "S1": "horno",
+                  "S2": "horno"
+                },
+                "deuda": {
+                  "martin": 1,
+                  "elvira": 0,
+                  "acreedor": "sol"
+                },
+                "cola": 1,
+                "pan": 14,
+                "horario": "06:00–18:00",
+                "activos": [
+                  "ines",
+                  "martin",
+                  "domingo",
+                  "yusuf",
+                  "sancha",
+                  "lope",
+                  "sol"
+                ]
+              },
+              "diario": {
+                "visto": [
+                  "Ocho sacos salieron del horno.",
+                  "Seis llegaron al molino.",
+                  "Al cotejar las dos cuentas quedan dos sin entregar.",
+                  "Las huellas remontan Barbacana hacia la puerta del Azogue.",
+                  "Dos sacos del corral llevaban la espiga partida de Inés.",
+                  "El rastro seguía a la mula de Martín.",
+                  "En la inspección faltaba el aro. Lope ya dio cuenta de ello.",
+                  "El encargo de Yúsuf precede al viaje.",
+                  "Porte de Inés con adelanto cobrado."
+                ],
+                "dicho": [
+                  "Domingo paró la molienda por decisión propia.",
+                  "Sancha vio a Martín apartar dos sacos.",
+                  "Martín los dejó en prenda de un viaje que debía a Sol.",
+                  "Sol acepta un viaje por la prenda.",
+                  "Lope pide pruebas sobre la carga, aparte del aro.",
+                  "Lope restituyó los sacos. Martín perdió el próximo porte. Sancha perdió un cliente."
+                ],
+                "falta": [
+                  "Volver a la plaza y escuchar a los vecinos."
+                ]
+              }
+            },
+            "privada": {
+              "distancia": 257.96618883566276,
+              "conCarga": 139.05976439752325,
+              "recargas": [
+                {
+                  "paso": 54000,
+                  "rev": 24,
+                  "sha256": "5056333194ed2802cf96a176872b1af46ffe205bf2f4701565de6f6ca2e9bd49"
+                },
+                {
+                  "paso": 58360,
+                  "rev": 28,
+                  "sha256": "9a2cf70aaf1b7504fb1072322aa087aa24dcfe03e0fde676d9ec78c57f256d21"
+                },
+                {
+                  "paso": 64018,
+                  "rev": 29,
+                  "sha256": "e2d93dfe6ea8de32c1694bbe55ec3f38514bd8892c0e8fbc92eb1b8311147d11"
+                },
+                {
+                  "paso": 64018,
+                  "rev": 30,
+                  "sha256": "02f5d79ec22dc8d42d23b740ea8678e760fb0f2b7df3ce8dd36687bb8e8d55df"
+                }
+              ],
+              "acciones": [
+                {
+                  "entrada": "sol.pacto",
+                  "paso": 54283,
+                  "opciones": [
+                    "pacto"
+                  ],
+                  "rev": 25,
+                  "dia": 1,
+                  "minuto": 965.2168
+                },
+                {
+                  "entrada": "descanso.pedirAyuda",
+                  "paso": 58360,
+                  "opciones": [
+                    "noche",
+                    "amanecer",
+                    "recuperar",
+                    "pedirAyuda"
+                  ],
+                  "rev": 26,
+                  "dia": 1,
+                  "minuto": 997.1533,
+                  "reunionMula_m": 112.2313
+                },
+                {
+                  "entrada": "corral.cargarS1",
+                  "paso": 58360,
+                  "opciones": [
+                    "cargarS1",
+                    "cargarS2"
+                  ],
+                  "rev": 27,
+                  "dia": 1,
+                  "minuto": 997.1533
+                },
+                {
+                  "entrada": "corral.cargarS2",
+                  "paso": 58360,
+                  "opciones": [
+                    "cargarS2"
+                  ],
+                  "rev": 28,
+                  "dia": 1,
+                  "minuto": 997.1533
+                },
+                {
+                  "entrada": "ines.descargarS1",
+                  "paso": 64018,
+                  "opciones": [
+                    "horno",
+                    "descargarS1",
+                    "descargarS2"
+                  ],
+                  "rev": 29,
+                  "dia": 1,
+                  "minuto": 1041.4743
+                },
+                {
+                  "entrada": "ines.descargarS2",
+                  "paso": 64018,
+                  "opciones": [
+                    "horno",
+                    "descargarS2"
+                  ],
+                  "rev": 30,
+                  "dia": 2,
+                  "minuto": 540,
+                  "elipsis_minutos": 938.5257
+                }
+              ],
+              "tramos": [
+                {
+                  "tipo": "aproximación",
+                  "inicio": 54000,
+                  "fin": 54283,
+                  "distancia": 7.4715,
+                  "hasta": 7.6168,
+                  "error": 0.1002
+                },
+                {
+                  "tipo": "aproximación",
+                  "inicio": 54283,
+                  "fin": 54566,
+                  "distancia": 7.4735,
+                  "hasta": 7.6223,
+                  "error": 0.1036
+                },
+                {
+                  "tipo": "tronco",
+                  "inicio": 54566,
+                  "fin": 58360,
+                  "distancia": 103.9614,
+                  "hasta": 158,
+                  "error": 0.1031
+                },
+                {
+                  "tipo": "tronco",
+                  "inicio": 58360,
+                  "fin": 63929,
+                  "distancia": 137.1027,
+                  "hasta": 21,
+                  "error": 0.1005
+                },
+                {
+                  "tipo": "aproximación",
+                  "inicio": 63929,
+                  "fin": 64018,
+                  "distancia": 1.957,
+                  "hasta": 2.0646,
+                  "error": 0.1076
+                }
+              ],
+              "origen": {
+                "paso": 54000,
+                "dia": 1,
+                "minuto": 963,
+                "p": [
+                  51.5072,
+                  -16.7118,
+                  78.962
+                ],
+                "m": [
+                  26.7631,
+                  -40.3581
+                ],
+                "ramal": false,
+                "grupos": 13,
+                "entry": -1,
+                "revision": 24,
+                "resolucion": "abierta",
+                "trabajo": null,
+                "adelanto": "ofrecido",
+                "sacos": {
+                  "S1": "corral",
+                  "S2": "corral"
+                },
+                "deuda": {
+                  "martin": 1,
+                  "elvira": 0,
+                  "acreedor": "sol"
+                },
+                "cola": 3,
+                "pan": 5,
+                "horario": "06:00–19:00",
+                "activos": [
+                  "ines",
+                  "martin",
+                  "domingo",
+                  "yusuf",
+                  "sancha",
+                  "lope",
+                  "sol"
+                ]
+              },
+              "final": {
+                "paso": 64018,
+                "dia": 2,
+                "minuto": 540,
+                "p": [
+                  27.0994,
+                  -38.5412,
+                  77.34
+                ],
+                "m": [
+                  29.2374,
+                  -38.575
+                ],
+                "ramal": false,
+                "grupos": 13,
+                "entry": -1,
+                "revision": 30,
+                "resolucion": "privada",
+                "trabajo": null,
+                "adelanto": "porte perdido",
+                "sacos": {
+                  "S1": "horno",
+                  "S2": "horno"
+                },
+                "deuda": {
+                  "martin": 0,
+                  "elvira": 1,
+                  "acreedor": "sol"
+                },
+                "cola": 2,
+                "pan": 12,
+                "horario": "07:00–17:00",
+                "activos": [
+                  "ines",
+                  "martin",
+                  "domingo",
+                  "yusuf",
+                  "sancha",
+                  "lope",
+                  "sol"
+                ]
+              },
+              "diario": {
+                "visto": [
+                  "Ocho sacos salieron del horno.",
+                  "Seis llegaron al molino.",
+                  "Al cotejar las dos cuentas quedan dos sin entregar.",
+                  "Las huellas remontan Barbacana hacia la puerta del Azogue.",
+                  "Dos sacos del corral llevaban la espiga partida de Inés.",
+                  "El rastro seguía a la mula de Martín.",
+                  "En la inspección faltaba el aro. Lope ya dio cuenta de ello.",
+                  "El encargo de Yúsuf precede al viaje.",
+                  "0 en el corral · 0 en la mula · 2 en el horno."
+                ],
+                "dicho": [
+                  "Domingo paró la molienda por decisión propia.",
+                  "Sancha vio a Martín apartar dos sacos.",
+                  "Martín los dejó en prenda de un viaje que debía a Sol.",
+                  "Sol acepta un viaje por la prenda.",
+                  "Lope pide pruebas sobre la carga, aparte del aro.",
+                  "Inés recibió ambos sacos. Martín conservó el porte.",
+                  "Debo a Sol un viaje."
+                ],
+                "falta": [
+                  "Confirmar el viaje con Sol.",
+                  "Volver a la plaza y escuchar a los vecinos."
+                ]
+              }
+            }
+          }
+        },
+        {
+          "min": 20,
+          "estado": {
+            "paso": 72000,
+            "dia": 1,
+            "minuto": 1104,
+            "p": [
+              51.5072,
+              -16.7118,
+              78.962
+            ],
+            "m": [
+              26.7631,
+              -40.3581
+            ],
+            "ramal": false,
+            "grupos": 13,
+            "entry": -1,
+            "revision": 24,
+            "resolucion": "abierta",
+            "trabajo": null,
+            "adelanto": "ofrecido",
+            "sacos": {
+              "S1": "corral",
+              "S2": "corral"
+            },
+            "deuda": {
+              "martin": 1,
+              "elvira": 0,
+              "acreedor": "sol"
+            },
+            "cola": 3,
+            "pan": 5,
+            "horario": "06:00–19:00",
+            "activos": [
+              "ines",
+              "martin",
+              "yusuf",
+              "sancha",
+              "lope",
+              "sol"
+            ]
+          },
+          "archivo": "ramal_20.json",
+          "sha256": "09fb283716dde7d7ed7a28f4b54c8937ee7a98721c13e94949505d16c61f9c60",
+          "espera": {
+            "distancia": 0,
+            "conCarga": 0,
+            "recargas": [
+              {
+                "paso": 72000,
+                "rev": 24,
+                "sha256": "09fb283716dde7d7ed7a28f4b54c8937ee7a98721c13e94949505d16c61f9c60"
+              }
+            ],
+            "acciones": [],
+            "tramos": [
+              {
+                "tipo": "espera",
+                "inicio": 54000,
+                "fin": 72000
+              }
+            ]
+          },
+          "finales": {
+            "silencio": {
+              "distancia": 0,
+              "conCarga": 0,
+              "recargas": [
+                {
+                  "paso": 72000,
+                  "rev": 24,
+                  "sha256": "09fb283716dde7d7ed7a28f4b54c8937ee7a98721c13e94949505d16c61f9c60"
+                },
+                {
+                  "paso": 72000,
+                  "rev": 25,
+                  "sha256": "f4d1958699284de416135f1c902fa7046a9377fbe399ca98cbde84c746ca27c6"
+                }
+              ],
+              "acciones": [
+                {
+                  "entrada": "descanso.callar",
+                  "paso": 72000,
+                  "opciones": [
+                    "noche",
+                    "amanecer",
+                    "callar",
+                    "recuperar"
+                  ],
+                  "rev": 25,
+                  "dia": 2,
+                  "minuto": 540,
+                  "elipsis_minutos": 876
+                }
+              ],
+              "tramos": [],
+              "origen": {
+                "paso": 72000,
+                "dia": 1,
+                "minuto": 1104,
+                "p": [
+                  51.5072,
+                  -16.7118,
+                  78.962
+                ],
+                "m": [
+                  26.7631,
+                  -40.3581
+                ],
+                "ramal": false,
+                "grupos": 13,
+                "entry": -1,
+                "revision": 24,
+                "resolucion": "abierta",
+                "trabajo": null,
+                "adelanto": "ofrecido",
+                "sacos": {
+                  "S1": "corral",
+                  "S2": "corral"
+                },
+                "deuda": {
+                  "martin": 1,
+                  "elvira": 0,
+                  "acreedor": "sol"
+                },
+                "cola": 3,
+                "pan": 5,
+                "horario": "06:00–19:00",
+                "activos": [
+                  "ines",
+                  "martin",
+                  "yusuf",
+                  "sancha",
+                  "lope",
+                  "sol"
+                ]
+              },
+              "final": {
+                "paso": 72000,
+                "dia": 2,
+                "minuto": 540,
+                "p": [
+                  51.5072,
+                  -16.7118,
+                  78.962
+                ],
+                "m": [
+                  26.7631,
+                  -40.3581
+                ],
+                "ramal": false,
+                "grupos": 13,
+                "entry": -1,
+                "revision": 25,
+                "resolucion": "silencio",
+                "trabajo": null,
+                "adelanto": "cancelado",
+                "sacos": {
+                  "S1": "corral",
+                  "S2": "corral"
+                },
+                "deuda": {
+                  "martin": 1,
+                  "elvira": 0,
+                  "acreedor": "sol"
+                },
+                "cola": 7,
+                "pan": 3,
+                "horario": "08:30–11:00",
+                "activos": [
+                  "ines",
+                  "martin",
+                  "domingo",
+                  "yusuf",
+                  "sancha",
+                  "lope",
+                  "sol"
+                ]
+              },
+              "diario": {
+                "visto": [
+                  "Ocho sacos salieron del horno.",
+                  "Seis llegaron al molino.",
+                  "Al cotejar las dos cuentas quedan dos sin entregar.",
+                  "Las huellas remontan Barbacana hacia la puerta del Azogue.",
+                  "Dos sacos del corral llevaban la espiga partida de Inés.",
+                  "El rastro seguía a la mula de Martín.",
+                  "En la inspección faltaba el aro. Lope ya dio cuenta de ello.",
+                  "El encargo de Yúsuf precede al viaje.",
+                  "Callé. Hay menos pan y perdí el adelanto."
+                ],
+                "dicho": [
+                  "Domingo paró la molienda por decisión propia.",
+                  "Sancha vio a Martín apartar dos sacos.",
+                  "Martín los dejó en prenda de un viaje que debía a Sol.",
+                  "Sol acepta un viaje por la prenda.",
+                  "Lope pide pruebas sobre la carga, aparte del aro."
+                ],
+                "falta": [
+                  "Todavía puedo ofrecer un viaje a Martín.",
+                  "Volver a la plaza y escuchar a los vecinos."
+                ]
+              }
+            },
+            "publica": {
+              "distancia": 246.60781688976033,
+              "conCarga": 0,
+              "recargas": [
+                {
+                  "paso": 72000,
+                  "rev": 24,
+                  "sha256": "09fb283716dde7d7ed7a28f4b54c8937ee7a98721c13e94949505d16c61f9c60"
+                },
+                {
+                  "paso": 81006,
+                  "rev": 26,
+                  "sha256": "7a8aa0a7a18b7d3a1ab3f99a0a52408acb5b9159698bbd61bd9430e9af3a248c"
+                }
+              ],
+              "acciones": [
+                {
+                  "entrada": "lope.queja",
+                  "paso": 75867,
+                  "opciones": [
+                    "queja",
+                    "callar"
+                  ],
+                  "rev": 25,
+                  "dia": 2,
+                  "minuto": 540,
+                  "elipsis_minutos": 845.7085
+                },
+                {
+                  "entrada": "ines.aceptar",
+                  "paso": 81006,
+                  "opciones": [
+                    "horno",
+                    "aceptar"
+                  ],
+                  "rev": 26,
+                  "dia": 2,
+                  "minuto": 580.2555
+                }
+              ],
+              "tramos": [
+                {
+                  "tipo": "tronco",
+                  "inicio": 72000,
+                  "fin": 75867,
+                  "distancia": 105.9665,
+                  "hasta": 160,
+                  "error": 0.0992
+                },
+                {
+                  "tipo": "tronco",
+                  "inicio": 75867,
+                  "fin": 80921,
+                  "distancia": 138.6178,
+                  "hasta": 21,
+                  "error": 0.1235
+                },
+                {
+                  "tipo": "aproximación",
+                  "inicio": 80921,
+                  "fin": 81006,
+                  "distancia": 2.0236,
+                  "hasta": 2.1187,
+                  "error": 0.0952
+                }
+              ],
+              "origen": {
+                "paso": 72000,
+                "dia": 1,
+                "minuto": 1104,
+                "p": [
+                  51.5072,
+                  -16.7118,
+                  78.962
+                ],
+                "m": [
+                  26.7631,
+                  -40.3581
+                ],
+                "ramal": false,
+                "grupos": 13,
+                "entry": -1,
+                "revision": 24,
+                "resolucion": "abierta",
+                "trabajo": null,
+                "adelanto": "ofrecido",
+                "sacos": {
+                  "S1": "corral",
+                  "S2": "corral"
+                },
+                "deuda": {
+                  "martin": 1,
+                  "elvira": 0,
+                  "acreedor": "sol"
+                },
+                "cola": 3,
+                "pan": 5,
+                "horario": "06:00–19:00",
+                "activos": [
+                  "ines",
+                  "martin",
+                  "yusuf",
+                  "sancha",
+                  "lope",
+                  "sol"
+                ]
+              },
+              "final": {
+                "paso": 81006,
+                "dia": 2,
+                "minuto": 580.2555,
+                "p": [
+                  27.0872,
+                  -38.5381,
+                  77.34
+                ],
+                "m": [
+                  26.7631,
+                  -40.3581
+                ],
+                "ramal": false,
+                "grupos": 13,
+                "entry": -1,
+                "revision": 26,
+                "resolucion": "publica",
+                "trabajo": "Porte de Inés con adelanto cobrado",
+                "adelanto": "cobrado",
+                "sacos": {
+                  "S1": "horno",
+                  "S2": "horno"
+                },
+                "deuda": {
+                  "martin": 1,
+                  "elvira": 0,
+                  "acreedor": "sol"
+                },
+                "cola": 1,
+                "pan": 14,
+                "horario": "06:00–18:00",
+                "activos": [
+                  "ines",
+                  "martin",
+                  "domingo",
+                  "yusuf",
+                  "sancha",
+                  "lope",
+                  "sol"
+                ]
+              },
+              "diario": {
+                "visto": [
+                  "Ocho sacos salieron del horno.",
+                  "Seis llegaron al molino.",
+                  "Al cotejar las dos cuentas quedan dos sin entregar.",
+                  "Las huellas remontan Barbacana hacia la puerta del Azogue.",
+                  "Dos sacos del corral llevaban la espiga partida de Inés.",
+                  "El rastro seguía a la mula de Martín.",
+                  "En la inspección faltaba el aro. Lope ya dio cuenta de ello.",
+                  "El encargo de Yúsuf precede al viaje.",
+                  "Porte de Inés con adelanto cobrado."
+                ],
+                "dicho": [
+                  "Domingo paró la molienda por decisión propia.",
+                  "Sancha vio a Martín apartar dos sacos.",
+                  "Martín los dejó en prenda de un viaje que debía a Sol.",
+                  "Sol acepta un viaje por la prenda.",
+                  "Lope pide pruebas sobre la carga, aparte del aro.",
+                  "Lope restituyó los sacos. Martín perdió el próximo porte. Sancha perdió un cliente."
+                ],
+                "falta": [
+                  "Volver a la plaza y escuchar a los vecinos."
+                ]
+              }
+            },
+            "privada": {
+              "distancia": 257.96618883566276,
+              "conCarga": 139.05976439752325,
+              "recargas": [
+                {
+                  "paso": 72000,
+                  "rev": 24,
+                  "sha256": "09fb283716dde7d7ed7a28f4b54c8937ee7a98721c13e94949505d16c61f9c60"
+                },
+                {
+                  "paso": 76360,
+                  "rev": 28,
+                  "sha256": "ffb4b133910fab13f1b3d506b9b419f4412c29b9514912f962787ee38e37aca4"
+                },
+                {
+                  "paso": 82018,
+                  "rev": 29,
+                  "sha256": "139c9e68aa6c7910a17e8f490afcb39a4f0d40e49257a6f8856c7b0202c807d7"
+                },
+                {
+                  "paso": 82018,
+                  "rev": 30,
+                  "sha256": "4a540e15f29112595f2a787aa9984670a2bbdda2f1681c4aea3da1d4c8c7a8fc"
+                }
+              ],
+              "acciones": [
+                {
+                  "entrada": "sol.pacto",
+                  "paso": 72283,
+                  "opciones": [
+                    "pacto"
+                  ],
+                  "rev": 25,
+                  "dia": 1,
+                  "minuto": 1106.2168
+                },
+                {
+                  "entrada": "descanso.pedirAyuda",
+                  "paso": 76360,
+                  "opciones": [
+                    "noche",
+                    "amanecer",
+                    "recuperar",
+                    "pedirAyuda"
+                  ],
+                  "rev": 26,
+                  "dia": 1,
+                  "minuto": 1138.1533,
+                  "reunionMula_m": 112.2313
+                },
+                {
+                  "entrada": "corral.cargarS1",
+                  "paso": 76360,
+                  "opciones": [
+                    "cargarS1",
+                    "cargarS2"
+                  ],
+                  "rev": 27,
+                  "dia": 1,
+                  "minuto": 1138.1533
+                },
+                {
+                  "entrada": "corral.cargarS2",
+                  "paso": 76360,
+                  "opciones": [
+                    "cargarS2"
+                  ],
+                  "rev": 28,
+                  "dia": 1,
+                  "minuto": 1138.1533
+                },
+                {
+                  "entrada": "ines.descargarS1",
+                  "paso": 82018,
+                  "opciones": [
+                    "descargarS1",
+                    "descargarS2"
+                  ],
+                  "rev": 29,
+                  "dia": 1,
+                  "minuto": 1182.4743
+                },
+                {
+                  "entrada": "ines.descargarS2",
+                  "paso": 82018,
+                  "opciones": [
+                    "descargarS2"
+                  ],
+                  "rev": 30,
+                  "dia": 2,
+                  "minuto": 540,
+                  "elipsis_minutos": 797.5257
+                }
+              ],
+              "tramos": [
+                {
+                  "tipo": "aproximación",
+                  "inicio": 72000,
+                  "fin": 72283,
+                  "distancia": 7.4715,
+                  "hasta": 7.6168,
+                  "error": 0.1002
+                },
+                {
+                  "tipo": "aproximación",
+                  "inicio": 72283,
+                  "fin": 72566,
+                  "distancia": 7.4735,
+                  "hasta": 7.6223,
+                  "error": 0.1036
+                },
+                {
+                  "tipo": "tronco",
+                  "inicio": 72566,
+                  "fin": 76360,
+                  "distancia": 103.9614,
+                  "hasta": 158,
+                  "error": 0.1031
+                },
+                {
+                  "tipo": "tronco",
+                  "inicio": 76360,
+                  "fin": 81929,
+                  "distancia": 137.1027,
+                  "hasta": 21,
+                  "error": 0.1005
+                },
+                {
+                  "tipo": "aproximación",
+                  "inicio": 81929,
+                  "fin": 82018,
+                  "distancia": 1.957,
+                  "hasta": 2.0646,
+                  "error": 0.1076
+                }
+              ],
+              "origen": {
+                "paso": 72000,
+                "dia": 1,
+                "minuto": 1104,
+                "p": [
+                  51.5072,
+                  -16.7118,
+                  78.962
+                ],
+                "m": [
+                  26.7631,
+                  -40.3581
+                ],
+                "ramal": false,
+                "grupos": 13,
+                "entry": -1,
+                "revision": 24,
+                "resolucion": "abierta",
+                "trabajo": null,
+                "adelanto": "ofrecido",
+                "sacos": {
+                  "S1": "corral",
+                  "S2": "corral"
+                },
+                "deuda": {
+                  "martin": 1,
+                  "elvira": 0,
+                  "acreedor": "sol"
+                },
+                "cola": 3,
+                "pan": 5,
+                "horario": "06:00–19:00",
+                "activos": [
+                  "ines",
+                  "martin",
+                  "yusuf",
+                  "sancha",
+                  "lope",
+                  "sol"
+                ]
+              },
+              "final": {
+                "paso": 82018,
+                "dia": 2,
+                "minuto": 540,
+                "p": [
+                  27.0994,
+                  -38.5412,
+                  77.34
+                ],
+                "m": [
+                  29.2374,
+                  -38.575
+                ],
+                "ramal": false,
+                "grupos": 13,
+                "entry": -1,
+                "revision": 30,
+                "resolucion": "privada",
+                "trabajo": null,
+                "adelanto": "porte perdido",
+                "sacos": {
+                  "S1": "horno",
+                  "S2": "horno"
+                },
+                "deuda": {
+                  "martin": 0,
+                  "elvira": 1,
+                  "acreedor": "sol"
+                },
+                "cola": 2,
+                "pan": 12,
+                "horario": "07:00–17:00",
+                "activos": [
+                  "ines",
+                  "martin",
+                  "domingo",
+                  "yusuf",
+                  "sancha",
+                  "lope",
+                  "sol"
+                ]
+              },
+              "diario": {
+                "visto": [
+                  "Ocho sacos salieron del horno.",
+                  "Seis llegaron al molino.",
+                  "Al cotejar las dos cuentas quedan dos sin entregar.",
+                  "Las huellas remontan Barbacana hacia la puerta del Azogue.",
+                  "Dos sacos del corral llevaban la espiga partida de Inés.",
+                  "El rastro seguía a la mula de Martín.",
+                  "En la inspección faltaba el aro. Lope ya dio cuenta de ello.",
+                  "El encargo de Yúsuf precede al viaje.",
+                  "0 en el corral · 0 en la mula · 2 en el horno."
+                ],
+                "dicho": [
+                  "Domingo paró la molienda por decisión propia.",
+                  "Sancha vio a Martín apartar dos sacos.",
+                  "Martín los dejó en prenda de un viaje que debía a Sol.",
+                  "Sol acepta un viaje por la prenda.",
+                  "Lope pide pruebas sobre la carga, aparte del aro.",
+                  "Inés recibió ambos sacos. Martín conservó el porte.",
+                  "Debo a Sol un viaje."
+                ],
+                "falta": [
+                  "Confirmar el viaje con Sol.",
+                  "Volver a la plaza y escuchar a los vecinos."
+                ]
+              }
+            }
+          }
+        },
+        {
+          "min": 25,
+          "estado": {
+            "paso": 90000,
+            "dia": 1,
+            "minuto": 1245,
+            "p": [
+              51.5072,
+              -16.7118,
+              78.962
+            ],
+            "m": [
+              26.7631,
+              -40.3581
+            ],
+            "ramal": false,
+            "grupos": 13,
+            "entry": -1,
+            "revision": 24,
+            "resolucion": "abierta",
+            "trabajo": null,
+            "adelanto": "ofrecido",
+            "sacos": {
+              "S1": "corral",
+              "S2": "corral"
+            },
+            "deuda": {
+              "martin": 1,
+              "elvira": 0,
+              "acreedor": "sol"
+            },
+            "cola": 0,
+            "pan": 0,
+            "horario": "06:00–19:00",
+            "activos": []
+          },
+          "archivo": "ramal_25.json",
+          "sha256": "8444cd1caed029e42fe2adfca9c657d09ad0a7474ddc29ba5628f0de59b638ec",
+          "espera": {
+            "distancia": 0,
+            "conCarga": 0,
+            "recargas": [
+              {
+                "paso": 90000,
+                "rev": 24,
+                "sha256": "8444cd1caed029e42fe2adfca9c657d09ad0a7474ddc29ba5628f0de59b638ec"
+              }
+            ],
+            "acciones": [],
+            "tramos": [
+              {
+                "tipo": "espera",
+                "inicio": 72000,
+                "fin": 90000
+              }
+            ]
+          },
+          "finales": {
+            "silencio": {
+              "distancia": 0,
+              "conCarga": 0,
+              "recargas": [
+                {
+                  "paso": 90000,
+                  "rev": 24,
+                  "sha256": "8444cd1caed029e42fe2adfca9c657d09ad0a7474ddc29ba5628f0de59b638ec"
+                },
+                {
+                  "paso": 90000,
+                  "rev": 25,
+                  "sha256": "a1bca3c83597b5b0f556f53f88bcea127d65e99f8836a8a361e50cbe4bfc94dc"
+                }
+              ],
+              "acciones": [
+                {
+                  "entrada": "descanso.callar",
+                  "paso": 90000,
+                  "opciones": [
+                    "noche",
+                    "amanecer",
+                    "callar",
+                    "recuperar"
+                  ],
+                  "rev": 25,
+                  "dia": 2,
+                  "minuto": 540,
+                  "elipsis_minutos": 735
+                }
+              ],
+              "tramos": [],
+              "origen": {
+                "paso": 90000,
+                "dia": 1,
+                "minuto": 1245,
+                "p": [
+                  51.5072,
+                  -16.7118,
+                  78.962
+                ],
+                "m": [
+                  26.7631,
+                  -40.3581
+                ],
+                "ramal": false,
+                "grupos": 13,
+                "entry": -1,
+                "revision": 24,
+                "resolucion": "abierta",
+                "trabajo": null,
+                "adelanto": "ofrecido",
+                "sacos": {
+                  "S1": "corral",
+                  "S2": "corral"
+                },
+                "deuda": {
+                  "martin": 1,
+                  "elvira": 0,
+                  "acreedor": "sol"
+                },
+                "cola": 0,
+                "pan": 0,
+                "horario": "06:00–19:00",
+                "activos": []
+              },
+              "final": {
+                "paso": 90000,
+                "dia": 2,
+                "minuto": 540,
+                "p": [
+                  51.5072,
+                  -16.7118,
+                  78.962
+                ],
+                "m": [
+                  26.7631,
+                  -40.3581
+                ],
+                "ramal": false,
+                "grupos": 13,
+                "entry": -1,
+                "revision": 25,
+                "resolucion": "silencio",
+                "trabajo": null,
+                "adelanto": "cancelado",
+                "sacos": {
+                  "S1": "corral",
+                  "S2": "corral"
+                },
+                "deuda": {
+                  "martin": 1,
+                  "elvira": 0,
+                  "acreedor": "sol"
+                },
+                "cola": 7,
+                "pan": 3,
+                "horario": "08:30–11:00",
+                "activos": [
+                  "ines",
+                  "martin",
+                  "domingo",
+                  "yusuf",
+                  "sancha",
+                  "lope",
+                  "sol"
+                ]
+              },
+              "diario": {
+                "visto": [
+                  "Ocho sacos salieron del horno.",
+                  "Seis llegaron al molino.",
+                  "Al cotejar las dos cuentas quedan dos sin entregar.",
+                  "Las huellas remontan Barbacana hacia la puerta del Azogue.",
+                  "Dos sacos del corral llevaban la espiga partida de Inés.",
+                  "El rastro seguía a la mula de Martín.",
+                  "En la inspección faltaba el aro. Lope ya dio cuenta de ello.",
+                  "El encargo de Yúsuf precede al viaje.",
+                  "Callé. Hay menos pan y perdí el adelanto."
+                ],
+                "dicho": [
+                  "Domingo paró la molienda por decisión propia.",
+                  "Sancha vio a Martín apartar dos sacos.",
+                  "Martín los dejó en prenda de un viaje que debía a Sol.",
+                  "Sol acepta un viaje por la prenda.",
+                  "Lope pide pruebas sobre la carga, aparte del aro."
+                ],
+                "falta": [
+                  "Todavía puedo ofrecer un viaje a Martín.",
+                  "Volver a la plaza y escuchar a los vecinos."
+                ]
+              }
+            },
+            "publica": {
+              "distancia": 246.60781688976033,
+              "conCarga": 0,
+              "recargas": [
+                {
+                  "paso": 90000,
+                  "rev": 24,
+                  "sha256": "8444cd1caed029e42fe2adfca9c657d09ad0a7474ddc29ba5628f0de59b638ec"
+                },
+                {
+                  "paso": 99633,
+                  "rev": 27,
+                  "sha256": "d09edb53a8a1a10fc1b291ebae1fae099f3b1130a563353e7a3c8db5c5510ecd"
+                }
+              ],
+              "acciones": [
+                {
+                  "entrada": "descanso.amanecer",
+                  "paso": 90000,
+                  "opciones": [
+                    "noche",
+                    "amanecer",
+                    "callar",
+                    "recuperar"
+                  ],
+                  "rev": 25,
+                  "dia": 2,
+                  "minuto": 540,
+                  "elipsis_minutos": 735
+                },
+                {
+                  "entrada": "lope.queja",
+                  "paso": 94494,
+                  "opciones": [
+                    "queja",
+                    "callar"
+                  ],
+                  "rev": 26,
+                  "dia": 3,
+                  "minuto": 540,
+                  "elipsis_minutos": 1404.797
+                },
+                {
+                  "entrada": "ines.aceptar",
+                  "paso": 99633,
+                  "opciones": [
+                    "horno",
+                    "aceptar"
+                  ],
+                  "rev": 27,
+                  "dia": 3,
+                  "minuto": 580.2555
+                }
+              ],
+              "tramos": [
+                {
+                  "tipo": "tronco",
+                  "inicio": 90000,
+                  "fin": 93867,
+                  "distancia": 105.9665,
+                  "hasta": 160,
+                  "error": 0.0992
+                },
+                {
+                  "tipo": "espera",
+                  "id": "lope",
+                  "inicio": 93867,
+                  "fin": 94494
+                },
+                {
+                  "tipo": "tronco",
+                  "inicio": 94494,
+                  "fin": 99548,
+                  "distancia": 138.6178,
+                  "hasta": 21,
+                  "error": 0.1235
+                },
+                {
+                  "tipo": "aproximación",
+                  "inicio": 99548,
+                  "fin": 99633,
+                  "distancia": 2.0236,
+                  "hasta": 2.1187,
+                  "error": 0.0952
+                }
+              ],
+              "origen": {
+                "paso": 90000,
+                "dia": 1,
+                "minuto": 1245,
+                "p": [
+                  51.5072,
+                  -16.7118,
+                  78.962
+                ],
+                "m": [
+                  26.7631,
+                  -40.3581
+                ],
+                "ramal": false,
+                "grupos": 13,
+                "entry": -1,
+                "revision": 24,
+                "resolucion": "abierta",
+                "trabajo": null,
+                "adelanto": "ofrecido",
+                "sacos": {
+                  "S1": "corral",
+                  "S2": "corral"
+                },
+                "deuda": {
+                  "martin": 1,
+                  "elvira": 0,
+                  "acreedor": "sol"
+                },
+                "cola": 0,
+                "pan": 0,
+                "horario": "06:00–19:00",
+                "activos": []
+              },
+              "final": {
+                "paso": 99633,
+                "dia": 3,
+                "minuto": 580.2555,
+                "p": [
+                  27.0872,
+                  -38.5381,
+                  77.34
+                ],
+                "m": [
+                  26.7631,
+                  -40.3581
+                ],
+                "ramal": false,
+                "grupos": 13,
+                "entry": -1,
+                "revision": 27,
+                "resolucion": "publica",
+                "trabajo": "Porte de Inés con adelanto cobrado",
+                "adelanto": "cobrado",
+                "sacos": {
+                  "S1": "horno",
+                  "S2": "horno"
+                },
+                "deuda": {
+                  "martin": 1,
+                  "elvira": 0,
+                  "acreedor": "sol"
+                },
+                "cola": 1,
+                "pan": 14,
+                "horario": "06:00–18:00",
+                "activos": [
+                  "ines",
+                  "martin",
+                  "domingo",
+                  "yusuf",
+                  "sancha",
+                  "lope",
+                  "sol"
+                ]
+              },
+              "diario": {
+                "visto": [
+                  "Ocho sacos salieron del horno.",
+                  "Seis llegaron al molino.",
+                  "Al cotejar las dos cuentas quedan dos sin entregar.",
+                  "Las huellas remontan Barbacana hacia la puerta del Azogue.",
+                  "Dos sacos del corral llevaban la espiga partida de Inés.",
+                  "El rastro seguía a la mula de Martín.",
+                  "En la inspección faltaba el aro. Lope ya dio cuenta de ello.",
+                  "El encargo de Yúsuf precede al viaje.",
+                  "Porte de Inés con adelanto cobrado."
+                ],
+                "dicho": [
+                  "Domingo paró la molienda por decisión propia.",
+                  "Sancha vio a Martín apartar dos sacos.",
+                  "Martín los dejó en prenda de un viaje que debía a Sol.",
+                  "Sol acepta un viaje por la prenda.",
+                  "Lope pide pruebas sobre la carga, aparte del aro.",
+                  "Lope restituyó los sacos. Martín perdió el próximo porte. Sancha perdió un cliente."
+                ],
+                "falta": [
+                  "Volver a la plaza y escuchar a los vecinos."
+                ]
+              }
+            },
+            "privada": {
+              "distancia": 257.96618883566276,
+              "conCarga": 139.05976439752325,
+              "recargas": [
+                {
+                  "paso": 90000,
+                  "rev": 24,
+                  "sha256": "8444cd1caed029e42fe2adfca9c657d09ad0a7474ddc29ba5628f0de59b638ec"
+                },
+                {
+                  "paso": 94360,
+                  "rev": 29,
+                  "sha256": "9716c2135c6f23577acff1bef5457ff21f6a309e0f7812041bd24a0bee94b69f"
+                },
+                {
+                  "paso": 100018,
+                  "rev": 30,
+                  "sha256": "7091d3bd682c1d88ec1b7172aa7454db95a3e0dd898e6c08d87608c5a86fb7a7"
+                },
+                {
+                  "paso": 100018,
+                  "rev": 31,
+                  "sha256": "a5d67fa466ebecae0baeea77ba9d7fad63b8b57f3b920697b61bf577bff26660"
+                }
+              ],
+              "acciones": [
+                {
+                  "entrada": "descanso.amanecer",
+                  "paso": 90000,
+                  "opciones": [
+                    "noche",
+                    "amanecer",
+                    "callar",
+                    "recuperar"
+                  ],
+                  "rev": 25,
+                  "dia": 2,
+                  "minuto": 540,
+                  "elipsis_minutos": 735
+                },
+                {
+                  "entrada": "sol.pacto",
+                  "paso": 90283,
+                  "opciones": [
+                    "pacto"
+                  ],
+                  "rev": 26,
+                  "dia": 2,
+                  "minuto": 542.2168
+                },
+                {
+                  "entrada": "descanso.pedirAyuda",
+                  "paso": 94360,
+                  "opciones": [
+                    "noche",
+                    "amanecer",
+                    "recuperar",
+                    "pedirAyuda"
+                  ],
+                  "rev": 27,
+                  "dia": 2,
+                  "minuto": 574.1533,
+                  "reunionMula_m": 112.2313
+                },
+                {
+                  "entrada": "corral.cargarS1",
+                  "paso": 94360,
+                  "opciones": [
+                    "cargarS1",
+                    "cargarS2"
+                  ],
+                  "rev": 28,
+                  "dia": 2,
+                  "minuto": 574.1533
+                },
+                {
+                  "entrada": "corral.cargarS2",
+                  "paso": 94360,
+                  "opciones": [
+                    "cargarS2"
+                  ],
+                  "rev": 29,
+                  "dia": 2,
+                  "minuto": 574.1533
+                },
+                {
+                  "entrada": "ines.descargarS1",
+                  "paso": 100018,
+                  "opciones": [
+                    "horno",
+                    "descargarS1",
+                    "descargarS2"
+                  ],
+                  "rev": 30,
+                  "dia": 2,
+                  "minuto": 618.4743
+                },
+                {
+                  "entrada": "ines.descargarS2",
+                  "paso": 100018,
+                  "opciones": [
+                    "horno",
+                    "descargarS2"
+                  ],
+                  "rev": 31,
+                  "dia": 3,
+                  "minuto": 540,
+                  "elipsis_minutos": 1361.5257
+                }
+              ],
+              "tramos": [
+                {
+                  "tipo": "aproximación",
+                  "inicio": 90000,
+                  "fin": 90283,
+                  "distancia": 7.4715,
+                  "hasta": 7.6168,
+                  "error": 0.1002
+                },
+                {
+                  "tipo": "aproximación",
+                  "inicio": 90283,
+                  "fin": 90566,
+                  "distancia": 7.4735,
+                  "hasta": 7.6223,
+                  "error": 0.1036
+                },
+                {
+                  "tipo": "tronco",
+                  "inicio": 90566,
+                  "fin": 94360,
+                  "distancia": 103.9614,
+                  "hasta": 158,
+                  "error": 0.1031
+                },
+                {
+                  "tipo": "tronco",
+                  "inicio": 94360,
+                  "fin": 99929,
+                  "distancia": 137.1027,
+                  "hasta": 21,
+                  "error": 0.1005
+                },
+                {
+                  "tipo": "aproximación",
+                  "inicio": 99929,
+                  "fin": 100018,
+                  "distancia": 1.957,
+                  "hasta": 2.0646,
+                  "error": 0.1076
+                }
+              ],
+              "origen": {
+                "paso": 90000,
+                "dia": 1,
+                "minuto": 1245,
+                "p": [
+                  51.5072,
+                  -16.7118,
+                  78.962
+                ],
+                "m": [
+                  26.7631,
+                  -40.3581
+                ],
+                "ramal": false,
+                "grupos": 13,
+                "entry": -1,
+                "revision": 24,
+                "resolucion": "abierta",
+                "trabajo": null,
+                "adelanto": "ofrecido",
+                "sacos": {
+                  "S1": "corral",
+                  "S2": "corral"
+                },
+                "deuda": {
+                  "martin": 1,
+                  "elvira": 0,
+                  "acreedor": "sol"
+                },
+                "cola": 0,
+                "pan": 0,
+                "horario": "06:00–19:00",
+                "activos": []
+              },
+              "final": {
+                "paso": 100018,
+                "dia": 3,
+                "minuto": 540,
+                "p": [
+                  27.0994,
+                  -38.5412,
+                  77.34
+                ],
+                "m": [
+                  29.2374,
+                  -38.575
+                ],
+                "ramal": false,
+                "grupos": 13,
+                "entry": -1,
+                "revision": 31,
+                "resolucion": "privada",
+                "trabajo": null,
+                "adelanto": "porte perdido",
+                "sacos": {
+                  "S1": "horno",
+                  "S2": "horno"
+                },
+                "deuda": {
+                  "martin": 0,
+                  "elvira": 1,
+                  "acreedor": "sol"
+                },
+                "cola": 2,
+                "pan": 12,
+                "horario": "07:00–17:00",
+                "activos": [
+                  "ines",
+                  "martin",
+                  "domingo",
+                  "yusuf",
+                  "sancha",
+                  "lope",
+                  "sol"
+                ]
+              },
+              "diario": {
+                "visto": [
+                  "Ocho sacos salieron del horno.",
+                  "Seis llegaron al molino.",
+                  "Al cotejar las dos cuentas quedan dos sin entregar.",
+                  "Las huellas remontan Barbacana hacia la puerta del Azogue.",
+                  "Dos sacos del corral llevaban la espiga partida de Inés.",
+                  "El rastro seguía a la mula de Martín.",
+                  "En la inspección faltaba el aro. Lope ya dio cuenta de ello.",
+                  "El encargo de Yúsuf precede al viaje.",
+                  "0 en el corral · 0 en la mula · 2 en el horno."
+                ],
+                "dicho": [
+                  "Domingo paró la molienda por decisión propia.",
+                  "Sancha vio a Martín apartar dos sacos.",
+                  "Martín los dejó en prenda de un viaje que debía a Sol.",
+                  "Sol acepta un viaje por la prenda.",
+                  "Lope pide pruebas sobre la carga, aparte del aro.",
+                  "Inés recibió ambos sacos. Martín conservó el porte.",
+                  "Debo a Sol un viaje."
+                ],
+                "falta": [
+                  "Confirmar el viaje con Sol.",
+                  "Volver a la plaza y escuchar a los vecinos."
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "inicio": "libre",
+      "investigacion": {
+        "distancia": 631.0901651454492,
+        "conCarga": 0,
+        "recargas": [
+          {
+            "paso": 180,
+            "rev": 0,
+            "sha256": "315b31d02d0bfb4299f9b36c65f5c863957fa9d25bb56cdf88cffad5810e8605"
+          }
+        ],
+        "acciones": [
+          {
+            "entrada": "grano.rastro",
+            "paso": 2820,
+            "opciones": [
+              "rastro"
+            ],
+            "rev": 1,
+            "dia": 1,
+            "minuto": 562.09
+          },
+          {
+            "entrada": "ines.horno",
+            "paso": 3538,
+            "opciones": [
+              "ocho",
+              "leerOcho",
+              "horno"
+            ],
+            "rev": 2,
+            "dia": 1,
+            "minuto": 567.7143
+          },
+          {
+            "entrada": "escena.ocho",
+            "paso": 3538,
+            "opciones": [
+              "ocho",
+              "volver"
+            ],
+            "rev": 3,
+            "dia": 1,
+            "minuto": 567.7143
+          },
+          {
+            "entrada": "escena.volver",
+            "paso": 3538,
+            "opciones": [
+              "volver"
+            ],
+            "rev": 4,
+            "dia": 1,
+            "minuto": 567.7143
+          },
+          {
+            "entrada": "huellas.seguir",
+            "paso": 4606,
+            "opciones": [
+              "seguir"
+            ],
+            "rev": 5,
+            "dia": 1,
+            "minuto": 576.0803
+          },
+          {
+            "entrada": "martin.permiso",
+            "paso": 4966,
+            "opciones": [
+              "permiso"
+            ],
+            "rev": 6,
+            "dia": 1,
+            "minuto": 578.9003
+          },
+          {
+            "entrada": "corral.marca",
+            "paso": 8895,
+            "opciones": [
+              "marca"
+            ],
+            "rev": 7,
+            "dia": 1,
+            "minuto": 609.6775
+          },
+          {
+            "entrada": "cuenta.seis",
+            "paso": 9835,
+            "opciones": [
+              "seis",
+              "aro",
+              "molino"
+            ],
+            "rev": 8,
+            "dia": 1,
+            "minuto": 617.0408
+          },
+          {
+            "entrada": "cuenta.comparar",
+            "paso": 9835,
+            "opciones": [
+              "comparar",
+              "aro",
+              "molino"
+            ],
+            "rev": 9,
+            "dia": 1,
+            "minuto": 617.0408
+          },
+          {
+            "entrada": "domingo.molino",
+            "paso": 9885,
+            "opciones": [
+              "molino"
+            ],
+            "rev": 10,
+            "dia": 1,
+            "minuto": 617.4325
+          },
+          {
+            "entrada": "escena.aro",
+            "paso": 9885,
+            "opciones": [
+              "aro",
+              "reparacion",
+              "volver"
+            ],
+            "rev": 11,
+            "dia": 1,
+            "minuto": 617.4325
+          },
+          {
+            "entrada": "escena.volver",
+            "paso": 9885,
+            "opciones": [
+              "reparacion",
+              "volver"
+            ],
+            "rev": 12,
+            "dia": 1,
+            "minuto": 617.4325
+          },
+          {
+            "entrada": "domingo.admitir",
+            "paso": 9885,
+            "opciones": [
+              "molino",
+              "admitir"
+            ],
+            "rev": 13,
+            "dia": 1,
+            "minuto": 617.4325
+          },
+          {
+            "entrada": "lope.acusar",
+            "paso": 10784,
+            "opciones": [
+              "acusar",
+              "callar"
+            ],
+            "rev": 14,
+            "dia": 1,
+            "minuto": 624.4747
+          },
+          {
+            "entrada": "yusuf.reparacion",
+            "paso": 14838,
+            "opciones": [
+              "reparacion"
+            ],
+            "rev": 15,
+            "dia": 1,
+            "minuto": 656.231
+          },
+          {
+            "entrada": "sancha.ayuda",
+            "paso": 19607,
+            "opciones": [
+              "ayuda"
+            ],
+            "rev": 16,
+            "dia": 1,
+            "minuto": 693.5882
+          },
+          {
+            "entrada": "oveja1.reunir",
+            "paso": 19982,
+            "opciones": [
+              "reunir"
+            ],
+            "rev": 17,
+            "dia": 1,
+            "minuto": 696.5257
+          },
+          {
+            "entrada": "oveja2.reunir",
+            "paso": 20297,
+            "opciones": [
+              "reunir"
+            ],
+            "rev": 18,
+            "dia": 1,
+            "minuto": 698.9932
+          },
+          {
+            "entrada": "oveja3.reunir",
+            "paso": 20706,
+            "opciones": [
+              "reunir"
+            ],
+            "rev": 19,
+            "dia": 1,
+            "minuto": 702.197
+          },
+          {
+            "entrada": "sancha.testigo",
+            "paso": 21531,
+            "opciones": [
+              "testigo"
+            ],
+            "rev": 20,
+            "dia": 1,
+            "minuto": 708.6595
+          },
+          {
+            "entrada": "martin.confesion",
+            "paso": 26279,
+            "opciones": [
+              "confesion"
+            ],
+            "rev": 21,
+            "dia": 1,
+            "minuto": 745.8522
+          },
+          {
+            "entrada": "sol.trato",
+            "paso": 26440,
+            "opciones": [
+              "trato",
+              "pacto"
+            ],
+            "rev": 22,
+            "dia": 1,
+            "minuto": 747.1133
+          }
+        ],
+        "tramos": [
+          {
+            "tipo": "espera",
+            "inicio": 0,
+            "fin": 180
+          },
+          {
+            "tipo": "espera",
+            "inicio": 180,
+            "fin": 480
+          },
+          {
+            "tipo": "espera",
+            "inicio": 480,
+            "fin": 2820
+          },
+          {
+            "tipo": "tronco",
+            "inicio": 2820,
+            "fin": 3460,
+            "distancia": 17.2871,
+            "hasta": 21,
+            "error": 0.0971
+          },
+          {
+            "tipo": "aproximación",
+            "inicio": 3460,
+            "fin": 3538,
+            "distancia": 1.8384,
+            "hasta": 1.9464,
+            "error": 0.108
+          },
+          {
+            "tipo": "aproximación",
+            "inicio": 3538,
+            "fin": 3615,
+            "distancia": 1.8022,
+            "hasta": 1.8951,
+            "error": 0.0929
+          },
+          {
+            "tipo": "tronco",
+            "inicio": 3615,
+            "fin": 4606,
+            "distancia": 26.9446,
+            "hasta": 48,
+            "error": 0.1063
+          },
+          {
+            "tipo": "tronco",
+            "inicio": 4606,
+            "fin": 4828,
+            "distancia": 5.7983,
+            "hasta": 53.8,
+            "error": 0.1078
+          },
+          {
+            "tipo": "aproximación",
+            "inicio": 4828,
+            "fin": 4966,
+            "distancia": 3.4839,
+            "hasta": 3.5838,
+            "error": 0.0999
+          },
+          {
+            "tipo": "aproximación",
+            "inicio": 4966,
+            "fin": 5101,
+            "distancia": 3.398,
+            "hasta": 3.4922,
+            "error": 0.0942
+          },
+          {
+            "tipo": "tronco",
+            "inicio": 5101,
+            "fin": 8895,
+            "distancia": 103.9589,
+            "hasta": 158,
+            "error": 0.103
+          },
+          {
+            "tipo": "tronco",
+            "inicio": 8895,
+            "fin": 9835,
+            "distancia": 25.5426,
+            "hasta": 183,
+            "error": 0.1065
+          },
+          {
+            "tipo": "aproximación",
+            "inicio": 9835,
+            "fin": 9885,
+            "distancia": 1.0658,
+            "hasta": 1.1692,
+            "error": 0.1034
+          },
+          {
+            "tipo": "tronco",
+            "inicio": 9885,
+            "fin": 10784,
+            "distancia": 24.4118,
+            "hasta": 160,
+            "error": 0.1045
+          },
+          {
+            "tipo": "tronco",
+            "inicio": 10784,
+            "fin": 14646,
+            "distancia": 105.8276,
+            "hasta": 54,
+            "error": 0.1001
+          },
+          {
+            "tipo": "aproximación",
+            "inicio": 14646,
+            "fin": 14838,
+            "distancia": 4.9736,
+            "hasta": 5.0818,
+            "error": 0.1082
+          },
+          {
+            "tipo": "aproximación",
+            "inicio": 14838,
+            "fin": 15028,
+            "distancia": 4.9118,
+            "hasta": 5.0082,
+            "error": 0.0964
+          },
+          {
+            "tipo": "tronco",
+            "inicio": 15028,
+            "fin": 17000,
+            "distancia": 53.924,
+            "hasta": 0,
+            "error": 0.1091
+          },
+          {
+            "tipo": "acceso",
+            "inicio": 17000,
+            "fin": 19607,
+            "distancia": 67.8112,
+            "hasta": 68.1595,
+            "error": 0.0979
+          },
+          {
+            "tipo": "subida",
+            "inicio": 19607,
+            "fin": 19982,
+            "distancia": 7.2067,
+            "hasta": 6.4,
+            "error": 0.1092
+          },
+          {
+            "tipo": "subida",
+            "inicio": 19982,
+            "fin": 20297,
+            "distancia": 5.9003,
+            "hasta": 12.3,
+            "error": 0.1087
+          },
+          {
+            "tipo": "subida",
+            "inicio": 20297,
+            "fin": 20706,
+            "distancia": 7.7018,
+            "hasta": 20,
+            "error": 0.1069
+          },
+          {
+            "tipo": "subida",
+            "inicio": 20706,
+            "fin": 21531,
+            "distancia": 18.5005,
+            "hasta": 1.3,
+            "error": 0.2225
+          },
+          {
+            "tipo": "acceso",
+            "inicio": 21531,
+            "fin": 24174,
+            "distancia": 69.9489,
+            "hasta": 0,
+            "error": 0.0936
+          },
+          {
+            "tipo": "tronco",
+            "inicio": 24174,
+            "fin": 26141,
+            "distancia": 53.7787,
+            "hasta": 53.8,
+            "error": 0.0955
+          },
+          {
+            "tipo": "aproximación",
+            "inicio": 26141,
+            "fin": 26279,
+            "distancia": 3.4841,
+            "hasta": 3.5846,
+            "error": 0.1004
+          },
+          {
+            "tipo": "aproximación",
+            "inicio": 26279,
+            "fin": 26440,
+            "distancia": 4.1147,
+            "hasta": 4.2117,
+            "error": 0.0971
+          },
+          {
+            "tipo": "aproximación",
+            "inicio": 26440,
+            "fin": 26723,
+            "distancia": 7.4746,
+            "hasta": 7.6254,
+            "error": 0.1057
+          }
+        ],
+        "origen": {
+          "paso": 0,
+          "dia": 1,
+          "minuto": 540,
+          "p": [
+            13.25,
+            -45.59,
+            77.375
+          ],
+          "m": [
+            2.07,
+            -41.4
+          ],
+          "ramal": false,
+          "grupos": 0,
+          "entry": 0,
+          "revision": 0,
+          "resolucion": "abierta",
+          "trabajo": null,
+          "adelanto": "ofrecido",
+          "sacos": {
+            "S1": "corral",
+            "S2": "corral"
+          },
+          "deuda": {
+            "martin": 1,
+            "elvira": 0,
+            "acreedor": "sol"
+          },
+          "cola": 3,
+          "pan": 5,
+          "horario": "06:00–19:00",
+          "activos": [
+            "ines",
+            "martin",
+            "domingo",
+            "yusuf",
+            "sancha",
+            "lope",
+            "sol"
+          ]
+        },
+        "curva": {
+          "paso": 2820,
+          "dia": 1,
+          "minuto": 562.09,
+          "p": [
+            13.25,
+            -45.59,
+            77.375
+          ],
+          "m": [
+            31,
+            -36.8
+          ],
+          "ramal": false,
+          "grupos": 34,
+          "entry": -1,
+          "revision": 1,
+          "resolucion": "abierta",
+          "trabajo": null,
+          "adelanto": "ofrecido",
+          "sacos": {
+            "S1": "corral",
+            "S2": "corral"
+          },
+          "deuda": {
+            "martin": 1,
+            "elvira": 0,
+            "acreedor": "sol"
+          },
+          "cola": 3,
+          "pan": 5,
+          "horario": "06:00–19:00",
+          "activos": [
+            "ines",
+            "martin",
+            "domingo",
+            "yusuf",
+            "sancha",
+            "lope",
+            "sol"
+          ]
+        },
+        "pruebas": {
+          "paso": 26723,
+          "dia": 1,
+          "minuto": 749.3302,
+          "p": [
+            51.5071,
+            -16.7117,
+            78.962
+          ],
+          "m": [
+            31,
+            -36.8
+          ],
+          "ramal": false,
+          "grupos": 34,
+          "entry": -1,
+          "revision": 22,
+          "resolucion": "abierta",
+          "trabajo": null,
+          "adelanto": "ofrecido",
+          "sacos": {
+            "S1": "corral",
+            "S2": "corral"
+          },
+          "deuda": {
+            "martin": 1,
+            "elvira": 0,
+            "acreedor": "sol"
+          },
+          "cola": 3,
+          "pan": 5,
+          "horario": "06:00–19:00",
+          "activos": [
+            "ines",
+            "martin",
+            "domingo",
+            "yusuf",
+            "sancha",
+            "lope",
+            "sol"
+          ]
+        },
+        "diario": {
+          "visto": [
+            "Ocho sacos salieron del horno.",
+            "Seis llegaron al molino.",
+            "Al cotejar las dos cuentas quedan dos sin entregar.",
+            "Las huellas remontan Barbacana hacia la puerta del Azogue.",
+            "Dos sacos del corral llevaban la espiga partida de Inés.",
+            "El rastro seguía a la mula de Martín.",
+            "En la inspección faltaba el aro. Lope ya dio cuenta de ello.",
+            "El encargo de Yúsuf precede al viaje."
+          ],
+          "dicho": [
+            "A Inés le faltan dos sacos. Mi hermano Martín respondía del porte.",
+            "Domingo paró la molienda por decisión propia.",
+            "Sancha vio a Martín apartar dos sacos.",
+            "Martín los dejó en prenda de un viaje que debía a Sol.",
+            "Sol acepta un viaje por la prenda.",
+            "Lope pide pruebas sobre la carga, aparte del aro."
+          ],
+          "falta": [
+            "Lope escucha la queja pública en el Azogue.",
+            "Puedo ofrecer un viaje a Sol en la Plaza de España a cambio de la prenda.",
+            "También puedo callar hasta mañana en Descanso."
+          ]
+        }
+      },
+      "controles": [
+        {
+          "min": 15,
+          "estado": {
+            "paso": 54000,
+            "dia": 1,
+            "minuto": 963,
+            "p": [
+              51.5071,
+              -16.7117,
+              78.962
+            ],
+            "m": [
+              31,
+              -36.8
+            ],
+            "ramal": false,
+            "grupos": 34,
+            "entry": -1,
+            "revision": 22,
+            "resolucion": "abierta",
+            "trabajo": null,
+            "adelanto": "ofrecido",
+            "sacos": {
+              "S1": "corral",
+              "S2": "corral"
+            },
+            "deuda": {
+              "martin": 1,
+              "elvira": 0,
+              "acreedor": "sol"
+            },
+            "cola": 3,
+            "pan": 5,
+            "horario": "06:00–19:00",
+            "activos": [
+              "ines",
+              "martin",
+              "domingo",
+              "yusuf",
+              "sancha",
+              "lope",
+              "sol"
+            ]
+          },
+          "archivo": "libre_15.json",
+          "sha256": "f5824cbedd4a47a5e3ee185c19bc14267b729ab53b8d0c58eb1fcfdc122f18cd",
+          "espera": {
+            "distancia": 0,
+            "conCarga": 0,
+            "recargas": [
+              {
+                "paso": 54000,
+                "rev": 22,
+                "sha256": "f5824cbedd4a47a5e3ee185c19bc14267b729ab53b8d0c58eb1fcfdc122f18cd"
+              }
+            ],
+            "acciones": [],
+            "tramos": [
+              {
+                "tipo": "espera",
+                "inicio": 26723,
+                "fin": 54000
+              }
+            ]
+          },
+          "finales": {
+            "silencio": {
+              "distancia": 0,
+              "conCarga": 0,
+              "recargas": [
+                {
+                  "paso": 54000,
+                  "rev": 22,
+                  "sha256": "f5824cbedd4a47a5e3ee185c19bc14267b729ab53b8d0c58eb1fcfdc122f18cd"
+                },
+                {
+                  "paso": 54000,
+                  "rev": 23,
+                  "sha256": "389aad9b4b5827e7feaccf5b9519c8eeadbfbf0c18eae0fa000e642d666f9c62"
+                }
+              ],
+              "acciones": [
+                {
+                  "entrada": "descanso.callar",
+                  "paso": 54000,
+                  "opciones": [
+                    "noche",
+                    "amanecer",
+                    "callar",
+                    "recuperar"
+                  ],
+                  "rev": 23,
+                  "dia": 2,
+                  "minuto": 540,
+                  "elipsis_minutos": 1017
+                }
+              ],
+              "tramos": [],
+              "origen": {
+                "paso": 54000,
+                "dia": 1,
+                "minuto": 963,
+                "p": [
+                  51.5071,
+                  -16.7117,
+                  78.962
+                ],
+                "m": [
+                  31,
+                  -36.8
+                ],
+                "ramal": false,
+                "grupos": 34,
+                "entry": -1,
+                "revision": 22,
+                "resolucion": "abierta",
+                "trabajo": null,
+                "adelanto": "ofrecido",
+                "sacos": {
+                  "S1": "corral",
+                  "S2": "corral"
+                },
+                "deuda": {
+                  "martin": 1,
+                  "elvira": 0,
+                  "acreedor": "sol"
+                },
+                "cola": 3,
+                "pan": 5,
+                "horario": "06:00–19:00",
+                "activos": [
+                  "ines",
+                  "martin",
+                  "domingo",
+                  "yusuf",
+                  "sancha",
+                  "lope",
+                  "sol"
+                ]
+              },
+              "final": {
+                "paso": 54000,
+                "dia": 2,
+                "minuto": 540,
+                "p": [
+                  51.5071,
+                  -16.7117,
+                  78.962
+                ],
+                "m": [
+                  31,
+                  -36.8
+                ],
+                "ramal": false,
+                "grupos": 34,
+                "entry": -1,
+                "revision": 23,
+                "resolucion": "silencio",
+                "trabajo": null,
+                "adelanto": "cancelado",
+                "sacos": {
+                  "S1": "corral",
+                  "S2": "corral"
+                },
+                "deuda": {
+                  "martin": 1,
+                  "elvira": 0,
+                  "acreedor": "sol"
+                },
+                "cola": 7,
+                "pan": 3,
+                "horario": "08:30–11:00",
+                "activos": [
+                  "ines",
+                  "martin",
+                  "domingo",
+                  "yusuf",
+                  "sancha",
+                  "lope",
+                  "sol"
+                ]
+              },
+              "diario": {
+                "visto": [
+                  "Ocho sacos salieron del horno.",
+                  "Seis llegaron al molino.",
+                  "Al cotejar las dos cuentas quedan dos sin entregar.",
+                  "Las huellas remontan Barbacana hacia la puerta del Azogue.",
+                  "Dos sacos del corral llevaban la espiga partida de Inés.",
+                  "El rastro seguía a la mula de Martín.",
+                  "En la inspección faltaba el aro. Lope ya dio cuenta de ello.",
+                  "El encargo de Yúsuf precede al viaje.",
+                  "Callé. Hay menos pan y perdí el adelanto."
+                ],
+                "dicho": [
+                  "Domingo paró la molienda por decisión propia.",
+                  "Sancha vio a Martín apartar dos sacos.",
+                  "Martín los dejó en prenda de un viaje que debía a Sol.",
+                  "Sol acepta un viaje por la prenda.",
+                  "Lope pide pruebas sobre la carga, aparte del aro."
+                ],
+                "falta": [
+                  "Todavía puedo ofrecer un viaje a Martín.",
+                  "Volver a la plaza y escuchar a los vecinos."
+                ]
+              }
+            },
+            "publica": {
+              "distancia": 246.54332614478122,
+              "conCarga": 0,
+              "recargas": [
+                {
+                  "paso": 54000,
+                  "rev": 22,
+                  "sha256": "f5824cbedd4a47a5e3ee185c19bc14267b729ab53b8d0c58eb1fcfdc122f18cd"
+                },
+                {
+                  "paso": 63248,
+                  "rev": 24,
+                  "sha256": "9cf8f14c0b03569f46e4d6204402e1256d7c6d5223e8d838dc8c2c96d277717b"
+                }
+              ],
+              "acciones": [
+                {
+                  "entrada": "lope.queja",
+                  "paso": 58111,
+                  "opciones": [
+                    "queja",
+                    "callar"
+                  ],
+                  "rev": 23,
+                  "dia": 2,
+                  "minuto": 540,
+                  "elipsis_minutos": 984.7972
+                },
+                {
+                  "entrada": "ines.aceptar",
+                  "paso": 63248,
+                  "opciones": [
+                    "horno",
+                    "aceptar"
+                  ],
+                  "rev": 24,
+                  "dia": 2,
+                  "minuto": 580.2398
+                }
+              ],
+              "tramos": [
+                {
+                  "tipo": "tronco",
+                  "inicio": 54000,
+                  "fin": 57867,
+                  "distancia": 105.9665,
+                  "hasta": 160,
+                  "error": 0.0992
+                },
+                {
+                  "tipo": "espera",
+                  "id": "lope",
+                  "inicio": 57867,
+                  "fin": 58111
+                },
+                {
+                  "tipo": "tronco",
+                  "inicio": 58111,
+                  "fin": 63165,
+                  "distancia": 138.6071,
+                  "hasta": 21,
+                  "error": 0.1039
+                },
+                {
+                  "tipo": "aproximación",
+                  "inicio": 63165,
+                  "fin": 63248,
+                  "distancia": 1.9697,
+                  "hasta": 2.0668,
+                  "error": 0.0971
+                }
+              ],
+              "origen": {
+                "paso": 54000,
+                "dia": 1,
+                "minuto": 963,
+                "p": [
+                  51.5071,
+                  -16.7117,
+                  78.962
+                ],
+                "m": [
+                  31,
+                  -36.8
+                ],
+                "ramal": false,
+                "grupos": 34,
+                "entry": -1,
+                "revision": 22,
+                "resolucion": "abierta",
+                "trabajo": null,
+                "adelanto": "ofrecido",
+                "sacos": {
+                  "S1": "corral",
+                  "S2": "corral"
+                },
+                "deuda": {
+                  "martin": 1,
+                  "elvira": 0,
+                  "acreedor": "sol"
+                },
+                "cola": 3,
+                "pan": 5,
+                "horario": "06:00–19:00",
+                "activos": [
+                  "ines",
+                  "martin",
+                  "domingo",
+                  "yusuf",
+                  "sancha",
+                  "lope",
+                  "sol"
+                ]
+              },
+              "final": {
+                "paso": 63248,
+                "dia": 2,
+                "minuto": 580.2398,
+                "p": [
+                  27.0897,
+                  -38.5371,
+                  77.34
+                ],
+                "m": [
+                  31,
+                  -36.8
+                ],
+                "ramal": false,
+                "grupos": 34,
+                "entry": -1,
+                "revision": 24,
+                "resolucion": "publica",
+                "trabajo": "Porte de Inés con adelanto cobrado",
+                "adelanto": "cobrado",
+                "sacos": {
+                  "S1": "horno",
+                  "S2": "horno"
+                },
+                "deuda": {
+                  "martin": 1,
+                  "elvira": 0,
+                  "acreedor": "sol"
+                },
+                "cola": 1,
+                "pan": 14,
+                "horario": "06:00–18:00",
+                "activos": [
+                  "ines",
+                  "martin",
+                  "domingo",
+                  "yusuf",
+                  "sancha",
+                  "lope",
+                  "sol"
+                ]
+              },
+              "diario": {
+                "visto": [
+                  "Ocho sacos salieron del horno.",
+                  "Seis llegaron al molino.",
+                  "Al cotejar las dos cuentas quedan dos sin entregar.",
+                  "Las huellas remontan Barbacana hacia la puerta del Azogue.",
+                  "Dos sacos del corral llevaban la espiga partida de Inés.",
+                  "El rastro seguía a la mula de Martín.",
+                  "En la inspección faltaba el aro. Lope ya dio cuenta de ello.",
+                  "El encargo de Yúsuf precede al viaje.",
+                  "Porte de Inés con adelanto cobrado."
+                ],
+                "dicho": [
+                  "Domingo paró la molienda por decisión propia.",
+                  "Sancha vio a Martín apartar dos sacos.",
+                  "Martín los dejó en prenda de un viaje que debía a Sol.",
+                  "Sol acepta un viaje por la prenda.",
+                  "Lope pide pruebas sobre la carga, aparte del aro.",
+                  "Lope restituyó los sacos. Martín perdió el próximo porte. Sancha perdió un cliente."
+                ],
+                "falta": [
+                  "Volver a la plaza y escuchar a los vecinos."
+                ]
+              }
+            },
+            "privada": {
+              "distancia": 257.9661965835,
+              "conCarga": 139.05976762802715,
+              "recargas": [
+                {
+                  "paso": 54000,
+                  "rev": 22,
+                  "sha256": "f5824cbedd4a47a5e3ee185c19bc14267b729ab53b8d0c58eb1fcfdc122f18cd"
+                },
+                {
+                  "paso": 58360,
+                  "rev": 26,
+                  "sha256": "7f2de4e75c5777d5a6fe3be5e4308f27c1b09fa19881e3f4216deccc72f8056f"
+                },
+                {
+                  "paso": 64018,
+                  "rev": 27,
+                  "sha256": "e0004438c80e88cd8ae0b2e48b020d6810b42e37a022644f386d2e19f9851992"
+                },
+                {
+                  "paso": 64018,
+                  "rev": 28,
+                  "sha256": "c039392d05c07e7757328b9896fa3d003e2b0a024f2db646c0edb8fdfac41453"
+                }
+              ],
+              "acciones": [
+                {
+                  "entrada": "sol.pacto",
+                  "paso": 54283,
+                  "opciones": [
+                    "pacto"
+                  ],
+                  "rev": 23,
+                  "dia": 1,
+                  "minuto": 965.2168
+                },
+                {
+                  "entrada": "descanso.pedirAyuda",
+                  "paso": 58360,
+                  "opciones": [
+                    "noche",
+                    "amanecer",
+                    "recuperar",
+                    "pedirAyuda"
+                  ],
+                  "rev": 24,
+                  "dia": 1,
+                  "minuto": 997.1533,
+                  "reunionMula_m": 109.4307
+                },
+                {
+                  "entrada": "corral.cargarS1",
+                  "paso": 58360,
+                  "opciones": [
+                    "cargarS1",
+                    "cargarS2"
+                  ],
+                  "rev": 25,
+                  "dia": 1,
+                  "minuto": 997.1533
+                },
+                {
+                  "entrada": "corral.cargarS2",
+                  "paso": 58360,
+                  "opciones": [
+                    "cargarS2"
+                  ],
+                  "rev": 26,
+                  "dia": 1,
+                  "minuto": 997.1533
+                },
+                {
+                  "entrada": "ines.descargarS1",
+                  "paso": 64018,
+                  "opciones": [
+                    "horno",
+                    "descargarS1",
+                    "descargarS2"
+                  ],
+                  "rev": 27,
+                  "dia": 1,
+                  "minuto": 1041.4743
+                },
+                {
+                  "entrada": "ines.descargarS2",
+                  "paso": 64018,
+                  "opciones": [
+                    "horno",
+                    "descargarS2"
+                  ],
+                  "rev": 28,
+                  "dia": 2,
+                  "minuto": 540,
+                  "elipsis_minutos": 938.5257
+                }
+              ],
+              "tramos": [
+                {
+                  "tipo": "aproximación",
+                  "inicio": 54000,
+                  "fin": 54283,
+                  "distancia": 7.4715,
+                  "hasta": 7.6168,
+                  "error": 0.1002
+                },
+                {
+                  "tipo": "aproximación",
+                  "inicio": 54283,
+                  "fin": 54566,
+                  "distancia": 7.4735,
+                  "hasta": 7.6223,
+                  "error": 0.1036
+                },
+                {
+                  "tipo": "tronco",
+                  "inicio": 54566,
+                  "fin": 58360,
+                  "distancia": 103.9614,
+                  "hasta": 158,
+                  "error": 0.1031
+                },
+                {
+                  "tipo": "tronco",
+                  "inicio": 58360,
+                  "fin": 63929,
+                  "distancia": 137.1027,
+                  "hasta": 21,
+                  "error": 0.1005
+                },
+                {
+                  "tipo": "aproximación",
+                  "inicio": 63929,
+                  "fin": 64018,
+                  "distancia": 1.957,
+                  "hasta": 2.0647,
+                  "error": 0.1076
+                }
+              ],
+              "origen": {
+                "paso": 54000,
+                "dia": 1,
+                "minuto": 963,
+                "p": [
+                  51.5071,
+                  -16.7117,
+                  78.962
+                ],
+                "m": [
+                  31,
+                  -36.8
+                ],
+                "ramal": false,
+                "grupos": 34,
+                "entry": -1,
+                "revision": 22,
+                "resolucion": "abierta",
+                "trabajo": null,
+                "adelanto": "ofrecido",
+                "sacos": {
+                  "S1": "corral",
+                  "S2": "corral"
+                },
+                "deuda": {
+                  "martin": 1,
+                  "elvira": 0,
+                  "acreedor": "sol"
+                },
+                "cola": 3,
+                "pan": 5,
+                "horario": "06:00–19:00",
+                "activos": [
+                  "ines",
+                  "martin",
+                  "domingo",
+                  "yusuf",
+                  "sancha",
+                  "lope",
+                  "sol"
+                ]
+              },
+              "final": {
+                "paso": 64018,
+                "dia": 2,
+                "minuto": 540,
+                "p": [
+                  27.0994,
+                  -38.5412,
+                  77.34
+                ],
+                "m": [
+                  29.2374,
+                  -38.575
+                ],
+                "ramal": false,
+                "grupos": 34,
+                "entry": -1,
+                "revision": 28,
+                "resolucion": "privada",
+                "trabajo": null,
+                "adelanto": "porte perdido",
+                "sacos": {
+                  "S1": "horno",
+                  "S2": "horno"
+                },
+                "deuda": {
+                  "martin": 0,
+                  "elvira": 1,
+                  "acreedor": "sol"
+                },
+                "cola": 2,
+                "pan": 12,
+                "horario": "07:00–17:00",
+                "activos": [
+                  "ines",
+                  "martin",
+                  "domingo",
+                  "yusuf",
+                  "sancha",
+                  "lope",
+                  "sol"
+                ]
+              },
+              "diario": {
+                "visto": [
+                  "Ocho sacos salieron del horno.",
+                  "Seis llegaron al molino.",
+                  "Al cotejar las dos cuentas quedan dos sin entregar.",
+                  "Las huellas remontan Barbacana hacia la puerta del Azogue.",
+                  "Dos sacos del corral llevaban la espiga partida de Inés.",
+                  "El rastro seguía a la mula de Martín.",
+                  "En la inspección faltaba el aro. Lope ya dio cuenta de ello.",
+                  "El encargo de Yúsuf precede al viaje.",
+                  "0 en el corral · 0 en la mula · 2 en el horno."
+                ],
+                "dicho": [
+                  "Domingo paró la molienda por decisión propia.",
+                  "Sancha vio a Martín apartar dos sacos.",
+                  "Martín los dejó en prenda de un viaje que debía a Sol.",
+                  "Sol acepta un viaje por la prenda.",
+                  "Lope pide pruebas sobre la carga, aparte del aro.",
+                  "Inés recibió ambos sacos. Martín conservó el porte.",
+                  "Debo a Sol un viaje."
+                ],
+                "falta": [
+                  "Confirmar el viaje con Sol.",
+                  "Volver a la plaza y escuchar a los vecinos."
+                ]
+              }
+            }
+          }
+        },
+        {
+          "min": 20,
+          "estado": {
+            "paso": 72000,
+            "dia": 1,
+            "minuto": 1104,
+            "p": [
+              51.5071,
+              -16.7117,
+              78.962
+            ],
+            "m": [
+              31,
+              -36.8
+            ],
+            "ramal": false,
+            "grupos": 34,
+            "entry": -1,
+            "revision": 22,
+            "resolucion": "abierta",
+            "trabajo": null,
+            "adelanto": "ofrecido",
+            "sacos": {
+              "S1": "corral",
+              "S2": "corral"
+            },
+            "deuda": {
+              "martin": 1,
+              "elvira": 0,
+              "acreedor": "sol"
+            },
+            "cola": 3,
+            "pan": 5,
+            "horario": "06:00–19:00",
+            "activos": [
+              "ines",
+              "martin",
+              "yusuf",
+              "sancha",
+              "lope",
+              "sol"
+            ]
+          },
+          "archivo": "libre_20.json",
+          "sha256": "49c66d4f8816cfc4e223cb984d09dafe6ebb86652f30ce8a956720f1bce3da2f",
+          "espera": {
+            "distancia": 0,
+            "conCarga": 0,
+            "recargas": [
+              {
+                "paso": 72000,
+                "rev": 22,
+                "sha256": "49c66d4f8816cfc4e223cb984d09dafe6ebb86652f30ce8a956720f1bce3da2f"
+              }
+            ],
+            "acciones": [],
+            "tramos": [
+              {
+                "tipo": "espera",
+                "inicio": 54000,
+                "fin": 72000
+              }
+            ]
+          },
+          "finales": {
+            "silencio": {
+              "distancia": 0,
+              "conCarga": 0,
+              "recargas": [
+                {
+                  "paso": 72000,
+                  "rev": 22,
+                  "sha256": "49c66d4f8816cfc4e223cb984d09dafe6ebb86652f30ce8a956720f1bce3da2f"
+                },
+                {
+                  "paso": 72000,
+                  "rev": 23,
+                  "sha256": "f269fe7f31b5a1f3ba3553fefceee6412ddf738edc8bf330957e2dd443c3dafe"
+                }
+              ],
+              "acciones": [
+                {
+                  "entrada": "descanso.callar",
+                  "paso": 72000,
+                  "opciones": [
+                    "noche",
+                    "amanecer",
+                    "callar",
+                    "recuperar"
+                  ],
+                  "rev": 23,
+                  "dia": 2,
+                  "minuto": 540,
+                  "elipsis_minutos": 876
+                }
+              ],
+              "tramos": [],
+              "origen": {
+                "paso": 72000,
+                "dia": 1,
+                "minuto": 1104,
+                "p": [
+                  51.5071,
+                  -16.7117,
+                  78.962
+                ],
+                "m": [
+                  31,
+                  -36.8
+                ],
+                "ramal": false,
+                "grupos": 34,
+                "entry": -1,
+                "revision": 22,
+                "resolucion": "abierta",
+                "trabajo": null,
+                "adelanto": "ofrecido",
+                "sacos": {
+                  "S1": "corral",
+                  "S2": "corral"
+                },
+                "deuda": {
+                  "martin": 1,
+                  "elvira": 0,
+                  "acreedor": "sol"
+                },
+                "cola": 3,
+                "pan": 5,
+                "horario": "06:00–19:00",
+                "activos": [
+                  "ines",
+                  "martin",
+                  "yusuf",
+                  "sancha",
+                  "lope",
+                  "sol"
+                ]
+              },
+              "final": {
+                "paso": 72000,
+                "dia": 2,
+                "minuto": 540,
+                "p": [
+                  51.5071,
+                  -16.7117,
+                  78.962
+                ],
+                "m": [
+                  31,
+                  -36.8
+                ],
+                "ramal": false,
+                "grupos": 34,
+                "entry": -1,
+                "revision": 23,
+                "resolucion": "silencio",
+                "trabajo": null,
+                "adelanto": "cancelado",
+                "sacos": {
+                  "S1": "corral",
+                  "S2": "corral"
+                },
+                "deuda": {
+                  "martin": 1,
+                  "elvira": 0,
+                  "acreedor": "sol"
+                },
+                "cola": 7,
+                "pan": 3,
+                "horario": "08:30–11:00",
+                "activos": [
+                  "ines",
+                  "martin",
+                  "domingo",
+                  "yusuf",
+                  "sancha",
+                  "lope",
+                  "sol"
+                ]
+              },
+              "diario": {
+                "visto": [
+                  "Ocho sacos salieron del horno.",
+                  "Seis llegaron al molino.",
+                  "Al cotejar las dos cuentas quedan dos sin entregar.",
+                  "Las huellas remontan Barbacana hacia la puerta del Azogue.",
+                  "Dos sacos del corral llevaban la espiga partida de Inés.",
+                  "El rastro seguía a la mula de Martín.",
+                  "En la inspección faltaba el aro. Lope ya dio cuenta de ello.",
+                  "El encargo de Yúsuf precede al viaje.",
+                  "Callé. Hay menos pan y perdí el adelanto."
+                ],
+                "dicho": [
+                  "Domingo paró la molienda por decisión propia.",
+                  "Sancha vio a Martín apartar dos sacos.",
+                  "Martín los dejó en prenda de un viaje que debía a Sol.",
+                  "Sol acepta un viaje por la prenda.",
+                  "Lope pide pruebas sobre la carga, aparte del aro."
+                ],
+                "falta": [
+                  "Todavía puedo ofrecer un viaje a Martín.",
+                  "Volver a la plaza y escuchar a los vecinos."
+                ]
+              }
+            },
+            "publica": {
+              "distancia": 246.54332614478122,
+              "conCarga": 0,
+              "recargas": [
+                {
+                  "paso": 72000,
+                  "rev": 22,
+                  "sha256": "49c66d4f8816cfc4e223cb984d09dafe6ebb86652f30ce8a956720f1bce3da2f"
+                },
+                {
+                  "paso": 81004,
+                  "rev": 24,
+                  "sha256": "657742d2c648812f18226731da8ce3548828bbebd759eb0ac8ecada34f51c5a6"
+                }
+              ],
+              "acciones": [
+                {
+                  "entrada": "lope.queja",
+                  "paso": 75867,
+                  "opciones": [
+                    "queja",
+                    "callar"
+                  ],
+                  "rev": 23,
+                  "dia": 2,
+                  "minuto": 540,
+                  "elipsis_minutos": 845.7085
+                },
+                {
+                  "entrada": "ines.aceptar",
+                  "paso": 81004,
+                  "opciones": [
+                    "horno",
+                    "aceptar"
+                  ],
+                  "rev": 24,
+                  "dia": 2,
+                  "minuto": 580.2398
+                }
+              ],
+              "tramos": [
+                {
+                  "tipo": "tronco",
+                  "inicio": 72000,
+                  "fin": 75867,
+                  "distancia": 105.9665,
+                  "hasta": 160,
+                  "error": 0.0992
+                },
+                {
+                  "tipo": "tronco",
+                  "inicio": 75867,
+                  "fin": 80921,
+                  "distancia": 138.6071,
+                  "hasta": 21,
+                  "error": 0.1039
+                },
+                {
+                  "tipo": "aproximación",
+                  "inicio": 80921,
+                  "fin": 81004,
+                  "distancia": 1.9697,
+                  "hasta": 2.0668,
+                  "error": 0.0971
+                }
+              ],
+              "origen": {
+                "paso": 72000,
+                "dia": 1,
+                "minuto": 1104,
+                "p": [
+                  51.5071,
+                  -16.7117,
+                  78.962
+                ],
+                "m": [
+                  31,
+                  -36.8
+                ],
+                "ramal": false,
+                "grupos": 34,
+                "entry": -1,
+                "revision": 22,
+                "resolucion": "abierta",
+                "trabajo": null,
+                "adelanto": "ofrecido",
+                "sacos": {
+                  "S1": "corral",
+                  "S2": "corral"
+                },
+                "deuda": {
+                  "martin": 1,
+                  "elvira": 0,
+                  "acreedor": "sol"
+                },
+                "cola": 3,
+                "pan": 5,
+                "horario": "06:00–19:00",
+                "activos": [
+                  "ines",
+                  "martin",
+                  "yusuf",
+                  "sancha",
+                  "lope",
+                  "sol"
+                ]
+              },
+              "final": {
+                "paso": 81004,
+                "dia": 2,
+                "minuto": 580.2398,
+                "p": [
+                  27.0897,
+                  -38.5371,
+                  77.34
+                ],
+                "m": [
+                  31,
+                  -36.8
+                ],
+                "ramal": false,
+                "grupos": 34,
+                "entry": -1,
+                "revision": 24,
+                "resolucion": "publica",
+                "trabajo": "Porte de Inés con adelanto cobrado",
+                "adelanto": "cobrado",
+                "sacos": {
+                  "S1": "horno",
+                  "S2": "horno"
+                },
+                "deuda": {
+                  "martin": 1,
+                  "elvira": 0,
+                  "acreedor": "sol"
+                },
+                "cola": 1,
+                "pan": 14,
+                "horario": "06:00–18:00",
+                "activos": [
+                  "ines",
+                  "martin",
+                  "domingo",
+                  "yusuf",
+                  "sancha",
+                  "lope",
+                  "sol"
+                ]
+              },
+              "diario": {
+                "visto": [
+                  "Ocho sacos salieron del horno.",
+                  "Seis llegaron al molino.",
+                  "Al cotejar las dos cuentas quedan dos sin entregar.",
+                  "Las huellas remontan Barbacana hacia la puerta del Azogue.",
+                  "Dos sacos del corral llevaban la espiga partida de Inés.",
+                  "El rastro seguía a la mula de Martín.",
+                  "En la inspección faltaba el aro. Lope ya dio cuenta de ello.",
+                  "El encargo de Yúsuf precede al viaje.",
+                  "Porte de Inés con adelanto cobrado."
+                ],
+                "dicho": [
+                  "Domingo paró la molienda por decisión propia.",
+                  "Sancha vio a Martín apartar dos sacos.",
+                  "Martín los dejó en prenda de un viaje que debía a Sol.",
+                  "Sol acepta un viaje por la prenda.",
+                  "Lope pide pruebas sobre la carga, aparte del aro.",
+                  "Lope restituyó los sacos. Martín perdió el próximo porte. Sancha perdió un cliente."
+                ],
+                "falta": [
+                  "Volver a la plaza y escuchar a los vecinos."
+                ]
+              }
+            },
+            "privada": {
+              "distancia": 257.9661965835,
+              "conCarga": 139.05976762802715,
+              "recargas": [
+                {
+                  "paso": 72000,
+                  "rev": 22,
+                  "sha256": "49c66d4f8816cfc4e223cb984d09dafe6ebb86652f30ce8a956720f1bce3da2f"
+                },
+                {
+                  "paso": 76360,
+                  "rev": 26,
+                  "sha256": "9a179afd8c72e16ea75b2c4b2ba2124bcbbf8cb5af0bb362c41c2949b2c05f23"
+                },
+                {
+                  "paso": 82018,
+                  "rev": 27,
+                  "sha256": "71fdaf530eb92d240dadb304e5f6a180736de57da8bbc96da48304ee121dd161"
+                },
+                {
+                  "paso": 82018,
+                  "rev": 28,
+                  "sha256": "c7c0237ba1584d771627916ce87c62039cdbfed7d735057d1793b6e9ab486245"
+                }
+              ],
+              "acciones": [
+                {
+                  "entrada": "sol.pacto",
+                  "paso": 72283,
+                  "opciones": [
+                    "pacto"
+                  ],
+                  "rev": 23,
+                  "dia": 1,
+                  "minuto": 1106.2168
+                },
+                {
+                  "entrada": "descanso.pedirAyuda",
+                  "paso": 76360,
+                  "opciones": [
+                    "noche",
+                    "amanecer",
+                    "recuperar",
+                    "pedirAyuda"
+                  ],
+                  "rev": 24,
+                  "dia": 1,
+                  "minuto": 1138.1533,
+                  "reunionMula_m": 109.4307
+                },
+                {
+                  "entrada": "corral.cargarS1",
+                  "paso": 76360,
+                  "opciones": [
+                    "cargarS1",
+                    "cargarS2"
+                  ],
+                  "rev": 25,
+                  "dia": 1,
+                  "minuto": 1138.1533
+                },
+                {
+                  "entrada": "corral.cargarS2",
+                  "paso": 76360,
+                  "opciones": [
+                    "cargarS2"
+                  ],
+                  "rev": 26,
+                  "dia": 1,
+                  "minuto": 1138.1533
+                },
+                {
+                  "entrada": "ines.descargarS1",
+                  "paso": 82018,
+                  "opciones": [
+                    "descargarS1",
+                    "descargarS2"
+                  ],
+                  "rev": 27,
+                  "dia": 1,
+                  "minuto": 1182.4743
+                },
+                {
+                  "entrada": "ines.descargarS2",
+                  "paso": 82018,
+                  "opciones": [
+                    "descargarS2"
+                  ],
+                  "rev": 28,
+                  "dia": 2,
+                  "minuto": 540,
+                  "elipsis_minutos": 797.5257
+                }
+              ],
+              "tramos": [
+                {
+                  "tipo": "aproximación",
+                  "inicio": 72000,
+                  "fin": 72283,
+                  "distancia": 7.4715,
+                  "hasta": 7.6168,
+                  "error": 0.1002
+                },
+                {
+                  "tipo": "aproximación",
+                  "inicio": 72283,
+                  "fin": 72566,
+                  "distancia": 7.4735,
+                  "hasta": 7.6223,
+                  "error": 0.1036
+                },
+                {
+                  "tipo": "tronco",
+                  "inicio": 72566,
+                  "fin": 76360,
+                  "distancia": 103.9614,
+                  "hasta": 158,
+                  "error": 0.1031
+                },
+                {
+                  "tipo": "tronco",
+                  "inicio": 76360,
+                  "fin": 81929,
+                  "distancia": 137.1027,
+                  "hasta": 21,
+                  "error": 0.1005
+                },
+                {
+                  "tipo": "aproximación",
+                  "inicio": 81929,
+                  "fin": 82018,
+                  "distancia": 1.957,
+                  "hasta": 2.0647,
+                  "error": 0.1076
+                }
+              ],
+              "origen": {
+                "paso": 72000,
+                "dia": 1,
+                "minuto": 1104,
+                "p": [
+                  51.5071,
+                  -16.7117,
+                  78.962
+                ],
+                "m": [
+                  31,
+                  -36.8
+                ],
+                "ramal": false,
+                "grupos": 34,
+                "entry": -1,
+                "revision": 22,
+                "resolucion": "abierta",
+                "trabajo": null,
+                "adelanto": "ofrecido",
+                "sacos": {
+                  "S1": "corral",
+                  "S2": "corral"
+                },
+                "deuda": {
+                  "martin": 1,
+                  "elvira": 0,
+                  "acreedor": "sol"
+                },
+                "cola": 3,
+                "pan": 5,
+                "horario": "06:00–19:00",
+                "activos": [
+                  "ines",
+                  "martin",
+                  "yusuf",
+                  "sancha",
+                  "lope",
+                  "sol"
+                ]
+              },
+              "final": {
+                "paso": 82018,
+                "dia": 2,
+                "minuto": 540,
+                "p": [
+                  27.0994,
+                  -38.5412,
+                  77.34
+                ],
+                "m": [
+                  29.2374,
+                  -38.575
+                ],
+                "ramal": false,
+                "grupos": 34,
+                "entry": -1,
+                "revision": 28,
+                "resolucion": "privada",
+                "trabajo": null,
+                "adelanto": "porte perdido",
+                "sacos": {
+                  "S1": "horno",
+                  "S2": "horno"
+                },
+                "deuda": {
+                  "martin": 0,
+                  "elvira": 1,
+                  "acreedor": "sol"
+                },
+                "cola": 2,
+                "pan": 12,
+                "horario": "07:00–17:00",
+                "activos": [
+                  "ines",
+                  "martin",
+                  "domingo",
+                  "yusuf",
+                  "sancha",
+                  "lope",
+                  "sol"
+                ]
+              },
+              "diario": {
+                "visto": [
+                  "Ocho sacos salieron del horno.",
+                  "Seis llegaron al molino.",
+                  "Al cotejar las dos cuentas quedan dos sin entregar.",
+                  "Las huellas remontan Barbacana hacia la puerta del Azogue.",
+                  "Dos sacos del corral llevaban la espiga partida de Inés.",
+                  "El rastro seguía a la mula de Martín.",
+                  "En la inspección faltaba el aro. Lope ya dio cuenta de ello.",
+                  "El encargo de Yúsuf precede al viaje.",
+                  "0 en el corral · 0 en la mula · 2 en el horno."
+                ],
+                "dicho": [
+                  "Domingo paró la molienda por decisión propia.",
+                  "Sancha vio a Martín apartar dos sacos.",
+                  "Martín los dejó en prenda de un viaje que debía a Sol.",
+                  "Sol acepta un viaje por la prenda.",
+                  "Lope pide pruebas sobre la carga, aparte del aro.",
+                  "Inés recibió ambos sacos. Martín conservó el porte.",
+                  "Debo a Sol un viaje."
+                ],
+                "falta": [
+                  "Confirmar el viaje con Sol.",
+                  "Volver a la plaza y escuchar a los vecinos."
+                ]
+              }
+            }
+          }
+        },
+        {
+          "min": 25,
+          "estado": {
+            "paso": 90000,
+            "dia": 1,
+            "minuto": 1245,
+            "p": [
+              51.5071,
+              -16.7117,
+              78.962
+            ],
+            "m": [
+              31,
+              -36.8
+            ],
+            "ramal": false,
+            "grupos": 34,
+            "entry": -1,
+            "revision": 22,
+            "resolucion": "abierta",
+            "trabajo": null,
+            "adelanto": "ofrecido",
+            "sacos": {
+              "S1": "corral",
+              "S2": "corral"
+            },
+            "deuda": {
+              "martin": 1,
+              "elvira": 0,
+              "acreedor": "sol"
+            },
+            "cola": 0,
+            "pan": 0,
+            "horario": "06:00–19:00",
+            "activos": []
+          },
+          "archivo": "libre_25.json",
+          "sha256": "f6c6af66696c7ecdac22a1ba495ca9776ac08fa4942c75415fe03999d7a3b41f",
+          "espera": {
+            "distancia": 0,
+            "conCarga": 0,
+            "recargas": [
+              {
+                "paso": 90000,
+                "rev": 22,
+                "sha256": "f6c6af66696c7ecdac22a1ba495ca9776ac08fa4942c75415fe03999d7a3b41f"
+              }
+            ],
+            "acciones": [],
+            "tramos": [
+              {
+                "tipo": "espera",
+                "inicio": 72000,
+                "fin": 90000
+              }
+            ]
+          },
+          "finales": {
+            "silencio": {
+              "distancia": 0,
+              "conCarga": 0,
+              "recargas": [
+                {
+                  "paso": 90000,
+                  "rev": 22,
+                  "sha256": "f6c6af66696c7ecdac22a1ba495ca9776ac08fa4942c75415fe03999d7a3b41f"
+                },
+                {
+                  "paso": 90000,
+                  "rev": 23,
+                  "sha256": "a0c260bbf019337cd5e413f8fe9abdd8eff257dda8b0161613ed8d8cf1493b9c"
+                }
+              ],
+              "acciones": [
+                {
+                  "entrada": "descanso.callar",
+                  "paso": 90000,
+                  "opciones": [
+                    "noche",
+                    "amanecer",
+                    "callar",
+                    "recuperar"
+                  ],
+                  "rev": 23,
+                  "dia": 2,
+                  "minuto": 540,
+                  "elipsis_minutos": 735
+                }
+              ],
+              "tramos": [],
+              "origen": {
+                "paso": 90000,
+                "dia": 1,
+                "minuto": 1245,
+                "p": [
+                  51.5071,
+                  -16.7117,
+                  78.962
+                ],
+                "m": [
+                  31,
+                  -36.8
+                ],
+                "ramal": false,
+                "grupos": 34,
+                "entry": -1,
+                "revision": 22,
+                "resolucion": "abierta",
+                "trabajo": null,
+                "adelanto": "ofrecido",
+                "sacos": {
+                  "S1": "corral",
+                  "S2": "corral"
+                },
+                "deuda": {
+                  "martin": 1,
+                  "elvira": 0,
+                  "acreedor": "sol"
+                },
+                "cola": 0,
+                "pan": 0,
+                "horario": "06:00–19:00",
+                "activos": []
+              },
+              "final": {
+                "paso": 90000,
+                "dia": 2,
+                "minuto": 540,
+                "p": [
+                  51.5071,
+                  -16.7117,
+                  78.962
+                ],
+                "m": [
+                  31,
+                  -36.8
+                ],
+                "ramal": false,
+                "grupos": 34,
+                "entry": -1,
+                "revision": 23,
+                "resolucion": "silencio",
+                "trabajo": null,
+                "adelanto": "cancelado",
+                "sacos": {
+                  "S1": "corral",
+                  "S2": "corral"
+                },
+                "deuda": {
+                  "martin": 1,
+                  "elvira": 0,
+                  "acreedor": "sol"
+                },
+                "cola": 7,
+                "pan": 3,
+                "horario": "08:30–11:00",
+                "activos": [
+                  "ines",
+                  "martin",
+                  "domingo",
+                  "yusuf",
+                  "sancha",
+                  "lope",
+                  "sol"
+                ]
+              },
+              "diario": {
+                "visto": [
+                  "Ocho sacos salieron del horno.",
+                  "Seis llegaron al molino.",
+                  "Al cotejar las dos cuentas quedan dos sin entregar.",
+                  "Las huellas remontan Barbacana hacia la puerta del Azogue.",
+                  "Dos sacos del corral llevaban la espiga partida de Inés.",
+                  "El rastro seguía a la mula de Martín.",
+                  "En la inspección faltaba el aro. Lope ya dio cuenta de ello.",
+                  "El encargo de Yúsuf precede al viaje.",
+                  "Callé. Hay menos pan y perdí el adelanto."
+                ],
+                "dicho": [
+                  "Domingo paró la molienda por decisión propia.",
+                  "Sancha vio a Martín apartar dos sacos.",
+                  "Martín los dejó en prenda de un viaje que debía a Sol.",
+                  "Sol acepta un viaje por la prenda.",
+                  "Lope pide pruebas sobre la carga, aparte del aro."
+                ],
+                "falta": [
+                  "Todavía puedo ofrecer un viaje a Martín.",
+                  "Volver a la plaza y escuchar a los vecinos."
+                ]
+              }
+            },
+            "publica": {
+              "distancia": 246.54332614478122,
+              "conCarga": 0,
+              "recargas": [
+                {
+                  "paso": 90000,
+                  "rev": 22,
+                  "sha256": "f6c6af66696c7ecdac22a1ba495ca9776ac08fa4942c75415fe03999d7a3b41f"
+                },
+                {
+                  "paso": 99631,
+                  "rev": 25,
+                  "sha256": "2d013e46c49a6f6c197499afd33fd47422fb6cea0e00f0a9312fc26830a4a2f1"
+                }
+              ],
+              "acciones": [
+                {
+                  "entrada": "descanso.amanecer",
+                  "paso": 90000,
+                  "opciones": [
+                    "noche",
+                    "amanecer",
+                    "callar",
+                    "recuperar"
+                  ],
+                  "rev": 23,
+                  "dia": 2,
+                  "minuto": 540,
+                  "elipsis_minutos": 735
+                },
+                {
+                  "entrada": "lope.queja",
+                  "paso": 94494,
+                  "opciones": [
+                    "queja",
+                    "callar"
+                  ],
+                  "rev": 24,
+                  "dia": 3,
+                  "minuto": 540,
+                  "elipsis_minutos": 1404.797
+                },
+                {
+                  "entrada": "ines.aceptar",
+                  "paso": 99631,
+                  "opciones": [
+                    "horno",
+                    "aceptar"
+                  ],
+                  "rev": 25,
+                  "dia": 3,
+                  "minuto": 580.2398
+                }
+              ],
+              "tramos": [
+                {
+                  "tipo": "tronco",
+                  "inicio": 90000,
+                  "fin": 93867,
+                  "distancia": 105.9665,
+                  "hasta": 160,
+                  "error": 0.0992
+                },
+                {
+                  "tipo": "espera",
+                  "id": "lope",
+                  "inicio": 93867,
+                  "fin": 94494
+                },
+                {
+                  "tipo": "tronco",
+                  "inicio": 94494,
+                  "fin": 99548,
+                  "distancia": 138.6071,
+                  "hasta": 21,
+                  "error": 0.1039
+                },
+                {
+                  "tipo": "aproximación",
+                  "inicio": 99548,
+                  "fin": 99631,
+                  "distancia": 1.9697,
+                  "hasta": 2.0668,
+                  "error": 0.0971
+                }
+              ],
+              "origen": {
+                "paso": 90000,
+                "dia": 1,
+                "minuto": 1245,
+                "p": [
+                  51.5071,
+                  -16.7117,
+                  78.962
+                ],
+                "m": [
+                  31,
+                  -36.8
+                ],
+                "ramal": false,
+                "grupos": 34,
+                "entry": -1,
+                "revision": 22,
+                "resolucion": "abierta",
+                "trabajo": null,
+                "adelanto": "ofrecido",
+                "sacos": {
+                  "S1": "corral",
+                  "S2": "corral"
+                },
+                "deuda": {
+                  "martin": 1,
+                  "elvira": 0,
+                  "acreedor": "sol"
+                },
+                "cola": 0,
+                "pan": 0,
+                "horario": "06:00–19:00",
+                "activos": []
+              },
+              "final": {
+                "paso": 99631,
+                "dia": 3,
+                "minuto": 580.2398,
+                "p": [
+                  27.0897,
+                  -38.5371,
+                  77.34
+                ],
+                "m": [
+                  31,
+                  -36.8
+                ],
+                "ramal": false,
+                "grupos": 34,
+                "entry": -1,
+                "revision": 25,
+                "resolucion": "publica",
+                "trabajo": "Porte de Inés con adelanto cobrado",
+                "adelanto": "cobrado",
+                "sacos": {
+                  "S1": "horno",
+                  "S2": "horno"
+                },
+                "deuda": {
+                  "martin": 1,
+                  "elvira": 0,
+                  "acreedor": "sol"
+                },
+                "cola": 1,
+                "pan": 14,
+                "horario": "06:00–18:00",
+                "activos": [
+                  "ines",
+                  "martin",
+                  "domingo",
+                  "yusuf",
+                  "sancha",
+                  "lope",
+                  "sol"
+                ]
+              },
+              "diario": {
+                "visto": [
+                  "Ocho sacos salieron del horno.",
+                  "Seis llegaron al molino.",
+                  "Al cotejar las dos cuentas quedan dos sin entregar.",
+                  "Las huellas remontan Barbacana hacia la puerta del Azogue.",
+                  "Dos sacos del corral llevaban la espiga partida de Inés.",
+                  "El rastro seguía a la mula de Martín.",
+                  "En la inspección faltaba el aro. Lope ya dio cuenta de ello.",
+                  "El encargo de Yúsuf precede al viaje.",
+                  "Porte de Inés con adelanto cobrado."
+                ],
+                "dicho": [
+                  "Domingo paró la molienda por decisión propia.",
+                  "Sancha vio a Martín apartar dos sacos.",
+                  "Martín los dejó en prenda de un viaje que debía a Sol.",
+                  "Sol acepta un viaje por la prenda.",
+                  "Lope pide pruebas sobre la carga, aparte del aro.",
+                  "Lope restituyó los sacos. Martín perdió el próximo porte. Sancha perdió un cliente."
+                ],
+                "falta": [
+                  "Volver a la plaza y escuchar a los vecinos."
+                ]
+              }
+            },
+            "privada": {
+              "distancia": 257.9661965835,
+              "conCarga": 139.05976762802715,
+              "recargas": [
+                {
+                  "paso": 90000,
+                  "rev": 22,
+                  "sha256": "f6c6af66696c7ecdac22a1ba495ca9776ac08fa4942c75415fe03999d7a3b41f"
+                },
+                {
+                  "paso": 94360,
+                  "rev": 27,
+                  "sha256": "a4594f71905ded4aa28faebad2a6ee32365fc914b8b4dda81a4c5696f80ed39e"
+                },
+                {
+                  "paso": 100018,
+                  "rev": 28,
+                  "sha256": "3154fc568e6944ec0c4ca51ff37c4e17a3bdbe4e14c2ce67f19121799c951f9b"
+                },
+                {
+                  "paso": 100018,
+                  "rev": 29,
+                  "sha256": "06872d730d955f97bed3e9ab4889a8cb13858ce3cf8da677a12b2ff05aa5d309"
+                }
+              ],
+              "acciones": [
+                {
+                  "entrada": "descanso.amanecer",
+                  "paso": 90000,
+                  "opciones": [
+                    "noche",
+                    "amanecer",
+                    "callar",
+                    "recuperar"
+                  ],
+                  "rev": 23,
+                  "dia": 2,
+                  "minuto": 540,
+                  "elipsis_minutos": 735
+                },
+                {
+                  "entrada": "sol.pacto",
+                  "paso": 90283,
+                  "opciones": [
+                    "pacto"
+                  ],
+                  "rev": 24,
+                  "dia": 2,
+                  "minuto": 542.2168
+                },
+                {
+                  "entrada": "descanso.pedirAyuda",
+                  "paso": 94360,
+                  "opciones": [
+                    "noche",
+                    "amanecer",
+                    "recuperar",
+                    "pedirAyuda"
+                  ],
+                  "rev": 25,
+                  "dia": 2,
+                  "minuto": 574.1533,
+                  "reunionMula_m": 109.4307
+                },
+                {
+                  "entrada": "corral.cargarS1",
+                  "paso": 94360,
+                  "opciones": [
+                    "cargarS1",
+                    "cargarS2"
+                  ],
+                  "rev": 26,
+                  "dia": 2,
+                  "minuto": 574.1533
+                },
+                {
+                  "entrada": "corral.cargarS2",
+                  "paso": 94360,
+                  "opciones": [
+                    "cargarS2"
+                  ],
+                  "rev": 27,
+                  "dia": 2,
+                  "minuto": 574.1533
+                },
+                {
+                  "entrada": "ines.descargarS1",
+                  "paso": 100018,
+                  "opciones": [
+                    "horno",
+                    "descargarS1",
+                    "descargarS2"
+                  ],
+                  "rev": 28,
+                  "dia": 2,
+                  "minuto": 618.4743
+                },
+                {
+                  "entrada": "ines.descargarS2",
+                  "paso": 100018,
+                  "opciones": [
+                    "horno",
+                    "descargarS2"
+                  ],
+                  "rev": 29,
+                  "dia": 3,
+                  "minuto": 540,
+                  "elipsis_minutos": 1361.5257
+                }
+              ],
+              "tramos": [
+                {
+                  "tipo": "aproximación",
+                  "inicio": 90000,
+                  "fin": 90283,
+                  "distancia": 7.4715,
+                  "hasta": 7.6168,
+                  "error": 0.1002
+                },
+                {
+                  "tipo": "aproximación",
+                  "inicio": 90283,
+                  "fin": 90566,
+                  "distancia": 7.4735,
+                  "hasta": 7.6223,
+                  "error": 0.1036
+                },
+                {
+                  "tipo": "tronco",
+                  "inicio": 90566,
+                  "fin": 94360,
+                  "distancia": 103.9614,
+                  "hasta": 158,
+                  "error": 0.1031
+                },
+                {
+                  "tipo": "tronco",
+                  "inicio": 94360,
+                  "fin": 99929,
+                  "distancia": 137.1027,
+                  "hasta": 21,
+                  "error": 0.1005
+                },
+                {
+                  "tipo": "aproximación",
+                  "inicio": 99929,
+                  "fin": 100018,
+                  "distancia": 1.957,
+                  "hasta": 2.0647,
+                  "error": 0.1076
+                }
+              ],
+              "origen": {
+                "paso": 90000,
+                "dia": 1,
+                "minuto": 1245,
+                "p": [
+                  51.5071,
+                  -16.7117,
+                  78.962
+                ],
+                "m": [
+                  31,
+                  -36.8
+                ],
+                "ramal": false,
+                "grupos": 34,
+                "entry": -1,
+                "revision": 22,
+                "resolucion": "abierta",
+                "trabajo": null,
+                "adelanto": "ofrecido",
+                "sacos": {
+                  "S1": "corral",
+                  "S2": "corral"
+                },
+                "deuda": {
+                  "martin": 1,
+                  "elvira": 0,
+                  "acreedor": "sol"
+                },
+                "cola": 0,
+                "pan": 0,
+                "horario": "06:00–19:00",
+                "activos": []
+              },
+              "final": {
+                "paso": 100018,
+                "dia": 3,
+                "minuto": 540,
+                "p": [
+                  27.0994,
+                  -38.5412,
+                  77.34
+                ],
+                "m": [
+                  29.2374,
+                  -38.575
+                ],
+                "ramal": false,
+                "grupos": 34,
+                "entry": -1,
+                "revision": 29,
+                "resolucion": "privada",
+                "trabajo": null,
+                "adelanto": "porte perdido",
+                "sacos": {
+                  "S1": "horno",
+                  "S2": "horno"
+                },
+                "deuda": {
+                  "martin": 0,
+                  "elvira": 1,
+                  "acreedor": "sol"
+                },
+                "cola": 2,
+                "pan": 12,
+                "horario": "07:00–17:00",
+                "activos": [
+                  "ines",
+                  "martin",
+                  "domingo",
+                  "yusuf",
+                  "sancha",
+                  "lope",
+                  "sol"
+                ]
+              },
+              "diario": {
+                "visto": [
+                  "Ocho sacos salieron del horno.",
+                  "Seis llegaron al molino.",
+                  "Al cotejar las dos cuentas quedan dos sin entregar.",
+                  "Las huellas remontan Barbacana hacia la puerta del Azogue.",
+                  "Dos sacos del corral llevaban la espiga partida de Inés.",
+                  "El rastro seguía a la mula de Martín.",
+                  "En la inspección faltaba el aro. Lope ya dio cuenta de ello.",
+                  "El encargo de Yúsuf precede al viaje.",
+                  "0 en el corral · 0 en la mula · 2 en el horno."
+                ],
+                "dicho": [
+                  "Domingo paró la molienda por decisión propia.",
+                  "Sancha vio a Martín apartar dos sacos.",
+                  "Martín los dejó en prenda de un viaje que debía a Sol.",
+                  "Sol acepta un viaje por la prenda.",
+                  "Lope pide pruebas sobre la carga, aparte del aro.",
+                  "Inés recibió ambos sacos. Martín conservó el porte.",
+                  "Debo a Sol un viaje."
+                ],
+                "falta": [
+                  "Confirmar el viaje con Sol.",
+                  "Volver a la plaza y escuchar a los vecinos."
+                ]
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

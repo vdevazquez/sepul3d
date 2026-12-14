@@ -7,7 +7,7 @@ import {createHash} from 'node:crypto'
 import assert from 'node:assert/strict'
 const rep={},p=path(barbacana)
 rep.node=process.version
-rep.sha256=Object.fromEntries(['../../../PrototipoWeb/geo.js','../../../PrototipoWeb/borde.js','../../Nube/Borde.json','../../Nube/suelo2025.json'].map(url=>[url.split('/').pop(),createHash('sha256').update(readFileSync(new URL(url,import.meta.url))).digest('hex')]))
+rep.sha256=Object.fromEntries(['../../../PrototipoWeb/geo.js','../../../PrototipoWeb/borde.js','../../Nube/Borde.json','../../Nube/Pie0584.json','../../Subida/Pie0530B.json','../../Nube/suelo2025.json'].map(url=>[url.split('/').pop(),createHash('sha256').update(readFileSync(new URL(url,import.meta.url))).digest('hex')]))
 const pts=(u,w)=>rot.O_local.map((a,i)=>a+u*rot.T[i]+w*rot.N[i])
 let evaluaciones=0,delta=0,vacios=0
 for(const [a,b,c,material] of bordeFaces){

@@ -1,0 +1,17 @@
+{
+  "origen": {
+    "n": 768,
+    "periodo_m": 3,
+    "relieve_m": 0.008,
+    "multiplicador": 1.12,
+    "codificacion": "RGB8 lineal. UV glTF / 3. Multiplicar color por COLOR_0 y 1,12. Altura de sombreado. Alzado de estudio con la junta rebajada.",
+    "color": "172fda3b7234802562a2568fe8313caafe2fee8d7bc69b21c9ec4beb054fa795",
+    "altura": "85bd0f8f6af07be1921d5fa33cdc38d8f22112d22e4f190a82923303692613a8"
+  },
+  "lado_UE": 1024,
+  "normal": "DirectX, derivadas centrales periódicas, sin desplazamiento",
+  "z_minima": 0.822889,
+  "z_maxima": 1.0,
+  "rgb8_color_sha256": "1bf5e62086e0431c19ba6fb24180a5823b79942a582079d6ab46f2bc4b7a7b48",
+  "rgb8_normal_sha256": "368454d8022328c84a944ceec11fd9d5da03ee3249edc8a6e938eacec335bd81"
+}

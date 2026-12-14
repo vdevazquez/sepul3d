@@ -1,0 +1,89 @@
+{
+  "camaras": "31fc8548ddcf2caa9cf471fdd768e609673fb50e1150d711f1e8dd29513de51b",
+  "ancho": 1024,
+  "alto": 576,
+  "distancia_geometria_incluida_m": [
+    64,
+    76
+  ],
+  "centro": [
+    24,
+    43
+  ],
+  "A": {
+    "Barbacana.glb": "c027f6c30240db7aaa3047c70f2c26b50d5f16c5b032381cc7e141f85716890f",
+    "Remate.glb": "8b1022fd2d71984ed358f158fb89126b7d64d79c4ae8d21c4ae3d55e94bb1a1f"
+  },
+  "B": {
+    "Barbacana_estudio.glb": "442f6c96e6580afb0bc57031e9cfb101c1d932b25b70d0df167bdd8201a85745",
+    "Remate_estudio.glb": "8c235f71762423005c1bc57428ac8ea60327e6ab6d0863f1e2c837cb8d9d7d9d",
+    "Merlones_ensayo.glb": "ea61f43bace97fedee163686b0b5d50ccab986b8a8c6c86da6ab9d9c75073ee5"
+  },
+  "muestras": 35979264,
+  "recorrido_s": [
+    54,
+    84
+  ],
+  "metodo": "A, versión anterior. B, ambas fachadas y merlones con las 92 caras del revestimiento excluidas. C, mismo conjunto con la junta. Se mide la primera cara en el centro de cada píxel. El cambio A a C significa sustitución visible de lote o diferencia de profundidad inversa mayor de 0,00001.",
+  "alcance": "Cámaras AK cada 0,5 s, solo geometría estática dentro del rectángulo indicado. La prueba no detecta defectos de control, sombras o precisión del dispositivo. Se señala riesgo de coplanaridad si la proximidad axial es inferior a 0,5 mm y el producto escalar absoluto de las normales unitarias supera 0,995. Las intersecciones transversales de los cantos se cuentan separadas.",
+  "resumen": {
+    "primera_cara_junta": 98154,
+    "junta_sobre_terreno": 92905,
+    "junta_sobre_otras": 5249,
+    "delta_menor_05mm": 72,
+    "en_frontal_menor_05mm": 0,
+    "casi_coplanares": 0,
+    "frontal": 92909,
+    "interior": 0,
+    "canto": 5245,
+    "minimo_frontal_mm": 10.9417,
+    "delta_axial_minimo_mm": 0.0153,
+    "delta_axial_maximo_mm": 1111.4854
+  },
+  "antes_de_junta": {
+    "remate": 5232,
+    "terreno": 92905,
+    "cielo": 16,
+    "otros": 1
+  },
+  "tomas": [
+    {
+      "segundo": 60,
+      "progreso_m": 109.14880072887935,
+      "pixeles_con_cambio": 13911,
+      "porcentaje_con_cambio": 2.3585,
+      "primera_cara_barbacana": 135115,
+      "primera_cara_0585": 8798,
+      "primera_cara_merlones": 0,
+      "primera_cara_junta": 687,
+      "junta_sobre_terreno": 615,
+      "junta_sobre_otras": 72,
+      "delta_minimo_terreno_mm": 0.446,
+      "delta_menor_05mm": 3,
+      "en_frontal_menor_05mm": 0,
+      "casi_coplanares": 0,
+      "frontal": 621,
+      "interior": 0,
+      "canto": 66
+    },
+    {
+      "segundo": 75,
+      "progreso_m": 133.90021522190526,
+      "pixeles_con_cambio": 182170,
+      "porcentaje_con_cambio": 30.8855,
+      "primera_cara_barbacana": 195631,
+      "primera_cara_0585": 101364,
+      "primera_cara_merlones": 0,
+      "primera_cara_junta": 0,
+      "junta_sobre_terreno": 0,
+      "junta_sobre_otras": 0,
+      "delta_minimo_terreno_mm": null,
+      "delta_menor_05mm": 0,
+      "en_frontal_menor_05mm": 0,
+      "casi_coplanares": 0,
+      "frontal": 0,
+      "interior": 0,
+      "canto": 0
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "fecha": "2026-12-14",
+  "origen_local": [
+    437250,
+    4572050,
+    900
+  ],
+  "coordenadas": "ETRS89 / UTM 30N. Sumar el origen local para recuperar XYZ en metros.",
+  "nube_sha256": "91988354e39fd8ca79e2304aa1fc19d9b423c1566d20953c25550481db9a2489",
+  "geo_js_sha256": "ba725e52705a4f00d312e4fae7c1271a8f03cc33d9674fbf6daf4c646a615876",
+  "malla_suelo_sha256": "6e27eab72dc4c88cae7b9d4fc13fa7200ec1d586fee14f4e99e6b6c73fb74138",
+  "credito": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Dirección General del Catastro, 40227, producto derivado sin carácter oficial.",
+  "metodo": "Banda de anchura igual a la luz de cada hoja digital. Distancia hacia la calle desde el plano local de fachada. Se cuenta la clase 2 en uno y en cuatro metros. Se registran por clase otros ecos dentro del primer metro y a menos de 70 cm de la base digital. En 101 transversales se mide la rasante de juego a 9 cm del frente y junto al primer punto de madera visto desde la calle. Los rayos horizontales avanzan desde 1,10 m hacia la fachada en niveles cada 2 mm desde 6,9 cm bajo la base hasta 41,1 cm sobre ella. Se comprueba cada muestra de suelo contra la función height de geo.js sin cambiar el juego.",
+  "lectura": "Valor positivo cuando el suelo continuo corta por encima de la referencia. Un valor negativo puede corresponder a un zócalo o una grada. El acceso de Fernán González 3 tiene peldaños privados de ensayo. Las alturas corresponden al modelo y la banda de búsqueda a sus puertas aproximadas. El análisis no permite corregir las cotas reales ni saber si se modificaron las entradas desde la observación exterior.",
+  "controles": [
+    {
+      "parte": 509,
+      "nombre": "Fernán González 1",
+      "glb": "Fernan_ensayo.glb",
+      "sha256": "2b19f1bd1fd6d54d53f855212ec708b26444066a32ce2141aff99c22ae2222af",
+      "centro_xy": [
+        13.47337,
+        -12.73181
+      ],
+      "direccion_derecha": [
+        0.335432,
+        0.9420644
+      ],
+      "salida_hacia_calle": [
+        0.9420644,
+        -0.335432
+      ],
+      "ancho_representado_m": 1.812,
+      "base_digital_local_m": 84.35,
+      "ecos_suelo_primer_metro": 0,
+      "otros_ecos_primer_metro_cerca_de_la_base_70cm": {},
+      "ecos_suelo_a_cuatro_metros": 21,
+      "c2_mas_proximo_en_la_banda": {
+        "salida_m": 1.8395,
+        "lateral_m": -0.4959,
+        "z_local_m": 84.247
+      },
+      "terreno_menos_base_a_9cm_m": {
+        "n": 101,
+        "min_m": -0.07719,
+        "mediana_m": 0.0899,
+        "max_m": 0.25089,
+        "muestras_sobre_5cm": 55,
+        "muestras_sobre_15cm": 44
+      },
+      "terreno_menos_primera_madera_m": {
+        "n": 101,
+        "min_m": -0.15202,
+        "mediana_m": 0.10424,
+        "max_m": 0.26187,
+        "muestras_sobre_5cm": 57,
+        "muestras_sobre_15cm": 45
+      },
+      "muestras_sin_madera_baja": 0
+    },
+    {
+      "parte": 508,
+      "nombre": "Fernán González 3",
+      "glb": "Fernan_ensayo.glb",
+      "sha256": "2b19f1bd1fd6d54d53f855212ec708b26444066a32ce2141aff99c22ae2222af",
+      "centro_xy": [
+        16.64598,
+        -3.81809
+      ],
+      "direccion_derecha": [
+        0.3353754,
+        0.9420846
+      ],
+      "salida_hacia_calle": [
+        0.9420846,
+        -0.3353754
+      ],
+      "ancho_representado_m": 1.296,
+      "base_digital_local_m": 86.665,
+      "ecos_suelo_primer_metro": 0,
+      "otros_ecos_primer_metro_cerca_de_la_base_70cm": {},
+      "ecos_suelo_a_cuatro_metros": 20,
+      "c2_mas_proximo_en_la_banda": {
+        "salida_m": 1.1758,
+        "lateral_m": 0.165,
+        "z_local_m": 85.999
+      },
+      "terreno_menos_base_a_9cm_m": {
+        "n": 101,
+        "min_m": -0.67145,
+        "mediana_m": -0.58709,
+        "max_m": -0.35148,
+        "muestras_sobre_5cm": 0,
+        "muestras_sobre_15cm": 0
+      },
+      "terreno_menos_primera_madera_m": {
+        "n": 101,
+        "min_m": -0.73806,
+        "mediana_m": -0.58785,
+        "max_m": -0.34391,
+        "muestras_sobre_5cm": 0,
+        "muestras_sobre_15cm": 0
+      },
+      "muestras_sin_madera_baja": 0
+    },
+    {
+      "parte": 535,
+      "nombre": "Teatro Bretón",
+      "glb": "Teatro_ensayo.glb",
+      "sha256": "cfd6a99cc9ec538f44a21145abe85491823b911b2a58ad58737b522a4b588a18",
+      "centro_xy": [
+        22.36292,
+        1.80753
+      ],
+      "direccion_derecha": [
+        0.9071531,
+        -0.4208006
+      ],
+      "salida_hacia_calle": [
+        -0.4208006,
+        -0.9071531
+      ],
+      "ancho_representado_m": 1.51,
+      "base_digital_local_m": 86.624,
+      "ecos_suelo_primer_metro": 0,
+      "otros_ecos_primer_metro_cerca_de_la_base_70cm": {},
+      "ecos_suelo_a_cuatro_metros": 22,
+      "c2_mas_proximo_en_la_banda": {
+        "salida_m": 1.0334,
+        "lateral_m": 0.2094,
+        "z_local_m": 86.626
+      },
+      "terreno_menos_base_a_9cm_m": {
+        "n": 101,
+        "min_m": -0.03883,
+        "mediana_m": -0.02707,
+        "max_m": -0.00033,
+        "muestras_sobre_5cm": 0,
+        "muestras_sobre_15cm": 0
+      },
+      "terreno_menos_primera_madera_m": {
+        "n": 99,
+        "min_m": -0.03718,
+        "mediana_m": -0.02612,
+        "max_m": -0.00111,
+        "muestras_sobre_5cm": 0,
+        "muestras_sobre_15cm": 0
+      },
+      "muestras_sin_madera_baja": 2
+    },
+    {
+      "parte": 530,
+      "nombre": "Subida El Salvador 4 y 6",
+      "glb": "Codo_ensayo.glb",
+      "sha256": "46a9d0ff932289d4ab1b03af1df6467454b87315c8e82e6dd22a45f6dc399327",
+      "centro_xy": [
+        0.86181,
+        12.69668
+      ],
+      "direccion_derecha": [
+        0.9672157,
+        -0.2539561
+      ],
+      "salida_hacia_calle": [
+        -0.2539561,
+        -0.9672157
+      ],
+      "ancho_representado_m": 0.964,
+      "base_digital_local_m": 90.98,
+      "ecos_suelo_primer_metro": 0,
+      "otros_ecos_primer_metro_cerca_de_la_base_70cm": {},
+      "ecos_suelo_a_cuatro_metros": 14,
+      "c2_mas_proximo_en_la_banda": {
+        "salida_m": 1.2303,
+        "lateral_m": -0.4698,
+        "z_local_m": 91.066
+      },
+      "terreno_menos_base_a_9cm_m": {
+        "n": 101,
+        "min_m": -0.06656,
+        "mediana_m": 0.10702,
+        "max_m": 0.31009,
+        "muestras_sobre_5cm": 69,
+        "muestras_sobre_15cm": 37
+      },
+      "terreno_menos_primera_madera_m": {
+        "n": 95,
+        "min_m": -0.09256,
+        "mediana_m": 0.06733,
+        "max_m": 0.26334,
+        "muestras_sobre_5cm": 54,
+        "muestras_sobre_15cm": 25
+      },
+      "muestras_sin_madera_baja": 6
+    }
+  ]
+}

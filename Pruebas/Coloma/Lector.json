@@ -1,0 +1,47 @@
+{
+  "lector": "9faa148ae4800bd6625ebcb6f055bc06baf90340f9e1c9d542534943e0702fb1",
+  "imagenes": [
+    "0280c168764480c4dd085cc6840864de81664e94a5535ba5105e66b167414f55",
+    "fafed1e0d78f3d0c032f51432a4a0af272d19e50f66b6a77ed310dddf1e5cce0",
+    "c474f599efb328fc407e039fcb90c005c80ef75e267c4712e14d55bcb3cfb688"
+  ],
+  "archivos": [
+    {
+      "edicion": 98,
+      "margen": 97,
+      "folio": "20v"
+    },
+    {
+      "edicion": 49,
+      "margen": 49,
+      "folio": "11r"
+    },
+    {
+      "edicion": 35,
+      "margen": 35,
+      "folio": "7r"
+    },
+    {
+      "edicion": 99,
+      "margen": 98,
+      "folio": "20v"
+    }
+  ],
+  "red": [],
+  "errores": [],
+  "chromium": "156.0.8078.79",
+  "movil": true,
+  "elegidos": [
+    98,
+    49,
+    99
+  ],
+  "iframe": [
+    "folio-elegido",
+    "folio-listo",
+    "folio-elegido",
+    "folio-elegido",
+    "cerrar-folio",
+    "cerrar-folio"
+  ]
+}

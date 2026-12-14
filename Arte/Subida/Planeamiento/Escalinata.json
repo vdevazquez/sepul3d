@@ -1,0 +1,386 @@
+{
+ "aviso": "Análisis exploratorio con varias ventanas. Ni la frecuencia ni la altura prueban el número de tabicas. El muestreo oblicuo y los bordes generan periodos aparentes.",
+ "metodo": "Ajuste de tendencia y búsqueda de una sinusoide sobre su residuo. Se evita confundir la fracción de varianza del residuo con la de la altitud total.",
+ "parametros": {
+  "periodo_m": [
+   0.16,
+   0.52
+  ],
+  "n_periodos": 200,
+  "giro": [
+   -0.14,
+   0.36
+  ],
+  "n_giros": 80,
+  "exclusión_indices_periodo": 10,
+  "semilla": 2025
+ },
+ "resultados": [
+  {
+   "intervalo": [
+    88.3,
+    91.1,
+    -1.7,
+    2.1
+   ],
+   "n": 45,
+   "grado": 1,
+   "rmse_tendencia_m": 0.030624,
+   "giro_fijo": null,
+   "picos": [
+    {
+     "periodo_m": 0.190754,
+     "giro": -0.089367,
+     "fraccion_varianza": 0.504151
+    },
+    {
+     "periodo_m": 0.228744,
+     "giro": 0.011899,
+     "fraccion_varianza": 0.497489
+    },
+    {
+     "periodo_m": 0.16,
+     "giro": 0.233418,
+     "fraccion_varianza": 0.418527
+    }
+   ],
+   "control_permuta": {
+    "n": 500,
+    "p50_p95_p99": [
+     0.284541,
+     0.386573,
+     0.424744
+    ],
+    "n_mayor_o_igual": 0
+   }
+  },
+  {
+   "intervalo": [
+    88.3,
+    91.1,
+    -1.7,
+    2.1
+   ],
+   "n": 45,
+   "grado": 1,
+   "rmse_tendencia_m": 0.030624,
+   "giro_fijo": 0.07684,
+   "picos": [
+    {
+     "periodo_m": 0.246834,
+     "giro": 0.07684,
+     "fraccion_varianza": 0.145679
+    },
+    {
+     "periodo_m": 0.264925,
+     "giro": 0.07684,
+     "fraccion_varianza": 0.091959
+    },
+    {
+     "periodo_m": 0.226935,
+     "giro": 0.07684,
+     "fraccion_varianza": 0.085973
+    }
+   ]
+  },
+  {
+   "intervalo": [
+    88.3,
+    91.1,
+    -1.7,
+    2.1
+   ],
+   "n": 45,
+   "grado": 2,
+   "rmse_tendencia_m": 0.026357,
+   "giro_fijo": null,
+   "picos": [
+    {
+     "periodo_m": 0.228744,
+     "giro": 0.018228,
+     "fraccion_varianza": 0.513267
+    },
+    {
+     "periodo_m": 0.16,
+     "giro": 0.233418,
+     "fraccion_varianza": 0.418753
+    },
+    {
+     "periodo_m": 0.17809,
+     "giro": 0.341013,
+     "fraccion_varianza": 0.394275
+    }
+   ],
+   "control_permuta": {
+    "n": 500,
+    "p50_p95_p99": [
+     0.283085,
+     0.396001,
+     0.452294
+    ],
+    "n_mayor_o_igual": 2
+   }
+  },
+  {
+   "intervalo": [
+    88.3,
+    91.1,
+    -1.7,
+    2.1
+   ],
+   "n": 45,
+   "grado": 2,
+   "rmse_tendencia_m": 0.026357,
+   "giro_fijo": 0.07684,
+   "picos": [
+    {
+     "periodo_m": 0.245025,
+     "giro": 0.07684,
+     "fraccion_varianza": 0.129696
+    },
+    {
+     "periodo_m": 0.263116,
+     "giro": 0.07684,
+     "fraccion_varianza": 0.08824
+    },
+    {
+     "periodo_m": 0.19799,
+     "giro": 0.07684,
+     "fraccion_varianza": 0.084454
+    }
+   ]
+  },
+  {
+   "intervalo": [
+    88.5,
+    91.0,
+    -1.7,
+    2.1
+   ],
+   "n": 41,
+   "grado": 1,
+   "rmse_tendencia_m": 0.031331,
+   "giro_fijo": null,
+   "picos": [
+    {
+     "periodo_m": 0.225126,
+     "giro": 0.011899,
+     "fraccion_varianza": 0.573681
+    },
+    {
+     "periodo_m": 0.188945,
+     "giro": -0.089367,
+     "fraccion_varianza": 0.569035
+    },
+    {
+     "periodo_m": 0.16,
+     "giro": 0.233418,
+     "fraccion_varianza": 0.423891
+    }
+   ]
+  },
+  {
+   "intervalo": [
+    88.5,
+    91.0,
+    -1.7,
+    2.1
+   ],
+   "n": 41,
+   "grado": 2,
+   "rmse_tendencia_m": 0.026601,
+   "giro_fijo": null,
+   "picos": [
+    {
+     "periodo_m": 0.226935,
+     "giro": 0.018228,
+     "fraccion_varianza": 0.504584
+    },
+    {
+     "periodo_m": 0.16,
+     "giro": 0.233418,
+     "fraccion_varianza": 0.415315
+    },
+    {
+     "periodo_m": 0.179899,
+     "giro": 0.347342,
+     "fraccion_varianza": 0.37832
+    }
+   ]
+  },
+  {
+   "intervalo": [
+    88.5,
+    90.75,
+    -1.35,
+    1.35
+   ],
+   "n": 26,
+   "grado": 1,
+   "rmse_tendencia_m": 0.028458,
+   "giro_fijo": null,
+   "picos": [
+    {
+     "periodo_m": 0.226935,
+     "giro": 0.011899,
+     "fraccion_varianza": 0.549009
+    },
+    {
+     "periodo_m": 0.194372,
+     "giro": -0.083038,
+     "fraccion_varianza": 0.544675
+    },
+    {
+     "periodo_m": 0.16,
+     "giro": 0.220759,
+     "fraccion_varianza": 0.544086
+    }
+   ]
+  },
+  {
+   "intervalo": [
+    88.5,
+    90.75,
+    -1.35,
+    1.35
+   ],
+   "n": 26,
+   "grado": 2,
+   "rmse_tendencia_m": 0.021478,
+   "giro_fijo": null,
+   "picos": [
+    {
+     "periodo_m": 0.252261,
+     "giro": 0.081519,
+     "fraccion_varianza": 0.658841
+    },
+    {
+     "periodo_m": 0.342714,
+     "giro": 0.284051,
+     "fraccion_varianza": 0.577297
+    },
+    {
+     "periodo_m": 0.31196,
+     "giro": 0.233418,
+     "fraccion_varianza": 0.57579
+    }
+   ]
+  },
+  {
+   "intervalo": [
+    88.48,
+    90.75,
+    -1.8,
+    0.5
+   ],
+   "n": 21,
+   "grado": 1,
+   "rmse_tendencia_m": 0.023848,
+   "giro_fijo": null,
+   "picos": [
+    {
+     "periodo_m": 0.183518,
+     "giro": 0.347342,
+     "fraccion_varianza": 0.628437
+    },
+    {
+     "periodo_m": 0.319196,
+     "giro": 0.284051,
+     "fraccion_varianza": 0.617753
+    },
+    {
+     "periodo_m": 0.339095,
+     "giro": 0.239747,
+     "fraccion_varianza": 0.55192
+    }
+   ]
+  },
+  {
+   "intervalo": [
+    88.48,
+    90.75,
+    -1.8,
+    0.5
+   ],
+   "n": 21,
+   "grado": 2,
+   "rmse_tendencia_m": 0.018475,
+   "giro_fijo": null,
+   "picos": [
+    {
+     "periodo_m": 0.25407,
+     "giro": 0.068861,
+     "fraccion_varianza": 0.607888
+    },
+    {
+     "periodo_m": 0.310151,
+     "giro": 0.252405,
+     "fraccion_varianza": 0.600814
+    },
+    {
+     "periodo_m": 0.328241,
+     "giro": 0.208101,
+     "fraccion_varianza": 0.586716
+    }
+   ]
+  },
+  {
+   "intervalo": [
+    88.48,
+    90.75,
+    0.5,
+    2.3
+   ],
+   "n": 17,
+   "grado": 1,
+   "rmse_tendencia_m": 0.034447,
+   "giro_fijo": null,
+   "picos": [
+    {
+     "periodo_m": 0.199799,
+     "giro": -0.045063,
+     "fraccion_varianza": 0.741928
+    },
+    {
+     "periodo_m": 0.16,
+     "giro": 0.252405,
+     "fraccion_varianza": 0.689888
+    },
+    {
+     "periodo_m": 0.225126,
+     "giro": -0.000759,
+     "fraccion_varianza": 0.48497
+    }
+   ]
+  },
+  {
+   "intervalo": [
+    88.48,
+    90.75,
+    0.5,
+    2.3
+   ],
+   "n": 17,
+   "grado": 2,
+   "rmse_tendencia_m": 0.026841,
+   "giro_fijo": null,
+   "picos": [
+    {
+     "periodo_m": 0.199799,
+     "giro": -0.045063,
+     "fraccion_varianza": 0.533238
+    },
+    {
+     "periodo_m": 0.16,
+     "giro": 0.246076,
+     "fraccion_varianza": 0.492056
+    },
+    {
+     "periodo_m": 0.219698,
+     "giro": 0.062532,
+     "fraccion_varianza": 0.457696
+    }
+   ]
+  }
+ ]
+}

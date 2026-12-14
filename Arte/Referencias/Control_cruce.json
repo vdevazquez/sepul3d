@@ -1,0 +1,175 @@
+{
+  "modelo": "Cruce",
+  "sha256": "2e40b3be7f7e3bd2f8699406fd7a489e4d5dc24319ff62805598cacab131d58a",
+  "triangulos": 33296,
+  "partes": {
+    "566": {
+      "GLB_clase_6": {
+        "vertical": {
+          "observaciones": 851,
+          "sin_corte": 0,
+          "sesgo_mediano": -0.001,
+          "error_abs_mediano": 0.019,
+          "p95_abs": 0.106,
+          "maximo_abs": 0.781,
+          "porcentaje_menor_05_m": 99.29
+        },
+        "espacial_3D": {
+          "observaciones": 851,
+          "sin_corte": 0,
+          "sesgo_mediano": 0.018,
+          "error_abs_mediano": 0.018,
+          "p95_abs": 0.099,
+          "maximo_abs": 0.553,
+          "porcentaje_menor_05_m": 99.88
+        }
+      },
+      "reserva_de_reajuste_banda_alta": {
+        "observaciones": 332,
+        "sin_corte": 0,
+        "sesgo_mediano": 0.006,
+        "error_abs_mediano": 0.024,
+        "p95_abs": 0.167,
+        "maximo_abs": 1.499,
+        "porcentaje_menor_05_m": 98.19
+      },
+      "reserva_clase6": {
+        "observaciones": 187,
+        "sin_corte": 0,
+        "sesgo_mediano": 0.001,
+        "error_abs_mediano": 0.024,
+        "p95_abs": 0.107,
+        "maximo_abs": 0.701,
+        "porcentaje_menor_05_m": 99.47
+      },
+      "suelo_frente_a_cubierta": {
+        "nodos_50cm_interiores": 1312,
+        "sobresalen_mas_2cm": 28,
+        "sobresalen_mas_20cm": 2,
+        "exceso_maximo_m": 0.287,
+        "donde": [
+          -51.5,
+          114.0
+        ]
+      }
+    },
+    "570": {
+      "GLB_clase_6": {
+        "vertical": {
+          "observaciones": 149,
+          "sin_corte": 0,
+          "sesgo_mediano": 0.002,
+          "error_abs_mediano": 0.019,
+          "p95_abs": 0.089,
+          "maximo_abs": 2.645,
+          "porcentaje_menor_05_m": 96.64
+        },
+        "espacial_3D": {
+          "observaciones": 149,
+          "sin_corte": 0,
+          "sesgo_mediano": 0.017,
+          "error_abs_mediano": 0.017,
+          "p95_abs": 0.084,
+          "maximo_abs": 2.494,
+          "porcentaje_menor_05_m": 97.32
+        }
+      },
+      "reserva_de_reajuste_banda_alta": {
+        "observaciones": 29,
+        "sin_corte": 0,
+        "sesgo_mediano": 0.0,
+        "error_abs_mediano": 0.025,
+        "p95_abs": 0.094,
+        "maximo_abs": 0.836,
+        "porcentaje_menor_05_m": 96.55
+      },
+      "reserva_clase6": {
+        "observaciones": 29,
+        "sin_corte": 0,
+        "sesgo_mediano": 0.0,
+        "error_abs_mediano": 0.025,
+        "p95_abs": 0.094,
+        "maximo_abs": 0.836,
+        "porcentaje_menor_05_m": 96.55
+      },
+      "suelo_frente_a_cubierta": {
+        "nodos_50cm_interiores": 149,
+        "sobresalen_mas_2cm": 0,
+        "sobresalen_mas_20cm": 0,
+        "exceso_maximo_m": 0.0,
+        "donde": null
+      }
+    }
+  },
+  "otros_contratos_sin_solape_de_id": [
+    "Alfonso_ensayo",
+    "Bajada_ensayo",
+    "Barbacana_ensayo",
+    "Castillo_ensayo",
+    "Norte_ensayo",
+    "Remate_ensayo",
+    "Santos_ensayo",
+    "Terraza_ensayo",
+    "Esquina25_ensayo",
+    "Este11_ensayo",
+    "Este9_ensayo",
+    "Museo_ensayo",
+    "Plaza821_ensayo",
+    "Plaza834_ensayo",
+    "Salvador_ensayo",
+    "Soportales_ensayo",
+    "Sur13_ensayo",
+    "Sur15_ensayo",
+    "Sur16_ensayo",
+    "Sur17_ensayo",
+    "Sur18_ensayo",
+    "Sur19_ensayo",
+    "Sur24_ensayo",
+    "Trigo_ensayo",
+    "Codo_ensayo",
+    "Fernan_ensayo",
+    "Teatro_ensayo",
+    "Oeste_ensayo",
+    "Sur_ensayo"
+  ],
+  "planta_GLB": {
+    "Santos": {
+      "sha256": "ef6895b64d4f35fa2002d703a5f71840d13ca1a498b81c794b6c306b40fcb4e0",
+      "separacion_m": 13.629,
+      "area_comun_m2": 0.0
+    },
+    "Museo": {
+      "sha256": "18ac813b2b6d77dac9e9f85b0e069dd74949918ef89c65022838d4890daa2f06",
+      "separacion_m": 2.755,
+      "area_comun_m2": 0.0
+    },
+    "Azogue": {
+      "sha256": "9c7cba6d39e905bbb460581e87ec5e00dd5054d0cd28f0bf23dfcbaaf352fe14",
+      "separacion_m": 27.134,
+      "area_comun_m2": 0.0
+    },
+    "Teatro": {
+      "sha256": "cfd6a99cc9ec538f44a21145abe85491823b911b2a58ad58737b522a4b588a18",
+      "separacion_m": 86.94,
+      "area_comun_m2": 0.0
+    },
+    "Techos": {
+      "sha256": "8ef0fc923cf62c73ae694c8ce77d25b30494d7fcadebae595609dad9b673a117",
+      "separacion_m": 0.0,
+      "area_comun_m2": 0.0
+    }
+  },
+  "portada_0566": {
+    "eje_modelo": [
+      -31.2466,
+      114.5898
+    ],
+    "direccion_DGC": [
+      -31.9965,
+      117.092
+    ],
+    "separacion_m": 2.612,
+    "desplazamiento_longitudinal_m": 2.563,
+    "lectura": "La entrada DGC se aleja del centro de la cornisa observada. Se requiere comprobación al pie."
+  }
+}

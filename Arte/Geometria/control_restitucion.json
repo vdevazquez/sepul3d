@@ -1,0 +1,170 @@
+{
+  "fuente": "Arte/Referencias/Fotografias/azogue2025.jpg · Jl FilpoC, 18/02/2025 · Commons CC BY-SA 4.0",
+  "metodo": "Ajuste de cámara de verticales paralelas, lente y centro vertical libres con regularización. Cinco puntos aproximados de esquinas, arranque y alero. Coordenadas de imagen desde la esquina superior izquierda.",
+  "control_xyz": [
+    [
+      4.37,
+      70.69,
+      76.94
+    ],
+    [
+      1.21,
+      71.82,
+      77.35
+    ],
+    [
+      1.21,
+      71.82,
+      87.85
+    ],
+    [
+      3.85,
+      78.81,
+      87.84
+    ],
+    [
+      3.85,
+      78.81,
+      76.9
+    ]
+  ],
+  "control_px": [
+    [
+      284.0,
+      918.0
+    ],
+    [
+      355.0,
+      855.0
+    ],
+    [
+      353.0,
+      23.0
+    ],
+    [
+      943.0,
+      17.0
+    ],
+    [
+      955.0,
+      869.0
+    ]
+  ],
+  "tolerancias_px": [
+    [
+      12.0,
+      15.0
+    ],
+    [
+      9.0,
+      17.0
+    ],
+    [
+      8.0,
+      16.0
+    ],
+    [
+      15.0,
+      16.0
+    ],
+    [
+      40.0,
+      16.0
+    ]
+  ],
+  "camara_local_xyz_fpx_azimutrad_centrov_px": [
+    10.748798,
+    70.103241,
+    77.895454,
+    747.007726,
+    2.79568,
+    801.520647
+  ],
+  "errores_xy_px": [
+    [
+      1.924,
+      -1.36
+    ],
+    [
+      -1.571,
+      -10.84
+    ],
+    [
+      0.429,
+      0.346
+    ],
+    [
+      -0.032,
+      -2.227
+    ],
+    [
+      -12.032,
+      11.274
+    ]
+  ],
+  "error_mediano_px": 2.356,
+  "error_maximo_px": 16.489,
+  "boca": "u se mide desde el lado sur de 0591 hacia el norte. t aumenta desde la cara de plaza a la de la iglesia. El ápice exterior se leyó en (487, 566), los hombros en (374, 674) y (596, 674).",
+  "columnas": [
+    "fraccion_centro_u",
+    "cota_apice_local_m",
+    "cota_arranque_local_m",
+    "luz_horizontal_m"
+  ],
+  "estimacion_t018": [
+    0.38024,
+    81.20653,
+    79.68839,
+    3.12211
+  ],
+  "ensayos_sensibilidad": 192,
+  "percentiles_5_50_95": [
+    [
+      0.35391,
+      81.03767,
+      79.54243,
+      2.99922
+    ],
+    [
+      0.37769,
+      81.232,
+      79.69853,
+      3.14781
+    ],
+    [
+      0.40795,
+      81.49255,
+      79.88803,
+      3.3268
+    ]
+  ],
+  "ensayo_inicial": {
+    "centro_u": 0.603,
+    "profundidad_t": 0.29,
+    "apice_m": 82.79,
+    "pixel": [
+      556.134,
+      470.868
+    ],
+    "residuo_xy_px": [
+      69.134,
+      -95.132
+    ],
+    "residuo_norma_px": 117.6
+  },
+  "ensayo_propuesto": {
+    "centro_u": 0.402,
+    "profundidad_t": 0.18,
+    "apice_m": 81.22,
+    "pixel": [
+      494.003,
+      564.975
+    ],
+    "residuo_xy_px": [
+      7.003,
+      -1.025
+    ],
+    "residuo_norma_px": 7.077
+  },
+  "alerta": "Comprobación de coherencia en una vista. Se desconoce la lente y la corrección vertical original. El frente de la jamba puede apartarse del perímetro y el alero puede volar. Faltan sección de ambas bocas, eje peatonal, altura libre y cota bajo la bóveda medidas en calle."
+}

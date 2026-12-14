@@ -1,0 +1,125 @@
+{
+ "aviso": "Referencias para orientar las tomas. Las coordenadas calculadas no fijan los cantos físicos.",
+ "crs_utm": "EPSG:25830",
+ "origen_local": [
+  437250,
+  4572050
+ ],
+ "crs_geo": "EPSG:4326",
+ "eje": "© colaboradores de OpenStreetMap · ODbL 1.0 · vía 292662915",
+ "nube": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es.",
+ "anclas": [
+  {
+   "punto": "EF1",
+   "pk_m": 75.0,
+   "E_izquierda_m": 0.0,
+   "x_m": -43.85514,
+   "y_m": 32.45472,
+   "lat": 41.2977518,
+   "lon": -3.7500261,
+   "ascenso_deg": 294.08,
+   "bajada_deg": 114.08
+  },
+  {
+   "punto": "EF2",
+   "pk_m": 82.0,
+   "E_izquierda_m": 0.0,
+   "x_m": -50.22105,
+   "y_m": 35.36594,
+   "lat": 41.2977776,
+   "lon": -3.7501024,
+   "ascenso_deg": 294.08,
+   "bajada_deg": 114.08
+  },
+  {
+   "punto": "EF3",
+   "pk_m": 87.75,
+   "E_izquierda_m": 0.0,
+   "x_m": -55.45019,
+   "y_m": 37.7573,
+   "lat": 41.2977987,
+   "lon": -3.7501651,
+   "ascenso_deg": 294.08,
+   "bajada_deg": 114.08
+  },
+  {
+   "punto": "EF4",
+   "pk_m": 90.0,
+   "E_izquierda_m": 0.0,
+   "x_m": -57.49638,
+   "y_m": 38.69305,
+   "lat": 41.297807,
+   "lon": -3.7501896,
+   "ascenso_deg": 294.08,
+   "bajada_deg": 114.08
+  },
+  {
+   "punto": "F",
+   "pk_m": 92.83,
+   "E_izquierda_m": 0.0,
+   "x_m": -60.07,
+   "y_m": 39.87,
+   "lat": 41.2978174,
+   "lon": -3.7502205,
+   "ascenso_deg": 294.08,
+   "bajada_deg": 114.08
+  }
+ ],
+ "comprobaciones": [
+  {
+   "punto": "P1",
+   "pk_m": 78.55,
+   "E_izquierda_m": 1.15,
+   "x_m": -47.56184,
+   "y_m": 32.88529,
+   "lat": 41.2977554,
+   "lon": -3.7500704,
+   "ascenso_deg": 294.08,
+   "bajada_deg": 114.08
+  },
+  {
+   "punto": "P2",
+   "pk_m": 80.55,
+   "E_izquierda_m": 1.15,
+   "x_m": -49.38067,
+   "y_m": 33.71707,
+   "lat": 41.2977628,
+   "lon": -3.7500922,
+   "ascenso_deg": 294.08,
+   "bajada_deg": 114.08
+  },
+  {
+   "punto": "P3",
+   "pk_m": 82.55,
+   "E_izquierda_m": 1.15,
+   "x_m": -51.1995,
+   "y_m": 34.54885,
+   "lat": 41.2977701,
+   "lon": -3.750114,
+   "ascenso_deg": 294.08,
+   "bajada_deg": 114.08
+  },
+  {
+   "punto": "P4",
+   "pk_m": 84.5,
+   "E_izquierda_m": 1.15,
+   "x_m": -52.97286,
+   "y_m": 35.35983,
+   "lat": 41.2977773,
+   "lon": -3.7501352,
+   "ascenso_deg": 294.08,
+   "bajada_deg": 114.08
+  },
+  {
+   "punto": "P5",
+   "pk_m": 86.6,
+   "E_izquierda_m": 1.15,
+   "x_m": -54.88263,
+   "y_m": 36.2332,
+   "lat": 41.297785,
+   "lon": -3.7501581,
+   "ascenso_deg": 294.08,
+   "bajada_deg": 114.08
+  }
+ ]
+}

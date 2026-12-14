@@ -1,0 +1,95 @@
+{
+ "explicacion": "Mediana, percentil 95 y máximo. El baricentro de cada triángulo se coteja con la función de altura del motor. Los atributos se contrastan antes de la rasterización de WebGL.",
+ "original": {
+  "caras": 11008,
+  "vertices": 6111,
+  "area_xy_m2": 281.18115384,
+  "area_antes_redondeo": 281.1811499999999,
+  "vertical": 0,
+  "incidencias_en_float32": {
+   "negativas": 0,
+   "area_m2": 0,
+   "colineales": 0
+  },
+  "error_bari_altura_m": [
+   8.5e-7,
+   0.00000241,
+   0.00000521
+  ],
+  "error_en_canal_m": [
+   0.00002954,
+   0.00140805,
+   0.0047628
+  ],
+  "error_en_lateral_m": [
+   0.00005123,
+   0.00173464,
+   0.00548508
+  ],
+  "error_abscisa_m": [
+   0.00008386,
+   0.00265644,
+   0.01893593
+  ]
+ },
+ "estudio": {
+  "caras": 13036,
+  "vertices": 7150,
+  "area_xy_m2": 331.73872779,
+  "area_antes_redondeo": 331.7387244579057,
+  "vertical": 0,
+  "incidencias_en_float32": {
+   "negativas": 0,
+   "area_m2": 0,
+   "colineales": 0
+  },
+  "error_bari_altura_m": [
+   8.2e-7,
+   0.00000244,
+   0.0000044
+  ],
+  "error_en_canal_m": [
+   0.00004704,
+   0.00148547,
+   0.00492455
+  ],
+  "error_en_lateral_m": [
+   0.00009558,
+   0.00191755,
+   0.00492042
+  ],
+  "error_abscisa_m": [
+   0.00012374,
+   0.00350584,
+   0.01644003
+  ]
+ },
+ "seccion": {
+  "n": 249,
+  "vacios": 0,
+  "desfase_canal_derecha_izquierda_m": [
+   [
+    0.00035706,
+    0.00373833,
+    0.00461651
+   ],
+   [
+    0.00060688,
+    0.00355455,
+    0.00667107
+   ],
+   [
+    0.00061813,
+    0.00324288,
+    0.0049252
+   ]
+  ]
+ },
+ "eje": {
+  "paso_m": 0.01,
+  "n": 9284,
+  "fuera_del_estudio": 0,
+  "cambio_de_pisada": 0,
+  "intervalo_de_cambio": []
+ }
+}

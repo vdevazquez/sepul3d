@@ -1,0 +1,93 @@
+{
+  "sha256_montaje": "de16d0b3db1b4090ef886b4e3234b442f2c15b8379ec5ce0b3a23d5f799a1f88",
+  "ancho": 960,
+  "alto": 540,
+  "FOV_vertical": 56,
+  "muestra": "Salida andando a 60 Hz de las bocas de España 19, cuadro 29. Antes y después del cambio de la trayectoria de cámara. La geometría, la rasante y la luz son idénticas en la comparación. El render emplea el entorno del estudio sin Elvira, vecinos o accesorios de juego.",
+  "tomas": [
+    {
+      "archivo": "Antes_19-1.png",
+      "posicion": [
+        77.54296630468428,
+        -45.92071822181143,
+        80.31776112648032
+      ],
+      "frente": [
+        0.47331416606903076,
+        0.7893315553665161,
+        -0.391061931848526
+      ],
+      "ojo": [
+        78.36527223516602,
+        -44.54938380910247,
+        79.92682751645853
+      ],
+      "primer_impacto": "Apariencia · P06 · losa_clara",
+      "distancia_m": 4.50734,
+      "sha256": "d65b1f2f8975cd2fdb921c212af54e784a0b02bb7bfc382c131e0a24c1619a03"
+    },
+    {
+      "archivo": "Antes_19-2.png",
+      "posicion": [
+        74.41483982915395,
+        -44.03966228160138,
+        80.4447438133877
+      ],
+      "frente": [
+        0.4798520505428314,
+        0.7909285426139832,
+        -0.37970253825187683
+      ],
+      "ojo": [
+        75.24666231879863,
+        -42.66858935039394,
+        80.07352344048036
+      ],
+      "primer_impacto": "Ensayo · Sur19_ensayo · Cristal",
+      "distancia_m": 0.01857,
+      "sha256": "ac8a8010121c7f99906c6589e3ec0a2800d8bc1d02d7435a33aa19d0ec7da4ce"
+    },
+    {
+      "archivo": "Actual_19-1.png",
+      "posicion": [
+        77.68597603172458,
+        -45.68222528047074,
+        80.2497726725635
+      ],
+      "frente": [
+        0.47331416606903076,
+        0.7893315553665161,
+        -0.391061931848526
+      ],
+      "ojo": [
+        78.36527223516602,
+        -44.54938380910247,
+        79.92682751645853
+      ],
+      "primer_impacto": "Apariencia · P06 · losa_clara",
+      "distancia_m": 4.28508,
+      "sha256": "8117f8ea8f0c0d64451539eb0f18dcbdf51c1cc0d858c81313b0865858abb1c5"
+    },
+    {
+      "archivo": "Actual_19-2.png",
+      "posicion": [
+        74.55950460996172,
+        -43.801214815304434,
+        80.38018374853425
+      ],
+      "frente": [
+        0.4798520505428314,
+        0.7909285426139832,
+        -0.37970253825187683
+      ],
+      "ojo": [
+        75.24666231879863,
+        -42.66858935039394,
+        80.07352344048036
+      ],
+      "primer_impacto": "Apariencia · P06 · losa_clara",
+      "distancia_m": 4.11951,
+      "sha256": "7e3c31b55633a3e89dc19ae302e9e3abc68993faaf8eb59eff9ffa0a5c341b18"
+    }
+  ]
+}

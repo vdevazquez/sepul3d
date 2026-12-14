@@ -1,0 +1,27 @@
+{
+  "A": [
+    56.5,
+    -22.25
+  ],
+  "T": [
+    0.914166836,
+    -0.405338125
+  ],
+  "N": [
+    -0.405338125,
+    -0.914166836
+  ],
+  "P01": {
+    "ancho": 0.16,
+    "fondo": 0.24
+  },
+  "P05": {
+    "ancho": 0.15,
+    "fondo": 0.22
+  },
+  "filas": 24,
+  "columnas": 16,
+  "junta_m": 0.006,
+  "relieve_m": 0.0075,
+  "nota": "Estimación visual de módulo medio y orientación. Variación de talla, mortero, fase y color sintéticos. Sin validez para situar una pieza concreta."
+}

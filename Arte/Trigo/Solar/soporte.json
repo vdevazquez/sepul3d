@@ -1,0 +1,49 @@
+{
+  "ecos": 106,
+  "agrupaciones": [
+    102,
+    3,
+    1
+  ],
+  "representados": 105,
+  "excluidos": [
+    [
+      6.797,
+      -40.42,
+      80.269
+    ]
+  ],
+  "umbral_horizontal_m": 0.86,
+  "umbral_vertical_m": ".19 + .57 × distancia en planta",
+  "area_TIN_m2": 15.8692,
+  "area_local_m2": 14.5725,
+  "fuera_del_recorte_m2": 0.0,
+  "error_max_reproduccion_m": 0.0,
+  "caras": 5072,
+  "datos": "LiDAR PNOA 2025, ver abierto.json. Se conserva el punto aislado en la evidencia. Material neutro. No implica identificación de cierre, uso o estado actual.",
+  "comprobacion": {
+    "pruebas_sin_el_eco": 93,
+    "percentiles": [
+      50,
+      75,
+      90,
+      95,
+      100
+    ],
+    "error_anterior_m": [
+      0.14184,
+      0.27914,
+      0.79075,
+      0.9015,
+      1.13891
+    ],
+    "error_local_m": [
+      0.11794,
+      0.2634,
+      0.64073,
+      0.83076,
+      1.01385
+    ],
+    "limite": "Mismo vuelo. Se retiran por turno los puntos interiores. Comparación de interpolantes sin usar el valor retirado en la selección de vecinos. No es una validación topográfica."
+  }
+}

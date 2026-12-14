@@ -30,6 +30,11 @@ namespace SepGeo
             const auto* Base = Animacion+4*Columna;
             return Escalar<float>(Base+(K%Cuadros)*Paso)*(1-Alfa)+Escalar<float>(Base+((K+1)%Cuadros)*Paso)*Alfa;
         }
+        // Origen de la pieza «Testera y cabezada» de mula.glb en centímetros.
+        Posicion Testera(float Fase,float Peso) const {
+            if (Modelo!=7 || Partes<2) return {};
+            return Pose(1,Fase,Peso).Aplicar(83.,0.,148.1,true);
+        }
         Posicion Ancla(float Fase,float Peso) const {
             return {Valor(Fase,0)*Peso+Escalar<float>(Animacion-12)*(1-Peso),
                     Valor(Fase,1)*Peso+Escalar<float>(Animacion-8)*(1-Peso),

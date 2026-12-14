@@ -1,0 +1,25 @@
+{
+  "origen": "EPSG:25830 trasladado. Blender (E − 437250, N − 4572050, cota − 900), glTF (x,z,−y).",
+  "referencia": "Fernán González 4. Flanco sobre Barbacana. DGC 40227, geometría propia sobre huella de la parte 0537 y cubierta LiDAR 13/09/2025. Alzado alto observado en la vista exterior de Barbacana 3 de abril de 2015.",
+  "creditos": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. IGN · © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. DGC 40227, INSPIRE Edificios y Direcciones, información derivada sin carácter oficial.",
+  "sustituye_visual": [
+    537
+  ],
+  "sobre_parte": [],
+  "control": "Planeamiento/Control_537.json",
+  "forma": "Planeamiento/Faldon_537.json",
+  "tramos": [
+    {
+      "tramo": "F0537-00-002",
+      "alcance": "Medianera expuesta sobre el alero de 0533. Se conserva la lectura de la banda alta de mampostería. Se deja sin interpretar el paño inferior y el lateral."
+    }
+  ],
+  "malla": {
+    "triangulos": 6696,
+    "primitivas": 3,
+    "bytes": 709908
+  },
+  "sha256_glb": "da07f50ec026be49ff7d583e58ca6b2517edcb59389a9e045f463aaff7b0b73c",
+  "estado": "Ensayo sobre la huella original. Caras bajas neutras. La posible banda de la fábrica vecina de 0539 queda sin prolongar. No integra vano, dintel, acceso, instalación ni paso.",
+  "colision": "Huella DGC sin cambios. Base de oclusión en z local 76,418 m. Cubierta en z local entre 91,58 y 94,20 m. Remate inferior de teja a 91,41 m."
+}

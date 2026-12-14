@@ -1,0 +1,17 @@
+{
+  "tipo": "losa_clara",
+  "w": 512,
+  "h": 512,
+  "periodo": 3.25,
+  "imagen_color": "Losa.png",
+  "imagen_altura": "Altura.png",
+  "color": "5db002135eae5bc6c702c5c993ffbba72dec091bc587b599d3eab687eebd1547",
+  "altura": "e147987741f34411a1aefae6ab8aee081b6a4d3b5c038231c2462e071e9db58a",
+  "altura_m": 0.004,
+  "chromium": "156.0.8078.79",
+  "origen": "PrototipoWeb/firme.js · paño(tipo)",
+  "sha256_funcion": "00eb1862a59ca21e221da43ba18351f95f7b6628be67450eb6852cb0375744cd",
+  "imagen": "PNG sin inversión, desde la fila superior de Canvas. RGB sRGB y gris lineal de su canal rojo descodificado.",
+  "uv": "En Blender y Three se conserva la UV. En Unreal usar (U,1−V). Repetición periódica en ambos sentidos.",
+  "alcance": "Textura de ensayo. Relieve de sombreado sin desplazamiento de rasante ni colisión."
+}

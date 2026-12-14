@@ -1,0 +1,83 @@
+{
+ "origen": "Aventura.json",
+ "sha": "08df23c302e4614fc8220aac89b8056caff3f06e54ff2a25085a201909a5d687",
+ "marcha_espera_y_animacion_s": 838.0833333333334,
+ "fragmentos": 59,
+ "parametros": "Un segundo para elegir en cada fragmento. Pasos de 1/60 s redondeados al alza. Las lecturas repetidas del diario se incluyen completas. El calendario de la villa se detiene durante estos pasos.",
+ "metodos": {
+  "todo": "Tokens separados por blancos, también signos y botones fijos del panel.",
+  "palabras": "Palabras con una letra o cifra. Se omiten los botones fijos Seguir andando y Consultar el Fuero · El aro."
+ },
+ "series": [
+  {
+   "metodo": "todo",
+   "unidades": 2415,
+   "unidades_minuto": 160,
+   "lectura_s": 964.833,
+   "total_s": 1802.917
+  },
+  {
+   "metodo": "todo",
+   "unidades": 2415,
+   "unidades_minuto": 200,
+   "lectura_s": 783.5,
+   "total_s": 1621.583
+  },
+  {
+   "metodo": "todo",
+   "unidades": 2415,
+   "unidades_minuto": 230,
+   "lectura_s": 689.467,
+   "total_s": 1527.55
+  },
+  {
+   "metodo": "todo",
+   "unidades": 2415,
+   "unidades_minuto": 260,
+   "lectura_s": 616.767,
+   "total_s": 1454.85
+  },
+  {
+   "metodo": "todo",
+   "unidades": 2415,
+   "unidades_minuto": 300,
+   "lectura_s": 542.0,
+   "total_s": 1380.083
+  },
+  {
+   "metodo": "palabras",
+   "unidades": 2292,
+   "unidades_minuto": 160,
+   "lectura_s": 918.717,
+   "total_s": 1756.8
+  },
+  {
+   "metodo": "palabras",
+   "unidades": 2292,
+   "unidades_minuto": 200,
+   "lectura_s": 746.6,
+   "total_s": 1584.683
+  },
+  {
+   "metodo": "palabras",
+   "unidades": 2292,
+   "unidades_minuto": 230,
+   "lectura_s": 657.367,
+   "total_s": 1495.45
+  },
+  {
+   "metodo": "palabras",
+   "unidades": 2292,
+   "unidades_minuto": 260,
+   "lectura_s": 588.4,
+   "total_s": 1426.483
+  },
+  {
+   "metodo": "palabras",
+   "unidades": 2292,
+   "unidades_minuto": 300,
+   "lectura_s": 517.4,
+   "total_s": 1355.483
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+  "motor": "Chromium 156.0.8078.79",
+  "metodo": "Playwright local, todas las rutas interceptadas.",
+  "html_sha256": "b380bb38da373a8adecb698b21deb3634027dee1abe3d6e0cab4a5ce214cfed9",
+  "datos_sha256": "c8f7d784674a2d3a5b79c7c07b868e718f4ff051c767524e5af38c96be9a8b1d",
+  "archivos_sha256": {
+    "Escalones.png": "5bde59a67df862e2016010fa5bdb51ea763b748fc4118c2c439510147f4e3c33",
+    "Cotejo.png": "6d0faea49aa3cf3769124033590a404c6b61bc1cbec240d9c373e4c1e0fefdd5",
+    "Juego.png": "feb91f1ae3ce0786e3e62a90b81ee2c042679aa772592f026262f0851c30ec6c",
+    "P26p.png": "3f4fba9fd911573ca8b597ba35c8cf2b01737a898709e264ba0a639085a21fe6"
+  },
+  "ensayos": [
+    {
+      "ancho": 1440,
+      "alto": 1080,
+      "vistas": 4,
+      "perfiles": 51,
+      "seleccion_por_planta": true,
+      "teclado": true,
+      "toque": false,
+      "errores": []
+    },
+    {
+      "ancho": 1024,
+      "alto": 768,
+      "vistas": 4,
+      "perfiles": 51,
+      "seleccion_por_planta": true,
+      "teclado": true,
+      "toque": false,
+      "errores": []
+    },
+    {
+      "ancho": 390,
+      "alto": 844,
+      "vistas": 4,
+      "perfiles": 51,
+      "seleccion_por_planta": true,
+      "teclado": true,
+      "toque": true,
+      "errores": []
+    }
+  ]
+}

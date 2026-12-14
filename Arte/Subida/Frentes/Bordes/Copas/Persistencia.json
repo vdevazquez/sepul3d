@@ -1,0 +1,923 @@
+{
+ "credito": "Obra derivada de PNOA histórico, PNOA MA julio de 2023, ortoimagen expedita de 2025 y LiDAR-PNOA-cob3 2022–2025. CC BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Dirección General del Catastro, producto derivado sin carácter oficial.",
+ "fecha_consulta": "2026-12-13 y 14",
+ "referencia": "EPSG 25830. E − 437250, N − 4572050 y cota − 900 en metros.",
+ "metodo": "Calcular (G−R) entre (G+R+0,01) en los píxeles de los 296 primeros retornos vegetales de 2025 y los 269 de control de calle. Las coordenadas se reutilizan en las capas históricas. Para reducir el peso de píxeles repetidos, el ensayo de plano uniforme recorre una cuadrícula de 12,5 cm a menos de 42 cm de estas coordenadas, fuera de las huellas 0506 y 0507. Se agrupa por la altura del primer retorno más próximo menos la cota interpolada del terreno.",
+ "limites": "No se igualan estaciones, radiometría, orientación del vuelo ni paralaje entre pasadas. El color queda afectado por sombra, exposición, crecimiento, desplazamientos y cubierta de fondo. Las capas históricas se identifican por nombre de año. Ningún valor permite identificar ejemplares ni especie.",
+ "sectores_m": [
+  2.4,
+  5.25,
+  10.05,
+  12.74,
+  16.75,
+  24.85
+ ],
+ "bandas_altura_m": [
+  0.0,
+  2.4,
+  3.8,
+  12.0
+ ],
+ "ortos": [
+  {
+   "capa": 2014,
+   "titulo": "map_PNOA2014.png",
+   "sha256": "cc919e6fc93cf32a08c56e99b4d96f191f1f342d5bd82d3d431c02e98a2b0767",
+   "url": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2014&STYLES=&CRS=EPSG:25830&BBOX=437170,4572040,437290,4572110&WIDTH=600&HEIGHT=350&FORMAT=image/png&TRANSPARENT=TRUE",
+   "xy_superior_izquierdo": [
+    -80.0,
+    60.0
+   ],
+   "pixeles_por_m": 5.0,
+   "vegetal": {
+    "n": 296,
+    "gr_positivo_pct": 91.55,
+    "gr_superior_0025_pct": 70.95,
+    "mediana_gr": 0.0337,
+    "mediana_rgb": [
+     84.5,
+     92.0,
+     88.5
+    ],
+    "rango_desplazamientos_medio_metro": [
+     86.49,
+     97.3
+    ]
+   },
+   "calle": {
+    "n": 269,
+    "gr_positivo_pct": 98.88,
+    "gr_superior_0025_pct": 45.72,
+    "mediana_gr": 0.0222,
+    "mediana_rgb": [
+     163.0,
+     170.0,
+     172.0
+    ],
+    "rango_desplazamientos_medio_metro": [
+     97.03,
+     99.63
+    ]
+   },
+   "sectores": [
+    {
+     "n": 32,
+     "gr_positivo_pct": 87.5,
+     "gr_superior_0025_pct": 71.88,
+     "mediana_gr": 0.0389,
+     "mediana_rgb": [
+      82.5,
+      85.0,
+      78.0
+     ],
+     "rango_desplazamientos_medio_metro": [
+      75.0,
+      100.0
+     ]
+    },
+    {
+     "n": 87,
+     "gr_positivo_pct": 88.51,
+     "gr_superior_0025_pct": 67.82,
+     "mediana_gr": 0.0325,
+     "mediana_rgb": [
+      71.0,
+      77.0,
+      77.0
+     ],
+     "rango_desplazamientos_medio_metro": [
+      83.91,
+      97.7
+     ]
+    },
+    {
+     "n": 26,
+     "gr_positivo_pct": 100.0,
+     "gr_superior_0025_pct": 73.08,
+     "mediana_gr": 0.0287,
+     "mediana_rgb": [
+      170.5,
+      177.5,
+      175.5
+     ],
+     "rango_desplazamientos_medio_metro": [
+      100.0,
+      100.0
+     ]
+    },
+    {
+     "n": 56,
+     "gr_positivo_pct": 100.0,
+     "gr_superior_0025_pct": 89.29,
+     "mediana_gr": 0.0336,
+     "mediana_rgb": [
+      87.0,
+      93.0,
+      90.0
+     ],
+     "rango_desplazamientos_medio_metro": [
+      100.0,
+      100.0
+     ]
+    },
+    {
+     "n": 95,
+     "gr_positivo_pct": 88.42,
+     "gr_superior_0025_pct": 62.11,
+     "mediana_gr": 0.0423,
+     "mediana_rgb": [
+      65.0,
+      73.0,
+      72.0
+     ],
+     "rango_desplazamientos_medio_metro": [
+      75.79,
+      94.74
+     ]
+    }
+   ],
+   "plano_uniforme": {
+    "n": 3882,
+    "gr_positivo_pct": 90.93,
+    "gr_superior_0025_pct": 67.47,
+    "mediana_gr": 0.0328,
+    "mediana_rgb": [
+     88.0,
+     95.0,
+     93.0
+    ],
+    "rango_desplazamientos_medio_metro": [
+     86.73,
+     95.11
+    ]
+   },
+   "bandas_altura": [
+    {
+     "n": 667,
+     "gr_positivo_pct": 99.55,
+     "gr_superior_0025_pct": 94.0,
+     "mediana_gr": 0.0486,
+     "mediana_rgb": [
+      85.0,
+      93.0,
+      89.0
+     ],
+     "rango_desplazamientos_medio_metro": [
+      95.95,
+      100.0
+     ]
+    },
+    {
+     "n": 1599,
+     "gr_positivo_pct": 91.74,
+     "gr_superior_0025_pct": 66.67,
+     "mediana_gr": 0.0313,
+     "mediana_rgb": [
+      113.0,
+      121.0,
+      120.0
+     ],
+     "rango_desplazamientos_medio_metro": [
+      87.68,
+      95.43
+     ]
+    },
+    {
+     "n": 1616,
+     "gr_positivo_pct": 86.57,
+     "gr_superior_0025_pct": 57.3,
+     "mediana_gr": 0.0282,
+     "mediana_rgb": [
+      77.0,
+      82.0,
+      80.0
+     ],
+     "rango_desplazamientos_medio_metro": [
+      81.0,
+      93.07
+     ]
+    }
+   ]
+  },
+  {
+   "capa": 2017,
+   "titulo": "map_PNOA2017.png",
+   "sha256": "e23a8a5285756ff86a6a83a29a4efea396d890f26dfc4cfc42d3d61d13d251e6",
+   "url": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2017&STYLES=&CRS=EPSG:25830&BBOX=437170,4572040,437290,4572110&WIDTH=600&HEIGHT=350&FORMAT=image/png&TRANSPARENT=TRUE",
+   "xy_superior_izquierdo": [
+    -80.0,
+    60.0
+   ],
+   "pixeles_por_m": 5.0,
+   "vegetal": {
+    "n": 296,
+    "gr_positivo_pct": 91.22,
+    "gr_superior_0025_pct": 76.01,
+    "mediana_gr": 0.0683,
+    "mediana_rgb": [
+     57.5,
+     65.0,
+     69.0
+    ],
+    "rango_desplazamientos_medio_metro": [
+     81.42,
+     93.92
+    ]
+   },
+   "calle": {
+    "n": 269,
+    "gr_positivo_pct": 19.7,
+    "gr_superior_0025_pct": 6.69,
+    "mediana_gr": -0.012,
+    "mediana_rgb": [
+     194.0,
+     188.0,
+     172.0
+    ],
+    "rango_desplazamientos_medio_metro": [
+     10.78,
+     42.01
+    ]
+   },
+   "sectores": [
+    {
+     "n": 32,
+     "gr_positivo_pct": 100.0,
+     "gr_superior_0025_pct": 100.0,
+     "mediana_gr": 0.0788,
+     "mediana_rgb": [
+      68.0,
+      79.0,
+      80.5
+     ],
+     "rango_desplazamientos_medio_metro": [
+      100.0,
+      100.0
+     ]
+    },
+    {
+     "n": 87,
+     "gr_positivo_pct": 100.0,
+     "gr_superior_0025_pct": 80.46,
+     "mediana_gr": 0.0874,
+     "mediana_rgb": [
+      50.0,
+      58.0,
+      66.0
+     ],
+     "rango_desplazamientos_medio_metro": [
+      91.95,
+      100.0
+     ]
+    },
+    {
+     "n": 26,
+     "gr_positivo_pct": 100.0,
+     "gr_superior_0025_pct": 65.38,
+     "mediana_gr": 0.045,
+     "mediana_rgb": [
+      78.0,
+      86.0,
+      88.0
+     ],
+     "rango_desplazamientos_medio_metro": [
+      100.0,
+      100.0
+     ]
+    },
+    {
+     "n": 56,
+     "gr_positivo_pct": 96.43,
+     "gr_superior_0025_pct": 83.93,
+     "mediana_gr": 0.042,
+     "mediana_rgb": [
+      79.0,
+      86.0,
+      79.5
+     ],
+     "rango_desplazamientos_medio_metro": [
+      83.93,
+      100.0
+     ]
+    },
+    {
+     "n": 95,
+     "gr_positivo_pct": 74.74,
+     "gr_superior_0025_pct": 62.11,
+     "mediana_gr": 0.069,
+     "mediana_rgb": [
+      54.0,
+      62.0,
+      64.0
+     ],
+     "rango_desplazamientos_medio_metro": [
+      58.95,
+      82.11
+     ]
+    }
+   ],
+   "plano_uniforme": {
+    "n": 3882,
+    "gr_positivo_pct": 87.2,
+    "gr_superior_0025_pct": 74.47,
+    "mediana_gr": 0.0659,
+    "mediana_rgb": [
+     60.0,
+     67.0,
+     70.0
+    ],
+    "rango_desplazamientos_medio_metro": [
+     77.46,
+     92.86
+    ]
+   },
+   "bandas_altura": [
+    {
+     "n": 667,
+     "gr_positivo_pct": 96.25,
+     "gr_superior_0025_pct": 89.81,
+     "mediana_gr": 0.0769,
+     "mediana_rgb": [
+      58.0,
+      68.0,
+      71.0
+     ],
+     "rango_desplazamientos_medio_metro": [
+      88.46,
+      97.3
+     ]
+    },
+    {
+     "n": 1599,
+     "gr_positivo_pct": 80.74,
+     "gr_superior_0025_pct": 60.23,
+     "mediana_gr": 0.0385,
+     "mediana_rgb": [
+      76.0,
+      85.0,
+      79.0
+     ],
+     "rango_desplazamientos_medio_metro": [
+      67.92,
+      86.62
+     ]
+    },
+    {
+     "n": 1616,
+     "gr_positivo_pct": 89.85,
+     "gr_superior_0025_pct": 82.24,
+     "mediana_gr": 0.0741,
+     "mediana_rgb": [
+      52.0,
+      60.0,
+      68.0
+     ],
+     "rango_desplazamientos_medio_metro": [
+      82.36,
+      97.22
+     ]
+    }
+   ]
+  },
+  {
+   "capa": 2020,
+   "titulo": "map_PNOA2020.png",
+   "sha256": "1897dfe8abbfd34fd0d764c2e8a9e1e42981491e9ca1d8f92a9a44e02672d68f",
+   "url": "https://www.ign.es/wms/pnoa-historico?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=PNOA2020&STYLES=&CRS=EPSG:25830&BBOX=437170,4572040,437290,4572110&WIDTH=600&HEIGHT=350&FORMAT=image/png&TRANSPARENT=TRUE",
+   "xy_superior_izquierdo": [
+    -80.0,
+    60.0
+   ],
+   "pixeles_por_m": 5.0,
+   "vegetal": {
+    "n": 296,
+    "gr_positivo_pct": 53.04,
+    "gr_superior_0025_pct": 24.66,
+    "mediana_gr": 0.0056,
+    "mediana_rgb": [
+     65.0,
+     63.5,
+     58.0
+    ],
+    "rango_desplazamientos_medio_metro": [
+     45.95,
+     54.05
+    ]
+   },
+   "calle": {
+    "n": 269,
+    "gr_positivo_pct": 7.81,
+    "gr_superior_0025_pct": 0.0,
+    "mediana_gr": -0.0122,
+    "mediana_rgb": [
+     189.0,
+     184.0,
+     180.0
+    ],
+    "rango_desplazamientos_medio_metro": [
+     1.86,
+     19.33
+    ]
+   },
+   "sectores": [
+    {
+     "n": 32,
+     "gr_positivo_pct": 90.62,
+     "gr_superior_0025_pct": 53.12,
+     "mediana_gr": 0.034,
+     "mediana_rgb": [
+      50.5,
+      54.0,
+      50.5
+     ],
+     "rango_desplazamientos_medio_metro": [
+      75.0,
+      96.88
+     ]
+    },
+    {
+     "n": 87,
+     "gr_positivo_pct": 75.86,
+     "gr_superior_0025_pct": 51.72,
+     "mediana_gr": 0.0256,
+     "mediana_rgb": [
+      46.0,
+      49.0,
+      46.0
+     ],
+     "rango_desplazamientos_medio_metro": [
+      63.22,
+      77.01
+     ]
+    },
+    {
+     "n": 26,
+     "gr_positivo_pct": 73.08,
+     "gr_superior_0025_pct": 23.08,
+     "mediana_gr": 0.0116,
+     "mediana_rgb": [
+      132.0,
+      132.0,
+      125.0
+     ],
+     "rango_desplazamientos_medio_metro": [
+      50.0,
+      100.0
+     ]
+    },
+    {
+     "n": 56,
+     "gr_positivo_pct": 25.0,
+     "gr_superior_0025_pct": 0.0,
+     "mediana_gr": 0.0,
+     "mediana_rgb": [
+      118.0,
+      118.5,
+      112.0
+     ],
+     "rango_desplazamientos_medio_metro": [
+      7.14,
+      35.71
+     ]
+    },
+    {
+     "n": 95,
+     "gr_positivo_pct": 30.53,
+     "gr_superior_0025_pct": 5.26,
+     "mediana_gr": -0.0041,
+     "mediana_rgb": [
+      60.0,
+      59.0,
+      53.0
+     ],
+     "rango_desplazamientos_medio_metro": [
+      25.26,
+      30.53
+     ]
+    }
+   ],
+   "plano_uniforme": {
+    "n": 3882,
+    "gr_positivo_pct": 47.63,
+    "gr_superior_0025_pct": 19.99,
+    "mediana_gr": 0.0,
+    "mediana_rgb": [
+     69.0,
+     69.0,
+     61.0
+    ],
+    "rango_desplazamientos_medio_metro": [
+     42.86,
+     50.54
+    ]
+   },
+   "bandas_altura": [
+    {
+     "n": 667,
+     "gr_positivo_pct": 46.48,
+     "gr_superior_0025_pct": 21.89,
+     "mediana_gr": 0.0,
+     "mediana_rgb": [
+      49.0,
+      51.0,
+      47.0
+     ],
+     "rango_desplazamientos_medio_metro": [
+      33.13,
+      51.12
+     ]
+    },
+    {
+     "n": 1599,
+     "gr_positivo_pct": 43.71,
+     "gr_superior_0025_pct": 13.26,
+     "mediana_gr": 0.0,
+     "mediana_rgb": [
+      102.0,
+      103.0,
+      97.0
+     ],
+     "rango_desplazamientos_medio_metro": [
+      32.15,
+      53.53
+     ]
+    },
+    {
+     "n": 1616,
+     "gr_positivo_pct": 51.98,
+     "gr_superior_0025_pct": 25.87,
+     "mediana_gr": 0.0028,
+     "mediana_rgb": [
+      64.0,
+      63.0,
+      58.0
+     ],
+     "rango_desplazamientos_medio_metro": [
+      42.33,
+      59.78
+     ]
+    }
+   ]
+  },
+  {
+   "capa": 2023,
+   "titulo": "PNOA_2023_07_25cm.jpg",
+   "sha256": "d6f5f8befa9fa6b645a0ec58ce5a5969aca354b1280071113e003475c1983134",
+   "url": null,
+   "xy_superior_izquierdo": [
+    -225.0,
+    225.0
+   ],
+   "pixeles_por_m": 4.0,
+   "vegetal": {
+    "n": 296,
+    "gr_positivo_pct": 82.09,
+    "gr_superior_0025_pct": 47.97,
+    "mediana_gr": 0.0215,
+    "mediana_rgb": [
+     61.5,
+     65.5,
+     67.5
+    ],
+    "rango_desplazamientos_medio_metro": [
+     68.58,
+     86.82
+    ]
+   },
+   "calle": {
+    "n": 269,
+    "gr_positivo_pct": 7.81,
+    "gr_superior_0025_pct": 3.35,
+    "mediana_gr": -0.023,
+    "mediana_rgb": [
+     177.0,
+     167.0,
+     158.0
+    ],
+    "rango_desplazamientos_medio_metro": [
+     4.09,
+     18.96
+    ]
+   },
+   "sectores": [
+    {
+     "n": 32,
+     "gr_positivo_pct": 81.25,
+     "gr_superior_0025_pct": 34.38,
+     "mediana_gr": 0.0175,
+     "mediana_rgb": [
+      62.5,
+      66.0,
+      64.5
+     ],
+     "rango_desplazamientos_medio_metro": [
+      56.25,
+      90.62
+     ]
+    },
+    {
+     "n": 87,
+     "gr_positivo_pct": 82.76,
+     "gr_superior_0025_pct": 75.86,
+     "mediana_gr": 0.045,
+     "mediana_rgb": [
+      56.0,
+      64.0,
+      66.0
+     ],
+     "rango_desplazamientos_medio_metro": [
+      65.52,
+      94.25
+     ]
+    },
+    {
+     "n": 26,
+     "gr_positivo_pct": 92.31,
+     "gr_superior_0025_pct": 57.69,
+     "mediana_gr": 0.0292,
+     "mediana_rgb": [
+      60.0,
+      62.0,
+      71.0
+     ],
+     "rango_desplazamientos_medio_metro": [
+      65.38,
+      100.0
+     ]
+    },
+    {
+     "n": 56,
+     "gr_positivo_pct": 66.07,
+     "gr_superior_0025_pct": 1.79,
+     "mediana_gr": 0.0078,
+     "mediana_rgb": [
+      66.5,
+      68.0,
+      69.0
+     ],
+     "rango_desplazamientos_medio_metro": [
+      58.93,
+      73.21
+     ]
+    },
+    {
+     "n": 95,
+     "gr_positivo_pct": 88.42,
+     "gr_superior_0025_pct": 51.58,
+     "mediana_gr": 0.0267,
+     "mediana_rgb": [
+      63.0,
+      66.0,
+      67.0
+     ],
+     "rango_desplazamientos_medio_metro": [
+      76.84,
+      88.42
+     ]
+    }
+   ],
+   "plano_uniforme": {
+    "n": 3882,
+    "gr_positivo_pct": 79.98,
+    "gr_superior_0025_pct": 45.96,
+    "mediana_gr": 0.0185,
+    "mediana_rgb": [
+     61.0,
+     65.0,
+     66.0
+    ],
+    "rango_desplazamientos_medio_metro": [
+     69.32,
+     85.06
+    ]
+   },
+   "bandas_altura": [
+    {
+     "n": 667,
+     "gr_positivo_pct": 85.46,
+     "gr_superior_0025_pct": 28.64,
+     "mediana_gr": 0.012,
+     "mediana_rgb": [
+      61.0,
+      63.0,
+      64.0
+     ],
+     "rango_desplazamientos_medio_metro": [
+      59.37,
+      90.85
+     ]
+    },
+    {
+     "n": 1599,
+     "gr_positivo_pct": 72.48,
+     "gr_superior_0025_pct": 45.15,
+     "mediana_gr": 0.02,
+     "mediana_rgb": [
+      65.0,
+      67.0,
+      69.0
+     ],
+     "rango_desplazamientos_medio_metro": [
+      56.1,
+      84.12
+     ]
+    },
+    {
+     "n": 1616,
+     "gr_positivo_pct": 85.15,
+     "gr_superior_0025_pct": 53.9,
+     "mediana_gr": 0.0308,
+     "mediana_rgb": [
+      58.0,
+      63.0,
+      65.0
+     ],
+     "rango_desplazamientos_medio_metro": [
+      80.82,
+      86.88
+     ]
+    }
+   ]
+  },
+  {
+   "capa": 2025,
+   "titulo": "PNOA_expedita_2025.jpg",
+   "sha256": "199de9da29e0d473bdbefc965752d4c4aa6e277b8beec00006335fce8fccf885",
+   "url": null,
+   "xy_superior_izquierdo": [
+    -225.0,
+    225.0
+   ],
+   "pixeles_por_m": 4.0,
+   "vegetal": {
+    "n": 296,
+    "gr_positivo_pct": 75.68,
+    "gr_superior_0025_pct": 49.66,
+    "mediana_gr": 0.0242,
+    "mediana_rgb": [
+     50.0,
+     54.0,
+     54.5
+    ],
+    "rango_desplazamientos_medio_metro": [
+     65.2,
+     82.77
+    ]
+   },
+   "calle": {
+    "n": 269,
+    "gr_positivo_pct": 11.9,
+    "gr_superior_0025_pct": 3.72,
+    "mediana_gr": -0.041,
+    "mediana_rgb": [
+     100.0,
+     94.0,
+     91.0
+    ],
+    "rango_desplazamientos_medio_metro": [
+     7.43,
+     21.19
+    ]
+   },
+   "sectores": [
+    {
+     "n": 32,
+     "gr_positivo_pct": 81.25,
+     "gr_superior_0025_pct": 71.88,
+     "mediana_gr": 0.0502,
+     "mediana_rgb": [
+      47.5,
+      49.5,
+      51.5
+     ],
+     "rango_desplazamientos_medio_metro": [
+      43.75,
+      100.0
+     ]
+    },
+    {
+     "n": 87,
+     "gr_positivo_pct": 88.51,
+     "gr_superior_0025_pct": 74.71,
+     "mediana_gr": 0.0562,
+     "mediana_rgb": [
+      44.0,
+      49.0,
+      52.0
+     ],
+     "rango_desplazamientos_medio_metro": [
+      71.26,
+      100.0
+     ]
+    },
+    {
+     "n": 26,
+     "gr_positivo_pct": 100.0,
+     "gr_superior_0025_pct": 80.77,
+     "mediana_gr": 0.0546,
+     "mediana_rgb": [
+      52.0,
+      58.0,
+      57.0
+     ],
+     "rango_desplazamientos_medio_metro": [
+      92.31,
+      100.0
+     ]
+    },
+    {
+     "n": 56,
+     "gr_positivo_pct": 51.79,
+     "gr_superior_0025_pct": 35.71,
+     "mediana_gr": 0.0079,
+     "mediana_rgb": [
+      49.5,
+      51.0,
+      53.5
+     ],
+     "rango_desplazamientos_medio_metro": [
+      25.0,
+      78.57
+     ]
+    },
+    {
+     "n": 95,
+     "gr_positivo_pct": 69.47,
+     "gr_superior_0025_pct": 18.95,
+     "mediana_gr": 0.0103,
+     "mediana_rgb": [
+      57.0,
+      59.0,
+      56.0
+     ],
+     "rango_desplazamientos_medio_metro": [
+      61.05,
+      82.11
+     ]
+    }
+   ],
+   "plano_uniforme": {
+    "n": 3882,
+    "gr_positivo_pct": 74.88,
+    "gr_superior_0025_pct": 50.33,
+    "mediana_gr": 0.0256,
+    "mediana_rgb": [
+     51.0,
+     55.0,
+     55.0
+    ],
+    "rango_desplazamientos_medio_metro": [
+     63.47,
+     81.58
+    ]
+   },
+   "bandas_altura": [
+    {
+     "n": 667,
+     "gr_positivo_pct": 77.66,
+     "gr_superior_0025_pct": 28.19,
+     "mediana_gr": 0.0132,
+     "mediana_rgb": [
+      53.0,
+      55.0,
+      56.0
+     ],
+     "rango_desplazamientos_medio_metro": [
+      61.47,
+      85.16
+     ]
+    },
+    {
+     "n": 1599,
+     "gr_positivo_pct": 67.85,
+     "gr_superior_0025_pct": 36.59,
+     "mediana_gr": 0.0112,
+     "mediana_rgb": [
+      56.0,
+      57.0,
+      57.0
+     ],
+     "rango_desplazamientos_medio_metro": [
+      54.03,
+      76.92
+     ]
+    },
+    {
+     "n": 1616,
+     "gr_positivo_pct": 80.69,
+     "gr_superior_0025_pct": 73.08,
+     "mediana_gr": 0.0588,
+     "mediana_rgb": [
+      46.0,
+      53.0,
+      53.0
+     ],
+     "rango_desplazamientos_medio_metro": [
+      72.15,
+      87.93
+     ]
+    }
+   ]
+  }
+ ]
+}

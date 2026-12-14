@@ -1,0 +1,1447 @@
+{
+  "280": {
+    "base_anterior_m": 49.34506,
+    "techo_anterior_m": 60.47818,
+    "suelo_perimetro_min_max_m": [
+      50.422,
+      52.84183
+    ],
+    "alero_min_max_m": [
+      59.99494,
+      61.57337
+    ],
+    "altura_libre_min_max_m": [
+      7.16602,
+      10.30128
+    ],
+    "area_comun_m2": [],
+    "lados_comunes_m": [
+      [
+        276,
+        7.354
+      ],
+      [
+        277,
+        1.582
+      ],
+      [
+        279,
+        3.071
+      ]
+    ],
+    "ajuste_y_reserva_juntos": {
+      "n": 178,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": -0.00274,
+      "error_abs_p50_p95_max_m": [
+        0.02802,
+        0.13445,
+        6.49747
+      ],
+      "a_20cm": 0.96629,
+      "inferiores_en_mas_de_1m": 3,
+      "superiores_en_mas_de_1m": 0
+    },
+    "pasada_superpuesta": {
+      "n": 203,
+      "fuente": [
+        7521
+      ],
+      "sesgo_mediano_m": 0.01951,
+      "error_abs_p50_p95_max_m": [
+        0.07738,
+        0.18275,
+        0.23373
+      ],
+      "a_20cm": 0.9803,
+      "inferiores_en_mas_de_1m": 0,
+      "superiores_en_mas_de_1m": 0
+    },
+    "bordes_clase_6": {
+      "n": 77,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": -1.29101,
+      "error_abs_p50_p95_max_m": [
+        1.29101,
+        5.55265,
+        6.57483
+      ],
+      "a_20cm": 0.42857,
+      "inferiores_en_mas_de_1m": 44,
+      "superiores_en_mas_de_1m": 0
+    },
+    "otras_clases": {
+      "n": 2,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": -7.06818,
+      "error_abs_p50_p95_max_m": [
+        7.06818,
+        7.09882,
+        7.10222
+      ],
+      "a_20cm": 0.0,
+      "inferiores_en_mas_de_1m": 2,
+      "superiores_en_mas_de_1m": 0
+    },
+    "distancia_al_eco_mas_cercano_en_perimetro_p50_p95_max_m": [
+      0.59768,
+      0.95068,
+      1.13333
+    ]
+  },
+  "442": {
+    "base_anterior_m": 37.094,
+    "techo_anterior_m": 48.58429,
+    "suelo_perimetro_min_max_m": [
+      38.1019,
+      41.22522
+    ],
+    "alero_min_max_m": [
+      47.31538,
+      48.69477
+    ],
+    "altura_libre_min_max_m": [
+      6.11441,
+      9.81393
+    ],
+    "area_comun_m2": [],
+    "lados_comunes_m": [
+      [
+        441,
+        4.391
+      ],
+      [
+        443,
+        12.753
+      ],
+      [
+        444,
+        12.782
+      ]
+    ],
+    "ajuste_y_reserva_juntos": {
+      "n": 363,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": 0.00058,
+      "error_abs_p50_p95_max_m": [
+        0.02464,
+        0.08624,
+        4.2652
+      ],
+      "a_20cm": 0.98623,
+      "inferiores_en_mas_de_1m": 1,
+      "superiores_en_mas_de_1m": 3
+    },
+    "pasada_superpuesta": {
+      "n": 428,
+      "fuente": [
+        7521
+      ],
+      "sesgo_mediano_m": -0.08106,
+      "error_abs_p50_p95_max_m": [
+        0.10685,
+        0.18942,
+        2.53235
+      ],
+      "a_20cm": 0.95327,
+      "inferiores_en_mas_de_1m": 8,
+      "superiores_en_mas_de_1m": 5
+    },
+    "bordes_clase_6": {
+      "n": 50,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": 0.00359,
+      "error_abs_p50_p95_max_m": [
+        0.04827,
+        3.42633,
+        4.65119
+      ],
+      "a_20cm": 0.66,
+      "inferiores_en_mas_de_1m": 16,
+      "superiores_en_mas_de_1m": 1
+    },
+    "otras_clases": {
+      "n": 0
+    },
+    "distancia_al_eco_mas_cercano_en_perimetro_p50_p95_max_m": [
+      0.63626,
+      0.81222,
+      1.09878
+    ]
+  },
+  "444": {
+    "base_anterior_m": 38.716,
+    "techo_anterior_m": 46.81914,
+    "suelo_perimetro_min_max_m": [
+      39.71749,
+      41.73292
+    ],
+    "alero_min_max_m": [
+      46.39169,
+      47.36004
+    ],
+    "altura_libre_min_max_m": [
+      4.70069,
+      7.64254
+    ],
+    "area_comun_m2": [],
+    "lados_comunes_m": [
+      [
+        441,
+        2.56
+      ],
+      [
+        442,
+        12.782
+      ],
+      [
+        445,
+        3.84
+      ]
+    ],
+    "ajuste_y_reserva_juntos": {
+      "n": 149,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": -0.00249,
+      "error_abs_p50_p95_max_m": [
+        0.01356,
+        0.0493,
+        0.07085
+      ],
+      "a_20cm": 1.0,
+      "inferiores_en_mas_de_1m": 0,
+      "superiores_en_mas_de_1m": 0
+    },
+    "pasada_superpuesta": {
+      "n": 155,
+      "fuente": [
+        7521
+      ],
+      "sesgo_mediano_m": -0.10245,
+      "error_abs_p50_p95_max_m": [
+        0.10245,
+        0.14436,
+        0.16463
+      ],
+      "a_20cm": 1.0,
+      "inferiores_en_mas_de_1m": 0,
+      "superiores_en_mas_de_1m": 0
+    },
+    "bordes_clase_6": {
+      "n": 47,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": 0.01396,
+      "error_abs_p50_p95_max_m": [
+        0.02425,
+        0.12942,
+        2.91937
+      ],
+      "a_20cm": 0.97872,
+      "inferiores_en_mas_de_1m": 1,
+      "superiores_en_mas_de_1m": 0
+    },
+    "otras_clases": {
+      "n": 0
+    },
+    "distancia_al_eco_mas_cercano_en_perimetro_p50_p95_max_m": [
+      0.60697,
+      0.85997,
+      1.12012
+    ]
+  },
+  "479": {
+    "base_anterior_m": 48.246,
+    "techo_anterior_m": 62.56252,
+    "suelo_perimetro_min_max_m": [
+      49.0291,
+      53.21589
+    ],
+    "alero_min_max_m": [
+      60.58926,
+      62.17231
+    ],
+    "altura_libre_min_max_m": [
+      7.40151,
+      11.87692
+    ],
+    "area_comun_m2": [],
+    "lados_comunes_m": [
+      [
+        278,
+        2.683
+      ],
+      [
+        478,
+        3.499
+      ]
+    ],
+    "ajuste_y_reserva_juntos": {
+      "n": 175,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": 0.00203,
+      "error_abs_p50_p95_max_m": [
+        0.01883,
+        0.12255,
+        4.87867
+      ],
+      "a_20cm": 0.96571,
+      "inferiores_en_mas_de_1m": 3,
+      "superiores_en_mas_de_1m": 1
+    },
+    "pasada_superpuesta": {
+      "n": 203,
+      "fuente": [
+        7521
+      ],
+      "sesgo_mediano_m": -0.02854,
+      "error_abs_p50_p95_max_m": [
+        0.0334,
+        0.08772,
+        0.1533
+      ],
+      "a_20cm": 1.0,
+      "inferiores_en_mas_de_1m": 0,
+      "superiores_en_mas_de_1m": 0
+    },
+    "bordes_clase_6": {
+      "n": 40,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": 0.033,
+      "error_abs_p50_p95_max_m": [
+        0.05063,
+        4.866,
+        7.08432
+      ],
+      "a_20cm": 0.75,
+      "inferiores_en_mas_de_1m": 6,
+      "superiores_en_mas_de_1m": 0
+    },
+    "otras_clases": {
+      "n": 0
+    },
+    "distancia_al_eco_mas_cercano_en_perimetro_p50_p95_max_m": [
+      0.60622,
+      0.88978,
+      1.19985
+    ]
+  },
+  "480": {
+    "base_anterior_m": 50.99268,
+    "techo_anterior_m": 58.75691,
+    "suelo_perimetro_min_max_m": [
+      51.35343,
+      53.7158
+    ],
+    "alero_min_max_m": [
+      58.78446,
+      60.10212
+    ],
+    "altura_libre_min_max_m": [
+      5.29419,
+      8.10785
+    ],
+    "area_comun_m2": [],
+    "lados_comunes_m": [],
+    "ajuste_y_reserva_juntos": {
+      "n": 145,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": -0.00195,
+      "error_abs_p50_p95_max_m": [
+        0.01849,
+        0.07414,
+        0.22438
+      ],
+      "a_20cm": 0.9931,
+      "inferiores_en_mas_de_1m": 0,
+      "superiores_en_mas_de_1m": 0
+    },
+    "pasada_superpuesta": {
+      "n": 185,
+      "fuente": [
+        7521
+      ],
+      "sesgo_mediano_m": -0.03057,
+      "error_abs_p50_p95_max_m": [
+        0.03913,
+        0.08126,
+        7.99936
+      ],
+      "a_20cm": 0.98378,
+      "inferiores_en_mas_de_1m": 1,
+      "superiores_en_mas_de_1m": 0
+    },
+    "bordes_clase_6": {
+      "n": 28,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": 0.03989,
+      "error_abs_p50_p95_max_m": [
+        0.03989,
+        0.10978,
+        0.14347
+      ],
+      "a_20cm": 1.0,
+      "inferiores_en_mas_de_1m": 0,
+      "superiores_en_mas_de_1m": 0
+    },
+    "otras_clases": {
+      "n": 41,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": -3.37859,
+      "error_abs_p50_p95_max_m": [
+        3.37859,
+        5.48146,
+        5.49665
+      ],
+      "a_20cm": 0.07317,
+      "inferiores_en_mas_de_1m": 38,
+      "superiores_en_mas_de_1m": 0
+    },
+    "distancia_al_eco_mas_cercano_en_perimetro_p50_p95_max_m": [
+      0.60516,
+      0.97504,
+      1.11814
+    ]
+  },
+  "487": {
+    "base_anterior_m": 47.548,
+    "techo_anterior_m": 56.39907,
+    "suelo_perimetro_min_max_m": [
+      47.94075,
+      52.0654
+    ],
+    "alero_min_max_m": [
+      53.94168,
+      55.43406
+    ],
+    "altura_libre_min_max_m": [
+      1.97079,
+      6.24238
+    ],
+    "area_comun_m2": [],
+    "lados_comunes_m": [
+      [
+        472,
+        8.392
+      ]
+    ],
+    "ajuste_y_reserva_juntos": {
+      "n": 451,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": 0.00047,
+      "error_abs_p50_p95_max_m": [
+        0.01751,
+        0.05832,
+        5.63887
+      ],
+      "a_20cm": 0.9867,
+      "inferiores_en_mas_de_1m": 6,
+      "superiores_en_mas_de_1m": 0
+    },
+    "pasada_superpuesta": {
+      "n": 799,
+      "fuente": [
+        7521
+      ],
+      "sesgo_mediano_m": 0.02467,
+      "error_abs_p50_p95_max_m": [
+        0.05602,
+        0.12072,
+        5.5237
+      ],
+      "a_20cm": 0.98748,
+      "inferiores_en_mas_de_1m": 9,
+      "superiores_en_mas_de_1m": 0
+    },
+    "bordes_clase_6": {
+      "n": 101,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": -0.02516,
+      "error_abs_p50_p95_max_m": [
+        1.29699,
+        4.91298,
+        5.73825
+      ],
+      "a_20cm": 0.48515,
+      "inferiores_en_mas_de_1m": 50,
+      "superiores_en_mas_de_1m": 2
+    },
+    "otras_clases": {
+      "n": 2,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": -1.33555,
+      "error_abs_p50_p95_max_m": [
+        3.46078,
+        4.66278,
+        4.79633
+      ],
+      "a_20cm": 0.0,
+      "inferiores_en_mas_de_1m": 1,
+      "superiores_en_mas_de_1m": 1
+    },
+    "distancia_al_eco_mas_cercano_en_perimetro_p50_p95_max_m": [
+      0.57939,
+      0.88792,
+      1.0701
+    ]
+  },
+  "702": {
+    "base_anterior_m": 56.81902,
+    "techo_anterior_m": 68.76653,
+    "suelo_perimetro_min_max_m": [
+      57.55697,
+      63.2184
+    ],
+    "alero_min_max_m": [
+      64.46479,
+      67.84575
+    ],
+    "altura_libre_min_max_m": [
+      1.65929,
+      9.86321
+    ],
+    "area_comun_m2": [],
+    "lados_comunes_m": [
+      [
+        703,
+        9.072
+      ]
+    ],
+    "ajuste_y_reserva_juntos": {
+      "n": 544,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": 0.00176,
+      "error_abs_p50_p95_max_m": [
+        0.03191,
+        1.27604,
+        5.36911
+      ],
+      "a_20cm": 0.80882,
+      "inferiores_en_mas_de_1m": 29,
+      "superiores_en_mas_de_1m": 23
+    },
+    "pasada_superpuesta": {
+      "n": 4,
+      "fuente": [
+        7521
+      ],
+      "sesgo_mediano_m": -3.25569,
+      "error_abs_p50_p95_max_m": [
+        3.25569,
+        3.8345,
+        3.92985
+      ],
+      "a_20cm": 0.0,
+      "inferiores_en_mas_de_1m": 4,
+      "superiores_en_mas_de_1m": 0
+    },
+    "bordes_clase_6": {
+      "n": 104,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": -0.11836,
+      "error_abs_p50_p95_max_m": [
+        0.24122,
+        4.95627,
+        5.54655
+      ],
+      "a_20cm": 0.5,
+      "inferiores_en_mas_de_1m": 41,
+      "superiores_en_mas_de_1m": 2
+    },
+    "otras_clases": {
+      "n": 3,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": -5.74695,
+      "error_abs_p50_p95_max_m": [
+        5.74695,
+        5.84333,
+        5.85404
+      ],
+      "a_20cm": 0.0,
+      "inferiores_en_mas_de_1m": 2,
+      "superiores_en_mas_de_1m": 1
+    },
+    "distancia_al_eco_mas_cercano_en_perimetro_p50_p95_max_m": [
+      0.61186,
+      1.0607,
+      1.62781
+    ]
+  },
+  "703": {
+    "base_anterior_m": 56.74,
+    "techo_anterior_m": 68.44975,
+    "suelo_perimetro_min_max_m": [
+      57.19242,
+      62.35167
+    ],
+    "alero_min_max_m": [
+      63.89448,
+      66.38228
+    ],
+    "altura_libre_min_max_m": [
+      1.54305,
+      8.81791
+    ],
+    "area_comun_m2": [],
+    "lados_comunes_m": [
+      [
+        702,
+        9.072
+      ]
+    ],
+    "ajuste_y_reserva_juntos": {
+      "n": 300,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": 0.00395,
+      "error_abs_p50_p95_max_m": [
+        0.05329,
+        0.22212,
+        4.95685
+      ],
+      "a_20cm": 0.93667,
+      "inferiores_en_mas_de_1m": 13,
+      "superiores_en_mas_de_1m": 0
+    },
+    "pasada_superpuesta": {
+      "n": 6,
+      "fuente": [
+        7521
+      ],
+      "sesgo_mediano_m": -7.7487,
+      "error_abs_p50_p95_max_m": [
+        7.7487,
+        7.9999,
+        8.04196
+      ],
+      "a_20cm": 0.16667,
+      "inferiores_en_mas_de_1m": 5,
+      "superiores_en_mas_de_1m": 0
+    },
+    "bordes_clase_6": {
+      "n": 50,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": 0.13341,
+      "error_abs_p50_p95_max_m": [
+        0.18095,
+        1.99506,
+        6.09925
+      ],
+      "a_20cm": 0.64,
+      "inferiores_en_mas_de_1m": 7,
+      "superiores_en_mas_de_1m": 0
+    },
+    "otras_clases": {
+      "n": 3,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": -5.68781,
+      "error_abs_p50_p95_max_m": [
+        5.68781,
+        5.78223,
+        5.79272
+      ],
+      "a_20cm": 0.0,
+      "inferiores_en_mas_de_1m": 3,
+      "superiores_en_mas_de_1m": 0
+    },
+    "distancia_al_eco_mas_cercano_en_perimetro_p50_p95_max_m": [
+      0.64786,
+      1.14443,
+      1.75025
+    ]
+  },
+  "705": {
+    "base_anterior_m": 57.848,
+    "techo_anterior_m": 69.35739,
+    "suelo_perimetro_min_max_m": [
+      58.9398,
+      62.54055
+    ],
+    "alero_min_max_m": [
+      62.17525,
+      62.27991
+    ],
+    "altura_libre_min_max_m": [
+      -0.36435,
+      3.28972
+    ],
+    "area_comun_m2": [],
+    "lados_comunes_m": [
+      [
+        704,
+        2.876
+      ]
+    ],
+    "ajuste_y_reserva_juntos": {
+      "n": 246,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": 0.00553,
+      "error_abs_p50_p95_max_m": [
+        0.02044,
+        1.73247,
+        2.57178
+      ],
+      "a_20cm": 0.81707,
+      "inferiores_en_mas_de_1m": 0,
+      "superiores_en_mas_de_1m": 44
+    },
+    "pasada_superpuesta": {
+      "n": 407,
+      "fuente": [
+        7521
+      ],
+      "sesgo_mediano_m": 0.00713,
+      "error_abs_p50_p95_max_m": [
+        0.07648,
+        2.79145,
+        3.92195
+      ],
+      "a_20cm": 0.53563,
+      "inferiores_en_mas_de_1m": 50,
+      "superiores_en_mas_de_1m": 120
+    },
+    "bordes_clase_6": {
+      "n": 14,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": 1.25484,
+      "error_abs_p50_p95_max_m": [
+        1.25484,
+        2.53706,
+        2.54629
+      ],
+      "a_20cm": 0.5,
+      "inferiores_en_mas_de_1m": 0,
+      "superiores_en_mas_de_1m": 7
+    },
+    "otras_clases": {
+      "n": 139,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": 1.71946,
+      "error_abs_p50_p95_max_m": [
+        2.29143,
+        2.80156,
+        3.25904
+      ],
+      "a_20cm": 0.08633,
+      "inferiores_en_mas_de_1m": 24,
+      "superiores_en_mas_de_1m": 85
+    },
+    "distancia_al_eco_mas_cercano_en_perimetro_p50_p95_max_m": [
+      1.09418,
+      2.84955,
+      3.28647
+    ]
+  },
+  "726": {
+    "base_anterior_m": 51.498,
+    "techo_anterior_m": 57.55204,
+    "suelo_perimetro_min_max_m": [
+      52.09693,
+      57.88969
+    ],
+    "alero_min_max_m": [
+      63.25206,
+      65.18166
+    ],
+    "altura_libre_min_max_m": [
+      5.42742,
+      11.17216
+    ],
+    "area_comun_m2": [],
+    "lados_comunes_m": [
+      [
+        727,
+        9.575
+      ]
+    ],
+    "ajuste_y_reserva_juntos": {
+      "n": 295,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": -0.00183,
+      "error_abs_p50_p95_max_m": [
+        0.01815,
+        0.06952,
+        6.05529
+      ],
+      "a_20cm": 0.96949,
+      "inferiores_en_mas_de_1m": 9,
+      "superiores_en_mas_de_1m": 0
+    },
+    "pasada_superpuesta": {
+      "n": 526,
+      "fuente": [
+        7521
+      ],
+      "sesgo_mediano_m": 0.02696,
+      "error_abs_p50_p95_max_m": [
+        0.06641,
+        0.12737,
+        9.51585
+      ],
+      "a_20cm": 0.99049,
+      "inferiores_en_mas_de_1m": 4,
+      "superiores_en_mas_de_1m": 1
+    },
+    "bordes_clase_6": {
+      "n": 57,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": 0.02075,
+      "error_abs_p50_p95_max_m": [
+        0.03609,
+        2.09781,
+        6.09579
+      ],
+      "a_20cm": 0.75439,
+      "inferiores_en_mas_de_1m": 8,
+      "superiores_en_mas_de_1m": 6
+    },
+    "otras_clases": {
+      "n": 8,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": -5.63577,
+      "error_abs_p50_p95_max_m": [
+        5.63577,
+        5.97493,
+        6.12747
+      ],
+      "a_20cm": 0.0,
+      "inferiores_en_mas_de_1m": 8,
+      "superiores_en_mas_de_1m": 0
+    },
+    "distancia_al_eco_mas_cercano_en_perimetro_p50_p95_max_m": [
+      0.58324,
+      0.95289,
+      1.09753
+    ]
+  },
+  "727": {
+    "base_anterior_m": 49.148,
+    "techo_anterior_m": 58.8565,
+    "suelo_perimetro_min_max_m": [
+      50.07962,
+      56.77835
+    ],
+    "alero_min_max_m": [
+      63.19409,
+      65.14215
+    ],
+    "altura_libre_min_max_m": [
+      6.55093,
+      13.13631
+    ],
+    "area_comun_m2": [],
+    "lados_comunes_m": [
+      [
+        726,
+        9.575
+      ]
+    ],
+    "ajuste_y_reserva_juntos": {
+      "n": 555,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": -0.00224,
+      "error_abs_p50_p95_max_m": [
+        0.01923,
+        0.07189,
+        10.55697
+      ],
+      "a_20cm": 0.99459,
+      "inferiores_en_mas_de_1m": 3,
+      "superiores_en_mas_de_1m": 0
+    },
+    "pasada_superpuesta": {
+      "n": 1112,
+      "fuente": [
+        7521
+      ],
+      "sesgo_mediano_m": 0.01696,
+      "error_abs_p50_p95_max_m": [
+        0.05039,
+        0.15521,
+        10.58651
+      ],
+      "a_20cm": 0.95863,
+      "inferiores_en_mas_de_1m": 28,
+      "superiores_en_mas_de_1m": 18
+    },
+    "bordes_clase_6": {
+      "n": 75,
+      "fuente": [
+        7521,
+        7531
+      ],
+      "sesgo_mediano_m": 0.03591,
+      "error_abs_p50_p95_max_m": [
+        0.06765,
+        9.16192,
+        10.54303
+      ],
+      "a_20cm": 0.76,
+      "inferiores_en_mas_de_1m": 18,
+      "superiores_en_mas_de_1m": 0
+    },
+    "otras_clases": {
+      "n": 8,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": 2.13994,
+      "error_abs_p50_p95_max_m": [
+        2.18315,
+        9.62037,
+        10.76128
+      ],
+      "a_20cm": 0.0,
+      "inferiores_en_mas_de_1m": 2,
+      "superiores_en_mas_de_1m": 6
+    },
+    "distancia_al_eco_mas_cercano_en_perimetro_p50_p95_max_m": [
+      0.59014,
+      0.89596,
+      1.23668
+    ]
+  },
+  "731": {
+    "base_anterior_m": 54.8595,
+    "techo_anterior_m": 64.0775,
+    "suelo_perimetro_min_max_m": [
+      56.73723,
+      60.28327
+    ],
+    "alero_min_max_m": [
+      63.12399,
+      65.79293
+    ],
+    "altura_libre_min_max_m": [
+      3.44962,
+      8.78664
+    ],
+    "area_comun_m2": [],
+    "lados_comunes_m": [],
+    "ajuste_y_reserva_juntos": {
+      "n": 611,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": -0.02446,
+      "error_abs_p50_p95_max_m": [
+        0.0958,
+        0.27488,
+        5.62473
+      ],
+      "a_20cm": 0.77578,
+      "inferiores_en_mas_de_1m": 4,
+      "superiores_en_mas_de_1m": 0
+    },
+    "pasada_superpuesta": {
+      "n": 674,
+      "fuente": [
+        7521
+      ],
+      "sesgo_mediano_m": -0.07187,
+      "error_abs_p50_p95_max_m": [
+        0.10455,
+        0.32909,
+        6.43763
+      ],
+      "a_20cm": 0.72552,
+      "inferiores_en_mas_de_1m": 1,
+      "superiores_en_mas_de_1m": 0
+    },
+    "bordes_clase_6": {
+      "n": 94,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": -0.08021,
+      "error_abs_p50_p95_max_m": [
+        0.13598,
+        4.90539,
+        6.66632
+      ],
+      "a_20cm": 0.62766,
+      "inferiores_en_mas_de_1m": 27,
+      "superiores_en_mas_de_1m": 0
+    },
+    "otras_clases": {
+      "n": 1,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": -3.50827,
+      "error_abs_p50_p95_max_m": [
+        3.50827,
+        3.50827,
+        3.50827
+      ],
+      "a_20cm": 0.0,
+      "inferiores_en_mas_de_1m": 1,
+      "superiores_en_mas_de_1m": 0
+    },
+    "distancia_al_eco_mas_cercano_en_perimetro_p50_p95_max_m": [
+      0.58546,
+      1.13618,
+      1.80391
+    ]
+  },
+  "732": {
+    "base_anterior_m": 59.15737,
+    "techo_anterior_m": 70.94917,
+    "suelo_perimetro_min_max_m": [
+      60.31433,
+      65.15569
+    ],
+    "alero_min_max_m": [
+      70.26133,
+      70.7689
+    ],
+    "altura_libre_min_max_m": [
+      5.1906,
+      9.9567
+    ],
+    "area_comun_m2": [],
+    "lados_comunes_m": [],
+    "ajuste_y_reserva_juntos": {
+      "n": 1272,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": 0.00037,
+      "error_abs_p50_p95_max_m": [
+        0.01874,
+        0.06656,
+        9.44848
+      ],
+      "a_20cm": 0.98899,
+      "inferiores_en_mas_de_1m": 1,
+      "superiores_en_mas_de_1m": 11
+    },
+    "pasada_superpuesta": {
+      "n": 1914,
+      "fuente": [
+        7521
+      ],
+      "sesgo_mediano_m": -0.00353,
+      "error_abs_p50_p95_max_m": [
+        0.04441,
+        0.11623,
+        9.64935
+      ],
+      "a_20cm": 0.96029,
+      "inferiores_en_mas_de_1m": 50,
+      "superiores_en_mas_de_1m": 23
+    },
+    "bordes_clase_6": {
+      "n": 105,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": 0.02013,
+      "error_abs_p50_p95_max_m": [
+        0.02472,
+        2.40133,
+        9.61974
+      ],
+      "a_20cm": 0.94286,
+      "inferiores_en_mas_de_1m": 6,
+      "superiores_en_mas_de_1m": 0
+    },
+    "otras_clases": {
+      "n": 2,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": 2.0893,
+      "error_abs_p50_p95_max_m": [
+        2.0893,
+        2.09282,
+        2.09321
+      ],
+      "a_20cm": 0.0,
+      "inferiores_en_mas_de_1m": 0,
+      "superiores_en_mas_de_1m": 2
+    },
+    "distancia_al_eco_mas_cercano_en_perimetro_p50_p95_max_m": [
+      0.57992,
+      0.82374,
+      0.98907
+    ]
+  },
+  "733": {
+    "base_anterior_m": 58.788,
+    "techo_anterior_m": 69.772,
+    "suelo_perimetro_min_max_m": [
+      59.66373,
+      68.89964
+    ],
+    "alero_min_max_m": [
+      69.53158,
+      74.23779
+    ],
+    "altura_libre_min_max_m": [
+      1.32179,
+      11.50634
+    ],
+    "area_comun_m2": [],
+    "lados_comunes_m": [
+      [
+        737,
+        4.07
+      ]
+    ],
+    "ajuste_y_reserva_juntos": {
+      "n": 4684,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": 0.01776,
+      "error_abs_p50_p95_max_m": [
+        0.21116,
+        1.42472,
+        4.83093
+      ],
+      "a_20cm": 0.4936,
+      "inferiores_en_mas_de_1m": 144,
+      "superiores_en_mas_de_1m": 610
+    },
+    "pasada_superpuesta": {
+      "n": 5867,
+      "fuente": [
+        7521
+      ],
+      "sesgo_mediano_m": 0.00189,
+      "error_abs_p50_p95_max_m": [
+        0.24506,
+        1.6629,
+        9.31804
+      ],
+      "a_20cm": 0.4735,
+      "inferiores_en_mas_de_1m": 233,
+      "superiores_en_mas_de_1m": 945
+    },
+    "bordes_clase_6": {
+      "n": 383,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": -0.33139,
+      "error_abs_p50_p95_max_m": [
+        0.96935,
+        4.29605,
+        4.78787
+      ],
+      "a_20cm": 0.2376,
+      "inferiores_en_mas_de_1m": 153,
+      "superiores_en_mas_de_1m": 34
+    },
+    "otras_clases": {
+      "n": 94,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": 3.69035,
+      "error_abs_p50_p95_max_m": [
+        3.69035,
+        5.54542,
+        6.16958
+      ],
+      "a_20cm": 0.0,
+      "inferiores_en_mas_de_1m": 22,
+      "superiores_en_mas_de_1m": 72
+    },
+    "distancia_al_eco_mas_cercano_en_perimetro_p50_p95_max_m": [
+      1.52238,
+      4.83304,
+      6.18189
+    ]
+  },
+  "744": {
+    "base_anterior_m": 59.376,
+    "techo_anterior_m": 70.64468,
+    "suelo_perimetro_min_max_m": [
+      60.18727,
+      64.96045
+    ],
+    "alero_min_max_m": [
+      69.97411,
+      71.72597
+    ],
+    "altura_libre_min_max_m": [
+      5.05553,
+      10.53337
+    ],
+    "area_comun_m2": [],
+    "lados_comunes_m": [
+      [
+        743,
+        2.328
+      ],
+      [
+        745,
+        5.294
+      ],
+      [
+        746,
+        2.894
+      ]
+    ],
+    "ajuste_y_reserva_juntos": {
+      "n": 412,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": -0.00397,
+      "error_abs_p50_p95_max_m": [
+        0.0329,
+        5.68503,
+        9.6432
+      ],
+      "a_20cm": 0.91748,
+      "inferiores_en_mas_de_1m": 31,
+      "superiores_en_mas_de_1m": 1
+    },
+    "pasada_superpuesta": {
+      "n": 292,
+      "fuente": [
+        7521
+      ],
+      "sesgo_mediano_m": -0.00905,
+      "error_abs_p50_p95_max_m": [
+        0.03016,
+        0.10455,
+        2.25313
+      ],
+      "a_20cm": 0.98288,
+      "inferiores_en_mas_de_1m": 0,
+      "superiores_en_mas_de_1m": 3
+    },
+    "bordes_clase_6": {
+      "n": 78,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": 0.02124,
+      "error_abs_p50_p95_max_m": [
+        0.091,
+        7.35547,
+        9.71426
+      ],
+      "a_20cm": 0.70513,
+      "inferiores_en_mas_de_1m": 20,
+      "superiores_en_mas_de_1m": 0
+    },
+    "otras_clases": {
+      "n": 10,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": -3.88301,
+      "error_abs_p50_p95_max_m": [
+        6.09098,
+        10.03013,
+        10.04092
+      ],
+      "a_20cm": 0.0,
+      "inferiores_en_mas_de_1m": 5,
+      "superiores_en_mas_de_1m": 5
+    },
+    "distancia_al_eco_mas_cercano_en_perimetro_p50_p95_max_m": [
+      0.61144,
+      0.87299,
+      1.17961
+    ]
+  },
+  "779": {
+    "base_anterior_m": 60.91,
+    "techo_anterior_m": 73.25167,
+    "suelo_perimetro_min_max_m": [
+      61.8055,
+      67.16787
+    ],
+    "alero_min_max_m": [
+      70.09043,
+      73.04857
+    ],
+    "altura_libre_min_max_m": [
+      5.88069,
+      8.81199
+    ],
+    "area_comun_m2": [],
+    "lados_comunes_m": [
+      [
+        767,
+        2.805
+      ],
+      [
+        778,
+        5.396
+      ]
+    ],
+    "ajuste_y_reserva_juntos": {
+      "n": 80,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": 0.00068,
+      "error_abs_p50_p95_max_m": [
+        0.02237,
+        0.13878,
+        0.28171
+      ],
+      "a_20cm": 0.9875,
+      "inferiores_en_mas_de_1m": 0,
+      "superiores_en_mas_de_1m": 0
+    },
+    "pasada_superpuesta": {
+      "n": 0
+    },
+    "bordes_clase_6": {
+      "n": 4,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": -0.00837,
+      "error_abs_p50_p95_max_m": [
+        0.01885,
+        0.04901,
+        0.05402
+      ],
+      "a_20cm": 1.0,
+      "inferiores_en_mas_de_1m": 0,
+      "superiores_en_mas_de_1m": 0
+    },
+    "otras_clases": {
+      "n": 88,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": 0.55398,
+      "error_abs_p50_p95_max_m": [
+        0.56364,
+        1.20122,
+        7.42115
+      ],
+      "a_20cm": 0.20455,
+      "inferiores_en_mas_de_1m": 1,
+      "superiores_en_mas_de_1m": 11
+    },
+    "distancia_al_eco_mas_cercano_en_perimetro_p50_p95_max_m": [
+      1.87717,
+      3.53805,
+      3.93862
+    ]
+  },
+  "781": {
+    "base_anterior_m": 63.252,
+    "techo_anterior_m": 75.10286,
+    "suelo_perimetro_min_max_m": [
+      64.322,
+      67.25833
+    ],
+    "alero_min_max_m": [
+      68.71078,
+      70.30017
+    ],
+    "altura_libre_min_max_m": [
+      2.76838,
+      5.35945
+    ],
+    "area_comun_m2": [],
+    "lados_comunes_m": [],
+    "ajuste_y_reserva_juntos": {
+      "n": 61,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": 0.00305,
+      "error_abs_p50_p95_max_m": [
+        0.0204,
+        0.06049,
+        0.11353
+      ],
+      "a_20cm": 1.0,
+      "inferiores_en_mas_de_1m": 0,
+      "superiores_en_mas_de_1m": 0
+    },
+    "pasada_superpuesta": {
+      "n": 0
+    },
+    "bordes_clase_6": {
+      "n": 22,
+      "fuente": [
+        7531
+      ],
+      "sesgo_mediano_m": 0.05155,
+      "error_abs_p50_p95_max_m": [
+        0.05155,
+        2.12381,
+        2.25294
+      ],
+      "a_20cm": 0.77273,
+      "inferiores_en_mas_de_1m": 0,
+      "superiores_en_mas_de_1m": 5
+    },
+    "otras_clases": {
+      "n": 0
+    },
+    "distancia_al_eco_mas_cercano_en_perimetro_p50_p95_max_m": [
+      0.57489,
+      0.92598,
+      1.13323
+    ]
+  }
+}

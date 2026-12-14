@@ -1,0 +1,61 @@
+{
+  "antes": {
+    "caras": 48,
+    "materiales": {
+      "Metal": 48
+    },
+    "z_extremos_m": [
+      79.473885,
+      82.773476
+    ]
+  },
+  "despues": {
+    "caras": 152,
+    "materiales": {
+      "Metal": 124,
+      "Cristal": 28
+    },
+    "z_extremos_m": [
+      79.514999,
+      83.212997
+    ]
+  },
+  "iguales": 22044,
+  "propuesta_y_activa_mismos_triangulos": true,
+  "anclajes": [
+    {
+      "abscisa_m": 0.314,
+      "frente_m": 0.674,
+      "z_local_m": 82.089,
+      "extremo_m": 1.136,
+      "perfiles": 8,
+      "distancia_max_cara_inicial_al_eje_mm": 10.167
+    },
+    {
+      "abscisa_m": 3.235,
+      "frente_m": 0.674,
+      "z_local_m": 82.089,
+      "extremo_m": 1.246,
+      "perfiles": 8,
+      "distancia_max_cara_inicial_al_eje_mm": 10.136
+    },
+    {
+      "abscisa_m": 1.11,
+      "frente_m": 0.457,
+      "z_local_m": 79.528,
+      "extremo_m": 0.923,
+      "perfiles": 8,
+      "distancia_max_cara_inicial_al_eje_mm": 10.164
+    }
+  ],
+  "sha256": {
+    "Herrajes_A.glb": "596f93eac7016d3d6dc5b3aed46480a9c0961c2ded79d788ae7ad0999364414a",
+    "Herrajes_B.glb": "0648f75155a6e19d357aa86c214a884927c5e713c61931cec74e215d7f03ffb1",
+    "Bajada_ensayo.glb": "2bd0ce1e4a5a2fdfee73ded55bb4f1f54a7229391ea0bd09bbda6803c04869e5",
+    "Bajada_ensayo.blend": "d131960525aefbf158d2084bdab6ecfb122ae3a916209cb50d46bb001ab6575b",
+    "mobiliario_bajada.json": "c3e48dfaf3abe5833d01990b7388959470d22096d6555682cde75ebe71751de0",
+    "modelo_bajada.py": "83d298cd79d369845596991381b994afae4d1470305fb23de9eb7da280d184f4",
+    "previo.py.txt": "d4898b72138dd6d64e52efd6386ccd5000859432e63c985fd32237249ec3ab77",
+    "estudiar.py": "751d64bcda2bea01b72ffd97e6bf23a176473abf106ae9ef051c29779bc2c75a"
+  }
+}

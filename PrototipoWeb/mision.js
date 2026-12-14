@@ -23,11 +23,19 @@ const cambios = {
   publica:[360,1080,14,1,'Inés ofrece un porte con adelanto'],
   privada:[420,1020,12,2,'Un viaje pendiente para Sol'],
   silencio:[510,660,3,7,'Martín busca un porte para mañana'],
+  recuperacion:[450,840,8,4,'Un viaje pendiente para Sol'],
   abierta:[360,1140,5,3,'Inés promete adelanto si vuelven los dos sacos']
 };
+// Solo la fecha registrada al descargar el último saco permite avanzar la hornada.
+// Las copias anteriores sin fecha conservan el estado conocido del puesto.
+function fasePuesto(s) {
+  if (s.reparacionTardia && s.diaDevolucionTardia!=null && s.dia>s.diaDevolucionTardia)
+    return 'recuperacion';
+  return s.resolucion;
+}
 function turno(s,id) {
   const p = personas[id];
-  if (id === 'ines') return cambios[s.resolucion].slice(0,2);
+  if (id === 'ines') return cambios[fasePuesto(s)].slice(0,2);
   if (id === 'martin' && s.resolucion === 'publica') return [480,660];
   return [p.inicio,p.fin];
 }
@@ -46,7 +54,7 @@ export function nueva(){
       ReconoceFalta:false, AcusacionFallida:false, OfertaSol:false
     },
     sacos:{S1:'corral',S2:'corral'}, ramal:false, ovejas:[],
-    resolucion:'abierta', diaDesenlace:null, pacto:false, reparacionTardia:false,
+    resolucion:'abierta', diaDesenlace:null, pacto:false, reparacionTardia:false, diaDevolucionTardia:null,
     deuda:{martin:1,elvira:0,acreedor:'sol'}, adelanto:'ofrecido', trabajo:null,
     permiso:false, intrusion:false, testigos:[], recuerdos:{}, visitaNocturna:[],
     confianza:Object.fromEntries(vecinos.map(id => [id,0])),
@@ -95,6 +103,9 @@ export function validar(s){
   if (s.resolucion==='privada' && (!s.pacto || entregados!==2)) return false;
   if (s.pacto && (!s.hechos.Confesion || !['abierta','privada'].includes(s.resolucion))) return false;
   if (s.reparacionTardia && s.resolucion!=='silencio') return false;
+  const diaDev=s.diaDevolucionTardia;
+  if (diaDev!=null && (!Number.isSafeInteger(diaDev) || !s.reparacionTardia ||
+      entregados!==2 || diaDev<=s.diaDesenlace || diaDev>s.dia)) return false;
   if (s.resolucion==='silencio' && s.adelanto!=='cancelado') return false;
   if (!s.pacto && !s.reparacionTardia && s.resolucion!=='publica' && en(s,'corral').length!==2) return false;
   if (s.deuda.elvira!==Number(s.pacto || s.reparacionTardia) ||
@@ -134,7 +145,7 @@ export function mundo(s){
   // El paso de una noche aplaza la decisión sin firmar ni cancelar nada.
   const demora=libres(s) && s.dia>1;
   const [inicio,fin,pan,cola,oferta]=demora ?
-    [360,1140,4,4,'Inés espera todavía el trigo para poder fiarte'] : cambios[s.resolucion];
+    [360,1140,4,4,'Inés espera todavía el trigo para poder fiarte'] : cambios[fasePuesto(s)];
   const abierto=presente(s,'ines'), activos=vecinos.filter(id=>presente(s,id));
   const tareas=Object.fromEntries(activos.map(id=>[id,personas[id].tarea]));
   if (s.resolucion==='publica' && activos.includes('martin')) tareas.martin='Buscar trabajo fuera de la villa';
@@ -165,10 +176,12 @@ function saludo(s,id) {
   let t=p[s.resolucion] || p.saludo;
   if (s.resolucion==='publica' && id==='sancha' && f.Testigo)
     t='Ayer di mi nombre ante Lope. Hoy he visto pasar de largo al que solía comprarme la lana. ¿Sabes de alguien que la quiera?';
-  if (s.reparacionTardia && id==='martin')
-    t=en(s,'horno').length===2?'Ya están en el horno. Queda tu porte y el pan que faltó.':'Sol ha soltado la prenda. Lleva ambos al Trigo. La hornada de hoy se perdió.';
-  if (s.reparacionTardia && id==='sol') t='Queda apalabrado el viaje de mañana. Haz llegar el trigo a Inés.';
-  if (s.reparacionTardia && id==='domingo') t='Los seis de ayer están molidos. Para la carga que venga ahora hará falta otra jornada.';
+  if (s.reparacionTardia){
+    if (en(s,'horno').length===2) t=fasePuesto(s)==='recuperacion'?p.recuperacion:p.devuelta;
+    else if (id==='martin') t='Sol ha soltado la prenda. Lleva al Trigo lo que falta. Aquella hornada se perdió.';
+    else if (id==='sol') t='Queda apalabrado tu viaje. Haz llegar el trigo a Inés.';
+    else if (id==='domingo') t='Los seis primeros están molidos. Para la carga que venga ahora hará falta otra jornada.';
+  }
   if (sinResolver(s)){
     if (id==='martin' && f.Confesion) t=s.pacto?'Te debo el jornal. Lleva los dos al puesto del Trigo, hermana.':'¿Has hablado con Sol? Si aún quiere su viaje, quizá acepte tu palabra.';
     if (id==='domingo' && f.AroAusente && !f.ReconoceFalta) t='Has visto lo del aro, entonces. Pregúntame por qué calló la rueda.';
@@ -286,8 +299,15 @@ function menu(s,id,ctx){
         s.sacos[k]=cargar?'mula':'horno';
         f.MarcaCorral=true;
         if (en(s,'horno').length===2){
-          if (s.reparacionTardia) return {texto:'Llegaron ambos para la próxima hornada. La cola de hoy y el adelanto perdido quedan en la memoria del Trigo.'};
-          return {...resolver(s,'privada'),texto:'Inés recibe el segundo saco. Al alba hay pan y Martín conserva el porte. Sol aguarda el viaje que le debes.'};
+          if (s.reparacionTardia) {
+            s.diaDevolucionTardia=s.dia;
+            return {texto:'Llegaron ambos para la próxima hornada. La cola de hoy y el adelanto perdido quedan en la memoria del Trigo.'};
+          }
+          // «activo» refleja el turno al depositar el saco, antes del salto al alba.
+          const textoEntrega=activo
+            ? 'Inés recibió el segundo saco. Ya hay pan y Martín conserva el porte. Sol aguarda el viaje que le debes.'
+            : 'Dejaste el segundo saco en el puesto. Inés recogió el trigo al alba. Martín conserva el porte. Sol aguarda el viaje que le debes.';
+          return {...resolver(s,'privada'),texto:textoEntrega};
         }
         if (cargar && en(s,'mula').length===2)
           return {texto:'Los dos van bien sujetos. Lleva la mula al puesto de Inés en la Plaza del Trigo.'};
@@ -453,7 +473,12 @@ export function diario(s) {
     if (s.resolucion==='publica') dicho.push('Lope restituyó los sacos. Martín perdió el próximo porte.'+(f.Testigo?' Sancha perdió un cliente.':''));
     if (s.resolucion==='privada') dicho.push('Inés recibió ambos sacos. Martín conservó el porte.');
     if (s.resolucion==='silencio') {
-      visto.push('Callé. Hay menos pan y perdí el adelanto.');
+      if (s.reparacionTardia && en(s,'horno').length===2) {
+        visto.push(fasePuesto(s)==='recuperacion'?'Callé.':'Callé y perdí el adelanto.');
+        visto.push(s.diaDevolucionTardia==null?'Los dos sacos llegaron al horno. Falta la fecha de devolución.':
+          fasePuesto(s)==='recuperacion'?'La devolución tardía alivió la cola. El adelanto se perdió.':
+          'Los dos sacos llegaron tarde para esta hornada.');
+      } else visto.push('Callé. Hay menos pan y perdí el adelanto.');
       if (!s.reparacionTardia) falta.push('Todavía puedo ofrecer un viaje a Martín.');
     }
     if (s.deuda.elvira){

@@ -1,0 +1,406 @@
+{
+  "parte": [
+    815,
+    817
+  ],
+  "origen_ejes_lona": [
+    46.78,
+    12.55
+  ],
+  "tangente": [
+    0.5820967414502993,
+    -0.8131195383170566
+  ],
+  "normal_exterior": [
+    -0.8131195383170566,
+    -0.5820967414502993
+  ],
+  "vuelo": "13/09/2025 · 437-4572 y 437-4573",
+  "referencia": "DGC 40227, contraste visual exterior de Barbacana 2, 14/04/2015. Sin redistribuir la imagen ni las inscripciones. Comprobación de la mancha clara de la lona en la ortofoto expedita de 2025.",
+  "lona": {
+    "plano_local": [
+      82.12542616,
+      0.03547056,
+      -0.4117173
+    ],
+    "convencion": "Z=a+b(u−7,5)+c·w. u desde (46,78 12,55), w perpendicular hacia la calle.",
+    "residuo_ajuste_m": {
+      "n": 42,
+      "min_p05_p50_p95_max_m": [
+        0.00363,
+        0.00434,
+        0.0325,
+        0.08114,
+        0.12588
+      ]
+    },
+    "residuo_cinco_bandas_m": {
+      "n": 42,
+      "min_p05_p50_p95_max_m": [
+        0.00057,
+        0.00394,
+        0.02981,
+        0.08843,
+        0.12555
+      ]
+    },
+    "u_observado_m": {
+      "n": 42,
+      "min_p05_p50_p95_max_m": [
+        5.60278,
+        5.85288,
+        7.87421,
+        9.65442,
+        9.78809
+      ]
+    },
+    "w_observado_m": {
+      "n": 42,
+      "min_p05_p50_p95_max_m": [
+        0.49619,
+        0.56484,
+        1.28153,
+        2.06847,
+        2.11041
+      ]
+    },
+    "z_observada_local": {
+      "n": 42,
+      "min_p05_p50_p95_max_m": [
+        81.264,
+        81.28665,
+        81.6085,
+        81.89505,
+        81.916
+      ]
+    },
+    "primera_proyeccion_m": 1.11,
+    "proyeccion_actual_m": 2.11,
+    "z_anterior_intrados_cerca_lejos": [
+      82.5176,
+      82.0566
+    ],
+    "residuo_plano_anterior_extrapolado_m": {
+      "n": 42,
+      "min_p05_p50_p95_max_m": [
+        0.26763,
+        0.2792,
+        0.37169,
+        0.47914,
+        0.52648
+      ]
+    },
+    "esquinas_uw": [
+      [
+        5.58,
+        0.073
+      ],
+      [
+        9.81,
+        0.073
+      ],
+      [
+        9.81,
+        2.11
+      ],
+      [
+        5.58,
+        2.11
+      ]
+    ],
+    "esquinas_xyz": [
+      [
+        49.968742,
+        7.9703,
+        82.027267
+      ],
+      [
+        52.431011,
+        4.530804,
+        82.177308
+      ],
+      [
+        50.774687,
+        3.345073,
+        81.33864
+      ],
+      [
+        48.312418,
+        6.784569,
+        81.188599
+      ]
+    ],
+    "distancia_eje_m": 0.916328,
+    "retornos_suelo_bajo_lona": 8,
+    "galibo_minimo_conservador_m": 2.001599,
+    "altura_libre_en_ocho_retornos_bajos_m": {
+      "n": 8,
+      "min_p05_p50_p95_max_m": [
+        3.48011,
+        3.49387,
+        3.6307,
+        4.02533,
+        4.09746
+      ]
+    }
+  },
+  "lateral_817": {
+    "x_en_funcion_de_y": [
+      50.60547455,
+      -0.06399748
+    ],
+    "residuo_lateral": {
+      "n": 23,
+      "min_p05_p50_p95_max_m": [
+        0.04034,
+        0.05146,
+        0.10265,
+        0.14152,
+        0.14426
+      ]
+    },
+    "cota_superior_terreno": {
+      "n": 19,
+      "min_p05_p50_p95_max_m": [
+        78.833,
+        78.8366,
+        78.892,
+        78.9406,
+        78.946
+      ]
+    },
+    "cota_inferior_terreno": {
+      "n": 13,
+      "min_p05_p50_p95_max_m": [
+        77.856,
+        77.8698,
+        77.971,
+        78.0772,
+        78.094
+      ]
+    },
+    "eco_sobre_coronacion_z": {
+      "n": 4,
+      "min_p05_p50_p95_max_m": [
+        79.612,
+        79.61605,
+        79.7225,
+        79.80855,
+        79.809
+      ]
+    }
+  },
+  "planta": [
+    [
+      50.063375,
+      7.853571
+    ],
+    [
+      49.69,
+      7.16
+    ],
+    [
+      49.61,
+      6.12
+    ],
+    [
+      49.92,
+      4.9
+    ],
+    [
+      50.37,
+      3.98
+    ],
+    [
+      50.46,
+      2.01
+    ],
+    [
+      52.45,
+      2.01
+    ],
+    [
+      52.45,
+      4.435
+    ],
+    [
+      52.455792,
+      4.51165
+    ]
+  ],
+  "recorrido_murete": [
+    [
+      50.063375,
+      7.853571
+    ],
+    [
+      49.69,
+      7.16
+    ],
+    [
+      49.61,
+      6.12
+    ],
+    [
+      49.92,
+      4.9
+    ],
+    [
+      50.37,
+      3.98
+    ],
+    [
+      50.46,
+      2.01
+    ]
+  ],
+  "area_m2": 10.12397,
+  "distancia_eje_m": 1.235457,
+  "huellas_solapadas_m2": 0.0,
+  "rasante_en_vertices": [
+    77.363515,
+    77.4574,
+    77.5956,
+    77.7148,
+    77.870757,
+    78.044695,
+    78.9286,
+    78.8439,
+    78.830543
+  ],
+  "observaciones_c2_en_planta": {
+    "n": 10,
+    "min_p05_p50_p95_max_m": [
+      78.837,
+      78.8532,
+      78.917,
+      78.93865,
+      78.94
+    ]
+  },
+  "c2_bajos_en_planta": 0,
+  "actor_mas_cercano": [
+    16.64399591444314,
+    "yusuf"
+  ],
+  "aviso": "La diferencia de cota acredita dos niveles en el tramo leído. La sombra de la lona deja sin control la mayor parte del tablero. Límite de colisión, alzado del muro y barandilla de ensayo. No se confirma acceso público.",
+  "base_nube_sha256": "91988354e39fd8ca79e2304aa1fc19d9b423c1566d20953c25550481db9a2489",
+  "credito": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Dirección General del Catastro, 40227, producto derivado sin carácter oficial.",
+  "contorno_borde_bajo": [
+    [
+      50.46,
+      2.01
+    ],
+    [
+      50.572,
+      0.53
+    ],
+    [
+      50.827,
+      0.53
+    ],
+    [
+      50.715,
+      2.01
+    ]
+  ],
+  "distancia_eje_borde_bajo_m": 0.906002,
+  "holgura_horizontal_mula_m": 0.336002,
+  "panos_cerrados": [
+    [
+      [
+        50.063375,
+        7.853571
+      ],
+      [
+        49.69,
+        7.16
+      ],
+      [
+        49.61,
+        6.12
+      ],
+      [
+        49.92,
+        4.9
+      ],
+      [
+        50.37,
+        3.98
+      ],
+      [
+        52.45,
+        4.435
+      ],
+      [
+        52.455792,
+        4.51165
+      ]
+    ],
+    [
+      [
+        50.37,
+        3.98
+      ],
+      [
+        50.46,
+        2.01
+      ],
+      [
+        52.45,
+        2.01
+      ],
+      [
+        52.45,
+        4.435
+      ]
+    ]
+  ],
+  "cambio_apoyos": [
+    {
+      "ancla": [
+        50.063375,
+        7.853571
+      ],
+      "cota_anterior_m": 77.363515,
+      "cota_nueva_m": 77.363515,
+      "alto_anterior_m": 2.4535,
+      "cota_absoluta_local_conservada_m": 79.817,
+      "alto_nuevo_m": 2.4535
+    },
+    {
+      "ancla": [
+        50.37,
+        3.98
+      ],
+      "cota_anterior_m": 77.8712,
+      "cota_nueva_m": 77.870757,
+      "alto_anterior_m": 1.9458,
+      "cota_absoluta_local_conservada_m": 79.817,
+      "alto_nuevo_m": 1.94625
+    },
+    {
+      "ancla": [
+        50.46,
+        2.01
+      ],
+      "cota_anterior_m": 78.3646,
+      "cota_nueva_m": 78.044695,
+      "alto_anterior_m": 0.5874,
+      "cota_absoluta_local_conservada_m": 78.952,
+      "alto_nuevo_m": 0.9073
+    }
+  ],
+  "rasante_inicial_en_vertices": [
+    77.364,
+    77.457,
+    77.596,
+    77.715,
+    77.871,
+    78.365,
+    78.929,
+    78.844,
+    78.831
+  ],
+  "sha256_Pie0817": "3efed3f90f63fd686422fe0431459cbc285f58304f3c429de63cc8b53803ab81"
+}

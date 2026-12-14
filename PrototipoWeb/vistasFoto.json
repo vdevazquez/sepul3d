@@ -1,0 +1,127 @@
+[
+  {
+    "id": "F01",
+    "nombre": "Castillo y Casa del Regidor",
+    "archivo": "castillo",
+    "p": [
+      77.4137104,
+      -17.56473731
+    ],
+    "z": 80.90782277,
+    "orden_yzx": [
+      1.53143786,
+      0.0083376,
+      0.19943757
+    ],
+    "focal_px": 1375.9742,
+    "W": 960,
+    "H": 1242,
+    "cy": 621.0,
+    "autor": "Jl FilpoC",
+    "fecha": "2025-02-18",
+    "titulo": "Castillo de Fernán González, Sepúlveda",
+    "origen": "https://commons.wikimedia.org/wiki/File:Castillo_de_Fern%C3%A1n_Gonz%C3%A1lez,_Sep%C3%BAlveda.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "condiciones": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "id": "F02",
+    "nombre": "Frente norte de la Plaza de España",
+    "archivo": "norte",
+    "p": [
+      84.43096888,
+      -40.13245927
+    ],
+    "z": 80.42620456,
+    "orden_yzx": [
+      0.50554517,
+      -0.02189953,
+      0.18400523
+    ],
+    "focal_px": 632.3582,
+    "W": 960,
+    "H": 720,
+    "cy": 360.0,
+    "autor": "Rowanwindwhistler",
+    "fecha": "2012-08-18",
+    "titulo": "CañónDelRiaza20120818173534SAM 0819",
+    "origen": "https://commons.wikimedia.org/wiki/File:Ca%C3%B1%C3%B3nDelRiaza20120818173534SAM_0819.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "condiciones": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+    "id": "F03",
+    "nombre": "Cárcel de la Villa",
+    "archivo": "carcel",
+    "p": [
+      17.4872168,
+      -51.7072284
+    ],
+    "z": 79.253107,
+    "orden_yzx": [
+      -0.2846039,
+      -0.0158118,
+      0.2363415
+    ],
+    "focal_px": 924.5,
+    "W": 1280,
+    "H": 960,
+    "cy": 480.0,
+    "autor": "Benjamín Núñez González",
+    "fecha": "2016-07-02",
+    "titulo": "Vieja cárcel de Sepúlveda, Segovia, España, 2016 33",
+    "origen": "https://commons.wikimedia.org/wiki/File:Vieja_c%C3%A1rcel_de_Sep%C3%BAlveda,_Segovia,_Espa%C3%B1a,_2016_33.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "condiciones": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "id": "F04",
+    "nombre": "Puerta del Azogue",
+    "archivo": "azogue2025",
+    "p": [
+      10.748798,
+      70.103241
+    ],
+    "z": 77.895454,
+    "orden_yzx": [
+      1.2248836732051034,
+      0,
+      0
+    ],
+    "focal_px": 747.007726,
+    "W": 960,
+    "H": 1280,
+    "cy": 801.520647,
+    "autor": "Jl FilpoC",
+    "fecha": "2025-02-18",
+    "titulo": "Puerta del Azogue, Sepúlveda",
+    "origen": "https://commons.wikimedia.org/wiki/File:Puerta_del_Azogue,_Sep%C3%BAlveda.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "condiciones": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "id": "F05",
+    "nombre": "Casa consistorial",
+    "archivo": "casa",
+    "p": [
+      28.903737730514692,
+      -35.946784579418136
+    ],
+    "z": 79.11091490198538,
+    "orden_yzx": [
+      -2.6062158326959484,
+      -0.013648929019641856,
+      0.1570352092113431
+    ],
+    "focal_px": 850.5403008786845,
+    "W": 1280,
+    "H": 721,
+    "cy": 360.5,
+    "autor": "Rastrojo",
+    "fecha": "2025-10-11",
+    "titulo": "Casa consistorial de Sepúlveda",
+    "origen": "https://commons.wikimedia.org/wiki/File:Casa_consistorial_de_Sep%C3%BAlveda.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "condiciones": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+]

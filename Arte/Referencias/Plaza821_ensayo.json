@@ -1,0 +1,74 @@
+{
+  "origen": "EPSG:25830 trasladado. Metros Blender, glTF (x,z,−y).",
+  "referencia": "DGC 40227, Parte_0821. Vuelo LiDAR 13/09/2025. Interpretación de CañónDelRiaza20120818173534SAM 0819, Rowanwindwhistler, 18/08/2012. Commons CC BY-SA 3.0. Ver Fotografias.csv y LEEME.md. Estudio sujeto a medición.",
+  "sustituye_visual": [
+    821
+  ],
+  "colision": "Huella 0821. Sin acceso interior. Sin obstáculos exentos.",
+  "ancho_frente_m": 7.6,
+  "espesor_alzado_m": 0.34,
+  "ejes_desde_extremo_oeste_m": [
+    [
+      [
+        0.946,
+        0.983
+      ],
+      [
+        3.835,
+        1.619
+      ],
+      [
+        6.291,
+        0.779
+      ]
+    ],
+    [
+      [
+        1.824,
+        1.051
+      ],
+      [
+        3.927,
+        1.036
+      ],
+      [
+        6.081,
+        0.985
+      ]
+    ],
+    [
+      [
+        1.819,
+        1.081
+      ],
+      [
+        3.926,
+        1.05
+      ],
+      [
+        6.102,
+        1.041
+      ]
+    ],
+    [
+      [
+        1.783,
+        1.043
+      ],
+      [
+        3.876,
+        1.001
+      ],
+      [
+        6.066,
+        0.968
+      ]
+    ]
+  ],
+  "limites": "Lectura de 2012. Zócalo hacia la plaza y aperturas de planta baja parcialmente ocultas, requieren fotografía reciente. Testeros y trasera sin desarrollar. Sin nombres y sin extrapolar mobiliario al terreno.",
+  "malla": {
+    "triangulos": 12424,
+    "primitivas": 5,
+    "bytes": 1127400
+  }
+}

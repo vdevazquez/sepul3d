@@ -1,9 +1,10 @@
 {
   "version": 2,
+  "plano": 8,
   "s": {
     "version": 1,
     "dia": 2,
-    "minuto": 580.2946666666885,
+    "minuto": 580.3025000000218,
     "revision": 3,
     "escena": "calle",
     "hechos": {
@@ -33,6 +34,7 @@
     "diaDesenlace": 1,
     "pacto": false,
     "reparacionTardia": false,
+    "diaDevolucionTardia": null,
     "deuda": {
       "martin": 1,
       "elvira": 0,
@@ -60,29 +62,29 @@
     "historial": [
       {
         "dia": 1,
-        "minuto": 589.1855000000267,
+        "minuto": 589.3578333333601,
         "id": "cuenta",
         "accion": "aro"
       },
       {
         "dia": 1,
-        "minuto": 595.7576666666969,
+        "minuto": 596.0945000000304,
         "id": "lope",
         "accion": "acusar"
       },
       {
         "dia": 1,
-        "minuto": 595.7576666666969,
+        "minuto": 596.0945000000304,
         "id": "lope",
         "accion": "callar"
       }
     ]
   },
   "p": [
-    27.08957967720548,
-    -38.53704398581862
+    27.08573259604204,
+    -38.535839075467024
   ],
-  "a": -1.1786798716005045,
+  "a": -1.1748413491176857,
   "yaw": -0.64,
   "pitch": 0.48,
   "zoom": 5.35,
@@ -93,7 +95,7 @@
   "ma": 0.7570139249775771,
   "entry": -1,
   "lab": true,
-  "t": 204.36666666672144,
+  "t": 205.10000000005536,
   "trail": [],
   "sceneTime": 0
 }

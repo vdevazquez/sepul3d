@@ -1,0 +1,17 @@
+{
+  "tipo": "adoquin_plaza",
+  "w": 512,
+  "h": 512,
+  "periodo": 1.86,
+  "imagen_color": "Plaza.png",
+  "imagen_altura": "Altura_Plaza.png",
+  "color": "089ca8cfd49e01bf3619f066fea3bdbcc16a5471fd9327a9d1003e8469ea125f",
+  "altura": "05047920f7ae8435d497f759259ab73e14b9fcc0a5e5ac408e46aa6d899edaec",
+  "altura_m": 0.012,
+  "chromium": "156.0.8078.79",
+  "origen": "PrototipoWeb/firme.js · paño(tipo)",
+  "sha256_funcion": "00eb1862a59ca21e221da43ba18351f95f7b6628be67450eb6852cb0375744cd",
+  "imagen": "PNG sin inversión, desde la fila superior de Canvas. RGB sRGB y gris lineal de su canal rojo descodificado.",
+  "uv": "En Blender y Three se conserva la UV. En Unreal usar (U,1−V). Repetición periódica en ambos sentidos.",
+  "alcance": "Textura de ensayo. Relieve de sombreado sin desplazamiento de rasante ni colisión."
+}

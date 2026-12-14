@@ -3,7 +3,7 @@
 
 namespace SepGeo
 {
-    // Borde del desnivel de Barbacana. Índices locales de celda de la malla LiDAR.
+    // Barbacana y pies de fachada. Índices locales de celda de la malla LiDAR.
     // La alternativa vacía mantiene intactas todas las celdas del ensayo original.
     struct Parche
     {

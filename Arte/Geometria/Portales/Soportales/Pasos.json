@@ -1,0 +1,3225 @@
+{
+  "huellas": {
+    "motor.js": "81dcde1853d8bca1382733349679b33ce2c510bddf58f06127721777466fd631",
+    "geo.js": "2c1817d92007d7286f561330ca397216ddf9edf32c2233493093fc1403fa6221",
+    "control.json": "e71b01b925a689911ecfa1f44c44decba7fdbde695955098fa9b475a4146bcf2",
+    "contornos.json": "6c522e2112138d436483f86b7ae8518918e91398a974320db9cf18cf070f85a6"
+  },
+  "con_extension": false,
+  "sha_efectivo": "49682f5e6c109082664c79ac118c1c9b1cfeb42a182a9172df2ab49dc44430e2",
+  "hz": 60,
+  "traza": [
+    {
+      "boca": "5-1",
+      "direccion": 1,
+      "run": false,
+      "first": false,
+      "a": [
+        79.07903502757554,
+        -12.450860357831331
+      ],
+      "b": [
+        79.54726930391942,
+        -10.973275618313249
+      ],
+      "llego": true,
+      "error": 0.016944444444418477,
+      "posicion": [
+        79.55238799403712,
+        -10.957122810228926
+      ],
+      "subidaMax": 0.030140054281019957,
+      "cambios": 0,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 66,
+      "interceptados": 0
+    },
+    {
+      "boca": "5-1",
+      "direccion": 1,
+      "run": false,
+      "first": true,
+      "a": [
+        79.07903502757554,
+        -12.450860357831331
+      ],
+      "b": [
+        79.54726930391942,
+        -10.973275618313249
+      ],
+      "llego": true,
+      "error": 0.016944444444418477,
+      "posicion": [
+        79.55238799403712,
+        -10.957122810228926
+      ],
+      "subidaMax": 0.030140054281019957,
+      "cambios": 66,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "5-1",
+      "direccion": 1,
+      "run": true,
+      "first": false,
+      "a": [
+        79.07903502757554,
+        -12.450860357831331
+      ],
+      "b": [
+        79.54726930391942,
+        -10.973275618313249
+      ],
+      "llego": true,
+      "error": 0.011444444444445851,
+      "posicion": [
+        79.55072651757271,
+        -10.962365852853006
+      ],
+      "subidaMax": 0.07124012830060167,
+      "cambios": 0,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 46,
+      "interceptados": 0
+    },
+    {
+      "boca": "5-1",
+      "direccion": 1,
+      "run": true,
+      "first": true,
+      "a": [
+        79.07903502757554,
+        -12.450860357831331
+      ],
+      "b": [
+        79.54726930391942,
+        -10.973275618313249
+      ],
+      "llego": true,
+      "error": 0.011444444444445851,
+      "posicion": [
+        79.55072651757271,
+        -10.962365852853006
+      ],
+      "subidaMax": 0.07124012830060167,
+      "cambios": 46,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "5-1",
+      "direccion": -1,
+      "run": false,
+      "first": false,
+      "a": [
+        79.54726930391942,
+        -10.973275618313249
+      ],
+      "b": [
+        79.07903502757554,
+        -12.450860357831331
+      ],
+      "llego": true,
+      "error": 0.016944444444418477,
+      "posicion": [
+        79.07391633745785,
+        -12.467013165915654
+      ],
+      "subidaMax": 0.028644725463024656,
+      "cambios": 14,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 66,
+      "interceptados": 0
+    },
+    {
+      "boca": "5-1",
+      "direccion": -1,
+      "run": false,
+      "first": true,
+      "a": [
+        79.54726930391942,
+        -10.973275618313249
+      ],
+      "b": [
+        79.07903502757554,
+        -12.450860357831331
+      ],
+      "llego": true,
+      "error": 0.016944444444418477,
+      "posicion": [
+        79.07391633745785,
+        -12.467013165915654
+      ],
+      "subidaMax": 0.028644725463024656,
+      "cambios": 66,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "5-1",
+      "direccion": -1,
+      "run": true,
+      "first": false,
+      "a": [
+        79.54726930391942,
+        -10.973275618313249
+      ],
+      "b": [
+        79.07903502757554,
+        -12.450860357831331
+      ],
+      "llego": true,
+      "error": 0.011444444444445851,
+      "posicion": [
+        79.07557781392225,
+        -12.461770123291574
+      ],
+      "subidaMax": 0.04742367955844884,
+      "cambios": 14,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 46,
+      "interceptados": 0
+    },
+    {
+      "boca": "5-1",
+      "direccion": -1,
+      "run": true,
+      "first": true,
+      "a": [
+        79.54726930391942,
+        -10.973275618313249
+      ],
+      "b": [
+        79.07903502757554,
+        -12.450860357831331
+      ],
+      "llego": true,
+      "error": 0.011444444444445851,
+      "posicion": [
+        79.07557781392225,
+        -12.461770123291574
+      ],
+      "subidaMax": 0.04742367955844884,
+      "cambios": 46,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "5-2",
+      "direccion": 1,
+      "run": false,
+      "first": false,
+      "a": [
+        82.24216739014203,
+        -13.453212690925506
+      ],
+      "b": [
+        82.71038645051519,
+        -11.975623129679462
+      ],
+      "llego": true,
+      "error": 0.016944444444551468,
+      "posicion": [
+        82.71550497429371,
+        -11.959470268884445
+      ],
+      "subidaMax": 0.027082755992395846,
+      "cambios": 0,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 66,
+      "interceptados": 0
+    },
+    {
+      "boca": "5-2",
+      "direccion": 1,
+      "run": false,
+      "first": true,
+      "a": [
+        82.24216739014203,
+        -13.453212690925506
+      ],
+      "b": [
+        82.71038645051519,
+        -11.975623129679462
+      ],
+      "llego": true,
+      "error": 0.016944444444551468,
+      "posicion": [
+        82.71550497429371,
+        -11.959470268884445
+      ],
+      "subidaMax": 0.027082755992395846,
+      "cambios": 66,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "5-2",
+      "direccion": 1,
+      "run": true,
+      "first": false,
+      "a": [
+        82.24216739014203,
+        -13.453212690925506
+      ],
+      "b": [
+        82.71038645051519,
+        -11.975623129679462
+      ],
+      "llego": true,
+      "error": 0.011444444444443317,
+      "posicion": [
+        82.71384355182117,
+        -11.964713328617934
+      ],
+      "subidaMax": 0.06401378689102444,
+      "cambios": 0,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 46,
+      "interceptados": 0
+    },
+    {
+      "boca": "5-2",
+      "direccion": 1,
+      "run": true,
+      "first": true,
+      "a": [
+        82.24216739014203,
+        -13.453212690925506
+      ],
+      "b": [
+        82.71038645051519,
+        -11.975623129679462
+      ],
+      "llego": true,
+      "error": 0.011444444444443317,
+      "posicion": [
+        82.71384355182117,
+        -11.964713328617934
+      ],
+      "subidaMax": 0.06401378689102444,
+      "cambios": 46,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "5-2",
+      "direccion": -1,
+      "run": false,
+      "first": false,
+      "a": [
+        82.71038645051519,
+        -11.975623129679462
+      ],
+      "b": [
+        82.24216739014203,
+        -13.453212690925506
+      ],
+      "llego": true,
+      "error": 0.016944444444551468,
+      "posicion": [
+        82.23704886636351,
+        -13.469365551720523
+      ],
+      "subidaMax": 0.027082755992367424,
+      "cambios": 14,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 66,
+      "interceptados": 0
+    },
+    {
+      "boca": "5-2",
+      "direccion": -1,
+      "run": false,
+      "first": true,
+      "a": [
+        82.71038645051519,
+        -11.975623129679462
+      ],
+      "b": [
+        82.24216739014203,
+        -13.453212690925506
+      ],
+      "llego": true,
+      "error": 0.016944444444551468,
+      "posicion": [
+        82.23704886636351,
+        -13.469365551720523
+      ],
+      "subidaMax": 0.027082755992367424,
+      "cambios": 66,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "5-2",
+      "direccion": -1,
+      "run": true,
+      "first": false,
+      "a": [
+        82.71038645051519,
+        -11.975623129679462
+      ],
+      "b": [
+        82.24216739014203,
+        -13.453212690925506
+      ],
+      "llego": true,
+      "error": 0.011444444444443317,
+      "posicion": [
+        82.23871028883605,
+        -13.464122491987034
+      ],
+      "subidaMax": 0.037850418904184835,
+      "cambios": 14,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 46,
+      "interceptados": 0
+    },
+    {
+      "boca": "5-2",
+      "direccion": -1,
+      "run": true,
+      "first": true,
+      "a": [
+        82.71038645051519,
+        -11.975623129679462
+      ],
+      "b": [
+        82.24216739014203,
+        -13.453212690925506
+      ],
+      "llego": true,
+      "error": 0.011444444444443317,
+      "posicion": [
+        82.23871028883605,
+        -13.464122491987034
+      ],
+      "subidaMax": 0.037850418904184835,
+      "cambios": 46,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "5-3",
+      "direccion": 1,
+      "run": false,
+      "first": false,
+      "a": [
+        85.40532560632661,
+        -14.455535294420802
+      ],
+      "b": [
+        85.87352768658494,
+        -12.977940352617814
+      ],
+      "llego": true,
+      "error": 0.016944444444506795,
+      "posicion": [
+        85.87864602473857,
+        -12.961787433003144
+      ],
+      "subidaMax": 0.02793929570508169,
+      "cambios": 0,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 66,
+      "interceptados": 0
+    },
+    {
+      "boca": "5-3",
+      "direccion": 1,
+      "run": false,
+      "first": true,
+      "a": [
+        85.40532560632661,
+        -14.455535294420802
+      ],
+      "b": [
+        85.87352768658494,
+        -12.977940352617814
+      ],
+      "llego": true,
+      "error": 0.016944444444506795,
+      "posicion": [
+        85.87864602473857,
+        -12.961787433003144
+      ],
+      "subidaMax": 0.02793929570508169,
+      "cambios": 66,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "5-3",
+      "direccion": 1,
+      "run": true,
+      "first": false,
+      "a": [
+        85.40532560632661,
+        -14.455535294420802
+      ],
+      "b": [
+        85.87352768658494,
+        -12.977940352617814
+      ],
+      "llego": true,
+      "error": 0.011444444444451455,
+      "posicion": [
+        85.87698466251804,
+        -12.967030511828872
+      ],
+      "subidaMax": 0.06277441771754866,
+      "cambios": 0,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 46,
+      "interceptados": 0
+    },
+    {
+      "boca": "5-3",
+      "direccion": 1,
+      "run": true,
+      "first": true,
+      "a": [
+        85.40532560632661,
+        -14.455535294420802
+      ],
+      "b": [
+        85.87352768658494,
+        -12.977940352617814
+      ],
+      "llego": true,
+      "error": 0.011444444444451455,
+      "posicion": [
+        85.87698466251804,
+        -12.967030511828872
+      ],
+      "subidaMax": 0.06277441771754866,
+      "cambios": 46,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "5-3",
+      "direccion": -1,
+      "run": false,
+      "first": false,
+      "a": [
+        85.87352768658494,
+        -12.977940352617814
+      ],
+      "b": [
+        85.40532560632661,
+        -14.455535294420802
+      ],
+      "llego": true,
+      "error": 0.016944444444506795,
+      "posicion": [
+        85.40020726817298,
+        -14.471688214035472
+      ],
+      "subidaMax": 0.0279392957050959,
+      "cambios": 14,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 66,
+      "interceptados": 0
+    },
+    {
+      "boca": "5-3",
+      "direccion": -1,
+      "run": false,
+      "first": true,
+      "a": [
+        85.87352768658494,
+        -12.977940352617814
+      ],
+      "b": [
+        85.40532560632661,
+        -14.455535294420802
+      ],
+      "llego": true,
+      "error": 0.016944444444506795,
+      "posicion": [
+        85.40020726817298,
+        -14.471688214035472
+      ],
+      "subidaMax": 0.0279392957050959,
+      "cambios": 66,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "5-3",
+      "direccion": -1,
+      "run": true,
+      "first": false,
+      "a": [
+        85.87352768658494,
+        -12.977940352617814
+      ],
+      "b": [
+        85.40532560632661,
+        -14.455535294420802
+      ],
+      "llego": true,
+      "error": 0.011444444444451455,
+      "posicion": [
+        85.40186863039351,
+        -14.466445135209744
+      ],
+      "subidaMax": 0.05576570536695158,
+      "cambios": 14,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 46,
+      "interceptados": 0
+    },
+    {
+      "boca": "5-3",
+      "direccion": -1,
+      "run": true,
+      "first": true,
+      "a": [
+        85.87352768658494,
+        -12.977940352617814
+      ],
+      "b": [
+        85.40532560632661,
+        -14.455535294420802
+      ],
+      "llego": true,
+      "error": 0.011444444444451455,
+      "posicion": [
+        85.40186863039351,
+        -14.466445135209744
+      ],
+      "subidaMax": 0.05576570536695158,
+      "cambios": 46,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "6-1",
+      "direccion": 1,
+      "run": false,
+      "first": false,
+      "a": [
+        88.8201670120654,
+        -15.540790105638893
+      ],
+      "b": [
+        89.2907118537969,
+        -14.063939553985183
+      ],
+      "llego": true,
+      "error": 0.016944444444375883,
+      "posicion": [
+        89.29585580278327,
+        -14.047794771968869
+      ],
+      "subidaMax": 0.03197164772200267,
+      "cambios": 0,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 66,
+      "interceptados": 0
+    },
+    {
+      "boca": "6-1",
+      "direccion": 1,
+      "run": false,
+      "first": true,
+      "a": [
+        88.8201670120654,
+        -15.540790105638893
+      ],
+      "b": [
+        89.2907118537969,
+        -14.063939553985183
+      ],
+      "llego": true,
+      "error": 0.016944444444375883,
+      "posicion": [
+        89.29585580278327,
+        -14.047794771968869
+      ],
+      "subidaMax": 0.03197164772200267,
+      "cambios": 66,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "6-1",
+      "direccion": 1,
+      "run": true,
+      "first": false,
+      "a": [
+        88.8201670120654,
+        -15.540790105638893
+      ],
+      "b": [
+        89.2907118537969,
+        -14.063939553985183
+      ],
+      "llego": true,
+      "error": 0.01144444444444551,
+      "posicion": [
+        89.29418612753872,
+        -14.053035209410247
+      ],
+      "subidaMax": 0.06602083703839412,
+      "cambios": 0,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 46,
+      "interceptados": 0
+    },
+    {
+      "boca": "6-1",
+      "direccion": 1,
+      "run": true,
+      "first": true,
+      "a": [
+        88.8201670120654,
+        -15.540790105638893
+      ],
+      "b": [
+        89.2907118537969,
+        -14.063939553985183
+      ],
+      "llego": true,
+      "error": 0.01144444444444551,
+      "posicion": [
+        89.29418612753872,
+        -14.053035209410247
+      ],
+      "subidaMax": 0.06602083703839412,
+      "cambios": 46,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "6-1",
+      "direccion": -1,
+      "run": false,
+      "first": false,
+      "a": [
+        89.2907118537969,
+        -14.063939553985183
+      ],
+      "b": [
+        88.8201670120654,
+        -15.540790105638893
+      ],
+      "llego": true,
+      "error": 0.016944444444375883,
+      "posicion": [
+        88.81502306307904,
+        -15.556934887655206
+      ],
+      "subidaMax": 0.03197164772198846,
+      "cambios": 14,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 66,
+      "interceptados": 0
+    },
+    {
+      "boca": "6-1",
+      "direccion": -1,
+      "run": false,
+      "first": true,
+      "a": [
+        89.2907118537969,
+        -14.063939553985183
+      ],
+      "b": [
+        88.8201670120654,
+        -15.540790105638893
+      ],
+      "llego": true,
+      "error": 0.016944444444375883,
+      "posicion": [
+        88.81502306307904,
+        -15.556934887655206
+      ],
+      "subidaMax": 0.03197164772198846,
+      "cambios": 66,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "6-1",
+      "direccion": -1,
+      "run": true,
+      "first": false,
+      "a": [
+        89.2907118537969,
+        -14.063939553985183
+      ],
+      "b": [
+        88.8201670120654,
+        -15.540790105638893
+      ],
+      "llego": true,
+      "error": 0.01144444444444551,
+      "posicion": [
+        88.81669273832358,
+        -15.551694450213828
+      ],
+      "subidaMax": 0.06034911729733494,
+      "cambios": 14,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 46,
+      "interceptados": 0
+    },
+    {
+      "boca": "6-1",
+      "direccion": -1,
+      "run": true,
+      "first": true,
+      "a": [
+        89.2907118537969,
+        -14.063939553985183
+      ],
+      "b": [
+        88.8201670120654,
+        -15.540790105638893
+      ],
+      "llego": true,
+      "error": 0.01144444444444551,
+      "posicion": [
+        88.81669273832358,
+        -15.551694450213828
+      ],
+      "subidaMax": 0.06034911729733494,
+      "cambios": 46,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "6-2",
+      "direccion": 1,
+      "run": false,
+      "first": false,
+      "a": [
+        92.19084459763738,
+        -16.611358384260843
+      ],
+      "b": [
+        92.65843909585347,
+        -15.133571056788435
+      ],
+      "llego": true,
+      "error": 0.01694444444441457,
+      "posicion": [
+        92.66355079198077,
+        -15.117416034032896
+      ],
+      "subidaMax": 0.029676526356027466,
+      "cambios": 0,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 66,
+      "interceptados": 0
+    },
+    {
+      "boca": "6-2",
+      "direccion": 1,
+      "run": false,
+      "first": true,
+      "a": [
+        92.19084459763738,
+        -16.611358384260843
+      ],
+      "b": [
+        92.65843909585347,
+        -15.133571056788435
+      ],
+      "llego": true,
+      "error": 0.01694444444441457,
+      "posicion": [
+        92.66355079198077,
+        -15.117416034032896
+      ],
+      "subidaMax": 0.029676526356027466,
+      "cambios": 66,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "6-2",
+      "direccion": 1,
+      "run": true,
+      "first": false,
+      "a": [
+        92.19084459763738,
+        -16.611358384260843
+      ],
+      "b": [
+        92.65843909585347,
+        -15.133571056788435
+      ],
+      "llego": true,
+      "error": 0.0114444444444484,
+      "posicion": [
+        92.66189158569694,
+        -15.12265979551749
+      ],
+      "subidaMax": 0.06079191459595279,
+      "cambios": 0,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 46,
+      "interceptados": 0
+    },
+    {
+      "boca": "6-2",
+      "direccion": 1,
+      "run": true,
+      "first": true,
+      "a": [
+        92.19084459763738,
+        -16.611358384260843
+      ],
+      "b": [
+        92.65843909585347,
+        -15.133571056788435
+      ],
+      "llego": true,
+      "error": 0.0114444444444484,
+      "posicion": [
+        92.66189158569694,
+        -15.12265979551749
+      ],
+      "subidaMax": 0.06079191459595279,
+      "cambios": 46,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "6-2",
+      "direccion": -1,
+      "run": false,
+      "first": false,
+      "a": [
+        92.65843909585347,
+        -15.133571056788435
+      ],
+      "b": [
+        92.19084459763738,
+        -16.611358384260843
+      ],
+      "llego": true,
+      "error": 0.016944444444395943,
+      "posicion": [
+        92.18573290151008,
+        -16.627513407016362
+      ],
+      "subidaMax": 0.029676526356041677,
+      "cambios": 14,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 66,
+      "interceptados": 0
+    },
+    {
+      "boca": "6-2",
+      "direccion": -1,
+      "run": false,
+      "first": true,
+      "a": [
+        92.65843909585347,
+        -15.133571056788435
+      ],
+      "b": [
+        92.19084459763738,
+        -16.611358384260843
+      ],
+      "llego": true,
+      "error": 0.016944444444395943,
+      "posicion": [
+        92.18573290151008,
+        -16.627513407016362
+      ],
+      "subidaMax": 0.029676526356041677,
+      "cambios": 66,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "6-2",
+      "direccion": -1,
+      "run": true,
+      "first": false,
+      "a": [
+        92.65843909585347,
+        -15.133571056788435
+      ],
+      "b": [
+        92.19084459763738,
+        -16.611358384260843
+      ],
+      "llego": true,
+      "error": 0.011444444444445012,
+      "posicion": [
+        92.18739210779391,
+        -16.622269645531784
+      ],
+      "subidaMax": 0.05697331241650261,
+      "cambios": 14,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 46,
+      "interceptados": 0
+    },
+    {
+      "boca": "6-2",
+      "direccion": -1,
+      "run": true,
+      "first": true,
+      "a": [
+        92.65843909585347,
+        -15.133571056788435
+      ],
+      "b": [
+        92.19084459763738,
+        -16.611358384260843
+      ],
+      "llego": true,
+      "error": 0.011444444444445012,
+      "posicion": [
+        92.18739210779391,
+        -16.622269645531784
+      ],
+      "subidaMax": 0.05697331241650261,
+      "cambios": 46,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "7-1",
+      "direccion": 1,
+      "run": false,
+      "first": false,
+      "a": [
+        95.52997505468242,
+        -18.678094433404606
+      ],
+      "b": [
+        95.99915994167209,
+        -17.200811271035086
+      ],
+      "llego": false,
+      "error": 1.3456016473424013,
+      "posicion": [
+        95.59184385253975,
+        -18.483284427426486
+      ],
+      "subidaMax": 0.0013701816529732014,
+      "cambios": 0,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 27,
+      "rayos_brazo": 27,
+      "interceptados": 0
+    },
+    {
+      "boca": "7-1",
+      "direccion": 1,
+      "run": false,
+      "first": true,
+      "a": [
+        95.52997505468242,
+        -18.678094433404606
+      ],
+      "b": [
+        95.99915994167209,
+        -17.200811271035086
+      ],
+      "llego": false,
+      "error": 1.3456016473424013,
+      "posicion": [
+        95.59184385253975,
+        -18.483284427426486
+      ],
+      "subidaMax": 0.0013701816529732014,
+      "cambios": 27,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 27,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "7-1",
+      "direccion": 1,
+      "run": true,
+      "first": false,
+      "a": [
+        95.52997505468242,
+        -18.678094433404606
+      ],
+      "b": [
+        95.99915994167209,
+        -17.200811271035086
+      ],
+      "llego": false,
+      "error": 1.3456016473389965,
+      "posicion": [
+        95.5918433959754,
+        -18.483284282417056
+      ],
+      "subidaMax": 0.0013701816529732014,
+      "cambios": 0,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 27,
+      "rayos_brazo": 27,
+      "interceptados": 0
+    },
+    {
+      "boca": "7-1",
+      "direccion": 1,
+      "run": true,
+      "first": true,
+      "a": [
+        95.52997505468242,
+        -18.678094433404606
+      ],
+      "b": [
+        95.99915994167209,
+        -17.200811271035086
+      ],
+      "llego": false,
+      "error": 1.3456016473389965,
+      "posicion": [
+        95.5918433959754,
+        -18.483284282417056
+      ],
+      "subidaMax": 0.0013701816529732014,
+      "cambios": 27,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 27,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "7-1",
+      "direccion": -1,
+      "run": false,
+      "first": false,
+      "a": [
+        95.99915994167209,
+        -17.200811271035086
+      ],
+      "b": [
+        95.52997505468242,
+        -18.678094433404606
+      ],
+      "omitir": "No iniciar dentro de 829"
+    },
+    {
+      "boca": "7-1",
+      "direccion": -1,
+      "run": false,
+      "first": true,
+      "a": [
+        95.99915994167209,
+        -17.200811271035086
+      ],
+      "b": [
+        95.52997505468242,
+        -18.678094433404606
+      ],
+      "omitir": "No iniciar dentro de 829"
+    },
+    {
+      "boca": "7-1",
+      "direccion": -1,
+      "run": true,
+      "first": false,
+      "a": [
+        95.99915994167209,
+        -17.200811271035086
+      ],
+      "b": [
+        95.52997505468242,
+        -18.678094433404606
+      ],
+      "omitir": "No iniciar dentro de 829"
+    },
+    {
+      "boca": "7-1",
+      "direccion": -1,
+      "run": true,
+      "first": true,
+      "a": [
+        95.99915994167209,
+        -17.200811271035086
+      ],
+      "b": [
+        95.52997505468242,
+        -18.678094433404606
+      ],
+      "omitir": "No iniciar dentro de 829"
+    },
+    {
+      "boca": "7-2",
+      "direccion": 1,
+      "run": false,
+      "first": false,
+      "a": [
+        98.41976606701454,
+        -19.595911578860576
+      ],
+      "b": [
+        98.88896952851782,
+        -18.11863431588205
+      ],
+      "llego": false,
+      "error": 1.3456107585759904,
+      "posicion": [
+        98.48163803202726,
+        -19.401112138521576
+      ],
+      "subidaMax": 0.008846758681556821,
+      "cambios": 27,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 27,
+      "rayos_brazo": 27,
+      "interceptados": 0
+    },
+    {
+      "boca": "7-2",
+      "direccion": 1,
+      "run": false,
+      "first": true,
+      "a": [
+        98.41976606701454,
+        -19.595911578860576
+      ],
+      "b": [
+        98.88896952851782,
+        -18.11863431588205
+      ],
+      "llego": false,
+      "error": 1.3456107585759904,
+      "posicion": [
+        98.48163803202726,
+        -19.401112138521576
+      ],
+      "subidaMax": 0.008846758681556821,
+      "cambios": 27,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 27,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "7-2",
+      "direccion": 1,
+      "run": true,
+      "first": false,
+      "a": [
+        98.41976606701454,
+        -19.595911578860576
+      ],
+      "b": [
+        98.88896952851782,
+        -18.11863431588205
+      ],
+      "llego": false,
+      "error": 1.3456107585755652,
+      "posicion": [
+        98.48163819328133,
+        -19.40111218973749
+      ],
+      "subidaMax": 0.008846758681556821,
+      "cambios": 27,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 27,
+      "rayos_brazo": 27,
+      "interceptados": 0
+    },
+    {
+      "boca": "7-2",
+      "direccion": 1,
+      "run": true,
+      "first": true,
+      "a": [
+        98.41976606701454,
+        -19.595911578860576
+      ],
+      "b": [
+        98.88896952851782,
+        -18.11863431588205
+      ],
+      "llego": false,
+      "error": 1.3456107585755652,
+      "posicion": [
+        98.48163819328133,
+        -19.40111218973749
+      ],
+      "subidaMax": 0.008846758681556821,
+      "cambios": 27,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 27,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "7-2",
+      "direccion": -1,
+      "run": false,
+      "first": false,
+      "a": [
+        98.88896952851782,
+        -18.11863431588205
+      ],
+      "b": [
+        98.41976606701454,
+        -19.595911578860576
+      ],
+      "omitir": "No iniciar dentro de 829"
+    },
+    {
+      "boca": "7-2",
+      "direccion": -1,
+      "run": false,
+      "first": true,
+      "a": [
+        98.88896952851782,
+        -18.11863431588205
+      ],
+      "b": [
+        98.41976606701454,
+        -19.595911578860576
+      ],
+      "omitir": "No iniciar dentro de 829"
+    },
+    {
+      "boca": "7-2",
+      "direccion": -1,
+      "run": true,
+      "first": false,
+      "a": [
+        98.88896952851782,
+        -18.11863431588205
+      ],
+      "b": [
+        98.41976606701454,
+        -19.595911578860576
+      ],
+      "omitir": "No iniciar dentro de 829"
+    },
+    {
+      "boca": "7-2",
+      "direccion": -1,
+      "run": true,
+      "first": true,
+      "a": [
+        98.88896952851782,
+        -18.11863431588205
+      ],
+      "b": [
+        98.41976606701454,
+        -19.595911578860576
+      ],
+      "omitir": "No iniciar dentro de 829"
+    },
+    {
+      "boca": "18-1",
+      "direccion": 1,
+      "run": false,
+      "first": false,
+      "a": [
+        86.27715310419505,
+        -47.29165439369406
+      ],
+      "b": [
+        85.60139835552528,
+        -48.68659364672634
+      ],
+      "llego": true,
+      "error": 0.016944444444597667,
+      "posicion": [
+        85.59401107243019,
+        -48.7018429826466
+      ],
+      "subidaMax": 0.007107839933951254,
+      "cambios": 0,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 66,
+      "interceptados": 0
+    },
+    {
+      "boca": "18-1",
+      "direccion": 1,
+      "run": false,
+      "first": true,
+      "a": [
+        86.27715310419505,
+        -47.29165439369406
+      ],
+      "b": [
+        85.60139835552528,
+        -48.68659364672634
+      ],
+      "llego": true,
+      "error": 0.016944444444597667,
+      "posicion": [
+        85.59401107243019,
+        -48.7018429826466
+      ],
+      "subidaMax": 0.007107839933951254,
+      "cambios": 66,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "18-1",
+      "direccion": 1,
+      "run": true,
+      "first": false,
+      "a": [
+        86.27715310419505,
+        -47.29165439369406
+      ],
+      "b": [
+        85.60139835552528,
+        -48.68659364672634
+      ],
+      "llego": true,
+      "error": 0.011444444444498573,
+      "posicion": [
+        85.59640891186113,
+        -48.696893198200335
+      ],
+      "subidaMax": 0.010919524475340836,
+      "cambios": 0,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 46,
+      "interceptados": 0
+    },
+    {
+      "boca": "18-1",
+      "direccion": 1,
+      "run": true,
+      "first": true,
+      "a": [
+        86.27715310419505,
+        -47.29165439369406
+      ],
+      "b": [
+        85.60139835552528,
+        -48.68659364672634
+      ],
+      "llego": true,
+      "error": 0.011444444444498573,
+      "posicion": [
+        85.59640891186113,
+        -48.696893198200335
+      ],
+      "subidaMax": 0.010919524475340836,
+      "cambios": 46,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "18-1",
+      "direccion": -1,
+      "run": false,
+      "first": false,
+      "a": [
+        85.60139835552528,
+        -48.68659364672634
+      ],
+      "b": [
+        86.27715310419505,
+        -47.29165439369406
+      ],
+      "llego": true,
+      "error": 0.016944444444597667,
+      "posicion": [
+        86.28454038729014,
+        -47.27640505777379
+      ],
+      "subidaMax": 0.007107839933951254,
+      "cambios": 16,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 66,
+      "interceptados": 0
+    },
+    {
+      "boca": "18-1",
+      "direccion": -1,
+      "run": false,
+      "first": true,
+      "a": [
+        85.60139835552528,
+        -48.68659364672634
+      ],
+      "b": [
+        86.27715310419505,
+        -47.29165439369406
+      ],
+      "llego": true,
+      "error": 0.016944444444597667,
+      "posicion": [
+        86.28454038729014,
+        -47.27640505777379
+      ],
+      "subidaMax": 0.007107839933951254,
+      "cambios": 66,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "18-1",
+      "direccion": -1,
+      "run": true,
+      "first": false,
+      "a": [
+        85.60139835552528,
+        -48.68659364672634
+      ],
+      "b": [
+        86.27715310419505,
+        -47.29165439369406
+      ],
+      "llego": true,
+      "error": 0.011444444444498573,
+      "posicion": [
+        86.2821425478592,
+        -47.28135484222006
+      ],
+      "subidaMax": 0.015680325672434492,
+      "cambios": 16,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 46,
+      "interceptados": 0
+    },
+    {
+      "boca": "18-1",
+      "direccion": -1,
+      "run": true,
+      "first": true,
+      "a": [
+        85.60139835552528,
+        -48.68659364672634
+      ],
+      "b": [
+        86.27715310419505,
+        -47.29165439369406
+      ],
+      "llego": true,
+      "error": 0.011444444444498573,
+      "posicion": [
+        86.2821425478592,
+        -47.28135484222006
+      ],
+      "subidaMax": 0.015680325672434492,
+      "cambios": 46,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "18-2",
+      "direccion": 1,
+      "run": false,
+      "first": false,
+      "a": [
+        82.41243542417978,
+        -45.50164710131229
+      ],
+      "b": [
+        81.7834755475416,
+        -46.9183014252669
+      ],
+      "llego": true,
+      "error": 0.0169444444444811,
+      "posicion": [
+        81.77659982129133,
+        -46.93378814816309
+      ],
+      "subidaMax": 0.002400768621384941,
+      "cambios": 0,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 66,
+      "interceptados": 0
+    },
+    {
+      "boca": "18-2",
+      "direccion": 1,
+      "run": false,
+      "first": true,
+      "a": [
+        82.41243542417978,
+        -45.50164710131229
+      ],
+      "b": [
+        81.7834755475416,
+        -46.9183014252669
+      ],
+      "llego": true,
+      "error": 0.0169444444444811,
+      "posicion": [
+        81.77659982129133,
+        -46.93378814816309
+      ],
+      "subidaMax": 0.002400768621384941,
+      "cambios": 66,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "18-2",
+      "direccion": 1,
+      "run": true,
+      "first": false,
+      "a": [
+        82.41243542417978,
+        -45.50164710131229
+      ],
+      "b": [
+        81.7834755475416,
+        -46.9183014252669
+      ],
+      "llego": true,
+      "error": 0.011444444444443336,
+      "posicion": [
+        81.77883161440224,
+        -46.92876131023945
+      ],
+      "subidaMax": 0.004665736189409131,
+      "cambios": 0,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 46,
+      "interceptados": 0
+    },
+    {
+      "boca": "18-2",
+      "direccion": 1,
+      "run": true,
+      "first": true,
+      "a": [
+        82.41243542417978,
+        -45.50164710131229
+      ],
+      "b": [
+        81.7834755475416,
+        -46.9183014252669
+      ],
+      "llego": true,
+      "error": 0.011444444444443336,
+      "posicion": [
+        81.77883161440224,
+        -46.92876131023945
+      ],
+      "subidaMax": 0.004665736189409131,
+      "cambios": 46,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "18-2",
+      "direccion": -1,
+      "run": false,
+      "first": false,
+      "a": [
+        81.7834755475416,
+        -46.9183014252669
+      ],
+      "b": [
+        82.41243542417978,
+        -45.50164710131229
+      ],
+      "llego": true,
+      "error": 0.0169444444444811,
+      "posicion": [
+        82.41931115043005,
+        -45.486160378416095
+      ],
+      "subidaMax": 0.002400768621384941,
+      "cambios": 18,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 66,
+      "interceptados": 0
+    },
+    {
+      "boca": "18-2",
+      "direccion": -1,
+      "run": false,
+      "first": true,
+      "a": [
+        81.7834755475416,
+        -46.9183014252669
+      ],
+      "b": [
+        82.41243542417978,
+        -45.50164710131229
+      ],
+      "llego": true,
+      "error": 0.0169444444444811,
+      "posicion": [
+        82.41931115043005,
+        -45.486160378416095
+      ],
+      "subidaMax": 0.002400768621384941,
+      "cambios": 66,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "18-2",
+      "direccion": -1,
+      "run": true,
+      "first": false,
+      "a": [
+        81.7834755475416,
+        -46.9183014252669
+      ],
+      "b": [
+        82.41243542417978,
+        -45.50164710131229
+      ],
+      "llego": true,
+      "error": 0.011444444444443336,
+      "posicion": [
+        82.41707935731914,
+        -45.49118721633973
+      ],
+      "subidaMax": 0.004539635211330051,
+      "cambios": 18,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 46,
+      "interceptados": 0
+    },
+    {
+      "boca": "18-2",
+      "direccion": -1,
+      "run": true,
+      "first": true,
+      "a": [
+        81.7834755475416,
+        -46.9183014252669
+      ],
+      "b": [
+        82.41243542417978,
+        -45.50164710131229
+      ],
+      "llego": true,
+      "error": 0.011444444444443336,
+      "posicion": [
+        82.41707935731914,
+        -45.49118721633973
+      ],
+      "subidaMax": 0.004539635211330051,
+      "cambios": 46,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "19-1",
+      "direccion": 1,
+      "run": false,
+      "first": false,
+      "a": [
+        78.87982618076681,
+        -43.69127795501469
+      ],
+      "b": [
+        78.08271040718206,
+        -45.02060351465099
+      ],
+      "llego": true,
+      "error": 0.01694444444448896,
+      "posicion": [
+        78.0739964175426,
+        -45.035135568260024
+      ],
+      "subidaMax": 0.008962227160111524,
+      "cambios": 0,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 66,
+      "interceptados": 0
+    },
+    {
+      "boca": "19-1",
+      "direccion": 1,
+      "run": false,
+      "first": true,
+      "a": [
+        78.87982618076681,
+        -43.69127795501469
+      ],
+      "b": [
+        78.08271040718206,
+        -45.02060351465099
+      ],
+      "llego": true,
+      "error": 0.01694444444448896,
+      "posicion": [
+        78.0739964175426,
+        -45.035135568260024
+      ],
+      "subidaMax": 0.008962227160111524,
+      "cambios": 66,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "19-1",
+      "direccion": 1,
+      "run": true,
+      "first": false,
+      "a": [
+        78.87982618076681,
+        -43.69127795501469
+      ],
+      "b": [
+        78.08271040718206,
+        -45.02060351465099
+      ],
+      "llego": true,
+      "error": 0.011444444444443161,
+      "posicion": [
+        78.07682489286815,
+        -45.0304186065967
+      ],
+      "subidaMax": 0.01155907050674898,
+      "cambios": 0,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 46,
+      "interceptados": 0
+    },
+    {
+      "boca": "19-1",
+      "direccion": 1,
+      "run": true,
+      "first": true,
+      "a": [
+        78.87982618076681,
+        -43.69127795501469
+      ],
+      "b": [
+        78.08271040718206,
+        -45.02060351465099
+      ],
+      "llego": true,
+      "error": 0.011444444444443161,
+      "posicion": [
+        78.07682489286815,
+        -45.0304186065967
+      ],
+      "subidaMax": 0.01155907050674898,
+      "cambios": 46,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "19-1",
+      "direccion": -1,
+      "run": false,
+      "first": false,
+      "a": [
+        78.08271040718206,
+        -45.02060351465099
+      ],
+      "b": [
+        78.87982618076681,
+        -43.69127795501469
+      ],
+      "llego": true,
+      "error": 0.01694444444448896,
+      "posicion": [
+        78.88854017040627,
+        -43.67674590140566
+      ],
+      "subidaMax": 0.0023537162238511655,
+      "cambios": 9,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 66,
+      "interceptados": 29,
+      "diagnostico": {
+        "cuadro": 22,
+        "origen": [
+          78.266276,
+          -44.714477,
+          79.92154
+        ],
+        "camara": [
+          77.514741,
+          -45.967788,
+          80.272597
+        ],
+        "interseccion": [
+          77.556579,
+          -45.898016,
+          80.253053
+        ],
+        "fraccion": 0.94433
+      },
+      "muestras_camara": {
+        "1": [
+          [
+            78.08345323908576,
+            -45.01936471663843,
+            79.9126414076774
+          ],
+          [
+            78.08345323908576,
+            -45.01936471663843,
+            80.18264140767741
+          ],
+          78.5326414076774,
+          [
+            0.5401541962730243,
+            0.12,
+            true
+          ]
+        ],
+        "5": [
+          [
+            78.09385288573755,
+            -45.00202154446253,
+            79.91923181310423
+          ],
+          [
+            78.09385288573755,
+            -45.00202154446253,
+            80.18923181310424
+          ],
+          78.53923181310424,
+          [
+            0.5401541962730243,
+            0.12,
+            true
+          ]
+        ],
+        "9": [
+          [
+            78.11613784284852,
+            -44.9648576040856,
+            79.92
+          ],
+          [
+            78.11613784284852,
+            -44.9648576040856,
+            80.19000000000001
+          ],
+          78.54,
+          [
+            0.5401541962730243,
+            0.12,
+            true
+          ]
+        ],
+        "13": [
+          [
+            78.15030811041866,
+            -44.907872895507644,
+            79.92
+          ],
+          [
+            77.54132912899823,
+            -45.92344848955578,
+            80.19933598182061
+          ],
+          78.54,
+          [
+            0.5401541962730243,
+            0.3936576605392127,
+            false
+          ]
+        ],
+        "17": [
+          [
+            78.196363688448,
+            -44.83106741872866,
+            79.92
+          ],
+          [
+            77.51602287540531,
+            -45.965650953532126,
+            80.23452072391927
+          ],
+          78.54,
+          [
+            0.5401541962730243,
+            0.39541225277512415,
+            false
+          ]
+        ],
+        "21": [
+          [
+            78.2521332221411,
+            -44.73806227563151,
+            79.9207843601782
+          ],
+          [
+            77.53629877609384,
+            -45.9318374550127,
+            80.25441475602447
+          ],
+          78.54078436017821,
+          [
+            0.5401541962730243,
+            0.3972480897178041,
+            false
+          ]
+        ],
+        "25": [
+          [
+            78.30870272865356,
+            -44.64372304236699,
+            79.92380593831835
+          ],
+          [
+            77.52169652558995,
+            -45.95618918090533,
+            80.294123361855
+          ],
+          78.54380593831836,
+          [
+            0.5401541962730243,
+            0.39941957686848417,
+            false
+          ]
+        ],
+        "29": [
+          [
+            78.36527223516602,
+            -44.54938380910247,
+            79.92682751645853
+          ],
+          [
+            77.54296630468428,
+            -45.92071822181143,
+            80.31776112648032
+          ],
+          78.54682751645854,
+          [
+            0.5401541962730243,
+            0.40178513495805335,
+            false
+          ]
+        ],
+        "33": [
+          [
+            78.42184174167848,
+            -44.45504457583795,
+            79.92625266066572
+          ],
+          [
+            77.52849310080816,
+            -45.944854740595645,
+            80.35483946733456
+          ],
+          78.54625266066573,
+          [
+            0.5401541962730243,
+            0.4038909249325408,
+            false
+          ]
+        ],
+        "37": [
+          [
+            78.47841124819094,
+            -44.36070534257343,
+            79.92172710014472
+          ],
+          [
+            77.51391070661008,
+            -45.96917335273529,
+            80.38708422628501
+          ],
+          78.54172710014473,
+          [
+            0.5401541962730243,
+            0.3897442462733298,
+            false
+          ]
+        ],
+        "41": [
+          [
+            78.5349807547034,
+            -44.26636610930891,
+            79.91650192452967
+          ],
+          [
+            77.5349260866761,
+            -45.93412664710857,
+            80.40041007978778
+          ],
+          78.53650192452967,
+          [
+            0.5401541962730243,
+            0.3821903212604223,
+            false
+          ]
+        ],
+        "45": [
+          [
+            78.59155026121586,
+            -44.17202687604439,
+            79.91084497387841
+          ],
+          [
+            77.52009855722856,
+            -45.958854063795094,
+            80.42959485468145
+          ],
+          78.53084497387842,
+          [
+            0.5401541962730243,
+            0.36586241887458715,
+            false
+          ]
+        ],
+        "49": [
+          [
+            78.64811976772832,
+            -44.07768764277987,
+            79.90518802322717
+          ],
+          [
+            77.54084898794183,
+            -45.924249206088476,
+            80.4404165532833
+          ],
+          78.52518802322717,
+          [
+            0.5401541962730243,
+            0.3572544075893799,
+            false
+          ]
+        ],
+        "53": [
+          [
+            78.70468927424078,
+            -43.98334840951535,
+            79.89953107257593
+          ],
+          [
+            77.52559178050318,
+            -45.94969318359961,
+            80.46623192456468
+          ],
+          78.51953107257593,
+          [
+            0.5401541962730243,
+            0.3394594032440031,
+            false
+          ]
+        ],
+        "57": [
+          [
+            78.76125878075324,
+            -43.88900917625083,
+            79.89387412192468
+          ],
+          [
+            77.51005411916456,
+            -45.97560486548928,
+            80.48980965334682
+          ],
+          78.51387412192469,
+          [
+            0.5401541962730243,
+            0.3208974324270014,
+            false
+          ]
+        ],
+        "61": [
+          [
+            78.8178282872657,
+            -43.79466994298631,
+            79.88821717127342
+          ],
+          [
+            77.53004385787243,
+            -45.94226859053975,
+            80.49454381960784
+          ],
+          78.50821717127343,
+          [
+            0.5401541962730243,
+            0.31001629827578175,
+            false
+          ]
+        ],
+        "65": [
+          [
+            78.87439779377816,
+            -43.70033070972179,
+            79.88256022062218
+          ],
+          [
+            77.51404245708295,
+            -45.968953636507116,
+            80.51426441915383
+          ],
+          78.50256022062219,
+          [
+            0.5401541962730243,
+            0.2904138553332779,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "boca": "19-1",
+      "direccion": -1,
+      "run": false,
+      "first": true,
+      "a": [
+        78.08271040718206,
+        -45.02060351465099
+      ],
+      "b": [
+        78.87982618076681,
+        -43.69127795501469
+      ],
+      "llego": true,
+      "error": 0.01694444444448896,
+      "posicion": [
+        78.88854017040627,
+        -43.67674590140566
+      ],
+      "subidaMax": 0.0023537162238511655,
+      "cambios": 66,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "19-1",
+      "direccion": -1,
+      "run": true,
+      "first": false,
+      "a": [
+        78.08271040718206,
+        -45.02060351465099
+      ],
+      "b": [
+        78.87982618076681,
+        -43.69127795501469
+      ],
+      "llego": true,
+      "error": 0.011444444444443161,
+      "posicion": [
+        78.88571169508073,
+        -43.68146286306899
+      ],
+      "subidaMax": 0.0034170267570061696,
+      "cambios": 9,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 46,
+      "interceptados": 20,
+      "diagnostico": {
+        "cuadro": 24,
+        "origen": [
+          78.30556,
+          -44.648964,
+          79.923638
+        ],
+        "camara": [
+          77.518465,
+          -45.961578,
+          80.293241
+        ],
+        "interseccion": [
+          77.557875,
+          -45.895855,
+          80.274734
+        ],
+        "fraccion": 0.94993
+      }
+    },
+    {
+      "boca": "19-1",
+      "direccion": -1,
+      "run": true,
+      "first": true,
+      "a": [
+        78.08271040718206,
+        -45.02060351465099
+      ],
+      "b": [
+        78.87982618076681,
+        -43.69127795501469
+      ],
+      "llego": true,
+      "error": 0.011444444444443161,
+      "posicion": [
+        78.88571169508073,
+        -43.68146286306899
+      ],
+      "subidaMax": 0.0034170267570061696,
+      "cambios": 46,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "19-2",
+      "direccion": 1,
+      "run": false,
+      "first": false,
+      "a": [
+        75.76564854683332,
+        -41.81315687797816
+      ],
+      "b": [
+        74.96166655004444,
+        -43.138340996823295
+      ],
+      "llego": true,
+      "error": 0.016944444444506847,
+      "posicion": [
+        74.95287749954196,
+        -43.15282777661722
+      ],
+      "subidaMax": 0.0026364170484356464,
+      "cambios": 0,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 66,
+      "interceptados": 0
+    },
+    {
+      "boca": "19-2",
+      "direccion": 1,
+      "run": false,
+      "first": true,
+      "a": [
+        75.76564854683332,
+        -41.81315687797816
+      ],
+      "b": [
+        74.96166655004444,
+        -43.138340996823295
+      ],
+      "llego": true,
+      "error": 0.016944444444506847,
+      "posicion": [
+        74.95287749954196,
+        -43.15282777661722
+      ],
+      "subidaMax": 0.0026364170484356464,
+      "cambios": 66,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "19-2",
+      "direccion": 1,
+      "run": true,
+      "first": false,
+      "a": [
+        75.76564854683332,
+        -41.81315687797816
+      ],
+      "b": [
+        74.96166655004444,
+        -43.138340996823295
+      ],
+      "llego": true,
+      "error": 0.011444444444452006,
+      "posicion": [
+        74.95573033888535,
+        -43.148125510388965
+      ],
+      "subidaMax": 0.006370009676601285,
+      "cambios": 0,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 46,
+      "interceptados": 0
+    },
+    {
+      "boca": "19-2",
+      "direccion": 1,
+      "run": true,
+      "first": true,
+      "a": [
+        75.76564854683332,
+        -41.81315687797816
+      ],
+      "b": [
+        74.96166655004444,
+        -43.138340996823295
+      ],
+      "llego": true,
+      "error": 0.011444444444452006,
+      "posicion": [
+        74.95573033888535,
+        -43.148125510388965
+      ],
+      "subidaMax": 0.006370009676601285,
+      "cambios": 46,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "19-2",
+      "direccion": -1,
+      "run": false,
+      "first": false,
+      "a": [
+        74.96166655004444,
+        -43.138340996823295
+      ],
+      "b": [
+        75.76564854683332,
+        -41.81315687797816
+      ],
+      "llego": true,
+      "error": 0.016944444444506847,
+      "posicion": [
+        75.7744375973358,
+        -41.79867009818423
+      ],
+      "subidaMax": 0.0012463062410859038,
+      "cambios": 8,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 66,
+      "interceptados": 58,
+      "diagnostico": {
+        "cuadro": 9,
+        "origen": [
+          74.995382,
+          -43.082769,
+          80.071631
+        ],
+        "camara": [
+          74.380142,
+          -44.096854,
+          80.342536
+        ],
+        "interseccion": [
+          74.423752,
+          -44.024973,
+          80.323334
+        ],
+        "fraccion": 0.92912
+      },
+      "muestras_camara": {
+        "1": [
+          [
+            74.96241578057908,
+            -43.13710605821792,
+            80.0655377097898
+          ],
+          [
+            74.96241578057908,
+            -43.13710605821792,
+            80.3355377097898
+          ],
+          78.6855377097898,
+          [
+            0.5453274363231333,
+            0.12,
+            true
+          ]
+        ],
+        "5": [
+          [
+            74.97290500806407,
+            -43.11981691774266,
+            80.06747640838701
+          ],
+          [
+            74.97290500806407,
+            -43.11981691774266,
+            80.33747640838702
+          ],
+          78.68747640838701,
+          [
+            0.5453274363231333,
+            0.12,
+            true
+          ]
+        ],
+        "9": [
+          [
+            74.99538192410334,
+            -43.0827687595814,
+            80.07163076252394
+          ],
+          [
+            74.38014215989274,
+            -44.09685361231474,
+            80.34253613672068
+          ],
+          78.69163076252394,
+          [
+            0.5453274363231333,
+            0.38654412160908147,
+            false
+          ]
+        ],
+        "13": [
+          [
+            75.02984652869686,
+            -43.02596158373413,
+            80.07561304990476
+          ],
+          [
+            74.41469045550902,
+            -44.03990849057481,
+            80.34722389929429
+          ],
+          78.69561304990476,
+          [
+            0.5453274363231333,
+            0.3871389360479742,
+            false
+          ]
+        ],
+        "17": [
+          [
+            75.07629882184466,
+            -42.949395390200856,
+            80.0764341628853
+          ],
+          [
+            74.38889858302953,
+            -44.0824206114203,
+            80.38106749144761
+          ],
+          78.69643416288531,
+          [
+            0.5453274363231333,
+            0.38794494966627036,
+            false
+          ]
+        ],
+        "21": [
+          [
+            75.13254874506086,
+            -42.85667999952036,
+            80.07512890041431
+          ],
+          [
+            74.40906958634213,
+            -44.049173233546426,
+            80.39663343815614
+          ],
+          78.69512890041432,
+          [
+            0.5453274363231333,
+            0.38854562301565637,
+            false
+          ]
+        ],
+        "25": [
+          [
+            75.18960553192974,
+            -42.76263467495715,
+            80.07432617044734
+          ],
+          [
+            74.3938695721016,
+            -44.0742270501222,
+            80.42874237533982
+          ],
+          78.69432617044734,
+          [
+            0.5453274363231333,
+            0.38904178922063665,
+            false
+          ]
+        ],
+        "29": [
+          [
+            75.24666231879863,
+            -42.66858935039394,
+            80.07352344048036
+          ],
+          [
+            74.41483982915395,
+            -44.03966228160138,
+            80.4447438133877
+          ],
+          78.69352344048036,
+          [
+            0.5453274363231333,
+            0.3894747362156914,
+            false
+          ]
+        ],
+        "33": [
+          [
+            75.30371910566751,
+            -42.574544025830726,
+            80.07272071051338
+          ],
+          [
+            74.39963933421184,
+            -44.06471689050595,
+            80.47684615173314
+          ],
+          78.69272071051338,
+          [
+            0.5453274363231333,
+            0.3898333234146715,
+            false
+          ]
+        ],
+        "37": [
+          [
+            75.3607758925364,
+            -42.480498701267514,
+            80.07191798054639
+          ],
+          [
+            74.3843735483462,
+            -44.089879116863784,
+            80.50840512746873
+          ],
+          78.69191798054639,
+          [
+            0.5453274363231333,
+            0.37437955954053515,
+            false
+          ]
+        ],
+        "41": [
+          [
+            75.41783267940528,
+            -42.3864533767043,
+            80.07111525057941
+          ],
+          [
+            74.40513339646229,
+            -44.0556611603138,
+            80.52265394291324
+          ],
+          78.69111525057941,
+          [
+            0.5453274363231333,
+            0.36557821554280384,
+            false
+          ]
+        ],
+        "45": [
+          [
+            75.47488946627416,
+            -42.29240805214109,
+            80.07031252061242
+          ],
+          [
+            74.38960254910698,
+            -44.08126028112703,
+            80.55199872757012
+          ],
+          78.69031252061242,
+          [
+            0.5453274363231333,
+            0.34811113943162264,
+            false
+          ]
+        ],
+        "49": [
+          [
+            75.53194625314305,
+            -42.19836272757788,
+            80.07014871570831
+          ],
+          [
+            74.41015148947587,
+            -44.04738995872589,
+            80.56510585822247
+          ],
+          78.69014871570832,
+          [
+            0.5453274363231333,
+            0.3385926968535643,
+            false
+          ]
+        ],
+        "53": [
+          [
+            75.58900304001193,
+            -42.10431740301467,
+            80.07048712147869
+          ],
+          [
+            74.39444115017257,
+            -44.07328493178442,
+            80.59405305614719
+          ],
+          78.6904871214787,
+          [
+            0.5453274363231333,
+            0.3206883725155123,
+            false
+          ]
+        ],
+        "57": [
+          [
+            75.64605982688082,
+            -42.01027207845146,
+            80.0708255272491
+          ],
+          [
+            74.41453099776695,
+            -44.040171320921935,
+            80.603701610021
+          ],
+          78.6908255272491,
+          [
+            0.5453274363231333,
+            0.3096960664715688,
+            false
+          ]
+        ],
+        "61": [
+          [
+            75.7031166137497,
+            -41.916226753888246,
+            80.06948846809725
+          ],
+          [
+            74.39788842856909,
+            -44.067602866013566,
+            80.62280655096478
+          ],
+          78.68948846809725,
+          [
+            0.5453274363231333,
+            0.28890008787072574,
+            false
+          ]
+        ],
+        "65": [
+          [
+            75.76017340061858,
+            -41.822181429325035,
+            80.06794596737639
+          ],
+          [
+            74.38077159480166,
+            -44.09581612994745,
+            80.63724617525293
+          ],
+          78.6879459673764,
+          [
+            0.5453274363231333,
+            0.2668865939788868,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "boca": "19-2",
+      "direccion": -1,
+      "run": false,
+      "first": true,
+      "a": [
+        74.96166655004444,
+        -43.138340996823295
+      ],
+      "b": [
+        75.76564854683332,
+        -41.81315687797816
+      ],
+      "llego": true,
+      "error": 0.016944444444506847,
+      "posicion": [
+        75.7744375973358,
+        -41.79867009818423
+      ],
+      "subidaMax": 0.0012463062410859038,
+      "cambios": 66,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "19-2",
+      "direccion": -1,
+      "run": true,
+      "first": false,
+      "a": [
+        74.96166655004444,
+        -43.138340996823295
+      ],
+      "b": [
+        75.76564854683332,
+        -41.81315687797816
+      ],
+      "llego": true,
+      "error": 0.011444444444452006,
+      "posicion": [
+        75.77158475799241,
+        -41.80337236441249
+      ],
+      "subidaMax": 0.0012463062410859038,
+      "cambios": 8,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 46,
+      "interceptados": 38,
+      "diagnostico": {
+        "cuadro": 9,
+        "origen": [
+          74.995382,
+          -43.082769,
+          80.071631
+        ],
+        "camara": [
+          74.380142,
+          -44.096854,
+          80.342536
+        ],
+        "interseccion": [
+          74.423752,
+          -44.024973,
+          80.323334
+        ],
+        "fraccion": 0.92912
+      }
+    },
+    {
+      "boca": "19-2",
+      "direccion": -1,
+      "run": true,
+      "first": true,
+      "a": [
+        74.96166655004444,
+        -43.138340996823295
+      ],
+      "b": [
+        75.76564854683332,
+        -41.81315687797816
+      ],
+      "llego": true,
+      "error": 0.011444444444452006,
+      "posicion": [
+        75.77158475799241,
+        -41.80337236441249
+      ],
+      "subidaMax": 0.0012463062410859038,
+      "cambios": 46,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "20-1",
+      "direccion": 1,
+      "run": false,
+      "first": false,
+      "a": [
+        72.84701307597453,
+        -39.85121803036104
+      ],
+      "b": [
+        71.8830927189605,
+        -41.06503743428156
+      ],
+      "llego": true,
+      "error": 0.016944444444699926,
+      "posicion": [
+        71.87255523835483,
+        -41.07830678618829
+      ],
+      "subidaMax": 0.030681810602416704,
+      "cambios": 0,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 66,
+      "interceptados": 0
+    },
+    {
+      "boca": "20-1",
+      "direccion": 1,
+      "run": false,
+      "first": true,
+      "a": [
+        72.84701307597453,
+        -39.85121803036104
+      ],
+      "b": [
+        71.8830927189605,
+        -41.06503743428156
+      ],
+      "llego": true,
+      "error": 0.016944444444699926,
+      "posicion": [
+        71.87255523835483,
+        -41.07830678618829
+      ],
+      "subidaMax": 0.030681810602416704,
+      "cambios": 66,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "20-1",
+      "direccion": 1,
+      "run": true,
+      "first": false,
+      "a": [
+        72.84701307597453,
+        -39.85121803036104
+      ],
+      "b": [
+        71.8830927189605,
+        -41.06503743428156
+      ],
+      "llego": true,
+      "error": 0.011444444444432503,
+      "posicion": [
+        71.8759756009123,
+        -41.07399968507752
+      ],
+      "subidaMax": 0.07413221309180074,
+      "cambios": 0,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 46,
+      "interceptados": 0
+    },
+    {
+      "boca": "20-1",
+      "direccion": 1,
+      "run": true,
+      "first": true,
+      "a": [
+        72.84701307597453,
+        -39.85121803036104
+      ],
+      "b": [
+        71.8830927189605,
+        -41.06503743428156
+      ],
+      "llego": true,
+      "error": 0.011444444444432503,
+      "posicion": [
+        71.8759756009123,
+        -41.07399968507752
+      ],
+      "subidaMax": 0.07413221309180074,
+      "cambios": 46,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "20-1",
+      "direccion": -1,
+      "run": false,
+      "first": false,
+      "a": [
+        71.8830927189605,
+        -41.06503743428156
+      ],
+      "b": [
+        72.84701307597453,
+        -39.85121803036104
+      ],
+      "llego": true,
+      "error": 0.016944444444699926,
+      "posicion": [
+        72.8575505565802,
+        -39.8379486784543
+      ],
+      "subidaMax": 0.016115698498211373,
+      "cambios": 11,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 66,
+      "interceptados": 0
+    },
+    {
+      "boca": "20-1",
+      "direccion": -1,
+      "run": false,
+      "first": true,
+      "a": [
+        71.8830927189605,
+        -41.06503743428156
+      ],
+      "b": [
+        72.84701307597453,
+        -39.85121803036104
+      ],
+      "llego": true,
+      "error": 0.016944444444699926,
+      "posicion": [
+        72.8575505565802,
+        -39.8379486784543
+      ],
+      "subidaMax": 0.016115698498211373,
+      "cambios": 66,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 66,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    },
+    {
+      "boca": "20-1",
+      "direccion": -1,
+      "run": true,
+      "first": false,
+      "a": [
+        71.8830927189605,
+        -41.06503743428156
+      ],
+      "b": [
+        72.84701307597453,
+        -39.85121803036104
+      ],
+      "llego": true,
+      "error": 0.011444444444432503,
+      "posicion": [
+        72.85413019402273,
+        -39.84225577956508
+      ],
+      "subidaMax": 0.016115698498211373,
+      "cambios": 11,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 46,
+      "interceptados": 0
+    },
+    {
+      "boca": "20-1",
+      "direccion": -1,
+      "run": true,
+      "first": true,
+      "a": [
+        71.8830927189605,
+        -41.06503743428156
+      ],
+      "b": [
+        72.84701307597453,
+        -39.85121803036104
+      ],
+      "llego": true,
+      "error": 0.011444444444432503,
+      "posicion": [
+        72.85413019402273,
+        -39.84225577956508
+      ],
+      "subidaMax": 0.016115698498211373,
+      "cambios": 46,
+      "invasiones": 0,
+      "choques": 0,
+      "cuadros": 46,
+      "rayos_brazo": 0,
+      "interceptados": 0
+    }
+  ],
+  "cotejo": "Se ensayan los doce ejes de boca. Prueba de la simulación de movimiento y cámara de World.step y World.camera en su configuración de ensayo. Solo se inicia una vuelta si los dos extremos están fuera de las huellas cerradas. Dos velocidades y dos cámaras. Las colisiones del brazo se cruzan por separado con los triángulos de Piedra, Metal, Madera y otros materiales de los cuatro conjuntos de soportales por debajo de Z local 83,5 m.",
+  "totales": {
+    "previstos": 96,
+    "ejecutados": 88,
+    "completos": 80,
+    "pasos": 4696,
+    "invasiones": 0,
+    "choques_camara": 0,
+    "rayos": 2348,
+    "ocultos": 145
+  },
+  "sha256": {
+    "volumenes": "f43bcfed8adc9ec4446bc8bda77bdafb8c71d5df9b41f6b69d8c591f14a9df01",
+    "suelo": "6e27eab72dc4c88cae7b9d4fc13fa7200ec1d586fee14f4e99e6b6c73fb74138",
+    "contornos": "6c522e2112138d436483f86b7ae8518918e91398a974320db9cf18cf070f85a6",
+    "Soportales_ensayo.glb": "9a8b7bcffc00f9b4e836399eb829f3de899ba3ef961a465f6e9c73209e517bb5",
+    "mobiliario_soportales.json": "758027555688c20231664675fa109597aedbe82f315b13b955c95833b2686e9c",
+    "Sur18_ensayo.glb": "e8eb34f7f6faf7a6556363ce4f63070683b4a3b3e409d9a55be888ec29008740",
+    "mobiliario_sur18.json": "1709412d5cbb82a1b293beff97e91e173fcc913ff74466279e1dd99ce9cfaa30",
+    "Sur19_ensayo.glb": "fd34ed82d87588672688c7ed462d3331e919fbc315839bf96797c545384cabb6",
+    "mobiliario_sur19.json": "4e5ba77a8a812543db616dd201fa27e392997548dd3321cb4974896ad2d17403",
+    "Sur24_ensayo.glb": "064453b467c1f740a17885b4b74d98f42b89ae2eae3eb554a28c8a55ea1d9fc7",
+    "mobiliario_sur24.json": "2cc55e2082537b7b2ef24079c637905dc87b0553d94ebf4a56957fb729ff59fb"
+  }
+}

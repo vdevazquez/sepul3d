@@ -1,0 +1,506 @@
+{
+ "originales": [
+  {
+   "archivo": "IglesiaDeElSalvador20120909191513SAM_1070.jpg",
+   "autor": "Rowanwindwhistler",
+   "licencia": "CC BY-SA 3.0",
+   "sha256": "a0b32ec21426291046e8a24afa55fbd7871b0d3cbed07fcec2fca5e228ae3ce1"
+  },
+  {
+   "archivo": "IglesiaDeElSalvador20120909191614SAM_1073.jpg",
+   "autor": "Rowanwindwhistler",
+   "licencia": "CC BY-SA 3.0",
+   "sha256": "e87236972d576d2939348962289d11ca32b349a8c331f0dd92b0d21946957548"
+  },
+  {
+   "archivo": "IglesiaDeElSalvador20120909192315SAM_1079.jpg",
+   "autor": "Rowanwindwhistler",
+   "licencia": "CC BY-SA 3.0",
+   "sha256": "a423f2e1a8ee08ac1196085177fa1ac537a5cfe6518e0e0b133e1da4245eb525"
+  },
+  {
+   "archivo": "IglesiaDeElSalvador20120909192552SAM_1082.jpg",
+   "autor": "Rowanwindwhistler",
+   "licencia": "CC BY-SA 3.0",
+   "sha256": "0d4d35f69cf62701c42bdb08dd7987714e272c36475aa1f496a53a1a88fd5fcb"
+  }
+ ],
+ "archivos_md": 4,
+ "enlaces_locales_md": 96,
+ "navegador": "156.0.8078.79",
+ "html_sha256": "a2c4e4666b9f0be72dcfb02ded2201270648ce8a01f0de336da22a38d4b1fd7f",
+ "pruebas": [
+  {
+   "modo": "Ruta local en memoria sin servidor. Solo archivos permitidos.",
+   "ventana": [
+    1440,
+    900
+   ],
+   "variantes": 12,
+   "errores": [],
+   "recursos_externos": [],
+   "medidas": [
+    {
+     "ventana": 1440,
+     "contenido": 1440,
+     "activo": 0,
+     "archivos": [
+      [
+       "IglesiaDeElSalvador20120909192315SAM_1079.jpg",
+       960,
+       720
+      ],
+      [
+       "25_estudio.png",
+       960,
+       720
+      ]
+     ],
+     "visible": true
+    },
+    {
+     "ventana": 1440,
+     "contenido": 1440,
+     "activo": 0,
+     "archivos": [
+      [
+       "IglesiaDeElSalvador20120909192315SAM_1079.jpg",
+       960,
+       720
+      ],
+      [
+       "25_base.png",
+       960,
+       720
+      ]
+     ],
+     "visible": true
+    },
+    {
+     "ventana": 1440,
+     "contenido": 1440,
+     "activo": 1,
+     "archivos": [
+      [
+       "IglesiaDeElSalvador20120909192552SAM_1082.jpg",
+       960,
+       720
+      ],
+      [
+       "28_estudio.png",
+       960,
+       720
+      ]
+     ],
+     "visible": true
+    },
+    {
+     "ventana": 1440,
+     "contenido": 1440,
+     "activo": 1,
+     "archivos": [
+      [
+       "IglesiaDeElSalvador20120909192552SAM_1082.jpg",
+       960,
+       720
+      ],
+      [
+       "28_base.png",
+       960,
+       720
+      ]
+     ],
+     "visible": true
+    },
+    {
+     "ventana": 1440,
+     "contenido": 1440,
+     "activo": 2,
+     "archivos": [
+      [
+       "vista2017.jpg",
+       960,
+       540
+      ],
+      [
+       "41_estudio.png",
+       960,
+       540
+      ]
+     ],
+     "visible": true
+    },
+    {
+     "ventana": 1440,
+     "contenido": 1440,
+     "activo": 2,
+     "archivos": [
+      [
+       "vista2017.jpg",
+       960,
+       540
+      ],
+      [
+       "41_base.png",
+       960,
+       540
+      ]
+     ],
+     "visible": true
+    },
+    {
+     "ventana": 1440,
+     "contenido": 1440,
+     "activo": 3,
+     "archivos": [
+      [
+       "Frontal_E_base.png",
+       960,
+       720
+      ],
+      [
+       "Frontal_E_estudio.png",
+       960,
+       720
+      ]
+     ],
+     "visible": true
+    },
+    {
+     "ventana": 1440,
+     "contenido": 1440,
+     "activo": 4,
+     "archivos": [
+      [
+       "IglesiaDeElSalvador20120909191513SAM_1070.jpg",
+       960,
+       720
+      ],
+      [
+       "17_estudio.png",
+       960,
+       720
+      ]
+     ],
+     "visible": true
+    },
+    {
+     "ventana": 1440,
+     "contenido": 1440,
+     "activo": 4,
+     "archivos": [
+      [
+       "IglesiaDeElSalvador20120909191513SAM_1070.jpg",
+       960,
+       720
+      ],
+      [
+       "17_base.png",
+       960,
+       720
+      ]
+     ],
+     "visible": true
+    },
+    {
+     "ventana": 1440,
+     "contenido": 1440,
+     "activo": 5,
+     "archivos": [
+      [
+       "IglesiaDeElSalvador20120909191614SAM_1073.jpg",
+       960,
+       720
+      ],
+      [
+       "19_estudio.png",
+       960,
+       720
+      ]
+     ],
+     "visible": true
+    },
+    {
+     "ventana": 1440,
+     "contenido": 1440,
+     "activo": 5,
+     "archivos": [
+      [
+       "IglesiaDeElSalvador20120909191614SAM_1073.jpg",
+       960,
+       720
+      ],
+      [
+       "19_base.png",
+       960,
+       720
+      ]
+     ],
+     "visible": true
+    },
+    {
+     "ventana": 1440,
+     "contenido": 1440,
+     "activo": 6,
+     "archivos": [
+      [
+       "Frontal_O_base.png",
+       960,
+       720
+      ],
+      [
+       "Frontal_O_estudio.png",
+       960,
+       720
+      ]
+     ],
+     "visible": true
+    }
+   ]
+  },
+  {
+   "modo": "Ruta local en memoria sin servidor. Solo archivos permitidos.",
+   "ventana": [
+    390,
+    844
+   ],
+   "variantes": 12,
+   "errores": [],
+   "recursos_externos": [],
+   "medidas": [
+    {
+     "ventana": 390,
+     "contenido": 390,
+     "activo": 0,
+     "archivos": [
+      [
+       "IglesiaDeElSalvador20120909192315SAM_1079.jpg",
+       960,
+       720
+      ],
+      [
+       "25_estudio.png",
+       960,
+       720
+      ]
+     ],
+     "visible": true
+    },
+    {
+     "ventana": 390,
+     "contenido": 390,
+     "activo": 0,
+     "archivos": [
+      [
+       "IglesiaDeElSalvador20120909192315SAM_1079.jpg",
+       960,
+       720
+      ],
+      [
+       "25_base.png",
+       960,
+       720
+      ]
+     ],
+     "visible": true
+    },
+    {
+     "ventana": 390,
+     "contenido": 390,
+     "activo": 1,
+     "archivos": [
+      [
+       "IglesiaDeElSalvador20120909192552SAM_1082.jpg",
+       960,
+       720
+      ],
+      [
+       "28_estudio.png",
+       960,
+       720
+      ]
+     ],
+     "visible": true
+    },
+    {
+     "ventana": 390,
+     "contenido": 390,
+     "activo": 1,
+     "archivos": [
+      [
+       "IglesiaDeElSalvador20120909192552SAM_1082.jpg",
+       960,
+       720
+      ],
+      [
+       "28_base.png",
+       960,
+       720
+      ]
+     ],
+     "visible": true
+    },
+    {
+     "ventana": 390,
+     "contenido": 390,
+     "activo": 2,
+     "archivos": [
+      [
+       "vista2017.jpg",
+       960,
+       540
+      ],
+      [
+       "41_estudio.png",
+       960,
+       540
+      ]
+     ],
+     "visible": true
+    },
+    {
+     "ventana": 390,
+     "contenido": 390,
+     "activo": 2,
+     "archivos": [
+      [
+       "vista2017.jpg",
+       960,
+       540
+      ],
+      [
+       "41_base.png",
+       960,
+       540
+      ]
+     ],
+     "visible": true
+    },
+    {
+     "ventana": 390,
+     "contenido": 390,
+     "activo": 3,
+     "archivos": [
+      [
+       "Frontal_E_base.png",
+       960,
+       720
+      ],
+      [
+       "Frontal_E_estudio.png",
+       960,
+       720
+      ]
+     ],
+     "visible": true
+    },
+    {
+     "ventana": 390,
+     "contenido": 390,
+     "activo": 4,
+     "archivos": [
+      [
+       "IglesiaDeElSalvador20120909191513SAM_1070.jpg",
+       960,
+       720
+      ],
+      [
+       "17_estudio.png",
+       960,
+       720
+      ]
+     ],
+     "visible": true
+    },
+    {
+     "ventana": 390,
+     "contenido": 390,
+     "activo": 4,
+     "archivos": [
+      [
+       "IglesiaDeElSalvador20120909191513SAM_1070.jpg",
+       960,
+       720
+      ],
+      [
+       "17_base.png",
+       960,
+       720
+      ]
+     ],
+     "visible": true
+    },
+    {
+     "ventana": 390,
+     "contenido": 390,
+     "activo": 5,
+     "archivos": [
+      [
+       "IglesiaDeElSalvador20120909191614SAM_1073.jpg",
+       960,
+       720
+      ],
+      [
+       "19_estudio.png",
+       960,
+       720
+      ]
+     ],
+     "visible": true
+    },
+    {
+     "ventana": 390,
+     "contenido": 390,
+     "activo": 5,
+     "archivos": [
+      [
+       "IglesiaDeElSalvador20120909191614SAM_1073.jpg",
+       960,
+       720
+      ],
+      [
+       "19_base.png",
+       960,
+       720
+      ]
+     ],
+     "visible": true
+    },
+    {
+     "ventana": 390,
+     "contenido": 390,
+     "activo": 6,
+     "archivos": [
+      [
+       "Frontal_O_base.png",
+       960,
+       720
+      ],
+      [
+       "Frontal_O_estudio.png",
+       960,
+       720
+      ]
+     ],
+     "visible": true
+    }
+   ]
+  }
+ ],
+ "lecturas": {
+  "17_base.png": "ce81be0ca46dd0488b5e0a3423287fafc6ae7b392391db5f5b7c1767f6435550",
+  "17_estudio.png": "bf0a38a9ce0af8bf3ab338cd4e6a4f7ae69f2a276301b5702e76a344698a4acd",
+  "19_base.png": "33a600d346e602817f556540d345c080f9bfd6e8a5f30677a077c8760268fbec",
+  "19_estudio.png": "b79c72248ae4401b452cad0f6150737ea866c9689b5070f9629dfb0e67b17732",
+  "25_base.png": "e8926c6842c20d619dbecbb8d0111592bc958392310ad0af349add584f4e8704",
+  "25_estudio.png": "96c60ec315a92919883fe5dc5beb359d52088d483cdde1b208c6f28a0a6f509a",
+  "28_base.png": "62025431af6d8b8fed59b6244441654e1371e101415b19c984881f881a5d4bb7",
+  "28_estudio.png": "94a044c0b404440f8519db2262d8dc85b848d5de0576b559cc0f51aea9238890",
+  "41_base.png": "bc97f3c2ea854de697295a1c6ae8344b9788953ecea31bb2a0ba243a394d3325",
+  "41_estudio.png": "54eba727b9c3e164c53e832b57c1557bfaca4594c45f47ca2b7ea890d7edb108",
+  "Frontal_E_base.png": "184edf20bb73175b6ea871f8ff30764980d9291e1359ad605a263e3d6593cd0f",
+  "Frontal_E_estudio.png": "b7e10f8951a3a2d4008aa91696854c02ddef4e5e7664033a629ee9c2e224d467",
+  "Frontal_O_base.png": "ddbf73ab3c7e8e50f00179f470ec935868b22f8571ce90981c8c3ff39d4e144e",
+  "Frontal_O_estudio.png": "6e7a687e2f9341f1ceb4975ea0437e389179768d60ba8f50320cd33ad2df5919"
+ }
+}

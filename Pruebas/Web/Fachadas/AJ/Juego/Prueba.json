@@ -1,0 +1,104 @@
+{
+  "titulo": "Sepúlveda de hoy · Fichas de calle",
+  "version": 1,
+  "registro_sha256": "ef1d552e376e90d5658f5d99222b0fa87fd31c4437fa0a4fca983a13aec26ce2",
+  "coordenadas": "ETRS89 / UTM 30N EPSG:25830 en metros. Latitud y longitud geográficas ETRS89 EPSG:4258 en grados decimales.",
+  "advertencia": "Las calles son candidatas y los puntos de toma son orientativos. Verificar los lugares accesibles desde vía pública. Las anotaciones no validan por sí solas el modelo.",
+  "fuentes": "Dirección General del Catastro 40227, derivado sin carácter oficial. © OpenStreetMap contributors ODbL 1.0. MDT05 y LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es IGN · © Junta de Castilla y León / ITACyL · Cartografía disponible gratuitamente en www.jcyl.es",
+  "tramos": [
+    {
+      "id": "F0540-00-010",
+      "via_candidata": "Plaza de España",
+      "estado_inventario": "aproximado",
+      "ancho_en_planta_m": 9.938,
+      "azimut_exterior_grados": 109.64,
+      "inicio": {
+        "E": 437300.69,
+        "N": 4572038.72,
+        "latitud": 41.2973653,
+        "longitud": -3.7488924
+      },
+      "fin": {
+        "E": 437297.35,
+        "N": 4572029.36,
+        "latitud": 41.2972807,
+        "longitud": -3.7489313
+      },
+      "media_arista": {
+        "E": 437299.02,
+        "N": 4572034.04,
+        "latitud": 41.297323,
+        "longitud": -3.7489118
+      },
+      "cota_MDT05_m": [
+        979,
+        978.37
+      ],
+      "cota_ensayo2025_m": [
+        978.96,
+        978.65
+      ],
+      "punto_sugerido": {
+        "E": 437301.24,
+        "N": 4572032.98,
+        "latitud": 41.2973136,
+        "longitud": -3.7488852,
+        "azimut_hacia_frente": 295.56
+      },
+      "vistas": [
+        "F01",
+        "C18",
+        "C72"
+      ],
+      "pendiente": "Detalle en Castillo.csv. Sin escala vertical medida.",
+      "apunte": ""
+    },
+    {
+      "id": "F0591-00-004",
+      "via_candidata": "Calle de los Santos Justo y Pastor",
+      "estado_inventario": "aproximado",
+      "ancho_en_planta_m": 4.513,
+      "azimut_exterior_grados": 110.76,
+      "inicio": {
+        "E": 437252.81,
+        "N": 4572126.04,
+        "latitud": 41.298148,
+        "longitud": -3.7494732
+      },
+      "fin": {
+        "E": 437251.21,
+        "N": 4572121.82,
+        "latitud": 41.2981099,
+        "longitud": -3.7494919
+      },
+      "media_arista": {
+        "E": 437252.01,
+        "N": 4572123.93,
+        "latitud": 41.298129,
+        "longitud": -3.7494825
+      },
+      "cota_MDT05_m": [
+        977.94,
+        978.72
+      ],
+      "cota_ensayo2025_m": [
+        977.24,
+        977.52
+      ],
+      "punto_sugerido": {
+        "E": 437255.81,
+        "N": 4572123.61,
+        "latitud": 41.2981264,
+        "longitud": -3.7494371,
+        "azimut_hacia_frente": 274.81
+      },
+      "vistas": [
+        "F04",
+        "C35",
+        "C19"
+      ],
+      "pendiente": "Posición y cota exploradas en control_restitucion.json. Falta medir ambas bocas.",
+      "apunte": "Prueba de exportación. Revisar la jamba. <span>texto</span>"
+    }
+  ]
+}

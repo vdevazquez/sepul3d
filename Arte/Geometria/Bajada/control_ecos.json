@@ -1,0 +1,193 @@
+{
+  "fuente": "Vista de prueba sobre el túnel 1080409812 en Calles_OSM.json y todos los retornos de las dos teselas del vuelo. Coordenadas locales en m, alturas sobre 900 m. Orden de percentiles mínimo, mediana, máximo.",
+  "credito": "© OpenStreetMap contributors, ODbL 1.0. Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es.",
+  "sha256_ejes": "88e05e3684408baacef68416c66cb259e4b17b65622bea66aaa7f6bf10168d7c",
+  "sha256_LAZ": [
+    "84f41cd168f99b262c77c862ef4bf2adb340301ef885873cab593d7c5750e03b",
+    "b3045b595c2072013df96e2b82339e80076faafc784068c0cbeb44eec6fb1af8"
+  ],
+  "longitud_tunel_en_eje_m": 10.2813,
+  "cruce_en_planta_con_Los_Fueros": {
+    "via": 35913295,
+    "a_desde_inicio_m": 4.1229,
+    "xy": [
+      -26.7544,
+      -44.4961
+    ]
+  },
+  "alcance": "Bandas laterales de 0,5, 1 y 1,5 m a cada lado del eje. Se mantienen aparte los puntos marcados para excluir o de clase 7. El cruce en planta no implica que ambas vías se conecten.",
+  "franjas": {
+    "0.5": {
+      "validos": {
+        "n": 42,
+        "clase": {
+          "1": 3,
+          "2": 25,
+          "3": 9,
+          "4": 3,
+          "6": 2
+        },
+        "Z_local": [
+          70.981,
+          77.174,
+          79.337
+        ],
+        "Z_suelo": [
+          70.981,
+          77.115,
+          77.249
+        ],
+        "retornos_no_primeros": 13,
+        "pasadas": {
+          "7531": 42
+        }
+      },
+      "excluidos": {
+        "n": 0,
+        "clase": {},
+        "Z_local": null,
+        "Z_suelo": null,
+        "retornos_no_primeros": 0,
+        "pasadas": {}
+      }
+    },
+    "1.0": {
+      "validos": {
+        "n": 85,
+        "clase": {
+          "1": 4,
+          "2": 52,
+          "3": 10,
+          "4": 9,
+          "6": 10
+        },
+        "Z_local": [
+          70.981,
+          77.153,
+          79.337
+        ],
+        "Z_suelo": [
+          70.981,
+          77.137,
+          77.263
+        ],
+        "retornos_no_primeros": 17,
+        "pasadas": {
+          "7531": 85
+        }
+      },
+      "excluidos": {
+        "n": 1,
+        "clase": {
+          "7": 1
+        },
+        "Z_local": [
+          76.907,
+          76.907,
+          76.907
+        ],
+        "Z_suelo": null,
+        "retornos_no_primeros": 1,
+        "pasadas": {
+          "7531": 1
+        }
+      }
+    },
+    "1.5": {
+      "validos": {
+        "n": 114,
+        "clase": {
+          "1": 5,
+          "2": 70,
+          "3": 12,
+          "4": 12,
+          "6": 15
+        },
+        "Z_local": [
+          70.981,
+          77.165,
+          79.337
+        ],
+        "Z_suelo": [
+          70.981,
+          77.1375,
+          77.275
+        ],
+        "retornos_no_primeros": 20,
+        "pasadas": {
+          "7531": 114
+        }
+      },
+      "excluidos": {
+        "n": 1,
+        "clase": {
+          "7": 1
+        },
+        "Z_local": [
+          76.907,
+          76.907,
+          76.907
+        ],
+        "Z_suelo": null,
+        "retornos_no_primeros": 1,
+        "pasadas": {
+          "7531": 1
+        }
+      }
+    }
+  },
+  "control_superior": {
+    "referencia": "Plano robusto Z=b0+b1(X−Xcruce)+b2(Y−Ycruce) sobre retornos de suelo de Los Fueros a menos de 1 m de su eje y hasta 10 m de abscisa a ambos lados. Fuera de la franja de 1,5 m del eje del túnel. Se ajusta cinco veces, excluyendo residuos sobre 0,25 m.",
+    "ecos_disponibles": 87,
+    "ecos_usados": 87,
+    "coeficientes": [
+      77.120782,
+      0.02863,
+      0.036163
+    ],
+    "residuo_suelo_interno_p95": 0.04112,
+    "cruce": "Hasta 1 m a cada lado del eje del túnel y 1,5 m a ambos lados del de Los Fueros.",
+    "en_cruce": {
+      "n": 28,
+      "clase": {
+        "2": 27,
+        "3": 1
+      },
+      "Z_local": [
+        76.958,
+        77.137,
+        77.245
+      ],
+      "Z_suelo": [
+        76.958,
+        77.137,
+        77.245
+      ],
+      "retornos_no_primeros": 10,
+      "pasadas": {
+        "7531": 28
+      }
+    },
+    "excluidos_cruce": {
+      "n": 0,
+      "clase": {},
+      "Z_local": null,
+      "Z_suelo": null,
+      "retornos_no_primeros": 0,
+      "pasadas": {}
+    },
+    "delta_Z_cruce_a_plano": [
+      -0.10149,
+      -0.01556,
+      0.08663
+    ],
+    "delta_Z_valido_a_plano_tunel_1m": [
+      -5.88591,
+      -0.02017,
+      2.10832
+    ],
+    "retornos_un_metro_bajo_plano_en_cruce": 0,
+    "retornos_un_metro_bajo_plano_en_tunel_1m": 10
+  },
+  "limite": "Se comprueba si el vuelo muestra una segunda superficie en el cruce. Las marcas de inicio y final son vértices de eje. La detección de suelo en planta no verifica el intradós, las bocas ni el nivel peatonal. Esta prueba no abre el paso."
+}

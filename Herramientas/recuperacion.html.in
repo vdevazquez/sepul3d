@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El giro de El Salvador · Sepúlveda</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f1e4;color:#163737;font:16px/1.43 system-ui,sans-serif;--verde:#153b39;--agua:#007c81;--rojo:#a84223}
+body>header{background:var(--verde);color:#faf4dd;border-bottom:3px solid #c99453}
+main,body>header>div{max-width:1228px;margin:auto;padding:21px 34px}
+h1,h2,.medida{font:normal 37px/1.08 Georgia,serif;margin:8px 0}
+h2{font-size:23px;margin:0 0 9px}
+small,.lema,.leyenda,footer,.informe,table{font-size:14px}
+.lema{text-transform:uppercase;letter-spacing:2px;color:#dcbb86;font-weight:600;font-size:12px}
+header>div{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.cifra{text-align:right;font-size:14px}.cifra strong{display:block;color:#ffdea4;font:36px Georgia,serif}
+nav,.avanzar,.leyenda,.modo,.read{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+nav{margin:0 0 12px}
+button,input,label{font:inherit;color:inherit;accent-color:var(--verde)}
+button{border:1px solid #aeb9a7;background:transparent;padding:8px 15px;border-radius:4px;cursor:pointer;font-size:15px}
+button:focus-visible,input:focus-visible{outline:3px solid #cb7426;outline-offset:3px}
+button:hover{background:#e2e5d7}
+button[aria-pressed=true]{color:white;background:var(--verde);border-color:var(--verde)}
+nav em{font-size:12px;font-style:normal;opacity:.82}
+.modo{margin-left:auto;font-size:14px}
+.plano{background:#fcf9ef;border:1px solid #c8c0ab;border-radius:3px;overflow:hidden}
+canvas{display:block;width:100%;height:clamp(265px,33vw,394px);touch-action:pan-y;cursor:crosshair}
+.leyenda{padding:10px 18px;border-top:1px solid #d5ccba;gap:9px 22px}
+.leyenda span{display:inline-flex;align-items:center;gap:7px}
+i{display:inline-block;width:11px;height:11px;border:1.9px solid;border-radius:50%}
+i.lleno{background:currentColor}i.muro{width:24px;border-radius:0;background:#af906b;border-color:#86653f}
+i.eje{width:26px;height:0;border-top:none;border-bottom:2px dashed #55756e;border-left:none;border-right:none;border-radius:0}
+.avanzar{margin:16px 0}
+.avanzar button{font-size:20px;line-height:20px;min-height:40px}
+.avanzar output{min-width:132px;font-variant-numeric:tabular-nums}
+input[type=range]{flex:1;min-width:105px;cursor:pointer}
+.read{align-items:flex-start;gap:26px;padding:12px 0;border-top:2px solid #dbcdb5}
+.read article{flex:1}
+.read section{flex:1.33;border-left:1px solid #cbbc9d;padding-left:28px}
+.informe{font-variant-numeric:tabular-nums}
+.medida{font-size:31px;color:#a84223}
+p{margin:5px 0 8px}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th{text-align:left;font-weight:600}th:not(:first-child),td:not(:first-child){text-align:right}
+td,th{padding:5px 4px;border-bottom:1px solid #dbd3bc;white-space:nowrap}td:first-child,th:first-child{padding-left:0}
+footer{padding-top:10px;color:#435e57;border-top:1px solid #cbbc9d}footer p{font-size:12.5px}
+details{margin-top:7px}summary{cursor:pointer}a{color:inherit}code{overflow-wrap:anywhere}
+@media(max-width:780px){
+ main,body>header>div{padding:15px}header h1{font-size:29px}.cifra strong{font-size:29px}
+ .cifra{font-size:13px}.modo{margin:0;width:100%;justify-content:space-between;gap:4px}
+ nav{gap:6px}nav button{padding:8px 9px;font-size:14px;flex:auto}nav em{font-size:11px}
+ .leyenda{padding:8px;gap:6px 12px;font-size:12px}
+ .avanzar{gap:6px;margin:9px 0} .avanzar output{min-width:0;font-size:13px;text-align:right}
+ .avanzar button{padding:6px 13px}.read{display:block}.read section{border:0;padding:12px 0 0}
+ .medida{font-size:27px}table{font-size:12.5px}canvas{height:clamp(215px,56vw,350px)}
+}
+@media(max-width:395px){body>header>div{align-items:flex-end}.cifra{max-width:89px}main{padding:11px}.lema{letter-spacing:1px;font-size:10px}h1{font-size:26px!important}.avanzar input{min-width:50px}table{font-size:11.5px}}
+</style>
+<body><header><div><div><div class="lema">Sepúlveda · El peso del agua</div><h1>El giro de El Salvador</h1></div>
+<div class="cifra"><strong>4.123</strong>posiciones recuperadas</div></div></header>
+<main>
+<nav aria-label="Tipo de prueba" id="tipos">
+<button data-k="ramal">Con ramal <em>1.527</em></button>
+<button data-k="p">Elvira <em>1.282</em></button>
+<button data-k="m">Mula <em>1.314</em></button>
+<button data-k="pendiente">En la subida <em>455</em></button>
+<div class="modo"><label><input id="puntos" type="checkbox" checked> Ver la muestra</label>
+<label><input id="detalle" type="checkbox"> Ampliar el caso</label></div></nav>
+<div class="plano"><canvas id="vista" role="img" aria-label="Plano del giro con la posición inicial y final de los personajes"></canvas>
+<div class="leyenda"><span style="color:var(--rojo)"><b>Elvira</b></span><span style="color:var(--agua)"><b>Mula</b></span><span><i></i>Antes</span><span><i class="lleno"></i>Al volver</span><span><i class="muro"></i>Tapia</span><span><i class="eje"></i>Eje de la subida</span></div></div>
+<div class="avanzar"><button id="anterior" aria-label="Caso anterior">←</button><input id="indice" type="range" min="0" value="0" aria-label="Número de caso">
+<button id="siguiente" aria-label="Caso siguiente">→</button><output id="cuenta" for="indice"></output></div>
+<div class="read">
+<article aria-live="polite"><div class="informe" id="seleccion"></div><div id="medida" class="medida"></div><p id="comentario"></p><small>Pulsa un punto o mueve el deslizador. En cada grupo se muestra primero el mayor desplazamiento en planta.</small></article>
+<section><h2>Posición en la villa</h2><table><thead><tr><th>Momento</th><th>Este</th><th>Norte</th><th>Cota</th></tr></thead><tbody id="valores"></tbody></table>
+<small>ETRS89 / UTM 30N · EPSG 25830 · Metros. Cota de juego.</small></section></div>
+<footer>Prueba de guardados anteriores al cierre del recinto de 63,65 m². Los anillos muestran el espacio de colisión. Las flechas indican dónde reaparece cada personaje al cargar, sin simular que atraviesa una pared. Las posiciones son casos de prueba, sin datos de jugadores.
+<details><summary>Geometría, limitaciones y créditos</summary>
+<p>La rejilla de 25 cm se filtró con las colisiones anteriores. Con ramal, cada salida exige margen a los edificios, a la tapia y entre los cuerpos. Se conserva la carga, el tiempo, las decisiones y el recorrido de la calle. La muestra del eje se comprueba cada 20 cm donde las posiciones son válidas. Las coordenadas impresas expresan el resultado numérico del juego. La tapia y la rasante requieren contraste sobre el terreno.</p>
+<p id="credito"></p><p>El eje se ofrece por separado en la base de vías © <a href="https://www.openstreetmap.org/copyright">colaboradores de OpenStreetMap</a>, ODbL 1.0, vía 292662915. Descargar <button id="datos">Eje en CSV</button></p>
+<p>Serie completa en Pruebas/UE/rescates.txt. SHA-256 <code id="hash"></code></p></details></footer></main>
+<script>
+const data=/*DATOS*/
+const $=s=>document.getElementById(s),vista=$('vista'),ctx=vista.getContext('2d')
+const colores=['#a84223','#007c81'],dec=(x,n=2)=>x.toLocaleString('es-ES',{minimumFractionDigits:n,maximumFractionDigits:n,useGrouping:false})
+const nc=n=>Number(n).toLocaleString('es-ES',{useGrouping:'always'})
+let modo='ramal',pos=[],cursor=0
+function dibujar(){
+ const grupo=data.series[modo],item=grupo[cursor],w=vista.clientWidth,h=vista.clientHeight,sd=Math.min(2,devicePixelRatio||1)
+ vista.width=Math.round(sd*w);vista.height=Math.round(sd*h)
+ ctx.setTransform(sd,0,0,sd,0,0)
+ const chicos=w<600,detalle=$('detalle').checked,eje=modo==='pendiente'
+ const muestras=item.slice(1,3).filter(Boolean).flat(),x0=muestras.map(p=>p[0]),y0=muestras.map(p=>p[1])
+ const cx=detalle?(Math.min(...x0)+Math.max(...x0))/2:eje?-20:-27
+ const cy=detalle?(Math.min(...y0)+Math.max(...y0))/2:eje?23:25.85
+ const dx=detalle?Math.max(7,Math.max(...x0)-Math.min(...x0)+4):eje?87:27.5
+ const dy=detalle?Math.max(6,Math.max(...y0)-Math.min(...y0)+3):eje?58:10.4
+ const k=Math.min((w-10)/dx,(h-10)/dy)
+ const xy=([x,y])=>[w/2+k*(x-cx),h/2-k*(y-cy)]
+ const pintar=(puntos,color,ancho=1,relleno=null,rayas=[])=>{
+   ctx.beginPath();for(const [i,p]of puntos.entries())ctx[i?'lineTo':'moveTo'](...xy(p))
+   if(relleno){ctx.closePath();ctx.fillStyle=relleno;ctx.fill()}
+   if(color){ctx.setLineDash(rayas);ctx.strokeStyle=color;ctx.lineWidth=ancho;ctx.stroke();ctx.setLineDash([])}
+ }
+ const circulo=(a,r,fondo,borde,ancho=1.5)=>{
+   ctx.beginPath();ctx.arc(...xy(a),r,0,2*Math.PI)
+   if(fondo){ctx.fillStyle=fondo;ctx.fill()}
+   if(borde){ctx.lineWidth=ancho;ctx.strokeStyle=borde;ctx.stroke()}
+ }
+ const txt=(a,t,c='#636756',n=12)=>{
+   ctx.font='600 '+n+'px system-ui';ctx.textAlign='center';ctx.textBaseline='middle'
+   ctx.fillStyle=c;ctx.fillText(t,...a)
+ }
+ const paso=eje?5:1
+ for(let x=Math.floor((cx-w/2/k)/paso)*paso;x<cx+w/2/k;x+=paso)pintar([[x,cy-h/k],[x,cy+h/k]],'#e9e5d7')
+ for(let y=Math.floor((cy-h/2/k)/paso)*paso;y<cy+h/2/k;y+=paso)pintar([[cx-w/k,y],[cx+w/k,y]],'#e9e5d7')
+ for(const [id,pp]of data.edificios){
+  for(const [i,path]of pp.entries())pintar(path,'#b5ad99',.95,i?'#fcf9ef':'#ddd8c9')
+ }
+ pintar(data.interior,'#bdc1ab',.8,'#e3e7d4')
+ pintar(data.muro,'#86653f',1.35,'#c7ab82');pintar(data.fx,'#704f2a',1.8)
+ pintar(data.eje,'#fdfaf2',4.2);pintar(data.eje,'#416964',1.6,null,[7,5])
+ if(!detalle&&!eje){
+  txt(xy([-30,21.8]),'0506','#888168',chicos?10:14)
+  txt(xy([-22.7,21.2]),'0507','#888168',chicos?10:14)
+  txt(xy([-18.3,29.3]),'Subida El Salvador','#43625d',chicos?10:14)
+ }
+ pos=[]
+ if($('puntos').checked)for(const [j,g] of grupo.entries()){
+  const p=g[1]?g[1][0]:g[2][0]
+  pos.push([...xy(p),j]);circulo(p,Math.min(2.3,Math.max(.45,k*.052)),(g[1]?colores[0]:colores[1])+'70')
+ }
+ if(item[1]&&item[2]){
+   pintar([item[1][0],item[2][0]],'#25403a',1.4,null,[4,4])
+   pintar([item[1][1],item[2][1]],'#25403a',2.4)
+ }
+ for(let i=0;i<2;i++){
+   const puntos=item[1+i]
+   if(!puntos)continue
+   const c=colores[i],[p,q]=puntos,r=Math.max(data.radio[i]*k,4.2),a=xy(p),b=xy(q)
+   circulo(p,r,'#fcf9efca',c,chicos?1.6:2.4)
+   const d=Math.hypot(a[0]-b[0],a[1]-b[1])
+   if(d>2*r+5){
+    const ang=Math.atan2(b[1]-a[1],b[0]-a[0])
+    ctx.save();ctx.translate(...b);ctx.rotate(ang);ctx.strokeStyle=c;ctx.lineWidth=chicos?1.75:2.75
+    ctx.beginPath();ctx.moveTo(-d+r,0);ctx.lineTo(-r-1,0);ctx.stroke()
+    ctx.fillStyle=c;ctx.beginPath();ctx.moveTo(-r,0);ctx.lineTo(-r-9,-4.5);ctx.lineTo(-r-9,4.5);ctx.fill();ctx.restore()
+   }
+   circulo(q,r,c+'32',c,1.3);circulo(q,Math.max(3,r*.56),c,'#fcf9ef',1.4)
+ }
+ const ancho=k*(detalle?1:eje?10:2)
+ ctx.fillStyle='#fffcf2df';ctx.fillRect(4,h-32,ancho+44,27)
+ ctx.fillStyle='#244d4c';ctx.fillRect(12,h-17,ancho,2);ctx.fillRect(12,h-20,1,7);ctx.fillRect(12+ancho,h-20,1,7)
+ txt([ancho+27,h-16],(detalle?1:eje?10:2)+' m','#244d4c',10)
+ ctx.fillStyle='#244d4c';ctx.beginPath();ctx.moveTo(w-22,22);ctx.lineTo(w-17,39);ctx.lineTo(w-22,36);ctx.lineTo(w-27,39);ctx.fill()
+ txt([w-22,13],'N','#26423e',11)
+ const total=grupo.length
+ $('indice').max=total-1;$('indice').value=cursor
+ $('cuenta').textContent=nc(cursor+1)+' de '+nc(total)
+ $('seleccion').textContent='Caso '+item[0]+' · Plano 4 → '+data.version
+ $('medida').textContent=eje?'Sin mover a Elvira':dec(item[3])+' m en planta'
+ $('comentario').textContent=eje?'El recorrido habitual se conserva al abrir la partida.':modo==='ramal'?'Elvira y la mula reaparecen juntas en la calle. Se conserva la distancia necesaria para sujetar el ramal.':modo==='p'?'Se ajusta solo la posición de Elvira. La mula sigue donde estaba.':'La mula se recupera junto a la tapia. Elvira conserva su posición.'
+ $('medida').style.color=modo==='m'?colores[1]:colores[0]
+ $('valores').innerHTML=item.slice(1,3).map((dos,i)=>dos?dos.map(([x,y,z],q)=>'<tr><td style="color:'+colores[i]+'">'+(i?'Mula':'Elvira')+(q?' · fin':' · inicio')+'</td><td>'+dec(x+data.origen[0])+'</td><td>'+dec(y+data.origen[1])+'</td><td>'+dec(z)+'</td></tr>').join(''):'').join('')
+}
+function escoger(k){
+ modo=k;cursor=0
+ for(const d of document.querySelectorAll('[data-k]'))d.setAttribute('aria-pressed',String(d.dataset.k===k))
+ dibujar()
+}
+function variar(d){cursor=(cursor+d+data.series[modo].length)%data.series[modo].length;dibujar()}
+for(const d of document.querySelectorAll('[data-k]'))d.onclick=()=>escoger(d.dataset.k)
+$('puntos').onchange=$('detalle').onchange=dibujar
+$('anterior').onclick=()=>variar(-1);$('siguiente').onclick=()=>variar(1)
+$('indice').oninput=e=>{cursor=+e.target.value;dibujar()}
+window.onresize=dibujar
+vista.onclick=e=>{
+ const cerca=pos.map(([x,y,j])=>[Math.hypot(e.offsetX-x,e.offsetY-y),j]).sort((a,b)=>a[0]-b[0])[0]
+ if(cerca&&cerca[0]<14){cursor=cerca[1];dibujar()}
+}
+window.onkeydown=e=>{
+ if(e.target.tagName==='INPUT'||e.altKey||e.ctrlKey)return
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();variar(e.key==='ArrowRight'?1:-1)}
+}
+$('credito').textContent=data.credito
+$('hash').textContent=data.control
+$('datos').onclick=()=>{
+ const fila=(p,i)=>[292662915,i,(data.origen[0]+p[0]).toFixed(4),(data.origen[1]+p[1]).toFixed(4),'© OpenStreetMap contributors','ODbL 1.0'].join(';')
+ const datos=['via;vertice;Este_EPSG25830;Norte_EPSG25830;credito;licencia',...data.eje.map(fila)].join('\r\n')
+ const enlace=document.createElement('a');enlace.download='292662915_UTM30N.csv'
+ enlace.href=URL.createObjectURL(new Blob(['\uFEFF'+datos],{type:'text/csv;charset=utf-8'}));enlace.click()
+ setTimeout(()=>URL.revokeObjectURL(enlace.href),5000)
+}
+escoger(modo)
+</script></body></html>

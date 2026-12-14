@@ -1,0 +1,196 @@
+{
+  "sha256Html": "dc5020ae8416b43c1470c2449d24ea7f6f094e350bc6fd367416bf572724559e",
+  "chromium": "156.0.8078.79",
+  "motorGrafico": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)",
+  "vista": [
+    1280,
+    720
+  ],
+  "casos": {
+    "cargarS1": {
+      "partida": "05",
+      "accion": "Cargar el saco de la izquierda",
+      "antes": {
+        "S1": "corral",
+        "S2": "corral"
+      },
+      "minuto": 749.8706666667804,
+      "duracion": 7.536934745278689,
+      "fases": {
+        "toma": {
+          "t": 0.53,
+          "ms": 251.9,
+          "triangulos": 127978,
+          "llamadas": 126
+        },
+        "eleva": {
+          "t": 0.935,
+          "ms": 230.9,
+          "triangulos": 126626,
+          "llamadas": 125
+        },
+        "camina": {
+          "t": 3.7184673726393447,
+          "ms": 274.7,
+          "triangulos": 143032,
+          "llamadas": 165
+        },
+        "deja": {
+          "t": 6.906934745278689,
+          "ms": 256.6,
+          "triangulos": 149297,
+          "llamadas": 211
+        },
+        "retira": {
+          "t": 7.506934745278689,
+          "ms": 323.9,
+          "triangulos": 149297,
+          "llamadas": 211
+        }
+      },
+      "despues": {
+        "S1": "mula",
+        "S2": "corral"
+      }
+    },
+    "cargarS2": {
+      "partida": "05",
+      "accion": "Cargar el saco de la derecha",
+      "antes": {
+        "S1": "mula",
+        "S2": "corral"
+      },
+      "minuto": 749.8706666667804,
+      "duracion": 5.642931850728077,
+      "fases": {
+        "toma": {
+          "t": 0.53,
+          "ms": 558.4,
+          "triangulos": 141433,
+          "llamadas": 217
+        },
+        "eleva": {
+          "t": 0.935,
+          "ms": 459.8,
+          "triangulos": 138553,
+          "llamadas": 215
+        },
+        "camina": {
+          "t": 2.771465925364039,
+          "ms": 621.7,
+          "triangulos": 144820,
+          "llamadas": 207
+        },
+        "deja": {
+          "t": 5.012931850728077,
+          "ms": 342.2,
+          "triangulos": 110119,
+          "llamadas": 204
+        },
+        "retira": {
+          "t": 5.612931850728077,
+          "ms": 450.1,
+          "triangulos": 110119,
+          "llamadas": 204
+        }
+      },
+      "despues": {
+        "S1": "mula",
+        "S2": "mula"
+      }
+    },
+    "descargarS1": {
+      "partida": "06",
+      "accion": "Entregar el saco de la izquierda",
+      "antes": {
+        "S1": "mula",
+        "S2": "mula"
+      },
+      "minuto": 794.019333333471,
+      "duracion": 7.962496799994303,
+      "fases": {
+        "toma": {
+          "t": 0.53,
+          "ms": 336.7,
+          "triangulos": 190654,
+          "llamadas": 289
+        },
+        "eleva": {
+          "t": 0.935,
+          "ms": 349.4,
+          "triangulos": 190462,
+          "llamadas": 288
+        },
+        "camina": {
+          "t": 3.9312483999971515,
+          "ms": 375.8,
+          "triangulos": 177198,
+          "llamadas": 285
+        },
+        "deja": {
+          "t": 7.332496799994303,
+          "ms": 282.8,
+          "triangulos": 75312,
+          "llamadas": 131
+        },
+        "retira": {
+          "t": 7.932496799994302,
+          "ms": 253.8,
+          "triangulos": 75312,
+          "llamadas": 131
+        }
+      },
+      "despues": {
+        "S1": "horno",
+        "S2": "mula"
+      }
+    },
+    "descargarS2": {
+      "partida": "06",
+      "accion": "Entregar el saco de la derecha",
+      "antes": {
+        "S1": "horno",
+        "S2": "mula"
+      },
+      "minuto": 794.019333333471,
+      "duracion": 7.797910685262643,
+      "fases": {
+        "toma": {
+          "t": 0.53,
+          "ms": 520.2,
+          "triangulos": 79658,
+          "llamadas": 157
+        },
+        "eleva": {
+          "t": 0.935,
+          "ms": 426.9,
+          "triangulos": 79658,
+          "llamadas": 156
+        },
+        "camina": {
+          "t": 3.8489553426313217,
+          "ms": 555.4,
+          "triangulos": 109782,
+          "llamadas": 240
+        },
+        "deja": {
+          "t": 7.167910685262643,
+          "ms": 452.9,
+          "triangulos": 212534,
+          "llamadas": 390
+        },
+        "retira": {
+          "t": 7.767910685262643,
+          "ms": 415,
+          "triangulos": 212534,
+          "llamadas": 390
+        }
+      },
+      "despues": {
+        "S1": "horno",
+        "S2": "horno"
+      }
+    }
+  },
+  "errores": []
+}

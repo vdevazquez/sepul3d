@@ -1,0 +1,1206 @@
+{
+ "1": {
+  "via_osm": 292662915,
+  "origen_local": [
+   437250,
+   4572050,
+   900
+  ],
+  "codigo_crs": "EPSG:25830",
+  "longitud_eje_m": 92.829977,
+  "nube_sha256": "91988354e39fd8ca79e2304aa1fc19d9b423c1566d20953c25550481db9a2489",
+  "medicion_sha256": "1b3c2434e39085aa6349a651e25425207bd0dc4f1e081ad9228e372737cd0476",
+  "pendientes": [
+   106.59087545,
+   0.69327584,
+   -0.0819527,
+   107.2692841,
+   0.08741207,
+   -0.03539832
+  ],
+  "radio_m": 0.48,
+  "mezcla": {
+   "S_m": [
+    88.5,
+    89.2,
+    91.75,
+    92.5
+   ],
+   "E_m": [
+    1.03,
+    1.57
+   ]
+  },
+  "celdas": 71,
+  "area_m2": 17.75,
+  "lados_perimetro": 42,
+  "vertices": 93,
+  "triangulos": 142,
+  "subdivisiones_por_lado": 1,
+  "limites": [
+   -60.5,
+   36.5,
+   -55.0,
+   41.5
+  ],
+  "nodos_corregidos": 50,
+  "distancia_extremo_eje_m": 0.07,
+  "altura_extremo_antes_despues_m": [
+   107.5164,
+   107.5164
+  ],
+  "pendiente_maxima": 0.745291,
+  "diferencia_rasante_nodos_m": [
+   -0.0267958,
+   0.0551936
+  ],
+  "contraste_toda_ventana": {
+   "previo": {
+    "n": 68,
+    "mediana": 0.015061,
+    "p95": 0.050341,
+    "maximo": 0.089003,
+    "rmse": 0.026326
+   },
+   "ensayo": {
+    "n": 68,
+    "mediana": 0.011488,
+    "p95": 0.049379,
+    "maximo": 0.054716,
+    "rmse": 0.02107
+   }
+  },
+  "contraste_recorte": {
+   "previo": {
+    "n": 83,
+    "mediana": 0.020539,
+    "p95": 0.067368,
+    "maximo": 0.089003,
+    "rmse": 0.032873
+   },
+   "ensayo": {
+    "n": 83,
+    "mediana": 0.012481,
+    "p95": 0.058308,
+    "maximo": 0.088497,
+    "rmse": 0.02915
+   },
+   "puntos_con_cambio_mayor_1mm": 50,
+   "mayor_empeoramiento_m": 0.027217
+  },
+  "perfiles": [
+   {
+    "E_m": -1.25,
+    "previo": {
+     "pendiente_min_max": [
+      0.079518,
+      0.713558
+     ],
+     "cambio_max_en_5cm_m": 0.035678,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.078838,
+      0.73584
+     ],
+     "cambio_max_en_5cm_m": 0.036792,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.022656,
+     0.032601
+    ]
+   },
+   {
+    "E_m": -1.0,
+    "previo": {
+     "pendiente_min_max": [
+      0.079518,
+      0.685499
+     ],
+     "cambio_max_en_5cm_m": 0.034275,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.078838,
+      0.707546
+     ],
+     "cambio_max_en_5cm_m": 0.035377,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.021899,
+     0.053432
+    ]
+   },
+   {
+    "E_m": -0.75,
+    "previo": {
+     "pendiente_min_max": [
+      0.079518,
+      0.685499
+     ],
+     "cambio_max_en_5cm_m": 0.034275,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.079111,
+      0.700114
+     ],
+     "cambio_max_en_5cm_m": 0.034867,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.013761,
+     0.048555
+    ]
+   },
+   {
+    "E_m": -0.5,
+    "previo": {
+     "pendiente_min_max": [
+      0.079518,
+      0.695369
+     ],
+     "cambio_max_en_5cm_m": 0.034768,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.079111,
+      0.696395
+     ],
+     "cambio_max_en_5cm_m": 0.034743,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.008056,
+     0.041368
+    ]
+   },
+   {
+    "E_m": 0,
+    "previo": {
+     "pendiente_min_max": [
+      0.079518,
+      0.713558
+     ],
+     "cambio_max_en_5cm_m": 0.035678,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.079518,
+      0.693287
+     ],
+     "cambio_max_en_5cm_m": 0.034664,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.002346,
+     0.028893
+    ]
+   },
+   {
+    "E_m": 0.5,
+    "previo": {
+     "pendiente_min_max": [
+      0.079518,
+      0.713558
+     ],
+     "cambio_max_en_5cm_m": 0.035678,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.080879,
+      0.696338
+     ],
+     "cambio_max_en_5cm_m": 0.034817,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.00127,
+     0.038012
+    ]
+   },
+   {
+    "E_m": 0.75,
+    "previo": {
+     "pendiente_min_max": [
+      0.079518,
+      0.713558
+     ],
+     "cambio_max_en_5cm_m": 0.035678,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.080046,
+      0.696338
+     ],
+     "cambio_max_en_5cm_m": 0.034817,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.000744,
+     0.047369
+    ]
+   },
+   {
+    "E_m": 1,
+    "previo": {
+     "pendiente_min_max": [
+      0.079518,
+      0.713558
+     ],
+     "cambio_max_en_5cm_m": 0.035678,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.079327,
+      0.702132
+     ],
+     "cambio_max_en_5cm_m": 0.035107,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.000456,
+     0.038271
+    ]
+   },
+   {
+    "E_m": 1.25,
+    "previo": {
+     "pendiente_min_max": [
+      0.0712,
+      0.731746
+     ],
+     "cambio_max_en_5cm_m": 0.036587,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.072028,
+      0.739737
+     ],
+     "cambio_max_en_5cm_m": 0.036987,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.000797,
+     0.024545
+    ]
+   }
+  ],
+  "lectura": "Se han subdividido las caras del terreno regular dentro de celdas que cortan la zona de control. Mezcla suave hacia la superficie compartida en los cuatro bordes. Los ecos de suelo se usan como observaciones y no como vértices. Este ajuste de rasante no asigna peldaños, descansos ni cambios de material.",
+  "credito": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Dirección General del Catastro, 40227, producto derivado sin carácter oficial. Eje © OpenStreetMap contributors · ODbL 1.0 · https://www.openstreetmap.org/copyright"
+ },
+ "2": {
+  "via_osm": 292662915,
+  "origen_local": [
+   437250,
+   4572050,
+   900
+  ],
+  "codigo_crs": "EPSG:25830",
+  "longitud_eje_m": 92.829977,
+  "nube_sha256": "91988354e39fd8ca79e2304aa1fc19d9b423c1566d20953c25550481db9a2489",
+  "medicion_sha256": "1b3c2434e39085aa6349a651e25425207bd0dc4f1e081ad9228e372737cd0476",
+  "pendientes": [
+   106.59087545,
+   0.69327584,
+   -0.0819527,
+   107.2692841,
+   0.08741207,
+   -0.03539832
+  ],
+  "radio_m": 0.48,
+  "mezcla": {
+   "S_m": [
+    88.5,
+    89.2,
+    91.75,
+    92.5
+   ],
+   "E_m": [
+    1.03,
+    1.57
+   ]
+  },
+  "celdas": 71,
+  "area_m2": 17.75,
+  "lados_perimetro": 42,
+  "vertices": 285,
+  "triangulos": 526,
+  "subdivisiones_por_lado": 2,
+  "limites": [
+   -60.5,
+   36.5,
+   -55.0,
+   41.5
+  ],
+  "nodos_corregidos": 201,
+  "distancia_extremo_eje_m": 0.07,
+  "altura_extremo_antes_despues_m": [
+   107.5164,
+   107.5164
+  ],
+  "pendiente_maxima": 0.742593,
+  "diferencia_rasante_nodos_m": [
+   -0.0286191,
+   0.0551936
+  ],
+  "contraste_toda_ventana": {
+   "previo": {
+    "n": 68,
+    "mediana": 0.015061,
+    "p95": 0.050341,
+    "maximo": 0.089003,
+    "rmse": 0.026326
+   },
+   "ensayo": {
+    "n": 68,
+    "mediana": 0.010561,
+    "p95": 0.048446,
+    "maximo": 0.054716,
+    "rmse": 0.020804
+   }
+  },
+  "contraste_recorte": {
+   "previo": {
+    "n": 83,
+    "mediana": 0.020539,
+    "p95": 0.067368,
+    "maximo": 0.089003,
+    "rmse": 0.032873
+   },
+   "ensayo": {
+    "n": 83,
+    "mediana": 0.011552,
+    "p95": 0.059543,
+    "maximo": 0.088498,
+    "rmse": 0.029295
+   },
+   "puntos_con_cambio_mayor_1mm": 49,
+   "mayor_empeoramiento_m": 0.03823
+  },
+  "perfiles": [
+   {
+    "E_m": -1.25,
+    "previo": {
+     "pendiente_min_max": [
+      0.079518,
+      0.713558
+     ],
+     "cambio_max_en_5cm_m": 0.035678,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.076911,
+      0.717901
+     ],
+     "cambio_max_en_5cm_m": 0.035895,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.025039,
+     0.04418
+    ]
+   },
+   {
+    "E_m": -1.0,
+    "previo": {
+     "pendiente_min_max": [
+      0.079518,
+      0.685499
+     ],
+     "cambio_max_en_5cm_m": 0.034275,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.07297,
+      0.708343
+     ],
+     "cambio_max_en_5cm_m": 0.035417,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.027685,
+     0.055127
+    ]
+   },
+   {
+    "E_m": -0.75,
+    "previo": {
+     "pendiente_min_max": [
+      0.079518,
+      0.685499
+     ],
+     "cambio_max_en_5cm_m": 0.034275,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.078808,
+      0.69337
+     ],
+     "cambio_max_en_5cm_m": 0.034665,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.018976,
+     0.053223
+    ]
+   },
+   {
+    "E_m": -0.5,
+    "previo": {
+     "pendiente_min_max": [
+      0.079518,
+      0.695369
+     ],
+     "cambio_max_en_5cm_m": 0.034768,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.079475,
+      0.693287
+     ],
+     "cambio_max_en_5cm_m": 0.034664,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.011881,
+     0.050112
+    ]
+   },
+   {
+    "E_m": 0,
+    "previo": {
+     "pendiente_min_max": [
+      0.079518,
+      0.713558
+     ],
+     "cambio_max_en_5cm_m": 0.035678,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.079515,
+      0.693866
+     ],
+     "cambio_max_en_5cm_m": 0.034693,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.003771,
+     0.032935
+    ]
+   },
+   {
+    "E_m": 0.5,
+    "previo": {
+     "pendiente_min_max": [
+      0.079518,
+      0.713558
+     ],
+     "cambio_max_en_5cm_m": 0.035678,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.077196,
+      0.698041
+     ],
+     "cambio_max_en_5cm_m": 0.034902,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.001915,
+     0.044757
+    ]
+   },
+   {
+    "E_m": 0.75,
+    "previo": {
+     "pendiente_min_max": [
+      0.079518,
+      0.713558
+     ],
+     "cambio_max_en_5cm_m": 0.035678,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.078133,
+      0.700298
+     ],
+     "cambio_max_en_5cm_m": 0.035015,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.001096,
+     0.050727
+    ]
+   },
+   {
+    "E_m": 1,
+    "previo": {
+     "pendiente_min_max": [
+      0.079518,
+      0.713558
+     ],
+     "cambio_max_en_5cm_m": 0.035678,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.075221,
+      0.702748
+     ],
+     "cambio_max_en_5cm_m": 0.035137,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.001848,
+     0.048986
+    ]
+   },
+   {
+    "E_m": 1.25,
+    "previo": {
+     "pendiente_min_max": [
+      0.0712,
+      0.731746
+     ],
+     "cambio_max_en_5cm_m": 0.036587,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.072827,
+      0.724005
+     ],
+     "cambio_max_en_5cm_m": 0.0362,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.001382,
+     0.030799
+    ]
+   }
+  ],
+  "lectura": "Se han subdividido las caras del terreno regular dentro de celdas que cortan la zona de control. Mezcla suave hacia la superficie compartida en los cuatro bordes. Los ecos de suelo se usan como observaciones y no como vértices. Este ajuste de rasante no asigna peldaños, descansos ni cambios de material.",
+  "credito": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Dirección General del Catastro, 40227, producto derivado sin carácter oficial. Eje © OpenStreetMap contributors · ODbL 1.0 · https://www.openstreetmap.org/copyright"
+ },
+ "3": {
+  "via_osm": 292662915,
+  "origen_local": [
+   437250,
+   4572050,
+   900
+  ],
+  "codigo_crs": "EPSG:25830",
+  "longitud_eje_m": 92.829977,
+  "nube_sha256": "91988354e39fd8ca79e2304aa1fc19d9b423c1566d20953c25550481db9a2489",
+  "medicion_sha256": "1b3c2434e39085aa6349a651e25425207bd0dc4f1e081ad9228e372737cd0476",
+  "pendientes": [
+   106.59087545,
+   0.69327584,
+   -0.0819527,
+   107.2692841,
+   0.08741207,
+   -0.03539832
+  ],
+  "radio_m": 0.48,
+  "mezcla": {
+   "S_m": [
+    88.5,
+    89.2,
+    91.75,
+    92.5
+   ],
+   "E_m": [
+    1.03,
+    1.57
+   ]
+  },
+  "celdas": 71,
+  "area_m2": 17.75,
+  "lados_perimetro": 42,
+  "vertices": 619,
+  "triangulos": 1194,
+  "subdivisiones_por_lado": 3,
+  "limites": [
+   -60.5,
+   36.5,
+   -55.0,
+   41.5
+  ],
+  "nodos_corregidos": 450,
+  "distancia_extremo_eje_m": 0.07,
+  "altura_extremo_antes_despues_m": [
+   107.5164,
+   107.5164
+  ],
+  "pendiente_maxima": 0.742846,
+  "diferencia_rasante_nodos_m": [
+   -0.0300355,
+   0.0591808
+  ],
+  "contraste_toda_ventana": {
+   "previo": {
+    "n": 68,
+    "mediana": 0.015061,
+    "p95": 0.050341,
+    "maximo": 0.089003,
+    "rmse": 0.026326
+   },
+   "ensayo": {
+    "n": 68,
+    "mediana": 0.010281,
+    "p95": 0.048648,
+    "maximo": 0.057433,
+    "rmse": 0.020944
+   }
+  },
+  "contraste_recorte": {
+   "previo": {
+    "n": 83,
+    "mediana": 0.020539,
+    "p95": 0.067368,
+    "maximo": 0.089003,
+    "rmse": 0.032873
+   },
+   "ensayo": {
+    "n": 83,
+    "mediana": 0.01169,
+    "p95": 0.059704,
+    "maximo": 0.088498,
+    "rmse": 0.029338
+   },
+   "puntos_con_cambio_mayor_1mm": 50,
+   "mayor_empeoramiento_m": 0.037425
+  },
+  "perfiles": [
+   {
+    "E_m": -1.25,
+    "previo": {
+     "pendiente_min_max": [
+      0.079518,
+      0.713558
+     ],
+     "cambio_max_en_5cm_m": 0.035678,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.077261,
+      0.705208
+     ],
+     "cambio_max_en_5cm_m": 0.03526,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.024436,
+     0.042692
+    ]
+   },
+   {
+    "E_m": -1.0,
+    "previo": {
+     "pendiente_min_max": [
+      0.079518,
+      0.685499
+     ],
+     "cambio_max_en_5cm_m": 0.034275,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.077718,
+      0.705273
+     ],
+     "cambio_max_en_5cm_m": 0.035133,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.027259,
+     0.058294
+    ]
+   },
+   {
+    "E_m": -0.75,
+    "previo": {
+     "pendiente_min_max": [
+      0.079518,
+      0.685499
+     ],
+     "cambio_max_en_5cm_m": 0.034275,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.079141,
+      0.693314
+     ],
+     "cambio_max_en_5cm_m": 0.034665,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.019019,
+     0.052673
+    ]
+   },
+   {
+    "E_m": -0.5,
+    "previo": {
+     "pendiente_min_max": [
+      0.079518,
+      0.695369
+     ],
+     "cambio_max_en_5cm_m": 0.034768,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.079476,
+      0.693318
+     ],
+     "cambio_max_en_5cm_m": 0.034666,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.011666,
+     0.050502
+    ]
+   },
+   {
+    "E_m": 0,
+    "previo": {
+     "pendiente_min_max": [
+      0.079518,
+      0.713558
+     ],
+     "cambio_max_en_5cm_m": 0.035678,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.078809,
+      0.69489
+     ],
+     "cambio_max_en_5cm_m": 0.034714,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.00485,
+     0.034685
+    ]
+   },
+   {
+    "E_m": 0.5,
+    "previo": {
+     "pendiente_min_max": [
+      0.079518,
+      0.713558
+     ],
+     "cambio_max_en_5cm_m": 0.035678,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.076766,
+      0.699684
+     ],
+     "cambio_max_en_5cm_m": 0.034984,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.001845,
+     0.045832
+    ]
+   },
+   {
+    "E_m": 0.75,
+    "previo": {
+     "pendiente_min_max": [
+      0.079518,
+      0.713558
+     ],
+     "cambio_max_en_5cm_m": 0.035678,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.077729,
+      0.703034
+     ],
+     "cambio_max_en_5cm_m": 0.035119,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.001971,
+     0.053019
+    ]
+   },
+   {
+    "E_m": 1,
+    "previo": {
+     "pendiente_min_max": [
+      0.079518,
+      0.713558
+     ],
+     "cambio_max_en_5cm_m": 0.035678,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.076054,
+      0.702558
+     ],
+     "cambio_max_en_5cm_m": 0.035128,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.001672,
+     0.050099
+    ]
+   },
+   {
+    "E_m": 1.25,
+    "previo": {
+     "pendiente_min_max": [
+      0.0712,
+      0.731746
+     ],
+     "cambio_max_en_5cm_m": 0.036587,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.073745,
+      0.730058
+     ],
+     "cambio_max_en_5cm_m": 0.035572,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.002072,
+     0.033502
+    ]
+   }
+  ],
+  "lectura": "Se han subdividido las caras del terreno regular dentro de celdas que cortan la zona de control. Mezcla suave hacia la superficie compartida en los cuatro bordes. Los ecos de suelo se usan como observaciones y no como vértices. Este ajuste de rasante no asigna peldaños, descansos ni cambios de material.",
+  "credito": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Dirección General del Catastro, 40227, producto derivado sin carácter oficial. Eje © OpenStreetMap contributors · ODbL 1.0 · https://www.openstreetmap.org/copyright"
+ },
+ "4": {
+  "via_osm": 292662915,
+  "origen_local": [
+   437250,
+   4572050,
+   900
+  ],
+  "codigo_crs": "EPSG:25830",
+  "longitud_eje_m": 92.829977,
+  "nube_sha256": "91988354e39fd8ca79e2304aa1fc19d9b423c1566d20953c25550481db9a2489",
+  "medicion_sha256": "1b3c2434e39085aa6349a651e25425207bd0dc4f1e081ad9228e372737cd0476",
+  "pendientes": [
+   106.59087545,
+   0.69327584,
+   -0.0819527,
+   107.2692841,
+   0.08741207,
+   -0.03539832
+  ],
+  "radio_m": 0.48,
+  "mezcla": {
+   "S_m": [
+    88.5,
+    89.2,
+    91.75,
+    92.5
+   ],
+   "E_m": [
+    1.03,
+    1.57
+   ]
+  },
+  "celdas": 71,
+  "area_m2": 17.75,
+  "lados_perimetro": 42,
+  "vertices": 1095,
+  "triangulos": 2146,
+  "subdivisiones_por_lado": 4,
+  "limites": [
+   -60.5,
+   36.5,
+   -55.0,
+   41.5
+  ],
+  "nodos_corregidos": 801,
+  "distancia_extremo_eje_m": 0.07,
+  "altura_extremo_antes_despues_m": [
+   107.5164,
+   107.5164
+  ],
+  "pendiente_maxima": 0.746945,
+  "diferencia_rasante_nodos_m": [
+   -0.0308755,
+   0.0613624
+  ],
+  "contraste_toda_ventana": {
+   "previo": {
+    "n": 68,
+    "mediana": 0.015061,
+    "p95": 0.050341,
+    "maximo": 0.089003,
+    "rmse": 0.026326
+   },
+   "ensayo": {
+    "n": 68,
+    "mediana": 0.010241,
+    "p95": 0.048639,
+    "maximo": 0.057834,
+    "rmse": 0.020978
+   }
+  },
+  "contraste_recorte": {
+   "previo": {
+    "n": 83,
+    "mediana": 0.020539,
+    "p95": 0.067368,
+    "maximo": 0.089003,
+    "rmse": 0.032873
+   },
+   "ensayo": {
+    "n": 83,
+    "mediana": 0.011793,
+    "p95": 0.059744,
+    "maximo": 0.088498,
+    "rmse": 0.02939
+   },
+   "puntos_con_cambio_mayor_1mm": 48,
+   "mayor_empeoramiento_m": 0.038722
+  },
+  "perfiles": [
+   {
+    "E_m": -1.25,
+    "previo": {
+     "pendiente_min_max": [
+      0.079518,
+      0.713558
+     ],
+     "cambio_max_en_5cm_m": 0.035678,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.076961,
+      0.700463
+     ],
+     "cambio_max_en_5cm_m": 0.035023,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.025127,
+     0.043319
+    ]
+   },
+   {
+    "E_m": -1.0,
+    "previo": {
+     "pendiente_min_max": [
+      0.079518,
+      0.685499
+     ],
+     "cambio_max_en_5cm_m": 0.034275,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.077761,
+      0.705667
+     ],
+     "cambio_max_en_5cm_m": 0.035049,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.027739,
+     0.060163
+    ]
+   },
+   {
+    "E_m": -0.75,
+    "previo": {
+     "pendiente_min_max": [
+      0.079518,
+      0.685499
+     ],
+     "cambio_max_en_5cm_m": 0.034275,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.078678,
+      0.69334
+     ],
+     "cambio_max_en_5cm_m": 0.034667,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.018932,
+     0.053284
+    ]
+   },
+   {
+    "E_m": -0.5,
+    "previo": {
+     "pendiente_min_max": [
+      0.079518,
+      0.695369
+     ],
+     "cambio_max_en_5cm_m": 0.034768,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.079455,
+      0.693315
+     ],
+     "cambio_max_en_5cm_m": 0.034666,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.012077,
+     0.050071
+    ]
+   },
+   {
+    "E_m": 0,
+    "previo": {
+     "pendiente_min_max": [
+      0.079518,
+      0.713558
+     ],
+     "cambio_max_en_5cm_m": 0.035678,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.078217,
+      0.694447
+     ],
+     "cambio_max_en_5cm_m": 0.034709,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.0053,
+     0.035267
+    ]
+   },
+   {
+    "E_m": 0.5,
+    "previo": {
+     "pendiente_min_max": [
+      0.079518,
+      0.713558
+     ],
+     "cambio_max_en_5cm_m": 0.035678,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.076099,
+      0.698785
+     ],
+     "cambio_max_en_5cm_m": 0.034932,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.001842,
+     0.045779
+    ]
+   },
+   {
+    "E_m": 0.75,
+    "previo": {
+     "pendiente_min_max": [
+      0.079518,
+      0.713558
+     ],
+     "cambio_max_en_5cm_m": 0.035678,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.077637,
+      0.70327
+     ],
+     "cambio_max_en_5cm_m": 0.035164,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.001958,
+     0.053917
+    ]
+   },
+   {
+    "E_m": 1,
+    "previo": {
+     "pendiente_min_max": [
+      0.079518,
+      0.713558
+     ],
+     "cambio_max_en_5cm_m": 0.035678,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.0777,
+      0.707477
+     ],
+     "cambio_max_en_5cm_m": 0.035252,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.001852,
+     0.051737
+    ]
+   },
+   {
+    "E_m": 1.25,
+    "previo": {
+     "pendiente_min_max": [
+      0.0712,
+      0.731746
+     ],
+     "cambio_max_en_5cm_m": 0.036587,
+     "descenso_acumulado_m": 0.0
+    },
+    "propuesta": {
+     "pendiente_min_max": [
+      0.074453,
+      0.719817
+     ],
+     "cambio_max_en_5cm_m": 0.035819,
+     "descenso_acumulado_m": 0.0
+    },
+    "diferencia_min_max_m": [
+     -0.00206,
+     0.033846
+    ]
+   }
+  ],
+  "lectura": "Se han subdividido las caras del terreno regular dentro de celdas que cortan la zona de control. Mezcla suave hacia la superficie compartida en los cuatro bordes. Los ecos de suelo se usan como observaciones y no como vértices. Este ajuste de rasante no asigna peldaños, descansos ni cambios de material.",
+  "credito": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Dirección General del Catastro, 40227, producto derivado sin carácter oficial. Eje © OpenStreetMap contributors · ODbL 1.0 · https://www.openstreetmap.org/copyright"
+ }
+}

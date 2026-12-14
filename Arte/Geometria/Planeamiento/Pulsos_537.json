@@ -1,0 +1,150 @@
+{
+  "creditos": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. IGN · © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. DGC 40227, INSPIRE Edificios y Direcciones, información derivada sin carácter oficial.",
+  "fecha_vuelo": "13/09/2025",
+  "sha256_laz": "b3045b595c2072013df96e2b82339e80076faafc784068c0cbeb44eec6fb1af8",
+  "sha256_faldon": "ca57b3ccec85e79cbcfe9920f1a402bd418af066aa4900362658f69385f9d356",
+  "criterio": "Residuo en Z igual a cota del eco menos cota de la malla en XY. Se identifica cada pulso con el tiempo GPS completo y el identificador de pasada. El índice es la posición del eco en los de clase 6 dentro del contorno, empezando en cero.",
+  "alcance": "Lectura del mismo vuelo. La malla se calculó antes del contraste y mantiene su forma. Un retorno secundario bajo no basta para justificar un hueco.",
+  "todos": {
+    "n": 633,
+    "mediana_p95_max_m": [
+      0.01948,
+      0.49637,
+      5.29583
+    ],
+    "por_debajo_mas_de_50cm": 8,
+    "por_encima_mas_de_50cm": 24,
+    "dentro_de_25cm": 599
+  },
+  "primeros": {
+    "n": 614,
+    "mediana_p95_max_m": [
+      0.01909,
+      0.15739,
+      3.2072
+    ],
+    "por_debajo_mas_de_50cm": 0,
+    "por_encima_mas_de_50cm": 23,
+    "dentro_de_25cm": 589
+  },
+  "posteriores": {
+    "n": 19,
+    "mediana_p95_max_m": [
+      0.0891,
+      3.83608,
+      5.29583
+    ],
+    "por_debajo_mas_de_50cm": 8,
+    "por_encima_mas_de_50cm": 1,
+    "dentro_de_25cm": 10
+  },
+  "retenidos": {
+    "n": 565,
+    "mediana_p95_max_m": [
+      0.01828,
+      0.07605,
+      2.18973
+    ],
+    "por_debajo_mas_de_50cm": 3,
+    "por_encima_mas_de_50cm": 0,
+    "dentro_de_25cm": 562
+  },
+  "retenidos_primeros": {
+    "n": 557,
+    "mediana_p95_max_m": [
+      0.01808,
+      0.07237,
+      0.24242
+    ],
+    "por_debajo_mas_de_50cm": 0,
+    "por_encima_mas_de_50cm": 0,
+    "dentro_de_25cm": 557
+  },
+  "retenidos_posteriores": {
+    "n": 8,
+    "mediana_p95_max_m": [
+      0.02506,
+      2.17508,
+      2.18973
+    ],
+    "por_debajo_mas_de_50cm": 3,
+    "por_encima_mas_de_50cm": 0,
+    "dentro_de_25cm": 5
+  },
+  "alta_0539": {
+    "n": 23,
+    "mediana_p95_max_m": [
+      2.06271,
+      2.99981,
+      3.2072
+    ],
+    "por_debajo_mas_de_50cm": 0,
+    "por_encima_mas_de_50cm": 23,
+    "dentro_de_25cm": 0
+  },
+  "posteriores_mas_de_25cm": {
+    "1": {
+      "en_ajuste": false,
+      "n_retorno": 2,
+      "residuo_m": -3.62442,
+      "primer_retorno_dentro": false,
+      "desfase_primer_retorno_m": null
+    },
+    "2": {
+      "en_ajuste": false,
+      "n_retorno": 2,
+      "residuo_m": -3.67389,
+      "primer_retorno_dentro": false,
+      "desfase_primer_retorno_m": null
+    },
+    "50": {
+      "en_ajuste": false,
+      "n_retorno": 2,
+      "residuo_m": 2.0629,
+      "primer_retorno_dentro": true,
+      "desfase_primer_retorno_m": 3.00944
+    },
+    "416": {
+      "en_ajuste": false,
+      "n_retorno": 2,
+      "residuo_m": -5.29583,
+      "primer_retorno_dentro": false,
+      "desfase_primer_retorno_m": null
+    },
+    "449": {
+      "en_ajuste": false,
+      "n_retorno": 2,
+      "residuo_m": -2.59663,
+      "primer_retorno_dentro": false,
+      "desfase_primer_retorno_m": null
+    },
+    "573": {
+      "en_ajuste": false,
+      "n_retorno": 2,
+      "residuo_m": -1.95142,
+      "primer_retorno_dentro": false,
+      "desfase_primer_retorno_m": null
+    },
+    "574": {
+      "en_ajuste": true,
+      "n_retorno": 2,
+      "residuo_m": -2.18973,
+      "primer_retorno_dentro": false,
+      "desfase_primer_retorno_m": null
+    },
+    "598": {
+      "en_ajuste": true,
+      "n_retorno": 2,
+      "residuo_m": -2.14787,
+      "primer_retorno_dentro": false,
+      "desfase_primer_retorno_m": null
+    },
+    "599": {
+      "en_ajuste": true,
+      "n_retorno": 2,
+      "residuo_m": -1.82745,
+      "primer_retorno_dentro": false,
+      "desfase_primer_retorno_m": null
+    }
+  }
+}

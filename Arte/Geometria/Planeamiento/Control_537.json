@@ -1,0 +1,256 @@
+{
+  "parte": 537,
+  "sector": "Frente oriental del mismo inmueble que el Teatro. DGC 40227, Fernán González 4. Visible desde Barbacana entre 0533 y 0538.",
+  "creditos": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. IGN · © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. DGC 40227, INSPIRE Edificios y Direcciones, información derivada sin carácter oficial.",
+  "nota": "Ajuste geométrico del vuelo de 13/09/2025. No se asigna uso a la planta ni se mide altura de huecos. El estudio de visibilidad del paño alto se documenta en Visibilidad.csv.",
+  "entrada_SHA256": {
+    "vuelo": "91988354e39fd8ca79e2304aa1fc19d9b423c1566d20953c25550481db9a2489",
+    "forma_535": "25849c1153ed60a0738d64e6a329114c7686fb5fa1221b18174d8c9a122268b8",
+    "origen": "f43bcfed8adc9ec4446bc8bda77bdafb8c71d5df9b41f6b69d8c591f14a9df01"
+  },
+  "anillo": [
+    [
+      34.39,
+      12.69
+    ],
+    [
+      36.73,
+      10.6
+    ],
+    [
+      37.16,
+      12.74
+    ],
+    [
+      41.99,
+      10.92
+    ],
+    [
+      41.16,
+      9.05
+    ],
+    [
+      36.28,
+      -1.96
+    ],
+    [
+      36.21,
+      -2.12
+    ],
+    [
+      35.77,
+      -3.1
+    ],
+    [
+      35.46,
+      -3.81
+    ],
+    [
+      29.14,
+      -0.65
+    ]
+  ],
+  "huella_m2": 111.88,
+  "cuerpo_previo_m": [
+    76.418,
+    84.016
+  ],
+  "todos_clase6": {
+    "n": 633,
+    "p05_p50_p90_p95_p98_max_m": [
+      91.7596,
+      92.797,
+      93.9318,
+      94.1322,
+      94.87752,
+      94.987
+    ]
+  },
+  "distancia_vertical_absoluta_a_techo_anterior": {
+    "n": 633,
+    "p05_p50_p90_p95_p98_max_m": [
+      7.7436,
+      8.781,
+      9.9158,
+      10.1162,
+      10.86152,
+      10.971
+    ]
+  },
+  "filtro": "Retirada de 0,095 m de linderos para reducir superposición de fachadas y de 0,60 m del contacto sur con 0539. Las dos vertientes se eligen con control cruzado en cinco grupos de bloques de 1 m del mismo vuelo.",
+  "retenidos_z_local": {
+    "n": 565,
+    "p05_p50_p90_p95_p98_max_m": [
+      91.8054,
+      92.776,
+      93.8096,
+      93.9652,
+      94.04916,
+      94.199
+    ]
+  },
+  "reservas_cruzadas_1_plano": {
+    "n": 565,
+    "p05_p50_p90_p95_p98_max_m": [
+      0.00196,
+      0.01902,
+      0.10051,
+      0.36243,
+      0.81005,
+      2.72057
+    ]
+  },
+  "reservas_cruzadas_2_planos": {
+    "n": 565,
+    "p05_p50_p90_p95_p98_max_m": [
+      0.00187,
+      0.01871,
+      0.05261,
+      0.08187,
+      0.13456,
+      2.19332
+    ]
+  },
+  "ajuste": {
+    "ley": "Z = mínimo de los planos [c,a,b] con Z=c+aX+bY. En 1,65 m del borde 0535 se fuerza continuidad por transición suave al plano local del borde a pendiente transversal de −0,315.",
+    "planos": [
+      [
+        107.244028905,
+        -0.239164971,
+        -0.514494355
+      ],
+      [
+        103.343177419,
+        -0.314631465,
+        0.137740671
+      ]
+    ],
+    "residuo_absoluto_m": {
+      "n": 565,
+      "p05_p50_p90_p95_p98_max_m": [
+        0.0017,
+        0.01835,
+        0.05198,
+        0.07865,
+        0.12385,
+        2.18973
+      ]
+    }
+  },
+  "enlace_castillo": {
+    "retornos_altos_sobre_94_57": {
+      "n": 23,
+      "p05_p50_p90_p95_p98_max_m": [
+        94.7932,
+        94.883,
+        94.951,
+        94.9577,
+        94.97424,
+        94.987
+      ]
+    },
+    "distancia_al_lindero_m": {
+      "n": 23,
+      "p05_p50_p90_p95_p98_max_m": [
+        0.03189,
+        0.24999,
+        0.50544,
+        0.54873,
+        0.55506,
+        0.55723
+      ]
+    },
+    "cotas_de_cubierta_0539_en_borde": {
+      "n": 7,
+      "p05_p50_p90_p95_p98_max_m": [
+        94.94831,
+        94.97606,
+        95.01524,
+        95.02507,
+        95.03098,
+        95.03491
+      ]
+    },
+    "decision": "La banda meridional alta se aproxima a la cota del vecino 0539. Mantener el límite catastral de las dos piezas. No prolongar la coronación alta en la franja de incidencia incierta."
+  },
+  "enlace_teatro": {
+    "coordenadas": [
+      [
+        29.14,
+        -0.65,
+        94.110454
+      ],
+      [
+        31.355478,
+        4.979425,
+        94.157794
+      ],
+      [
+        33.116533,
+        9.45418,
+        94.195422
+      ],
+      [
+        34.39,
+        12.69,
+        92.976634
+      ]
+    ],
+    "longitud_m": 14.3359,
+    "vertices_controlados": 22,
+    "desfase_vertical_max_m": 0.0
+  },
+  "propuesta": {
+    "base_m": 76.418,
+    "calados_apoyo_m": {
+      "n": 800,
+      "p05_p50_p90_p95_p98_max_m": [
+        0.62477,
+        3.75626,
+        5.25977,
+        5.681,
+        6.06802,
+        6.598
+      ]
+    },
+    "cubierta_Z_local_m": {
+      "n": 800,
+      "p05_p50_p90_p95_p98_max_m": [
+        91.73251,
+        92.81852,
+        93.86036,
+        94.01278,
+        94.11057,
+        94.19542
+      ]
+    },
+    "vertices": 800,
+    "triangulos": 1516,
+    "area_triangular_minima": 0.002410352,
+    "superficie_horizontal_m2": 111.88,
+    "residuo_absoluto_m_de_malla_sobre_retenidos": {
+      "n": 565,
+      "p05_p50_p90_p95_p98_max_m": [
+        0.00173,
+        0.01828,
+        0.05182,
+        0.07605,
+        0.12385,
+        2.18973
+      ]
+    },
+    "residuo_absoluto_m_de_malla_sobre_todo": {
+      "n": 633,
+      "p05_p50_p90_p95_p98_max_m": [
+        0.00174,
+        0.01948,
+        0.07744,
+        0.49637,
+        2.2408,
+        5.29582
+      ]
+    },
+    "a_menos_de_25cm_de_todos": 599,
+    "a_menos_de_25cm_de_retenidos": 562
+  }
+}

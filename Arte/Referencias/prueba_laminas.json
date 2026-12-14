@@ -1,0 +1,17 @@
+{
+  "1440": {
+    "enlaces": 14,
+    "imagenes": 70,
+    "retornos": 4234,
+    "errores": []
+  },
+  "390": {
+    "enlaces": 14,
+    "imagenes": 70,
+    "retornos": 4234,
+    "errores": []
+  },
+  "motor": "156.0.8078.79",
+  "metodo": "Playwright sirve todos los archivos desde disco mediante rutas interceptadas. Sin red ni servidor.",
+  "fotos_verificadas_sha256": 28
+}

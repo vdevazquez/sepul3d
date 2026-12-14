@@ -1,0 +1,108 @@
+{
+  "camera": "C54",
+  "ojo_m": [
+    45.9900016784668,
+    9.430000305175781,
+    78.82720184326172
+  ],
+  "lente_mm": 17.0,
+  "resolucion_px": [
+    936,
+    585
+  ],
+  "aviso": "Solo se sustituye el lote de Barbacana. No se introducen nuevos accesos, cambios de rasante ni de colisión.",
+  "A": {
+    "control_ortogonal_u_h_m_material_relieve_m": [
+      [
+        0.29,
+        0.98,
+        "Piedra",
+        0.111
+      ],
+      [
+        0.932,
+        0.718,
+        "Piedra",
+        -0.0
+      ],
+      [
+        0.927,
+        1.036,
+        "Cristal",
+        0.071
+      ],
+      [
+        0.981,
+        0.438,
+        "Piedra",
+        -0.0
+      ],
+      [
+        2.064,
+        0.5,
+        "Piedra",
+        0.0
+      ],
+      [
+        0.3,
+        2.4,
+        "Piedra",
+        0.0
+      ],
+      [
+        2.77,
+        2.4,
+        "Piedra",
+        0.0
+      ]
+    ],
+    "sha256_png": "57bacc43f4ead2e6b66ae446a144a20cf8d5000575e4dc493b9a04042d248eb0"
+  },
+  "B": {
+    "control_ortogonal_u_h_m_material_relieve_m": [
+      [
+        0.29,
+        0.98,
+        "Piedra",
+        0.111
+      ],
+      [
+        0.932,
+        0.718,
+        "Piedra",
+        0.136
+      ],
+      [
+        0.927,
+        1.036,
+        "Cristal",
+        0.0734
+      ],
+      [
+        0.981,
+        0.438,
+        "Metal",
+        0.068
+      ],
+      [
+        2.064,
+        0.5,
+        "Metal",
+        0.145
+      ],
+      [
+        0.3,
+        2.4,
+        "Piedra",
+        0.009
+      ],
+      [
+        2.77,
+        2.4,
+        "Piedra",
+        0.0
+      ]
+    ],
+    "sha256_png": "a15b67c8ac0469976cf9ca6dba4d8068ec193fbbca0a926d6834d87c5a61b25b"
+  }
+}

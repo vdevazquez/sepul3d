@@ -1,0 +1,487 @@
+{
+  "fecha": "2026-12-14",
+  "vuelo": "2025-09-13",
+  "epsg": 25830,
+  "origen_m": [
+    437250,
+    4572050,
+    900
+  ],
+  "creditos": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL. Eje © OpenStreetMap contributors ODbL 1.0.",
+  "datos": {
+    "terreno.py": "d32fb9b6136e8a6a8cafe352e7f093b2bb6208f6d252cf38c9b80437914ec56c",
+    "recortar.py": "15c906c0b7c4244a39503dbe4467c4134facdeea9de244de133964336bb1ad6e",
+    "Observaciones.csv": "1c1ecfc3bde01103dc4cd5e1602521075f85c0a1aa956ab7c1a5d1b50d69b96e",
+    "../../Nube/suelo2025.json": "6e27eab72dc4c88cae7b9d4fc13fa7200ec1d586fee14f4e99e6b6c73fb74138",
+    "../../Geometria/mobiliario_terraza.json": "c1dbf4c36ef53b5f95cf3dd7a28ebb0d74735a76bcde14b6ff4dc479daf6ef67",
+    "../../../BaseOriginal/Base_Sepulveda/Calles_OSM.json": "88e05e3684408baacef68416c66cb259e4b17b65622bea66aaa7f6bf10168d7c"
+  },
+  "metodo": "Cota local Z=a+b(X−50)+cY, ajuste robusto en clase 2. Dos interpolaciones y un enlace provisional entre niveles.",
+  "plano_bajo": {
+    "plano": [
+      78.211796925,
+      0.046017496,
+      -0.093666836
+    ],
+    "residuos_m": {
+      "n": 65,
+      "mediana": 0.013482,
+      "p95": 0.049382,
+      "maximo": 0.060944
+    },
+    "cinco_bandas_retenidas_m": {
+      "n": 65,
+      "mediana": 0.015026,
+      "p95": 0.048792,
+      "maximo": 0.069448
+    }
+  },
+  "plano_alto": {
+    "plano": [
+      78.728282622,
+      0.054565326,
+      0.035964328
+    ],
+    "residuos_m": {
+      "n": 51,
+      "mediana": 0.011446,
+      "p95": 0.045505,
+      "maximo": 0.066814
+    },
+    "cinco_bandas_retenidas_m": {
+      "n": 51,
+      "mediana": 0.015909,
+      "p95": 0.051088,
+      "maximo": 0.063816
+    }
+  },
+  "clasificacion": {
+    "barridos_clase3": [
+      {
+        "tiempo_gps_extremos": [
+          441803598.098287,
+          441803598.0982988
+        ],
+        "n": 13,
+        "unicos": 11,
+        "faja": [
+          7531
+        ],
+        "recta_X_a_mas_bY": [
+          50.6829974,
+          -0.04637523
+        ],
+        "residuo_X_m": {
+          "n": 13,
+          "mediana": 0.00341,
+          "p95": 0.009671,
+          "maximo": 0.013176
+        },
+        "Y_min_max_m": [
+          -2.128,
+          3.371
+        ],
+        "ndvi_mediana": 0.1571
+      },
+      {
+        "tiempo_gps_extremos": [
+          441803598.101012,
+          441803598.10102046
+        ],
+        "n": 10,
+        "unicos": 9,
+        "faja": [
+          7531
+        ],
+        "recta_X_a_mas_bY": [
+          50.46742935,
+          -0.04552544
+        ],
+        "residuo_X_m": {
+          "n": 10,
+          "mediana": 0.00327,
+          "p95": 0.006751,
+          "maximo": 0.007255
+        },
+        "Y_min_max_m": [
+          -0.6,
+          3.308
+        ],
+        "ndvi_mediana": 0.1563
+      }
+    ],
+    "ndvi_mediana_suelo_junto_al_borde": 0.1311,
+    "cautela": "NPC01. El color y la alineación con el barrido no identifican el material ni la posición del canto. Ninguna clase 3 pasa a ser suelo."
+  },
+  "celdas": 47,
+  "area_m2": 11.75,
+  "vertices": 82,
+  "caras": 128,
+  "caras_por_ambito": {
+    "calle": 30,
+    "enlace": 33,
+    "alto": 65
+  },
+  "minima_area_XY_float32_m2": 0.0130349,
+  "area_solape_m2": 0.0,
+  "superficie_exterior_a_radio_0257_m2": 7.6337958,
+  "pendiente_maxima_exterior_a_radio_0257": 1.0467093,
+  "area_exterior_sobre_115_por_ciento_m2": 0.0,
+  "maxima_pendiente_por_ambito": {
+    "alto": 0.38336,
+    "calle": 0.19371,
+    "enlace": 4.73694
+  },
+  "distancia_eje_al_pie_modelado_m": 0.906002,
+  "cruce_eje_con_limite_de_interpolacion_sur_xy": [
+    50.52378228107396,
+    -2.456030433828367
+  ],
+  "cercania_clase_2": [
+    {
+      "xy": [
+        50.27,
+        0.33
+      ],
+      "eco_cercano": [
+        49.874,
+        0.275,
+        78.151
+      ],
+      "distancia_m": 0.399801
+    },
+    {
+      "xy": [
+        50.46,
+        2.01
+      ],
+      "eco_cercano": [
+        49.818,
+        1.927,
+        78.015
+      ],
+      "distancia_m": 0.647343
+    },
+    {
+      "xy": [
+        50.572,
+        0.53
+      ],
+      "eco_cercano": [
+        51.277,
+        0.608,
+        78.82
+      ],
+      "distancia_m": 0.709302
+    },
+    {
+      "xy": [
+        50.0710713,
+        -1.4773492
+      ],
+      "eco_cercano": [
+        49.925,
+        -1.341,
+        78.322
+      ],
+      "distancia_m": 0.19982
+    },
+    {
+      "xy": [
+        51.01,
+        1.75
+      ],
+      "eco_cercano": [
+        51.223,
+        1.857,
+        78.87
+      ],
+      "distancia_m": 0.238365
+    }
+  ],
+  "contorno": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33
+  ],
+  "bajo": [
+    30,
+    60,
+    61,
+    62,
+    63,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    74,
+    76,
+    78,
+    80,
+    11
+  ],
+  "alto": [
+    29,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    64,
+    73,
+    75,
+    77,
+    79,
+    81,
+    12
+  ],
+  "anclajes": [
+    {
+      "xy": [
+        50.063375,
+        7.853571
+      ],
+      "anterior": 77.363515,
+      "nuevo": 77.363515,
+      "alto_anterior": 2.4535,
+      "alto_para_mismo_techo": 2.4535
+    },
+    {
+      "xy": [
+        50.37,
+        3.98
+      ],
+      "anterior": 77.8712,
+      "nuevo": 77.870754,
+      "alto_anterior": 1.9458,
+      "alto_para_mismo_techo": 1.94625
+    },
+    {
+      "xy": [
+        50.46,
+        2.01
+      ],
+      "anterior": 78.3646,
+      "nuevo": 78.044696,
+      "alto_anterior": 0.5874,
+      "alto_para_mismo_techo": 0.9073
+    }
+  ],
+  "ecos_clase2": [
+    [
+      51.378,
+      3.071,
+      78.873
+    ],
+    [
+      51.391,
+      2.663,
+      78.925
+    ],
+    [
+      51.411,
+      2.222,
+      78.888
+    ],
+    [
+      51.427,
+      1.819,
+      78.89
+    ],
+    [
+      51.446,
+      1.386,
+      78.864
+    ],
+    [
+      51.465,
+      0.96,
+      78.842
+    ],
+    [
+      51.483,
+      0.545,
+      78.829
+    ],
+    [
+      51.506,
+      0.101,
+      78.764
+    ],
+    [
+      51.521,
+      -0.309,
+      78.774
+    ],
+    [
+      51.535,
+      -0.708,
+      78.807
+    ],
+    [
+      51.558,
+      -1.142,
+      78.734
+    ],
+    [
+      51.572,
+      -1.547,
+      78.763
+    ],
+    [
+      51.59,
+      -1.969,
+      78.744
+    ],
+    [
+      51.607,
+      -2.375,
+      78.742
+    ],
+    [
+      51.402,
+      -2.314,
+      78.735
+    ],
+    [
+      51.384,
+      -1.898,
+      78.751
+    ],
+    [
+      51.368,
+      -1.482,
+      78.733
+    ],
+    [
+      51.351,
+      -1.068,
+      78.741
+    ],
+    [
+      51.332,
+      -0.641,
+      78.765
+    ],
+    [
+      51.314,
+      -0.225,
+      78.783
+    ],
+    [
+      51.277,
+      0.608,
+      78.82
+    ],
+    [
+      51.259,
+      1.025,
+      78.833
+    ],
+    [
+      51.241,
+      1.436,
+      78.853
+    ],
+    [
+      51.201,
+      2.281,
+      78.929
+    ],
+    [
+      51.186,
+      2.696,
+      78.906
+    ],
+    [
+      51.175,
+      3.098,
+      78.837
+    ],
+    [
+      50.586,
+      -2.341,
+      78.49
+    ],
+    [
+      50.572,
+      -1.929,
+      78.456
+    ],
+    [
+      50.557,
+      -1.509,
+      78.433
+    ],
+    [
+      50.545,
+      -1.095,
+      78.379
+    ],
+    [
+      51.223,
+      1.857,
+      78.87
+    ]
+  ],
+  "residuos_suelo_m": {
+    "antes": {
+      "n": 31,
+      "mediana": 0.016,
+      "p95": 0.04858,
+      "maximo": 0.0682
+    },
+    "despues": {
+      "n": 31,
+      "mediana": 0.0,
+      "p95": 0.0,
+      "maximo": 0.0
+    },
+    "despues_float32": {
+      "n": 31,
+      "mediana": 2e-06,
+      "p95": 3e-06,
+      "maximo": 4e-06
+    }
+  },
+  "sha256_malla": "3efed3f90f63fd686422fe0431459cbc285f58304f3c429de63cc8b53803ab81"
+}

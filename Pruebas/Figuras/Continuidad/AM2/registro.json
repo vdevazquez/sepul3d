@@ -1,0 +1,55 @@
+{
+  "motor": "9738a29f650d0e38eba00dd2e8d7c6222af1eb7047fef8a5ec2c81235a66470b",
+  "guion": "7d4dc18157f5a46a04d5eda95a3528e833191ad37cb6bbab049077283f9c40cf",
+  "medir": "6391af9fb2fe20a927caa4d6433dba043b7c3f36654e1c0df08a7098f932a489",
+  "node": "v24.22.3",
+  "three": "170",
+  "resolucion": [
+    1280,
+    720
+  ],
+  "motor_hz": 60,
+  "toma_hz": 30,
+  "subdivisor": 2,
+  "modos": {
+    "tercera": {
+      "acciones": [
+        [
+          0.9166666666666666,
+          true,
+          "Se calma al oírte. Te seguirá. Suelta el ramal antes de subir escaleras."
+        ]
+      ],
+      "tics": 238,
+      "estado": "",
+      "n": 120,
+      "saltos": []
+    },
+    "suave": {
+      "acciones": [
+        [
+          0.9166666666666666,
+          true,
+          "Se calma al oírte. Te seguirá. Suelta el ramal antes de subir escaleras."
+        ]
+      ],
+      "tics": 238,
+      "estado": "",
+      "n": 120,
+      "saltos": []
+    },
+    "primera": {
+      "acciones": [
+        [
+          0.9166666666666666,
+          true,
+          "Se calma al oírte. Te seguirá. Suelta el ramal antes de subir escaleras."
+        ]
+      ],
+      "tics": 238,
+      "estado": "",
+      "n": 120,
+      "saltos": []
+    }
+  }
+}

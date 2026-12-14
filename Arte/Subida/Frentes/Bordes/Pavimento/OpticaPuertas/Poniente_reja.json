@@ -1,0 +1,108 @@
+{
+ "piezas": [
+  {
+   "nombre": "Puerta oeste · posición de estudio · Piedra",
+   "vertices": 248,
+   "triangulos": 372,
+   "aristas_no_manifold": 0,
+   "uv": 744,
+   "area_min_m2": 0.018580874428153038
+  },
+  {
+   "nombre": "Puerta oeste · posición de estudio · Metal",
+   "vertices": 216,
+   "triangulos": 376,
+   "aristas_no_manifold": 0,
+   "uv": 648,
+   "area_min_m2": 0.001369025558233261
+  },
+  {
+   "nombre": "Losa de contraste · oeste",
+   "vertices": 12,
+   "triangulos": 20,
+   "aristas_no_manifold": 0,
+   "uv": 40,
+   "area_min_m2": 0.019134199246764183
+  }
+ ],
+ "intersecciones_triangulos": {
+  "Puerta oeste · posición de estudio · Piedra": {
+   "suelo": 277,
+   "contexto": {
+    "Templo de referencia · Piedra": 273,
+    "Templo de referencia · Metal": 0,
+    "Templo de referencia · Madera": 0,
+    "Templo de referencia · Teja": 97
+   }
+  },
+  "Puerta oeste · posición de estudio · Metal": {
+   "suelo": 74,
+   "contexto": {
+    "Templo de referencia · Piedra": 0,
+    "Templo de referencia · Metal": 0,
+    "Templo de referencia · Madera": 0,
+    "Templo de referencia · Teja": 0
+   }
+  },
+  "Losa de contraste · oeste": {
+   "suelo": 29,
+   "contexto": {
+    "Templo de referencia · Piedra": 11,
+    "Templo de referencia · Metal": 0,
+    "Templo de referencia · Madera": 0,
+    "Templo de referencia · Teja": 0
+   }
+  }
+ },
+ "rayos_exteriores": {
+  "17": [
+   {
+    "suelo": 0,
+    "templo": 0,
+    "fuera_de_cuadro": 0,
+    "libre": 33
+   },
+   {
+    "suelo": 19,
+    "templo": 0,
+    "fuera_de_cuadro": 0,
+    "libre": 44
+   }
+  ],
+  "19": [
+   {
+    "suelo": 0,
+    "templo": 0,
+    "fuera_de_cuadro": 0,
+    "libre": 33
+   },
+   {
+    "suelo": 19,
+    "templo": 0,
+    "fuera_de_cuadro": 0,
+    "libre": 44
+   }
+  ],
+  "Frontal_O": [
+   {
+    "suelo": 0,
+    "templo": 0,
+    "fuera_de_cuadro": 0,
+    "libre": 33
+   },
+   {
+    "suelo": 19,
+    "templo": 0,
+    "fuera_de_cuadro": 0,
+    "libre": 44
+   }
+  ]
+ },
+ "nota": "Muestras contra el templo conservado y la superficie del entorno. En poniente se excluye la fachada sustituida. Las barras y jambas de la pieza sometida a examen no participan en este primer recuento.",
+ "blend": "Poniente_reja.blend",
+ "blender": "4.3.2",
+ "sha256": "28046cc62a4ddee2863619ba0b18e760bc64d5d535e8691fa63603b96b3c085d",
+ "modelo_original": "59187d3a4c4b2b86ecc898c200239bd4c0508b2b70f95e7dceff0efc220e8956",
+ "sha256_datos": "ad39a3609242503c48381a55c302de1b09c8fdd86d2a4fc86c8ab492cfa90a76",
+ "sector": "O"
+}

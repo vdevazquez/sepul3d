@@ -1,0 +1,24 @@
+{
+  "proyecto": "Subida El Salvador · pretil del pórtico meridional",
+  "sustituye_visual": [],
+  "sobre_parte": [],
+  "mobiliario": "mobiliario_pretil.json",
+  "control": "control_pretil.json",
+  "suelo": "PiePretil.json",
+  "descripcion": "Geometría exenta junto a 0396. El terreno de 2025 y el desembarco se incluyen como contexto de inspección en Blender. El GLB contiene solo el pretil.",
+  "apoyos": {
+    "coronacion": 100,
+    "retorno": 8,
+    "longitud_recta_m": 32.23,
+    "longitud_retorno_m": 2.494474
+  },
+  "provisional": "Sección, anchura, perfiles de las juntas y cortes de los extremos. Ausencia de levantamiento de los bordes. Los peldaños del acceso a la galería y de la Subida permanecen sin restituir.",
+  "escala_m": 1,
+  "lectura_pie_camara_m": 1.65,
+  "creditos": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Dirección General del Catastro, 40227, producto derivado sin carácter oficial.",
+  "malla": {
+    "triangulos": 15440,
+    "primitivas": 1,
+    "bytes": 1315896
+  }
+}

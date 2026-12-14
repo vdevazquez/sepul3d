@@ -1,0 +1,468 @@
+{
+  "fotos": [
+    "Fotografias/castillo.jpg · 960×1242",
+    "Fotografias/regidor.jpg · 960×1009"
+  ],
+  "autor": "Jl FilpoC, 18/02/2025, CC BY-SA 4.0, ver Fotografias.csv",
+  "credito": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es.",
+  "suelo": "Malla de 0,50 m Nube/suelo2025.json. Vuelo PNOA de 13/09/2025, tesela 437-4573.",
+  "sistema": "Metros locales. E menos 437250, N menos 4572050, cota menos 900.",
+  "camaras": "Tres ajustes de Camaras_moviles.json para castillo y el de geometría con descentrado en Geometria/Castillo/control_camaras.json. Todos usan la misma imagen. La dispersión es sensibilidad de modelo.",
+  "tubos": "Se prolongan hasta el terreno los rayos desde los extremos inferiores visibles. El recorte de imagen impide verificar dónde tocan el suelo. Se ensayan dos prolongaciones adicionales de la pata izquierda. Los retornos se buscan entre 16 cm y 1,60 m sobre el terreno, dentro de 60 cm de cada centro medio.",
+  "pie_derecho": {
+    "marca_px": [
+      953,
+      1236
+    ],
+    "estimaciones_xy_m": [
+      [
+        70.48492,
+        -15.01791
+      ],
+      [
+        70.77737,
+        -14.86196
+      ],
+      [
+        70.74363,
+        -14.77512
+      ],
+      [
+        70.56386,
+        -15.02659
+      ]
+    ],
+    "media_xy_m": [
+      70.64245,
+      -14.92039
+    ],
+    "dispersion_hasta_media_max_m": 0.1853,
+    "n_060_m": 0,
+    "primer_eco_m": 0.8519,
+    "dist_lonas_1_a_4_m": [
+      0.4715,
+      1.5162,
+      3.5478,
+      0.0
+    ],
+    "dist_banco_E3_m": 1.7867
+  },
+  "pie_derecho_variantes": [
+    {
+      "marca_px": [
+        953,
+        1226
+      ],
+      "estimaciones_xy_m": [
+        [
+          70.28195,
+          -14.94051
+        ],
+        [
+          70.61452,
+          -14.80064
+        ],
+        [
+          70.5891,
+          -14.71839
+        ],
+        [
+          70.39663,
+          -14.96171
+        ]
+      ],
+      "media_xy_m": [
+        70.47055,
+        -14.85531
+      ],
+      "dispersion_hasta_media_max_m": 0.2069,
+      "n_060_m": 0,
+      "primer_eco_m": 0.7256,
+      "dist_lonas_1_a_4_m": [
+        0.4751,
+        1.6988,
+        3.7314,
+        0.0
+      ],
+      "dist_banco_E3_m": 1.7757
+    },
+    {
+      "marca_px": [
+        953,
+        1246
+      ],
+      "estimaciones_xy_m": [
+        [
+          70.62426,
+          -15.07177
+        ],
+        [
+          70.93324,
+          -14.92065
+        ],
+        [
+          70.89142,
+          -14.82936
+        ],
+        [
+          70.69653,
+          -15.07814
+        ]
+      ],
+      "media_xy_m": [
+        70.78636,
+        -14.97498
+      ],
+      "dispersion_hasta_media_max_m": 0.1888,
+      "n_060_m": 0,
+      "primer_eco_m": 0.9719,
+      "dist_lonas_1_a_4_m": [
+        0.4684,
+        1.3635,
+        3.394,
+        0.0
+      ],
+      "dist_banco_E3_m": 1.7959
+    },
+    {
+      "marca_px": [
+        953,
+        1266
+      ],
+      "estimaciones_xy_m": [
+        [
+          70.89282,
+          -15.17545
+        ],
+        [
+          71.3324,
+          -15.06898
+        ],
+        [
+          71.21667,
+          -14.94785
+        ],
+        [
+          70.97135,
+          -15.18482
+        ]
+      ],
+      "media_xy_m": [
+        71.10331,
+        -15.09428
+      ],
+      "dispersion_hasta_media_max_m": 0.2305,
+      "n_060_m": 0,
+      "primer_eco_m": 1.2624,
+      "dist_lonas_1_a_4_m": [
+        0.4624,
+        1.0289,
+        3.0557,
+        0.0
+      ],
+      "dist_banco_E3_m": 1.8409
+    }
+  ],
+  "pie_izquierdo": [
+    {
+      "marca_px": [
+        860,
+        1242
+      ],
+      "estimaciones_xy_m": [
+        [
+          70.51419,
+          -15.47713
+        ],
+        [
+          70.86547,
+          -15.37625
+        ],
+        [
+          70.81484,
+          -15.25001
+        ],
+        [
+          70.59738,
+          -15.48261
+        ]
+      ],
+      "media_xy_m": [
+        70.69797,
+        -15.3965
+      ],
+      "dispersion_hasta_media_max_m": 0.2007,
+      "n_060_m": 0,
+      "primer_eco_m": 0.8665,
+      "dist_lonas_1_a_4_m": [
+        0.0417,
+        1.3067,
+        3.3741,
+        0.0788
+      ],
+      "dist_banco_E3_m": 1.3761
+    },
+    {
+      "marca_px": [
+        855,
+        1260
+      ],
+      "estimaciones_xy_m": [
+        [
+          70.82717,
+          -15.59821
+        ],
+        [
+          71.22297,
+          -15.51016
+        ],
+        [
+          71.16182,
+          -15.37562
+        ],
+        [
+          70.89587,
+          -15.60021
+        ]
+      ],
+      "media_xy_m": [
+        71.02696,
+        -15.52105
+      ],
+      "dispersion_hasta_media_max_m": 0.2142,
+      "n_060_m": 0,
+      "primer_eco_m": 1.2148,
+      "dist_lonas_1_a_4_m": [
+        0.0348,
+        0.9587,
+        3.0282,
+        0.1316
+      ],
+      "dist_banco_E3_m": 1.4528
+    },
+    {
+      "marca_px": [
+        850,
+        1280
+      ],
+      "estimaciones_xy_m": [
+        [
+          71.15499,
+          -15.72139
+        ],
+        [
+          71.56937,
+          -15.63835
+        ],
+        [
+          71.50208,
+          -15.4969
+        ],
+        [
+          71.2103,
+          -15.72049
+        ]
+      ],
+      "media_xy_m": [
+        71.35918,
+        -15.64428
+      ],
+      "dispersion_hasta_media_max_m": 0.2183,
+      "n_060_m": 0,
+      "primer_eco_m": 1.5675,
+      "dist_lonas_1_a_4_m": [
+        0.0302,
+        0.6078,
+        2.6807,
+        0.1825
+      ],
+      "dist_banco_E3_m": 1.6082
+    }
+  ],
+  "separaciones": [
+    {
+      "prolongacion_px": [
+        860,
+        1242
+      ],
+      "distancia_planimetrica_m": [
+        0.4602,
+        0.5218,
+        0.4802,
+        0.4573
+      ]
+    },
+    {
+      "prolongacion_px": [
+        855,
+        1260
+      ],
+      "distancia_planimetrica_m": [
+        0.6737,
+        0.7866,
+        0.7318,
+        0.6628
+      ]
+    },
+    {
+      "prolongacion_px": [
+        850,
+        1280
+      ],
+      "distancia_planimetrica_m": [
+        0.9715,
+        1.1091,
+        1.047,
+        0.9484
+      ]
+    }
+  ],
+  "reserva_asiento": "La forma sugiere silla o sillas de terraza. El recorte y la falta de apoyo directo impiden asignar un banco, su cantidad o un lugar permanente. Las superficies L1 a L4 proceden de una fecha diferente.",
+  "plano_0540": {
+    "hipotesis": "Homografía al plano frontal. Anchura DGC y alto hipotético de Castillo.csv. Origen u en la bajante izquierda, u positiva hacia la derecha. Z local. Valores negativos de u indican que la pieza asoma fuera del plano. El retorno 0542 es oblicuo y los voladizos sin medir.",
+    "esquinas_regidor_px": [
+      [
+        55,
+        923
+      ],
+      [
+        795,
+        910
+      ],
+      [
+        766,
+        304
+      ],
+      [
+        86,
+        304
+      ]
+    ],
+    "esquinas_castillo_px": [
+      [
+        290,
+        1014
+      ],
+      [
+        752,
+        1009
+      ],
+      [
+        748,
+        536
+      ],
+      [
+        290,
+        556
+      ]
+    ],
+    "elementos": [
+      {
+        "lectura": "caja alta",
+        "regidor": {
+          "rectangulo_px": [
+            47,
+            501,
+            71,
+            527
+          ],
+          "centro_u_z_m": [
+            -0.2292,
+            84.6209
+          ],
+          "ancho_m": 0.3336,
+          "alto_m": 0.3861
+        },
+        "castillo": {
+          "rectangulo_px": [
+            274,
+            716,
+            288,
+            737
+          ],
+          "centro_u_z_m": [
+            -0.2012,
+            84.4855
+          ],
+          "ancho_m": 0.3133,
+          "alto_m": 0.4115
+        },
+        "diferencia_centros_u_z_m": [
+          0.028,
+          0.1354
+        ]
+      },
+      {
+        "lectura": "caja baja parcialmente tapada",
+        "regidor": {
+          "rectangulo_px": [
+            45,
+            540,
+            65,
+            568
+          ],
+          "centro_u_z_m": [
+            -0.2555,
+            84.0312
+          ],
+          "ancho_m": 0.2764,
+          "alto_m": 0.4112
+        },
+        "castillo": {
+          "rectangulo_px": [
+            272,
+            741,
+            284,
+            761
+          ],
+          "centro_u_z_m": [
+            -0.2682,
+            84.0074
+          ],
+          "ancho_m": 0.2685,
+          "alto_m": 0.3916
+        },
+        "diferencia_centros_u_z_m": [
+          0.0127,
+          0.0238
+        ]
+      },
+      {
+        "lectura": "placa vertical",
+        "regidor": {
+          "rectangulo_px": [
+            44,
+            669,
+            60,
+            705
+          ],
+          "centro_u_z_m": [
+            -0.2012,
+            82.1158
+          ],
+          "ancho_m": 0.2172,
+          "alto_m": 0.5099
+        },
+        "castillo": {
+          "rectangulo_px": [
+            275,
+            839,
+            287,
+            861
+          ],
+          "centro_u_z_m": [
+            -0.2007,
+            82.0711
+          ],
+          "ancho_m": 0.2679,
+          "alto_m": 0.4291
+        },
+        "diferencia_centros_u_z_m": [
+          0.0005,
+          0.0447
+        ]
+      }
+    ]
+  },
+  "alcance": "Consulta documental de exterior, sin añadir mallas ni colisiones."
+}

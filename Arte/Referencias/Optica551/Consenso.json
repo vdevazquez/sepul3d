@@ -1,0 +1,1421 @@
+{
+  "credito": "Rastrojo, Casa consistorial de Sepúlveda, 11/10/2025, Wikimedia Commons, CC BY-SA 4.0. Interpretación geométrica.",
+  "ficha": "https://commons.wikimedia.org/wiki/File:Casa_consistorial_de_Sep%C3%BAlveda.jpg",
+  "hash_original": "4c917b5303901d850bca1adf1733e4653ebc4df40db92658f1ed80254482d9b7",
+  "sha256_optica": "1bc01a1946e7f6a286f4985393d3eb9bbd191423b876ff65b8a263a586af0aff",
+  "sha256_glb": "6d426ba0f873b4b9812f802baaf6a2219935b134d2573b5181802cf19648f4ee",
+  "notas": "Todas las coordenadas de imagen y errores salvo uv_4000 están en el marco de 1280 × 721. Misma proyección que Optica.json. Las hipótesis no cambian vértices ni rasantes.",
+  "fuente_3d": "Marco s,d,Z en m. s desde el extremo este, d positivo hacia la plaza, Z ortométrica menos 900 m. Los cambios de s y Z suponen d fijo. Son ensayos de sensibilidad, no datos de campo.",
+  "esquinas_excluidas": [
+    "V13_DB",
+    "V13_IB"
+  ],
+  "por_eje": [
+    {
+      "eje": 1,
+      "esquinas": 8,
+      "sesgo_uv_px": [
+        0.06,
+        0.4
+      ],
+      "mediana_p95_max_px": [
+        1.496,
+        2.504,
+        2.672
+      ],
+      "max_esquina": "V01_IB"
+    },
+    {
+      "eje": 2,
+      "esquinas": 8,
+      "sesgo_uv_px": [
+        -0.68,
+        0.68
+      ],
+      "mediana_p95_max_px": [
+        1.329,
+        3.109,
+        3.541
+      ],
+      "max_esquina": "V02_IB"
+    },
+    {
+      "eje": 3,
+      "esquinas": 6,
+      "sesgo_uv_px": [
+        0.54,
+        -0.64
+      ],
+      "mediana_p95_max_px": [
+        1.602,
+        2.096,
+        2.147
+      ],
+      "max_esquina": "V03_DB"
+    },
+    {
+      "eje": 4,
+      "esquinas": 8,
+      "sesgo_uv_px": [
+        0.56,
+        0.44
+      ],
+      "mediana_p95_max_px": [
+        1.629,
+        3.002,
+        3.626
+      ],
+      "max_esquina": "V04_DB"
+    },
+    {
+      "eje": 5,
+      "esquinas": 8,
+      "sesgo_uv_px": [
+        -0.82,
+        0.22
+      ],
+      "mediana_p95_max_px": [
+        1.987,
+        4.813,
+        5.586
+      ],
+      "max_esquina": "V05_DT"
+    }
+  ],
+  "controles_previos": [
+    {
+      "nombre": "remate_farol_izquierdo",
+      "uv_antes": [
+        294.7,
+        331.7
+      ],
+      "uv_ahora": [
+        295.04,
+        332.02
+      ],
+      "diferencia_px": [
+        0.34,
+        0.32
+      ],
+      "misma_ancla": true
+    },
+    {
+      "nombre": "remate_farol_derecho",
+      "uv_antes": [
+        951.7,
+        332.3
+      ],
+      "uv_ahora": [
+        951.04,
+        332.66
+      ],
+      "diferencia_px": [
+        -0.66,
+        0.36
+      ],
+      "misma_ancla": true
+    },
+    {
+      "nombre": "balcon_superior_izquierdo",
+      "uv_antes": [
+        509,
+        267
+      ],
+      "uv_ahora": [
+        518.08,
+        268.66
+      ],
+      "diferencia_px": [
+        9.08,
+        1.66
+      ],
+      "misma_ancla": true
+    },
+    {
+      "nombre": "balcon_superior_derecho",
+      "uv_antes": [
+        747,
+        269
+      ],
+      "uv_ahora": [
+        745.6,
+        268.98
+      ],
+      "diferencia_px": [
+        -1.4,
+        -0.02
+      ],
+      "misma_ancla": true
+    },
+    {
+      "nombre": "asiento_izquierdo",
+      "uv_antes": [
+        303,
+        629
+      ],
+      "uv_ahora": [
+        302.72,
+        626.1
+      ],
+      "diferencia_px": [
+        -0.28,
+        -2.9
+      ],
+      "misma_ancla": true
+    },
+    {
+      "nombre": "asiento_derecho",
+      "uv_antes": [
+        965,
+        614
+      ],
+      "uv_ahora": [
+        964.48,
+        611.38
+      ],
+      "diferencia_px": [
+        -0.52,
+        -2.62
+      ],
+      "misma_ancla": true
+    },
+    {
+      "nombre": "jardinera_izquierda",
+      "uv_antes": [
+        474,
+        630
+      ],
+      "uv_ahora": [
+        473.92,
+        628.34
+      ],
+      "diferencia_px": [
+        -0.08,
+        -1.66
+      ],
+      "misma_ancla": false
+    },
+    {
+      "nombre": "jardinera_derecha",
+      "uv_antes": [
+        791,
+        623
+      ],
+      "uv_ahora": [
+        791.04,
+        621.3
+      ],
+      "diferencia_px": [
+        0.04,
+        -1.7
+      ],
+      "misma_ancla": false
+    },
+    {
+      "nombre": "canalon_izquierdo",
+      "uv_antes": [
+        50.2,
+        55.1
+      ],
+      "uv_ahora": [
+        50.56,
+        55.22
+      ],
+      "diferencia_px": [
+        0.36,
+        0.12
+      ],
+      "misma_ancla": false
+    },
+    {
+      "nombre": "canalon_derecho",
+      "uv_antes": [
+        1170,
+        76
+      ],
+      "uv_ahora": [
+        1172.16,
+        78.9
+      ],
+      "diferencia_px": [
+        2.16,
+        2.9
+      ],
+      "misma_ancla": false
+    }
+  ],
+  "variantes": {
+    "nominal": {
+      "pose": [
+        28.9037377305,
+        -35.9467845794,
+        79.110914902,
+        -2.6062158327,
+        0.1570352092,
+        0.013648929
+      ],
+      "focal_px": 850.540301,
+      "focal_sensor_36_mm": 23.921446,
+      "altura_m": 1.7799,
+      "exteriores": {
+        "n": 43,
+        "mediana_p95_max": [
+          9.18,
+          22.015,
+          30.791
+        ]
+      },
+      "exteriores_fijos": {
+        "n": 34,
+        "mediana_p95_max": [
+          7.199,
+          15.187,
+          30.791
+        ]
+      },
+      "reserva_movil": {
+        "n": 9,
+        "mediana_p95_max": [
+          13.017,
+          24.017,
+          25.342
+        ]
+      },
+      "huecos_contraste_38": {
+        "n": 38,
+        "mediana_p95_max": [
+          1.73,
+          4.241,
+          5.203
+        ]
+      },
+      "esquinas_Trigo_csv_40": {
+        "n": 40,
+        "mediana_p95_max": [
+          1.848,
+          4.129,
+          5.535
+        ]
+      },
+      "familias": {
+        "asientos": {
+          "n": 2,
+          "mediana_p95_max": [
+            10.854,
+            18.934,
+            19.832
+          ]
+        },
+        "bajantes": {
+          "n": 2,
+          "mediana_p95_max": [
+            5.204,
+            7.216,
+            7.439
+          ]
+        },
+        "balcon": {
+          "n": 8,
+          "mediana_p95_max": [
+            10.959,
+            14.961,
+            15.625
+          ]
+        },
+        "barandillas": {
+          "n": 8,
+          "mediana_p95_max": [
+            2.833,
+            4.603,
+            4.92
+          ]
+        },
+        "canalon": {
+          "n": 6,
+          "mediana_p95_max": [
+            13.254,
+            26.831,
+            30.791
+          ]
+        },
+        "faroles": {
+          "n": 6,
+          "mediana_p95_max": [
+            8.571,
+            11.752,
+            12.546
+          ]
+        },
+        "heraldica": {
+          "n": 4,
+          "mediana_p95_max": [
+            9.066,
+            11.384,
+            11.421
+          ]
+        },
+        "jardineras": {
+          "n": 2,
+          "mediana_p95_max": [
+            17.454,
+            21.448,
+            21.892
+          ]
+        },
+        "mastiles": {
+          "n": 3,
+          "mediana_p95_max": [
+            22.028,
+            25.011,
+            25.342
+          ]
+        },
+        "tiestos": {
+          "n": 2,
+          "mediana_p95_max": [
+            10.797,
+            11.426,
+            11.496
+          ]
+        }
+      }
+    },
+    "fijos": {
+      "pose": [
+        28.8600615316,
+        -35.8699939273,
+        79.6063235809,
+        -2.6070117864,
+        0.1140290793,
+        0.006638375
+      ],
+      "focal_px": 850.540301,
+      "focal_sensor_36_mm": 23.921446,
+      "altura_m": 2.2737,
+      "exteriores": {
+        "n": 43,
+        "mediana_p95_max": [
+          8.079,
+          21.198,
+          27.186
+        ]
+      },
+      "exteriores_fijos": {
+        "n": 34,
+        "mediana_p95_max": [
+          6.862,
+          14.164,
+          22.018
+        ]
+      },
+      "reserva_movil": {
+        "n": 9,
+        "mediana_p95_max": [
+          9.822,
+          24.848,
+          27.186
+        ]
+      },
+      "huecos_contraste_38": {
+        "n": 38,
+        "mediana_p95_max": [
+          3.315,
+          8.257,
+          9.197
+        ]
+      },
+      "esquinas_Trigo_csv_40": {
+        "n": 40,
+        "mediana_p95_max": [
+          3.633,
+          7.057,
+          8.036
+        ]
+      },
+      "familias": {
+        "asientos": {
+          "n": 2,
+          "mediana_p95_max": [
+            11.937,
+            15.818,
+            16.249
+          ]
+        },
+        "bajantes": {
+          "n": 2,
+          "mediana_p95_max": [
+            7.299,
+            8.001,
+            8.079
+          ]
+        },
+        "balcon": {
+          "n": 8,
+          "mediana_p95_max": [
+            6.839,
+            11.375,
+            11.573
+          ]
+        },
+        "barandillas": {
+          "n": 8,
+          "mediana_p95_max": [
+            3.127,
+            6.206,
+            6.591
+          ]
+        },
+        "canalon": {
+          "n": 6,
+          "mediana_p95_max": [
+            7.011,
+            19.374,
+            22.018
+          ]
+        },
+        "faroles": {
+          "n": 6,
+          "mediana_p95_max": [
+            9.723,
+            14.197,
+            14.218
+          ]
+        },
+        "heraldica": {
+          "n": 4,
+          "mediana_p95_max": [
+            9.59,
+            11.141,
+            11.208
+          ]
+        },
+        "jardineras": {
+          "n": 2,
+          "mediana_p95_max": [
+            14.868,
+            19.41,
+            19.914
+          ]
+        },
+        "mastiles": {
+          "n": 3,
+          "mediana_p95_max": [
+            21.341,
+            26.601,
+            27.186
+          ]
+        },
+        "tiestos": {
+          "n": 2,
+          "mediana_p95_max": [
+            8.716,
+            8.91,
+            8.931
+          ]
+        }
+      }
+    },
+    "exteriores": {
+      "pose": [
+        28.9059530692,
+        -35.8069283488,
+        79.8015823309,
+        -2.6102269184,
+        0.099956409,
+        0.0123001399
+      ],
+      "focal_px": 850.540301,
+      "focal_sensor_36_mm": 23.921446,
+      "altura_m": 2.4677,
+      "exteriores": {
+        "n": 43,
+        "mediana_p95_max": [
+          7.234,
+          19.699,
+          26.951
+        ]
+      },
+      "exteriores_fijos": {
+        "n": 34,
+        "mediana_p95_max": [
+          6.602,
+          17.326,
+          20.555
+        ]
+      },
+      "reserva_movil": {
+        "n": 9,
+        "mediana_p95_max": [
+          9.209,
+          23.236,
+          26.951
+        ]
+      },
+      "huecos_contraste_38": {
+        "n": 38,
+        "mediana_p95_max": [
+          5.582,
+          9.579,
+          10.505
+        ]
+      },
+      "esquinas_Trigo_csv_40": {
+        "n": 40,
+        "mediana_p95_max": [
+          5.937,
+          9.24,
+          10.103
+        ]
+      },
+      "familias": {
+        "asientos": {
+          "n": 2,
+          "mediana_p95_max": [
+            7.561,
+            9.044,
+            9.209
+          ]
+        },
+        "bajantes": {
+          "n": 2,
+          "mediana_p95_max": [
+            10.695,
+            14.778,
+            15.231
+          ]
+        },
+        "balcon": {
+          "n": 8,
+          "mediana_p95_max": [
+            4.95,
+            7.587,
+            7.778
+          ]
+        },
+        "barandillas": {
+          "n": 8,
+          "mediana_p95_max": [
+            4.842,
+            7.453,
+            7.71
+          ]
+        },
+        "canalon": {
+          "n": 6,
+          "mediana_p95_max": [
+            9.295,
+            18.582,
+            20.555
+          ]
+        },
+        "faroles": {
+          "n": 6,
+          "mediana_p95_max": [
+            13.381,
+            18.926,
+            19.925
+          ]
+        },
+        "heraldica": {
+          "n": 4,
+          "mediana_p95_max": [
+            7.227,
+            9.314,
+            9.489
+          ]
+        },
+        "jardineras": {
+          "n": 2,
+          "mediana_p95_max": [
+            10.832,
+            12.927,
+            13.16
+          ]
+        },
+        "mastiles": {
+          "n": 3,
+          "mediana_p95_max": [
+            17.665,
+            26.022,
+            26.951
+          ]
+        },
+        "tiestos": {
+          "n": 2,
+          "mediana_p95_max": [
+            7.406,
+            9.578,
+            9.82
+          ]
+        }
+      }
+    },
+    "vanos": {
+      "pose": [
+        28.9409280798,
+        -35.9334843178,
+        79.0476360635,
+        -2.6092919591,
+        0.1627854076,
+        0.0150928469
+      ],
+      "focal_px": 850.540301,
+      "focal_sensor_36_mm": 23.921446,
+      "altura_m": 1.7163,
+      "exteriores": {
+        "n": 43,
+        "mediana_p95_max": [
+          9.079,
+          21.661,
+          33.305
+        ]
+      },
+      "exteriores_fijos": {
+        "n": 34,
+        "mediana_p95_max": [
+          7.287,
+          16.326,
+          33.305
+        ]
+      },
+      "reserva_movil": {
+        "n": 9,
+        "mediana_p95_max": [
+          13.618,
+          23.751,
+          25.138
+        ]
+      },
+      "huecos_contraste_38": {
+        "n": 38,
+        "mediana_p95_max": [
+          1.536,
+          4.52,
+          5.713
+        ]
+      },
+      "esquinas_Trigo_csv_40": {
+        "n": 40,
+        "mediana_p95_max": [
+          1.949,
+          4.589,
+          5.965
+        ]
+      },
+      "familias": {
+        "asientos": {
+          "n": 2,
+          "mediana_p95_max": [
+            10.848,
+            19.075,
+            19.989
+          ]
+        },
+        "bajantes": {
+          "n": 2,
+          "mediana_p95_max": [
+            5.736,
+            7.39,
+            7.574
+          ]
+        },
+        "balcon": {
+          "n": 8,
+          "mediana_p95_max": [
+            11.081,
+            15.086,
+            15.722
+          ]
+        },
+        "barandillas": {
+          "n": 8,
+          "mediana_p95_max": [
+            2.515,
+            4.263,
+            4.442
+          ]
+        },
+        "canalon": {
+          "n": 6,
+          "mediana_p95_max": [
+            13.63,
+            29.341,
+            33.305
+          ]
+        },
+        "faroles": {
+          "n": 6,
+          "mediana_p95_max": [
+            8.528,
+            11.786,
+            12.551
+          ]
+        },
+        "heraldica": {
+          "n": 4,
+          "mediana_p95_max": [
+            8.711,
+            11.13,
+            11.168
+          ]
+        },
+        "jardineras": {
+          "n": 2,
+          "mediana_p95_max": [
+            17.595,
+            21.174,
+            21.572
+          ]
+        },
+        "mastiles": {
+          "n": 3,
+          "mediana_p95_max": [
+            21.671,
+            24.791,
+            25.138
+          ]
+        },
+        "tiestos": {
+          "n": 2,
+          "mediana_p95_max": [
+            10.919,
+            11.479,
+            11.542
+          ]
+        }
+      }
+    },
+    "conjunto": {
+      "pose": [
+        28.9325980878,
+        -35.9207148942,
+        79.1661793771,
+        -2.6093672971,
+        0.1526913099,
+        0.0130228064
+      ],
+      "focal_px": 850.540301,
+      "focal_sensor_36_mm": 23.921446,
+      "altura_m": 1.8346,
+      "exteriores": {
+        "n": 43,
+        "mediana_p95_max": [
+          9.245,
+          21.529,
+          30.619
+        ]
+      },
+      "exteriores_fijos": {
+        "n": 34,
+        "mediana_p95_max": [
+          7.193,
+          14.703,
+          30.619
+        ]
+      },
+      "reserva_movil": {
+        "n": 9,
+        "mediana_p95_max": [
+          12.367,
+          24.14,
+          25.839
+        ]
+      },
+      "huecos_contraste_38": {
+        "n": 38,
+        "mediana_p95_max": [
+          1.831,
+          4.244,
+          5.177
+        ]
+      },
+      "esquinas_Trigo_csv_40": {
+        "n": 40,
+        "mediana_p95_max": [
+          2.02,
+          4.078,
+          5.465
+        ]
+      },
+      "familias": {
+        "asientos": {
+          "n": 2,
+          "mediana_p95_max": [
+            10.715,
+            18.387,
+            19.239
+          ]
+        },
+        "bajantes": {
+          "n": 2,
+          "mediana_p95_max": [
+            5.72,
+            7.295,
+            7.47
+          ]
+        },
+        "balcon": {
+          "n": 8,
+          "mediana_p95_max": [
+            10.004,
+            14.106,
+            14.596
+          ]
+        },
+        "barandillas": {
+          "n": 8,
+          "mediana_p95_max": [
+            2.708,
+            4.54,
+            4.557
+          ]
+        },
+        "canalon": {
+          "n": 6,
+          "mediana_p95_max": [
+            11.575,
+            26.689,
+            30.619
+          ]
+        },
+        "faroles": {
+          "n": 6,
+          "mediana_p95_max": [
+            8.803,
+            12.294,
+            12.937
+          ]
+        },
+        "heraldica": {
+          "n": 4,
+          "mediana_p95_max": [
+            8.966,
+            10.975,
+            10.978
+          ]
+        },
+        "jardineras": {
+          "n": 2,
+          "mediana_p95_max": [
+            16.662,
+            20.527,
+            20.957
+          ]
+        },
+        "mastiles": {
+          "n": 3,
+          "mediana_p95_max": [
+            21.593,
+            25.414,
+            25.839
+          ]
+        },
+        "tiestos": {
+          "n": 2,
+          "mediana_p95_max": [
+            10.278,
+            10.542,
+            10.572
+          ]
+        }
+      }
+    },
+    "focal_095": {
+      "pose": [
+        29.1761982951,
+        -36.4013110564,
+        79.31835474,
+        -2.6064135974,
+        0.1461848018,
+        0.0123461303
+      ],
+      "focal_px": 808.013286,
+      "focal_sensor_36_mm": 22.725374,
+      "altura_m": 1.9884,
+      "exteriores": {
+        "n": 43,
+        "mediana_p95_max": [
+          9.387,
+          22.345,
+          30.244
+        ]
+      },
+      "exteriores_fijos": {
+        "n": 34,
+        "mediana_p95_max": [
+          7.34,
+          14.494,
+          30.244
+        ]
+      },
+      "reserva_movil": {
+        "n": 9,
+        "mediana_p95_max": [
+          11.102,
+          24.709,
+          26.167
+        ]
+      },
+      "huecos_contraste_38": {
+        "n": 38,
+        "mediana_p95_max": [
+          1.614,
+          4.173,
+          4.886
+        ]
+      },
+      "esquinas_Trigo_csv_40": {
+        "n": 40,
+        "mediana_p95_max": [
+          1.929,
+          3.793,
+          5.334
+        ]
+      },
+      "familias": {
+        "asientos": {
+          "n": 2,
+          "mediana_p95_max": [
+            10.925,
+            19.036,
+            19.938
+          ]
+        },
+        "bajantes": {
+          "n": 2,
+          "mediana_p95_max": [
+            5.681,
+            7.388,
+            7.578
+          ]
+        },
+        "balcon": {
+          "n": 8,
+          "mediana_p95_max": [
+            9.96,
+            14.099,
+            14.564
+          ]
+        },
+        "barandillas": {
+          "n": 8,
+          "mediana_p95_max": [
+            2.665,
+            4.415,
+            4.482
+          ]
+        },
+        "canalon": {
+          "n": 6,
+          "mediana_p95_max": [
+            11.303,
+            26.297,
+            30.244
+          ]
+        },
+        "faroles": {
+          "n": 6,
+          "mediana_p95_max": [
+            9.208,
+            12.728,
+            13.481
+          ]
+        },
+        "heraldica": {
+          "n": 4,
+          "mediana_p95_max": [
+            9.065,
+            11.074,
+            11.082
+          ]
+        },
+        "jardineras": {
+          "n": 2,
+          "mediana_p95_max": [
+            15.922,
+            20.26,
+            20.742
+          ]
+        },
+        "mastiles": {
+          "n": 3,
+          "mediana_p95_max": [
+            22.523,
+            25.802,
+            26.167
+          ]
+        },
+        "tiestos": {
+          "n": 2,
+          "mediana_p95_max": [
+            10.075,
+            10.418,
+            10.456
+          ]
+        }
+      }
+    },
+    "focal_105": {
+      "pose": [
+        28.6921848367,
+        -35.4401374683,
+        79.0103317225,
+        -2.6122658956,
+        0.1589179594,
+        0.0137103929
+      ],
+      "focal_px": 893.067316,
+      "focal_sensor_36_mm": 25.117518,
+      "altura_m": 1.6667,
+      "exteriores": {
+        "n": 43,
+        "mediana_p95_max": [
+          9.109,
+          21.239,
+          30.915
+        ]
+      },
+      "exteriores_fijos": {
+        "n": 34,
+        "mediana_p95_max": [
+          7.097,
+          14.853,
+          30.915
+        ]
+      },
+      "reserva_movil": {
+        "n": 9,
+        "mediana_p95_max": [
+          13.572,
+          23.855,
+          25.566
+        ]
+      },
+      "huecos_contraste_38": {
+        "n": 38,
+        "mediana_p95_max": [
+          2.003,
+          4.37,
+          5.494
+        ]
+      },
+      "esquinas_Trigo_csv_40": {
+        "n": 40,
+        "mediana_p95_max": [
+          2.052,
+          4.385,
+          5.77
+        ]
+      },
+      "familias": {
+        "asientos": {
+          "n": 2,
+          "mediana_p95_max": [
+            10.653,
+            17.848,
+            18.647
+          ]
+        },
+        "bajantes": {
+          "n": 2,
+          "mediana_p95_max": [
+            5.76,
+            7.227,
+            7.39
+          ]
+        },
+        "balcon": {
+          "n": 8,
+          "mediana_p95_max": [
+            10.092,
+            14.127,
+            14.633
+          ]
+        },
+        "barandillas": {
+          "n": 8,
+          "mediana_p95_max": [
+            2.791,
+            4.695,
+            4.723
+          ]
+        },
+        "canalon": {
+          "n": 6,
+          "mediana_p95_max": [
+            11.772,
+            27.002,
+            30.915
+          ]
+        },
+        "faroles": {
+          "n": 6,
+          "mediana_p95_max": [
+            8.464,
+            11.938,
+            12.486
+          ]
+        },
+        "heraldica": {
+          "n": 4,
+          "mediana_p95_max": [
+            8.864,
+            10.877,
+            10.878
+          ]
+        },
+        "jardineras": {
+          "n": 2,
+          "mediana_p95_max": [
+            17.43,
+            20.903,
+            21.289
+          ]
+        },
+        "mastiles": {
+          "n": 3,
+          "mediana_p95_max": [
+            20.789,
+            25.088,
+            25.566
+          ]
+        },
+        "tiestos": {
+          "n": 2,
+          "mediana_p95_max": [
+            10.462,
+            10.655,
+            10.676
+          ]
+        }
+      }
+    },
+    "focal_variable": {
+      "pose": [
+        29.0148443973,
+        -36.0836986215,
+        79.2182396953,
+        -2.6083715124,
+        0.1505144984,
+        0.0127918853
+      ],
+      "focal_px": 836.117899,
+      "focal_sensor_36_mm": 23.515816,
+      "altura_m": 1.8882,
+      "exteriores": {
+        "n": 43,
+        "mediana_p95_max": [
+          9.293,
+          21.79,
+          30.501
+        ]
+      },
+      "exteriores_fijos": {
+        "n": 34,
+        "mediana_p95_max": [
+          7.237,
+          14.646,
+          30.501
+        ]
+      },
+      "reserva_movil": {
+        "n": 9,
+        "mediana_p95_max": [
+          11.944,
+          24.323,
+          25.943
+        ]
+      },
+      "huecos_contraste_38": {
+        "n": 38,
+        "mediana_p95_max": [
+          1.755,
+          4.23,
+          5.075
+        ]
+      },
+      "esquinas_Trigo_csv_40": {
+        "n": 40,
+        "mediana_p95_max": [
+          1.99,
+          3.98,
+          5.366
+        ]
+      },
+      "familias": {
+        "asientos": {
+          "n": 2,
+          "mediana_p95_max": [
+            10.765,
+            18.594,
+            19.464
+          ]
+        },
+        "bajantes": {
+          "n": 2,
+          "mediana_p95_max": [
+            5.707,
+            7.323,
+            7.503
+          ]
+        },
+        "balcon": {
+          "n": 8,
+          "mediana_p95_max": [
+            9.983,
+            14.102,
+            14.585
+          ]
+        },
+        "barandillas": {
+          "n": 8,
+          "mediana_p95_max": [
+            2.681,
+            4.497,
+            4.531
+          ]
+        },
+        "canalon": {
+          "n": 6,
+          "mediana_p95_max": [
+            11.492,
+            26.565,
+            30.501
+          ]
+        },
+        "faroles": {
+          "n": 6,
+          "mediana_p95_max": [
+            8.933,
+            12.432,
+            13.11
+          ]
+        },
+        "heraldica": {
+          "n": 4,
+          "mediana_p95_max": [
+            9.0,
+            11.009,
+            11.014
+          ]
+        },
+        "jardineras": {
+          "n": 2,
+          "mediana_p95_max": [
+            16.407,
+            20.423,
+            20.869
+          ]
+        },
+        "mastiles": {
+          "n": 3,
+          "mediana_p95_max": [
+            21.893,
+            25.538,
+            25.943
+          ]
+        },
+        "tiestos": {
+          "n": 2,
+          "mediana_p95_max": [
+            10.212,
+            10.502,
+            10.534
+          ]
+        }
+      }
+    }
+  },
+  "omitidos_por_familia": {
+    "bajantes": {
+      "cambio_pose_cm": [
+        0.43,
+        1.65,
+        3.21
+      ],
+      "reserva_px": {
+        "n": 2,
+        "mediana_p95_max": [
+          6.333,
+          7.923,
+          8.1
+        ]
+      }
+    },
+    "balcon": {
+      "cambio_pose_cm": [
+        0.32,
+        -1.52,
+        -7.42
+      ],
+      "reserva_px": {
+        "n": 8,
+        "mediana_p95_max": [
+          10.901,
+          14.857,
+          15.35
+        ]
+      }
+    },
+    "barandillas": {
+      "cambio_pose_cm": [
+        0.1,
+        -0.48,
+        0.88
+      ],
+      "reserva_px": {
+        "n": 8,
+        "mediana_p95_max": [
+          2.916,
+          4.833,
+          4.894
+        ]
+      }
+    },
+    "canalon": {
+      "cambio_pose_cm": [
+        0.39,
+        -0.98,
+        -13.92
+      ],
+      "reserva_px": {
+        "n": 6,
+        "mediana_p95_max": [
+          14.736,
+          29.747,
+          33.676
+        ]
+      }
+    },
+    "faroles": {
+      "cambio_pose_cm": [
+        -0.84,
+        0.18,
+        5.1
+      ],
+      "reserva_px": {
+        "n": 6,
+        "mediana_p95_max": [
+          9.277,
+          12.938,
+          13.599
+        ]
+      }
+    },
+    "heraldica": {
+      "cambio_pose_cm": [
+        0.4,
+        -0.06,
+        1.01
+      ],
+      "reserva_px": {
+        "n": 4,
+        "mediana_p95_max": [
+          9.362,
+          11.338,
+          11.34
+        ]
+      }
+    }
+  }
+}

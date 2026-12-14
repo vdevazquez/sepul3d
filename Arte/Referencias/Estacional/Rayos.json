@@ -1,0 +1,362 @@
+{
+  "sha256": "222af7167c1d42bce105e8db984957ee48ab3e8d6ddded35c64627d6acd5e0e4",
+  "sha256_apoyos": "80a466e06f949d7232c5992054513f3be0ab60ced89233472d3ffbe6bda4f999",
+  "metodo": "Cámaras a 1440 × 900. Un rayo por centro de píxel. Potencial es el impacto más próximo entre las piezas. Visible exige además que el estudio deje libre el segmento. Se añaden estas capas solo en memoria.",
+  "triangulos_contexto": 695887,
+  "triangulos_estacionales": 2032,
+  "camaras": {
+    "C01": {
+      "posicion": [
+        20.6018009185791,
+        -42.94240188598633,
+        78.96199798583984
+      ],
+      "n_rayos": 7219,
+      "potencial": 1209,
+      "visible": 10,
+      "objetos": {
+        "Lonas_2025 · L4": {
+          "potencial": 218,
+          "visible": 10
+        },
+        "Lonas_2025 · L3": {
+          "potencial": 338,
+          "visible": 0
+        },
+        "Lonas_2025 · L2": {
+          "potencial": 138,
+          "visible": 0
+        },
+        "Lonas_2025 · L1": {
+          "potencial": 276,
+          "visible": 0
+        },
+        "Apoyos_hipotesis · L4": {
+          "potencial": 66,
+          "visible": 0
+        },
+        "Apoyos_hipotesis · L3": {
+          "potencial": 57,
+          "visible": 0
+        },
+        "Apoyos_hipotesis · L2": {
+          "potencial": 55,
+          "visible": 0
+        },
+        "Apoyos_hipotesis · L1": {
+          "potencial": 61,
+          "visible": 0
+        }
+      }
+    },
+    "C02": {
+      "posicion": [
+        20.6018009185791,
+        -42.94240188598633,
+        78.96199798583984
+      ],
+      "n_rayos": 0,
+      "potencial": 0,
+      "visible": 0,
+      "objetos": {}
+    },
+    "C03": {
+      "posicion": [
+        46.45970153808594,
+        -25.065200805664062,
+        79.98729705810547
+      ],
+      "n_rayos": 11641,
+      "potencial": 1275,
+      "visible": 1255,
+      "objetos": {
+        "Lonas_2025 · L4": {
+          "potencial": 1118,
+          "visible": 1118
+        },
+        "Apoyos_hipotesis · L4": {
+          "potencial": 157,
+          "visible": 137
+        }
+      }
+    },
+    "C04": {
+      "posicion": [
+        46.45970153808594,
+        -25.065200805664062,
+        79.98729705810547
+      ],
+      "n_rayos": 0,
+      "potencial": 0,
+      "visible": 0,
+      "objetos": {}
+    },
+    "C05": {
+      "posicion": [
+        34.874298095703125,
+        22.22170066833496,
+        78.04560089111328
+      ],
+      "n_rayos": 0,
+      "potencial": 0,
+      "visible": 0,
+      "objetos": {}
+    },
+    "C06": {
+      "posicion": [
+        34.874298095703125,
+        22.22170066833496,
+        78.04560089111328
+      ],
+      "n_rayos": 6442,
+      "potencial": 1339,
+      "visible": 0,
+      "objetos": {
+        "Lonas_2025 · L4": {
+          "potencial": 337,
+          "visible": 0
+        },
+        "Lonas_2025 · L3": {
+          "potencial": 336,
+          "visible": 0
+        },
+        "Lonas_2025 · L2": {
+          "potencial": 71,
+          "visible": 0
+        },
+        "Lonas_2025 · L1": {
+          "potencial": 286,
+          "visible": 0
+        },
+        "Apoyos_hipotesis · L4": {
+          "potencial": 81,
+          "visible": 0
+        },
+        "Apoyos_hipotesis · L3": {
+          "potencial": 64,
+          "visible": 0
+        },
+        "Apoyos_hipotesis · L2": {
+          "potencial": 84,
+          "visible": 0
+        },
+        "Apoyos_hipotesis · L1": {
+          "potencial": 80,
+          "visible": 0
+        }
+      }
+    },
+    "C19": {
+      "posicion": [
+        14.029999732971191,
+        71.81500244140625,
+        77.91999816894531
+      ],
+      "n_rayos": 0,
+      "potencial": 0,
+      "visible": 0,
+      "objetos": {}
+    },
+    "C20": {
+      "posicion": [
+        -12.289999961853027,
+        83.95999908447266,
+        80.88999938964844
+      ],
+      "n_rayos": 1561,
+      "potencial": 259,
+      "visible": 0,
+      "objetos": {
+        "Lonas_2025 · L4": {
+          "potencial": 73,
+          "visible": 0
+        },
+        "Lonas_2025 · L3": {
+          "potencial": 52,
+          "visible": 0
+        },
+        "Lonas_2025 · L2": {
+          "potencial": 12,
+          "visible": 0
+        },
+        "Lonas_2025 · L1": {
+          "potencial": 59,
+          "visible": 0
+        },
+        "Apoyos_hipotesis · L4": {
+          "potencial": 24,
+          "visible": 0
+        },
+        "Apoyos_hipotesis · L3": {
+          "potencial": 21,
+          "visible": 0
+        },
+        "Apoyos_hipotesis · L2": {
+          "potencial": 8,
+          "visible": 0
+        },
+        "Apoyos_hipotesis · L1": {
+          "potencial": 10,
+          "visible": 0
+        }
+      }
+    },
+    "C21": {
+      "posicion": [
+        17.489999771118164,
+        -51.709999084472656,
+        79.25
+      ],
+      "n_rayos": 0,
+      "potencial": 0,
+      "visible": 0,
+      "objetos": {}
+    },
+    "C22": {
+      "posicion": [
+        25.5,
+        -35.130001068115234,
+        79.08000183105469
+      ],
+      "n_rayos": 0,
+      "potencial": 0,
+      "visible": 0,
+      "objetos": {}
+    },
+    "C17": {
+      "posicion": [
+        185.0,
+        -271.0,
+        350.0
+      ],
+      "n_rayos": 530,
+      "potencial": 259,
+      "visible": 259,
+      "objetos": {
+        "Lonas_2025 · L4": {
+          "potencial": 59,
+          "visible": 59
+        },
+        "Lonas_2025 · L3": {
+          "potencial": 82,
+          "visible": 82
+        },
+        "Lonas_2025 · L2": {
+          "potencial": 50,
+          "visible": 50
+        },
+        "Lonas_2025 · L1": {
+          "potencial": 59,
+          "visible": 59
+        },
+        "Apoyos_hipotesis · L3": {
+          "potencial": 2,
+          "visible": 2
+        },
+        "Apoyos_hipotesis · L2": {
+          "potencial": 4,
+          "visible": 4
+        },
+        "Apoyos_hipotesis · L1": {
+          "potencial": 3,
+          "visible": 3
+        }
+      }
+    },
+    "C18": {
+      "posicion": [
+        73.9000015258789,
+        -27.200000762939453,
+        80.6500015258789
+      ],
+      "n_rayos": 0,
+      "potencial": 0,
+      "visible": 0,
+      "objetos": {}
+    },
+    "C24": {
+      "posicion": [
+        62.869998931884766,
+        -28.969999313354492,
+        81.29000091552734
+      ],
+      "n_rayos": 77222,
+      "potencial": 12633,
+      "visible": 12092,
+      "objetos": {
+        "Lonas_2025 · L4": {
+          "potencial": 1378,
+          "visible": 1378
+        },
+        "Lonas_2025 · L3": {
+          "potencial": 64,
+          "visible": 64
+        },
+        "Lonas_2025 · L2": {
+          "potencial": 3098,
+          "visible": 3098
+        },
+        "Lonas_2025 · L1": {
+          "potencial": 4045,
+          "visible": 4045
+        },
+        "Apoyos_hipotesis · L4": {
+          "potencial": 1001,
+          "visible": 715
+        },
+        "Apoyos_hipotesis · L2": {
+          "potencial": 1579,
+          "visible": 1439
+        },
+        "Apoyos_hipotesis · L1": {
+          "potencial": 1468,
+          "visible": 1353
+        }
+      }
+    },
+    "Plaza": {
+      "posicion": [
+        68.0999984741211,
+        -26.440000534057617,
+        80.98999786376953
+      ],
+      "n_rayos": 207497,
+      "potencial": 33404,
+      "visible": 32564,
+      "objetos": {
+        "Lonas_2025 · L4": {
+          "potencial": 2621,
+          "visible": 2621
+        },
+        "Lonas_2025 · L3": {
+          "potencial": 9994,
+          "visible": 9994
+        },
+        "Lonas_2025 · L2": {
+          "potencial": 5286,
+          "visible": 5286
+        },
+        "Lonas_2025 · L1": {
+          "potencial": 7494,
+          "visible": 7494
+        },
+        "Apoyos_hipotesis · L4": {
+          "potencial": 1508,
+          "visible": 1239
+        },
+        "Apoyos_hipotesis · L3": {
+          "potencial": 1829,
+          "visible": 1642
+        },
+        "Apoyos_hipotesis · L2": {
+          "potencial": 2152,
+          "visible": 1965
+        },
+        "Apoyos_hipotesis · L1": {
+          "potencial": 2520,
+          "visible": 2323
+        }
+      }
+    }
+  }
+}

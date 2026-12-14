@@ -1,0 +1,73 @@
+{
+ "id": "ES01",
+ "tipo": "empedrado_irregular",
+ "ancho_px": 4096,
+ "alto_px": 1024,
+ "ancho_m": 94.208,
+ "alto_m": 16.384,
+ "azimut_grados": 294,
+ "origen_xy": [
+  21.33079639735844,
+  -2.4914102541412664
+ ],
+ "eje_u": [
+  -0.9135454576426008,
+  0.40673664307580054
+ ],
+ "eje_v": [
+  0.40673664307580054,
+  0.9135454576426008
+ ],
+ "min_u_m": -20.5,
+ "min_v_m": 6.4,
+ "proyeccion": "U = (X × eje_u[0] + Y × eje_u[1] − min_u_m) / ancho_m. V = (X × eje_v[0] + Y × eje_v[1] − min_v_m) / alto_m. UV desde abajo para Blender. Desde arriba para UE se toma 1 − V. X = E − 437250, Y = N − 4572050. Unidades locales en metros.",
+ "uv_png_desde_arriba": [
+  [
+   -0.009697111260642417,
+   0.004317432097866429,
+   0.21760360054347827
+  ],
+  [
+   -0.024825234562731967,
+   -0.05575838974869389,
+   1.390625
+  ]
+ ],
+ "uv_blender_desde_abajo": [
+  [
+   -0.009697111260642417,
+   0.004317432097866429,
+   0.21760360054347827
+  ],
+  [
+   0.024825234562731967,
+   0.05575838974869389,
+   -0.390625
+  ]
+ ],
+ "rgb": {
+  "archivo": "RGB.png",
+  "sha256": "5f9c79fb36804ac3ff1e4c0c677ba114bb454469d641637f18dfbe73ba74b519",
+  "bytes": 2656973,
+  "canales": 3,
+  "espacio": "sRGB",
+  "pixeles_sha256": "f4c2f6b605f5d09ae60c88a8f40fb2873b2622217be7c4061e80160fb2c5ed07"
+ },
+ "altura": {
+  "archivo": "Altura.png",
+  "sha256": "68b7e5bcfeb24b38d422228656dfee7f4d143b7f082ae74c834ef1f53548806b",
+  "bytes": 993368,
+  "canales": 1,
+  "espacio": "lineal",
+  "pixeles_sha256": "9067309f24a3b2eb309ed8bbb5c442f8c24df1d1bac487ed0895cd7a56af0773",
+  "escala_mm": 18
+ },
+ "filtro_png": "Sub",
+ "muestras_por_pixel": 4,
+ "pixeles_utiles_con_margen": 1087548,
+ "shader_sha256": "b891e65ed186fa69bbda434fbd3798dfc1919faa130200cfae7d534ebde976bc",
+ "secciones_sha256": "35c98d3bfb142ae52c95a7f69fa720cf9cfcb822a3cd2cce97371591d95fe292",
+ "mascara_sha256": "6c18ef45228ad1bbc10a36f4497b0cfe0c96f3391cc0df2cf5fb2a3a2a2b64b7",
+ "limites": "Material procedural. El pigmento base no incluye humedad dinámica, cielo, oclusión o iluminación. El relieve es solo para normal o bump. No desplazar vértices ni usar para colisión. El margen externo no amplía la geometría.",
+ "procedencia": "Obra derivada de LiDAR-PNOA-cob3 2022–2025 CC BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. © Colaboradores de OpenStreetMap, ODbL 1.0, vía 292662915. Material provisional según observación de los elementos exteriores, sin calco de fotografías."
+}

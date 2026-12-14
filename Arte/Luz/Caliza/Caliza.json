@@ -1,0 +1,8 @@
+{
+  "n": 768,
+  "periodo_m": 3,
+  "relieve_m": 0.054,
+  "codificacion": "RGB8 lineal. Repetir UV glTF / 3. Multiplicar color por COLOR_0. Usar altura como relieve, sin desplazar geometría ni cambiar colisión.",
+  "color": "bfbe4e5e63f3b13098e1f4578c4509038dac9b7aee8786fe1378783ebd13e365",
+  "altura": "1fff381ef696a6eb9cc291b3b01a855bba6c6ea661e986726b98430650f0791d"
+}

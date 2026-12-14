@@ -1,0 +1,204 @@
+{
+ "E": {
+  "archivo": "Levante_seis.blend",
+  "sha256": "db7970daefe576e5373ed3e36cb6932fffc3ac046a81f6ee39a9c0c35f78c9ee",
+  "error_camara_px": 0.00041363408334811006,
+  "original_GLb_a_referencia": {
+   "vertices": 95424,
+   "maximo_m": 0.0,
+   "sobre_10_um": 0
+  },
+  "referencia_a_GLb": {
+   "vertices": 31808,
+   "maximo_m": 0.0,
+   "sobre_10_um": 0
+  },
+  "camaras": {
+   "25": {
+    "error_blender_px": {
+     "1": 0.0003203050532870612,
+     "2": 0.00041363408334811006,
+     "3": 0.00028682921304789996,
+     "4": 0.0002978540306102635,
+     "5": 0.0002434175016463514,
+     "6": 0.00029435199562304786
+    },
+    "oclusiones": [
+     {
+      "libre": 51,
+      "Terreno 2025 · recorte regular": 12
+     },
+     {
+      "libre": 63
+     },
+     {
+      "libre": 63
+     },
+     {
+      "libre": 63
+     },
+     {
+      "libre": 63
+     },
+     {
+      "libre": 63
+     }
+    ]
+   },
+   "28": {
+    "error_blender_px": {
+     "1": 0.00012898482438483463,
+     "2": 0.0001582118402850316,
+     "3": 0.00021900999102642863,
+     "4": 0.00020399879713227186,
+     "5": 0.00022744998619049196,
+     "6": 0.00018490030435642035
+    },
+    "oclusiones": [
+     {
+      "libre": 50,
+      "Terreno 2025 · recorte regular": 13
+     },
+     {
+      "libre": 63
+     },
+     {
+      "libre": 63
+     },
+     {
+      "Seis frentes de estudio · este": 21,
+      "libre": 42
+     },
+     {
+      "libre": 63
+     },
+     {
+      "libre": 63
+     }
+    ]
+   },
+   "41": {
+    "error_blender_px": {
+     "1": 7.144575028364214e-05,
+     "2": 0.00014843271843687625,
+     "3": 0.00010856532986112254,
+     "4": 7.266458066478791e-05,
+     "5": 0.00035603545559604206,
+     "6": 3.2775536353736636e-05
+    },
+    "oclusiones": [
+     {
+      "libre": 50,
+      "Terreno 2025 · recorte regular": 13
+     },
+     {
+      "libre": 63
+     },
+     {
+      "libre": 63
+     },
+     {
+      "Seis frentes de estudio · este": 21,
+      "libre": 42
+     },
+     {
+      "libre": 63
+     },
+     {
+      "libre": 63
+     }
+    ]
+   },
+   "Frontal_E": {
+    "error_blender_px": {},
+    "oclusiones": [
+     {
+      "libre": 51,
+      "Terreno 2025 · recorte regular": 12
+     },
+     {
+      "libre": 63
+     },
+     {
+      "libre": 63
+     },
+     {
+      "libre": 63
+     },
+     {
+      "libre": 63
+     },
+     {
+      "libre": 63
+     }
+    ]
+   }
+  }
+ },
+ "O": {
+  "archivo": "Poniente_reja.blend",
+  "sha256": "28046cc62a4ddee2863619ba0b18e760bc64d5d535e8691fa63603b96b3c085d",
+  "error_camara_px": 0.0006632697932814265,
+  "original_GLb_a_referencia": {
+   "vertices": 95424,
+   "maximo_m": 0.0,
+   "sobre_10_um": 0
+  },
+  "referencia_a_GLb": {
+   "vertices": 31808,
+   "maximo_m": 0.0,
+   "sobre_10_um": 0
+  },
+  "camaras": {
+   "17": {
+    "error_blender_px": {
+     "N umbral": 0.00036938007841089355,
+     "N arco": 0.0004384909391302964,
+     "S umbral": 0.0006249075544038336,
+     "S arco": 0.0006632697932814265
+    },
+    "oclusiones": [
+     {
+      "libre": 21,
+      "Puerta oeste · posición de estudio · Piedra": 18
+     },
+     {
+      "Terreno 2025 · recorte regular": 19,
+      "libre": 36,
+      "Puerta oeste · posición de estudio · Piedra": 8
+     }
+    ]
+   },
+   "19": {
+    "error_blender_px": {
+     "N umbral": 8.397643887167665e-05,
+     "N arco": 0.00019446083454093154,
+     "S umbral": 1.3100697217488531e-05,
+     "S arco": 0.00020462132314813617
+    },
+    "oclusiones": [
+     {
+      "libre": 39
+     },
+     {
+      "Terreno 2025 · recorte regular": 19,
+      "libre": 44
+     }
+    ]
+   },
+   "Frontal_O": {
+    "error_blender_px": {},
+    "oclusiones": [
+     {
+      "libre": 39
+     },
+     {
+      "Terreno 2025 · recorte regular": 19,
+      "libre": 44
+     }
+    ]
+   }
+  }
+ },
+ "uso": "Reapertura de los estudios. Cotejo bidireccional de vértices contra la geometría inicial y rayos contra las piezas propias. En poniente se apuntan los ejes de las barras, sin contar el propio metal como obstáculo. En levante se cuentan las oclusiones de todos los objetos visibles."
+}

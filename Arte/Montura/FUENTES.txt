@@ -1,0 +1,61 @@
+SEPÚLVEDA — EL PESO DEL AGUA
+Créditos del estudio de montura · 14 de diciembre de 2026
+
+La prueba emplea metros sobre ETRS89 / UTM 30N, EPSG 25830. La escena está
+referida a E 437250, N 4572050 y cota 900 m. La reconstrucción y los ajustes
+gráficos son provisionales. Las fechas corresponden a las fuentes indicadas.
+
+RELIEVE E IMAGEN AÉREA
+
+Obra derivada de PNOA MA 2023 CC BY 4.0 scne.es. Instituto Geográfico
+Nacional y Sistema Cartográfico Nacional de España. Recorte, georreferenciación
+y visualización de la ortofoto. Los vehículos y las copas se interpretan
+a partir del vuelo. Su posición y su presencia actual requieren comprobación.
+
+Obra derivada de MDT05 CC BY 4.0 ign.es. Recorte e interpolación de alturas.
+Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de
+Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es.
+Tratamiento del vuelo del 13 de septiembre de 2025, muestreo y triangulación.
+El relieve central utiliza una rejilla de 0,5 m y correcciones por tramos.
+Persisten zonas con alturas interpoladas. Las cubiertas y las aceras son
+interpretaciones sujetas a contraste.
+
+https://creativecommons.org/licenses/by/4.0/
+https://www.ign.es/resources/licencia/Condiciones_licenciaUso_IGN.pdf
+https://centrodedescargas.cnig.es/CentroDescargas/detalleArchivo?sec=12911462
+
+EDIFICIOS
+
+Dirección General del Catastro. Productos INSPIRE de Sepúlveda 40227.
+Datos del 21 de agosto de 2026 empleados en la base. Selección de partes,
+traslado, extrusión y revisión gráfica. Producto derivado sin carácter oficial.
+Conserva las condiciones de reutilización y las restricciones sobre la difusión
+de información original.
+
+https://www.catastro.hacienda.gob.es/INSPIRE/Buildings/40/40227-SEPULVEDA/A.ES.SDGC.BU.40227.zip
+https://www.catastro.hacienda.gob.es/webinspire/documentos/Licencia.pdf
+
+TRAZADO Y LUGARES
+
+© colaboradores de OpenStreetMap. Bases derivadas bajo ODbL 1.0.
+Selección de ejes, atributos e hitos y cambio de proyección. Los datos se
+incluyen por separado en Datos_OSM. La guía de dirección usa el trazado para
+calcular el giro sobre el terreno.
+
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+https://api.openstreetmap.org/api/0.6/map?bbox=-3.758,41.291,-3.741,41.304
+
+ARTE Y CÓDIGO
+
+El escenario emplea la base entregada para el proyecto y modelos de ensayo
+elaborados para SEPÚLVEDA. Castaña, arreos, adaptación de Elvira y animación
+son trabajos para este estudio. Los modelos y personajes son provisionales.
+Las referencias fotográficas para la arquitectura y sus autores figuran en
+la documentación de fuentes del proyecto completo. Las fotografías de
+comparación no forman parte del recorrido de Montar.html.
+
+Las licencias de Three.js y fzstd se incluyen en THREE-LICENSE.txt y
+FZSTD-LICENSE.txt. El inventario de las mallas se encuentra en Fuentes_web.json.
+Esta entrega privada de evaluación no presupone permisos de publicación
+sobre la base recibida ni sobre referencias ajenas.

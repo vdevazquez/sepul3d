@@ -1,0 +1,74 @@
+{
+  "Junta de Castilla y León": "https://idecyl.jcyl.es/geoserver/wcs?service=WCS&version=2.0.1&request=GetCoverage&coverageId=relieve__mdt_cyl_2008_2011&subset=E(437000,437500)&subset=N(4571800,4572300)&format=image/tiff",
+  "sha256": "0ca24ebbfe4e5753c5967ae9e470913c37c7ad9eedc73813b8969a09f3ef53ea",
+  "transformacion": [
+    5.0,
+    0.0,
+    0.0,
+    436998.0926820041,
+    0.0,
+    -5.0,
+    0.0,
+    4572302.467956453,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "uso": "Control privado. Producto 2008-11. No se integra en el escenario. www.jcyl.es/licencia-IGCYL-NC",
+  "metodo": "Diferencia IGN menos CyL, cota bilineal en centros de píxel. Un punto por metro de eje y extremo. Dos rejillas de 5 m con orígenes distintos. No son mediciones de campo ni se acredita independencia del vuelo fuente.",
+  "Plaza del Trigo": {
+    "n": 34,
+    "m": 32.16,
+    "sesgo": 0.019,
+    "MAE": 0.019,
+    "p95_abs": 0.145,
+    "max_abs": 0.278,
+    "pk_max_m": 0,
+    "delta_desnivel": -0.278
+  },
+  "Plaza de España": {
+    "n": 27,
+    "m": 25.143,
+    "sesgo": 0.484,
+    "MAE": 0.484,
+    "p95_abs": 1.0,
+    "max_abs": 1.0,
+    "pk_max_m": 21,
+    "delta_desnivel": 1.0
+  },
+  "Barbacana": {
+    "n": 96,
+    "m": 94.815,
+    "sesgo": 1.317,
+    "MAE": 1.317,
+    "p95_abs": 2.553,
+    "max_abs": 3.044,
+    "pk_max_m": 74,
+    "delta_desnivel": -0.463
+  },
+  "Santos Justo y Pastor": {
+    "n": 36,
+    "m": 34.903,
+    "sesgo": 0.874,
+    "MAE": 0.874,
+    "p95_abs": 1.404,
+    "max_abs": 1.509,
+    "pk_max_m": 14,
+    "delta_desnivel": 0.447
+  },
+  "Subida": {
+    "n": 94,
+    "m": 92.83,
+    "sesgo": 0.765,
+    "MAE": 0.782,
+    "p95_abs": 1.381,
+    "max_abs": 1.381,
+    "pk_max_m": 9,
+    "delta_desnivel": -0.965
+  }
+}

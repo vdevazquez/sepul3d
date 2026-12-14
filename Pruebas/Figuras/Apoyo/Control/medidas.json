@@ -1,0 +1,789 @@
+{
+  "hz": 60,
+  "metodo": "Avance a velocidad constante por los ejes OSM sobre la rejilla triangulada de 0,50 m de la superficie combinada PNOA LiDAR 2025 y MDT05. No simula la respuesta de las colisiones. Medición geométrica sin render.",
+  "stock": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    8,
+    12,
+    14
+  ],
+  "sacos": [
+    0,
+    1,
+    2
+  ],
+  "distribucionesS1S2": 9,
+  "anclajesRamal": 240,
+  "relieve": {
+    "rayosMalla_mm": {
+      "n": 10000,
+      "mediana": 0,
+      "p95": 0,
+      "p99": 0,
+      "maximo": 0
+    },
+    "diferenciaConsultaAlturaCentro_mm": {
+      "n": 2000,
+      "mediana": 0.00094,
+      "p95": 0.00273,
+      "p99": 0.00325,
+      "maximo": 0.00366
+    },
+    "diferenciaMDT05Centro_mm": {
+      "n": 2000,
+      "mediana": 324.40898,
+      "p95": 1839.96346,
+      "p99": 3541.96554,
+      "maximo": 7866.78893
+    },
+    "bordeBarbacana": {
+      "celdasExcluidas": 420,
+      "rayosDescartadosYRepuestos": 0,
+      "alcance": "La comprobación de la rejilla regular excluye las celdas trianguladas por separado. El ensayo de marcha sí consulta la superficie local de Barbacana."
+    }
+  },
+  "pieza": {
+    "elvira": {
+      "mallas": 11,
+      "triangulos": 6488,
+      "anchoAltoFondo_m": [
+        0.60772,
+        1.6759,
+        0.48435
+      ],
+      "minY": 0
+    },
+    "ines": {
+      "mallas": 11,
+      "triangulos": 5088,
+      "anchoAltoFondo_m": [
+        0.66965,
+        1.59145,
+        0.43865
+      ],
+      "minY": 0
+    },
+    "domingo": {
+      "mallas": 13,
+      "triangulos": 5360,
+      "anchoAltoFondo_m": [
+        0.6876,
+        1.73511,
+        0.45341
+      ],
+      "minY": 0
+    },
+    "sancha": {
+      "mallas": 11,
+      "triangulos": 5664,
+      "anchoAltoFondo_m": [
+        0.59712,
+        1.60825,
+        0.61225
+      ],
+      "minY": 0
+    },
+    "martin": {
+      "mallas": 13,
+      "triangulos": 6176,
+      "anchoAltoFondo_m": [
+        0.6378,
+        1.76075,
+        0.49859
+      ],
+      "minY": 0
+    },
+    "yusuf": {
+      "mallas": 13,
+      "triangulos": 5572,
+      "anchoAltoFondo_m": [
+        0.62503,
+        1.72778,
+        0.44862
+      ],
+      "minY": 0
+    },
+    "lope": {
+      "mallas": 11,
+      "triangulos": 5352,
+      "anchoAltoFondo_m": [
+        0.68488,
+        1.7928,
+        0.47932
+      ],
+      "minY": 0
+    },
+    "sol": {
+      "mallas": 11,
+      "triangulos": 5344,
+      "anchoAltoFondo_m": [
+        0.64517,
+        1.69201,
+        0.46623
+      ],
+      "minY": 0
+    },
+    "vecino": {
+      "mallas": 13,
+      "triangulos": 5512,
+      "anchoAltoFondo_m": [
+        0.64287,
+        1.71189,
+        0.44239
+      ],
+      "minY": 0
+    },
+    "vecina": {
+      "mallas": 11,
+      "triangulos": 5240,
+      "anchoAltoFondo_m": [
+        0.60648,
+        1.63634,
+        0.44263
+      ],
+      "minY": 0
+    },
+    "mula": {
+      "mallas": 17,
+      "triangulos": 6096,
+      "anchoAltoFondo_m": [
+        0.75328,
+        1.87604,
+        2.19733
+      ],
+      "minY": 0
+    },
+    "mulaCargada": {
+      "mallas": 19,
+      "triangulos": 7312,
+      "anchoAltoFondo_m": [
+        1.08935,
+        1.82404,
+        2.19733
+      ],
+      "minY": 0
+    },
+    "carro": {
+      "mallas": 4,
+      "triangulos": 4808,
+      "anchoAltoFondo_m": [
+        1.617,
+        1.6429,
+        1.3454
+      ],
+      "minY": 0
+    },
+    "cuenta": {
+      "mallas": 1,
+      "triangulos": 852,
+      "anchoAltoFondo_m": [
+        0.862,
+        1.38202,
+        0.608
+      ],
+      "minY": 0
+    },
+    "corral": {
+      "mallas": 4,
+      "triangulos": 4808,
+      "anchoAltoFondo_m": [
+        1.617,
+        1.6429,
+        1.3454
+      ],
+      "minY": 0
+    },
+    "oveja1": {
+      "mallas": 17,
+      "triangulos": 2484,
+      "anchoAltoFondo_m": [
+        0.46826,
+        0.95533,
+        1.1282
+      ],
+      "minY": 0
+    },
+    "oveja2": {
+      "mallas": 17,
+      "triangulos": 2484,
+      "anchoAltoFondo_m": [
+        0.46826,
+        0.95533,
+        1.1282
+      ],
+      "minY": 0
+    },
+    "oveja3": {
+      "mallas": 17,
+      "triangulos": 2484,
+      "anchoAltoFondo_m": [
+        0.46826,
+        0.95533,
+        1.1282
+      ],
+      "minY": 0
+    },
+    "grano": {
+      "mallas": 1,
+      "triangulos": 570,
+      "anchoAltoFondo_m": [
+        0.24224,
+        0.016,
+        0.34197
+      ],
+      "minY": 0.003
+    },
+    "huellas": {
+      "mallas": 1,
+      "triangulos": 448,
+      "anchoAltoFondo_m": [
+        0.32506,
+        0.016,
+        1.20603
+      ],
+      "minY": -0.002
+    },
+    "puesto": {
+      "mallas": 9,
+      "triangulos": 3484,
+      "anchoAltoFondo_m": [
+        1.876,
+        2.18806,
+        1.06506
+      ],
+      "minY": 0
+    },
+    "saco": {
+      "mallas": 1,
+      "triangulos": 608,
+      "anchoAltoFondo_m": [
+        0.41814,
+        0.562,
+        0.3575
+      ],
+      "minY": 0.003
+    },
+    "pan": {
+      "mallas": 1,
+      "triangulos": 208,
+      "anchoAltoFondo_m": [
+        0.278,
+        0.149,
+        0.19782
+      ],
+      "minY": -0.001
+    },
+    "molino": {
+      "mallas": 1,
+      "triangulos": 2616,
+      "anchoAltoFondo_m": [
+        3.6,
+        2.3425,
+        2.337
+      ],
+      "minY": -0.151
+    },
+    "horno": {
+      "mallas": 1,
+      "triangulos": 2816,
+      "anchoAltoFondo_m": [
+        3.6,
+        2.3425,
+        2.337
+      ],
+      "minY": -0.151
+    }
+  },
+  "casos": {
+    "barbacanaPie": {
+      "id": "elvira",
+      "metros": 94.81514,
+      "m_s": 1.65,
+      "cuadros": 3448,
+      "carga": 0,
+      "ramal": false,
+      "plantas": 151,
+      "cortes": 0,
+      "instantes": [],
+      "ajustes": [],
+      "alturaCentroSobreMalla_mm": {
+        "n": 3636,
+        "mediana": 0.20971,
+        "p95": 1.69662,
+        "p99": 2.25749,
+        "maximo": 3.92387
+      },
+      "penetracionTestigosAdicionales_mm": {
+        "n": 3636,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "separacionApoyo_mm": {
+        "n": 3636,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "derivaCentroDesdeContacto_mm": {
+        "n": 3485,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "derivaCentroPorCuadro_mm": {
+        "n": 3485,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "derivaVerticeDesdeContacto_mm": {
+        "n": 3485,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "penetracionMaximaSuelaPorCuadro_mm": {
+        "n": 3636,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "huecoMaximoSuelaPorCuadro_mm": {
+        "n": 3636,
+        "mediana": 0.76361,
+        "p95": 2.82941,
+        "p99": 4.7512,
+        "maximo": 4.91467
+      }
+    },
+    "barbacanaCarrera": {
+      "id": "elvira",
+      "metros": 94.81514,
+      "m_s": 4.2,
+      "cuadros": 1355,
+      "carga": 0,
+      "ramal": false,
+      "plantas": 89,
+      "cortes": 0,
+      "instantes": [],
+      "ajustes": [],
+      "alturaCentroSobreMalla_mm": {
+        "n": 883,
+        "mediana": 0.43899,
+        "p95": 1.87554,
+        "p99": 3.18845,
+        "maximo": 3.18845
+      },
+      "penetracionTestigosAdicionales_mm": {
+        "n": 883,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "separacionApoyo_mm": {
+        "n": 883,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "derivaCentroDesdeContacto_mm": {
+        "n": 794,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "derivaCentroPorCuadro_mm": {
+        "n": 794,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "derivaVerticeDesdeContacto_mm": {
+        "n": 794,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "penetracionMaximaSuelaPorCuadro_mm": {
+        "n": 883,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "huecoMaximoSuelaPorCuadro_mm": {
+        "n": 883,
+        "mediana": 1.06575,
+        "p95": 3.18693,
+        "p99": 7.21469,
+        "maximo": 7.21469
+      }
+    },
+    "barbacanaRamal": {
+      "id": "elvira",
+      "metros": 94.81514,
+      "m_s": 1.9,
+      "cuadros": 2995,
+      "carga": 0,
+      "ramal": true,
+      "plantas": 144,
+      "cortes": 0,
+      "instantes": [],
+      "ajustes": [],
+      "alturaCentroSobreMalla_mm": {
+        "n": 3060,
+        "mediana": 0.34785,
+        "p95": 2.18891,
+        "p99": 2.89622,
+        "maximo": 2.95484
+      },
+      "penetracionTestigosAdicionales_mm": {
+        "n": 3060,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "separacionApoyo_mm": {
+        "n": 3060,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "derivaCentroDesdeContacto_mm": {
+        "n": 2916,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "derivaCentroPorCuadro_mm": {
+        "n": 2916,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "derivaVerticeDesdeContacto_mm": {
+        "n": 2916,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "penetracionMaximaSuelaPorCuadro_mm": {
+        "n": 3060,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "huecoMaximoSuelaPorCuadro_mm": {
+        "n": 3060,
+        "mediana": 0.98109,
+        "p95": 2.91078,
+        "p99": 4.00247,
+        "maximo": 4.25261
+      }
+    },
+    "barbacanaMula": {
+      "id": "mula",
+      "metros": 94.81514,
+      "m_s": 1.48,
+      "cuadros": 3844,
+      "carga": 2,
+      "ramal": true,
+      "plantas": 240,
+      "cortes": 0,
+      "instantes": [],
+      "ajustes": [
+        {
+          "t": 63.1,
+          "metro": 93.388
+        }
+      ],
+      "alturaCentroSobreMalla_mm": {
+        "n": 8453,
+        "mediana": 0.02824,
+        "p95": 1.0004,
+        "p99": 1.79667,
+        "maximo": 3.23581
+      },
+      "penetracionTestigosAdicionales_mm": {
+        "n": 8453,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "separacionApoyo_mm": {
+        "n": 8453,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "derivaCentroDesdeContacto_mm": {
+        "n": 8213,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "derivaCentroPorCuadro_mm": {
+        "n": 8213,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "derivaVerticeDesdeContacto_mm": {
+        "n": 8213,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "penetracionMaximaSuelaPorCuadro_mm": {
+        "n": 8453,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "huecoMaximoSuelaPorCuadro_mm": {
+        "n": 8453,
+        "mediana": 0.08586,
+        "p95": 1.42248,
+        "p99": 2.90294,
+        "maximo": 3.59548
+      }
+    },
+    "subidaElSalvador": {
+      "id": "elvira",
+      "metros": 92.82998,
+      "m_s": 1.15,
+      "cuadros": 4844,
+      "carga": 0,
+      "ramal": false,
+      "plantas": 199,
+      "cortes": 0,
+      "instantes": [],
+      "ajustes": [],
+      "alturaCentroSobreMalla_mm": {
+        "n": 5082,
+        "mediana": 0.65152,
+        "p95": 4.29324,
+        "p99": 10.36315,
+        "maximo": 19.20447
+      },
+      "penetracionTestigosAdicionales_mm": {
+        "n": 5082,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "separacionApoyo_mm": {
+        "n": 5082,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "derivaCentroDesdeContacto_mm": {
+        "n": 4883,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "derivaCentroPorCuadro_mm": {
+        "n": 4883,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "derivaVerticeDesdeContacto_mm": {
+        "n": 4883,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "penetracionMaximaSuelaPorCuadro_mm": {
+        "n": 5082,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "huecoMaximoSuelaPorCuadro_mm": {
+        "n": 5082,
+        "mediana": 1.64545,
+        "p95": 7.61725,
+        "p99": 16.49518,
+        "maximo": 31.04329
+      }
+    },
+    "bajadaElSalvador": {
+      "id": "elvira",
+      "metros": 92.82998,
+      "m_s": 1.36,
+      "cuadros": 4096,
+      "carga": 0,
+      "ramal": false,
+      "plantas": 182,
+      "cortes": 0,
+      "instantes": [],
+      "ajustes": [],
+      "alturaCentroSobreMalla_mm": {
+        "n": 4306,
+        "mediana": 0.6779,
+        "p95": 3.46549,
+        "p99": 10.48835,
+        "maximo": 11.88818
+      },
+      "penetracionTestigosAdicionales_mm": {
+        "n": 4306,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "separacionApoyo_mm": {
+        "n": 4306,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "derivaCentroDesdeContacto_mm": {
+        "n": 4124,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "derivaCentroPorCuadro_mm": {
+        "n": 4124,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "derivaVerticeDesdeContacto_mm": {
+        "n": 4124,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "penetracionMaximaSuelaPorCuadro_mm": {
+        "n": 4306,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "huecoMaximoSuelaPorCuadro_mm": {
+        "n": 4306,
+        "mediana": 1.62551,
+        "p95": 5.82663,
+        "p99": 24.58121,
+        "maximo": 26.92841
+      }
+    },
+    "trigoAzogue": {
+      "id": "elvira",
+      "metros": 187.02117,
+      "m_s": 1.65,
+      "cuadros": 6801,
+      "carga": 0,
+      "ramal": false,
+      "plantas": 301,
+      "cortes": 0,
+      "instantes": [],
+      "ajustes": [
+        {
+          "t": 92.28333,
+          "metro": 152.2675
+        }
+      ],
+      "alturaCentroSobreMalla_mm": {
+        "n": 7152,
+        "mediana": 0.17286,
+        "p95": 1.70461,
+        "p99": 2.66278,
+        "maximo": 7.87613
+      },
+      "penetracionTestigosAdicionales_mm": {
+        "n": 7152,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "separacionApoyo_mm": {
+        "n": 7152,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "derivaCentroDesdeContacto_mm": {
+        "n": 6851,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "derivaCentroPorCuadro_mm": {
+        "n": 6851,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "derivaVerticeDesdeContacto_mm": {
+        "n": 6851,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "penetracionMaximaSuelaPorCuadro_mm": {
+        "n": 7152,
+        "mediana": 0,
+        "p95": 0,
+        "p99": 0,
+        "maximo": 0
+      },
+      "huecoMaximoSuelaPorCuadro_mm": {
+        "n": 7152,
+        "mediana": 0.63454,
+        "p95": 2.99771,
+        "p99": 5.17951,
+        "maximo": 10.56275
+      }
+    }
+  }
+}

@@ -1,0 +1,447 @@
+{
+ "control_webgl_px": {
+  "n": 152,
+  "cuantiles_0_05_50_95_100": [
+   0.0217,
+   0.0974,
+   0.3453,
+   0.4896,
+   0.4996
+  ]
+ },
+ "metodo": "Proyección central con apertura vertical de 56° en capturas de 1024 por 576. Los ecos se asignan por posición angular a las mismas dos ventanas de inspección que en Medicion.json. Se cuentan únicamente puntos delante del ojo. No se comprueba la profundidad de otros objetos entre el ojo y la copa y no se toma el área como cobertura foliar.",
+ "comparacion": [
+  {
+   "id": "PI18",
+   "pk_m": 36.0031595,
+   "pose": [
+    -9.420853365207877,
+    20.023351359728974,
+    95.64973962274617,
+    -0.7717301938404814,
+    -0.0
+   ],
+   "regiones": {
+    "primeros": {
+     "en_pantalla": 244,
+     "abside": {
+      "puntos": 47,
+      "profundidad_m": {
+       "n": 47,
+       "cuantiles_0_05_50_95_100": [
+        6.5017,
+        9.8039,
+        17.0529,
+        20.5608,
+        21.0122
+       ]
+      },
+      "separacion_al_eco_px": {
+       "n": 4912,
+       "cuantiles_0_05_50_95_100": [
+        0.0213,
+        1.3208,
+        5.1553,
+        12.6071,
+        19.6524
+       ]
+      },
+      "fraccion_a_15px_pct": 98.17,
+      "fraccion_a_25px_pct": 100.0
+     },
+     "torre": {
+      "puntos": 19,
+      "profundidad_m": {
+       "n": 19,
+       "cuantiles_0_05_50_95_100": [
+        7.0378,
+        7.34,
+        9.6528,
+        12.1911,
+        15.0151
+       ]
+      },
+      "separacion_al_eco_px": {
+       "n": 4964,
+       "cuantiles_0_05_50_95_100": [
+        0.0831,
+        2.0496,
+        7.1806,
+        13.0467,
+        17.3577
+       ]
+      },
+      "fraccion_a_15px_pct": 98.55,
+      "fraccion_a_25px_pct": 100.0
+     }
+    },
+    "todos": {
+     "en_pantalla": 314,
+     "abside": {
+      "puntos": 56,
+      "profundidad_m": {
+       "n": 56,
+       "cuantiles_0_05_50_95_100": [
+        6.5017,
+        8.9463,
+        16.5254,
+        20.4811,
+        21.0122
+       ]
+      },
+      "separacion_al_eco_px": {
+       "n": 4912,
+       "cuantiles_0_05_50_95_100": [
+        0.0213,
+        1.2149,
+        4.6836,
+        11.9582,
+        17.7643
+       ]
+      },
+      "fraccion_a_15px_pct": 99.12,
+      "fraccion_a_25px_pct": 100.0
+     },
+     "torre": {
+      "puntos": 20,
+      "profundidad_m": {
+       "n": 20,
+       "cuantiles_0_05_50_95_100": [
+        7.0378,
+        7.3568,
+        9.8171,
+        12.0342,
+        15.0151
+       ]
+      },
+      "separacion_al_eco_px": {
+       "n": 4964,
+       "cuantiles_0_05_50_95_100": [
+        0.0831,
+        2.0133,
+        6.957,
+        13.0467,
+        17.3577
+       ]
+      },
+      "fraccion_a_15px_pct": 98.55,
+      "fraccion_a_25px_pct": 100.0
+     }
+    },
+    "anclas": {
+     "en_pantalla": 200,
+     "abside": {
+      "puntos": 40,
+      "profundidad_m": {
+       "n": 40,
+       "cuantiles_0_05_50_95_100": [
+        6.5017,
+        9.677,
+        16.827,
+        20.398,
+        20.8248
+       ]
+      },
+      "separacion_al_eco_px": {
+       "n": 4912,
+       "cuantiles_0_05_50_95_100": [
+        0.0213,
+        1.4257,
+        5.858,
+        13.9972,
+        18.0098
+       ]
+      },
+      "fraccion_a_15px_pct": 97.33,
+      "fraccion_a_25px_pct": 100.0
+     },
+     "torre": {
+      "puntos": 8,
+      "profundidad_m": {
+       "n": 8,
+       "cuantiles_0_05_50_95_100": [
+        7.0378,
+        7.1553,
+        9.3343,
+        13.3877,
+        15.0151
+       ]
+      },
+      "separacion_al_eco_px": {
+       "n": 4964,
+       "cuantiles_0_05_50_95_100": [
+        0.0831,
+        3.189,
+        11.2673,
+        37.3402,
+        48.4179
+       ]
+      },
+      "fraccion_a_15px_pct": 68.65,
+      "fraccion_a_25px_pct": 84.35
+     }
+    }
+   }
+  },
+  {
+   "id": "PI22",
+   "pk_m": 43.9956595,
+   "pose": [
+    -14.994293453917262,
+    25.751948154960083,
+    97.47886420753535,
+    -0.7716375641160546,
+    -0.0
+   ],
+   "regiones": {
+    "primeros": {
+     "en_pantalla": 70,
+     "abside": {
+      "puntos": 0,
+      "profundidad_m": {
+       "n": 0
+      },
+      "separacion_al_eco_px": {
+       "n": 8719,
+       "cuantiles_0_05_50_95_100": [
+        67.5902,
+        85.9376,
+        132.7568,
+        177.3922,
+        195.864
+       ]
+      },
+      "fraccion_a_15px_pct": 0.0,
+      "fraccion_a_25px_pct": 0.0
+     },
+     "torre": {
+      "puntos": 0,
+      "profundidad_m": {
+       "n": 0
+      },
+      "separacion_al_eco_px": {
+       "n": 8026,
+       "cuantiles_0_05_50_95_100": [
+        178.1287,
+        187.1829,
+        219.0447,
+        249.9503,
+        266.8297
+       ]
+      },
+      "fraccion_a_15px_pct": 0.0,
+      "fraccion_a_25px_pct": 0.0
+     }
+    },
+    "todos": {
+     "en_pantalla": 105,
+     "abside": {
+      "puntos": 0,
+      "profundidad_m": {
+       "n": 0
+      },
+      "separacion_al_eco_px": {
+       "n": 8719,
+       "cuantiles_0_05_50_95_100": [
+        67.5902,
+        85.9376,
+        132.7568,
+        177.3922,
+        195.864
+       ]
+      },
+      "fraccion_a_15px_pct": 0.0,
+      "fraccion_a_25px_pct": 0.0
+     },
+     "torre": {
+      "puntos": 0,
+      "profundidad_m": {
+       "n": 0
+      },
+      "separacion_al_eco_px": {
+       "n": 8026,
+       "cuantiles_0_05_50_95_100": [
+        178.1287,
+        187.1829,
+        219.0447,
+        249.9503,
+        266.8297
+       ]
+      },
+      "fraccion_a_15px_pct": 0.0,
+      "fraccion_a_25px_pct": 0.0
+     }
+    },
+    "anclas": {
+     "en_pantalla": 57,
+     "abside": {
+      "puntos": 0,
+      "profundidad_m": {
+       "n": 0
+      },
+      "separacion_al_eco_px": {
+       "n": 8719,
+       "cuantiles_0_05_50_95_100": [
+        100.7597,
+        113.9678,
+        155.6811,
+        201.3506,
+        214.3222
+       ]
+      },
+      "fraccion_a_15px_pct": 0.0,
+      "fraccion_a_25px_pct": 0.0
+     },
+     "torre": {
+      "puntos": 0,
+      "profundidad_m": {
+       "n": 0
+      },
+      "separacion_al_eco_px": {
+       "n": 8026,
+       "cuantiles_0_05_50_95_100": [
+        196.3134,
+        208.5184,
+        243.0455,
+        276.7433,
+        289.8812
+       ]
+      },
+      "fraccion_a_15px_pct": 0.0,
+      "fraccion_a_25px_pct": 0.0
+     }
+    }
+   }
+  },
+  {
+   "id": "PI26",
+   "pk_m": 51.9906399,
+   "pose": [
+    -21.24012219135776,
+    29.975943700853943,
+    99.15618594797711,
+    -1.5315742886968715,
+    -0.0
+   ],
+   "regiones": {
+    "primeros": {
+     "en_pantalla": 82,
+     "abside": {
+      "puntos": 0,
+      "profundidad_m": {
+       "n": 0
+      },
+      "separacion_al_eco_px": {
+       "n": 12897,
+       "cuantiles_0_05_50_95_100": [
+        225.1059,
+        234.2697,
+        292.0095,
+        345.5745,
+        354.4544
+       ]
+      },
+      "fraccion_a_15px_pct": 0.0,
+      "fraccion_a_25px_pct": 0.0
+     },
+     "torre": {
+      "puntos": 0,
+      "profundidad_m": {
+       "n": 0
+      },
+      "separacion_al_eco_px": {
+       "n": 10761,
+       "cuantiles_0_05_50_95_100": [
+        371.7181,
+        376.4677,
+        409.8888,
+        443.7727,
+        449.8868
+       ]
+      },
+      "fraccion_a_15px_pct": 0.0,
+      "fraccion_a_25px_pct": 0.0
+     }
+    },
+    "todos": {
+     "en_pantalla": 128,
+     "abside": {
+      "puntos": 0,
+      "profundidad_m": {
+       "n": 0
+      },
+      "separacion_al_eco_px": {
+       "n": 12897,
+       "cuantiles_0_05_50_95_100": [
+        225.1059,
+        234.2697,
+        292.0095,
+        345.5745,
+        354.4544
+       ]
+      },
+      "fraccion_a_15px_pct": 0.0,
+      "fraccion_a_25px_pct": 0.0
+     },
+     "torre": {
+      "puntos": 0,
+      "profundidad_m": {
+       "n": 0
+      },
+      "separacion_al_eco_px": {
+       "n": 10761,
+       "cuantiles_0_05_50_95_100": [
+        371.7181,
+        376.4677,
+        409.8888,
+        443.7727,
+        449.8868
+       ]
+      },
+      "fraccion_a_15px_pct": 0.0,
+      "fraccion_a_25px_pct": 0.0
+     }
+    },
+    "anclas": {
+     "en_pantalla": 85,
+     "abside": {
+      "puntos": 0,
+      "profundidad_m": {
+       "n": 0
+      },
+      "separacion_al_eco_px": {
+       "n": 12897,
+       "cuantiles_0_05_50_95_100": [
+        225.1059,
+        234.2697,
+        292.791,
+        345.7697,
+        354.4544
+       ]
+      },
+      "fraccion_a_15px_pct": 0.0,
+      "fraccion_a_25px_pct": 0.0
+     },
+     "torre": {
+      "puntos": 0,
+      "profundidad_m": {
+       "n": 0
+      },
+      "separacion_al_eco_px": {
+       "n": 10761,
+       "cuantiles_0_05_50_95_100": [
+        371.7181,
+        377.7193,
+        411.4037,
+        445.1657,
+        454.4844
+       ]
+      },
+      "fraccion_a_15px_pct": 0.0,
+      "fraccion_a_25px_pct": 0.0
+     }
+    }
+   }
+  }
+ ]
+}

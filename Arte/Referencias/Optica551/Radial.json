@@ -1,0 +1,53 @@
+{
+  "fuente": "Puntos geométricos de una lectura de Casa consistorial de Sepúlveda, Rastrojo, 11/10/2025, Wikimedia Commons, CC BY-SA 4.0.",
+  "marco": "Píxeles de 1280 × 721. q es el punto observado menos el centro. Se ensaya q / (1 + k · |q|² / focal²), focal 850,5403 px. Cada conjunto se ajusta a su propia recta. RMS en el eje v.",
+  "supuesto": "Cada grupo se contrasta como si fuera recto. La alineación arquitectónica, la inclinación del canalón y las correcciones previas de la cámara no se conocen. Los umbrales junto al centro apenas identifican k. No se aplica esta hipótesis al juego ni a los renders.",
+  "k_hipotesis": 0.062763,
+  "grupos": {
+    "canalon": {
+      "n": 14,
+      "rms_base_px": 2.7561,
+      "rms_conjunto_px": 0.692,
+      "k_sin_este": 0.068772,
+      "rms_reserva_px": 0.7835,
+      "k_solo_esta_recta": 0.061077,
+      "toca_limite": false
+    },
+    "dinteles_bajos": {
+      "n": 10,
+      "rms_base_px": 0.9539,
+      "rms_conjunto_px": 0.5503,
+      "k_sin_este": 0.061586,
+      "rms_reserva_px": 0.5572,
+      "k_solo_esta_recta": 0.129402,
+      "toca_limite": false
+    },
+    "alféizares": {
+      "n": 8,
+      "rms_base_px": 1.4758,
+      "rms_conjunto_px": 0.6534,
+      "k_sin_este": 0.063135,
+      "rms_reserva_px": 0.6546,
+      "k_solo_esta_recta": 0.059423,
+      "toca_limite": false
+    },
+    "dinteles_altos": {
+      "n": 10,
+      "rms_base_px": 1.2875,
+      "rms_conjunto_px": 0.4958,
+      "k_sin_este": 0.062224,
+      "rms_reserva_px": 0.4969,
+      "k_solo_esta_recta": 0.067367,
+      "toca_limite": false
+    },
+    "umbrales_altos": {
+      "n": 8,
+      "rms_base_px": 0.3062,
+      "rms_conjunto_px": 0.2993,
+      "k_sin_este": 0.062753,
+      "rms_reserva_px": 0.2993,
+      "k_solo_esta_recta": 0.16,
+      "toca_limite": true
+    }
+  }
+}

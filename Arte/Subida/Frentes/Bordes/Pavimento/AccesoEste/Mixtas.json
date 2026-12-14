@@ -1,0 +1,100 @@
+{
+ "plano": 8,
+ "archivos": {
+  "continuidad.js": "4372ba4ce471d7c2f61aa9d1ce59c80b571464be7c1c8fab26036f4c40ad5659",
+  "recuperarLevante.js": "63973ae28ef06c54913c11bd621cefdc14eb23a234819e5e61454230167ce2e7",
+  "recuperarPretil.js": "b2d31c3726748de15dee5c06a3366165d0cf28d7e038a5ad438a7e603cc65389",
+  "rescate.js": "77f57bf831276686e4b890f92aa096453dc9a16f0038822f9743fceb7bf764d5"
+ },
+ "grupos": {
+  "Giro_persona": {
+   "validos": 387,
+   "casos": 1548,
+   "fallos": 0,
+   "distintas": 0,
+   "rastro": 0
+  },
+  "Giro_mula": {
+   "validos": 366,
+   "casos": 1464,
+   "fallos": 0,
+   "distintas": 0,
+   "rastro": 0
+  },
+  "Fueros_persona": {
+   "validos": 298,
+   "casos": 1192,
+   "fallos": 0,
+   "distintas": 0,
+   "rastro": 0
+  },
+  "Fueros_mula": {
+   "validos": 296,
+   "casos": 1184,
+   "fallos": 0,
+   "distintas": 0,
+   "rastro": 0
+  },
+  "Jambas_persona": {
+   "validos": 443,
+   "casos": 1772,
+   "fallos": 0,
+   "distintas": 0,
+   "rastro": 0
+  },
+  "Jambas_mula": {
+   "validos": 562,
+   "casos": 2248,
+   "fallos": 0,
+   "distintas": 0,
+   "rastro": 0
+  },
+  "Espana19_persona": {
+   "validos": 14,
+   "casos": 56,
+   "fallos": 0,
+   "distintas": 0,
+   "rastro": 0
+  },
+  "Espana19_mula": {
+   "validos": 0,
+   "casos": 0,
+   "fallos": 0,
+   "distintas": 0,
+   "rastro": 0
+  },
+  "Espana19_frente_persona": {
+   "validos": 170,
+   "casos": 680,
+   "fallos": 0,
+   "distintas": 0,
+   "rastro": 0
+  },
+  "Espana19_frente_mula": {
+   "validos": 153,
+   "casos": 612,
+   "fallos": 0,
+   "distintas": 0,
+   "rastro": 0
+  },
+  "Otros_persona": {
+   "validos": 83,
+   "casos": 332,
+   "fallos": 0,
+   "distintas": 0,
+   "rastro": 0
+  },
+  "Otros_mula": {
+   "validos": 62,
+   "casos": 248,
+   "fallos": 0,
+   "distintas": 0,
+   "rastro": 0
+  }
+ },
+ "casos": 11336,
+ "fallos": 0,
+ "distintas": 0,
+ "rastro": 0,
+ "muestras": []
+}

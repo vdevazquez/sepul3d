@@ -1,0 +1,347 @@
+{
+  "fuentes": "Vistas de Castillo en 2016, 2018 y 2025 según Silueta.csv, LEEME.md y Camaras_moviles.json. Control de Cámara de la Cárcel de 2016 en Geometria/control_carcel.json. PNOA LiDAR 437-4573 de 13/09/2025.",
+  "lecturas": "Coordenadas de píxel desde izquierda y arriba a 960 × 720, 960 × 620 y 960 × 1242 en las vistas del Castillo. Cárcel de 2016 a 1280 × 960.",
+  "metodo": "Intersección según error cuadrático en píxeles. En 2016 y 2018 se varía la focal aparente un 5 %. En 2025 se alternan tres parejas de bancos de control. Las posiciones estimadas no sustituyen las declaradas en cada modelo.",
+  "luces": {
+    "sur24_0751": {
+      "observaciones_px": [
+        [
+          177,
+          325
+        ],
+        [
+          171,
+          255
+        ]
+      ],
+      "xyz_modelo_m": [
+        59.73852,
+        -27.96675,
+        84.891
+      ],
+      "xyz_interseccion_m": [
+        60.6983,
+        -27.47754,
+        84.24923
+      ],
+      "separacion_3d_m": 1.2539,
+      "proyeccion_modelo_px": [
+        [
+          149.39,
+          319.18
+        ],
+        [
+          166.75,
+          223.77
+        ]
+      ],
+      "error_imagen_modelo_px": [
+        28.22,
+        31.52
+      ],
+      "error_interseccion_px": [
+        15.16,
+        14.76
+      ],
+      "variantes": 9,
+      "desplazamiento_interseccion_mediana_max_m": [
+        0.7254,
+        1.8215
+      ]
+    },
+    "esquina25_0750": {
+      "observaciones_px": [
+        [
+          278,
+          426
+        ],
+        [
+          347,
+          339
+        ],
+        [
+          55,
+          683
+        ]
+      ],
+      "xyz_modelo_m": [
+        50.91863,
+        -25.03084,
+        84.907
+      ],
+      "xyz_interseccion_m": [
+        51.22643,
+        -24.6641,
+        84.66674
+      ],
+      "separacion_3d_m": 0.5357,
+      "proyeccion_modelo_px": [
+        [
+          258.48,
+          410.58
+        ],
+        [
+          346.39,
+          324.29
+        ],
+        [
+          39.72,
+          683.26
+        ]
+      ],
+      "error_imagen_modelo_px": [
+        24.88,
+        14.72,
+        15.28
+      ],
+      "error_interseccion_px": [
+        11.5,
+        13.29,
+        10.62
+      ],
+      "variantes": 27,
+      "desplazamiento_interseccion_mediana_max_m": [
+        0.1045,
+        0.3146
+      ]
+    },
+    "norte_0817": {
+      "observaciones_px": [
+        [
+          702,
+          427
+        ],
+        [
+          814,
+          335
+        ],
+        [
+          903,
+          671
+        ]
+      ],
+      "xyz_modelo_m": [
+        52.75059,
+        -8.8405,
+        85.12
+      ],
+      "xyz_interseccion_m": [
+        52.32794,
+        -8.70362,
+        85.09321
+      ],
+      "separacion_3d_m": 0.4451,
+      "proyeccion_modelo_px": [
+        [
+          697.89,
+          420.04
+        ],
+        [
+          826.12,
+          329.18
+        ],
+        [
+          903.0,
+          669.12
+        ]
+      ],
+      "error_imagen_modelo_px": [
+        8.08,
+        13.45,
+        1.88
+      ],
+      "error_interseccion_px": [
+        9.46,
+        7.98,
+        3.36
+      ],
+      "variantes": 27,
+      "desplazamiento_interseccion_mediana_max_m": [
+        0.0891,
+        0.2987
+      ]
+    }
+  },
+  "no_fijar": [
+    {
+      "tipo": "bolardo",
+      "toma": "2016",
+      "pie_estimado_px": [
+        519,
+        665
+      ],
+      "xyz_candidato_m": [
+        67.2473,
+        -23.9229,
+        79.38
+      ],
+      "variacion_foco_m": 1.197,
+      "retornos_altos_a_060_m": 0,
+      "alturas_min_max_relativas_m": [],
+      "distancia_retorno_alto_m": 1.3566
+    },
+    {
+      "tipo": "bolardo con pie fuera de campo",
+      "toma": "2016",
+      "pie_estimado_px": [
+        543,
+        719
+      ],
+      "xyz_candidato_m": [
+        69.1684,
+        -24.6811,
+        79.3425
+      ],
+      "variacion_foco_m": 1.3034,
+      "retornos_altos_a_060_m": 1,
+      "alturas_min_max_relativas_m": [
+        1.436,
+        1.436
+      ],
+      "distancia_retorno_alto_m": 0.5864
+    },
+    {
+      "tipo": "banco de madera central",
+      "toma": "2016",
+      "pie_estimado_px": [
+        483,
+        640
+      ],
+      "xyz_candidato_m": [
+        64.897,
+        -23.2998,
+        79.3279
+      ],
+      "variacion_foco_m": 1.2669,
+      "retornos_altos_a_060_m": 0,
+      "alturas_min_max_relativas_m": [],
+      "distancia_retorno_alto_m": 3.7572
+    },
+    {
+      "tipo": "poste junto a terraza",
+      "toma": "2018",
+      "pie_estimado_px": [
+        838,
+        561
+      ],
+      "xyz_candidato_m": [
+        63.8324,
+        -17.6147,
+        79.3356
+      ],
+      "variacion_foco_m": 1.1659,
+      "retornos_altos_a_060_m": 8,
+      "alturas_min_max_relativas_m": [
+        1.046,
+        1.245
+      ],
+      "distancia_retorno_alto_m": 0.066
+    },
+    {
+      "tipo": "poste junto a terraza",
+      "toma": "2018",
+      "pie_estimado_px": [
+        914,
+        562
+      ],
+      "xyz_candidato_m": [
+        63.9192,
+        -16.56,
+        79.3284
+      ],
+      "variacion_foco_m": 1.1894,
+      "retornos_altos_a_060_m": 6,
+      "alturas_min_max_relativas_m": [
+        0.667,
+        1.134
+      ],
+      "distancia_retorno_alto_m": 0.2381
+    },
+    {
+      "tipo": "jardinera 1",
+      "toma": "Trigo_2016",
+      "pie_estimado_px": [
+        331,
+        905
+      ],
+      "xyz_candidato_m": [
+        17.298,
+        -41.4072,
+        77.364
+      ],
+      "variacion_foco_m": 0.2506,
+      "retornos_altos_a_060_m": 0,
+      "alturas_min_max_relativas_m": [],
+      "distancia_retorno_alto_m": 0.7288
+    },
+    {
+      "tipo": "jardinera 2",
+      "toma": "Trigo_2016",
+      "pie_estimado_px": [
+        607,
+        875
+      ],
+      "xyz_candidato_m": [
+        20.2756,
+        -40.7256,
+        77.3455
+      ],
+      "variacion_foco_m": 0.1427,
+      "retornos_altos_a_060_m": 0,
+      "alturas_min_max_relativas_m": [],
+      "distancia_retorno_alto_m": 1.8194
+    },
+    {
+      "tipo": "jardinera 3",
+      "toma": "Trigo_2016",
+      "pie_estimado_px": [
+        813,
+        845
+      ],
+      "xyz_candidato_m": [
+        23.4592,
+        -39.5441,
+        77.3392
+      ],
+      "variacion_foco_m": 0.1168,
+      "retornos_altos_a_060_m": 0,
+      "alturas_min_max_relativas_m": [],
+      "distancia_retorno_alto_m": 1.3458
+    },
+    {
+      "tipo": "jardinera 4",
+      "toma": "Trigo_2016",
+      "pie_estimado_px": [
+        949,
+        821
+      ],
+      "xyz_candidato_m": [
+        26.6179,
+        -38.0323,
+        77.3306
+      ],
+      "variacion_foco_m": 0.5753,
+      "retornos_altos_a_060_m": 0,
+      "alturas_min_max_relativas_m": [],
+      "distancia_retorno_alto_m": 1.4398
+    },
+    {
+      "tipo": "jardinera 5",
+      "toma": "Trigo_2016",
+      "pie_estimado_px": [
+        1023,
+        803
+      ],
+      "xyz_candidato_m": [
+        29.3617,
+        -36.3339,
+        77.33
+      ],
+      "variacion_foco_m": 0.9601,
+      "retornos_altos_a_060_m": 0,
+      "alturas_min_max_relativas_m": [],
+      "distancia_retorno_alto_m": 0.8172
+    }
+  ],
+  "reserva": "Intersección de los pies aparentes con la rasante de 2025, no nivelada en campo. Se consideran altos los retornos de 18 cm a 1,80 m sobre la rasante. No encontrar puntos compatibles no demuestra la ausencia de elementos delgados o retirados temporalmente."
+}

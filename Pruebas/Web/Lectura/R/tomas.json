@@ -1,0 +1,226 @@
+{
+  "juego_sha256": "1a04f2cb64889a27865ca8e46fd4f4500a39c7d1f01dc0c6ce71dc7ed6f823ec",
+  "optica": "Primera persona, 1,65 m respecto al suelo jugable, FOV vertical 56 grados",
+  "tomas": [
+    {
+      "vista": "Banco_este",
+      "p": [
+        86.25,
+        -28.44
+      ],
+      "minuto": 578,
+      "camara": [
+        86.25,
+        81.015,
+        28.44
+      ],
+      "direccion": [
+        0.355,
+        1.05,
+        0,
+        "YXZ"
+      ],
+      "tris": 429094
+    },
+    {
+      "vista": "Banco_norte",
+      "p": [
+        59.85,
+        -16.77
+      ],
+      "minuto": 629,
+      "camara": [
+        59.85,
+        80.9024,
+        16.77
+      ],
+      "direccion": [
+        0.317,
+        -1.52,
+        0,
+        "YXZ"
+      ],
+      "tris": 301796
+    },
+    {
+      "vista": "Puestos",
+      "p": [
+        64,
+        -28
+      ],
+      "minuto": 643,
+      "camara": [
+        64,
+        80.91000000000001,
+        28
+      ],
+      "direccion": [
+        0.405,
+        0.35,
+        0,
+        "YXZ"
+      ],
+      "tris": 237056
+    },
+    {
+      "vista": "Castillo",
+      "p": [
+        69,
+        -22
+      ],
+      "minuto": 690,
+      "camara": [
+        69,
+        81.05000000000001,
+        22
+      ],
+      "direccion": [
+        0.441,
+        1.228,
+        0,
+        "YXZ"
+      ],
+      "tris": 165882
+    },
+    {
+      "vista": "Mirada",
+      "p": [
+        65,
+        -24
+      ],
+      "minuto": 749,
+      "camara": [
+        65,
+        80.98,
+        24
+      ],
+      "direccion": [
+        0.28,
+        0.184,
+        0,
+        "YXZ"
+      ],
+      "tris": 151403
+    },
+    {
+      "vista": "Frentes",
+      "p": [
+        68,
+        -33
+      ],
+      "minuto": 585,
+      "camara": [
+        68,
+        80.83000000000001,
+        33
+      ],
+      "direccion": [
+        0.388,
+        -0.078,
+        0,
+        "YXZ"
+      ],
+      "tris": 182909
+    },
+    {
+      "vista": "Ayuntamiento",
+      "p": [
+        33,
+        -39
+      ],
+      "minuto": 585,
+      "camara": [
+        33,
+        79.07000000000001,
+        39
+      ],
+      "direccion": [
+        0.279,
+        -2.964,
+        0,
+        "YXZ"
+      ],
+      "tris": 43400
+    },
+    {
+      "vista": "Banco_carcel",
+      "p": [
+        21.1,
+        -35.7
+      ],
+      "minuto": 578,
+      "camara": [
+        21.1,
+        79.114,
+        35.7
+      ],
+      "direccion": [
+        0.309,
+        -0.286,
+        0,
+        "YXZ"
+      ],
+      "tris": 119462
+    },
+    {
+      "vista": "Portal",
+      "p": [
+        21.12,
+        -42.33
+      ],
+      "minuto": 558,
+      "camara": [
+        21.12,
+        78.9734,
+        42.33
+      ],
+      "direccion": [
+        0.305,
+        -1.74,
+        0,
+        "YXZ"
+      ],
+      "tris": 147094
+    },
+    {
+      "vista": "Calle",
+      "p": [
+        37.94,
+        -37.32
+      ],
+      "minuto": 563,
+      "camara": [
+        37.94,
+        79.1772,
+        37.32
+      ],
+      "direccion": [
+        0.264,
+        -0.66,
+        0,
+        "YXZ"
+      ],
+      "tris": 217214
+    },
+    {
+      "vista": "Azogue",
+      "p": [
+        6.73,
+        71.05
+      ],
+      "minuto": 578,
+      "camara": [
+        6.73,
+        78.27900000000001,
+        -71.05
+      ],
+      "direccion": [
+        0.399,
+        1.2,
+        0,
+        "YXZ"
+      ],
+      "tris": 225100
+    }
+  ]
+}

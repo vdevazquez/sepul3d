@@ -1,0 +1,27 @@
+{
+  "malla": {
+    "vertices": 142336,
+    "triangulos": 51792,
+    "primitivas": 3,
+    "bytes": 6762664
+  },
+  "proyecto": "Subida de El Salvador · Cierre de 0506 y 0507",
+  "sustituye_visual": [],
+  "sobre_parte": [
+    506,
+    507
+  ],
+  "colision": false,
+  "escala_m": 1.0,
+  "color_lineal": true,
+  "limites": "El material de prueba de Unreal usa frondas caladas por geometría con doble cara. La malla conserva los 14 nervios principales de cada ramilla. Volumen interpretado sin especie ni número de troncos certificados.",
+  "control": {
+    "nervios": 14,
+    "ancho_relativo": 0.7260998535156249,
+    "cobertura_mascara_pct": 47.383,
+    "cobertura_geometrica_pct": 47.38
+  },
+  "datos_sha256": "971ade52423ef170bce02b29c41f1fd41dd9d1706a16492ae9d99144f838185a",
+  "modulo_sha256": "b97f718d0b01e6e48abc6db887366f68b745839e5591f36a2973958df071fdf5",
+  "credito": "Obra derivada de LiDAR-PNOA-cob3 2022–2025 y ortoimágenes PNOA MA julio de 2023 y PNOA expedita 2025, CC BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Dirección General del Catastro 40227, producto derivado sin carácter oficial."
+}

@@ -1,0 +1,4703 @@
+{
+ "acciones": [
+  {
+   "caso": "ramal_20_privada",
+   "id": "sol",
+   "accion": "pacto",
+   "via": "numero",
+   "titulo": "Sol · Acreedora",
+   "opciones": [
+    "Firmar · Deber un viaje a Sol y devolver ambos sacos",
+    "Seguir andando"
+   ],
+   "dia": 1,
+   "minuto": 1106.217,
+   "revision": 25
+  },
+  {
+   "caso": "ramal_20_privada",
+   "id": "descanso",
+   "accion": "pedirAyuda",
+   "via": "numero",
+   "titulo": "Descanso",
+   "opciones": [
+    "Esperar hasta las nueve de la noche",
+    "Descansar hasta las nueve sin cerrar el caso",
+    "Pedir que te traigan la mula",
+    "Pedir ayuda con la entrega",
+    "Seguir andando"
+   ],
+   "dia": 1,
+   "minuto": 1138.153,
+   "revision": 26
+  },
+  {
+   "caso": "ramal_20_privada",
+   "id": "corral",
+   "accion": "cargarS1",
+   "via": "numero",
+   "titulo": "Corral · Depósito del Azogue",
+   "opciones": [
+    "Con ayuda · Cargar el saco de la izquierda",
+    "Con ayuda · Cargar el saco de la derecha",
+    "Seguir andando"
+   ],
+   "dia": 1,
+   "minuto": 1138.153,
+   "revision": 27
+  },
+  {
+   "caso": "ramal_20_privada",
+   "id": "corral",
+   "accion": "cargarS2",
+   "via": "numero",
+   "titulo": "Corral · Depósito del Azogue",
+   "opciones": [
+    "Con ayuda · Cargar el saco de la derecha",
+    "Seguir andando"
+   ],
+   "dia": 1,
+   "minuto": 1138.153,
+   "revision": 28
+  },
+  {
+   "caso": "ramal_20_privada",
+   "id": "ines",
+   "accion": "descargarS1",
+   "via": "numero",
+   "titulo": "Puesto de Inés",
+   "opciones": [
+    "Con ayuda · Entregar el saco de la izquierda",
+    "Con ayuda · Entregar el saco de la derecha",
+    "Seguir andando"
+   ],
+   "dia": 1,
+   "minuto": 1182.474,
+   "revision": 29
+  },
+  {
+   "caso": "ramal_20_privada",
+   "id": "ines",
+   "accion": "descargarS2",
+   "via": "numero",
+   "titulo": "Puesto de Inés",
+   "opciones": [
+    "Con ayuda · Entregar el saco de la derecha",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 540,
+   "revision": 30
+  },
+  {
+   "caso": "ramal_20_publica",
+   "id": "lope",
+   "accion": "queja",
+   "via": "numero",
+   "titulo": "Lope · Alcalde",
+   "opciones": [
+    "Hacer pública la deuda · Martín perderá el porte",
+    "Callar hasta mañana · Perder el adelanto",
+    "Seguir andando",
+    "Consultar el Fuero · El aro"
+   ],
+   "dia": 2,
+   "minuto": 540,
+   "revision": 25
+  },
+  {
+   "caso": "ramal_20_publica",
+   "id": "ines",
+   "accion": "aceptar",
+   "via": "numero",
+   "titulo": "Inés · Panadera",
+   "opciones": [
+    "Escena del relato · Entrar en el horno",
+    "Aceptar el porte y cobrar el adelanto",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 580.256,
+   "revision": 26
+  },
+  {
+   "caso": "ramal_20_silencio",
+   "id": "descanso",
+   "accion": "callar",
+   "via": "numero",
+   "titulo": "Descanso",
+   "opciones": [
+    "Esperar hasta las nueve de la noche",
+    "Descansar hasta las nueve sin cerrar el caso",
+    "Callar hasta mañana · Perder el adelanto",
+    "Pedir que te traigan la mula",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 540,
+   "revision": 25
+  },
+  {
+   "caso": "ramal_15_privada",
+   "id": "sol",
+   "accion": "pacto",
+   "via": "numero",
+   "titulo": "Sol · Acreedora",
+   "opciones": [
+    "Firmar · Deber un viaje a Sol y devolver ambos sacos",
+    "Seguir andando"
+   ],
+   "dia": 1,
+   "minuto": 965.217,
+   "revision": 25
+  },
+  {
+   "caso": "ramal_15_privada",
+   "id": "descanso",
+   "accion": "pedirAyuda",
+   "via": "numero",
+   "titulo": "Descanso",
+   "opciones": [
+    "Esperar hasta las nueve de la noche",
+    "Descansar hasta las nueve sin cerrar el caso",
+    "Pedir que te traigan la mula",
+    "Pedir ayuda con la entrega",
+    "Seguir andando"
+   ],
+   "dia": 1,
+   "minuto": 997.153,
+   "revision": 26
+  },
+  {
+   "caso": "ramal_15_privada",
+   "id": "corral",
+   "accion": "cargarS1",
+   "via": "numero",
+   "titulo": "Corral · Depósito del Azogue",
+   "opciones": [
+    "Con ayuda · Cargar el saco de la izquierda",
+    "Con ayuda · Cargar el saco de la derecha",
+    "Seguir andando"
+   ],
+   "dia": 1,
+   "minuto": 997.153,
+   "revision": 27
+  },
+  {
+   "caso": "ramal_15_privada",
+   "id": "corral",
+   "accion": "cargarS2",
+   "via": "numero",
+   "titulo": "Corral · Depósito del Azogue",
+   "opciones": [
+    "Con ayuda · Cargar el saco de la derecha",
+    "Seguir andando"
+   ],
+   "dia": 1,
+   "minuto": 997.153,
+   "revision": 28
+  },
+  {
+   "caso": "ramal_15_privada",
+   "id": "ines",
+   "accion": "descargarS1",
+   "via": "numero",
+   "titulo": "Inés · Panadera",
+   "opciones": [
+    "Escena del relato · Entrar en el horno",
+    "Con ayuda · Entregar el saco de la izquierda",
+    "Con ayuda · Entregar el saco de la derecha",
+    "Seguir andando"
+   ],
+   "dia": 1,
+   "minuto": 1041.474,
+   "revision": 29
+  },
+  {
+   "caso": "ramal_15_privada",
+   "id": "ines",
+   "accion": "descargarS2",
+   "via": "numero",
+   "titulo": "Inés · Panadera",
+   "opciones": [
+    "Escena del relato · Entrar en el horno",
+    "Con ayuda · Entregar el saco de la derecha",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 540,
+   "revision": 30
+  },
+  {
+   "caso": "ramal_15_publica",
+   "id": "lope",
+   "accion": "queja",
+   "via": "numero",
+   "titulo": "Lope · Alcalde",
+   "opciones": [
+    "Hacer pública la deuda · Martín perderá el porte",
+    "Callar hasta mañana · Perder el adelanto",
+    "Seguir andando",
+    "Consultar el Fuero · El aro"
+   ],
+   "dia": 2,
+   "minuto": 540,
+   "revision": 25
+  },
+  {
+   "caso": "ramal_15_publica",
+   "id": "ines",
+   "accion": "aceptar",
+   "via": "numero",
+   "titulo": "Inés · Panadera",
+   "opciones": [
+    "Escena del relato · Entrar en el horno",
+    "Aceptar el porte y cobrar el adelanto",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 580.256,
+   "revision": 26
+  },
+  {
+   "caso": "ramal_15_silencio",
+   "id": "descanso",
+   "accion": "callar",
+   "via": "numero",
+   "titulo": "Descanso",
+   "opciones": [
+    "Esperar hasta las nueve de la noche",
+    "Descansar hasta las nueve sin cerrar el caso",
+    "Callar hasta mañana · Perder el adelanto",
+    "Pedir que te traigan la mula",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 540,
+   "revision": 25
+  },
+  {
+   "caso": "ramal_25_privada",
+   "id": "descanso",
+   "accion": "amanecer",
+   "via": "numero",
+   "titulo": "Descanso",
+   "opciones": [
+    "Esperar hasta las nueve de la noche",
+    "Descansar hasta las nueve sin cerrar el caso",
+    "Callar hasta mañana · Perder el adelanto",
+    "Pedir que te traigan la mula",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 540,
+   "revision": 25
+  },
+  {
+   "caso": "ramal_25_privada",
+   "id": "sol",
+   "accion": "pacto",
+   "via": "numero",
+   "titulo": "Sol · Acreedora",
+   "opciones": [
+    "Firmar · Deber un viaje a Sol y devolver ambos sacos",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 542.217,
+   "revision": 26
+  },
+  {
+   "caso": "ramal_25_privada",
+   "id": "descanso",
+   "accion": "pedirAyuda",
+   "via": "numero",
+   "titulo": "Descanso",
+   "opciones": [
+    "Esperar hasta las nueve de la noche",
+    "Descansar hasta las nueve sin cerrar el caso",
+    "Pedir que te traigan la mula",
+    "Pedir ayuda con la entrega",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 574.153,
+   "revision": 27
+  },
+  {
+   "caso": "ramal_25_privada",
+   "id": "corral",
+   "accion": "cargarS1",
+   "via": "numero",
+   "titulo": "Corral · Depósito del Azogue",
+   "opciones": [
+    "Con ayuda · Cargar el saco de la izquierda",
+    "Con ayuda · Cargar el saco de la derecha",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 574.153,
+   "revision": 28
+  },
+  {
+   "caso": "ramal_25_privada",
+   "id": "corral",
+   "accion": "cargarS2",
+   "via": "numero",
+   "titulo": "Corral · Depósito del Azogue",
+   "opciones": [
+    "Con ayuda · Cargar el saco de la derecha",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 574.153,
+   "revision": 29
+  },
+  {
+   "caso": "ramal_25_privada",
+   "id": "ines",
+   "accion": "descargarS1",
+   "via": "numero",
+   "titulo": "Inés · Panadera",
+   "opciones": [
+    "Escena del relato · Entrar en el horno",
+    "Con ayuda · Entregar el saco de la izquierda",
+    "Con ayuda · Entregar el saco de la derecha",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 618.474,
+   "revision": 30
+  },
+  {
+   "caso": "ramal_25_privada",
+   "id": "ines",
+   "accion": "descargarS2",
+   "via": "numero",
+   "titulo": "Inés · Panadera",
+   "opciones": [
+    "Escena del relato · Entrar en el horno",
+    "Con ayuda · Entregar el saco de la derecha",
+    "Seguir andando"
+   ],
+   "dia": 3,
+   "minuto": 540,
+   "revision": 31
+  },
+  {
+   "caso": "ramal_25_publica",
+   "id": "descanso",
+   "accion": "amanecer",
+   "via": "numero",
+   "titulo": "Descanso",
+   "opciones": [
+    "Esperar hasta las nueve de la noche",
+    "Descansar hasta las nueve sin cerrar el caso",
+    "Callar hasta mañana · Perder el adelanto",
+    "Pedir que te traigan la mula",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 540,
+   "revision": 25
+  },
+  {
+   "caso": "ramal_25_publica",
+   "id": "lope",
+   "accion": "queja",
+   "via": "numero",
+   "titulo": "Lope · Alcalde",
+   "opciones": [
+    "Hacer pública la deuda · Martín perderá el porte",
+    "Callar hasta mañana · Perder el adelanto",
+    "Seguir andando",
+    "Consultar el Fuero · El aro"
+   ],
+   "dia": 3,
+   "minuto": 540,
+   "revision": 26
+  },
+  {
+   "caso": "ramal_25_publica",
+   "id": "ines",
+   "accion": "aceptar",
+   "via": "numero",
+   "titulo": "Inés · Panadera",
+   "opciones": [
+    "Escena del relato · Entrar en el horno",
+    "Aceptar el porte y cobrar el adelanto",
+    "Seguir andando"
+   ],
+   "dia": 3,
+   "minuto": 580.256,
+   "revision": 27
+  },
+  {
+   "caso": "ramal_25_silencio",
+   "id": "descanso",
+   "accion": "callar",
+   "via": "numero",
+   "titulo": "Descanso",
+   "opciones": [
+    "Esperar hasta las nueve de la noche",
+    "Descansar hasta las nueve sin cerrar el caso",
+    "Callar hasta mañana · Perder el adelanto",
+    "Pedir que te traigan la mula",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 540,
+   "revision": 25
+  },
+  {
+   "caso": "libre_20_privada",
+   "id": "sol",
+   "accion": "pacto",
+   "via": "numero",
+   "titulo": "Sol · Acreedora",
+   "opciones": [
+    "Firmar · Deber un viaje a Sol y devolver ambos sacos",
+    "Seguir andando"
+   ],
+   "dia": 1,
+   "minuto": 1106.217,
+   "revision": 23
+  },
+  {
+   "caso": "libre_20_privada",
+   "id": "descanso",
+   "accion": "pedirAyuda",
+   "via": "numero",
+   "titulo": "Descanso",
+   "opciones": [
+    "Esperar hasta las nueve de la noche",
+    "Descansar hasta las nueve sin cerrar el caso",
+    "Pedir que te traigan la mula",
+    "Pedir ayuda con la entrega",
+    "Seguir andando"
+   ],
+   "dia": 1,
+   "minuto": 1138.153,
+   "revision": 24
+  },
+  {
+   "caso": "libre_20_privada",
+   "id": "corral",
+   "accion": "cargarS1",
+   "via": "numero",
+   "titulo": "Corral · Depósito del Azogue",
+   "opciones": [
+    "Con ayuda · Cargar el saco de la izquierda",
+    "Con ayuda · Cargar el saco de la derecha",
+    "Seguir andando"
+   ],
+   "dia": 1,
+   "minuto": 1138.153,
+   "revision": 25
+  },
+  {
+   "caso": "libre_20_privada",
+   "id": "corral",
+   "accion": "cargarS2",
+   "via": "numero",
+   "titulo": "Corral · Depósito del Azogue",
+   "opciones": [
+    "Con ayuda · Cargar el saco de la derecha",
+    "Seguir andando"
+   ],
+   "dia": 1,
+   "minuto": 1138.153,
+   "revision": 26
+  },
+  {
+   "caso": "libre_20_privada",
+   "id": "ines",
+   "accion": "descargarS1",
+   "via": "numero",
+   "titulo": "Puesto de Inés",
+   "opciones": [
+    "Con ayuda · Entregar el saco de la izquierda",
+    "Con ayuda · Entregar el saco de la derecha",
+    "Seguir andando"
+   ],
+   "dia": 1,
+   "minuto": 1182.474,
+   "revision": 27
+  },
+  {
+   "caso": "libre_20_privada",
+   "id": "ines",
+   "accion": "descargarS2",
+   "via": "numero",
+   "titulo": "Puesto de Inés",
+   "opciones": [
+    "Con ayuda · Entregar el saco de la derecha",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 540,
+   "revision": 28
+  },
+  {
+   "caso": "libre_20_publica",
+   "id": "lope",
+   "accion": "queja",
+   "via": "numero",
+   "titulo": "Lope · Alcalde",
+   "opciones": [
+    "Hacer pública la deuda · Martín perderá el porte",
+    "Callar hasta mañana · Perder el adelanto",
+    "Seguir andando",
+    "Consultar el Fuero · El aro"
+   ],
+   "dia": 2,
+   "minuto": 540,
+   "revision": 23
+  },
+  {
+   "caso": "libre_20_publica",
+   "id": "ines",
+   "accion": "aceptar",
+   "via": "numero",
+   "titulo": "Inés · Panadera",
+   "opciones": [
+    "Escena del relato · Entrar en el horno",
+    "Aceptar el porte y cobrar el adelanto",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 580.24,
+   "revision": 24
+  },
+  {
+   "caso": "libre_20_silencio",
+   "id": "descanso",
+   "accion": "callar",
+   "via": "numero",
+   "titulo": "Descanso",
+   "opciones": [
+    "Esperar hasta las nueve de la noche",
+    "Descansar hasta las nueve sin cerrar el caso",
+    "Callar hasta mañana · Perder el adelanto",
+    "Pedir que te traigan la mula",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 540,
+   "revision": 23
+  },
+  {
+   "caso": "libre_15_privada",
+   "id": "sol",
+   "accion": "pacto",
+   "via": "numero",
+   "titulo": "Sol · Acreedora",
+   "opciones": [
+    "Firmar · Deber un viaje a Sol y devolver ambos sacos",
+    "Seguir andando"
+   ],
+   "dia": 1,
+   "minuto": 965.217,
+   "revision": 23
+  },
+  {
+   "caso": "libre_15_privada",
+   "id": "descanso",
+   "accion": "pedirAyuda",
+   "via": "numero",
+   "titulo": "Descanso",
+   "opciones": [
+    "Esperar hasta las nueve de la noche",
+    "Descansar hasta las nueve sin cerrar el caso",
+    "Pedir que te traigan la mula",
+    "Pedir ayuda con la entrega",
+    "Seguir andando"
+   ],
+   "dia": 1,
+   "minuto": 997.153,
+   "revision": 24
+  },
+  {
+   "caso": "libre_15_privada",
+   "id": "corral",
+   "accion": "cargarS1",
+   "via": "numero",
+   "titulo": "Corral · Depósito del Azogue",
+   "opciones": [
+    "Con ayuda · Cargar el saco de la izquierda",
+    "Con ayuda · Cargar el saco de la derecha",
+    "Seguir andando"
+   ],
+   "dia": 1,
+   "minuto": 997.153,
+   "revision": 25
+  },
+  {
+   "caso": "libre_15_privada",
+   "id": "corral",
+   "accion": "cargarS2",
+   "via": "numero",
+   "titulo": "Corral · Depósito del Azogue",
+   "opciones": [
+    "Con ayuda · Cargar el saco de la derecha",
+    "Seguir andando"
+   ],
+   "dia": 1,
+   "minuto": 997.153,
+   "revision": 26
+  },
+  {
+   "caso": "libre_15_privada",
+   "id": "ines",
+   "accion": "descargarS1",
+   "via": "numero",
+   "titulo": "Inés · Panadera",
+   "opciones": [
+    "Escena del relato · Entrar en el horno",
+    "Con ayuda · Entregar el saco de la izquierda",
+    "Con ayuda · Entregar el saco de la derecha",
+    "Seguir andando"
+   ],
+   "dia": 1,
+   "minuto": 1041.474,
+   "revision": 27
+  },
+  {
+   "caso": "libre_15_privada",
+   "id": "ines",
+   "accion": "descargarS2",
+   "via": "numero",
+   "titulo": "Inés · Panadera",
+   "opciones": [
+    "Escena del relato · Entrar en el horno",
+    "Con ayuda · Entregar el saco de la derecha",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 540,
+   "revision": 28
+  },
+  {
+   "caso": "libre_15_publica",
+   "id": "lope",
+   "accion": "queja",
+   "via": "numero",
+   "titulo": "Lope · Alcalde",
+   "opciones": [
+    "Hacer pública la deuda · Martín perderá el porte",
+    "Callar hasta mañana · Perder el adelanto",
+    "Seguir andando",
+    "Consultar el Fuero · El aro"
+   ],
+   "dia": 2,
+   "minuto": 540,
+   "revision": 23
+  },
+  {
+   "caso": "libre_15_publica",
+   "id": "ines",
+   "accion": "aceptar",
+   "via": "numero",
+   "titulo": "Inés · Panadera",
+   "opciones": [
+    "Escena del relato · Entrar en el horno",
+    "Aceptar el porte y cobrar el adelanto",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 580.24,
+   "revision": 24
+  },
+  {
+   "caso": "libre_15_silencio",
+   "id": "descanso",
+   "accion": "callar",
+   "via": "numero",
+   "titulo": "Descanso",
+   "opciones": [
+    "Esperar hasta las nueve de la noche",
+    "Descansar hasta las nueve sin cerrar el caso",
+    "Callar hasta mañana · Perder el adelanto",
+    "Pedir que te traigan la mula",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 540,
+   "revision": 23
+  },
+  {
+   "caso": "libre_25_privada",
+   "id": "descanso",
+   "accion": "amanecer",
+   "via": "numero",
+   "titulo": "Descanso",
+   "opciones": [
+    "Esperar hasta las nueve de la noche",
+    "Descansar hasta las nueve sin cerrar el caso",
+    "Callar hasta mañana · Perder el adelanto",
+    "Pedir que te traigan la mula",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 540,
+   "revision": 23
+  },
+  {
+   "caso": "libre_25_privada",
+   "id": "sol",
+   "accion": "pacto",
+   "via": "numero",
+   "titulo": "Sol · Acreedora",
+   "opciones": [
+    "Firmar · Deber un viaje a Sol y devolver ambos sacos",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 542.217,
+   "revision": 24
+  },
+  {
+   "caso": "libre_25_privada",
+   "id": "descanso",
+   "accion": "pedirAyuda",
+   "via": "numero",
+   "titulo": "Descanso",
+   "opciones": [
+    "Esperar hasta las nueve de la noche",
+    "Descansar hasta las nueve sin cerrar el caso",
+    "Pedir que te traigan la mula",
+    "Pedir ayuda con la entrega",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 574.153,
+   "revision": 25
+  },
+  {
+   "caso": "libre_25_privada",
+   "id": "corral",
+   "accion": "cargarS1",
+   "via": "numero",
+   "titulo": "Corral · Depósito del Azogue",
+   "opciones": [
+    "Con ayuda · Cargar el saco de la izquierda",
+    "Con ayuda · Cargar el saco de la derecha",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 574.153,
+   "revision": 26
+  },
+  {
+   "caso": "libre_25_privada",
+   "id": "corral",
+   "accion": "cargarS2",
+   "via": "numero",
+   "titulo": "Corral · Depósito del Azogue",
+   "opciones": [
+    "Con ayuda · Cargar el saco de la derecha",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 574.153,
+   "revision": 27
+  },
+  {
+   "caso": "libre_25_privada",
+   "id": "ines",
+   "accion": "descargarS1",
+   "via": "numero",
+   "titulo": "Inés · Panadera",
+   "opciones": [
+    "Escena del relato · Entrar en el horno",
+    "Con ayuda · Entregar el saco de la izquierda",
+    "Con ayuda · Entregar el saco de la derecha",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 618.474,
+   "revision": 28
+  },
+  {
+   "caso": "libre_25_privada",
+   "id": "ines",
+   "accion": "descargarS2",
+   "via": "numero",
+   "titulo": "Inés · Panadera",
+   "opciones": [
+    "Escena del relato · Entrar en el horno",
+    "Con ayuda · Entregar el saco de la derecha",
+    "Seguir andando"
+   ],
+   "dia": 3,
+   "minuto": 540,
+   "revision": 29
+  },
+  {
+   "caso": "libre_25_publica",
+   "id": "descanso",
+   "accion": "amanecer",
+   "via": "numero",
+   "titulo": "Descanso",
+   "opciones": [
+    "Esperar hasta las nueve de la noche",
+    "Descansar hasta las nueve sin cerrar el caso",
+    "Callar hasta mañana · Perder el adelanto",
+    "Pedir que te traigan la mula",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 540,
+   "revision": 23
+  },
+  {
+   "caso": "libre_25_publica",
+   "id": "lope",
+   "accion": "queja",
+   "via": "numero",
+   "titulo": "Lope · Alcalde",
+   "opciones": [
+    "Hacer pública la deuda · Martín perderá el porte",
+    "Callar hasta mañana · Perder el adelanto",
+    "Seguir andando",
+    "Consultar el Fuero · El aro"
+   ],
+   "dia": 3,
+   "minuto": 540,
+   "revision": 24
+  },
+  {
+   "caso": "libre_25_publica",
+   "id": "ines",
+   "accion": "aceptar",
+   "via": "numero",
+   "titulo": "Inés · Panadera",
+   "opciones": [
+    "Escena del relato · Entrar en el horno",
+    "Aceptar el porte y cobrar el adelanto",
+    "Seguir andando"
+   ],
+   "dia": 3,
+   "minuto": 580.24,
+   "revision": 25
+  },
+  {
+   "caso": "libre_25_silencio",
+   "id": "descanso",
+   "accion": "callar",
+   "via": "numero",
+   "titulo": "Descanso",
+   "opciones": [
+    "Esperar hasta las nueve de la noche",
+    "Descansar hasta las nueve sin cerrar el caso",
+    "Callar hasta mañana · Perder el adelanto",
+    "Pedir que te traigan la mula",
+    "Seguir andando"
+   ],
+   "dia": 2,
+   "minuto": 540,
+   "revision": 23
+  }
+ ],
+ "entradas": {
+  "h": 78,
+  "4": 7,
+  "e": 42,
+  "1": 40,
+  "Escape": 68,
+  "t": 18,
+  "2": 48,
+  "3": 36,
+  "5": 17,
+  "selector_contexto": 12,
+  "j": 6
+ },
+ "observaciones": [],
+ "capturas": [
+  "08_Entrega_fuera_de_turno.jpg"
+ ],
+ "caso": "recargas",
+ "html": "JuegoAN8.html",
+ "navegador": "156.0.8078.79",
+ "archivos": {
+  "JuegoAN8.html": "7a88a6ac52c0aafe8aa20a6bd68a2527bcb9f7dbd13e8aee730af5f2521dd8c3",
+  "pasos.js": "cfc18d2918078b736b6b7ef71901d6c15a76914c5a24368a2f95980161b22c28",
+  "jugada.py": "50386ed36d81831809a6beb62a05675bb4850d4f7e7351f791aff5a72992ba7b",
+  "jugador.py": "841c4af50e47d2b8b3f4f983d3ba6780645b290faf30ae16c1735b25550ac262",
+  "browser.py": "60632491f3ad7f487932feec4be357ac4e1c108aed9f3b07c0ddab840f207def",
+  "recargas.py": "d0598d6564d2ad3572b3ec1319046e772b48aff455685b6198ae6abec279e618",
+  "Controles.json": "a739c3af74a65d56162f0b13f926aecf783185c80670111a904488577c8ea576"
+ },
+ "lecturas": [],
+ "saltos": [
+  {
+   "caso": "ramal_20_privada",
+   "causa": "ines.descargarS2",
+   "desde": [
+    1,
+    1182.4743333336814
+   ],
+   "hasta": [
+    2,
+    540
+   ],
+   "minutos": 797.526,
+   "mensaje": "Día 2 · Inés recibe el segundo saco. Al alba hay pan y Martín conserva el porte. Sol aguarda el viaje que le debes."
+  },
+  {
+   "caso": "ramal_20_publica",
+   "causa": "lope.queja",
+   "desde": [
+    1,
+    1134.291500000322
+   ],
+   "hasta": [
+    2,
+    540
+   ],
+   "minutos": 845.708,
+   "mensaje": "Día 2 · Lope ordena restituir ambos sacos. A la mañana siguiente otra persona lleva la recua de Martín. Vuelve al puesto de Inés."
+  },
+  {
+   "caso": "ramal_20_silencio",
+   "causa": "descanso.callar",
+   "desde": [
+    1,
+    1104.0000000003056
+   ],
+   "hasta": [
+    2,
+    540
+   ],
+   "minutos": 876.0,
+   "mensaje": "Día 2 · Al alba, los dos sacos siguen en prenda. El pan escasea y el adelanto se pierde. Aún puedes ofrecerle a tu hermano un viaje para mañana."
+  },
+  {
+   "caso": "ramal_15_privada",
+   "causa": "ines.descargarS2",
+   "desde": [
+    1,
+    1041.474333333605
+   ],
+   "hasta": [
+    2,
+    540
+   ],
+   "minutos": 938.526,
+   "mensaje": "Día 2 · Inés recibe el segundo saco. Al alba hay pan y Martín conserva el porte. Sol aguarda el viaje que le debes."
+  },
+  {
+   "caso": "ramal_15_publica",
+   "causa": "lope.queja",
+   "desde": [
+    1,
+    995.20283333358
+   ],
+   "hasta": [
+    2,
+    540
+   ],
+   "minutos": 984.797,
+   "mensaje": "Día 2 · Lope ordena restituir ambos sacos. A la mañana siguiente otra persona lleva la recua de Martín. Vuelve al puesto de Inés."
+  },
+  {
+   "caso": "ramal_15_silencio",
+   "causa": "descanso.callar",
+   "desde": [
+    1,
+    963.0000000002292
+   ],
+   "hasta": [
+    2,
+    540
+   ],
+   "minutos": 1017.0,
+   "mensaje": "Día 2 · Al alba, los dos sacos siguen en prenda. El pan escasea y el adelanto se pierde. Aún puedes ofrecerle a tu hermano un viaje para mañana."
+  },
+  {
+   "caso": "ramal_25_privada",
+   "causa": "descanso.amanecer",
+   "desde": [
+    1,
+    1245.000000000382
+   ],
+   "hasta": [
+    2,
+    540
+   ],
+   "minutos": 735.0,
+   "mensaje": "Día 2 · Amaneces en el mismo sitio. La decisión sigue en tus manos."
+  },
+  {
+   "caso": "ramal_25_privada",
+   "causa": "ines.descargarS2",
+   "desde": [
+    2,
+    618.4743333333759
+   ],
+   "hasta": [
+    3,
+    540
+   ],
+   "minutos": 1361.526,
+   "mensaje": "Día 3 · Inés recibe el segundo saco. Al alba hay pan y Martín conserva el porte. Sol aguarda el viaje que le debes."
+  },
+  {
+   "caso": "ramal_25_publica",
+   "causa": "descanso.amanecer",
+   "desde": [
+    1,
+    1245.000000000382
+   ],
+   "hasta": [
+    2,
+    540
+   ],
+   "minutos": 735.0,
+   "mensaje": "Día 2 · Amaneces en el mismo sitio. La decisión sigue en tus manos."
+  },
+  {
+   "caso": "ramal_25_publica",
+   "causa": "lope.queja",
+   "desde": [
+    2,
+    575.2030000000191
+   ],
+   "hasta": [
+    3,
+    540
+   ],
+   "minutos": 1404.797,
+   "mensaje": "Día 3 · Lope ordena restituir ambos sacos. A la mañana siguiente otra persona lleva la recua de Martín. Vuelve al puesto de Inés."
+  },
+  {
+   "caso": "ramal_25_silencio",
+   "causa": "descanso.callar",
+   "desde": [
+    1,
+    1245.000000000382
+   ],
+   "hasta": [
+    2,
+    540
+   ],
+   "minutos": 735.0,
+   "mensaje": "Día 2 · Al alba, los dos sacos siguen en prenda. El pan escasea y el adelanto se pierde. Aún puedes ofrecerle a tu hermano un viaje para mañana."
+  },
+  {
+   "caso": "libre_20_privada",
+   "causa": "ines.descargarS2",
+   "desde": [
+    1,
+    1182.4743333336814
+   ],
+   "hasta": [
+    2,
+    540
+   ],
+   "minutos": 797.526,
+   "mensaje": "Día 2 · Inés recibe el segundo saco. Al alba hay pan y Martín conserva el porte. Sol aguarda el viaje que le debes."
+  },
+  {
+   "caso": "libre_20_publica",
+   "causa": "lope.queja",
+   "desde": [
+    1,
+    1134.291500000322
+   ],
+   "hasta": [
+    2,
+    540
+   ],
+   "minutos": 845.708,
+   "mensaje": "Día 2 · Lope ordena restituir ambos sacos. A la mañana siguiente otra persona lleva la recua de Martín. Vuelve al puesto de Inés."
+  },
+  {
+   "caso": "libre_20_silencio",
+   "causa": "descanso.callar",
+   "desde": [
+    1,
+    1104.0000000003056
+   ],
+   "hasta": [
+    2,
+    540
+   ],
+   "minutos": 876.0,
+   "mensaje": "Día 2 · Al alba, los dos sacos siguen en prenda. El pan escasea y el adelanto se pierde. Aún puedes ofrecerle a tu hermano un viaje para mañana."
+  },
+  {
+   "caso": "libre_15_privada",
+   "causa": "ines.descargarS2",
+   "desde": [
+    1,
+    1041.474333333605
+   ],
+   "hasta": [
+    2,
+    540
+   ],
+   "minutos": 938.526,
+   "mensaje": "Día 2 · Inés recibe el segundo saco. Al alba hay pan y Martín conserva el porte. Sol aguarda el viaje que le debes."
+  },
+  {
+   "caso": "libre_15_publica",
+   "causa": "lope.queja",
+   "desde": [
+    1,
+    995.20283333358
+   ],
+   "hasta": [
+    2,
+    540
+   ],
+   "minutos": 984.797,
+   "mensaje": "Día 2 · Lope ordena restituir ambos sacos. A la mañana siguiente otra persona lleva la recua de Martín. Vuelve al puesto de Inés."
+  },
+  {
+   "caso": "libre_15_silencio",
+   "causa": "descanso.callar",
+   "desde": [
+    1,
+    963.0000000002292
+   ],
+   "hasta": [
+    2,
+    540
+   ],
+   "minutos": 1017.0,
+   "mensaje": "Día 2 · Al alba, los dos sacos siguen en prenda. El pan escasea y el adelanto se pierde. Aún puedes ofrecerle a tu hermano un viaje para mañana."
+  },
+  {
+   "caso": "libre_25_privada",
+   "causa": "descanso.amanecer",
+   "desde": [
+    1,
+    1245.000000000382
+   ],
+   "hasta": [
+    2,
+    540
+   ],
+   "minutos": 735.0,
+   "mensaje": "Día 2 · Amaneces en el mismo sitio. La decisión sigue en tus manos."
+  },
+  {
+   "caso": "libre_25_privada",
+   "causa": "ines.descargarS2",
+   "desde": [
+    2,
+    618.4743333333759
+   ],
+   "hasta": [
+    3,
+    540
+   ],
+   "minutos": 1361.526,
+   "mensaje": "Día 3 · Inés recibe el segundo saco. Al alba hay pan y Martín conserva el porte. Sol aguarda el viaje que le debes."
+  },
+  {
+   "caso": "libre_25_publica",
+   "causa": "descanso.amanecer",
+   "desde": [
+    1,
+    1245.000000000382
+   ],
+   "hasta": [
+    2,
+    540
+   ],
+   "minutos": 735.0,
+   "mensaje": "Día 2 · Amaneces en el mismo sitio. La decisión sigue en tus manos."
+  },
+  {
+   "caso": "libre_25_publica",
+   "causa": "lope.queja",
+   "desde": [
+    2,
+    575.2030000000191
+   ],
+   "hasta": [
+    3,
+    540
+   ],
+   "minutos": 1404.797,
+   "mensaje": "Día 3 · Lope ordena restituir ambos sacos. A la mañana siguiente otra persona lleva la recua de Martín. Vuelve al puesto de Inés."
+  },
+  {
+   "caso": "libre_25_silencio",
+   "causa": "descanso.callar",
+   "desde": [
+    1,
+    1245.000000000382
+   ],
+   "hasta": [
+    2,
+    540
+   ],
+   "minutos": 735.0,
+   "mensaje": "Día 2 · Al alba, los dos sacos siguen en prenda. El pan escasea y el adelanto se pierde. Aún puedes ofrecerle a tu hermano un viaje para mañana."
+  }
+ ],
+ "copias": [
+  {
+   "caso": "ramal_20_privada",
+   "motivo": "Dos en carga",
+   "t": 1272.6667,
+   "grupos": 13,
+   "vuelo": false,
+   "revision": 28,
+   "carga": {
+    "S1": "mula",
+    "S2": "mula"
+   }
+  },
+  {
+   "caso": "ramal_20_privada",
+   "motivo": "Uno de dos entregado",
+   "t": 1366.9667,
+   "grupos": 13,
+   "vuelo": false,
+   "revision": 29,
+   "carga": {
+    "S1": "horno",
+    "S2": "mula"
+   }
+  },
+  {
+   "caso": "ramal_20_privada",
+   "motivo": "Desenlace",
+   "t": 1366.9667,
+   "grupos": 13,
+   "vuelo": false,
+   "revision": 30,
+   "carga": {
+    "S1": "horno",
+    "S2": "horno"
+   }
+  },
+  {
+   "caso": "ramal_20_publica",
+   "motivo": "Desenlace",
+   "t": 1350.1,
+   "grupos": 13,
+   "vuelo": false,
+   "revision": 26,
+   "carga": {
+    "S1": "horno",
+    "S2": "horno"
+   }
+  },
+  {
+   "caso": "ramal_20_silencio",
+   "motivo": "Desenlace",
+   "t": 1200.0,
+   "grupos": 13,
+   "vuelo": false,
+   "revision": 25,
+   "carga": {
+    "S1": "corral",
+    "S2": "corral"
+   }
+  },
+  {
+   "caso": "ramal_15_privada",
+   "motivo": "Dos en carga",
+   "t": 972.6667,
+   "grupos": 13,
+   "vuelo": false,
+   "revision": 28,
+   "carga": {
+    "S1": "mula",
+    "S2": "mula"
+   }
+  },
+  {
+   "caso": "ramal_15_privada",
+   "motivo": "Uno de dos entregado",
+   "t": 1066.9667,
+   "grupos": 13,
+   "vuelo": false,
+   "revision": 29,
+   "carga": {
+    "S1": "horno",
+    "S2": "mula"
+   }
+  },
+  {
+   "caso": "ramal_15_privada",
+   "motivo": "Desenlace",
+   "t": 1066.9667,
+   "grupos": 13,
+   "vuelo": false,
+   "revision": 30,
+   "carga": {
+    "S1": "horno",
+    "S2": "horno"
+   }
+  },
+  {
+   "caso": "ramal_15_publica",
+   "motivo": "Desenlace",
+   "t": 1054.1667,
+   "grupos": 13,
+   "vuelo": false,
+   "revision": 26,
+   "carga": {
+    "S1": "horno",
+    "S2": "horno"
+   }
+  },
+  {
+   "caso": "ramal_15_silencio",
+   "motivo": "Desenlace",
+   "t": 900.0,
+   "grupos": 13,
+   "vuelo": false,
+   "revision": 25,
+   "carga": {
+    "S1": "corral",
+    "S2": "corral"
+   }
+  },
+  {
+   "caso": "ramal_25_privada",
+   "motivo": "Dos en carga",
+   "t": 1572.6667,
+   "grupos": 13,
+   "vuelo": false,
+   "revision": 29,
+   "carga": {
+    "S1": "mula",
+    "S2": "mula"
+   }
+  },
+  {
+   "caso": "ramal_25_privada",
+   "motivo": "Uno de dos entregado",
+   "t": 1666.9667,
+   "grupos": 13,
+   "vuelo": false,
+   "revision": 30,
+   "carga": {
+    "S1": "horno",
+    "S2": "mula"
+   }
+  },
+  {
+   "caso": "ramal_25_privada",
+   "motivo": "Desenlace",
+   "t": 1666.9667,
+   "grupos": 13,
+   "vuelo": false,
+   "revision": 31,
+   "carga": {
+    "S1": "horno",
+    "S2": "horno"
+   }
+  },
+  {
+   "caso": "ramal_25_publica",
+   "motivo": "Desenlace",
+   "t": 1660.55,
+   "grupos": 13,
+   "vuelo": false,
+   "revision": 27,
+   "carga": {
+    "S1": "horno",
+    "S2": "horno"
+   }
+  },
+  {
+   "caso": "ramal_25_silencio",
+   "motivo": "Desenlace",
+   "t": 1500.0,
+   "grupos": 13,
+   "vuelo": false,
+   "revision": 25,
+   "carga": {
+    "S1": "corral",
+    "S2": "corral"
+   }
+  },
+  {
+   "caso": "libre_20_privada",
+   "motivo": "Dos en carga",
+   "t": 1272.6667,
+   "grupos": 34,
+   "vuelo": false,
+   "revision": 26,
+   "carga": {
+    "S1": "mula",
+    "S2": "mula"
+   }
+  },
+  {
+   "caso": "libre_20_privada",
+   "motivo": "Uno de dos entregado",
+   "t": 1366.9667,
+   "grupos": 34,
+   "vuelo": false,
+   "revision": 27,
+   "carga": {
+    "S1": "horno",
+    "S2": "mula"
+   }
+  },
+  {
+   "caso": "libre_20_privada",
+   "motivo": "Desenlace",
+   "t": 1366.9667,
+   "grupos": 34,
+   "vuelo": false,
+   "revision": 28,
+   "carga": {
+    "S1": "horno",
+    "S2": "horno"
+   }
+  },
+  {
+   "caso": "libre_20_publica",
+   "motivo": "Desenlace",
+   "t": 1350.0667,
+   "grupos": 34,
+   "vuelo": false,
+   "revision": 24,
+   "carga": {
+    "S1": "horno",
+    "S2": "horno"
+   }
+  },
+  {
+   "caso": "libre_20_silencio",
+   "motivo": "Desenlace",
+   "t": 1200.0,
+   "grupos": 34,
+   "vuelo": false,
+   "revision": 23,
+   "carga": {
+    "S1": "corral",
+    "S2": "corral"
+   }
+  },
+  {
+   "caso": "libre_15_privada",
+   "motivo": "Dos en carga",
+   "t": 972.6667,
+   "grupos": 34,
+   "vuelo": false,
+   "revision": 26,
+   "carga": {
+    "S1": "mula",
+    "S2": "mula"
+   }
+  },
+  {
+   "caso": "libre_15_privada",
+   "motivo": "Uno de dos entregado",
+   "t": 1066.9667,
+   "grupos": 34,
+   "vuelo": false,
+   "revision": 27,
+   "carga": {
+    "S1": "horno",
+    "S2": "mula"
+   }
+  },
+  {
+   "caso": "libre_15_privada",
+   "motivo": "Desenlace",
+   "t": 1066.9667,
+   "grupos": 34,
+   "vuelo": false,
+   "revision": 28,
+   "carga": {
+    "S1": "horno",
+    "S2": "horno"
+   }
+  },
+  {
+   "caso": "libre_15_publica",
+   "motivo": "Desenlace",
+   "t": 1054.1333,
+   "grupos": 34,
+   "vuelo": false,
+   "revision": 24,
+   "carga": {
+    "S1": "horno",
+    "S2": "horno"
+   }
+  },
+  {
+   "caso": "libre_15_silencio",
+   "motivo": "Desenlace",
+   "t": 900.0,
+   "grupos": 34,
+   "vuelo": false,
+   "revision": 23,
+   "carga": {
+    "S1": "corral",
+    "S2": "corral"
+   }
+  },
+  {
+   "caso": "libre_25_privada",
+   "motivo": "Dos en carga",
+   "t": 1572.6667,
+   "grupos": 34,
+   "vuelo": false,
+   "revision": 27,
+   "carga": {
+    "S1": "mula",
+    "S2": "mula"
+   }
+  },
+  {
+   "caso": "libre_25_privada",
+   "motivo": "Uno de dos entregado",
+   "t": 1666.9667,
+   "grupos": 34,
+   "vuelo": false,
+   "revision": 28,
+   "carga": {
+    "S1": "horno",
+    "S2": "mula"
+   }
+  },
+  {
+   "caso": "libre_25_privada",
+   "motivo": "Desenlace",
+   "t": 1666.9667,
+   "grupos": 34,
+   "vuelo": false,
+   "revision": 29,
+   "carga": {
+    "S1": "horno",
+    "S2": "horno"
+   }
+  },
+  {
+   "caso": "libre_25_publica",
+   "motivo": "Desenlace",
+   "t": 1660.5167,
+   "grupos": 34,
+   "vuelo": false,
+   "revision": 25,
+   "carga": {
+    "S1": "horno",
+    "S2": "horno"
+   }
+  },
+  {
+   "caso": "libre_25_silencio",
+   "motivo": "Desenlace",
+   "t": 1500.0,
+   "grupos": 34,
+   "vuelo": false,
+   "revision": 23,
+   "carga": {
+    "S1": "corral",
+    "S2": "corral"
+   }
+  }
+ ],
+ "diarios": [
+  {
+   "titulo": "Los dos sacos",
+   "opciones": [
+    "Consultar el mapa",
+    "Cerrar el cuaderno",
+    "Consultar el Fuero · El aro"
+   ],
+   "detalle": "×\nCUADERNO DE ELVIRA · DÍA 1\nLos dos sacos\n\nDel Trigo al Azogue · Otoño de 1300\n\nHe visto\nOcho sacos salieron del horno.\nSeis llegaron al molino.\nAl cotejar las dos cuentas quedan dos sin entregar.\nLas huellas remontan Barbacana hacia la puerta del Azogue.\nDos sacos del corral llevaban la espiga partida de Inés.\nEl rastro seguía a la mula de Martín.\nEn la inspección faltaba el aro. Lope ya dio cuenta de ello.\nEl encargo de Yúsuf precede al viaje.\nMe han dicho\nA Inés le faltan dos sacos. Mi hermano Martín respondía del porte.\nDomingo paró la molienda por decisión propia.\nSancha vio a Martín apartar dos sacos.\nMartín los dejó en prenda de un viaje que debía a Sol.\nSol acepta un viaje por la prenda.\nLope pide pruebas sobre la carga, aparte del aro.\nMe falta\nLope escucha la queja pública en el Azogue.\nPuedo ofrecer un viaje a Sol en la Plaza de España a cambio de la prenda.\nTambién puedo callar hasta mañana en Descanso.\nLa recua\n\nSaco 1 · corral\nSaco 2 · corral\n\nInés promete adelanto si vuelven los dos sacos\n\n1\nConsultar el mapa\n2\nCerrar el cuaderno\nFuentes históricas\n\nLectura opcional de una copia de principios del siglo XVI. Lo que leas aquí queda fuera del testimonio de Elvira.\n\n§\nConsultar el Fuero · El aro",
+   "mensaje": "",
+   "aviso": "",
+   "caso": "ramal_20_silencio",
+   "revision": 24
+  },
+  {
+   "titulo": "Los dos sacos",
+   "opciones": [
+    "Consultar el mapa",
+    "Cerrar el cuaderno",
+    "Consultar el Fuero · El aro"
+   ],
+   "detalle": "×\nCUADERNO DE ELVIRA · DÍA 1\nLos dos sacos\n\nDel Trigo al Azogue · Otoño de 1300\n\nHe visto\nOcho sacos salieron del horno.\nSeis llegaron al molino.\nAl cotejar las dos cuentas quedan dos sin entregar.\nLas huellas remontan Barbacana hacia la puerta del Azogue.\nDos sacos del corral llevaban la espiga partida de Inés.\nEl rastro seguía a la mula de Martín.\nEn la inspección faltaba el aro. Lope ya dio cuenta de ello.\nEl encargo de Yúsuf precede al viaje.\nMe han dicho\nA Inés le faltan dos sacos. Mi hermano Martín respondía del porte.\nDomingo paró la molienda por decisión propia.\nSancha vio a Martín apartar dos sacos.\nMartín los dejó en prenda de un viaje que debía a Sol.\nSol acepta un viaje por la prenda.\nLope pide pruebas sobre la carga, aparte del aro.\nMe falta\nLope escucha la queja pública en el Azogue.\nPuedo ofrecer un viaje a Sol en la Plaza de España a cambio de la prenda.\nTambién puedo callar hasta mañana en Descanso.\nLa recua\n\nSaco 1 · corral\nSaco 2 · corral\n\nInés promete adelanto si vuelven los dos sacos\n\n1\nConsultar el mapa\n2\nCerrar el cuaderno\nFuentes históricas\n\nLectura opcional de una copia de principios del siglo XVI. Lo que leas aquí queda fuera del testimonio de Elvira.\n\n§\nConsultar el Fuero · El aro",
+   "mensaje": "",
+   "aviso": "",
+   "caso": "ramal_15_silencio",
+   "revision": 24
+  },
+  {
+   "titulo": "Los dos sacos",
+   "opciones": [
+    "Consultar el mapa",
+    "Cerrar el cuaderno",
+    "Consultar el Fuero · El aro"
+   ],
+   "detalle": "×\nCUADERNO DE ELVIRA · DÍA 1\nLos dos sacos\n\nDel Trigo al Azogue · Otoño de 1300\n\nHe visto\nOcho sacos salieron del horno.\nSeis llegaron al molino.\nAl cotejar las dos cuentas quedan dos sin entregar.\nLas huellas remontan Barbacana hacia la puerta del Azogue.\nDos sacos del corral llevaban la espiga partida de Inés.\nEl rastro seguía a la mula de Martín.\nEn la inspección faltaba el aro. Lope ya dio cuenta de ello.\nEl encargo de Yúsuf precede al viaje.\nMe han dicho\nA Inés le faltan dos sacos. Mi hermano Martín respondía del porte.\nDomingo paró la molienda por decisión propia.\nSancha vio a Martín apartar dos sacos.\nMartín los dejó en prenda de un viaje que debía a Sol.\nSol acepta un viaje por la prenda.\nLope pide pruebas sobre la carga, aparte del aro.\nMe falta\nLope escucha la queja pública en el Azogue.\nPuedo ofrecer un viaje a Sol en la Plaza de España a cambio de la prenda.\nTambién puedo callar hasta mañana en Descanso.\nLa recua\n\nSaco 1 · corral\nSaco 2 · corral\n\nInés promete adelanto si vuelven los dos sacos\n\n1\nConsultar el mapa\n2\nCerrar el cuaderno\nFuentes históricas\n\nLectura opcional de una copia de principios del siglo XVI. Lo que leas aquí queda fuera del testimonio de Elvira.\n\n§\nConsultar el Fuero · El aro",
+   "mensaje": "",
+   "aviso": "",
+   "caso": "ramal_25_silencio",
+   "revision": 24
+  },
+  {
+   "titulo": "Los dos sacos",
+   "opciones": [
+    "Consultar el mapa",
+    "Cerrar el cuaderno",
+    "Consultar el Fuero · El aro"
+   ],
+   "detalle": "×\nCUADERNO DE ELVIRA · DÍA 1\nLos dos sacos\n\nDel Trigo al Azogue · Otoño de 1300\n\nHe visto\nOcho sacos salieron del horno.\nSeis llegaron al molino.\nAl cotejar las dos cuentas quedan dos sin entregar.\nLas huellas remontan Barbacana hacia la puerta del Azogue.\nDos sacos del corral llevaban la espiga partida de Inés.\nEl rastro seguía a la mula de Martín.\nEn la inspección faltaba el aro. Lope ya dio cuenta de ello.\nEl encargo de Yúsuf precede al viaje.\nMe han dicho\nA Inés le faltan dos sacos. Mi hermano Martín respondía del porte.\nDomingo paró la molienda por decisión propia.\nSancha vio a Martín apartar dos sacos.\nMartín los dejó en prenda de un viaje que debía a Sol.\nSol acepta un viaje por la prenda.\nLope pide pruebas sobre la carga, aparte del aro.\nMe falta\nLope escucha la queja pública en el Azogue.\nPuedo ofrecer un viaje a Sol en la Plaza de España a cambio de la prenda.\nTambién puedo callar hasta mañana en Descanso.\nLa recua\n\nSaco 1 · corral\nSaco 2 · corral\n\nInés promete adelanto si vuelven los dos sacos\n\n1\nConsultar el mapa\n2\nCerrar el cuaderno\nFuentes históricas\n\nLectura opcional de una copia de principios del siglo XVI. Lo que leas aquí queda fuera del testimonio de Elvira.\n\n§\nConsultar el Fuero · El aro",
+   "mensaje": "",
+   "aviso": "",
+   "caso": "libre_20_silencio",
+   "revision": 22
+  },
+  {
+   "titulo": "Los dos sacos",
+   "opciones": [
+    "Consultar el mapa",
+    "Cerrar el cuaderno",
+    "Consultar el Fuero · El aro"
+   ],
+   "detalle": "×\nCUADERNO DE ELVIRA · DÍA 1\nLos dos sacos\n\nDel Trigo al Azogue · Otoño de 1300\n\nHe visto\nOcho sacos salieron del horno.\nSeis llegaron al molino.\nAl cotejar las dos cuentas quedan dos sin entregar.\nLas huellas remontan Barbacana hacia la puerta del Azogue.\nDos sacos del corral llevaban la espiga partida de Inés.\nEl rastro seguía a la mula de Martín.\nEn la inspección faltaba el aro. Lope ya dio cuenta de ello.\nEl encargo de Yúsuf precede al viaje.\nMe han dicho\nA Inés le faltan dos sacos. Mi hermano Martín respondía del porte.\nDomingo paró la molienda por decisión propia.\nSancha vio a Martín apartar dos sacos.\nMartín los dejó en prenda de un viaje que debía a Sol.\nSol acepta un viaje por la prenda.\nLope pide pruebas sobre la carga, aparte del aro.\nMe falta\nLope escucha la queja pública en el Azogue.\nPuedo ofrecer un viaje a Sol en la Plaza de España a cambio de la prenda.\nTambién puedo callar hasta mañana en Descanso.\nLa recua\n\nSaco 1 · corral\nSaco 2 · corral\n\nInés promete adelanto si vuelven los dos sacos\n\n1\nConsultar el mapa\n2\nCerrar el cuaderno\nFuentes históricas\n\nLectura opcional de una copia de principios del siglo XVI. Lo que leas aquí queda fuera del testimonio de Elvira.\n\n§\nConsultar el Fuero · El aro",
+   "mensaje": "",
+   "aviso": "",
+   "caso": "libre_15_silencio",
+   "revision": 22
+  },
+  {
+   "titulo": "Los dos sacos",
+   "opciones": [
+    "Consultar el mapa",
+    "Cerrar el cuaderno",
+    "Consultar el Fuero · El aro"
+   ],
+   "detalle": "×\nCUADERNO DE ELVIRA · DÍA 1\nLos dos sacos\n\nDel Trigo al Azogue · Otoño de 1300\n\nHe visto\nOcho sacos salieron del horno.\nSeis llegaron al molino.\nAl cotejar las dos cuentas quedan dos sin entregar.\nLas huellas remontan Barbacana hacia la puerta del Azogue.\nDos sacos del corral llevaban la espiga partida de Inés.\nEl rastro seguía a la mula de Martín.\nEn la inspección faltaba el aro. Lope ya dio cuenta de ello.\nEl encargo de Yúsuf precede al viaje.\nMe han dicho\nA Inés le faltan dos sacos. Mi hermano Martín respondía del porte.\nDomingo paró la molienda por decisión propia.\nSancha vio a Martín apartar dos sacos.\nMartín los dejó en prenda de un viaje que debía a Sol.\nSol acepta un viaje por la prenda.\nLope pide pruebas sobre la carga, aparte del aro.\nMe falta\nLope escucha la queja pública en el Azogue.\nPuedo ofrecer un viaje a Sol en la Plaza de España a cambio de la prenda.\nTambién puedo callar hasta mañana en Descanso.\nLa recua\n\nSaco 1 · corral\nSaco 2 · corral\n\nInés promete adelanto si vuelven los dos sacos\n\n1\nConsultar el mapa\n2\nCerrar el cuaderno\nFuentes históricas\n\nLectura opcional de una copia de principios del siglo XVI. Lo que leas aquí queda fuera del testimonio de Elvira.\n\n§\nConsultar el Fuero · El aro",
+   "mensaje": "",
+   "aviso": "",
+   "caso": "libre_25_silencio",
+   "revision": 22
+  }
+ ],
+ "tramos": [
+  {
+   "caso": "ramal_20_privada",
+   "via": "aproximación",
+   "persona": null,
+   "inicio": [
+    51.507176312359185,
+    -16.711751560795417
+   ],
+   "m": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "inicioT": 1200,
+   "finT": 1204.7167,
+   "p": [
+    58.50056805625534,
+    -18.01212188026324
+   ],
+   "animal": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "objetivo": [
+    58.6,
+    -18
+   ],
+   "pasos": 283,
+   "distancia": 7.4715,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.1002,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "sol"
+   ],
+   "hilo": 13
+  },
+  {
+   "caso": "ramal_20_privada",
+   "via": "aproximación",
+   "persona": null,
+   "inicio": [
+    58.50056805625534,
+    -18.01212188026324
+   ],
+   "m": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "inicioT": 1204.7167,
+   "finT": 1209.4333,
+   "p": [
+    51.50537839996672,
+    -16.71067747858508
+   ],
+   "animal": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "objetivo": [
+    51.41639926600155,
+    -16.657528807451314
+   ],
+   "pasos": 283,
+   "distancia": 7.4735,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.1036,
+   "aviso": "Fin del recorrido.",
+   "cerca": [],
+   "hilo": 13
+  },
+  {
+   "caso": "ramal_20_privada",
+   "via": "main",
+   "persona": null,
+   "inicio": [
+    51.50537839996672,
+    -16.71067747858508
+   ],
+   "m": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "inicioT": 1209.4333,
+   "finT": 1272.6667,
+   "p": [
+    8.665498221948681,
+    71.7790784556573
+   ],
+   "animal": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "objetivo": [
+    8.578705171928139,
+    71.83472919675592
+   ],
+   "pasos": 3794,
+   "distancia": 103.9614,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.1031,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "corral"
+   ],
+   "hilo": 13
+  },
+  {
+   "caso": "ramal_20_privada",
+   "via": "main",
+   "persona": null,
+   "inicio": [
+    8.665498221948681,
+    71.7790784556573
+   ],
+   "m": [
+    10.391222425087193,
+    70.67256321640302
+   ],
+   "inicioT": 1272.6667,
+   "finT": 1365.4833,
+   "p": [
+    28.907044446093487,
+    -39.29117251760233
+   ],
+   "animal": [
+    30.8081602615604,
+    -38.24970685858191
+   ],
+   "objetivo": [
+    28.818745366912996,
+    -39.33914835064394
+   ],
+   "pasos": 5569,
+   "distancia": 137.1027,
+   "mula": 131.3189,
+   "carga": 137.1027,
+   "salto": 0.0247,
+   "error": 0.1005,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "mula"
+   ],
+   "hilo": 13
+  },
+  {
+   "caso": "ramal_20_privada",
+   "via": "aproximación",
+   "persona": null,
+   "inicio": [
+    28.907044446093487,
+    -39.29117251760233
+   ],
+   "m": [
+    30.8081602615604,
+    -38.24970685858191
+   ],
+   "inicioT": 1365.4833,
+   "finT": 1366.9667,
+   "p": [
+    27.09939598887284,
+    -38.54123625693003
+   ],
+   "animal": [
+    29.23735812329796,
+    -38.575017358081354
+   ],
+   "objetivo": [
+    27,
+    -38.5
+   ],
+   "pasos": 89,
+   "distancia": 1.957,
+   "mula": 1.6256,
+   "carga": 1.957,
+   "salto": 0.0247,
+   "error": 0.1076,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "ines",
+    "mula"
+   ],
+   "hilo": 13
+  },
+  {
+   "caso": "ramal_20_publica",
+   "via": "main",
+   "persona": null,
+   "inicio": [
+    51.507176312359185,
+    -16.711751560795417
+   ],
+   "m": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "inicioT": 1200,
+   "finT": 1264.45,
+   "p": [
+    6.9785768225942,
+    72.86071823117668
+   ],
+   "animal": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "objetivo": [
+    6.895073936735859,
+    72.91425958719657
+   ],
+   "pasos": 3867,
+   "distancia": 105.9665,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.0992,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "lope"
+   ],
+   "hilo": 13
+  },
+  {
+   "caso": "ramal_20_publica",
+   "via": "espera",
+   "persona": "lope",
+   "inicio": [
+    6.9785768225942,
+    72.86071823117668
+   ],
+   "m": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "inicioT": 1264.45,
+   "finT": 1264.45,
+   "p": [
+    6.9785768225942,
+    72.86071823117668
+   ],
+   "animal": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "objetivo": null,
+   "pasos": 0,
+   "distancia": 0,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0,
+   "error": 0,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "lope"
+   ],
+   "hilo": 13
+  },
+  {
+   "caso": "ramal_20_publica",
+   "via": "main",
+   "persona": null,
+   "inicio": [
+    6.9785768225942,
+    72.86071823117668
+   ],
+   "m": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "inicioT": 1264.45,
+   "finT": 1348.6833,
+   "p": [
+    28.941937819851162,
+    -39.34728653555081
+   ],
+   "animal": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "objetivo": [
+    28.818745366912996,
+    -39.33914835064394
+   ],
+   "pasos": 5054,
+   "distancia": 138.6178,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.1235,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "mula"
+   ],
+   "hilo": 13
+  },
+  {
+   "caso": "ramal_20_publica",
+   "via": "aproximación",
+   "persona": null,
+   "inicio": [
+    28.941937819851162,
+    -39.34728653555081
+   ],
+   "m": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "inicioT": 1348.6833,
+   "finT": 1350.1,
+   "p": [
+    27.087217726680862,
+    -38.538053950400794
+   ],
+   "animal": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "objetivo": [
+    27,
+    -38.5
+   ],
+   "pasos": 85,
+   "distancia": 2.0236,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.0952,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "ines",
+    "mula"
+   ],
+   "hilo": 13
+  },
+  {
+   "caso": "ramal_15_privada",
+   "via": "aproximación",
+   "persona": null,
+   "inicio": [
+    51.507176312359185,
+    -16.711751560795417
+   ],
+   "m": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "inicioT": 900,
+   "finT": 904.7167,
+   "p": [
+    58.50056805625534,
+    -18.01212188026324
+   ],
+   "animal": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "objetivo": [
+    58.6,
+    -18
+   ],
+   "pasos": 283,
+   "distancia": 7.4715,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.1002,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "sol"
+   ],
+   "hilo": 13
+  },
+  {
+   "caso": "ramal_15_privada",
+   "via": "aproximación",
+   "persona": null,
+   "inicio": [
+    58.50056805625534,
+    -18.01212188026324
+   ],
+   "m": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "inicioT": 904.7167,
+   "finT": 909.4333,
+   "p": [
+    51.50537839996672,
+    -16.71067747858508
+   ],
+   "animal": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "objetivo": [
+    51.41639926600155,
+    -16.657528807451314
+   ],
+   "pasos": 283,
+   "distancia": 7.4735,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.1036,
+   "aviso": "Fin del recorrido.",
+   "cerca": [],
+   "hilo": 13
+  },
+  {
+   "caso": "ramal_15_privada",
+   "via": "main",
+   "persona": null,
+   "inicio": [
+    51.50537839996672,
+    -16.71067747858508
+   ],
+   "m": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "inicioT": 909.4333,
+   "finT": 972.6667,
+   "p": [
+    8.665498221948681,
+    71.7790784556573
+   ],
+   "animal": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "objetivo": [
+    8.578705171928139,
+    71.83472919675592
+   ],
+   "pasos": 3794,
+   "distancia": 103.9614,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.1031,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "corral"
+   ],
+   "hilo": 13
+  },
+  {
+   "caso": "ramal_15_privada",
+   "via": "main",
+   "persona": null,
+   "inicio": [
+    8.665498221948681,
+    71.7790784556573
+   ],
+   "m": [
+    10.391222425087193,
+    70.67256321640302
+   ],
+   "inicioT": 972.6667,
+   "finT": 1065.4833,
+   "p": [
+    28.907044446093487,
+    -39.29117251760233
+   ],
+   "animal": [
+    30.8081602615604,
+    -38.24970685858191
+   ],
+   "objetivo": [
+    28.818745366912996,
+    -39.33914835064394
+   ],
+   "pasos": 5569,
+   "distancia": 137.1027,
+   "mula": 131.3189,
+   "carga": 137.1027,
+   "salto": 0.0247,
+   "error": 0.1005,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "mula"
+   ],
+   "hilo": 13
+  },
+  {
+   "caso": "ramal_15_privada",
+   "via": "aproximación",
+   "persona": null,
+   "inicio": [
+    28.907044446093487,
+    -39.29117251760233
+   ],
+   "m": [
+    30.8081602615604,
+    -38.24970685858191
+   ],
+   "inicioT": 1065.4833,
+   "finT": 1066.9667,
+   "p": [
+    27.09939598887284,
+    -38.54123625693003
+   ],
+   "animal": [
+    29.23735812329796,
+    -38.575017358081354
+   ],
+   "objetivo": [
+    27,
+    -38.5
+   ],
+   "pasos": 89,
+   "distancia": 1.957,
+   "mula": 1.6256,
+   "carga": 1.957,
+   "salto": 0.0247,
+   "error": 0.1076,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "ines",
+    "mula"
+   ],
+   "hilo": 13
+  },
+  {
+   "caso": "ramal_15_publica",
+   "via": "main",
+   "persona": null,
+   "inicio": [
+    51.507176312359185,
+    -16.711751560795417
+   ],
+   "m": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "inicioT": 900,
+   "finT": 964.45,
+   "p": [
+    6.9785768225942,
+    72.86071823117668
+   ],
+   "animal": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "objetivo": [
+    6.895073936735859,
+    72.91425958719657
+   ],
+   "pasos": 3867,
+   "distancia": 105.9665,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.0992,
+   "aviso": "Fin del recorrido.",
+   "cerca": [],
+   "hilo": 13
+  },
+  {
+   "caso": "ramal_15_publica",
+   "via": "espera",
+   "persona": "lope",
+   "inicio": [
+    6.9785768225942,
+    72.86071823117668
+   ],
+   "m": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "inicioT": 964.45,
+   "finT": 968.5167,
+   "p": [
+    6.9785768225942,
+    72.86071823117668
+   ],
+   "animal": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "objetivo": null,
+   "pasos": 244,
+   "distancia": 0,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0,
+   "error": 0,
+   "aviso": "",
+   "cerca": [
+    "lope"
+   ],
+   "hilo": 13
+  },
+  {
+   "caso": "ramal_15_publica",
+   "via": "main",
+   "persona": null,
+   "inicio": [
+    6.9785768225942,
+    72.86071823117668
+   ],
+   "m": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "inicioT": 968.5167,
+   "finT": 1052.75,
+   "p": [
+    28.941937819851162,
+    -39.34728653555081
+   ],
+   "animal": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "objetivo": [
+    28.818745366912996,
+    -39.33914835064394
+   ],
+   "pasos": 5054,
+   "distancia": 138.6178,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.1235,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "mula"
+   ],
+   "hilo": 13
+  },
+  {
+   "caso": "ramal_15_publica",
+   "via": "aproximación",
+   "persona": null,
+   "inicio": [
+    28.941937819851162,
+    -39.34728653555081
+   ],
+   "m": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "inicioT": 1052.75,
+   "finT": 1054.1667,
+   "p": [
+    27.087217726680862,
+    -38.538053950400794
+   ],
+   "animal": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "objetivo": [
+    27,
+    -38.5
+   ],
+   "pasos": 85,
+   "distancia": 2.0236,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.0952,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "ines",
+    "mula"
+   ],
+   "hilo": 13
+  },
+  {
+   "caso": "ramal_25_privada",
+   "via": "aproximación",
+   "persona": null,
+   "inicio": [
+    51.507176312359185,
+    -16.711751560795417
+   ],
+   "m": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "inicioT": 1500,
+   "finT": 1504.7167,
+   "p": [
+    58.50056805625534,
+    -18.01212188026324
+   ],
+   "animal": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "objetivo": [
+    58.6,
+    -18
+   ],
+   "pasos": 283,
+   "distancia": 7.4715,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.1002,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "sol"
+   ],
+   "hilo": 13
+  },
+  {
+   "caso": "ramal_25_privada",
+   "via": "aproximación",
+   "persona": null,
+   "inicio": [
+    58.50056805625534,
+    -18.01212188026324
+   ],
+   "m": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "inicioT": 1504.7167,
+   "finT": 1509.4333,
+   "p": [
+    51.50537839996672,
+    -16.71067747858508
+   ],
+   "animal": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "objetivo": [
+    51.41639926600155,
+    -16.657528807451314
+   ],
+   "pasos": 283,
+   "distancia": 7.4735,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.1036,
+   "aviso": "Fin del recorrido.",
+   "cerca": [],
+   "hilo": 13
+  },
+  {
+   "caso": "ramal_25_privada",
+   "via": "main",
+   "persona": null,
+   "inicio": [
+    51.50537839996672,
+    -16.71067747858508
+   ],
+   "m": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "inicioT": 1509.4333,
+   "finT": 1572.6667,
+   "p": [
+    8.665498221948681,
+    71.7790784556573
+   ],
+   "animal": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "objetivo": [
+    8.578705171928139,
+    71.83472919675592
+   ],
+   "pasos": 3794,
+   "distancia": 103.9614,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.1031,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "corral"
+   ],
+   "hilo": 13
+  },
+  {
+   "caso": "ramal_25_privada",
+   "via": "main",
+   "persona": null,
+   "inicio": [
+    8.665498221948681,
+    71.7790784556573
+   ],
+   "m": [
+    10.391222425087193,
+    70.67256321640302
+   ],
+   "inicioT": 1572.6667,
+   "finT": 1665.4833,
+   "p": [
+    28.907044446093487,
+    -39.29117251760233
+   ],
+   "animal": [
+    30.8081602615604,
+    -38.24970685858191
+   ],
+   "objetivo": [
+    28.818745366912996,
+    -39.33914835064394
+   ],
+   "pasos": 5569,
+   "distancia": 137.1027,
+   "mula": 131.3189,
+   "carga": 137.1027,
+   "salto": 0.0247,
+   "error": 0.1005,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "mula"
+   ],
+   "hilo": 13
+  },
+  {
+   "caso": "ramal_25_privada",
+   "via": "aproximación",
+   "persona": null,
+   "inicio": [
+    28.907044446093487,
+    -39.29117251760233
+   ],
+   "m": [
+    30.8081602615604,
+    -38.24970685858191
+   ],
+   "inicioT": 1665.4833,
+   "finT": 1666.9667,
+   "p": [
+    27.09939598887284,
+    -38.54123625693003
+   ],
+   "animal": [
+    29.23735812329796,
+    -38.575017358081354
+   ],
+   "objetivo": [
+    27,
+    -38.5
+   ],
+   "pasos": 89,
+   "distancia": 1.957,
+   "mula": 1.6256,
+   "carga": 1.957,
+   "salto": 0.0247,
+   "error": 0.1076,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "ines",
+    "mula"
+   ],
+   "hilo": 13
+  },
+  {
+   "caso": "ramal_25_publica",
+   "via": "main",
+   "persona": null,
+   "inicio": [
+    51.507176312359185,
+    -16.711751560795417
+   ],
+   "m": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "inicioT": 1500,
+   "finT": 1564.45,
+   "p": [
+    6.9785768225942,
+    72.86071823117668
+   ],
+   "animal": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "objetivo": [
+    6.895073936735859,
+    72.91425958719657
+   ],
+   "pasos": 3867,
+   "distancia": 105.9665,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.0992,
+   "aviso": "Fin del recorrido.",
+   "cerca": [],
+   "hilo": 13
+  },
+  {
+   "caso": "ramal_25_publica",
+   "via": "espera",
+   "persona": "lope",
+   "inicio": [
+    6.9785768225942,
+    72.86071823117668
+   ],
+   "m": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "inicioT": 1564.45,
+   "finT": 1574.9,
+   "p": [
+    6.9785768225942,
+    72.86071823117668
+   ],
+   "animal": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "objetivo": null,
+   "pasos": 627,
+   "distancia": 0,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0,
+   "error": 0,
+   "aviso": "",
+   "cerca": [
+    "lope"
+   ],
+   "hilo": 13
+  },
+  {
+   "caso": "ramal_25_publica",
+   "via": "main",
+   "persona": null,
+   "inicio": [
+    6.9785768225942,
+    72.86071823117668
+   ],
+   "m": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "inicioT": 1574.9,
+   "finT": 1659.1333,
+   "p": [
+    28.941937819851162,
+    -39.34728653555081
+   ],
+   "animal": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "objetivo": [
+    28.818745366912996,
+    -39.33914835064394
+   ],
+   "pasos": 5054,
+   "distancia": 138.6178,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.1235,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "mula"
+   ],
+   "hilo": 13
+  },
+  {
+   "caso": "ramal_25_publica",
+   "via": "aproximación",
+   "persona": null,
+   "inicio": [
+    28.941937819851162,
+    -39.34728653555081
+   ],
+   "m": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "inicioT": 1659.1333,
+   "finT": 1660.55,
+   "p": [
+    27.087217726680862,
+    -38.538053950400794
+   ],
+   "animal": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "objetivo": [
+    27,
+    -38.5
+   ],
+   "pasos": 85,
+   "distancia": 2.0236,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.0952,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "ines",
+    "mula"
+   ],
+   "hilo": 13
+  },
+  {
+   "caso": "libre_20_privada",
+   "via": "aproximación",
+   "persona": null,
+   "inicio": [
+    51.5071303085705,
+    -16.71172408243855
+   ],
+   "m": [
+    31,
+    -36.8
+   ],
+   "inicioT": 1200,
+   "finT": 1204.7167,
+   "p": [
+    58.50053433474596,
+    -18.012125991224014
+   ],
+   "animal": [
+    31,
+    -36.8
+   ],
+   "objetivo": [
+    58.6,
+    -18
+   ],
+   "pasos": 283,
+   "distancia": 7.4715,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.1002,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "sol"
+   ],
+   "hilo": 34
+  },
+  {
+   "caso": "libre_20_privada",
+   "via": "aproximación",
+   "persona": null,
+   "inicio": [
+    58.50053433474596,
+    -18.012125991224014
+   ],
+   "m": [
+    31,
+    -36.8
+   ],
+   "inicioT": 1204.7167,
+   "finT": 1209.4333,
+   "p": [
+    51.50535985753324,
+    -16.71066640311769
+   ],
+   "animal": [
+    31,
+    -36.8
+   ],
+   "objetivo": [
+    51.41639926600155,
+    -16.657528807451314
+   ],
+   "pasos": 283,
+   "distancia": 7.4735,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.1036,
+   "aviso": "Fin del recorrido.",
+   "cerca": [],
+   "hilo": 34
+  },
+  {
+   "caso": "libre_20_privada",
+   "via": "main",
+   "persona": null,
+   "inicio": [
+    51.50535985753324,
+    -16.71066640311769
+   ],
+   "m": [
+    31,
+    -36.8
+   ],
+   "inicioT": 1209.4333,
+   "finT": 1272.6667,
+   "p": [
+    8.665490760805724,
+    71.77908323965907
+   ],
+   "animal": [
+    31,
+    -36.8
+   ],
+   "objetivo": [
+    8.578705171928139,
+    71.83472919675592
+   ],
+   "pasos": 3794,
+   "distancia": 103.9614,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.1031,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "corral"
+   ],
+   "hilo": 34
+  },
+  {
+   "caso": "libre_20_privada",
+   "via": "main",
+   "persona": null,
+   "inicio": [
+    8.665490760805724,
+    71.77908323965907
+   ],
+   "m": [
+    10.391214963940412,
+    70.67256800039883
+   ],
+   "inicioT": 1272.6667,
+   "finT": 1365.4833,
+   "p": [
+    28.907049939113975,
+    -39.291169533061186
+   ],
+   "animal": [
+    30.808167467642598,
+    -38.249702911351136
+   ],
+   "objetivo": [
+    28.818745366912996,
+    -39.33914835064394
+   ],
+   "pasos": 5569,
+   "distancia": 137.1027,
+   "mula": 131.3753,
+   "carga": 137.1027,
+   "salto": 0.0247,
+   "error": 0.1005,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "grano",
+    "mula"
+   ],
+   "hilo": 34
+  },
+  {
+   "caso": "libre_20_privada",
+   "via": "aproximación",
+   "persona": null,
+   "inicio": [
+    28.907049939113975,
+    -39.291169533061186
+   ],
+   "m": [
+    30.808167467642598,
+    -38.249702911351136
+   ],
+   "inicioT": 1365.4833,
+   "finT": 1366.9667,
+   "p": [
+    27.09939868172697,
+    -38.541237099771685
+   ],
+   "animal": [
+    29.23736181686486,
+    -38.57501576729207
+   ],
+   "objetivo": [
+    27,
+    -38.5
+   ],
+   "pasos": 89,
+   "distancia": 1.957,
+   "mula": 1.6256,
+   "carga": 1.957,
+   "salto": 0.0247,
+   "error": 0.1076,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "ines",
+    "grano",
+    "mula"
+   ],
+   "hilo": 34
+  },
+  {
+   "caso": "libre_20_publica",
+   "via": "main",
+   "persona": null,
+   "inicio": [
+    51.5071303085705,
+    -16.71172408243855
+   ],
+   "m": [
+    31,
+    -36.8
+   ],
+   "inicioT": 1200,
+   "finT": 1264.45,
+   "p": [
+    6.978558441563606,
+    72.86073001694065
+   ],
+   "animal": [
+    31,
+    -36.8
+   ],
+   "objetivo": [
+    6.895073936735859,
+    72.91425958719657
+   ],
+   "pasos": 3867,
+   "distancia": 105.9665,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.0992,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "lope"
+   ],
+   "hilo": 34
+  },
+  {
+   "caso": "libre_20_publica",
+   "via": "espera",
+   "persona": "lope",
+   "inicio": [
+    6.978558441563606,
+    72.86073001694065
+   ],
+   "m": [
+    31,
+    -36.8
+   ],
+   "inicioT": 1264.45,
+   "finT": 1264.45,
+   "p": [
+    6.978558441563606,
+    72.86073001694065
+   ],
+   "animal": [
+    31,
+    -36.8
+   ],
+   "objetivo": null,
+   "pasos": 0,
+   "distancia": 0,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0,
+   "error": 0,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "lope"
+   ],
+   "hilo": 34
+  },
+  {
+   "caso": "libre_20_publica",
+   "via": "main",
+   "persona": null,
+   "inicio": [
+    6.978558441563606,
+    72.86073001694065
+   ],
+   "m": [
+    31,
+    -36.8
+   ],
+   "inicioT": 1264.45,
+   "finT": 1348.6833,
+   "p": [
+    28.910012851486027,
+    -39.28955968400642
+   ],
+   "animal": [
+    31,
+    -36.8
+   ],
+   "objetivo": [
+    28.818745366912996,
+    -39.33914835064394
+   ],
+   "pasos": 5054,
+   "distancia": 138.6071,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.1039,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "grano"
+   ],
+   "hilo": 34
+  },
+  {
+   "caso": "libre_20_publica",
+   "via": "aproximación",
+   "persona": null,
+   "inicio": [
+    28.910012851486027,
+    -39.28955968400642
+   ],
+   "m": [
+    31,
+    -36.8
+   ],
+   "inicioT": 1348.6833,
+   "finT": 1350.0667,
+   "p": [
+    27.089711072537344,
+    -38.53708469606858
+   ],
+   "animal": [
+    31,
+    -36.8
+   ],
+   "objetivo": [
+    27,
+    -38.5
+   ],
+   "pasos": 83,
+   "distancia": 1.9697,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.0971,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "ines",
+    "grano"
+   ],
+   "hilo": 34
+  },
+  {
+   "caso": "libre_15_privada",
+   "via": "aproximación",
+   "persona": null,
+   "inicio": [
+    51.5071303085705,
+    -16.71172408243855
+   ],
+   "m": [
+    31,
+    -36.8
+   ],
+   "inicioT": 900,
+   "finT": 904.7167,
+   "p": [
+    58.50053433474596,
+    -18.012125991224014
+   ],
+   "animal": [
+    31,
+    -36.8
+   ],
+   "objetivo": [
+    58.6,
+    -18
+   ],
+   "pasos": 283,
+   "distancia": 7.4715,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.1002,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "sol"
+   ],
+   "hilo": 34
+  },
+  {
+   "caso": "libre_15_privada",
+   "via": "aproximación",
+   "persona": null,
+   "inicio": [
+    58.50053433474596,
+    -18.012125991224014
+   ],
+   "m": [
+    31,
+    -36.8
+   ],
+   "inicioT": 904.7167,
+   "finT": 909.4333,
+   "p": [
+    51.50535985753324,
+    -16.71066640311769
+   ],
+   "animal": [
+    31,
+    -36.8
+   ],
+   "objetivo": [
+    51.41639926600155,
+    -16.657528807451314
+   ],
+   "pasos": 283,
+   "distancia": 7.4735,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.1036,
+   "aviso": "Fin del recorrido.",
+   "cerca": [],
+   "hilo": 34
+  },
+  {
+   "caso": "libre_15_privada",
+   "via": "main",
+   "persona": null,
+   "inicio": [
+    51.50535985753324,
+    -16.71066640311769
+   ],
+   "m": [
+    31,
+    -36.8
+   ],
+   "inicioT": 909.4333,
+   "finT": 972.6667,
+   "p": [
+    8.665490760805724,
+    71.77908323965907
+   ],
+   "animal": [
+    31,
+    -36.8
+   ],
+   "objetivo": [
+    8.578705171928139,
+    71.83472919675592
+   ],
+   "pasos": 3794,
+   "distancia": 103.9614,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.1031,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "corral"
+   ],
+   "hilo": 34
+  },
+  {
+   "caso": "libre_15_privada",
+   "via": "main",
+   "persona": null,
+   "inicio": [
+    8.665490760805724,
+    71.77908323965907
+   ],
+   "m": [
+    10.391214963940412,
+    70.67256800039883
+   ],
+   "inicioT": 972.6667,
+   "finT": 1065.4833,
+   "p": [
+    28.907049939113975,
+    -39.291169533061186
+   ],
+   "animal": [
+    30.808167467642598,
+    -38.249702911351136
+   ],
+   "objetivo": [
+    28.818745366912996,
+    -39.33914835064394
+   ],
+   "pasos": 5569,
+   "distancia": 137.1027,
+   "mula": 131.3753,
+   "carga": 137.1027,
+   "salto": 0.0247,
+   "error": 0.1005,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "grano",
+    "mula"
+   ],
+   "hilo": 34
+  },
+  {
+   "caso": "libre_15_privada",
+   "via": "aproximación",
+   "persona": null,
+   "inicio": [
+    28.907049939113975,
+    -39.291169533061186
+   ],
+   "m": [
+    30.808167467642598,
+    -38.249702911351136
+   ],
+   "inicioT": 1065.4833,
+   "finT": 1066.9667,
+   "p": [
+    27.09939868172697,
+    -38.541237099771685
+   ],
+   "animal": [
+    29.23736181686486,
+    -38.57501576729207
+   ],
+   "objetivo": [
+    27,
+    -38.5
+   ],
+   "pasos": 89,
+   "distancia": 1.957,
+   "mula": 1.6256,
+   "carga": 1.957,
+   "salto": 0.0247,
+   "error": 0.1076,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "ines",
+    "grano",
+    "mula"
+   ],
+   "hilo": 34
+  },
+  {
+   "caso": "libre_15_publica",
+   "via": "main",
+   "persona": null,
+   "inicio": [
+    51.5071303085705,
+    -16.71172408243855
+   ],
+   "m": [
+    31,
+    -36.8
+   ],
+   "inicioT": 900,
+   "finT": 964.45,
+   "p": [
+    6.978558441563606,
+    72.86073001694065
+   ],
+   "animal": [
+    31,
+    -36.8
+   ],
+   "objetivo": [
+    6.895073936735859,
+    72.91425958719657
+   ],
+   "pasos": 3867,
+   "distancia": 105.9665,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.0992,
+   "aviso": "Fin del recorrido.",
+   "cerca": [],
+   "hilo": 34
+  },
+  {
+   "caso": "libre_15_publica",
+   "via": "espera",
+   "persona": "lope",
+   "inicio": [
+    6.978558441563606,
+    72.86073001694065
+   ],
+   "m": [
+    31,
+    -36.8
+   ],
+   "inicioT": 964.45,
+   "finT": 968.5167,
+   "p": [
+    6.978558441563606,
+    72.86073001694065
+   ],
+   "animal": [
+    31,
+    -36.8
+   ],
+   "objetivo": null,
+   "pasos": 244,
+   "distancia": 0,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0,
+   "error": 0,
+   "aviso": "",
+   "cerca": [
+    "lope"
+   ],
+   "hilo": 34
+  },
+  {
+   "caso": "libre_15_publica",
+   "via": "main",
+   "persona": null,
+   "inicio": [
+    6.978558441563606,
+    72.86073001694065
+   ],
+   "m": [
+    31,
+    -36.8
+   ],
+   "inicioT": 968.5167,
+   "finT": 1052.75,
+   "p": [
+    28.910012851486027,
+    -39.28955968400642
+   ],
+   "animal": [
+    31,
+    -36.8
+   ],
+   "objetivo": [
+    28.818745366912996,
+    -39.33914835064394
+   ],
+   "pasos": 5054,
+   "distancia": 138.6071,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.1039,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "grano"
+   ],
+   "hilo": 34
+  },
+  {
+   "caso": "libre_15_publica",
+   "via": "aproximación",
+   "persona": null,
+   "inicio": [
+    28.910012851486027,
+    -39.28955968400642
+   ],
+   "m": [
+    31,
+    -36.8
+   ],
+   "inicioT": 1052.75,
+   "finT": 1054.1333,
+   "p": [
+    27.089711072537344,
+    -38.53708469606858
+   ],
+   "animal": [
+    31,
+    -36.8
+   ],
+   "objetivo": [
+    27,
+    -38.5
+   ],
+   "pasos": 83,
+   "distancia": 1.9697,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.0971,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "ines",
+    "grano"
+   ],
+   "hilo": 34
+  },
+  {
+   "caso": "libre_25_privada",
+   "via": "aproximación",
+   "persona": null,
+   "inicio": [
+    51.5071303085705,
+    -16.71172408243855
+   ],
+   "m": [
+    31,
+    -36.8
+   ],
+   "inicioT": 1500,
+   "finT": 1504.7167,
+   "p": [
+    58.50053433474596,
+    -18.012125991224014
+   ],
+   "animal": [
+    31,
+    -36.8
+   ],
+   "objetivo": [
+    58.6,
+    -18
+   ],
+   "pasos": 283,
+   "distancia": 7.4715,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.1002,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "sol"
+   ],
+   "hilo": 34
+  },
+  {
+   "caso": "libre_25_privada",
+   "via": "aproximación",
+   "persona": null,
+   "inicio": [
+    58.50053433474596,
+    -18.012125991224014
+   ],
+   "m": [
+    31,
+    -36.8
+   ],
+   "inicioT": 1504.7167,
+   "finT": 1509.4333,
+   "p": [
+    51.50535985753324,
+    -16.71066640311769
+   ],
+   "animal": [
+    31,
+    -36.8
+   ],
+   "objetivo": [
+    51.41639926600155,
+    -16.657528807451314
+   ],
+   "pasos": 283,
+   "distancia": 7.4735,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.1036,
+   "aviso": "Fin del recorrido.",
+   "cerca": [],
+   "hilo": 34
+  },
+  {
+   "caso": "libre_25_privada",
+   "via": "main",
+   "persona": null,
+   "inicio": [
+    51.50535985753324,
+    -16.71066640311769
+   ],
+   "m": [
+    31,
+    -36.8
+   ],
+   "inicioT": 1509.4333,
+   "finT": 1572.6667,
+   "p": [
+    8.665490760805724,
+    71.77908323965907
+   ],
+   "animal": [
+    31,
+    -36.8
+   ],
+   "objetivo": [
+    8.578705171928139,
+    71.83472919675592
+   ],
+   "pasos": 3794,
+   "distancia": 103.9614,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.1031,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "corral"
+   ],
+   "hilo": 34
+  },
+  {
+   "caso": "libre_25_privada",
+   "via": "main",
+   "persona": null,
+   "inicio": [
+    8.665490760805724,
+    71.77908323965907
+   ],
+   "m": [
+    10.391214963940412,
+    70.67256800039883
+   ],
+   "inicioT": 1572.6667,
+   "finT": 1665.4833,
+   "p": [
+    28.907049939113975,
+    -39.291169533061186
+   ],
+   "animal": [
+    30.808167467642598,
+    -38.249702911351136
+   ],
+   "objetivo": [
+    28.818745366912996,
+    -39.33914835064394
+   ],
+   "pasos": 5569,
+   "distancia": 137.1027,
+   "mula": 131.3753,
+   "carga": 137.1027,
+   "salto": 0.0247,
+   "error": 0.1005,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "grano",
+    "mula"
+   ],
+   "hilo": 34
+  },
+  {
+   "caso": "libre_25_privada",
+   "via": "aproximación",
+   "persona": null,
+   "inicio": [
+    28.907049939113975,
+    -39.291169533061186
+   ],
+   "m": [
+    30.808167467642598,
+    -38.249702911351136
+   ],
+   "inicioT": 1665.4833,
+   "finT": 1666.9667,
+   "p": [
+    27.09939868172697,
+    -38.541237099771685
+   ],
+   "animal": [
+    29.23736181686486,
+    -38.57501576729207
+   ],
+   "objetivo": [
+    27,
+    -38.5
+   ],
+   "pasos": 89,
+   "distancia": 1.957,
+   "mula": 1.6256,
+   "carga": 1.957,
+   "salto": 0.0247,
+   "error": 0.1076,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "ines",
+    "grano",
+    "mula"
+   ],
+   "hilo": 34
+  },
+  {
+   "caso": "libre_25_publica",
+   "via": "main",
+   "persona": null,
+   "inicio": [
+    51.5071303085705,
+    -16.71172408243855
+   ],
+   "m": [
+    31,
+    -36.8
+   ],
+   "inicioT": 1500,
+   "finT": 1564.45,
+   "p": [
+    6.978558441563606,
+    72.86073001694065
+   ],
+   "animal": [
+    31,
+    -36.8
+   ],
+   "objetivo": [
+    6.895073936735859,
+    72.91425958719657
+   ],
+   "pasos": 3867,
+   "distancia": 105.9665,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.0992,
+   "aviso": "Fin del recorrido.",
+   "cerca": [],
+   "hilo": 34
+  },
+  {
+   "caso": "libre_25_publica",
+   "via": "espera",
+   "persona": "lope",
+   "inicio": [
+    6.978558441563606,
+    72.86073001694065
+   ],
+   "m": [
+    31,
+    -36.8
+   ],
+   "inicioT": 1564.45,
+   "finT": 1574.9,
+   "p": [
+    6.978558441563606,
+    72.86073001694065
+   ],
+   "animal": [
+    31,
+    -36.8
+   ],
+   "objetivo": null,
+   "pasos": 627,
+   "distancia": 0,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0,
+   "error": 0,
+   "aviso": "",
+   "cerca": [
+    "lope"
+   ],
+   "hilo": 34
+  },
+  {
+   "caso": "libre_25_publica",
+   "via": "main",
+   "persona": null,
+   "inicio": [
+    6.978558441563606,
+    72.86073001694065
+   ],
+   "m": [
+    31,
+    -36.8
+   ],
+   "inicioT": 1574.9,
+   "finT": 1659.1333,
+   "p": [
+    28.910012851486027,
+    -39.28955968400642
+   ],
+   "animal": [
+    31,
+    -36.8
+   ],
+   "objetivo": [
+    28.818745366912996,
+    -39.33914835064394
+   ],
+   "pasos": 5054,
+   "distancia": 138.6071,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.1039,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "grano"
+   ],
+   "hilo": 34
+  },
+  {
+   "caso": "libre_25_publica",
+   "via": "aproximación",
+   "persona": null,
+   "inicio": [
+    28.910012851486027,
+    -39.28955968400642
+   ],
+   "m": [
+    31,
+    -36.8
+   ],
+   "inicioT": 1659.1333,
+   "finT": 1660.5167,
+   "p": [
+    27.089711072537344,
+    -38.53708469606858
+   ],
+   "animal": [
+    31,
+    -36.8
+   ],
+   "objetivo": [
+    27,
+    -38.5
+   ],
+   "pasos": 83,
+   "distancia": 1.9697,
+   "mula": 0,
+   "carga": 0,
+   "salto": 0.0275,
+   "error": 0.0971,
+   "aviso": "Fin del recorrido.",
+   "cerca": [
+    "ines",
+    "grano"
+   ],
+   "hilo": 34
+  }
+ ],
+ "gpu": "ANGLE (Mesa, llvmpipe (LLVM 19.1.7 256 bits), OpenGL ES 3.2)",
+ "modelos": 43,
+ "opciones": {
+  "eco": false,
+  "porte": true,
+  "scale": 1,
+  "cars": false,
+  "trees": true,
+  "light": true,
+  "debug": false,
+  "names": true,
+  "traces": false,
+  "ortho": false,
+  "gentle": false,
+  "eye": false,
+  "sound": false,
+  "size": 1,
+  "limit": false,
+  "mapPhoto": false,
+  "keys": {
+   "hide": "KeyU",
+   "up": "KeyW",
+   "down": "KeyS",
+   "left": "KeyA",
+   "right": "KeyD",
+   "run": "ShiftLeft",
+   "use": "KeyE",
+   "lead": "KeyR",
+   "map": "KeyM",
+   "book": "KeyJ",
+   "rest": "KeyT",
+   "eye": "KeyV",
+   "settings": "KeyH"
+  }
+ },
+ "resolucion": [
+  960,
+  540
+ ],
+ "resultados": [
+  {
+   "caso": "ramal_20_privada",
+   "diferencias": {
+    "xy_elvira": 3.647813202225933e-05,
+    "xy_mula": 4.533167945381325e-05,
+    "minuto": 0,
+    "pasos": 0
+   },
+   "dia": 2,
+   "minuto": 540,
+   "resolucion": "privada",
+   "trabajo": null,
+   "adelanto": "porte perdido",
+   "deuda": {
+    "martin": 0,
+    "elvira": 1,
+    "acreedor": "sol"
+   },
+   "sacos": {
+    "S1": "horno",
+    "S2": "horno"
+   },
+   "pan": 12,
+   "cola": 2,
+   "abierto": true,
+   "oferta": "Un viaje pendiente para Sol",
+   "horario": "07:00–17:00",
+   "carga": 0,
+   "p": [
+    27.09939598887284,
+    -38.54123625693003
+   ],
+   "m": [
+    29.23735812329796,
+    -38.575017358081354
+   ],
+   "ramal": false
+  },
+  {
+   "caso": "ramal_20_publica",
+   "diferencias": {
+    "xy_elvira": 4.9343700726928534e-05,
+    "xy_mula": 6.527154026029796e-05,
+    "minuto": 2.1827872842550278e-11,
+    "pasos": 0
+   },
+   "dia": 2,
+   "minuto": 580.2555000000218,
+   "resolucion": "publica",
+   "trabajo": "Porte de Inés con adelanto cobrado",
+   "adelanto": "cobrado",
+   "deuda": {
+    "martin": 1,
+    "elvira": 0,
+    "acreedor": "sol"
+   },
+   "sacos": {
+    "S1": "horno",
+    "S2": "horno"
+   },
+   "pan": 14,
+   "cola": 1,
+   "abierto": true,
+   "oferta": "Porte de Inés con adelanto cobrado",
+   "horario": "06:00–18:00",
+   "carga": 0,
+   "p": [
+    27.087217726680862,
+    -38.538053950400794
+   ],
+   "m": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "ramal": false
+  },
+  {
+   "caso": "ramal_20_silencio",
+   "diferencias": {
+    "xy_elvira": 5.3920875993730765e-05,
+    "xy_mula": 6.527154026029796e-05,
+    "minuto": 0,
+    "pasos": 0
+   },
+   "dia": 2,
+   "minuto": 540,
+   "resolucion": "silencio",
+   "trabajo": null,
+   "adelanto": "cancelado",
+   "deuda": {
+    "martin": 1,
+    "elvira": 0,
+    "acreedor": "sol"
+   },
+   "sacos": {
+    "S1": "corral",
+    "S2": "corral"
+   },
+   "pan": 3,
+   "cola": 7,
+   "abierto": true,
+   "oferta": "Martín busca un porte para mañana",
+   "horario": "08:30–11:00",
+   "carga": 0,
+   "p": [
+    51.507176312359185,
+    -16.711751560795417
+   ],
+   "m": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "ramal": false
+  },
+  {
+   "caso": "ramal_15_privada",
+   "diferencias": {
+    "xy_elvira": 3.647813202225933e-05,
+    "xy_mula": 4.533167945381325e-05,
+    "minuto": 0,
+    "pasos": 0
+   },
+   "dia": 2,
+   "minuto": 540,
+   "resolucion": "privada",
+   "trabajo": null,
+   "adelanto": "porte perdido",
+   "deuda": {
+    "martin": 0,
+    "elvira": 1,
+    "acreedor": "sol"
+   },
+   "sacos": {
+    "S1": "horno",
+    "S2": "horno"
+   },
+   "pan": 12,
+   "cola": 2,
+   "abierto": true,
+   "oferta": "Un viaje pendiente para Sol",
+   "horario": "07:00–17:00",
+   "carga": 0,
+   "p": [
+    27.09939598887284,
+    -38.54123625693003
+   ],
+   "m": [
+    29.23735812329796,
+    -38.575017358081354
+   ],
+   "ramal": false
+  },
+  {
+   "caso": "ramal_15_publica",
+   "diferencias": {
+    "xy_elvira": 4.9343700726928534e-05,
+    "xy_mula": 6.527154026029796e-05,
+    "minuto": 2.1827872842550278e-11,
+    "pasos": 0
+   },
+   "dia": 2,
+   "minuto": 580.2555000000218,
+   "resolucion": "publica",
+   "trabajo": "Porte de Inés con adelanto cobrado",
+   "adelanto": "cobrado",
+   "deuda": {
+    "martin": 1,
+    "elvira": 0,
+    "acreedor": "sol"
+   },
+   "sacos": {
+    "S1": "horno",
+    "S2": "horno"
+   },
+   "pan": 14,
+   "cola": 1,
+   "abierto": true,
+   "oferta": "Porte de Inés con adelanto cobrado",
+   "horario": "06:00–18:00",
+   "carga": 0,
+   "p": [
+    27.087217726680862,
+    -38.538053950400794
+   ],
+   "m": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "ramal": false
+  },
+  {
+   "caso": "ramal_15_silencio",
+   "diferencias": {
+    "xy_elvira": 5.3920875993730765e-05,
+    "xy_mula": 6.527154026029796e-05,
+    "minuto": 0,
+    "pasos": 0
+   },
+   "dia": 2,
+   "minuto": 540,
+   "resolucion": "silencio",
+   "trabajo": null,
+   "adelanto": "cancelado",
+   "deuda": {
+    "martin": 1,
+    "elvira": 0,
+    "acreedor": "sol"
+   },
+   "sacos": {
+    "S1": "corral",
+    "S2": "corral"
+   },
+   "pan": 3,
+   "cola": 7,
+   "abierto": true,
+   "oferta": "Martín busca un porte para mañana",
+   "horario": "08:30–11:00",
+   "carga": 0,
+   "p": [
+    51.507176312359185,
+    -16.711751560795417
+   ],
+   "m": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "ramal": false
+  },
+  {
+   "caso": "ramal_25_privada",
+   "diferencias": {
+    "xy_elvira": 3.647813202225933e-05,
+    "xy_mula": 4.533167945381325e-05,
+    "minuto": 0,
+    "pasos": 0
+   },
+   "dia": 3,
+   "minuto": 540,
+   "resolucion": "privada",
+   "trabajo": null,
+   "adelanto": "porte perdido",
+   "deuda": {
+    "martin": 0,
+    "elvira": 1,
+    "acreedor": "sol"
+   },
+   "sacos": {
+    "S1": "horno",
+    "S2": "horno"
+   },
+   "pan": 12,
+   "cola": 2,
+   "abierto": true,
+   "oferta": "Un viaje pendiente para Sol",
+   "horario": "07:00–17:00",
+   "carga": 0,
+   "p": [
+    27.09939598887284,
+    -38.54123625693003
+   ],
+   "m": [
+    29.23735812329796,
+    -38.575017358081354
+   ],
+   "ramal": false
+  },
+  {
+   "caso": "ramal_25_publica",
+   "diferencias": {
+    "xy_elvira": 4.9343700726928534e-05,
+    "xy_mula": 6.527154026029796e-05,
+    "minuto": 2.1827872842550278e-11,
+    "pasos": 0
+   },
+   "dia": 3,
+   "minuto": 580.2555000000218,
+   "resolucion": "publica",
+   "trabajo": "Porte de Inés con adelanto cobrado",
+   "adelanto": "cobrado",
+   "deuda": {
+    "martin": 1,
+    "elvira": 0,
+    "acreedor": "sol"
+   },
+   "sacos": {
+    "S1": "horno",
+    "S2": "horno"
+   },
+   "pan": 14,
+   "cola": 1,
+   "abierto": true,
+   "oferta": "Porte de Inés con adelanto cobrado",
+   "horario": "06:00–18:00",
+   "carga": 0,
+   "p": [
+    27.087217726680862,
+    -38.538053950400794
+   ],
+   "m": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "ramal": false
+  },
+  {
+   "caso": "ramal_25_silencio",
+   "diferencias": {
+    "xy_elvira": 5.3920875993730765e-05,
+    "xy_mula": 6.527154026029796e-05,
+    "minuto": 0,
+    "pasos": 0
+   },
+   "dia": 2,
+   "minuto": 540,
+   "resolucion": "silencio",
+   "trabajo": null,
+   "adelanto": "cancelado",
+   "deuda": {
+    "martin": 1,
+    "elvira": 0,
+    "acreedor": "sol"
+   },
+   "sacos": {
+    "S1": "corral",
+    "S2": "corral"
+   },
+   "pan": 3,
+   "cola": 7,
+   "abierto": true,
+   "oferta": "Martín busca un porte para mañana",
+   "horario": "08:30–11:00",
+   "carga": 0,
+   "p": [
+    51.507176312359185,
+    -16.711751560795417
+   ],
+   "m": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "ramal": false
+  },
+  {
+   "caso": "libre_20_privada",
+   "diferencias": {
+    "xy_elvira": 3.712318551244819e-05,
+    "xy_mula": 4.131052297558357e-05,
+    "minuto": 0,
+    "pasos": 0
+   },
+   "dia": 2,
+   "minuto": 540,
+   "resolucion": "privada",
+   "trabajo": null,
+   "adelanto": "porte perdido",
+   "deuda": {
+    "martin": 0,
+    "elvira": 1,
+    "acreedor": "sol"
+   },
+   "sacos": {
+    "S1": "horno",
+    "S2": "horno"
+   },
+   "pan": 12,
+   "cola": 2,
+   "abierto": true,
+   "oferta": "Un viaje pendiente para Sol",
+   "horario": "07:00–17:00",
+   "carga": 0,
+   "p": [
+    27.09939868172697,
+    -38.541237099771685
+   ],
+   "m": [
+    29.23736181686486,
+    -38.57501576729207
+   ],
+   "ramal": false
+  },
+  {
+   "caso": "libre_20_publica",
+   "diferencias": {
+    "xy_elvira": 1.888945208673697e-05,
+    "xy_mula": 0.0,
+    "minuto": 3.333335519073444e-05,
+    "pasos": 0
+   },
+   "dia": 2,
+   "minuto": 580.2398333333551,
+   "resolucion": "publica",
+   "trabajo": "Porte de Inés con adelanto cobrado",
+   "adelanto": "cobrado",
+   "deuda": {
+    "martin": 1,
+    "elvira": 0,
+    "acreedor": "sol"
+   },
+   "sacos": {
+    "S1": "horno",
+    "S2": "horno"
+   },
+   "pan": 14,
+   "cola": 1,
+   "abierto": true,
+   "oferta": "Porte de Inés con adelanto cobrado",
+   "horario": "06:00–18:00",
+   "carga": 0,
+   "p": [
+    27.089711072537344,
+    -38.53708469606858
+   ],
+   "m": [
+    31,
+    -36.8
+   ],
+   "ramal": false
+  },
+  {
+   "caso": "libre_20_silencio",
+   "diferencias": {
+    "xy_elvira": 3.871141036374377e-05,
+    "xy_mula": 0.0,
+    "minuto": 0,
+    "pasos": 0
+   },
+   "dia": 2,
+   "minuto": 540,
+   "resolucion": "silencio",
+   "trabajo": null,
+   "adelanto": "cancelado",
+   "deuda": {
+    "martin": 1,
+    "elvira": 0,
+    "acreedor": "sol"
+   },
+   "sacos": {
+    "S1": "corral",
+    "S2": "corral"
+   },
+   "pan": 3,
+   "cola": 7,
+   "abierto": true,
+   "oferta": "Martín busca un porte para mañana",
+   "horario": "08:30–11:00",
+   "carga": 0,
+   "p": [
+    51.5071303085705,
+    -16.71172408243855
+   ],
+   "m": [
+    31,
+    -36.8
+   ],
+   "ramal": false
+  },
+  {
+   "caso": "libre_15_privada",
+   "diferencias": {
+    "xy_elvira": 3.712318551244819e-05,
+    "xy_mula": 4.131052297558357e-05,
+    "minuto": 0,
+    "pasos": 0
+   },
+   "dia": 2,
+   "minuto": 540,
+   "resolucion": "privada",
+   "trabajo": null,
+   "adelanto": "porte perdido",
+   "deuda": {
+    "martin": 0,
+    "elvira": 1,
+    "acreedor": "sol"
+   },
+   "sacos": {
+    "S1": "horno",
+    "S2": "horno"
+   },
+   "pan": 12,
+   "cola": 2,
+   "abierto": true,
+   "oferta": "Un viaje pendiente para Sol",
+   "horario": "07:00–17:00",
+   "carga": 0,
+   "p": [
+    27.09939868172697,
+    -38.541237099771685
+   ],
+   "m": [
+    29.23736181686486,
+    -38.57501576729207
+   ],
+   "ramal": false
+  },
+  {
+   "caso": "libre_15_publica",
+   "diferencias": {
+    "xy_elvira": 1.888945208673697e-05,
+    "xy_mula": 0.0,
+    "minuto": 3.333335519073444e-05,
+    "pasos": 0
+   },
+   "dia": 2,
+   "minuto": 580.2398333333551,
+   "resolucion": "publica",
+   "trabajo": "Porte de Inés con adelanto cobrado",
+   "adelanto": "cobrado",
+   "deuda": {
+    "martin": 1,
+    "elvira": 0,
+    "acreedor": "sol"
+   },
+   "sacos": {
+    "S1": "horno",
+    "S2": "horno"
+   },
+   "pan": 14,
+   "cola": 1,
+   "abierto": true,
+   "oferta": "Porte de Inés con adelanto cobrado",
+   "horario": "06:00–18:00",
+   "carga": 0,
+   "p": [
+    27.089711072537344,
+    -38.53708469606858
+   ],
+   "m": [
+    31,
+    -36.8
+   ],
+   "ramal": false
+  },
+  {
+   "caso": "libre_15_silencio",
+   "diferencias": {
+    "xy_elvira": 3.871141036374377e-05,
+    "xy_mula": 0.0,
+    "minuto": 0,
+    "pasos": 0
+   },
+   "dia": 2,
+   "minuto": 540,
+   "resolucion": "silencio",
+   "trabajo": null,
+   "adelanto": "cancelado",
+   "deuda": {
+    "martin": 1,
+    "elvira": 0,
+    "acreedor": "sol"
+   },
+   "sacos": {
+    "S1": "corral",
+    "S2": "corral"
+   },
+   "pan": 3,
+   "cola": 7,
+   "abierto": true,
+   "oferta": "Martín busca un porte para mañana",
+   "horario": "08:30–11:00",
+   "carga": 0,
+   "p": [
+    51.5071303085705,
+    -16.71172408243855
+   ],
+   "m": [
+    31,
+    -36.8
+   ],
+   "ramal": false
+  },
+  {
+   "caso": "libre_25_privada",
+   "diferencias": {
+    "xy_elvira": 3.712318551244819e-05,
+    "xy_mula": 4.131052297558357e-05,
+    "minuto": 0,
+    "pasos": 0
+   },
+   "dia": 3,
+   "minuto": 540,
+   "resolucion": "privada",
+   "trabajo": null,
+   "adelanto": "porte perdido",
+   "deuda": {
+    "martin": 0,
+    "elvira": 1,
+    "acreedor": "sol"
+   },
+   "sacos": {
+    "S1": "horno",
+    "S2": "horno"
+   },
+   "pan": 12,
+   "cola": 2,
+   "abierto": true,
+   "oferta": "Un viaje pendiente para Sol",
+   "horario": "07:00–17:00",
+   "carga": 0,
+   "p": [
+    27.09939868172697,
+    -38.541237099771685
+   ],
+   "m": [
+    29.23736181686486,
+    -38.57501576729207
+   ],
+   "ramal": false
+  },
+  {
+   "caso": "libre_25_publica",
+   "diferencias": {
+    "xy_elvira": 1.888945208673697e-05,
+    "xy_mula": 0.0,
+    "minuto": 3.333335519073444e-05,
+    "pasos": 0
+   },
+   "dia": 3,
+   "minuto": 580.2398333333551,
+   "resolucion": "publica",
+   "trabajo": "Porte de Inés con adelanto cobrado",
+   "adelanto": "cobrado",
+   "deuda": {
+    "martin": 1,
+    "elvira": 0,
+    "acreedor": "sol"
+   },
+   "sacos": {
+    "S1": "horno",
+    "S2": "horno"
+   },
+   "pan": 14,
+   "cola": 1,
+   "abierto": true,
+   "oferta": "Porte de Inés con adelanto cobrado",
+   "horario": "06:00–18:00",
+   "carga": 0,
+   "p": [
+    27.089711072537344,
+    -38.53708469606858
+   ],
+   "m": [
+    31,
+    -36.8
+   ],
+   "ramal": false
+  },
+  {
+   "caso": "libre_25_silencio",
+   "diferencias": {
+    "xy_elvira": 3.871141036374377e-05,
+    "xy_mula": 0.0,
+    "minuto": 0,
+    "pasos": 0
+   },
+   "dia": 2,
+   "minuto": 540,
+   "resolucion": "silencio",
+   "trabajo": null,
+   "adelanto": "cancelado",
+   "deuda": {
+    "martin": 1,
+    "elvira": 0,
+    "acreedor": "sol"
+   },
+   "sacos": {
+    "S1": "corral",
+    "S2": "corral"
+   },
+   "pan": 3,
+   "cola": 7,
+   "abierto": true,
+   "oferta": "Martín busca un porte para mañana",
+   "horario": "08:30–11:00",
+   "carga": 0,
+   "p": [
+    51.5071303085705,
+    -16.71172408243855
+   ],
+   "m": [
+    31,
+    -36.8
+   ],
+   "ramal": false
+  }
+ ],
+ "archivosImportados": {
+  "ramal_20.json": "bd1ef860cb30c6064c00bb5b863c98793b59920882b5de5537ad991d9d55d947",
+  "ramal_15.json": "e7b403a0d121d224258499fd6c5014f68553a8f38273c95884665bb904875cdf",
+  "ramal_25.json": "5f031dbc07e1c7f63bd38cb3b2c3fcf392f5bcae4146658f2a482840ff5b2acb",
+  "libre_20.json": "58662d4c809595b105d114d22c57cf4ab228ab9664829eec66947f39fc360baa",
+  "libre_15.json": "1ca955c3bcffd3cfcf028c69c5f03479b7cf90e9d936ba3f351b45efe492b596",
+  "libre_25.json": "1586f46252171bbe8a4f76f980a9a6b7c9dc3947cf3dc61b930d44dd6ee6f19b"
+ },
+ "reuniones": [
+  {
+   "caso": "ramal_20_privada",
+   "antes": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "despues": [
+    10.391222425087193,
+    70.67256321640302
+   ],
+   "distancia_m": 112.2313
+  },
+  {
+   "caso": "ramal_15_privada",
+   "antes": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "despues": [
+    10.391222425087193,
+    70.67256321640302
+   ],
+   "distancia_m": 112.2313
+  },
+  {
+   "caso": "ramal_25_privada",
+   "antes": [
+    26.763051844039865,
+    -40.35814406106525
+   ],
+   "despues": [
+    10.391222425087193,
+    70.67256321640302
+   ],
+   "distancia_m": 112.2313
+  },
+  {
+   "caso": "libre_20_privada",
+   "antes": [
+    31,
+    -36.8
+   ],
+   "despues": [
+    10.391214963940412,
+    70.67256800039883
+   ],
+   "distancia_m": 109.4307
+  },
+  {
+   "caso": "libre_15_privada",
+   "antes": [
+    31,
+    -36.8
+   ],
+   "despues": [
+    10.391214963940412,
+    70.67256800039883
+   ],
+   "distancia_m": 109.4307
+  },
+  {
+   "caso": "libre_25_privada",
+   "antes": [
+    31,
+    -36.8
+   ],
+   "despues": [
+    10.391214963940412,
+    70.67256800039883
+   ],
+   "distancia_m": 109.4307
+  }
+ ],
+ "duracion_porte": [
+  {
+   "accion": "cargarS1",
+   "pasos": 441
+  },
+  {
+   "accion": "cargarS2",
+   "pasos": 326
+  },
+  {
+   "accion": "descargarS1",
+   "pasos": 479
+  },
+  {
+   "accion": "descargarS2",
+   "pasos": 454
+  },
+  {
+   "accion": "cargarS1",
+   "pasos": 437
+  },
+  {
+   "accion": "cargarS2",
+   "pasos": 326
+  },
+  {
+   "accion": "descargarS1",
+   "pasos": 479
+  },
+  {
+   "accion": "descargarS2",
+   "pasos": 469
+  },
+  {
+   "accion": "cargarS1",
+   "pasos": 437
+  },
+  {
+   "accion": "cargarS2",
+   "pasos": 326
+  },
+  {
+   "accion": "descargarS1",
+   "pasos": 479
+  },
+  {
+   "accion": "descargarS2",
+   "pasos": 469
+  },
+  {
+   "accion": "cargarS1",
+   "pasos": 437
+  },
+  {
+   "accion": "cargarS2",
+   "pasos": 326
+  },
+  {
+   "accion": "descargarS1",
+   "pasos": 479
+  },
+  {
+   "accion": "descargarS2",
+   "pasos": 454
+  },
+  {
+   "accion": "cargarS1",
+   "pasos": 437
+  },
+  {
+   "accion": "cargarS2",
+   "pasos": 326
+  },
+  {
+   "accion": "descargarS1",
+   "pasos": 479
+  },
+  {
+   "accion": "descargarS2",
+   "pasos": 469
+  },
+  {
+   "accion": "cargarS1",
+   "pasos": 437
+  },
+  {
+   "accion": "cargarS2",
+   "pasos": 326
+  },
+  {
+   "accion": "descargarS1",
+   "pasos": 479
+  },
+  {
+   "accion": "descargarS2",
+   "pasos": 469
+  }
+ ],
+ "puesto_cerrado": [
+  {
+   "titulo": "Puesto de Inés",
+   "opciones": [
+    "Con ayuda · Entregar el saco de la izquierda",
+    "Con ayuda · Entregar el saco de la derecha",
+    "Seguir andando"
+   ],
+   "detalle": "×\nLOS DOS SACOS / CONVERSACIÓN\nPuesto de Inés\n\nInés atiende de 06:00 a 19:00. La tablilla y el lugar de descarga siguen en el puesto.\n\n06:00–19:00 · 0 hogazas · 0 en la fila\n\n1\nCon ayuda · Entregar el saco de la izquierda\n2\nCon ayuda · Entregar el saco de la derecha\n↩\nSeguir andando",
+   "mensaje": "",
+   "aviso": "",
+   "caso": "ramal_20_privada"
+  },
+  {
+   "titulo": "Puesto de Inés",
+   "opciones": [
+    "Con ayuda · Entregar el saco de la derecha",
+    "Seguir andando"
+   ],
+   "detalle": "×\nLOS DOS SACOS / CONVERSACIÓN\nPuesto de Inés\n\nInés atiende de 06:00 a 19:00. La tablilla y el lugar de descarga siguen en el puesto.\n\n06:00–19:00 · 0 hogazas · 0 en la fila\n\n1\nCon ayuda · Entregar el saco de la derecha\n↩\nSeguir andando",
+   "mensaje": "",
+   "aviso": "",
+   "caso": "ramal_20_privada"
+  },
+  {
+   "titulo": "Puesto de Inés",
+   "opciones": [
+    "Con ayuda · Entregar el saco de la izquierda",
+    "Con ayuda · Entregar el saco de la derecha",
+    "Seguir andando"
+   ],
+   "detalle": "×\nLOS DOS SACOS / CONVERSACIÓN\nPuesto de Inés\n\nInés atiende de 06:00 a 19:00. La tablilla y el lugar de descarga siguen en el puesto.\n\n06:00–19:00 · 0 hogazas · 0 en la fila\n\n1\nCon ayuda · Entregar el saco de la izquierda\n2\nCon ayuda · Entregar el saco de la derecha\n↩\nSeguir andando",
+   "mensaje": "",
+   "aviso": "",
+   "caso": "libre_20_privada"
+  },
+  {
+   "titulo": "Puesto de Inés",
+   "opciones": [
+    "Con ayuda · Entregar el saco de la derecha",
+    "Seguir andando"
+   ],
+   "detalle": "×\nLOS DOS SACOS / CONVERSACIÓN\nPuesto de Inés\n\nInés atiende de 06:00 a 19:00. La tablilla y el lugar de descarga siguen en el puesto.\n\n06:00–19:00 · 0 hogazas · 0 en la fila\n\n1\nCon ayuda · Entregar el saco de la derecha\n↩\nSeguir andando",
+   "mensaje": "",
+   "aviso": "",
+   "caso": "libre_20_privada"
+  }
+ ],
+ "menu_nocturno": [
+  {
+   "titulo": "Descanso",
+   "opciones": [
+    "Esperar hasta las nueve de la noche",
+    "Descansar hasta las nueve sin cerrar el caso",
+    "Callar hasta mañana · Perder el adelanto",
+    "Pedir que te traigan la mula",
+    "Seguir andando"
+   ],
+   "detalle": "×\nTIEMPO Y RECUA\nDescanso\n\nDía 1 · 20:45. Puedes descansar sin tomar una decisión.\n\n1\nEsperar hasta las nueve de la noche\n2\nDescansar hasta las nueve sin cerrar el caso\n3\nCallar hasta mañana · Perder el adelanto\n4\nPedir que te traigan la mula\n↩\nSeguir andando",
+   "mensaje": "",
+   "aviso": ""
+  },
+  {
+   "titulo": "Descanso",
+   "opciones": [
+    "Esperar hasta las nueve de la noche",
+    "Descansar hasta las nueve sin cerrar el caso",
+    "Callar hasta mañana · Perder el adelanto",
+    "Pedir que te traigan la mula",
+    "Seguir andando"
+   ],
+   "detalle": "×\nTIEMPO Y RECUA\nDescanso\n\nDía 1 · 20:45. Puedes descansar sin tomar una decisión.\n\n1\nEsperar hasta las nueve de la noche\n2\nDescansar hasta las nueve sin cerrar el caso\n3\nCallar hasta mañana · Perder el adelanto\n4\nPedir que te traigan la mula\n↩\nSeguir andando",
+   "mensaje": "",
+   "aviso": ""
+  }
+ ],
+ "errores": [],
+ "capturasSHA": {
+  "08_Entrega_fuera_de_turno.jpg": "b746d93b1bf3d2f4c3d29deb393b178d0596b7e51ebd1710d926c25f751fc5bd"
+ }
+}

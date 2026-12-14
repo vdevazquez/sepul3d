@@ -1,0 +1,47 @@
+{
+  "sustituye_visual": [
+    799,
+    800,
+    801
+  ],
+  "sobre_parte": [],
+  "colision": "Huella DGC. Peldaños de acceso particular, sin entrada al interior.",
+  "lados_m": [
+    10.366,
+    9.045
+  ],
+  "planos_z_local_en_50_menos31": {
+    "799_y_800": [
+      [
+        0.107554,
+        0.415949,
+        84.919144
+      ],
+      [
+        -0.079734,
+        -0.496308,
+        99.405156
+      ]
+    ],
+    "801": [
+      [
+        -0.035491,
+        -0.428641,
+        93.898441
+      ],
+      [
+        0.044518,
+        0.435184,
+        87.096614
+      ]
+    ]
+  },
+  "limites": "Alzado provisional sin identificación comercial. Comprobar el quiebro entre 10 y 11, umbrales, vuelo, cableado y caída al extremo oriental de la plaza.",
+  "origen": "EPSG:25830 trasladado. Metros Blender, glTF (x,z,−y).",
+  "referencia": "DGC 40227, 0799–0801. PNOA LiDAR 13/09/2025. Datos geométricos de estudio. Contraste institucional en consulta privada. Ver LEEME.md.",
+  "malla": {
+    "triangulos": 31356,
+    "primitivas": 5,
+    "bytes": 2816872
+  }
+}

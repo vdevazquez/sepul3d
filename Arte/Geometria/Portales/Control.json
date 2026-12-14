@@ -1,0 +1,215 @@
+{
+  "direcciones": 70,
+  "encuentros": {
+    "aproximado": 50,
+    "pendiente": 16,
+    "interior o medianera": 3,
+    "sin cruce": 1
+  },
+  "en_cuatro_vias": {
+    "aproximado": 43,
+    "pendiente": 2,
+    "interior o medianera": 2
+  },
+  "serie_principal": {
+    "aproximado": 47,
+    "pendiente": 11,
+    "interior o medianera": 2,
+    "sin cruce": 1
+  },
+  "relacion": {
+    "sobre la arista más próxima": 50,
+    "sin frente aproximado": 10,
+    "otra arista del inmueble": 10
+  },
+  "lectura": {
+    "cifra ensayada": 5,
+    "sin cifra modelada": 64,
+    "cifra inferida": 1
+  },
+  "marcas": [
+    {
+      "via": "PZ TRIGO",
+      "numero": "1",
+      "interpretacion": "cifra ensayada",
+      "frente_placa": "F0551-00-001",
+      "distancia_XY_DGC_m": 3.729,
+      "separacion_eje_m": -3.7072,
+      "centro_XYZ_plan_m": [
+        34.618939,
+        -45.309038,
+        80.11
+      ],
+      "eje": [
+        -0.828666,
+        -0.559743
+      ],
+      "vertices_trazo": 66,
+      "vertices_fondo": 24,
+      "salida_trazo_mm": 6.002,
+      "ancho_fondo_m": 0.128,
+      "alto_fondo_m": 0.12801,
+      "desv_centro_vs_caja_fondo_mm": [
+        0.00087,
+        -0.001834,
+        0.00061
+      ],
+      "archivo": "Referencias/Trigo_ensayo.glb",
+      "sha256": "f5887aa4de14fe8668f19bf6c8420a45782a245cb3e4049b4a4eee7f1a227aa6"
+    },
+    {
+      "via": "CL BARBACANA",
+      "numero": "5",
+      "interpretacion": "cifra ensayada",
+      "frente_placa": "F0532-00-001",
+      "distancia_XY_DGC_m": 3.5889,
+      "separacion_eje_m": -3.5887,
+      "centro_XYZ_plan_m": [
+        28.41674,
+        23.934027,
+        79.0394
+      ],
+      "eje": [
+        -0.657534,
+        0.753425
+      ],
+      "vertices_trazo": 192,
+      "vertices_fondo": 24,
+      "salida_trazo_mm": 5.788,
+      "ancho_fondo_m": 0.138,
+      "alto_fondo_m": 0.157,
+      "desv_centro_vs_caja_fondo_mm": [
+        -0.002351,
+        0.00159,
+        0.501733
+      ],
+      "archivo": "Geometria/Barbacana_ensayo.glb",
+      "sha256": "442f6c96e6580afb0bc57031e9cfb101c1d932b25b70d0df167bdd8201a85745"
+    },
+    {
+      "via": "CL BARBACANA",
+      "numero": "8",
+      "interpretacion": "cifra ensayada",
+      "frente_placa": "F0812-00-007",
+      "distancia_XY_DGC_m": 2.4217,
+      "separacion_eje_m": 1.557,
+      "centro_XYZ_plan_m": [
+        32.953813,
+        29.273227,
+        78.9036
+      ],
+      "eje": [
+        0.537055,
+        -0.843547
+      ],
+      "vertices_trazo": 312,
+      "vertices_fondo": 24,
+      "salida_trazo_mm": 5.683,
+      "ancho_fondo_m": 0.138,
+      "alto_fondo_m": 0.157,
+      "desv_centro_vs_caja_fondo_mm": [
+        -0.000145,
+        -0.000876,
+        0.498511
+      ],
+      "archivo": "Geometria/Barbacana_ensayo.glb",
+      "sha256": "442f6c96e6580afb0bc57031e9cfb101c1d932b25b70d0df167bdd8201a85745"
+    },
+    {
+      "via": "CL BARBACANA",
+      "numero": "9",
+      "interpretacion": "cifra ensayada",
+      "frente_placa": "F0584-00-003",
+      "distancia_XY_DGC_m": 5.7944,
+      "separacion_eje_m": 5.7208,
+      "centro_XYZ_plan_m": [
+        7.398524,
+        59.023111,
+        78.627
+      ],
+      "eje": [
+        -0.46868,
+        0.883368
+      ],
+      "vertices_trazo": 264,
+      "vertices_fondo": 24,
+      "salida_trazo_mm": 5.59,
+      "ancho_fondo_m": 0.138,
+      "alto_fondo_m": 0.157,
+      "desv_centro_vs_caja_fondo_mm": [
+        0.002443,
+        0.000194,
+        0.502441
+      ],
+      "archivo": "Geometria/Barbacana_ensayo.glb",
+      "sha256": "442f6c96e6580afb0bc57031e9cfb101c1d932b25b70d0df167bdd8201a85745"
+    },
+    {
+      "via": "CL BARBACANA",
+      "numero": "10",
+      "interpretacion": "cifra inferida",
+      "frente_placa": "F0810-00-005",
+      "distancia_XY_DGC_m": 4.0492,
+      "separacion_eje_m": -3.5995,
+      "centro_XYZ_plan_m": [
+        23.185916,
+        44.623554,
+        78.8609
+      ],
+      "eje": [
+        0.536745,
+        -0.843745
+      ],
+      "vertices_trazo": 264,
+      "vertices_fondo": 24,
+      "salida_trazo_mm": 5.688,
+      "ancho_fondo_m": 0.196,
+      "alto_fondo_m": 0.15701,
+      "desv_centro_vs_caja_fondo_mm": [
+        -0.000334,
+        -0.00069,
+        0.500604
+      ],
+      "archivo": "Geometria/Barbacana_ensayo.glb",
+      "sha256": "442f6c96e6580afb0bc57031e9cfb101c1d932b25b70d0df167bdd8201a85745"
+    },
+    {
+      "via": "CL BARBACANA",
+      "numero": "12",
+      "interpretacion": "cifra ensayada",
+      "frente_placa": "F0809-00-000",
+      "distancia_XY_DGC_m": 1.8646,
+      "separacion_eje_m": -0.1033,
+      "centro_XYZ_plan_m": [
+        17.029481,
+        54.325955,
+        78.2689
+      ],
+      "eje": [
+        0.535925,
+        -0.844266
+      ],
+      "vertices_trazo": 240,
+      "vertices_fondo": 24,
+      "salida_trazo_mm": 5.682,
+      "ancho_fondo_m": 0.196,
+      "alto_fondo_m": 0.157,
+      "desv_centro_vs_caja_fondo_mm": [
+        0.001874,
+        0.002509,
+        0.50155
+      ],
+      "archivo": "Geometria/Barbacana_ensayo.glb",
+      "sha256": "442f6c96e6580afb0bc57031e9cfb101c1d932b25b70d0df167bdd8201a85745"
+    }
+  ],
+  "fuente": "DGC, INSPIRE Direcciones y Edificios. Información transformada sin carácter oficial. Escena provisional. Coordenadas locales respecto de (437250, 4572050, 900) en EPSG:25830 y Z en metros.",
+  "huellas": {
+    "Frentes.csv": "499e424844cbe93f1f4397b01631f39d2dce6762e162c56b7ea1ee5fc7da9741",
+    "Tramos_DGC.csv": "4a3274b243d5068eefc04d35497cc510c07965b460a3eb98dbfccff2b6340385",
+    "Visibilidad.csv": "26ab08efaccc122c5fb01b060d909f1a3d1b8a240e8963aade5f392af3686f53",
+    "Direcciones.csv": "0b272351a3b17f95f3020ce9b3a6c8e98bf3e29c136abebe85d6e6dbc9796838",
+    "Enlace_direcciones.csv": "7a254c0113db34e5c6cb7a762179cb9d5ead4ef8155cbf6f0bb866a3f01984f0",
+    "Censo.csv": "691299cb6a816a2024ef7c4ac113b735b8a92bf5da5916036f1e62e75f94ec1c"
+  }
+}

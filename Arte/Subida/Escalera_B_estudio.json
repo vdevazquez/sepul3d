@@ -1,0 +1,57 @@
+{
+  "proyecto": "Enlace junto a Trigo 3 · alternativa B",
+  "fuera_del_juego": true,
+  "excluir_de_navegacion": true,
+  "escala_m": 1.0,
+  "coordenadas": "X + 437250, Y + 4572050, Z + 900 m. EPSG:25830.",
+  "control": "control_escalera.json",
+  "datos": {
+    "rmse_local_m": 0.03818,
+    "cotas_locales_m": [
+      78.63233,
+      78.742,
+      78.958,
+      79.162
+    ],
+    "intervalos_entre_ecos_m": [
+      [
+        0.83001,
+        0.97427
+      ],
+      [
+        1.16696,
+        1.25203
+      ],
+      [
+        1.68789,
+        1.77
+      ]
+    ],
+    "bordes_intermedios_m": [
+      0.90214,
+      1.2095,
+      1.72894
+    ],
+    "muestras_por_grupo": [
+      3,
+      2,
+      4,
+      11
+    ],
+    "comparacion_malla_juego_m": {
+      "n": 900,
+      "minimo": -0.1289,
+      "maximo": 0.1591,
+      "p95_abs": 0.1177,
+      "marcas_sobre_7cm": 177
+    }
+  },
+  "pasamanos": "Sección, posición, altura y anclaje ilustrativos. No hay un plano medido del pasamanos.",
+  "estado": "Variación de las juntas hasta 0,36 m al retirar un eco. La muestra contiene tres cambios reconocibles y dos límites de corte artificiales. No declara un total de peldaños.",
+  "creditos": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Dirección General del Catastro, 40227, producto derivado sin carácter oficial. Eje © OpenStreetMap contributors · ODbL 1.0 · https://www.openstreetmap.org/copyright",
+  "malla": {
+    "triangulos": 1048,
+    "primitivas": 2,
+    "bytes": 89620
+  }
+}

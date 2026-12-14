@@ -1,0 +1,2827 @@
+{
+  "unidades": "Cuadros de 30 Hz desde cero. Áreas relativas en tanto por ciento. Saltos de área en puntos porcentuales. Distancias en metros.",
+  "series": {
+    "Z1": {
+      "tercera": {
+        "n": 3224,
+        "sha256": "87cc6526aff5b2e1bff59f0acd3ba5731b7c97077d8d93b1c980133babbc245a",
+        "toma": {
+          "locales": 89,
+          "rasterizados": 89,
+          "primer_cuadro": 0,
+          "ultimo_cuadro": 88,
+          "cambios_visibilidad": [
+            {
+              "n": 17,
+              "s": 0.56667,
+              "antes": 10.47092,
+              "despues": 0.0,
+              "delta": 10.47092,
+              "anterior": 10.47092,
+              "posterior": 10.22179
+            },
+            {
+              "n": 30,
+              "s": 1.0,
+              "antes": 0.0,
+              "despues": 6.8724,
+              "delta": 6.8724,
+              "anterior": 7.03993,
+              "posterior": 6.8724
+            }
+          ],
+          "ocultos_en_camara": [
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29
+          ],
+          "mayor_salto_de_area": {
+            "n": 17,
+            "s": 0.56667,
+            "antes": 10.47092,
+            "despues": 0.0,
+            "delta": 10.47092,
+            "anterior": 10.47092,
+            "posterior": 10.22179
+          },
+          "mayor_salto_camara": {
+            "cuadro": 4,
+            "valor": 0.23726
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 1,
+            "valor": 75.35411
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 1,
+            "valor": 81.19689
+          },
+          "mayor_pantalla": {
+            "cuadro": 9,
+            "valor": 12.08898
+          },
+          "distancia_cabeza": {
+            "cuadro": 27,
+            "valor": 2.15319
+          },
+          "distancia_planta": {
+            "cuadro": 27,
+            "valor": 1.11679
+          }
+        },
+        "suelta": {
+          "locales": 166,
+          "rasterizados": 166,
+          "primer_cuadro": 1365,
+          "ultimo_cuadro": 1530,
+          "cambios_visibilidad": [
+            {
+              "n": 1424,
+              "s": 47.46667,
+              "antes": 5.90278,
+              "despues": 0.0,
+              "delta": 5.90278,
+              "anterior": 5.90278,
+              "posterior": 5.5842
+            },
+            {
+              "n": 1453,
+              "s": 48.43333,
+              "antes": 0,
+              "despues": 0,
+              "delta": 0,
+              "anterior": 0,
+              "posterior": 0
+            }
+          ],
+          "ocultos_en_camara": [
+            1424,
+            1425,
+            1426,
+            1427,
+            1428,
+            1429,
+            1430,
+            1431,
+            1432,
+            1433,
+            1434,
+            1435,
+            1436,
+            1437,
+            1438,
+            1439,
+            1440,
+            1441,
+            1442,
+            1443,
+            1444,
+            1445,
+            1446,
+            1447
+          ],
+          "mayor_salto_de_area": {
+            "n": 1424,
+            "s": 47.46667,
+            "antes": 5.90278,
+            "despues": 0.0,
+            "delta": 5.90278,
+            "anterior": 5.90278,
+            "posterior": 5.5842
+          },
+          "mayor_salto_camara": {
+            "cuadro": 1470,
+            "valor": 0.12919
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 1365,
+            "valor": 0
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 1401,
+            "valor": 2.60631
+          },
+          "mayor_pantalla": {
+            "cuadro": 1416,
+            "valor": 7.27821
+          },
+          "distancia_cabeza": {
+            "cuadro": 1448,
+            "valor": 0.78141
+          },
+          "distancia_planta": {
+            "cuadro": 1443,
+            "valor": 0.49208
+          }
+        },
+        "testigos": [
+          {
+            "n": 0,
+            "visible": 1,
+            "distancia": 1.50402,
+            "potencial": 10.73047,
+            "en_pantalla": 10.73047
+          },
+          {
+            "n": 6,
+            "visible": 1,
+            "distancia": 1.49569,
+            "potencial": 10.19271,
+            "en_pantalla": 10.19271
+          },
+          {
+            "n": 16,
+            "visible": 1,
+            "distancia": 1.2949,
+            "potencial": 10.47092,
+            "en_pantalla": 10.47092
+          },
+          {
+            "n": 17,
+            "visible": 0,
+            "distancia": 1.27568,
+            "potencial": 10.22179,
+            "en_pantalla": 0.0
+          },
+          {
+            "n": 29,
+            "visible": 0,
+            "distancia": 1.21573,
+            "potencial": 7.03993,
+            "en_pantalla": 0.0
+          },
+          {
+            "n": 30,
+            "visible": 1,
+            "distancia": 1.28238,
+            "potencial": 6.8724,
+            "en_pantalla": 6.8724
+          },
+          {
+            "n": 1423,
+            "visible": 1,
+            "distancia": 1.30685,
+            "potencial": 5.90278,
+            "en_pantalla": 5.90278
+          },
+          {
+            "n": 1424,
+            "visible": 0,
+            "distancia": 1.22741,
+            "potencial": 5.5842,
+            "en_pantalla": 0.0
+          },
+          {
+            "n": 1446,
+            "visible": 0,
+            "distancia": 0.60097,
+            "potencial": 0.81554,
+            "en_pantalla": 0.0
+          },
+          {
+            "n": 1450,
+            "visible": 0,
+            "distancia": 0.96116,
+            "potencial": 0,
+            "en_pantalla": 0
+          },
+          {
+            "n": 1453,
+            "visible": 1,
+            "distancia": 1.28887,
+            "potencial": 0,
+            "en_pantalla": 0
+          }
+        ]
+      }
+    },
+    "AL": {
+      "tercera": {
+        "n": 3224,
+        "sha256": "65112443d30320c3ec06cdc28dbd773944fc86f2766fe8694d6283ef250923a5",
+        "toma": {
+          "locales": 89,
+          "rasterizados": 89,
+          "primer_cuadro": 0,
+          "ultimo_cuadro": 88,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 9,
+            "s": 0.3,
+            "antes": 11.42795,
+            "despues": 12.08898,
+            "delta": 0.66103,
+            "anterior": 11.42795,
+            "posterior": 12.08898
+          },
+          "mayor_salto_camara": {
+            "cuadro": 4,
+            "valor": 0.23726
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 1,
+            "valor": 75.35411
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 1,
+            "valor": 81.19689
+          },
+          "mayor_pantalla": {
+            "cuadro": 9,
+            "valor": 12.08898
+          },
+          "distancia_cabeza": {
+            "cuadro": 27,
+            "valor": 2.15319
+          },
+          "distancia_planta": {
+            "cuadro": 27,
+            "valor": 1.11679
+          }
+        },
+        "suelta": {
+          "locales": 166,
+          "rasterizados": 166,
+          "primer_cuadro": 1365,
+          "ultimo_cuadro": 1530,
+          "cambios_visibilidad": [
+            {
+              "n": 1450,
+              "s": 48.33333,
+              "antes": 0,
+              "despues": 0,
+              "delta": 0,
+              "anterior": 0,
+              "posterior": 0
+            },
+            {
+              "n": 1453,
+              "s": 48.43333,
+              "antes": 0,
+              "despues": 0,
+              "delta": 0,
+              "anterior": 0,
+              "posterior": 0
+            }
+          ],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 1444,
+            "s": 48.13333,
+            "antes": 2.68142,
+            "despues": 2.00347,
+            "delta": 0.67795,
+            "anterior": 2.68142,
+            "posterior": 2.00347
+          },
+          "mayor_salto_camara": {
+            "cuadro": 1470,
+            "valor": 0.12919
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 1365,
+            "valor": 0
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 1443,
+            "valor": 6.78466
+          },
+          "mayor_pantalla": {
+            "cuadro": 1416,
+            "valor": 7.27821
+          },
+          "distancia_cabeza": {
+            "cuadro": 1448,
+            "valor": 0.78141
+          },
+          "distancia_planta": {
+            "cuadro": 1443,
+            "valor": 0.49208
+          }
+        },
+        "testigos": [
+          {
+            "n": 0,
+            "visible": 1,
+            "distancia": 1.50402,
+            "potencial": 10.73047,
+            "en_pantalla": 10.73047
+          },
+          {
+            "n": 6,
+            "visible": 1,
+            "distancia": 1.49569,
+            "potencial": 10.19271,
+            "en_pantalla": 10.19271
+          },
+          {
+            "n": 16,
+            "visible": 1,
+            "distancia": 1.2949,
+            "potencial": 10.47092,
+            "en_pantalla": 10.47092
+          },
+          {
+            "n": 17,
+            "visible": 1,
+            "distancia": 1.27568,
+            "potencial": 10.22179,
+            "en_pantalla": 10.22179
+          },
+          {
+            "n": 29,
+            "visible": 1,
+            "distancia": 1.21573,
+            "potencial": 6.9822,
+            "en_pantalla": 6.9822
+          },
+          {
+            "n": 30,
+            "visible": 1,
+            "distancia": 1.28238,
+            "potencial": 6.80512,
+            "en_pantalla": 6.80512
+          },
+          {
+            "n": 1423,
+            "visible": 1,
+            "distancia": 1.30685,
+            "potencial": 5.90278,
+            "en_pantalla": 5.90278
+          },
+          {
+            "n": 1424,
+            "visible": 1,
+            "distancia": 1.22741,
+            "potencial": 5.5842,
+            "en_pantalla": 5.5842
+          },
+          {
+            "n": 1446,
+            "visible": 1,
+            "distancia": 0.60097,
+            "potencial": 0.81554,
+            "en_pantalla": 0.81554
+          },
+          {
+            "n": 1450,
+            "visible": 0,
+            "distancia": 0.96116,
+            "potencial": 0,
+            "en_pantalla": 0
+          },
+          {
+            "n": 1453,
+            "visible": 1,
+            "distancia": 1.28887,
+            "potencial": 0,
+            "en_pantalla": 0
+          }
+        ]
+      },
+      "suave": {
+        "n": 3224,
+        "sha256": "470a58b3ba445131f42f885e24a48682272da55316b924203581e1ce6d30d4a4",
+        "toma": {
+          "locales": 89,
+          "rasterizados": 89,
+          "primer_cuadro": 0,
+          "ultimo_cuadro": 88,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 8,
+            "s": 0.26667,
+            "antes": 10.6454,
+            "despues": 11.32161,
+            "delta": 0.67621,
+            "anterior": 10.6454,
+            "posterior": 11.32161
+          },
+          "mayor_salto_camara": {
+            "cuadro": 1,
+            "valor": 0.24891
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 1,
+            "valor": 83.98876
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 2,
+            "valor": 80.25331
+          },
+          "mayor_pantalla": {
+            "cuadro": 9,
+            "valor": 11.99566
+          },
+          "distancia_cabeza": {
+            "cuadro": 27,
+            "valor": 2.09842
+          },
+          "distancia_planta": {
+            "cuadro": 27,
+            "valor": 1.11744
+          }
+        },
+        "suelta": {
+          "locales": 166,
+          "rasterizados": 166,
+          "primer_cuadro": 1365,
+          "ultimo_cuadro": 1530,
+          "cambios_visibilidad": [
+            {
+              "n": 1446,
+              "s": 48.2,
+              "antes": 2.22439,
+              "despues": 0.0,
+              "delta": 2.22439,
+              "anterior": 2.22439,
+              "posterior": 1.61285
+            },
+            {
+              "n": 1453,
+              "s": 48.43333,
+              "antes": 0,
+              "despues": 0,
+              "delta": 0,
+              "anterior": 0,
+              "posterior": 0
+            }
+          ],
+          "ocultos_en_camara": [
+            1446,
+            1447,
+            1448
+          ],
+          "mayor_salto_de_area": {
+            "n": 1446,
+            "s": 48.2,
+            "antes": 2.22439,
+            "despues": 0.0,
+            "delta": 2.22439,
+            "anterior": 2.22439,
+            "posterior": 1.61285
+          },
+          "mayor_salto_camara": {
+            "cuadro": 1470,
+            "valor": 0.1293
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 1365,
+            "valor": 0
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 1443,
+            "valor": 11.50179
+          },
+          "mayor_pantalla": {
+            "cuadro": 1417,
+            "valor": 7.46354
+          },
+          "distancia_cabeza": {
+            "cuadro": 1447,
+            "valor": 0.7558
+          },
+          "distancia_planta": {
+            "cuadro": 1443,
+            "valor": 0.48383
+          }
+        }
+      },
+      "primera": {
+        "n": 3224,
+        "sha256": "4f73310d23ece6127279e1ef7b6a0b4ca4cdf1ab2e1d3d906d8aa7edc1b55130",
+        "toma": {
+          "locales": 89,
+          "rasterizados": 89,
+          "primer_cuadro": 0,
+          "ultimo_cuadro": 88,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 1,
+            "s": 0.03333,
+            "antes": 0,
+            "despues": 0,
+            "delta": 0,
+            "anterior": 0,
+            "posterior": 0
+          },
+          "mayor_salto_camara": {
+            "cuadro": 31,
+            "valor": 0.05502
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 0,
+            "valor": 0
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 0,
+            "valor": 0
+          },
+          "mayor_pantalla": {
+            "cuadro": 0,
+            "valor": 0
+          },
+          "distancia_cabeza": {
+            "cuadro": 1,
+            "valor": 1.35127
+          },
+          "distancia_planta": {
+            "cuadro": 4,
+            "valor": 2.15052
+          }
+        },
+        "suelta": {
+          "locales": 166,
+          "rasterizados": 166,
+          "primer_cuadro": 1365,
+          "ultimo_cuadro": 1530,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 1366,
+            "s": 45.53333,
+            "antes": 0,
+            "despues": 0,
+            "delta": 0,
+            "anterior": 0,
+            "posterior": 0
+          },
+          "mayor_salto_camara": {
+            "cuadro": 1376,
+            "valor": 0.05527
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 1365,
+            "valor": 0
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 1365,
+            "valor": 0
+          },
+          "mayor_pantalla": {
+            "cuadro": 1365,
+            "valor": 0
+          },
+          "distancia_cabeza": {
+            "cuadro": 1376,
+            "valor": 1.29987
+          },
+          "distancia_planta": {
+            "cuadro": 1365,
+            "valor": 2.24205
+          }
+        }
+      }
+    },
+    "Base": {
+      "tercera": {
+        "n": 3224,
+        "sha256": "65112443d30320c3ec06cdc28dbd773944fc86f2766fe8694d6283ef250923a5",
+        "toma": {
+          "locales": 89,
+          "rasterizados": 89,
+          "primer_cuadro": 0,
+          "ultimo_cuadro": 88,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 9,
+            "s": 0.3,
+            "antes": 11.42795,
+            "despues": 12.08898,
+            "delta": 0.66103,
+            "anterior": 11.42795,
+            "posterior": 12.08898
+          },
+          "mayor_salto_camara": {
+            "cuadro": 4,
+            "valor": 0.23726
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 1,
+            "valor": 75.35411
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 1,
+            "valor": 81.19689
+          },
+          "mayor_pantalla": {
+            "cuadro": 9,
+            "valor": 12.08898
+          },
+          "distancia_cabeza": {
+            "cuadro": 27,
+            "valor": 2.15319
+          },
+          "distancia_planta": {
+            "cuadro": 27,
+            "valor": 1.11679
+          }
+        },
+        "suelta": {
+          "locales": 166,
+          "rasterizados": 166,
+          "primer_cuadro": 1365,
+          "ultimo_cuadro": 1530,
+          "cambios_visibilidad": [
+            {
+              "n": 1450,
+              "s": 48.33333,
+              "antes": 0,
+              "despues": 0,
+              "delta": 0,
+              "anterior": 0,
+              "posterior": 0
+            },
+            {
+              "n": 1453,
+              "s": 48.43333,
+              "antes": 0,
+              "despues": 0,
+              "delta": 0,
+              "anterior": 0,
+              "posterior": 0
+            }
+          ],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 1444,
+            "s": 48.13333,
+            "antes": 2.68142,
+            "despues": 2.00347,
+            "delta": 0.67795,
+            "anterior": 2.68142,
+            "posterior": 2.00347
+          },
+          "mayor_salto_camara": {
+            "cuadro": 1470,
+            "valor": 0.12919
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 1365,
+            "valor": 0
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 1443,
+            "valor": 6.78466
+          },
+          "mayor_pantalla": {
+            "cuadro": 1416,
+            "valor": 7.27821
+          },
+          "distancia_cabeza": {
+            "cuadro": 1448,
+            "valor": 0.78141
+          },
+          "distancia_planta": {
+            "cuadro": 1443,
+            "valor": 0.49208
+          }
+        },
+        "testigos": [
+          {
+            "n": 0,
+            "visible": 1,
+            "distancia": 1.50402,
+            "potencial": 10.73047,
+            "en_pantalla": 10.73047
+          },
+          {
+            "n": 6,
+            "visible": 1,
+            "distancia": 1.49569,
+            "potencial": 10.19271,
+            "en_pantalla": 10.19271
+          },
+          {
+            "n": 16,
+            "visible": 1,
+            "distancia": 1.2949,
+            "potencial": 10.47092,
+            "en_pantalla": 10.47092
+          },
+          {
+            "n": 17,
+            "visible": 1,
+            "distancia": 1.27568,
+            "potencial": 10.22179,
+            "en_pantalla": 10.22179
+          },
+          {
+            "n": 29,
+            "visible": 1,
+            "distancia": 1.21573,
+            "potencial": 6.9822,
+            "en_pantalla": 6.9822
+          },
+          {
+            "n": 30,
+            "visible": 1,
+            "distancia": 1.28238,
+            "potencial": 6.80512,
+            "en_pantalla": 6.80512
+          },
+          {
+            "n": 1423,
+            "visible": 1,
+            "distancia": 1.30685,
+            "potencial": 5.90278,
+            "en_pantalla": 5.90278
+          },
+          {
+            "n": 1424,
+            "visible": 1,
+            "distancia": 1.22741,
+            "potencial": 5.5842,
+            "en_pantalla": 5.5842
+          },
+          {
+            "n": 1446,
+            "visible": 1,
+            "distancia": 0.60097,
+            "potencial": 0.81554,
+            "en_pantalla": 0.81554
+          },
+          {
+            "n": 1450,
+            "visible": 0,
+            "distancia": 0.96116,
+            "potencial": 0,
+            "en_pantalla": 0
+          },
+          {
+            "n": 1453,
+            "visible": 1,
+            "distancia": 1.28887,
+            "potencial": 0,
+            "en_pantalla": 0
+          }
+        ]
+      },
+      "suave": {
+        "n": 3224,
+        "sha256": "f314a778fc5aa850145e2305ae1954785314defbbe3d4b5c7b6b766b12fff27f",
+        "toma": {
+          "locales": 89,
+          "rasterizados": 89,
+          "primer_cuadro": 0,
+          "ultimo_cuadro": 88,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 9,
+            "s": 0.3,
+            "antes": 11.13542,
+            "despues": 11.80208,
+            "delta": 0.66666,
+            "anterior": 11.13542,
+            "posterior": 11.80208
+          },
+          "mayor_salto_camara": {
+            "cuadro": 1,
+            "valor": 0.24973
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 1,
+            "valor": 69.7479
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 1,
+            "valor": 83.33935
+          },
+          "mayor_pantalla": {
+            "cuadro": 9,
+            "valor": 11.80208
+          },
+          "distancia_cabeza": {
+            "cuadro": 27,
+            "valor": 2.15978
+          },
+          "distancia_planta": {
+            "cuadro": 27,
+            "valor": 1.11729
+          }
+        },
+        "suelta": {
+          "locales": 166,
+          "rasterizados": 166,
+          "primer_cuadro": 1365,
+          "ultimo_cuadro": 1530,
+          "cambios_visibilidad": [
+            {
+              "n": 1446,
+              "s": 48.2,
+              "antes": 2.22439,
+              "despues": 0.0,
+              "delta": 2.22439,
+              "anterior": 2.22439,
+              "posterior": 1.61285
+            },
+            {
+              "n": 1453,
+              "s": 48.43333,
+              "antes": 0,
+              "despues": 0,
+              "delta": 0,
+              "anterior": 0,
+              "posterior": 0
+            }
+          ],
+          "ocultos_en_camara": [
+            1446,
+            1447,
+            1448
+          ],
+          "mayor_salto_de_area": {
+            "n": 1446,
+            "s": 48.2,
+            "antes": 2.22439,
+            "despues": 0.0,
+            "delta": 2.22439,
+            "anterior": 2.22439,
+            "posterior": 1.61285
+          },
+          "mayor_salto_camara": {
+            "cuadro": 1470,
+            "valor": 0.1293
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 1365,
+            "valor": 0
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 1443,
+            "valor": 12.02507
+          },
+          "mayor_pantalla": {
+            "cuadro": 1417,
+            "valor": 7.52778
+          },
+          "distancia_cabeza": {
+            "cuadro": 1447,
+            "valor": 0.7558
+          },
+          "distancia_planta": {
+            "cuadro": 1443,
+            "valor": 0.48383
+          }
+        }
+      },
+      "primera": {
+        "n": 3224,
+        "sha256": "aa678d676e53bd1a32170a788140ac35cc6ae938e08b8208d11ff47d575d100e",
+        "toma": {
+          "locales": 89,
+          "rasterizados": 89,
+          "primer_cuadro": 0,
+          "ultimo_cuadro": 88,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 1,
+            "s": 0.03333,
+            "antes": 0,
+            "despues": 0,
+            "delta": 0,
+            "anterior": 0,
+            "posterior": 0
+          },
+          "mayor_salto_camara": {
+            "cuadro": 31,
+            "valor": 0.05502
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 0,
+            "valor": 0
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 0,
+            "valor": 0
+          },
+          "mayor_pantalla": {
+            "cuadro": 0,
+            "valor": 0
+          },
+          "distancia_cabeza": {
+            "cuadro": 0,
+            "valor": 1.35857
+          },
+          "distancia_planta": {
+            "cuadro": 4,
+            "valor": 2.15052
+          }
+        },
+        "suelta": {
+          "locales": 166,
+          "rasterizados": 166,
+          "primer_cuadro": 1365,
+          "ultimo_cuadro": 1530,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 1366,
+            "s": 45.53333,
+            "antes": 0,
+            "despues": 0,
+            "delta": 0,
+            "anterior": 0,
+            "posterior": 0
+          },
+          "mayor_salto_camara": {
+            "cuadro": 1376,
+            "valor": 0.05527
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 1365,
+            "valor": 0
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 1365,
+            "valor": 0
+          },
+          "mayor_pantalla": {
+            "cuadro": 1365,
+            "valor": 0
+          },
+          "distancia_cabeza": {
+            "cuadro": 1365,
+            "valor": 1.28816
+          },
+          "distancia_planta": {
+            "cuadro": 1365,
+            "valor": 2.24205
+          }
+        }
+      }
+    },
+    "Candidato": {
+      "tercera": {
+        "n": 3224,
+        "sha256": "7077aaa9b9327ccfffa4148ec208aeb42de468f09141f09abe6335fdd274ac24",
+        "toma": {
+          "locales": 89,
+          "rasterizados": 89,
+          "primer_cuadro": 0,
+          "ultimo_cuadro": 88,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 2,
+            "s": 0.06667,
+            "antes": 10.04297,
+            "despues": 9.29644,
+            "delta": 0.74653,
+            "anterior": 10.04297,
+            "posterior": 9.29644
+          },
+          "mayor_salto_camara": {
+            "cuadro": 1,
+            "valor": 0.23926
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 2,
+            "valor": 72.20544
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 2,
+            "valor": 80.72264
+          },
+          "mayor_pantalla": {
+            "cuadro": 0,
+            "valor": 10.73047
+          },
+          "distancia_cabeza": {
+            "cuadro": 0,
+            "valor": 2.34718
+          },
+          "distancia_planta": {
+            "cuadro": 1,
+            "valor": 1.50065
+          }
+        },
+        "suelta": {
+          "locales": 166,
+          "rasterizados": 166,
+          "primer_cuadro": 1365,
+          "ultimo_cuadro": 1530,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 1447,
+            "s": 48.23333,
+            "antes": 0.99609,
+            "despues": 0.70443,
+            "delta": 0.29166,
+            "anterior": 0.99609,
+            "posterior": 0.70443
+          },
+          "mayor_salto_camara": {
+            "cuadro": 1462,
+            "valor": 0.19686
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 1365,
+            "valor": 0
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 1401,
+            "valor": 2.60631
+          },
+          "mayor_pantalla": {
+            "cuadro": 1383,
+            "valor": 6.6033
+          },
+          "distancia_cabeza": {
+            "cuadro": 1460,
+            "valor": 1.52483
+          },
+          "distancia_planta": {
+            "cuadro": 1454,
+            "valor": 0.16303
+          }
+        },
+        "testigos": [
+          {
+            "n": 0,
+            "visible": 1,
+            "distancia": 1.50402,
+            "potencial": 10.73047,
+            "en_pantalla": 10.73047
+          },
+          {
+            "n": 6,
+            "visible": 1,
+            "distancia": 1.75734,
+            "potencial": 8.09809,
+            "en_pantalla": 8.09809
+          },
+          {
+            "n": 16,
+            "visible": 1,
+            "distancia": 1.86248,
+            "potencial": 7.12066,
+            "en_pantalla": 7.12066
+          },
+          {
+            "n": 17,
+            "visible": 1,
+            "distancia": 1.86984,
+            "potencial": 6.92014,
+            "en_pantalla": 6.92014
+          },
+          {
+            "n": 29,
+            "visible": 1,
+            "distancia": 1.98638,
+            "potencial": 5.17057,
+            "en_pantalla": 5.17057
+          },
+          {
+            "n": 30,
+            "visible": 1,
+            "distancia": 2.02411,
+            "potencial": 5.10503,
+            "en_pantalla": 5.10503
+          },
+          {
+            "n": 1423,
+            "visible": 1,
+            "distancia": 2.05122,
+            "potencial": 5.40408,
+            "en_pantalla": 5.40408
+          },
+          {
+            "n": 1424,
+            "visible": 1,
+            "distancia": 2.01632,
+            "potencial": 5.19401,
+            "en_pantalla": 5.19401
+          },
+          {
+            "n": 1446,
+            "visible": 1,
+            "distancia": 0.96078,
+            "potencial": 0.99609,
+            "en_pantalla": 0.99609
+          },
+          {
+            "n": 1450,
+            "visible": 1,
+            "distancia": 0.50251,
+            "potencial": 0.09635,
+            "en_pantalla": 0.09635
+          },
+          {
+            "n": 1453,
+            "visible": 1,
+            "distancia": 0.19139,
+            "potencial": 0,
+            "en_pantalla": 0
+          }
+        ]
+      },
+      "suave": {
+        "n": 3224,
+        "sha256": "a6f9be5bf215a0f2e8dba464021607a2a723cdfd2d63b202c400d1ca2682a98d",
+        "toma": {
+          "locales": 89,
+          "rasterizados": 89,
+          "primer_cuadro": 0,
+          "ultimo_cuadro": 88,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 2,
+            "s": 0.06667,
+            "antes": 9.89931,
+            "despues": 9.09158,
+            "delta": 0.80773,
+            "anterior": 9.89931,
+            "posterior": 9.09158
+          },
+          "mayor_salto_camara": {
+            "cuadro": 1,
+            "valor": 0.26016
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 2,
+            "valor": 60.42945
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 1,
+            "valor": 81.23466
+          },
+          "mayor_pantalla": {
+            "cuadro": 0,
+            "valor": 10.66797
+          },
+          "distancia_cabeza": {
+            "cuadro": 0,
+            "valor": 2.34614
+          },
+          "distancia_planta": {
+            "cuadro": 1,
+            "valor": 1.49241
+          }
+        },
+        "suelta": {
+          "locales": 166,
+          "rasterizados": 166,
+          "primer_cuadro": 1365,
+          "ultimo_cuadro": 1530,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 1447,
+            "s": 48.23333,
+            "antes": 1.13802,
+            "despues": 0.85069,
+            "delta": 0.28733,
+            "anterior": 1.13802,
+            "posterior": 0.85069
+          },
+          "mayor_salto_camara": {
+            "cuadro": 1462,
+            "valor": 0.197
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 1365,
+            "valor": 0
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 1401,
+            "valor": 2.90301
+          },
+          "mayor_pantalla": {
+            "cuadro": 1383,
+            "valor": 6.62283
+          },
+          "distancia_cabeza": {
+            "cuadro": 1460,
+            "valor": 1.50675
+          },
+          "distancia_planta": {
+            "cuadro": 1454,
+            "valor": 0.15062
+          }
+        }
+      },
+      "primera": {
+        "n": 3224,
+        "sha256": "aa678d676e53bd1a32170a788140ac35cc6ae938e08b8208d11ff47d575d100e",
+        "toma": {
+          "locales": 89,
+          "rasterizados": 89,
+          "primer_cuadro": 0,
+          "ultimo_cuadro": 88,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 1,
+            "s": 0.03333,
+            "antes": 0,
+            "despues": 0,
+            "delta": 0,
+            "anterior": 0,
+            "posterior": 0
+          },
+          "mayor_salto_camara": {
+            "cuadro": 31,
+            "valor": 0.05502
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 0,
+            "valor": 0
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 0,
+            "valor": 0
+          },
+          "mayor_pantalla": {
+            "cuadro": 0,
+            "valor": 0
+          },
+          "distancia_cabeza": {
+            "cuadro": 0,
+            "valor": 1.35857
+          },
+          "distancia_planta": {
+            "cuadro": 4,
+            "valor": 2.15052
+          }
+        },
+        "suelta": {
+          "locales": 166,
+          "rasterizados": 166,
+          "primer_cuadro": 1365,
+          "ultimo_cuadro": 1530,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 1366,
+            "s": 45.53333,
+            "antes": 0,
+            "despues": 0,
+            "delta": 0,
+            "anterior": 0,
+            "posterior": 0
+          },
+          "mayor_salto_camara": {
+            "cuadro": 1376,
+            "valor": 0.05527
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 1365,
+            "valor": 0
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 1365,
+            "valor": 0
+          },
+          "mayor_pantalla": {
+            "cuadro": 1365,
+            "valor": 0
+          },
+          "distancia_cabeza": {
+            "cuadro": 1365,
+            "valor": 1.28816
+          },
+          "distancia_planta": {
+            "cuadro": 1365,
+            "valor": 2.24205
+          }
+        }
+      }
+    },
+    "AM2": {
+      "tercera": {
+        "n": 120,
+        "sha256": "ec41a26728b30cf138ce14316baef1959cf35765b093575289e417433e3dfca5",
+        "toma": {
+          "locales": 89,
+          "rasterizados": 89,
+          "primer_cuadro": 0,
+          "ultimo_cuadro": 88,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 9,
+            "s": 0.3,
+            "antes": 7.56033,
+            "despues": 7.95009,
+            "delta": 0.38976,
+            "anterior": 7.56033,
+            "posterior": 7.95009
+          },
+          "mayor_salto_camara": {
+            "cuadro": 1,
+            "valor": 0.29665
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 2,
+            "valor": 11.44068
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 3,
+            "valor": 69.67419
+          },
+          "mayor_pantalla": {
+            "cuadro": 9,
+            "valor": 7.95009
+          },
+          "distancia_cabeza": {
+            "cuadro": 10,
+            "valor": 3.07183
+          },
+          "distancia_planta": {
+            "cuadro": 27,
+            "valor": 2.09034
+          }
+        },
+        "testigos": [
+          {
+            "n": 0,
+            "visible": 1,
+            "distancia": 2.49021,
+            "potencial": 7.55773,
+            "en_pantalla": 7.55773
+          },
+          {
+            "n": 6,
+            "visible": 1,
+            "distancia": 2.22492,
+            "potencial": 6.86111,
+            "en_pantalla": 6.86111
+          },
+          {
+            "n": 16,
+            "visible": 1,
+            "distancia": 2.16667,
+            "potencial": 6.90321,
+            "en_pantalla": 6.90321
+          },
+          {
+            "n": 17,
+            "visible": 1,
+            "distancia": 2.15912,
+            "potencial": 6.74132,
+            "en_pantalla": 6.74132
+          },
+          {
+            "n": 29,
+            "visible": 1,
+            "distancia": 2.13155,
+            "potencial": 5.20009,
+            "en_pantalla": 5.20009
+          },
+          {
+            "n": 30,
+            "visible": 1,
+            "distancia": 2.16067,
+            "potencial": 5.10113,
+            "en_pantalla": 5.10113
+          }
+        ]
+      },
+      "suave": {
+        "n": 120,
+        "sha256": "02ce326a0917a83d1a62a76a6de8ae7dc678927a366445299c2e9da697495570",
+        "toma": {
+          "locales": 89,
+          "rasterizados": 89,
+          "primer_cuadro": 0,
+          "ultimo_cuadro": 88,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 9,
+            "s": 0.3,
+            "antes": 7.40538,
+            "despues": 7.7895,
+            "delta": 0.38412,
+            "anterior": 7.40538,
+            "posterior": 7.7895
+          },
+          "mayor_salto_camara": {
+            "cuadro": 1,
+            "valor": 0.3114
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 2,
+            "valor": 10.12658
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 3,
+            "valor": 70.9551
+          },
+          "mayor_pantalla": {
+            "cuadro": 9,
+            "valor": 7.7895
+          },
+          "distancia_cabeza": {
+            "cuadro": 10,
+            "valor": 3.06925
+          },
+          "distancia_planta": {
+            "cuadro": 27,
+            "valor": 2.05858
+          }
+        }
+      },
+      "primera": {
+        "n": 120,
+        "sha256": "f5a58172964f821c1feaa469241d7db8aa2f2fae04a8960a6aa5956b77ef5d1e",
+        "toma": {
+          "locales": 89,
+          "rasterizados": 89,
+          "primer_cuadro": 0,
+          "ultimo_cuadro": 88,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 1,
+            "s": 0.03333,
+            "antes": 0,
+            "despues": 0,
+            "delta": 0,
+            "anterior": 0,
+            "posterior": 0
+          },
+          "mayor_salto_camara": {
+            "cuadro": 31,
+            "valor": 0.05502
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 0,
+            "valor": 0
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 0,
+            "valor": 0
+          },
+          "mayor_pantalla": {
+            "cuadro": 0,
+            "valor": 0
+          },
+          "distancia_cabeza": {
+            "cuadro": 0,
+            "valor": 1.35857
+          },
+          "distancia_planta": {
+            "cuadro": 4,
+            "valor": 2.15052
+          }
+        }
+      }
+    },
+    "AM3": {
+      "tercera": {
+        "n": 120,
+        "sha256": "1fee317f9db37801da475f2d1d3965e98dde25f5d01708dc06542aae01702661",
+        "toma": {
+          "locales": 89,
+          "rasterizados": 89,
+          "primer_cuadro": 0,
+          "ultimo_cuadro": 88,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 1,
+            "s": 0.03333,
+            "antes": 6.53602,
+            "despues": 6.78733,
+            "delta": 0.25131,
+            "anterior": 6.53602,
+            "posterior": 6.78733
+          },
+          "mayor_salto_camara": {
+            "cuadro": 28,
+            "valor": 0.13791
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 6,
+            "valor": 3.61991
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 6,
+            "valor": 61.30363
+          },
+          "mayor_pantalla": {
+            "cuadro": 9,
+            "valor": 8.0599
+          },
+          "distancia_cabeza": {
+            "cuadro": 9,
+            "valor": 3.14831
+          },
+          "distancia_planta": {
+            "cuadro": 27,
+            "valor": 2.12161
+          }
+        },
+        "testigos": [
+          {
+            "n": 0,
+            "visible": 1,
+            "distancia": 2.61097,
+            "potencial": 6.53602,
+            "en_pantalla": 6.53602
+          },
+          {
+            "n": 6,
+            "visible": 1,
+            "distancia": 2.49765,
+            "potencial": 7.63281,
+            "en_pantalla": 7.63281
+          },
+          {
+            "n": 16,
+            "visible": 1,
+            "distancia": 2.25774,
+            "potencial": 6.82552,
+            "en_pantalla": 6.82552
+          },
+          {
+            "n": 17,
+            "visible": 1,
+            "distancia": 2.24161,
+            "potencial": 6.64714,
+            "en_pantalla": 6.64714
+          },
+          {
+            "n": 29,
+            "visible": 1,
+            "distancia": 2.17285,
+            "potencial": 5.20313,
+            "en_pantalla": 5.20313
+          },
+          {
+            "n": 30,
+            "visible": 1,
+            "distancia": 2.19947,
+            "potencial": 5.10069,
+            "en_pantalla": 5.10069
+          }
+        ]
+      },
+      "suave": {
+        "n": 120,
+        "sha256": "1a39188e1c35b8cffbf0801781b8d7ac2eeadc62f998ef5bc977fbe18abe0463",
+        "toma": {
+          "locales": 89,
+          "rasterizados": 89,
+          "primer_cuadro": 0,
+          "ultimo_cuadro": 88,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 11,
+            "s": 0.36667,
+            "antes": 7.75347,
+            "despues": 7.51649,
+            "delta": 0.23698,
+            "anterior": 7.75347,
+            "posterior": 7.51649
+          },
+          "mayor_salto_camara": {
+            "cuadro": 28,
+            "valor": 0.13943
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 6,
+            "valor": 1.31004
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 5,
+            "valor": 61.9682
+          },
+          "mayor_pantalla": {
+            "cuadro": 9,
+            "valor": 7.89887
+          },
+          "distancia_cabeza": {
+            "cuadro": 9,
+            "valor": 3.13415
+          },
+          "distancia_planta": {
+            "cuadro": 27,
+            "valor": 2.09502
+          }
+        }
+      },
+      "primera": {
+        "n": 120,
+        "sha256": "f5a58172964f821c1feaa469241d7db8aa2f2fae04a8960a6aa5956b77ef5d1e",
+        "toma": {
+          "locales": 89,
+          "rasterizados": 89,
+          "primer_cuadro": 0,
+          "ultimo_cuadro": 88,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 1,
+            "s": 0.03333,
+            "antes": 0,
+            "despues": 0,
+            "delta": 0,
+            "anterior": 0,
+            "posterior": 0
+          },
+          "mayor_salto_camara": {
+            "cuadro": 31,
+            "valor": 0.05502
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 0,
+            "valor": 0
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 0,
+            "valor": 0
+          },
+          "mayor_pantalla": {
+            "cuadro": 0,
+            "valor": 0
+          },
+          "distancia_cabeza": {
+            "cuadro": 0,
+            "valor": 1.35857
+          },
+          "distancia_planta": {
+            "cuadro": 4,
+            "valor": 2.15052
+          }
+        }
+      }
+    },
+    "AM4": {
+      "tercera": {
+        "n": 3224,
+        "sha256": "6e6e8b5ec25c87d14c822662ac6f8d2f405839e1eb92d37369d3ad71f86bb5e1",
+        "toma": {
+          "locales": 89,
+          "rasterizados": 89,
+          "primer_cuadro": 0,
+          "ultimo_cuadro": 88,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 1,
+            "s": 0.03333,
+            "antes": 6.53602,
+            "despues": 6.78733,
+            "delta": 0.25131,
+            "anterior": 6.53602,
+            "posterior": 6.78733
+          },
+          "mayor_salto_camara": {
+            "cuadro": 28,
+            "valor": 0.13791
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 6,
+            "valor": 3.61991
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 6,
+            "valor": 61.30363
+          },
+          "mayor_pantalla": {
+            "cuadro": 9,
+            "valor": 8.0599
+          },
+          "distancia_cabeza": {
+            "cuadro": 9,
+            "valor": 3.14831
+          },
+          "distancia_planta": {
+            "cuadro": 27,
+            "valor": 2.12161
+          }
+        },
+        "suelta": {
+          "locales": 166,
+          "rasterizados": 166,
+          "primer_cuadro": 1365,
+          "ultimo_cuadro": 1530,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 1447,
+            "s": 48.23333,
+            "antes": 0.99523,
+            "despues": 0.7053,
+            "delta": 0.28993,
+            "anterior": 0.99523,
+            "posterior": 0.7053
+          },
+          "mayor_salto_camara": {
+            "cuadro": 1462,
+            "valor": 0.19686
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 1365,
+            "valor": 0
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 1401,
+            "valor": 2.60631
+          },
+          "mayor_pantalla": {
+            "cuadro": 1383,
+            "valor": 6.6033
+          },
+          "distancia_cabeza": {
+            "cuadro": 1460,
+            "valor": 1.52486
+          },
+          "distancia_planta": {
+            "cuadro": 1454,
+            "valor": 0.16298
+          }
+        },
+        "testigos": [
+          {
+            "n": 0,
+            "visible": 1,
+            "distancia": 2.61097,
+            "potencial": 6.53602,
+            "en_pantalla": 6.53602
+          },
+          {
+            "n": 6,
+            "visible": 1,
+            "distancia": 2.49765,
+            "potencial": 7.63281,
+            "en_pantalla": 7.63281
+          },
+          {
+            "n": 16,
+            "visible": 1,
+            "distancia": 2.25774,
+            "potencial": 6.82552,
+            "en_pantalla": 6.82552
+          },
+          {
+            "n": 17,
+            "visible": 1,
+            "distancia": 2.24161,
+            "potencial": 6.64714,
+            "en_pantalla": 6.64714
+          },
+          {
+            "n": 29,
+            "visible": 1,
+            "distancia": 2.17285,
+            "potencial": 5.20313,
+            "en_pantalla": 5.20313
+          },
+          {
+            "n": 30,
+            "visible": 1,
+            "distancia": 2.19947,
+            "potencial": 5.10069,
+            "en_pantalla": 5.10069
+          },
+          {
+            "n": 1423,
+            "visible": 1,
+            "distancia": 2.05073,
+            "potencial": 5.40495,
+            "en_pantalla": 5.40495
+          },
+          {
+            "n": 1424,
+            "visible": 1,
+            "distancia": 2.01586,
+            "potencial": 5.19401,
+            "en_pantalla": 5.19401
+          },
+          {
+            "n": 1446,
+            "visible": 1,
+            "distancia": 0.96065,
+            "potencial": 0.99523,
+            "en_pantalla": 0.99523
+          },
+          {
+            "n": 1450,
+            "visible": 1,
+            "distancia": 0.50236,
+            "potencial": 0.09592,
+            "en_pantalla": 0.09592
+          },
+          {
+            "n": 1453,
+            "visible": 1,
+            "distancia": 0.19127,
+            "potencial": 0,
+            "en_pantalla": 0
+          }
+        ]
+      },
+      "suave": {
+        "n": 3224,
+        "sha256": "fdf668b027907da86e200af9dce235fe2f953d41be3996324397f7a5a9e40cc0",
+        "toma": {
+          "locales": 89,
+          "rasterizados": 89,
+          "primer_cuadro": 0,
+          "ultimo_cuadro": 88,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 11,
+            "s": 0.36667,
+            "antes": 7.75347,
+            "despues": 7.51649,
+            "delta": 0.23698,
+            "anterior": 7.75347,
+            "posterior": 7.51649
+          },
+          "mayor_salto_camara": {
+            "cuadro": 28,
+            "valor": 0.13943
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 6,
+            "valor": 1.31004
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 5,
+            "valor": 61.9682
+          },
+          "mayor_pantalla": {
+            "cuadro": 9,
+            "valor": 7.89887
+          },
+          "distancia_cabeza": {
+            "cuadro": 9,
+            "valor": 3.13415
+          },
+          "distancia_planta": {
+            "cuadro": 27,
+            "valor": 2.09502
+          }
+        },
+        "suelta": {
+          "locales": 166,
+          "rasterizados": 166,
+          "primer_cuadro": 1365,
+          "ultimo_cuadro": 1530,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 1447,
+            "s": 48.23333,
+            "antes": 1.13759,
+            "despues": 0.85026,
+            "delta": 0.28733,
+            "anterior": 1.13759,
+            "posterior": 0.85026
+          },
+          "mayor_salto_camara": {
+            "cuadro": 1462,
+            "valor": 0.197
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 1365,
+            "valor": 0
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 1401,
+            "valor": 2.90301
+          },
+          "mayor_pantalla": {
+            "cuadro": 1383,
+            "valor": 6.62283
+          },
+          "distancia_cabeza": {
+            "cuadro": 1460,
+            "valor": 1.50677
+          },
+          "distancia_planta": {
+            "cuadro": 1454,
+            "valor": 0.15058
+          }
+        }
+      },
+      "primera": {
+        "n": 3224,
+        "sha256": "aa678d676e53bd1a32170a788140ac35cc6ae938e08b8208d11ff47d575d100e",
+        "toma": {
+          "locales": 89,
+          "rasterizados": 89,
+          "primer_cuadro": 0,
+          "ultimo_cuadro": 88,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 1,
+            "s": 0.03333,
+            "antes": 0,
+            "despues": 0,
+            "delta": 0,
+            "anterior": 0,
+            "posterior": 0
+          },
+          "mayor_salto_camara": {
+            "cuadro": 31,
+            "valor": 0.05502
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 0,
+            "valor": 0
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 0,
+            "valor": 0
+          },
+          "mayor_pantalla": {
+            "cuadro": 0,
+            "valor": 0
+          },
+          "distancia_cabeza": {
+            "cuadro": 0,
+            "valor": 1.35857
+          },
+          "distancia_planta": {
+            "cuadro": 4,
+            "valor": 2.15052
+          }
+        },
+        "suelta": {
+          "locales": 166,
+          "rasterizados": 166,
+          "primer_cuadro": 1365,
+          "ultimo_cuadro": 1530,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 1366,
+            "s": 45.53333,
+            "antes": 0,
+            "despues": 0,
+            "delta": 0,
+            "anterior": 0,
+            "posterior": 0
+          },
+          "mayor_salto_camara": {
+            "cuadro": 1376,
+            "valor": 0.05527
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 1365,
+            "valor": 0
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 1365,
+            "valor": 0
+          },
+          "mayor_pantalla": {
+            "cuadro": 1365,
+            "valor": 0
+          },
+          "distancia_cabeza": {
+            "cuadro": 1365,
+            "valor": 1.28816
+          },
+          "distancia_planta": {
+            "cuadro": 1365,
+            "valor": 2.24205
+          }
+        }
+      }
+    },
+    "AM": {
+      "tercera": {
+        "n": 3224,
+        "sha256": "6e6e8b5ec25c87d14c822662ac6f8d2f405839e1eb92d37369d3ad71f86bb5e1",
+        "toma": {
+          "locales": 89,
+          "rasterizados": 89,
+          "primer_cuadro": 0,
+          "ultimo_cuadro": 88,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 1,
+            "s": 0.03333,
+            "antes": 6.53602,
+            "despues": 6.78733,
+            "delta": 0.25131,
+            "anterior": 6.53602,
+            "posterior": 6.78733
+          },
+          "mayor_salto_camara": {
+            "cuadro": 28,
+            "valor": 0.13791
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 6,
+            "valor": 3.61991
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 6,
+            "valor": 61.30363
+          },
+          "mayor_pantalla": {
+            "cuadro": 9,
+            "valor": 8.0599
+          },
+          "distancia_cabeza": {
+            "cuadro": 9,
+            "valor": 3.14831
+          },
+          "distancia_planta": {
+            "cuadro": 27,
+            "valor": 2.12161
+          }
+        },
+        "suelta": {
+          "locales": 166,
+          "rasterizados": 166,
+          "primer_cuadro": 1365,
+          "ultimo_cuadro": 1530,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 1447,
+            "s": 48.23333,
+            "antes": 0.99523,
+            "despues": 0.7053,
+            "delta": 0.28993,
+            "anterior": 0.99523,
+            "posterior": 0.7053
+          },
+          "mayor_salto_camara": {
+            "cuadro": 1462,
+            "valor": 0.19686
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 1365,
+            "valor": 0
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 1401,
+            "valor": 2.60631
+          },
+          "mayor_pantalla": {
+            "cuadro": 1383,
+            "valor": 6.6033
+          },
+          "distancia_cabeza": {
+            "cuadro": 1460,
+            "valor": 1.52486
+          },
+          "distancia_planta": {
+            "cuadro": 1454,
+            "valor": 0.16298
+          }
+        },
+        "testigos": [
+          {
+            "n": 0,
+            "visible": 1,
+            "distancia": 2.61097,
+            "potencial": 6.53602,
+            "en_pantalla": 6.53602
+          },
+          {
+            "n": 6,
+            "visible": 1,
+            "distancia": 2.49765,
+            "potencial": 7.63281,
+            "en_pantalla": 7.63281
+          },
+          {
+            "n": 16,
+            "visible": 1,
+            "distancia": 2.25774,
+            "potencial": 6.82552,
+            "en_pantalla": 6.82552
+          },
+          {
+            "n": 17,
+            "visible": 1,
+            "distancia": 2.24161,
+            "potencial": 6.64714,
+            "en_pantalla": 6.64714
+          },
+          {
+            "n": 29,
+            "visible": 1,
+            "distancia": 2.17285,
+            "potencial": 5.20313,
+            "en_pantalla": 5.20313
+          },
+          {
+            "n": 30,
+            "visible": 1,
+            "distancia": 2.19947,
+            "potencial": 5.10069,
+            "en_pantalla": 5.10069
+          },
+          {
+            "n": 1423,
+            "visible": 1,
+            "distancia": 2.05073,
+            "potencial": 5.40495,
+            "en_pantalla": 5.40495
+          },
+          {
+            "n": 1424,
+            "visible": 1,
+            "distancia": 2.01586,
+            "potencial": 5.19401,
+            "en_pantalla": 5.19401
+          },
+          {
+            "n": 1446,
+            "visible": 1,
+            "distancia": 0.96065,
+            "potencial": 0.99523,
+            "en_pantalla": 0.99523
+          },
+          {
+            "n": 1450,
+            "visible": 1,
+            "distancia": 0.50236,
+            "potencial": 0.09592,
+            "en_pantalla": 0.09592
+          },
+          {
+            "n": 1453,
+            "visible": 1,
+            "distancia": 0.19127,
+            "potencial": 0,
+            "en_pantalla": 0
+          }
+        ]
+      },
+      "suave": {
+        "n": 3224,
+        "sha256": "2fa1bc124bfdd0511c7692cd0f902d2ccdda705244520e5714df5342702ba707",
+        "toma": {
+          "locales": 89,
+          "rasterizados": 89,
+          "primer_cuadro": 0,
+          "ultimo_cuadro": 88,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 12,
+            "s": 0.4,
+            "antes": 7.52995,
+            "despues": 7.2066,
+            "delta": 0.32335,
+            "anterior": 7.52995,
+            "posterior": 7.2066
+          },
+          "mayor_salto_camara": {
+            "cuadro": 28,
+            "valor": 0.13943
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 5,
+            "valor": 2.23214
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 5,
+            "valor": 62.00173
+          },
+          "mayor_pantalla": {
+            "cuadro": 9,
+            "valor": 7.97396
+          },
+          "distancia_cabeza": {
+            "cuadro": 9,
+            "valor": 3.14022
+          },
+          "distancia_planta": {
+            "cuadro": 27,
+            "valor": 2.09502
+          }
+        },
+        "suelta": {
+          "locales": 166,
+          "rasterizados": 166,
+          "primer_cuadro": 1365,
+          "ultimo_cuadro": 1530,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 1447,
+            "s": 48.23333,
+            "antes": 1.13759,
+            "despues": 0.85026,
+            "delta": 0.28733,
+            "anterior": 1.13759,
+            "posterior": 0.85026
+          },
+          "mayor_salto_camara": {
+            "cuadro": 1462,
+            "valor": 0.197
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 1365,
+            "valor": 0
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 1384,
+            "valor": 3.99552
+          },
+          "mayor_pantalla": {
+            "cuadro": 1372,
+            "valor": 6.54774
+          },
+          "distancia_cabeza": {
+            "cuadro": 1460,
+            "valor": 1.50677
+          },
+          "distancia_planta": {
+            "cuadro": 1454,
+            "valor": 0.15058
+          }
+        }
+      },
+      "primera": {
+        "n": 3224,
+        "sha256": "4f73310d23ece6127279e1ef7b6a0b4ca4cdf1ab2e1d3d906d8aa7edc1b55130",
+        "toma": {
+          "locales": 89,
+          "rasterizados": 89,
+          "primer_cuadro": 0,
+          "ultimo_cuadro": 88,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 1,
+            "s": 0.03333,
+            "antes": 0,
+            "despues": 0,
+            "delta": 0,
+            "anterior": 0,
+            "posterior": 0
+          },
+          "mayor_salto_camara": {
+            "cuadro": 31,
+            "valor": 0.05502
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 0,
+            "valor": 0
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 0,
+            "valor": 0
+          },
+          "mayor_pantalla": {
+            "cuadro": 0,
+            "valor": 0
+          },
+          "distancia_cabeza": {
+            "cuadro": 1,
+            "valor": 1.35127
+          },
+          "distancia_planta": {
+            "cuadro": 4,
+            "valor": 2.15052
+          }
+        },
+        "suelta": {
+          "locales": 166,
+          "rasterizados": 166,
+          "primer_cuadro": 1365,
+          "ultimo_cuadro": 1530,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 1366,
+            "s": 45.53333,
+            "antes": 0,
+            "despues": 0,
+            "delta": 0,
+            "anterior": 0,
+            "posterior": 0
+          },
+          "mayor_salto_camara": {
+            "cuadro": 1376,
+            "valor": 0.05527
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 1365,
+            "valor": 0
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 1365,
+            "valor": 0
+          },
+          "mayor_pantalla": {
+            "cuadro": 1365,
+            "valor": 0
+          },
+          "distancia_cabeza": {
+            "cuadro": 1376,
+            "valor": 1.29987
+          },
+          "distancia_planta": {
+            "cuadro": 1365,
+            "valor": 2.24205
+          }
+        }
+      }
+    },
+    "AN2": {
+      "tercera": {
+        "n": 3224,
+        "sha256": "17ed622bd075cb74967b7aef5857d870d0ecb54f96b18619e5a297375c6c9d6f",
+        "toma": {
+          "locales": 89,
+          "rasterizados": 89,
+          "primer_cuadro": 0,
+          "ultimo_cuadro": 88,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 1,
+            "s": 0.03333,
+            "antes": 6.53602,
+            "despues": 6.78733,
+            "delta": 0.25131,
+            "anterior": 6.53602,
+            "posterior": 6.78733
+          },
+          "mayor_salto_camara": {
+            "cuadro": 28,
+            "valor": 0.13791
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 6,
+            "valor": 3.61991
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 6,
+            "valor": 61.30363
+          },
+          "mayor_pantalla": {
+            "cuadro": 9,
+            "valor": 8.0599
+          },
+          "distancia_cabeza": {
+            "cuadro": 9,
+            "valor": 3.14831
+          },
+          "distancia_planta": {
+            "cuadro": 27,
+            "valor": 2.12161
+          }
+        },
+        "suelta": {
+          "locales": 166,
+          "rasterizados": 166,
+          "primer_cuadro": 1365,
+          "ultimo_cuadro": 1530,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 1447,
+            "s": 48.23333,
+            "antes": 0.99523,
+            "despues": 0.7053,
+            "delta": 0.28993,
+            "anterior": 0.99523,
+            "posterior": 0.7053
+          },
+          "mayor_salto_camara": {
+            "cuadro": 1462,
+            "valor": 0.19686
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 1365,
+            "valor": 0
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 1401,
+            "valor": 2.60631
+          },
+          "mayor_pantalla": {
+            "cuadro": 1383,
+            "valor": 6.6033
+          },
+          "distancia_cabeza": {
+            "cuadro": 1460,
+            "valor": 1.52486
+          },
+          "distancia_planta": {
+            "cuadro": 1454,
+            "valor": 0.16298
+          }
+        },
+        "testigos": [
+          {
+            "n": 0,
+            "visible": 1,
+            "distancia": 2.61097,
+            "potencial": 6.53602,
+            "en_pantalla": 6.53602
+          },
+          {
+            "n": 6,
+            "visible": 1,
+            "distancia": 2.49765,
+            "potencial": 7.63281,
+            "en_pantalla": 7.63281
+          },
+          {
+            "n": 16,
+            "visible": 1,
+            "distancia": 2.25774,
+            "potencial": 6.82552,
+            "en_pantalla": 6.82552
+          },
+          {
+            "n": 17,
+            "visible": 1,
+            "distancia": 2.24161,
+            "potencial": 6.64714,
+            "en_pantalla": 6.64714
+          },
+          {
+            "n": 29,
+            "visible": 1,
+            "distancia": 2.17285,
+            "potencial": 5.21701,
+            "en_pantalla": 5.21701
+          },
+          {
+            "n": 30,
+            "visible": 1,
+            "distancia": 2.19947,
+            "potencial": 5.10981,
+            "en_pantalla": 5.10981
+          },
+          {
+            "n": 1423,
+            "visible": 1,
+            "distancia": 2.05073,
+            "potencial": 5.40495,
+            "en_pantalla": 5.40495
+          },
+          {
+            "n": 1424,
+            "visible": 1,
+            "distancia": 2.01586,
+            "potencial": 5.19401,
+            "en_pantalla": 5.19401
+          },
+          {
+            "n": 1446,
+            "visible": 1,
+            "distancia": 0.96065,
+            "potencial": 0.99523,
+            "en_pantalla": 0.99523
+          },
+          {
+            "n": 1450,
+            "visible": 1,
+            "distancia": 0.50236,
+            "potencial": 0.09592,
+            "en_pantalla": 0.09592
+          },
+          {
+            "n": 1453,
+            "visible": 1,
+            "distancia": 0.19127,
+            "potencial": 0,
+            "en_pantalla": 0
+          }
+        ]
+      },
+      "suave": {
+        "n": 3224,
+        "sha256": "8655a4ed16e79ecc4b6a22730d4cf6561dc5bec92feafcef5ee0bce955f10c48",
+        "toma": {
+          "locales": 89,
+          "rasterizados": 89,
+          "primer_cuadro": 0,
+          "ultimo_cuadro": 88,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 12,
+            "s": 0.4,
+            "antes": 7.52995,
+            "despues": 7.2066,
+            "delta": 0.32335,
+            "anterior": 7.52995,
+            "posterior": 7.2066
+          },
+          "mayor_salto_camara": {
+            "cuadro": 28,
+            "valor": 0.13943
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 5,
+            "valor": 2.23214
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 5,
+            "valor": 62.00173
+          },
+          "mayor_pantalla": {
+            "cuadro": 9,
+            "valor": 7.97396
+          },
+          "distancia_cabeza": {
+            "cuadro": 9,
+            "valor": 3.14022
+          },
+          "distancia_planta": {
+            "cuadro": 27,
+            "valor": 2.09502
+          }
+        },
+        "suelta": {
+          "locales": 166,
+          "rasterizados": 166,
+          "primer_cuadro": 1365,
+          "ultimo_cuadro": 1530,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 1447,
+            "s": 48.23333,
+            "antes": 1.13759,
+            "despues": 0.85026,
+            "delta": 0.28733,
+            "anterior": 1.13759,
+            "posterior": 0.85026
+          },
+          "mayor_salto_camara": {
+            "cuadro": 1462,
+            "valor": 0.197
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 1365,
+            "valor": 0
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 1384,
+            "valor": 3.99552
+          },
+          "mayor_pantalla": {
+            "cuadro": 1372,
+            "valor": 6.54774
+          },
+          "distancia_cabeza": {
+            "cuadro": 1460,
+            "valor": 1.50677
+          },
+          "distancia_planta": {
+            "cuadro": 1454,
+            "valor": 0.15058
+          }
+        }
+      },
+      "primera": {
+        "n": 3224,
+        "sha256": "7177e01acc39c073b7f474f7d78dfc87c72d771b58737d5e7fd602b3e9b609aa",
+        "toma": {
+          "locales": 89,
+          "rasterizados": 89,
+          "primer_cuadro": 0,
+          "ultimo_cuadro": 88,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 1,
+            "s": 0.03333,
+            "antes": 0,
+            "despues": 0,
+            "delta": 0,
+            "anterior": 0,
+            "posterior": 0
+          },
+          "mayor_salto_camara": {
+            "cuadro": 31,
+            "valor": 0.05502
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 0,
+            "valor": 0
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 0,
+            "valor": 0
+          },
+          "mayor_pantalla": {
+            "cuadro": 0,
+            "valor": 0
+          },
+          "distancia_cabeza": {
+            "cuadro": 1,
+            "valor": 1.35127
+          },
+          "distancia_planta": {
+            "cuadro": 4,
+            "valor": 2.15052
+          }
+        },
+        "suelta": {
+          "locales": 166,
+          "rasterizados": 166,
+          "primer_cuadro": 1365,
+          "ultimo_cuadro": 1530,
+          "cambios_visibilidad": [],
+          "ocultos_en_camara": [],
+          "mayor_salto_de_area": {
+            "n": 1366,
+            "s": 45.53333,
+            "antes": 0,
+            "despues": 0,
+            "delta": 0,
+            "anterior": 0,
+            "posterior": 0
+          },
+          "mayor_salto_camara": {
+            "cuadro": 1376,
+            "valor": 0.05527
+          },
+          "mayor_interposicion_rostro": {
+            "cuadro": 1365,
+            "valor": 0
+          },
+          "mayor_interposicion_cuerpo": {
+            "cuadro": 1365,
+            "valor": 0
+          },
+          "mayor_pantalla": {
+            "cuadro": 1365,
+            "valor": 0
+          },
+          "distancia_cabeza": {
+            "cuadro": 1376,
+            "valor": 1.29987
+          },
+          "distancia_planta": {
+            "cuadro": 1365,
+            "valor": 2.24205
+          }
+        }
+      }
+    }
+  },
+  "control": {
+    "AL": {
+      "tercera": {
+        "banco": "Inicial",
+        "igual_byte_a_byte": true,
+        "n": 3224,
+        "m": 3224,
+        "diferencias_bandera": 0,
+        "diferencias_relevantes": 0,
+        "error_area": 0.0,
+        "error_camara": 0
+      },
+      "suave": {
+        "banco": "Inicial",
+        "igual_byte_a_byte": true,
+        "n": 3224,
+        "m": 3224,
+        "diferencias_bandera": 0,
+        "diferencias_relevantes": 0,
+        "error_area": 0.0,
+        "error_camara": 0
+      },
+      "primera": {
+        "banco": "Inicial",
+        "igual_byte_a_byte": true,
+        "n": 3224,
+        "m": 3224,
+        "diferencias_bandera": 0,
+        "diferencias_relevantes": 0,
+        "error_area": 0,
+        "error_camara": 0
+      }
+    },
+    "AM": {
+      "tercera": {
+        "banco": "Reanudada",
+        "igual_byte_a_byte": true,
+        "n": 3224,
+        "m": 3224,
+        "diferencias_bandera": 0,
+        "diferencias_relevantes": 0,
+        "error_area": 0.0,
+        "error_camara": 0
+      },
+      "suave": {
+        "banco": "Reanudada",
+        "igual_byte_a_byte": true,
+        "n": 3224,
+        "m": 3224,
+        "diferencias_bandera": 0,
+        "diferencias_relevantes": 0,
+        "error_area": 0.0,
+        "error_camara": 0
+      },
+      "primera": {
+        "banco": "Reanudada",
+        "igual_byte_a_byte": true,
+        "n": 3224,
+        "m": 3224,
+        "diferencias_bandera": 0,
+        "diferencias_relevantes": 0,
+        "error_area": 0,
+        "error_camara": 0
+      }
+    },
+    "AN2": {
+      "tercera": {
+        "banco": "Integrada",
+        "igual_byte_a_byte": true,
+        "n": 3224,
+        "m": 3224,
+        "diferencias_bandera": 0,
+        "diferencias_relevantes": 0,
+        "error_area": 0.0,
+        "error_camara": 0
+      },
+      "suave": {
+        "banco": "Integrada",
+        "igual_byte_a_byte": true,
+        "n": 3224,
+        "m": 3224,
+        "diferencias_bandera": 0,
+        "diferencias_relevantes": 0,
+        "error_area": 0.0,
+        "error_camara": 0
+      },
+      "primera": {
+        "banco": "Integrada",
+        "igual_byte_a_byte": true,
+        "n": 3224,
+        "m": 3224,
+        "diferencias_bandera": 0,
+        "diferencias_relevantes": 0,
+        "error_area": 0,
+        "error_camara": 0
+      }
+    }
+  }
+}

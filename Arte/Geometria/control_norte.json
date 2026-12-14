@@ -1,0 +1,60 @@
+{
+  "fuente": "norte.jpg · Rowanwindwhistler, 2012-08-18, CC BY-SA 3.0. Ver Fuentes.md.",
+  "control_px": [
+    [
+      298,
+      308
+    ],
+    [
+      422,
+      275
+    ],
+    [
+      424,
+      505
+    ],
+    [
+      293,
+      506
+    ]
+  ],
+  "XY_tramos_local": [
+    [
+      52.46,
+      -7.77
+    ],
+    [
+      59.56,
+      -9.08
+    ],
+    [
+      62.63,
+      -9.64
+    ],
+    [
+      63.83,
+      -9.81
+    ]
+  ],
+  "altura_rectificacion_m": 13.679999999999993,
+  "ancho_m": 11.5525,
+  "homografia_px_a_m": [
+    [
+      0.2217289937518809,
+      0.005599217013936415,
+      -67.79979897835292
+    ],
+    [
+      -0.0010732443339743895,
+      -0.14059500775065395,
+      71.45553451168539
+    ],
+    [
+      0.002823533035258562,
+      0.0006270215311249594,
+      1.0
+    ]
+  ],
+  "rasante_referencia_m": 78.9,
+  "nota": "La esquina inferior está ocluida. La rasante varía de un extremo a otro. Sin control independiente de dimensiones de huecos."
+}

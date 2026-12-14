@@ -1,0 +1,147 @@
+{
+  "version": 2,
+  "s": {
+    "version": 1,
+    "dia": 1,
+    "minuto": 794.019333333471,
+    "revision": 11,
+    "escena": "calle",
+    "hechos": {
+      "InspeccionPrevia": true,
+      "Ocho": false,
+      "Seis": false,
+      "MarcaCorral": true,
+      "Testigo": false,
+      "Confesion": true,
+      "AroAusente": false,
+      "Reparacion": false,
+      "Comparacion": false,
+      "Cubierta": false,
+      "Grano": true,
+      "Huellas": true,
+      "ReconoceFalta": false,
+      "AcusacionFallida": false,
+      "OfertaSol": true
+    },
+    "sacos": {
+      "S1": "horno",
+      "S2": "mula"
+    },
+    "ramal": true,
+    "ovejas": [],
+    "resolucion": "abierta",
+    "diaDesenlace": null,
+    "pacto": true,
+    "reparacionTardia": false,
+    "deuda": {
+      "martin": 0,
+      "elvira": 1,
+      "acreedor": "sol"
+    },
+    "adelanto": "ofrecido",
+    "trabajo": null,
+    "permiso": true,
+    "intrusion": false,
+    "testigos": [],
+    "recuerdos": {},
+    "visitaNocturna": [],
+    "confianza": {
+      "ines": 0,
+      "martin": 1,
+      "domingo": 0,
+      "yusuf": 0,
+      "sancha": 0,
+      "lope": 0,
+      "sol": 1
+    },
+    "leidasPor": {},
+    "auxilio": false,
+    "buscaOvejas": false,
+    "historial": [
+      {
+        "dia": 1,
+        "minuto": 541.0966666666673,
+        "id": "grano",
+        "accion": "rastro"
+      },
+      {
+        "dia": 1,
+        "minuto": 550.8648333333392,
+        "id": "huellas",
+        "accion": "seguir"
+      },
+      {
+        "dia": 1,
+        "minuto": 553.6848333333407,
+        "id": "martin",
+        "accion": "permiso"
+      },
+      {
+        "dia": 1,
+        "minuto": 584.4620000000241,
+        "id": "corral",
+        "accion": "marca"
+      },
+      {
+        "dia": 1,
+        "minuto": 615.2313333333741,
+        "id": "martin",
+        "accion": "confesion"
+      },
+      {
+        "dia": 1,
+        "minuto": 616.4925000000414,
+        "id": "sol",
+        "accion": "trato"
+      },
+      {
+        "dia": 1,
+        "minuto": 616.4925000000414,
+        "id": "sol",
+        "accion": "pacto"
+      },
+      {
+        "dia": 1,
+        "minuto": 627.5688333333808,
+        "id": "mula",
+        "accion": "tomar"
+      },
+      {
+        "dia": 1,
+        "minuto": 666.0540000000683,
+        "id": "corral",
+        "accion": "cargarS1"
+      },
+      {
+        "dia": 1,
+        "minuto": 710.2026666667589,
+        "id": "ines",
+        "accion": "descargarS1"
+      },
+      {
+        "dia": 1,
+        "minuto": 749.8706666667804,
+        "id": "corral",
+        "accion": "cargarS2"
+      }
+    ]
+  },
+  "p": [
+    27.0868195775122,
+    -38.53569916985449
+  ],
+  "a": -13.747053084193558,
+  "yaw": -0.64,
+  "pitch": 0.48,
+  "zoom": 5.35,
+  "m": [
+    29.221604307977064,
+    -38.57247362399805
+  ],
+  "ma": -1.5535717248414558,
+  "entry": -1,
+  "lab": true,
+  "t": 540.4666666665038,
+  "trail": [],
+  "sceneTime": 0
+}

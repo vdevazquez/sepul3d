@@ -1,0 +1,274 @@
+{
+  "unidad": "metro, segundo",
+  "cuadros": 252,
+  "vertices": 1314432,
+  "triangulos_tronco": [
+    0
+  ],
+  "triangulos_silla": [
+    25,
+    27,
+    29
+  ],
+  "tronco": {
+    "Jubon": {
+      "separacion": 0.05151437,
+      "t": 1.93333333,
+      "vertice": 185,
+      "posicion": [
+        -0.31276022,
+        1.14749626,
+        0.09891701
+      ],
+      "muestras": 183116
+    },
+    "Hombro_I": {
+      "separacion": 0.14675119,
+      "t": 2.06666667,
+      "vertice": 2887,
+      "posicion": [
+        -0.32421823,
+        1.33656203,
+        -0.36721699
+      ],
+      "muestras": 14594
+    },
+    "Codo_I": {
+      "separacion": 0.11436787,
+      "t": 1.75,
+      "vertice": 2986,
+      "posicion": [
+        -0.25090796,
+        1.36392933,
+        -0.26589859
+      ],
+      "muestras": 14379
+    },
+    "Nudillos_I": {
+      "separacion": 0.17612944,
+      "t": 0.58333333,
+      "vertice": 3294,
+      "posicion": [
+        -0.41444012,
+        1.20370855,
+        -0.35321582
+      ],
+      "muestras": 9387
+    },
+    "Hombro_D": {
+      "separacion": 0.03979375,
+      "t": 1.76666667,
+      "vertice": 3553,
+      "posicion": [
+        -0.29996752,
+        1.26549995,
+        0.44118042
+      ],
+      "muestras": 14045
+    },
+    "Codo_D": {
+      "separacion": 0.04405027,
+      "t": 1.81666667,
+      "vertice": 3701,
+      "posicion": [
+        -0.28556577,
+        1.28588413,
+        0.41607649
+      ],
+      "muestras": 9257
+    },
+    "Saya de camino · asiento y talle": {
+      "separacion": 0.17096192,
+      "t": 2.08333333,
+      "vertice": 4380,
+      "posicion": [
+        -0.43368591,
+        1.13012342,
+        0.12533438
+      ],
+      "muestras": 19722
+    },
+    "Saya de camino · vuelo izquierdo": {
+      "separacion": 0.0103384,
+      "t": 4.18333333,
+      "vertice": 4449,
+      "posicion": [
+        -0.27570159,
+        1.1579939,
+        -0.13300039
+      ],
+      "muestras": 62866
+    },
+    "Saya de camino · vuelo derecho": {
+      "separacion": 0.01058625,
+      "t": 4.18333333,
+      "vertice": 4843,
+      "posicion": [
+        0.27570159,
+        1.1579939,
+        -0.13300039
+      ],
+      "muestras": 33610
+    },
+    "Nudillos_D": {
+      "separacion": 0.13610208,
+      "t": 0.55,
+      "vertice": 4058,
+      "posicion": [
+        -0.43882099,
+        1.17396498,
+        0.46909511
+      ],
+      "muestras": 4482
+    },
+    "Rodilla_I": {
+      "separacion": 0.01225893,
+      "t": 4.18333333,
+      "vertice": 3429,
+      "posicion": [
+        -0.30894029,
+        1.04777304,
+        -0.05903534
+      ],
+      "muestras": 30030
+    },
+    "Zapato_I": {
+      "separacion": 0.04954313,
+      "t": 3.56666667,
+      "vertice": 3537,
+      "posicion": [
+        -0.34607093,
+        0.95409518,
+        -0.01429926
+      ],
+      "muestras": 12785
+    },
+    "Cabeza_Elvira": {
+      "separacion": 0.19753172,
+      "t": 1.76666667,
+      "vertice": 1531,
+      "posicion": [
+        -0.36101095,
+        1.29792887,
+        0.03811016
+      ],
+      "muestras": 3276
+    },
+    "Rodilla_D": {
+      "separacion": 0.01230269,
+      "t": 4.18333333,
+      "vertice": 4193,
+      "posicion": [
+        0.30894029,
+        1.04777304,
+        -0.05903534
+      ],
+      "muestras": 11555
+    },
+    "Zapato_D": {
+      "separacion": 0.049541,
+      "t": 3.91666667,
+      "vertice": 4301,
+      "posicion": [
+        0.34607093,
+        0.95409518,
+        -0.01429926
+      ],
+      "muestras": 5089
+    }
+  },
+  "cruce": {
+    "Saya de camino · vuelo derecho": {
+      "separacion": 0.03988648,
+      "t": 3.13333333,
+      "vertice": 5057,
+      "posicion": [
+        0.1859444,
+        1.53405264,
+        0.31608446
+      ],
+      "muestras": 3767
+    }
+  },
+  "sentada": {
+    "Rodilla_I": {
+      "separacion": 0.01225893,
+      "t": 4.18333333,
+      "vertice": 3429,
+      "posicion": [
+        -0.30894029,
+        1.04777304,
+        -0.05903534
+      ],
+      "muestras": 5312
+    },
+    "Zapato_I": {
+      "separacion": 0.04954313,
+      "t": 3.66666667,
+      "vertice": 3537,
+      "posicion": [
+        -0.34607093,
+        0.95409518,
+        -0.01429926
+      ],
+      "muestras": 2304
+    },
+    "Rodilla_D": {
+      "separacion": 0.01230269,
+      "t": 4.18333333,
+      "vertice": 4193,
+      "posicion": [
+        0.30894029,
+        1.04777304,
+        -0.05903534
+      ],
+      "muestras": 5312
+    },
+    "Zapato_D": {
+      "separacion": 0.049541,
+      "t": 3.91666667,
+      "vertice": 4301,
+      "posicion": [
+        0.34607093,
+        0.95409518,
+        -0.01429926
+      ],
+      "muestras": 2304
+    },
+    "Saya de camino · vuelo izquierdo": {
+      "separacion": 0.0103384,
+      "t": 4.18333333,
+      "vertice": 4449,
+      "posicion": [
+        -0.27570159,
+        1.1579939,
+        -0.13300039
+      ],
+      "muestras": 7392
+    },
+    "Saya de camino · vuelo derecho": {
+      "separacion": 0.01058625,
+      "t": 4.18333333,
+      "vertice": 4843,
+      "posicion": [
+        0.27570159,
+        1.1579939,
+        -0.13300039
+      ],
+      "muestras": 7399
+    }
+  },
+  "asiento": {
+    "Saya de camino · asiento y talle": {
+      "separacion": 0.00000858,
+      "t": 3.66666667,
+      "vertice": 4310,
+      "posicion": [
+        0,
+        1.43019999,
+        0.014
+      ],
+      "muestras": 4544
+    }
+  }
+}

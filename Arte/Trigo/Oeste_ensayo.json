@@ -1,0 +1,25 @@
+{
+  "referencia": "DGC 40227, partes y observación exterior del 13/04/2015. PNOA MA julio 2023 y expedita LiDAR 13/09/2025. Geometría propia de ensayo sin fotografía incorporada. Ausencia de control terrestre.",
+  "sistema": "EPSG:25830. E − 437250, N − 4572050, cota − 900. Metros. glTF con Y arriba.",
+  "sustituye_visual": [
+    543,
+    545
+  ],
+  "sobre_parte": [
+    544,
+    547
+  ],
+  "ajuste": "ajuste.json",
+  "bajos": "Solar/estratos.json",
+  "frentes": [
+    "F0547-00-000",
+    "F0544-00-006",
+    "F0545-00-003"
+  ],
+  "limites": "Trigo 3 y 4. Alzados de ensayo según observación de 2015. Cota local provisional 79,169 m en la meseta de Trigo 3. Barandilla, tramos de escalera y alturas de huecos por verificar. La foto de 2015 de Trigo 5 es incompatible con la falta de cubierta continua en 2025. En 0543 solo se ensayan cuerpos laterales y el soporte inferior de 89 ecos de 2025. Otros 16 ecos elevados y el aislado se documentan en Solar, fuera del suelo. Se conserva la colisión catastral completa y se protege el conjunto privado, sin crear un paso. Los materiales y la ocupación posteriores al vuelo se desconocen.",
+  "malla": {
+    "triangulos": 13404,
+    "primitivas": 7,
+    "bytes": 1390820
+  }
+}

@@ -57,7 +57,7 @@ if __name__=='__main__':
     tabla=[]
     for id,p in pos.items():
         radio={'elvira':control['radioElvira'],'mula':control['radioMula'],'grano':0,'huellas':0,
-               'corral':.94,'cuenta':.46,'puesto':.96,'carro':.94}.get(id,.23 if id.startswith('fila_') else (.315 if id.startswith(('oveja','reunida')) else .257))
+               'corral':.94,'cuenta':.46,'puesto':.96,'carro':.94}.get(id,(.315 if id.startswith(('oveja','reunida')) else .257))
         dist,n=cerca(p)
         tabla.append([id,round(p[0],3),round(p[1],3),radio,n,round(dist,3),round(dist-radio,3)])
     f=io.StringIO()
@@ -72,20 +72,32 @@ if __name__=='__main__':
         if t[-1]<0:print('Conflicto de referencia',t)
     assert min(t[-1] for t in tabla)>0
     hitos=[]
+    caminantes=[]
     for f in sorted((root/'Pruebas'/'Mision'/'Partidas').glob('[0-9][0-9]_*.json')):
         d=leer(f)
         s=d['s']
         objetivos=['lope','sol','lope','ines','corral','ines','ines','ines','ines']
         i=int(f.name[:2])
         objetivo=objetivos[i-1]
-        assert math.dist(d['p'],pos[objetivo])<=control['alcance']
+        conjunto=[d.get('rondaLope'),*(d.get('paseo') or [None,None])]
+        presente=d['rondaLope']['p'] if objetivo=='lope' and d.get('rondaLope') else pos[objetivo]
+        assert math.dist(d['p'],presente)<=control['alcance']
+        for k,r in zip(('lope','vecino','vecina'),conjunto):
+            if not r:continue
+            q=r['p']
+            dist,n=cerca(q)
+            h=dist-.257
+            mp=math.dist(d['p'],q)-.257-control['radioElvira']
+            mm=math.dist(d['m'],q)-.257-control['radioMula']
+            assert min(h,mp,mm)>=-.0005
+            caminantes.append([i,k,round(q[0],5),round(q[1],5),n,round(h,4),round(mp,4),round(mm,4)])
         for k,r in [('p',control['radioElvira']),('m',control['radioMula'])]:
             p=d[k]
             distancia,n=cerca(p)
             h=distancia-r
             assert h>0
             hitos.append([i,k,round(p[0],5),round(p[1],5),n,round(h,4),objetivo if k=='p' else '',
-                round(math.dist(p,pos[objetivo]),4) if k=='p' else ''])
+                round(math.dist(p,presente),4) if k=='p' else ''])
     assert len(hitos)==18
     buf=io.StringIO()
     out=csv.writer(buf,delimiter=';',lineterminator='\n')
@@ -94,4 +106,29 @@ if __name__=='__main__':
     archivo=Path(__file__).with_name('puntos.csv')
     if '--comprobar' in sys.argv:assert archivo.read_text(encoding='utf-8')==buf.getvalue()
     else:archivo.write_text(buf.getvalue(),encoding='utf-8')
-    print(f'Puntos · 18 apoyos estáticos. Holgura mínima {min(o[5] for o in hitos):.3f} m en planta. Nueve objetivos dentro del radio nominal en su puesto.')
+    print(f'Puntos · 18 apoyos estáticos. Holgura mínima {min(o[5] for o in hitos):.3f} m en planta. Nueve objetivos dentro del radio de conversación.')
+    buf=io.StringIO()
+    out=csv.writer(buf,delimiter=';',lineterminator='\n')
+    out.writerow(['punto','objeto','este_local_m','norte_local_m','obstaculo','holgura_m','margen_elvira_m','margen_mula_m'])
+    out.writerows(caminantes)
+    archivo=Path(__file__).with_name('paseantes.csv')
+    if '--comprobar' in sys.argv:assert archivo.read_text(encoding='utf-8')==buf.getvalue()
+    else:archivo.write_text(buf.getvalue(),encoding='utf-8')
+    print(f'Lope y viandantes en PUN2 · {len(caminantes)} posiciones cotejadas, holgura mínima de {min(min(k[-3:]) for k in caminantes):.4f} m en planta.')
+
+    # Los dos primeros campos son el ID del ensayo de huellas y el origen
+    # de la pieza. Coordenadas ENU en m. Una cota de base -1000 indica
+    # que cada vértice de base se apoya en una vertical de terreno distinta.
+    muebles=[{'puntos':p,'alto':a} for p,a in zip(leer(datos/'mobiliario_museo.json'),(.75,.55,1.20),strict=True)]
+    muebles+=leer(datos/'mobiliario_trigo.json')+leer(datos/'mobiliario_lotes.json')
+    assert [o['puntos'] for o in muebles]==obs
+    archivo=Path(__file__).with_name('prismas.txt')
+    filas=[str(len(muebles))]
+    for j,o in enumerate(muebles):
+        inferior=o.get('Zinferior',-1000)
+        alto=o['Zsuperior']-inferior if 'Zsuperior' in o else o['alto']
+        filas.append(' '.join(map(str,[10000+j,o.get('lote',0),len(o['puntos']),inferior,alto,
+                                        *(v for p in o['puntos'] for v in p)])))
+    contenido='\n'.join(filas)+'\n'
+    if '--comprobar' in sys.argv:assert archivo.read_text(encoding='ascii')==contenido
+    else:archivo.write_text(contenido,encoding='ascii')

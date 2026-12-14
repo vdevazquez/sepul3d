@@ -1,0 +1,274 @@
+{
+  "chromium": "156.0.8078.79",
+  "tamano": [
+    1080,
+    684
+  ],
+  "casos": {
+    "rostro": {
+      "A": {
+        "ms": [
+          95.4,
+          102.8,
+          93.5
+        ],
+        "triangles": 4028,
+        "calls": 2,
+        "construccion_ms": 90.8
+      },
+      "B": {
+        "ms": [
+          279.8,
+          433.7,
+          392.1
+        ],
+        "triangles": 4028,
+        "calls": 2,
+        "construccion_ms": 230.8
+      }
+    },
+    "espalda": {
+      "B": {
+        "ms": [
+          330.8,
+          323.6,
+          294.9
+        ],
+        "triangles": 6352,
+        "calls": 10,
+        "construccion_ms": 79.3
+      },
+      "A": {
+        "ms": [
+          151.5,
+          74.5,
+          71.2
+        ],
+        "triangles": 6352,
+        "calls": 10,
+        "construccion_ms": 26
+      }
+    },
+    "frontal": {
+      "A": {
+        "ms": [
+          124.4,
+          111,
+          133.2
+        ],
+        "triangles": 5584,
+        "calls": 7,
+        "construccion_ms": 8.5
+      },
+      "B": {
+        "ms": [
+          308.4,
+          240.7,
+          246.6
+        ],
+        "triangles": 5584,
+        "calls": 7,
+        "construccion_ms": 8.4
+      }
+    },
+    "manos": {
+      "B": {
+        "ms": [
+          479.1,
+          492.6,
+          398.1
+        ],
+        "triangles": 6508,
+        "calls": 9,
+        "construccion_ms": 15.8
+      },
+      "A": {
+        "ms": [
+          140.9,
+          117.7,
+          250.2
+        ],
+        "triangles": 6508,
+        "calls": 9,
+        "construccion_ms": 4.2
+      }
+    },
+    "vecinos": {
+      "A": {
+        "ms": [
+          436.5,
+          344.5,
+          143.3
+        ],
+        "triangles": 15056,
+        "calls": 25,
+        "construccion_ms": 15.8
+      },
+      "B": {
+        "ms": [
+          778.5,
+          705.3,
+          632.8
+        ],
+        "triangles": 15056,
+        "calls": 25,
+        "construccion_ms": 25.5
+      }
+    },
+    "plaza": {
+      "B": {
+        "ms": [
+          516.4,
+          654.9,
+          501.4
+        ],
+        "triangles": 15606,
+        "calls": 33,
+        "construccion_ms": 38.8
+      },
+      "A": {
+        "ms": [
+          393.8,
+          435.3,
+          245.5
+        ],
+        "triangles": 15606,
+        "calls": 33,
+        "construccion_ms": 12.7
+      }
+    },
+    "subida": {
+      "A": {
+        "ms": [
+          172.1,
+          142.3,
+          101
+        ],
+        "triangles": 6490,
+        "calls": 12,
+        "construccion_ms": 1.5
+      },
+      "B": {
+        "ms": [
+          110.5,
+          140.2,
+          128.4
+        ],
+        "triangles": 6490,
+        "calls": 12,
+        "construccion_ms": 2
+      }
+    },
+    "mula": {
+      "B": {
+        "ms": [
+          435.9,
+          397.8,
+          337.3
+        ],
+        "triangles": 5424,
+        "calls": 11,
+        "construccion_ms": 9.8
+      },
+      "A": {
+        "ms": [
+          90.7,
+          65.2,
+          189.4
+        ],
+        "triangles": 5424,
+        "calls": 11,
+        "construccion_ms": 5
+      }
+    },
+    "albarda": {
+      "A": {
+        "ms": [
+          93.5,
+          97.8,
+          131.1
+        ],
+        "triangles": 5424,
+        "calls": 11,
+        "construccion_ms": 2.7
+      },
+      "B": {
+        "ms": [
+          316.3,
+          283.4,
+          245.2
+        ],
+        "triangles": 5424,
+        "calls": 11,
+        "construccion_ms": 10.5
+      }
+    },
+    "lana": {
+      "B": {
+        "ms": [
+          415,
+          466.7,
+          433.5
+        ],
+        "triangles": 4968,
+        "calls": 34,
+        "construccion_ms": 37.3
+      },
+      "A": {
+        "ms": [
+          132.5,
+          155.3,
+          99.2
+        ],
+        "triangles": 4968,
+        "calls": 34,
+        "construccion_ms": 10.9
+      }
+    },
+    "camino": {
+      "A": {
+        "ms": [
+          286,
+          281.4,
+          241.9
+        ],
+        "triangles": 13802,
+        "calls": 31,
+        "construccion_ms": 16.8
+      },
+      "B": {
+        "ms": [
+          443.6,
+          379.7,
+          419.1
+        ],
+        "triangles": 13802,
+        "calls": 31,
+        "construccion_ms": 8
+      }
+    },
+    "reata": {
+      "B": {
+        "ms": [
+          368.4,
+          446.4,
+          444.9
+        ],
+        "triangles": 11752,
+        "calls": 21,
+        "construccion_ms": 33.1
+      },
+      "A": {
+        "ms": [
+          129.9,
+          149.3,
+          131.2
+        ],
+        "triangles": 11752,
+        "calls": 21,
+        "construccion_ms": 5.4
+      }
+    }
+  },
+  "errores": []
+}

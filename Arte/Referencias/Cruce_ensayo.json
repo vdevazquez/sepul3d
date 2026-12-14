@@ -1,0 +1,44 @@
+{
+  "sustituye_visual": [
+    566,
+    570
+  ],
+  "sobre_parte": [],
+  "sector": "Cruce ante el Museo",
+  "tramos": [
+    {
+      "tramo": "F0566-00-002",
+      "ancho_m": 15.965,
+      "alcance": "Portada y reja, balcón sobre portada y otra balconera. Cuatro aperturas superiores estimadas."
+    },
+    {
+      "tramo": "F0566-00-003",
+      "ancho_m": 10.223,
+      "alcance": "Balconera, hueco bajo cubierta y esquina de sillar."
+    },
+    {
+      "tramo": "F0566-00-004",
+      "ancho_m": 3.405,
+      "alcance": "Retorno del sillar y parte de un hueco alto. Resto por comprobar."
+    },
+    {
+      "tramo": "F0570-00-004",
+      "ancho_m": 8.192,
+      "alcance": "Dos rejas y puerta. En vuelo de madera, dos balconeras al ras y ventana. Dos ventanas superiores."
+    }
+  ],
+  "cubiertas": "Techo_cruce.json. Conservar patio interior en 0566.",
+  "eje_portada_ensayo": [
+    -31.2466,
+    114.5898
+  ],
+  "colision": "Huella DGC. Sin acceso al interior ni obstáculos exentos nuevos. El murete y las bolas pertenecen al ensayo del Museo.",
+  "limites": "Lectura exterior por contraste de abril de 2015. Confirmar distancias a esquina y puerta, perfil del frontón, escudos, vuelos, huecos y materiales. La cubierta de 0566 contiene retornos rotulados como suelo. Comprobar interferencias en trasera. Caras ocultas sin detalle.",
+  "origen": "EPSG:25830 trasladado. Metros Blender, glTF (x,z,−y).",
+  "referencia": "DGC 40227 de 21/08/2026 y LiDAR PNOA de 13/09/2025. Geometría provisional de las fachadas públicas. Comprobación de vanos en consulta institucional del 14/12/2026. Documentación en LEEME.md.",
+  "malla": {
+    "triangulos": 33296,
+    "primitivas": 5,
+    "bytes": 3058036
+  }
+}

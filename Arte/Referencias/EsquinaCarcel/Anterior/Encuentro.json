@@ -1,0 +1,48 @@
+{
+  "sustituye_visual": [],
+  "sobre_parte": [
+    542,
+    747,
+    748
+  ],
+  "frentes": [
+    "F0542-00-030",
+    "F0747-00-000",
+    "F0748-00-008"
+  ],
+  "origen": "EPSG:25830 trasladado. Metros Blender, glTF (x,z,−y).",
+  "referencia": "DGC 40227, vuelo PNOA 13/09/2025. Interpretación sobre foto de B. Núñez González 02/07/2016 CC BY-SA 4.0, ver Referencias/Fotografias.csv. Contraste externo DGC y PECH de hechos visibles sin fotografías incorporadas. Provisional.",
+  "requiere": "Esquina25_ensayo y las masas base. Contacto con Castillo y Carcel. Sin colisiones nuevas.",
+  "limites": "Estudio de paños exteriores. El extremo del 7 y parte del testero están ocultos en las fotografías disponibles. La fábrica continua señala el fondo provisional. No certifica ausencia de huecos. Ver Trigo7/LEEME.md.",
+  "portal_parcial_en_glb": false,
+  "malla": {
+    "triangulos": 25028,
+    "primitivas": 5,
+    "bytes": 2136700
+  },
+  "sector": "Plaza del Trigo · giro hacia la Plaza de España y testero meridional de Trigo 8",
+  "tramos": [
+    {
+      "tramo": "F0542-00-030",
+      "ancho_m": 6.984,
+      "alcance": "Retorno de piedra, farol, bajante, esquina y alero. Sin apertura de la hipótesis de portal."
+    },
+    {
+      "tramo": "F0747-00-000",
+      "ancho_m": 2.455,
+      "alcance": "Balconera baja sobre ménsulas claras, inicio de vuelo superior y encuentro con bajante."
+    },
+    {
+      "tramo": "F0748-00-008",
+      "ancho_m": 6.414,
+      "alcance": "Una ventana baja, una balconera alta, continuación del vuelo y del alero. La última mitad tiene respaldo parcial."
+    }
+  ],
+  "colision": "Conservar las huellas previas. Ningún obstáculo nuevo ni sustitución. Sin portal del 7 ni pretil.",
+  "respaldo": {
+    "control": "Trigo7/Contacto.json, Esquinas.json, Medidas.json y Presencia_local.json",
+    "sha256_propuesta": "1c8230ac7ca0dedb9e2b684e2ec390a38716085103f31d59e92308b7b6bd9b86",
+    "sha256_binario_glb": "992bdc00ee465b8d8f9084d8293432711dfb15b554fb1c47bd7ec015d6615883",
+    "igualdad": "Todos los datos binarios de la propuesta aprobada son idénticos. En JSON del GLB solo cambia el nombre de la pieza."
+  }
+}

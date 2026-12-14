@@ -1,0 +1,219 @@
+{
+  "sistema": "EPSG:25830 trasladado. Metros Blender. El eje OSM se conserva en Perfiles.csv.",
+  "motivo": "El arco inferior se aprecia retranqueado en la fotografía de 2025 y hacia el sur respecto al eje. Marcha de prueba limitada al tramo interior de la calle.",
+  "caja": [
+    [
+      1.529523,
+      72.662741
+    ],
+    [
+      2.275347,
+      74.629853
+    ],
+    [
+      -2.832534,
+      76.224742
+    ],
+    [
+      -3.725043,
+      74.30343
+    ]
+  ],
+  "centros": [
+    [
+      1.902435,
+      73.646297
+    ],
+    [
+      -3.2787885,
+      75.264086
+    ]
+  ],
+  "pies": [
+    [
+      [
+        -3.725043,
+        74.30343
+      ],
+      [
+        -4.01,
+        73.69
+      ],
+      [
+        1.21,
+        71.82
+      ],
+      [
+        1.529523,
+        72.662741
+      ]
+    ],
+    [
+      [
+        2.81,
+        76.04
+      ],
+      [
+        2.15,
+        76.27
+      ],
+      [
+        -1.98,
+        78.06
+      ],
+      [
+        -2.832534,
+        76.224742
+      ],
+      [
+        2.275347,
+        74.629853
+      ]
+    ]
+  ],
+  "control_restitucion": "control_restitucion.json",
+  "altura_maxima_Z_local": 80.48,
+  "control_caja_sobre_toda_la_rasante": {
+    "punto": [
+      -3.72504,
+      74.30343,
+      78.09364
+    ],
+    "puntos": 548,
+    "z_min_m": 77.25854,
+    "altura_minima_m": 2.38636
+  },
+  "suelo_sha256": "6e27eab72dc4c88cae7b9d4fc13fa7200ec1d586fee14f4e99e6b6c73fb74138",
+  "nota": "Holguras XY para discos del controlador sobre una polilínea estática. Se comprueba cada actor por separado. Sin simular paso, cinemática de montura, correas, balanceo, cámara ni otros peatones. Las cotas del intradós son provisionales.",
+  "OSM": {
+    "tramo_xy": [
+      [
+        5.81,
+        73.61
+      ],
+      [
+        -3.83,
+        76.62
+      ],
+      [
+        -7.24,
+        80.3
+      ]
+    ],
+    "ruta_completa_en_planta_m": 187.02117,
+    "tramo_planta_m": 15.11602,
+    "longitud_bajo_huella_m": 5.34523,
+    "longitud_en_colision_con_apoyos_m": 5.34523,
+    "Z_local_en_vertices": [
+      76.7706,
+      78.2492,
+      78.8732
+    ],
+    "longitud_muestreada_xyz_m": 15.26795,
+    "distancia_firmada_minima_a_apoyos_muestreada_m": -0.08,
+    "distancia_XY_a_huellas_contiguas_m": 1.42541,
+    "distancia_XY_a_mobiliario_y_muro_m": 0.97979,
+    "distancia_XY_a_apoyos_visuales_m": 0.37573,
+    "distancia_XY_a_apoyos_colision_m": 0.0,
+    "actores": {
+      "Elvira": {
+        "radio_juego_m": 0.275,
+        "bloqueo_en_caja_o_contiguos": true,
+        "margen_XY_m": null,
+        "mas_cercanos_xy": [
+          [
+            -2.79853,
+            76.29793
+          ],
+          [
+            -2.79853,
+            76.29793
+          ]
+        ]
+      },
+      "Mula": {
+        "radio_juego_m": 0.57,
+        "bloqueo_en_caja_o_contiguos": true,
+        "margen_XY_m": null,
+        "mas_cercanos_xy": [
+          [
+            -2.79853,
+            76.29793
+          ],
+          [
+            -2.79853,
+            76.29793
+          ]
+        ]
+      }
+    }
+  },
+  "ensayo": {
+    "tramo_xy": [
+      [
+        5.81,
+        73.61
+      ],
+      [
+        1.902435,
+        73.646297
+      ],
+      [
+        -3.2787885,
+        75.264086
+      ],
+      [
+        -7.24,
+        80.3
+      ]
+    ],
+    "ruta_completa_en_planta_m": 187.64796,
+    "tramo_planta_m": 15.74281,
+    "longitud_bajo_huella_m": 5.42792,
+    "longitud_en_colision_con_apoyos_m": 0.0,
+    "Z_local_en_vertices": [
+      76.7706,
+      77.31463,
+      78.08488,
+      78.8732
+    ],
+    "longitud_muestreada_xyz_m": 15.88669,
+    "distancia_firmada_minima_a_apoyos_muestreada_m": 0.94473,
+    "distancia_XY_a_huellas_contiguas_m": 1.72847,
+    "distancia_XY_a_mobiliario_y_muro_m": 0.97979,
+    "distancia_XY_a_apoyos_visuales_m": 1.41535,
+    "distancia_XY_a_apoyos_colision_m": 0.94467,
+    "actores": {
+      "Elvira": {
+        "radio_juego_m": 0.275,
+        "bloqueo_en_caja_o_contiguos": false,
+        "margen_XY_m": 0.66967,
+        "mas_cercanos_xy": [
+          [
+            -3.57503,
+            75.6407
+          ],
+          [
+            -2.83253,
+            76.22474
+          ]
+        ]
+      },
+      "Mula": {
+        "radio_juego_m": 0.57,
+        "bloqueo_en_caja_o_contiguos": false,
+        "margen_XY_m": 0.37467,
+        "mas_cercanos_xy": [
+          [
+            -3.57503,
+            75.6407
+          ],
+          [
+            -2.83253,
+            76.22474
+          ]
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,1243 @@
+{
+  "blender": "4.3.2",
+  "archivos": 99,
+  "imagenes": 95,
+  "revisar": [],
+  "bibliotecas": [
+    {
+      "fichero": "BaseOriginal/Base_Sepulveda/Sepulveda.blend",
+      "sha256": "6d296bce980fb405c483102e4016f66b62788aa3f2cd2edecf668579e498025a",
+      "imagenes": [
+        {
+          "nombre": "PNOA.jpg",
+          "sha256": "e28be78531f0d8b931a13958072567b07db2666424943f936a67576948b1524b",
+          "origen": "BaseOriginal/Base_Sepulveda/PNOA.jpg"
+        }
+      ],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Ala537_ensayo.blend",
+      "sha256": "12e3da546b18b9abdcc167e2d3d393198a2f6f9d27f08055306bc0e989177d4a",
+      "imagenes": [
+        {
+          "nombre": "Caliza_Color.png",
+          "sha256": "bfbe4e5e63f3b13098e1f4578c4509038dac9b7aee8786fe1378783ebd13e365",
+          "origen": "Arte/Luz/Caliza/Caliza_Color.png"
+        },
+        {
+          "nombre": "Caliza_Altura.png",
+          "sha256": "1fff381ef696a6eb9cc291b3b01a855bba6c6ea661e986726b98430650f0791d",
+          "origen": "Arte/Luz/Caliza/Caliza_Altura.png"
+        }
+      ],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Alfonso_ensayo.blend",
+      "sha256": "0e6605fccc2399292c5c0ba176ba99bfaec5bc84a7b8688c1a7fb943f0ba5da4",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Azogue_ensayo.blend",
+      "sha256": "9186aed0b433e1a3e6c3a6b2541c4f566ca2a412491ef58b5b12f499095fb4a7",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Bajada/Anclajes/Herrajes_A.blend",
+      "sha256": "53ea93ef139b8032fe9a7bbe82a3283ea4d2451ca97f120de17939e70589a50d",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Bajada/Anclajes/Herrajes_B.blend",
+      "sha256": "c3ba871149c87aee797d0e70f2cfd994743d3d60340c5640023aa63a973a235a",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Bajada_ensayo.blend",
+      "sha256": "d131960525aefbf158d2084bdab6ecfb122ae3a916209cb50d46bb001ab6575b",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Barbacana/Control.blend",
+      "sha256": "e1e7bd1a5a00311a83cb520c803be283658ed34b8ce5dfb6fa1b5c96f7c6f968",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Barbacana/Nueve/Barbacana_estudio.blend",
+      "sha256": "e7e9209c91b7b6cf5fcec7f1449f3aee6badcc749cf736c128e53709367814be",
+      "imagenes": [
+        {
+          "nombre": "Caliza_Color.png",
+          "sha256": "bfbe4e5e63f3b13098e1f4578c4509038dac9b7aee8786fe1378783ebd13e365",
+          "origen": "Arte/Luz/Caliza/Caliza_Color.png"
+        },
+        {
+          "nombre": "Caliza_Altura.png",
+          "sha256": "1fff381ef696a6eb9cc291b3b01a855bba6c6ea661e986726b98430650f0791d",
+          "origen": "Arte/Luz/Caliza/Caliza_Altura.png"
+        }
+      ],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Barbacana/Nueve/Control/Barbacana.blend",
+      "sha256": "c2ef862aefcd070ddeb06185ca23bb97cdabb540dcba43e01675c4398293e765",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Barbacana/Nueve/Control/Remate.blend",
+      "sha256": "700275bed5fdc68c575097da1f15aea21450ab1120d4a868c85f55bc72e6a699",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Barbacana/Nueve/Remate_estudio.blend",
+      "sha256": "84ee1c634cdc0d6ba9298895c5c04f98c434a5c33853f986ef3cb8e9c13d4a23",
+      "imagenes": [
+        {
+          "nombre": "Caliza_Color.png",
+          "sha256": "bfbe4e5e63f3b13098e1f4578c4509038dac9b7aee8786fe1378783ebd13e365",
+          "origen": "Arte/Luz/Caliza/Caliza_Color.png"
+        },
+        {
+          "nombre": "Caliza_Altura.png",
+          "sha256": "1fff381ef696a6eb9cc291b3b01a855bba6c6ea661e986726b98430650f0791d",
+          "origen": "Arte/Luz/Caliza/Caliza_Altura.png"
+        }
+      ],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Barbacana_ensayo.blend",
+      "sha256": "e7e9209c91b7b6cf5fcec7f1449f3aee6badcc749cf736c128e53709367814be",
+      "imagenes": [
+        {
+          "nombre": "Caliza_Color.png",
+          "sha256": "bfbe4e5e63f3b13098e1f4578c4509038dac9b7aee8786fe1378783ebd13e365",
+          "origen": "Arte/Luz/Caliza/Caliza_Color.png"
+        },
+        {
+          "nombre": "Caliza_Altura.png",
+          "sha256": "1fff381ef696a6eb9cc291b3b01a855bba6c6ea661e986726b98430650f0791d",
+          "origen": "Arte/Luz/Caliza/Caliza_Altura.png"
+        }
+      ],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Carcel_ensayo.blend",
+      "sha256": "67f4b92c5d97cb62ee2933f93695360d54d9cd54fbc39168e605c45329036cae",
+      "imagenes": [
+        {
+          "nombre": "Enrasada_Color.png",
+          "sha256": "172fda3b7234802562a2568fe8313caafe2fee8d7bc69b21c9ec4beb054fa795",
+          "origen": "Arte/Luz/Caliza/Enrasada_Color.png"
+        },
+        {
+          "nombre": "Enrasada_Altura.png",
+          "sha256": "85bd0f8f6af07be1921d5fa33cdc38d8f22112d22e4f190a82923303692613a8",
+          "origen": "Arte/Luz/Caliza/Enrasada_Altura.png"
+        }
+      ],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Castillo/Control.blend",
+      "sha256": "df0226d6fa5a2fb21dd3ae3461184ed4c92156ba6572d1ae255fe0763dd74d17",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Castillo_ensayo.blend",
+      "sha256": "4c92fb710769a43b1a70539aa60d6316bcfd24fe7fe6253e1e92689f4da171aa",
+      "imagenes": [
+        {
+          "nombre": "Enrasada_Color.png",
+          "sha256": "172fda3b7234802562a2568fe8313caafe2fee8d7bc69b21c9ec4beb054fa795",
+          "origen": "Arte/Luz/Caliza/Enrasada_Color.png"
+        },
+        {
+          "nombre": "Enrasada_Altura.png",
+          "sha256": "85bd0f8f6af07be1921d5fa33cdc38d8f22112d22e4f190a82923303692613a8",
+          "origen": "Arte/Luz/Caliza/Enrasada_Altura.png"
+        },
+        {
+          "nombre": "Caliza_Color.png",
+          "sha256": "bfbe4e5e63f3b13098e1f4578c4509038dac9b7aee8786fe1378783ebd13e365",
+          "origen": "Arte/Luz/Caliza/Caliza_Color.png"
+        },
+        {
+          "nombre": "Caliza_Altura.png",
+          "sha256": "1fff381ef696a6eb9cc291b3b01a855bba6c6ea661e986726b98430650f0791d",
+          "origen": "Arte/Luz/Caliza/Caliza_Altura.png"
+        }
+      ],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Copia.blend",
+      "sha256": "6d296bce980fb405c483102e4016f66b62788aa3f2cd2edecf668579e498025a",
+      "imagenes": [
+        {
+          "nombre": "PNOA.jpg",
+          "sha256": "e28be78531f0d8b931a13958072567b07db2666424943f936a67576948b1524b",
+          "origen": "BaseOriginal/Base_Sepulveda/PNOA.jpg"
+        }
+      ],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Estudio_Sepulveda.blend",
+      "sha256": "e0d3bbd4aecb204ee17c4d7a5ad5d8e8e7644d502832fe6c964ed4c363509219",
+      "imagenes": [
+        {
+          "nombre": "Rugosidad.png",
+          "sha256": "e1f2689e0bbccbb01b4a8f4873eacdacbbdd3172f1165042d2c034171cc575f0",
+          "origen": "Arte/Trigo/Firme/Rugosidad.png"
+        },
+        {
+          "nombre": "Color.png",
+          "sha256": "4aef9c90af0d1f03a433e6acfb2e87d15b31a6b57abec54a84b07e1cd99fbfdb",
+          "origen": "Arte/Trigo/Firme/Color.png"
+        },
+        {
+          "nombre": "Altura.png",
+          "sha256": "5603f7e0170d6878bd7400261a7ffd88ceff5fc4623ce796b99528c1313e13b4",
+          "origen": "Arte/Trigo/Firme/Altura.png"
+        },
+        {
+          "nombre": "",
+          "sha256": "5f9b71ab2b937e4ec8ef3e1a1dbd91d98d59cf8e6b2de359f6f1719323090471",
+          "origen": "Arte/Subida/Frentes/Bordes/Copas/Curva/intercambio.py"
+        },
+        {
+          "nombre": "PNOA.jpg",
+          "sha256": "e28be78531f0d8b931a13958072567b07db2666424943f936a67576948b1524b",
+          "origen": "BaseOriginal/Base_Sepulveda/PNOA.jpg"
+        },
+        {
+          "nombre": "Rugosidad.png",
+          "sha256": "52727e2b50e8a771fb1ddd3c586040b1c81b3411273f0682e9c9d7aaebddc395",
+          "origen": "Arte/Plaza/Rugosidad.png"
+        },
+        {
+          "nombre": "Color.png",
+          "sha256": "99685c3a17a2a61802097b95f5d3e914ee7af830fb927eee8f6a7e73a96cae48",
+          "origen": "Arte/Plaza/Color.png"
+        },
+        {
+          "nombre": "Altura.png",
+          "sha256": "d0eb0c0bce773b1a459e5f92530b6f086cef34989591294e61e42dc1f79f58a9",
+          "origen": "Arte/Plaza/Altura.png"
+        },
+        {
+          "nombre": "Rugosidad.png",
+          "sha256": "b532c87fe55d7e1c579475e922ee9a13f256d03c4b0d9299f5a33a09a37ff602",
+          "origen": "Arte/Calzada/Rugosidad.png"
+        },
+        {
+          "nombre": "Color.png",
+          "sha256": "c1f52bd2aac5c27a9dfd7e72bc4f3374e27a46d9eaf88ae7464a78fc1d05615d",
+          "origen": "Arte/Precision/Fueros/Tono/Color.png"
+        },
+        {
+          "nombre": "Altura.png",
+          "sha256": "87dea5ca1da404bf02903ba748386dc80770926d63f60d8522bc3f72422c629a",
+          "origen": "Arte/Calzada/Altura.png"
+        },
+        {
+          "nombre": "Color.png",
+          "sha256": "a3ae2e12f1e6a152a415727076788dc67af8245158d852a5e8bddb48c7915173",
+          "origen": "Arte/Geometria/Jardin/Color.png"
+        },
+        {
+          "nombre": "Altura.png",
+          "sha256": "8ee78a489f48bce17da8962676989555bf851ef55eb367232eba98e25aa44478",
+          "origen": "Arte/Geometria/Jardin/Altura.png"
+        },
+        {
+          "nombre": "RGB.png",
+          "sha256": "5f9c79fb36804ac3ff1e4c0c677ba114bb454469d641637f18dfbe73ba74b519",
+          "origen": "Arte/Subida/Frentes/Bordes/Pavimento/RGB.png"
+        },
+        {
+          "nombre": "Altura.png",
+          "sha256": "68b7e5bcfeb24b38d422228656dfee7f4d143b7f082ae74c834ef1f53548806b",
+          "origen": "Arte/Subida/Frentes/Bordes/Pavimento/Altura.png"
+        },
+        {
+          "nombre": "Enrasada_Color.png",
+          "sha256": "172fda3b7234802562a2568fe8313caafe2fee8d7bc69b21c9ec4beb054fa795",
+          "origen": "Arte/Luz/Caliza/Enrasada_Color.png"
+        },
+        {
+          "nombre": "Enrasada_Color.png",
+          "sha256": "172fda3b7234802562a2568fe8313caafe2fee8d7bc69b21c9ec4beb054fa795",
+          "origen": "Arte/Luz/Caliza/Enrasada_Color.png"
+        },
+        {
+          "nombre": "Enrasada_Color.png",
+          "sha256": "172fda3b7234802562a2568fe8313caafe2fee8d7bc69b21c9ec4beb054fa795",
+          "origen": "Arte/Luz/Caliza/Enrasada_Color.png"
+        },
+        {
+          "nombre": "Enrasada_Color.png",
+          "sha256": "172fda3b7234802562a2568fe8313caafe2fee8d7bc69b21c9ec4beb054fa795",
+          "origen": "Arte/Luz/Caliza/Enrasada_Color.png"
+        },
+        {
+          "nombre": "Enrasada_Color.png",
+          "sha256": "172fda3b7234802562a2568fe8313caafe2fee8d7bc69b21c9ec4beb054fa795",
+          "origen": "Arte/Luz/Caliza/Enrasada_Color.png"
+        },
+        {
+          "nombre": "Enrasada_Altura.png",
+          "sha256": "85bd0f8f6af07be1921d5fa33cdc38d8f22112d22e4f190a82923303692613a8",
+          "origen": "Arte/Luz/Caliza/Enrasada_Altura.png"
+        },
+        {
+          "nombre": "Enrasada_Altura.png",
+          "sha256": "85bd0f8f6af07be1921d5fa33cdc38d8f22112d22e4f190a82923303692613a8",
+          "origen": "Arte/Luz/Caliza/Enrasada_Altura.png"
+        },
+        {
+          "nombre": "Enrasada_Altura.png",
+          "sha256": "85bd0f8f6af07be1921d5fa33cdc38d8f22112d22e4f190a82923303692613a8",
+          "origen": "Arte/Luz/Caliza/Enrasada_Altura.png"
+        },
+        {
+          "nombre": "Enrasada_Altura.png",
+          "sha256": "85bd0f8f6af07be1921d5fa33cdc38d8f22112d22e4f190a82923303692613a8",
+          "origen": "Arte/Luz/Caliza/Enrasada_Altura.png"
+        },
+        {
+          "nombre": "Enrasada_Altura.png",
+          "sha256": "85bd0f8f6af07be1921d5fa33cdc38d8f22112d22e4f190a82923303692613a8",
+          "origen": "Arte/Luz/Caliza/Enrasada_Altura.png"
+        },
+        {
+          "nombre": "Plaza.png",
+          "sha256": "089ca8cfd49e01bf3619f066fea3bdbcc16a5471fd9327a9d1003e8469ea125f",
+          "origen": "Arte/Luz/Calzadas/Plaza.png"
+        },
+        {
+          "nombre": "Altura_Plaza.png",
+          "sha256": "05047920f7ae8435d497f759259ab73e14b9fcc0a5e5ac408e46aa6d899edaec",
+          "origen": "Arte/Luz/Calzadas/Altura_Plaza.png"
+        },
+        {
+          "nombre": "Losa.png",
+          "sha256": "5db002135eae5bc6c702c5c993ffbba72dec091bc587b599d3eab687eebd1547",
+          "origen": "Arte/Luz/Calzadas/Losa.png"
+        },
+        {
+          "nombre": "Altura.png",
+          "sha256": "e147987741f34411a1aefae6ab8aee081b6a4d3b5c038231c2462e071e9db58a",
+          "origen": "Arte/Luz/Calzadas/Altura.png"
+        },
+        {
+          "nombre": "Azogue.png",
+          "sha256": "34e41ccc8cb2e98c7a83a617e9dd0ad1d21ef0093f3e68fbb177e92b7f4ad723",
+          "origen": "Arte/Luz/Calzadas/Azogue.png"
+        },
+        {
+          "nombre": "Altura_Azogue.png",
+          "sha256": "d31fe39c1cbcbad2044f0ff880e69c8820e5eee580de72896d40c6a1beb00a23",
+          "origen": "Arte/Luz/Calzadas/Altura_Azogue.png"
+        },
+        {
+          "nombre": "Caliza_Color.png",
+          "sha256": "bfbe4e5e63f3b13098e1f4578c4509038dac9b7aee8786fe1378783ebd13e365",
+          "origen": "Arte/Luz/Caliza/Caliza_Color.png"
+        },
+        {
+          "nombre": "Caliza_Color.png",
+          "sha256": "bfbe4e5e63f3b13098e1f4578c4509038dac9b7aee8786fe1378783ebd13e365",
+          "origen": "Arte/Luz/Caliza/Caliza_Color.png"
+        },
+        {
+          "nombre": "Caliza_Color.png",
+          "sha256": "bfbe4e5e63f3b13098e1f4578c4509038dac9b7aee8786fe1378783ebd13e365",
+          "origen": "Arte/Luz/Caliza/Caliza_Color.png"
+        },
+        {
+          "nombre": "Caliza_Color.png",
+          "sha256": "bfbe4e5e63f3b13098e1f4578c4509038dac9b7aee8786fe1378783ebd13e365",
+          "origen": "Arte/Luz/Caliza/Caliza_Color.png"
+        },
+        {
+          "nombre": "Caliza_Color.png",
+          "sha256": "bfbe4e5e63f3b13098e1f4578c4509038dac9b7aee8786fe1378783ebd13e365",
+          "origen": "Arte/Luz/Caliza/Caliza_Color.png"
+        },
+        {
+          "nombre": "Caliza_Altura.png",
+          "sha256": "1fff381ef696a6eb9cc291b3b01a855bba6c6ea661e986726b98430650f0791d",
+          "origen": "Arte/Luz/Caliza/Caliza_Altura.png"
+        },
+        {
+          "nombre": "Caliza_Altura.png",
+          "sha256": "1fff381ef696a6eb9cc291b3b01a855bba6c6ea661e986726b98430650f0791d",
+          "origen": "Arte/Luz/Caliza/Caliza_Altura.png"
+        },
+        {
+          "nombre": "Caliza_Altura.png",
+          "sha256": "1fff381ef696a6eb9cc291b3b01a855bba6c6ea661e986726b98430650f0791d",
+          "origen": "Arte/Luz/Caliza/Caliza_Altura.png"
+        },
+        {
+          "nombre": "Caliza_Altura.png",
+          "sha256": "1fff381ef696a6eb9cc291b3b01a855bba6c6ea661e986726b98430650f0791d",
+          "origen": "Arte/Luz/Caliza/Caliza_Altura.png"
+        },
+        {
+          "nombre": "Caliza_Altura.png",
+          "sha256": "1fff381ef696a6eb9cc291b3b01a855bba6c6ea661e986726b98430650f0791d",
+          "origen": "Arte/Luz/Caliza/Caliza_Altura.png"
+        },
+        {
+          "nombre": "Color.png",
+          "sha256": "1078000219654c05fec9f88020f76d8c4a60ba401237a9c652e625997a1ee61b",
+          "origen": "Arte/Geometria/Barbacana/Muro/Color.png"
+        },
+        {
+          "nombre": "Altura.png",
+          "sha256": "f63eedc96f8d3b634bbc761f92ed4c2b35212e095a5969e1b00e3e036da1529e",
+          "origen": "Arte/Geometria/Barbacana/Muro/Altura.png"
+        },
+        {
+          "nombre": "Rugosidad.png",
+          "sha256": "b532c87fe55d7e1c579475e922ee9a13f256d03c4b0d9299f5a33a09a37ff602",
+          "origen": "Arte/Calzada/Rugosidad.png"
+        },
+        {
+          "nombre": "Color.png",
+          "sha256": "b383727484032ca61353b8d0af5ff1f4b1edd096a8ade5d2af7f0138ec2386aa",
+          "origen": "Arte/Calzada/Color.png"
+        },
+        {
+          "nombre": "Altura.png",
+          "sha256": "87dea5ca1da404bf02903ba748386dc80770926d63f60d8522bc3f72422c629a",
+          "origen": "Arte/Calzada/Altura.png"
+        }
+      ],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Norte_ensayo.blend",
+      "sha256": "0322ead008cf7a057725acf447c6f96703db10aea5e2cc47bbe11f735d3b8985",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Planeamiento/Barbacana1.blend",
+      "sha256": "96593ceade3c00c00b6871a1d42b9df7df8283f59f80761e6acaa0ea5475e78d",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Planeamiento/Barbacana6.blend",
+      "sha256": "9aeb080667ffdbc68066ae67b1ecb188afd9fe68493dc7bdb68b112830937f05",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Planeamiento/Carcel31C.blend",
+      "sha256": "945bedb9719ed7dac295d363c14eecfdf13a30e1cc3d6d58e82b740ae6615aeb",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Planeamiento/Carcel31D.blend",
+      "sha256": "ef0990600c41e423b68b3b2ee384f02445b81d10f27c01bb87a3c429d45f9ac0",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Planeamiento/Carcel31E.blend",
+      "sha256": "9cfc36470a08b0fcd306a8bda85e246112957ee5056f4c2dc10ecbb54202d524",
+      "imagenes": [
+        {
+          "nombre": "Caliza_Color.png",
+          "sha256": "bfbe4e5e63f3b13098e1f4578c4509038dac9b7aee8786fe1378783ebd13e365",
+          "origen": "Arte/Luz/Caliza/Caliza_Color.png"
+        },
+        {
+          "nombre": "Caliza_Altura.png",
+          "sha256": "1fff381ef696a6eb9cc291b3b01a855bba6c6ea661e986726b98430650f0791d",
+          "origen": "Arte/Luz/Caliza/Caliza_Altura.png"
+        }
+      ],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Planeamiento/Carcel31F.blend",
+      "sha256": "2459b286e27a3fcff7b32bba9acbffd9c628364795eb58b48162606ef6f92a27",
+      "imagenes": [
+        {
+          "nombre": "Enrasada_Color.png",
+          "sha256": "ab0f9d636c84f8de2443cb7a2473cc0ce50ee48fa6d62c8630026a3d8b4f61b5",
+          "origen": "Arte/Geometria/Planeamiento/Control/Enrasada_Color.png"
+        },
+        {
+          "nombre": "Enrasada_Altura.png",
+          "sha256": "85bd0f8f6af07be1921d5fa33cdc38d8f22112d22e4f190a82923303692613a8",
+          "origen": "Arte/Luz/Caliza/Enrasada_Altura.png"
+        }
+      ],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Planeamiento/Castillo29.blend",
+      "sha256": "ea2df95baf3759493391e50c9f4a871a2e0354c54d55eac74fcf2c7fa2a21610",
+      "imagenes": [
+        {
+          "nombre": "Caliza_Color.png",
+          "sha256": "bfbe4e5e63f3b13098e1f4578c4509038dac9b7aee8786fe1378783ebd13e365",
+          "origen": "Arte/Luz/Caliza/Caliza_Color.png"
+        },
+        {
+          "nombre": "Caliza_Altura.png",
+          "sha256": "1fff381ef696a6eb9cc291b3b01a855bba6c6ea661e986726b98430650f0791d",
+          "origen": "Arte/Luz/Caliza/Caliza_Altura.png"
+        }
+      ],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Planeamiento/Castillo29C.blend",
+      "sha256": "54f11c745af5f1030c42b96f041f0dea440f047feca6b11eb208f9a8f2047555",
+      "imagenes": [
+        {
+          "nombre": "Caliza_Color.png",
+          "sha256": "bfbe4e5e63f3b13098e1f4578c4509038dac9b7aee8786fe1378783ebd13e365",
+          "origen": "Arte/Luz/Caliza/Caliza_Color.png"
+        },
+        {
+          "nombre": "Caliza_Altura.png",
+          "sha256": "1fff381ef696a6eb9cc291b3b01a855bba6c6ea661e986726b98430650f0791d",
+          "origen": "Arte/Luz/Caliza/Caliza_Altura.png"
+        }
+      ],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Planeamiento/Castillo29D.blend",
+      "sha256": "83115afd88938e7b6820eca63c544766d1d664e77fff27a168b7b4c63cc64a15",
+      "imagenes": [
+        {
+          "nombre": "Caliza_Color.png",
+          "sha256": "bfbe4e5e63f3b13098e1f4578c4509038dac9b7aee8786fe1378783ebd13e365",
+          "origen": "Arte/Luz/Caliza/Caliza_Color.png"
+        },
+        {
+          "nombre": "Caliza_Altura.png",
+          "sha256": "1fff381ef696a6eb9cc291b3b01a855bba6c6ea661e986726b98430650f0791d",
+          "origen": "Arte/Luz/Caliza/Caliza_Altura.png"
+        }
+      ],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Planeamiento/Castillo29F.blend",
+      "sha256": "a1a50f0b93a937c0ca484b095afeeaf1188d16f17176a7f16e188a56a3b18210",
+      "imagenes": [
+        {
+          "nombre": "Enrasada_Color.png",
+          "sha256": "ab0f9d636c84f8de2443cb7a2473cc0ce50ee48fa6d62c8630026a3d8b4f61b5",
+          "origen": "Arte/Geometria/Planeamiento/Control/Enrasada_Color.png"
+        },
+        {
+          "nombre": "Enrasada_Altura.png",
+          "sha256": "85bd0f8f6af07be1921d5fa33cdc38d8f22112d22e4f190a82923303692613a8",
+          "origen": "Arte/Luz/Caliza/Enrasada_Altura.png"
+        },
+        {
+          "nombre": "Caliza_Color.png",
+          "sha256": "bfbe4e5e63f3b13098e1f4578c4509038dac9b7aee8786fe1378783ebd13e365",
+          "origen": "Arte/Luz/Caliza/Caliza_Color.png"
+        },
+        {
+          "nombre": "Caliza_Altura.png",
+          "sha256": "1fff381ef696a6eb9cc291b3b01a855bba6c6ea661e986726b98430650f0791d",
+          "origen": "Arte/Luz/Caliza/Caliza_Altura.png"
+        }
+      ],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Planeamiento/Castillo29G.blend",
+      "sha256": "73208c87ae4006f3f752d4861caa3fbfc1e8ec48dc2cfecfb2a8280b3dd4b0b4",
+      "imagenes": [
+        {
+          "nombre": "Enrasada_Color.png",
+          "sha256": "ab0f9d636c84f8de2443cb7a2473cc0ce50ee48fa6d62c8630026a3d8b4f61b5",
+          "origen": "Arte/Geometria/Planeamiento/Control/Enrasada_Color.png"
+        },
+        {
+          "nombre": "Enrasada_Altura.png",
+          "sha256": "85bd0f8f6af07be1921d5fa33cdc38d8f22112d22e4f190a82923303692613a8",
+          "origen": "Arte/Luz/Caliza/Enrasada_Altura.png"
+        },
+        {
+          "nombre": "Caliza_Color.png",
+          "sha256": "bfbe4e5e63f3b13098e1f4578c4509038dac9b7aee8786fe1378783ebd13e365",
+          "origen": "Arte/Luz/Caliza/Caliza_Color.png"
+        },
+        {
+          "nombre": "Caliza_Altura.png",
+          "sha256": "1fff381ef696a6eb9cc291b3b01a855bba6c6ea661e986726b98430650f0791d",
+          "origen": "Arte/Luz/Caliza/Caliza_Altura.png"
+        }
+      ],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Planeamiento/Control/Carcel.blend",
+      "sha256": "58ba6349c1325de90933bc96cb8b33956921ef471185827ec6dbe3dd7daad99d",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Planeamiento/Control/Castillo.blend",
+      "sha256": "76036c3e4792a37e750a6b3909d8f73cb358a6437cf49ba33e4fd96541125c3c",
+      "imagenes": [
+        {
+          "nombre": "Caliza_Color.png",
+          "sha256": "bfbe4e5e63f3b13098e1f4578c4509038dac9b7aee8786fe1378783ebd13e365",
+          "origen": "Arte/Luz/Caliza/Caliza_Color.png"
+        },
+        {
+          "nombre": "Caliza_Altura.png",
+          "sha256": "1fff381ef696a6eb9cc291b3b01a855bba6c6ea661e986726b98430650f0791d",
+          "origen": "Arte/Luz/Caliza/Caliza_Altura.png"
+        }
+      ],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Portales/Testero/Terraza_T2.blend",
+      "sha256": "0c6d126df2e57f70c40b3e91b2424ad015c489d519cf1834f471c77cd28c0777",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Remate_ensayo.blend",
+      "sha256": "84ee1c634cdc0d6ba9298895c5c04f98c434a5c33853f986ef3cb8e9c13d4a23",
+      "imagenes": [
+        {
+          "nombre": "Caliza_Color.png",
+          "sha256": "bfbe4e5e63f3b13098e1f4578c4509038dac9b7aee8786fe1378783ebd13e365",
+          "origen": "Arte/Luz/Caliza/Caliza_Color.png"
+        },
+        {
+          "nombre": "Caliza_Altura.png",
+          "sha256": "1fff381ef696a6eb9cc291b3b01a855bba6c6ea661e986726b98430650f0791d",
+          "origen": "Arte/Luz/Caliza/Caliza_Altura.png"
+        }
+      ],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Santos_ensayo.blend",
+      "sha256": "e0238d92cab0df9bcdad5124754e00534a9253bc225aba1f856c351dcdc079b5",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Geometria/Terraza_ensayo.blend",
+      "sha256": "022f34c5c3b75d157a2cca369e31b236d2ec6fdf96589483b9d2bab6076af700",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Montura/Taller_Castana.blend",
+      "sha256": "af36b97d0ff798bbc324eb33c4366473b78388d68b10ee2c4332644f7d4cd597",
+      "imagenes": [],
+      "otros": {},
+      "anexos": [
+        {
+          "origen": "Montura",
+          "sha256": "b7d87de62b7183ca6a579bbae689e84d4b2608b8d2119b33c4bea4131cb36ea6"
+        }
+      ]
+    },
+    {
+      "fichero": "Arte/Precision/Fueros/Fueros_ensayo.blend",
+      "sha256": "4c43dec4335c97a645f107200d0b3dd9cee33f8538fe32f3bac4c13d1ab4ec47",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Precision/Fueros/Oeste/FuerosOeste_ensayo.blend",
+      "sha256": "bd6f5ee5b3a1e3c53d1bbde34134f39bc2685ecaa1c7faffde9a0f6bf7f89ea3",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Precision/Paso591/Jardin_ensayo.blend",
+      "sha256": "7cdd22e55283f47055a4fe814c9b2db91432789fdd24a1ee19c9c0546e6f9c77",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Precision/Paso591/Merlones/Merlones_ensayo.blend",
+      "sha256": "63e37527af5ffeaa5bfc04e883e0d483f31faa627c63d210250ad9c2733cd501",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/Cruce_ensayo.blend",
+      "sha256": "4c098418d77ce0b370c9a538388945c65a75500418c12d34e503d8eeb6432672",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/Encuentro_ensayo.blend",
+      "sha256": "fe64aead8b96631c5abbeff4304c292ebf99e7fa2a8d7f5bc7ea799653caddbf",
+      "imagenes": [
+        {
+          "nombre": "Enrasada_Color.png",
+          "sha256": "172fda3b7234802562a2568fe8313caafe2fee8d7bc69b21c9ec4beb054fa795",
+          "origen": "Arte/Luz/Caliza/Enrasada_Color.png"
+        },
+        {
+          "nombre": "Enrasada_Altura.png",
+          "sha256": "85bd0f8f6af07be1921d5fa33cdc38d8f22112d22e4f190a82923303692613a8",
+          "origen": "Arte/Luz/Caliza/Enrasada_Altura.png"
+        }
+      ],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/Entrada/Fachadas.blend",
+      "sha256": "b71e7684b7164f922df1fc5f3057a279cef536871bd97fa793f0fa8fe0834809",
+      "imagenes": [
+        {
+          "nombre": "Enrasada_Color.png",
+          "sha256": "172fda3b7234802562a2568fe8313caafe2fee8d7bc69b21c9ec4beb054fa795",
+          "origen": "Arte/Luz/Caliza/Enrasada_Color.png"
+        },
+        {
+          "nombre": "Enrasada_Altura.png",
+          "sha256": "85bd0f8f6af07be1921d5fa33cdc38d8f22112d22e4f190a82923303692613a8",
+          "origen": "Arte/Luz/Caliza/Enrasada_Altura.png"
+        }
+      ],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/Esquina25_ensayo.blend",
+      "sha256": "75c394398dfb717b5f8d53f4a26692ad03d9e2239a9c43ebb0b2a6c4994ba6fd",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/EsquinaCarcel/Anterior/Encuentro.blend",
+      "sha256": "57388729dd54fe3a6db8f8a7c826ac6820351652444141ecc15d7f7c3ed03297",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/EsquinaCarcel/Esquina_actual.blend",
+      "sha256": "d10d8e6bc9e0fdfdc61f50ce7c3f41b6f70d8fc71163a42302a058ac23959a52",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/EsquinaCarcel/Esquina_caliza.blend",
+      "sha256": "1692cdd1b1210b0cd953d1bbef9630acb62d860df5c2e8782c76cbb24f5c202f",
+      "imagenes": [
+        {
+          "nombre": "Caliza_Color.png",
+          "sha256": "bfbe4e5e63f3b13098e1f4578c4509038dac9b7aee8786fe1378783ebd13e365",
+          "origen": "Arte/Luz/Caliza/Caliza_Color.png"
+        },
+        {
+          "nombre": "Caliza_Altura.png",
+          "sha256": "1fff381ef696a6eb9cc291b3b01a855bba6c6ea661e986726b98430650f0791d",
+          "origen": "Arte/Luz/Caliza/Caliza_Altura.png"
+        }
+      ],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/EsquinaCarcel/Esquina_clara.blend",
+      "sha256": "e9b810af17ad481c3f0aa8cf4c0c77b166a13e91edd5e8c0390baa416ef90307",
+      "imagenes": [
+        {
+          "nombre": "Enrasada_Color.png",
+          "sha256": "ab0f9d636c84f8de2443cb7a2473cc0ce50ee48fa6d62c8630026a3d8b4f61b5",
+          "origen": "Arte/Geometria/Planeamiento/Control/Enrasada_Color.png"
+        },
+        {
+          "nombre": "Enrasada_Altura.png",
+          "sha256": "85bd0f8f6af07be1921d5fa33cdc38d8f22112d22e4f190a82923303692613a8",
+          "origen": "Arte/Luz/Caliza/Enrasada_Altura.png"
+        }
+      ],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/EsquinaCarcel/Esquina_cubierta.blend",
+      "sha256": "46b38c20dd36a98869492e58af329e4aebbe2a6b3f8a5e0cbab59a74cc1acaf0",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/Estacional/Terraza_2025.blend",
+      "sha256": "5e09d8edd312a8dca50f3a5b6d7218f436853be8c2691b6d2361fafb775f17b8",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/Este11_ensayo.blend",
+      "sha256": "01291447a643cb37ab45cd78099c85d13a60bea51ad74041dac87dc4341e3873",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/Este9_ensayo.blend",
+      "sha256": "5a471e45fc5783d0365f2f890238774154ea9b25ffda4dac8ae823688df62b93",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/Fondo_ensayo.blend",
+      "sha256": "96ad5f118db1dc492ca1c3410077cb5a4e96f894c54065840b4a68c434b76f30",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/Ladera_ensayo.blend",
+      "sha256": "2576c2cf154907af2c6a61f0d3bd7c0fa24a2d2bad6e96e0db380ae43cbda3aa",
+      "imagenes": [
+        {
+          "nombre": "Enrasada_Color.png",
+          "sha256": "172fda3b7234802562a2568fe8313caafe2fee8d7bc69b21c9ec4beb054fa795",
+          "origen": "Arte/Luz/Caliza/Enrasada_Color.png"
+        },
+        {
+          "nombre": "Enrasada_Altura.png",
+          "sha256": "85bd0f8f6af07be1921d5fa33cdc38d8f22112d22e4f190a82923303692613a8",
+          "origen": "Arte/Luz/Caliza/Enrasada_Altura.png"
+        }
+      ],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/Lucernarios/Anterior/Trigo.blend",
+      "sha256": "fc57b59ed343c073357f754eeb4a61a39d04c9d292305f007a0b2c56c3f2f407",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/Lucernarios/Fondo/Cubiertas.blend",
+      "sha256": "0e8ad23dbf32f3d2b44d4a5e91e80e545ef403b4d8c5531c64918b599cf7055f",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/Lucernarios/Sobre0551.blend",
+      "sha256": "0a808940dc8a57121acc023b165077e2267008d13007d66f802f81f75b785cae",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/Moviles_ensayo.blend",
+      "sha256": "c2f1eb9c8bb43328a6705c7eee933f62fb9a429da3e8b7fb832a91cb2457f648",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/Museo_ensayo.blend",
+      "sha256": "15bce7402ecd7c078133eb1a0c12ff79f7c445dfd20fb3c378147909b115e515",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/Optica551/Anterior.blend",
+      "sha256": "dba81fca4ae692bd8a7ea5a2dfc7c0f9613595a79909c5d8e1b43bab94403a47",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/Optica551/Casa_contraste.blend",
+      "sha256": "8cb67483b64ce81c9fe2aa5ebf4762317641f1c6cc151f95ab30798f740ff1d9",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/Plaza821_ensayo.blend",
+      "sha256": "f3d51fc5d39d0b1c6e1d845b85b4ea9e3194f1858db33aabee71675966ae6faa",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/Plaza834_ensayo.blend",
+      "sha256": "e5f276cf59e3d4b7ce545cbadde541a2abc9fc7fafa485dc6efc8d65a9167c75",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/Quiosco/Seccion.blend",
+      "sha256": "41bf9a0508851128f058675ad895f9ade5143135dd0f655eceaf9e252a2ee985",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/Salvador_ensayo.blend",
+      "sha256": "e43c346fab6683f7ddf890d571bf002ea74640eddde07ee8006b44925cb0cb7f",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/Soportales_ensayo.blend",
+      "sha256": "6701ed83e4495e2a29f4e6610db17124619267553e5f11ccf6c0c6e53952bade",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/Sur13_ensayo.blend",
+      "sha256": "ac97ec3293f3d81b93250d51c70a9eb6f9237709dc73e5cdc37c47cb4c905bc9",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/Sur15_ensayo.blend",
+      "sha256": "be0af5f83d12f71c7895ccd06f8dcc47141e22c611b865d4c142f66a71df6f19",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/Sur16_ensayo.blend",
+      "sha256": "bfa172c0ec623cefb2eb08db4afdf8c4824c7b4efc63c890d2e3b38eb2822de0",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/Sur17_ensayo.blend",
+      "sha256": "9c4a8426fc2ead493c6dcb03515dffb2493cdceb90ef9357d15ae787086d22ea",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/Sur18_ensayo.blend",
+      "sha256": "e2f8dc744058c4c55cbad4270016de546a2054f5af7188f9a64618255050be11",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/Sur19_ensayo.blend",
+      "sha256": "701d86a707ba76bdaf495cf0d3764c5a64736fd4159732acf45450499a5b9061",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/Sur24_ensayo.blend",
+      "sha256": "387e7ab984322c792441fc9ce190544ad96fd06da6013113ba5c7a10260b55a3",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/Trigo7/Encuentro_Trigo7.blend",
+      "sha256": "9f03be01c2caf61f59657341e2494d6a813dc0b0b930af058e33a420c47247d8",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/Trigo7/Pretil_Trigo8.blend",
+      "sha256": "b10fc259d03b9494b7ec7ffaa9e40832eb0212868ed6c13c878191cddbac8b17",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Referencias/Trigo_ensayo.blend",
+      "sha256": "0a676cd645e12339f5a36833df64356c824bc2520063cbe1b4da330b253ea7ba",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Subida/Cierre_ensayo.blend",
+      "sha256": "794e91c3f32264f42ca5adea074c4eab0b47dcc3bdbb1496843c31b491012968",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Subida/Codo_ensayo.blend",
+      "sha256": "94006c9612674ef93555e606fb231c61a4c836f0ff4bc6c0d927fb395dd8603f",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Subida/Escalera_A_estudio.blend",
+      "sha256": "6f9ab80be4f67a90f4b84a6f0f46ad4f8611700838096ac0b4ac9fb8903b9f6f",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Subida/Escalera_B_estudio.blend",
+      "sha256": "108d403871ad9d9847c4288ff75c75a9243a05dbfdb9c2e76e0ef0bd8a6cccec",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Subida/Eulogio_ensayo.blend",
+      "sha256": "c55a99a3f3d03464478f21e621ebf3cf08ddc20cdd5cdfb851e4b83251574d41",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Subida/Fernan5_ensayo.blend",
+      "sha256": "06ca1b02ccd22c34c46e1253c187ccded179aadb0ab91ab94c5ac29676b25d1b",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Subida/Fernan_ensayo.blend",
+      "sha256": "44e8e420bb2282c05e6fcec76aa9df88a0cef8916d6bcfc91b21c7f8f3b72efe",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Subida/Frentes/Bordes/Cierre_estudio.blend",
+      "sha256": "794e91c3f32264f42ca5adea074c4eab0b47dcc3bdbb1496843c31b491012968",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Subida/Frentes/Bordes/Copas/Curva/Ramaje.blend",
+      "sha256": "e0913ec093ec8db369c94baddaf0d70156ff7293be9d676193e96ed0bf8c54b8",
+      "imagenes": [
+        {
+          "nombre": "",
+          "sha256": "5f9b71ab2b937e4ec8ef3e1a1dbd91d98d59cf8e6b2de359f6f1719323090471",
+          "origen": "Arte/Subida/Frentes/Bordes/Copas/Curva/intercambio.py"
+        }
+      ],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Subida/Frentes/Bordes/Patio_estudio.blend",
+      "sha256": "f9868beb039521e09196330158633886f65b7b8f914f647414792a03ddd0b9ce",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Subida/Frentes/Bordes/Pavimento/AccesoEste/Apoyo_levante.blend",
+      "sha256": "88856cd43099d732f84977895c9e8bb6d7e2ae9916336aef05fc56162e70ef75",
+      "imagenes": [],
+      "otros": {},
+      "anexos": [
+        {
+          "origen": "Control de accesos",
+          "sha256": "bf4aab602253c69304e29c39f9f9029c6d0310df5f0ab355daef58b6287ffe15"
+        }
+      ]
+    },
+    {
+      "fichero": "Arte/Subida/Frentes/Bordes/Pavimento/OpticaPuertas/Levante_seis.blend",
+      "sha256": "db7970daefe576e5373ed3e36cb6932fffc3ac046a81f6ee39a9c0c35f78c9ee",
+      "imagenes": [],
+      "otros": {},
+      "anexos": [
+        {
+          "origen": "Control de accesos",
+          "sha256": "bf4aab602253c69304e29c39f9f9029c6d0310df5f0ab355daef58b6287ffe15"
+        }
+      ]
+    },
+    {
+      "fichero": "Arte/Subida/Frentes/Bordes/Pavimento/OpticaPuertas/Poniente_reja.blend",
+      "sha256": "28046cc62a4ddee2863619ba0b18e760bc64d5d535e8691fa63603b96b3c085d",
+      "imagenes": [],
+      "otros": {},
+      "anexos": [
+        {
+          "origen": "Control de accesos",
+          "sha256": "bf4aab602253c69304e29c39f9f9029c6d0310df5f0ab355daef58b6287ffe15"
+        }
+      ]
+    },
+    {
+      "fichero": "Arte/Subida/Frentes/Bordes/Pavimento/Pano_oriental.blend",
+      "sha256": "fb0ccc63fcdb99136bf562fe922587ea81ae0c934859ec50653d580843f55616",
+      "imagenes": [],
+      "otros": {},
+      "anexos": [
+        {
+          "origen": "Contención oriental",
+          "sha256": "6a4be6cbed1d5b3c7008b6968f4d1974af7fb041afa7243a3693d944dded7564"
+        }
+      ]
+    },
+    {
+      "fichero": "Arte/Subida/Frentes/Eulogio_estudio.blend",
+      "sha256": "c55a99a3f3d03464478f21e621ebf3cf08ddc20cdd5cdfb851e4b83251574d41",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Subida/Frentes/Fernan5_estudio.blend",
+      "sha256": "06ca1b02ccd22c34c46e1253c187ccded179aadb0ab91ab94c5ac29676b25d1b",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Subida/Levante_ensayo.blend",
+      "sha256": "a15110fbfa292958bbf7334dfcac53b9257ca41e784df1d07e4000e3967e1621",
+      "imagenes": [],
+      "otros": {},
+      "anexos": [
+        {
+          "origen": "Control de accesos",
+          "sha256": "bf4aab602253c69304e29c39f9f9029c6d0310df5f0ab355daef58b6287ffe15"
+        }
+      ]
+    },
+    {
+      "fichero": "Arte/Subida/Planeamiento/Perfil_2.blend",
+      "sha256": "a434fd83d64e314fa8b61a692e8e9786e2ac7d92f18fcd7812e28c6c92438548",
+      "imagenes": [],
+      "otros": {},
+      "anexos": [
+        {
+          "origen": "Licencia DejaVu",
+          "sha256": "72d37aeb165ea171421f0cdae09e20f80d4a5303018be6abeb15ac77d40220a2"
+        },
+        {
+          "origen": "DejaVu Sans",
+          "sha256": "57f73e11f51999432bf7ab22ce55b6f945d5eca1bf824404cfa9ec2e3718c84e"
+        },
+        {
+          "origen": "DejaVu Sans Bold",
+          "sha256": "a4c5bc453ca281d90ea079e596da7ae0dfeb5777497c29ec254e76d97ff6f890"
+        }
+      ]
+    },
+    {
+      "fichero": "Arte/Subida/Pretil_ensayo.blend",
+      "sha256": "0e2cc0f3d54b29dca107233c304e02dd3d809ce4827e9e5cb34454f7dd15921a",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Subida/Teatro_ensayo.blend",
+      "sha256": "bb5a5909ef680cb835434ca34ff700badf414d8d76758aeaecec40b3b96d9b10",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Trigo/Oeste_ensayo.blend",
+      "sha256": "39fb6f1fb976d39f09d985edafe4d3d46c1221fbfaa3818700a945579dd4d425",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    },
+    {
+      "fichero": "Arte/Trigo/Sur_ensayo.blend",
+      "sha256": "c0f090c85ad93bdae420b1dfb80186240bc51ff7bd9e64a4ea5391da589fe201",
+      "imagenes": [],
+      "otros": {},
+      "anexos": []
+    }
+  ]
+}

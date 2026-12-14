@@ -1,0 +1,207 @@
+import contornos from './contornos.json' with {type:'json'}
+import recinto from '../Arte/Subida/Frentes/Bordes/Recinto.json' with {type:'json'}
+import bancos from '../Arte/Referencias/mobiliario_trigo.json' with {type:'json'}
+import roturas from '../Arte/Precision/Barbacana/roturas.json' with {type:'json'}
+// Coordenadas de simulación [E-437250, N-4572050]. Nunca convertir en grados.
+import nuevaCota from '../Arte/Nube/suelo2025.json' with {type:'json'}
+import {usarNube,bordeZ} from './borde.js'
+export {usarNube}
+import extra from '../Arte/Referencias/mobiliario_museo.json' with {type:'json'}
+import dem from '../BaseOriginal/Base_Sepulveda/MDT05.json' with {type:'json'}
+import roads from '../BaseOriginal/Base_Sepulveda/Calles_OSM.json' with {type:'json'}
+import parts from '../BaseOriginal/Base_Sepulveda/Volumenes_Catastro.json' with {type:'json'}
+import heights from '../Arte/Geometria/volumenes.json' with {type:'json'}
+import feet from '../Arte/Geometria/azogue_pies.json' with {type:'json'}
+import gate from '../Arte/Geometria/azogue_tri.json' with {type:'json'}
+import places from './lugares.json' with {type:'json'}
+import cotas from './cotasVuelo.json' with {type:'json'}
+import elements from '../Arte/Geometria/objetos_pnoa.json' with {type:'json'}
+export {parts,heights,feet,gate,roads,places,dem}
+export const clamp=(a,b,c)=>Math.min(c,Math.max(a,b)), dist=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]), lerp=(a,b,f)=>[a[0]+(b[0]-a[0])*f,a[1]+(b[1]-a[1])*f]
+export function height(p) {
+ const [x,y]=p
+ if(!usarNube||x< -152.5||x>152.5||y< -152.5||y>152.5)return original(p)
+ const patch=bordeZ(x,y)
+ if(patch!==undefined)return patch
+ return cuadricula([x,y])
+}
+export function cuadricula([x,y]){
+ const j=2*(152.5+x),i=2*(152.5-y),a=Math.min(i|0,609),b=Math.min(j|0,609),v=j-b,u=i-a
+ const t=nuevaCota[a],r=nuevaCota[a+1]
+ if(u+v<=1)return t[b]*(1-u-v)+r[b]*u+t[b+1]*v
+ return r[b+1]*(u+v-1)+r[b]*(1-v)+t[b+1]*(1-u)
+}
+export function original([x,y]) {
+ const j=clamp((747.5+x)/5,0,298.999999),i=clamp((747.5-y)/5,0,298.999999)
+ const a=i|0,b=j|0,u=i-a,v=j-b
+ return (1-u)*((1-v)*dem[a][b]+v*dem[a][b+1])+u*((1-v)*dem[a+1][b]+v*dem[a+1][b+1])-900
+}
+const r=Object.fromEntries(roads.map(a=>[a[5],a[2]]))
+export const trigo=r[292739224], plaza=r[32451203], barbacana=r[32451172], santos=r[31729919].slice(0,6), cuesta=[...r[292662915]].reverse()
+export const ruta=[...trigo,...plaza.slice(1),...barbacana.slice(1),...santos.slice(1)]
+export const conde=[...r[35913295].slice(-6).reverse(),[-5.27,-32.15],...r[292662908].slice(0,7).reverse()]
+export function path(points){
+ const s=[0]
+ for(let i=1;i<points.length;i++)s[i]=s[i-1]+dist(points[i-1],points[i])
+ const length=s.at(-1)
+ function at(m){
+   if(m<=0)return points[0].slice()
+   if(m>=length)return points.at(-1).slice()
+   const i=s.findIndex(t=>t>=m)
+   return lerp(points[i-1],points[i],(m-s[i-1])/(s[i]-s[i-1]))
+ }
+ function near(p){
+   let d=Infinity,m=0,q
+   for(let i=1;i<points.length;i++){
+    const c=closest(p,points[i-1],points[i]),t=dist(p,c)
+    if(t<d){d=t;m=s[i-1]+dist(c,points[i-1]);q=c}
+   }
+   return {d,m,q}
+ }
+ return {length,points,s,at,near}
+}
+export const main=path(ruta), hill=path(cuesta), access=path(conde)
+// En el laboratorio la trayectoria cruza las dos bocas que sugiere la foto de 2025.
+// Es una maniobra dentro de la calle. El eje de referencia permanece íntegro.
+export const arranqueSubida=Object.freeze([21.21,1.8867])
+export const portico=[feet[0][3],feet[1][4],feet[1][3],feet[0][0]]
+export const centros=[lerp(portico[0],portico[1],.5),lerp(portico[2],portico[3],.5)]
+const marca=ruta.indexOf(santos[2])
+if(marca<1)throw Error('Falta el segmento de control de los Santos Justo y Pastor')
+export const pasoLab=path([...ruta.slice(0,marca),...centros,...ruta.slice(marca+1)])
+export const ejePaso=path([santos[1],...centros,santos[3]])
+export const techoPaso=80.48
+export function bajoArco(p){
+ if(Math.abs(p[0])>4.35||Math.abs(p[1]-74.6)>2.35)return false
+ return dentro(p,portico)||portico.some((a,i)=>dist(closest(p,a,portico[(i+1)%4]),p)<.18)
+}
+export function area(p){
+ let d=Infinity,title='Sepúlveda'
+ for(const [name,type,pts,b,t] of roads){
+   if(b||t||!name)continue
+   for(let i=1;i<pts.length;i++){
+    let q=dist(p,closest(p,pts[i-1],pts[i]))
+    if(q<d){d=q;title=name}
+   }
+ }
+ return dist(p,[0.33,75.5])<6?'Puerta del Azogue':d>24?'Sepúlveda':title
+}
+export function closest([x,y],a,b){
+ const u=b[0]-a[0],v=b[1]-a[1],t=clamp(((x-a[0])*u+(y-a[1])*v)/(u*u+v*v||1),0,1)
+ return [a[0]+u*t,a[1]+v*t]
+}
+const cells=new Map(),cell=([x,y])=>Math.floor(x/8)*1000+Math.floor(y/8)
+function add(poly,id,mode=0,top=Infinity,bottom=-Infinity){
+ for(let i=0;i<poly.length;i++){
+   const a=poly[i],b=poly[(i+1)%poly.length],edge={a,b,id,mode,top,bottom}
+  if(!dist(a,b))continue
+  for(let x=Math.floor((Math.min(a[0],b[0])-2)/8);x<=Math.floor((Math.max(a[0],b[0])+2)/8);x++)
+   for(let y=Math.floor((Math.min(a[1],b[1])-2)/8);y<=Math.floor((Math.max(a[1],b[1])+2)/8);y++){
+    const k=x*1000+y
+    if(!cells.has(k))cells.set(k,[])
+    cells.get(k).push(edge)
+   }
+ }
+}
+parts.forEach(([,rings],i)=>rings.forEach(poly=>add(poly,i,i===591?-1:0)))
+extra.forEach(poly=>add(poly,586,1))
+bancos.forEach(({puntos,alto})=>add(puntos,551,1,height(puntos[0])+alto))
+contornos.forEach(({puntos,alto,id,Zsuperior,Zinferior})=>add(puntos,id,1,Zsuperior??height(puntos[0])+alto,Zinferior))
+feet.forEach(poly=>add(poly,591,1))
+const dentro=(p,poly)=>{
+ let inside=false
+ for(let i=0,j=poly.length-1;i<poly.length;j=i++){
+   const a=poly[i],b=poly[j]
+   if((a[1]>p[1])!==(b[1]>p[1])&&p[0]<(b[0]-a[0])*(p[1]-a[1])/(b[1]-a[1])+a[0])inside=!inside
+ }
+ return inside
+}
+export const equipamiento=[...extra,...[...bancos,...contornos].filter(e=>e.Zinferior==null||e.Zinferior<height(e.puntos[0])+1.84).map(e=>e.puntos)]
+const roza=(p,v,radio)=>dentro(p,v)||v.some((a,i)=>dist(p,closest(p,a,v[(i+1)%v.length]))<radio)
+const hayCierre=contornos.some(d=>d.id==='Cierre')
+export const tapia=recinto.frente_exterior
+export function enCierre(p,r=0){
+ if(!hayCierre||p[0]<-38-r||p[0]>-15+r||p[1]<20-r||p[1]>28+r)return false
+ return dentro(p,recinto.bolsa_segregada)||roza(p,recinto.cierre_bruto,r)
+}
+export const invadido=(p,radio)=>enCierre(p,radio)||equipamiento.some(v=>roza(p,v,radio))
+// Evita que la cápsula atraviese o escale la cara casi vertical.
+// Restricción bidireccional del talud, sin cerrar el eje de la calzada.
+if(usarNube){
+ const lines=roturas.secciones.filter(p=>p.integrar).map(p=>p.pie)
+ for(let i=1;i<lines.length;i++)add([lines[i-1].slice(0,2),lines[i].slice(0,2)],'frente')
+}
+export const stairs=roads.filter(a=>a[1]==='steps').map(a=>path(a[2]))
+export const onStairs=p=>stairs.some(line=>line.near(p).d<1.12)
+export function wall(p,radio=.3,lab=false,z=-Infinity){
+ let best=radio,hit=null
+ for(const e of cells.get(cell(p))||[]){
+   if(z>e.top+.13)continue
+   if(e.mode&&(lab?e.mode<0:e.mode>0))continue
+   if(e.bottom!==-Infinity&&(z===-Infinity?height(p)+1.84:z+.19)<e.bottom)continue
+   const c=closest(p,e.a,e.b),d=dist(c,p)
+   if(d<best){best=d;hit={d,c,id:e.id}}
+ }
+ return hit
+}
+export function clear(a,b,r,lab){
+ const n=Math.ceil(dist(a,b)/Math.min(.18,r))
+ for(let i=1;i<=n;i++)if(wall(lerp(a,b,i/n),r,lab))return false
+ return true
+}
+// Las coordenadas de cada elemento se leen en planta. Las copas no son obstáculos sólidos.
+export function fixedObstacles(cars,trees){
+ const result=[]
+ for(const {id,tipo,x,y,azimut,largo,ancho,conflicto} of elements){
+  if(conflicto)continue
+  const u=azimut*Math.PI/180
+  if(tipo==='copa'&&trees)result.push([[x,y],.195,cotas[id]?.alto??Math.min(largo*.77,6.6)])
+  if(tipo==='vehiculo'&&cars)result.push([[x,y],ancho*.5,cotas[id]?.alto??1.32,{a:Math.sin(u),b:Math.cos(u),l:largo*.5}])
+ }
+ return result
+}
+export function nearObstacle(p,[o,r,h,box],radius){
+ if(box?.extremo){
+  const c=closest(p,o,box.extremo),d=dist(p,c)
+  return d<radius+r?{d,c,reach:radius+r}:null
+ }
+ const x=p[0]-o[0],y=p[1]-o[1]
+ const bound=radius+(box?box.l+r:r)
+ if(Math.abs(x)>bound||Math.abs(y)>bound)return null
+ if(!box){
+  const d=Math.hypot(x,y)
+  return d<radius+r?{d,c:o,reach:r+radius}:null
+ }
+ const {a,b,l}=box,u=x*a+y*b,v=x*b-y*a
+ const dx=clamp(u,-l,l),dy=clamp(v,-r,r),d=Math.hypot(u-dx,v-dy)
+ return d<radius?{d,c:[o[0]+dx*a+dy*b,o[1]+dx*b-dy*a],reach:radius}:null
+}
+// Contacto continuo por subpasos. Se mantienen las coordenadas de los muros.
+export function move(a,b,r,lab,obstacles=[],animal=false){
+ const n=Math.max(1,Math.ceil(dist(a,b)/.09)),dx=(b[0]-a[0])/n,dy=(b[1]-a[1])/n
+ let p=a
+ for(let i=0;i<n;i++){
+   let c=[p[0]+dx,p[1]+dy]
+   for(let j=0;j<4;j++){
+    let h=wall(c,r,lab)
+    let reach=r
+    if(!h)for(const item of obstacles){
+     const collision=nearObstacle(c,item,r)
+     if(collision){h=collision;reach=h.reach;break}
+    }
+    if(!h||h.d<1e-8)break
+    c=lerp(h.c,c,(reach+.0001)/h.d)
+   }
+   if(Math.max(...c.map(Math.abs))>746||Math.abs(height(p)-height(c))>Math.max(.09,dist(p,c)*1.15)||wall(c,r-.0005,lab)||dist(p,c)>.18||animal&&onStairs(c)||obstacles.some(item=>nearObstacle(c,item,r-.0005)))break
+   p=c
+ }
+ return p
+}
+export function cameraRay(p,eye,target,endY,lab,obstacles=[]){
+ const n=Math.ceil(dist(p,target)/.07)
+ for(let i=1;i<=n;i++){
+  const t=i/n,c=lerp(p,target,t),y=eye+(endY-eye)*t
+  if(wall(c,.19,lab,y)||y<height(c)+.2||lab&&y>techoPaso-.14&&bajoArco(c)||obstacles.some(item=>nearObstacle(c,item,.13)&&y<height(item[0])+item[2]+.12))return Math.max(.02,(i-1)/n)
+ }
+ return 1
+}

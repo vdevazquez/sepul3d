@@ -21,7 +21,7 @@ def generar_puntos():
     finales=['abierta','publica','privada','silencio']
     carga=['corral','mula','horno']
     assert len(archivos)==9
-    salida=bytearray(struct.pack('<4sII',b'PUN1',2,len(archivos)))
+    salida=bytearray(struct.pack('<4sII',b'PUN2',3,len(archivos)))
     def mascara(ids): return sum(1<<personas.index(k) for k in ids)
     def tiempo(s): return (s['dia']-1)*1440+math.floor(s['minuto'])-540
     fichas=[]
@@ -35,6 +35,18 @@ def generar_puntos():
         datos=[*d['p'],*d['m'],d['a'],d['yaw'],d['pitch'],d['zoom'],d['ma'],s['minuto']%1,d['t']]
         assert len(datos)==11 and all(math.isfinite(x) for x in datos)
         salida.extend(struct.pack('<III11f',indice,int(d['lab']),len(h),*datos))
+        caminantes=[d.get('rondaLope'),*(d.get('paseo') or [None,None])]
+        assert len(caminantes)==3
+        for i,k in enumerate(caminantes):
+            if k is None:
+                salida.extend(struct.pack('<I4f',0,0.,0.,0.,0.))
+                continue
+            assert i!=0 or d['lab']
+            x,y=k['p']
+            assert all(math.isfinite(a) for a in (x,y,k['a'],k['v']))
+            assert abs(x)<150 and abs(y)<150 and 0<=k['v']<=9
+            assert math.dist((x,y),d['p'])>=.531 and math.dist((x,y),d['m'])>=.826
+            salida.extend(struct.pack('<I4f',1,x,y,math.atan2(math.sin(k['a']),math.cos(k['a'])),k['v']))
         intrusion=-1
         for paso in h:
             extra=0
@@ -57,7 +69,7 @@ def generar_puntos():
         leido=sum(1<<i for i,k in enumerate(['Ocho','Seis']) if s['leidasPor'].get(k)=='elvira')
         ovejas=sum(1<<(int(k[-1])-1) for k in s['ovejas'])
         recuerdos=s['recuerdos']
-        resumen=[2,s['dia'],int(s['minuto']),tiempo(s),f,leido,ovejas,mascara(s['testigos']),mascara(recuerdos),intrusion,
+        resumen=[3,s['dia'],int(s['minuto']),tiempo(s),f,leido,ovejas,mascara(s['testigos']),mascara(recuerdos),intrusion,
                  s['revision'],s['deuda']['martin'],s['deuda']['elvira'],int(s['pacto']),int(s['ramal']),int(s['auxilio']),
                  finales.index(s['resolucion']),0,carga.index(s['sacos']['S1']),carga.index(s['sacos']['S2'])]
         resumen.extend(s['confianza'][k] for k in personas)
@@ -65,10 +77,11 @@ def generar_puntos():
         resumen.extend([-1,0])
         resumen.extend(-1 if k not in recuerdos else personas.index(k if recuerdos[k]['origen']=='vista'
                         else recuerdos[k]['origen']) for k in personas)
-        salida.extend(struct.pack('<43i',*resumen))
+        resumen.extend([s['diaDesenlace'] or 0,s.get('diaDevolucionTardia') or 0])
+        salida.extend(struct.pack('<45i',*resumen))
         fichas.append({'punto':indice,'fuente':ruta.relative_to(raiz).as_posix(),'sha256':hashlib.sha256(ruta.read_bytes()).hexdigest(),
                        'ordenes':len(h),'resolucion':s['resolucion'],'laboratorio':d['lab'],'posicion_EN_m':d['p'],
-                       'mula_EN_m':d['m']})
+                       'mula_EN_m':d['m'],'lope_y_paseantes':caminantes})
     print(f'Puntos de control · {len(fichas)} recorridos, {sum(k["ordenes"] for k in fichas)} órdenes conservadas.')
     return bytes(salida),json.dumps(fichas,ensure_ascii=False,indent=2).encode('utf-8')
 

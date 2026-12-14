@@ -1,0 +1,212 @@
+{
+  "alcance": "Primeros 57,303 m de la ruta blanca, Plaza del Trigo y Plaza de España. Adicionalmente, las once poses de Lectura/V, una de ellas junto al Azogue.",
+  "orientacion": "Locales E, N, cota menos 900 m. Óptica 56 grados de campo vertical, 16 por 9. Plano cercano 0,052 m y profundidad axial de 48 m. Dos caras, sin transparencia.",
+  "muestras": "Cada 2 m y extremos de vía. Vista a 1,65 m según Perfiles.csv, mirando a un punto del eje a 6 m, elevación fija 0,06 rad. Se conservan las poses independientes de la web.",
+  "metodo": "Se calcula la primera superficie de cada muestra con búfer de profundidad. En las extrusiones se conoce la arista exacta. Para Casco se admite 1 cm en planta. Las piezas de los alzados se atribuyen al segmento más próximo de las partes del mismo estudio si su centro está a 0,60 m o menos y son mayormente verticales. Se desplazan dos referencias de soportal 2,38 m. Triángulos sin atribuir también ocultan. Los paños modelados no son mediciones de campo.",
+  "limite": "Se omiten actores, vegetación, vehículos, mobiliario ajeno a los GLB, capas superficiales de firme y bruma. Medida de geometría presentada, sin medir color ni segmentar fotografías. Los extremos de presencia pueden estar separados por intervalos de ocultación. Una arista sin muestra puede aparecer en otro ángulo.",
+  "umbral_visible_pct": 0.03,
+  "revision_prioritaria_desde_pct": 1,
+  "triangulos_procesados": 1691939,
+  "vistas_en_eje": 62,
+  "vistas_web": 11,
+  "tramos_con_muestra_en_eje": {
+    "pendiente": 22,
+    "aproximado": 39,
+    "fuera del registro": 7
+  },
+  "tramos_con_muestra_en_tomas_web": {
+    "pendiente": 16,
+    "aproximado": 52,
+    "fuera del registro": 4
+  },
+  "tramos_con_muestra_en_alguna": {
+    "pendiente": 32,
+    "aproximado": 66,
+    "fuera del registro": 9
+  },
+  "prioridad_en_conjunto": [
+    {
+      "id": "F0542-00-030",
+      "vista": "V22",
+      "maximo_pct": 26.5885
+    },
+    {
+      "id": "F0747-00-000",
+      "vista": "Calle",
+      "maximo_pct": 17.5909
+    },
+    {
+      "id": "F0549-00-001",
+      "vista": "I01",
+      "maximo_pct": 13.7986
+    },
+    {
+      "id": "F0748-00-008",
+      "vista": "I15",
+      "maximo_pct": 9.6858
+    },
+    {
+      "id": "F0543-00-005",
+      "vista": "V04",
+      "maximo_pct": 5.3646
+    },
+    {
+      "id": "F0372-00-005",
+      "vista": "V02",
+      "maximo_pct": 2.9601
+    },
+    {
+      "id": "F0817-00-001",
+      "vista": "I28",
+      "maximo_pct": 2.9184
+    },
+    {
+      "id": "F0543-00-004",
+      "vista": "V05",
+      "maximo_pct": 1.9097
+    },
+    {
+      "id": "F0834-00-003",
+      "vista": "Banco_este",
+      "maximo_pct": 1.7212
+    },
+    {
+      "id": "F0458-00-003",
+      "vista": "V01",
+      "maximo_pct": 1.6337
+    },
+    {
+      "id": "F0490-00-005",
+      "vista": "V01",
+      "maximo_pct": 1.1719
+    },
+    {
+      "id": "F0551-00-000",
+      "vista": "V14",
+      "maximo_pct": 1.0972
+    }
+  ],
+  "Calle_F0542_00_030": {
+    "320": {
+      "muestras": 13055,
+      "porcentaje": 22.66493,
+      "resolucion": [
+        320,
+        180
+      ],
+      "abscisa_del_paño_desde_39_53_m": [
+        0.0001,
+        3.6457
+      ],
+      "Z_local_visible_m": [
+        77.6913,
+        86.6693
+      ],
+      "distancia_mínima_m": 7.3195,
+      "intervalo_pantalla_fila_inicio_fin": [
+        [
+          0,
+          0,
+          85
+        ],
+        [
+          100,
+          0,
+          71
+        ]
+      ]
+    },
+    "720": {
+      "muestras": 66086,
+      "porcentaje": 22.66324,
+      "resolucion": [
+        720,
+        405
+      ],
+      "abscisa_del_paño_desde_39_53_m": [
+        0.0,
+        3.6543
+      ],
+      "Z_local_visible_m": [
+        77.6834,
+        86.7198
+      ],
+      "distancia_mínima_m": 7.3155,
+      "intervalo_pantalla_fila_inicio_fin": [
+        [
+          0,
+          0,
+          193
+        ],
+        [
+          100,
+          0,
+          179
+        ],
+        [
+          300,
+          0,
+          152
+        ]
+      ]
+    },
+    "1440": {
+      "muestras": 264346,
+      "porcentaje": 22.66341,
+      "resolucion": [
+        1440,
+        810
+      ],
+      "abscisa_del_paño_desde_39_53_m": [
+        0.0,
+        3.6577
+      ],
+      "Z_local_visible_m": [
+        77.6824,
+        86.7341
+      ],
+      "distancia_mínima_m": 7.3139,
+      "intervalo_pantalla_fila_inicio_fin": [
+        [
+          0,
+          0,
+          387
+        ],
+        [
+          100,
+          0,
+          373
+        ],
+        [
+          300,
+          0,
+          346
+        ],
+        [
+          500,
+          0,
+          318
+        ],
+        [
+          700,
+          0,
+          291
+        ],
+        [
+          780,
+          0,
+          195
+        ]
+      ]
+    }
+  },
+  "ensayo_dos_cuadrados": {
+    "77": 1824,
+    "88": 676
+  },
+  "sha256_tomas": "da51c091f71a57ba713dfe2c3caae1243ab622e8923a984c35d4ed653a78306b",
+  "sha256_glb_control": "0129fd6c18db2ea3ad45292708321bd01541bf244346fbe6d2b78fa590213a31",
+  "sha256_terreno_control": "8e5ee5318f4035c304c40876e6592c8bd360cb2981d0c57ec64a8b5f8a25358b",
+  "sha256_frentes": "f9715b380e5c55dfc2e2285d6a350cc7dd96e83b3bc246c6df2c7440f2a777b9",
+  "credito": "Cálculo sobre DGC 40227, IGN e ITACyL, vuelo 2025 y eje © OpenStreetMap contributors. Créditos específicos en Docs/Geometria y en los estudios."
+}

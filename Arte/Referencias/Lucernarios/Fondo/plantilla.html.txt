@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sepúlveda | Doce tejados sobre la ladera</title>
+<style>
+:root{--verde:#173d35;--tinta:#24423a;--linea:#bcc3b6;--accent:#a14324;background:#f7f3e9;color:var(--tinta);font:16px/1.47 system-ui,sans-serif}
+*{box-sizing:border-box}body{max-width:1450px;margin:auto;padding:24px 34px}header,nav,.botones,.linea{display:flex;align-items:center;gap:9px;flex-wrap:wrap}header{justify-content:space-between;border-bottom:1px solid var(--linea);padding-bottom:17px;margin-bottom:20px}
+p,figure,h1,h2{margin:0}h1,h2{font:normal clamp(2rem,3.9vw,3.4rem)/1.04 Georgia,serif;letter-spacing:-.028em;color:var(--verde)}small{display:block;font-size:.74rem;letter-spacing:.095em;text-transform:uppercase;font-weight:700;margin-bottom:6px}h2{font-size:1.87rem;margin:.27em 0 .45em}
+nav{margin:0 0 14px}a{color:var(--verde);text-underline-offset:.19em}button{border:1px solid #728579;background:transparent;color:var(--verde);font:600 .9rem system-ui,sans-serif;line-height:1.1;padding:10px 14px;min-height:41px;border-radius:4px;cursor:pointer}button[aria-pressed=true]{background:var(--verde);color:white}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+main{display:grid;grid-template-columns:minmax(0,2.6fr) minmax(290px,1fr);gap:26px}aside{border-left:1px solid var(--linea);padding-left:22px}figure{min-width:0}
+#vista{position:relative;overflow:hidden;width:100%;aspect-ratio:16/9;--p:32%;cursor:ew-resize;touch-action:pan-y;background:#c6c2b8}
+#vista img{transform-origin:0 0;width:100%;height:100%;position:absolute;inset:0;user-select:none;pointer-events:none;object-fit:contain}
+#nuevo{clip-path:inset(0 0 0 var(--p))}#corte{position:absolute;top:0;bottom:0;left:var(--p);width:2px;background:#fff4d4;box-shadow:0 0 3px #39281c}#corte:before{content:"↔";display:block;position:absolute;top:54%;left:50%;transform:translate(-50%,-50%);border:2px solid #fff4d4;border-radius:50%;background:var(--verde);color:white;font-size:1.3rem;line-height:30px;text-align:center;height:32px;width:32px}
+.linea{justify-content:space-between;margin-top:12px}.linea input{flex:1;min-width:0;width:100%;height:32px;margin:0;accent-color:var(--accent);cursor:ew-resize}figcaption{font-size:.91rem;margin-top:9px}
+dl{margin:16px 0;display:grid;grid-template-columns:minmax(120px,1fr) auto;font-variant-numeric:tabular-nums}dt,dd{border-bottom:1px solid var(--linea);margin:0;padding:.5em 0}dd{font-weight:700;text-align:right}#tag{color:var(--accent)}
+#mini{margin:19px auto 4px;display:block;width:100%;background:#efe8d8}footer{border-top:1px solid var(--linea);padding:14px 0;font-size:.89rem;margin-top:24px}aside p+p,footer p+p{margin-top:.65em}#dibujo{font-size:.88rem}#dibujo strong{color:var(--accent)}
+@media(max-width:900px){body{padding:17px 15px}main{display:block}aside{padding:15px 0 0;border-left:none;border-top:1px solid var(--linea);margin-top:14px}button{font-size:.84rem;padding:7px 10px}#mini{max-width:400px}.linea{gap:6px}.linea input{max-width:calc(100% - 139px)}}
+#anterior,#nuevo{inset:0;position:absolute;width:100%;height:100%;pointer-events:none}
+#marca{border:2px solid #ffd687;outline:1px solid #382913;position:absolute;pointer-events:none}
+#corte{pointer-events:none}
+.selectores{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-top:10px}
+select{font:600 .93rem system-ui,sans-serif;cursor:pointer;color:#173d35;background:#fffbf1;border:1px solid #8e9991;border-radius:4px;padding:9px 10px}
+select:focus-visible{outline:3px solid var(--accent)}
+#ref{font-weight:600;margin:.5rem 0 .8rem}
+#mini{border-radius:4px;margin-top:12px;max-height:192px}
+aside p{font-size:.97rem}
+nav{gap:6px}
+nav button{font-size:.87rem;padding:9px 12px}
+[hidden]{display:none!important}
+@media(max-width:900px){nav{flex-wrap:nowrap;overflow-x:auto;padding:5px 3px;scroll-padding:6px}nav button{white-space:nowrap}#mini{max-height:158px}.selectores{gap:6px}}
+</style>
+<header><div><small>SEPÚLVEDA · ESTUDIO DE LA LADERA SUR</small><h1>Doce tejados en el horizonte</h1></div><a href="LEEME.md">Mediciones y fuentes</a></header>
+<nav aria-label="Punto de vista"></nav>
+<main>
+<figure>
+<div id="vista">
+<div id="anterior"><img id="base" alt="Volúmenes de partida"></div>
+<div id="nuevo"><img id="actual" alt="Cubiertas con ajuste de septiembre de 2025"></div>
+<span id="marca" hidden></span><span id="corte"></span>
+</div>
+<div class="linea"><button id="izq">Anterior</button><input type="range" id="slider" min="0" max="100" value="32" aria-label="Porcentaje de la vista anterior"><button id="der">Actual</button></div>
+<div class="selectores" id="seleccion"><label for="parte">Parte</label><select id="parte"></select><button id="zona" aria-pressed="false">Señalar</button><button id="zoom" aria-pressed="false">Ampliar</button><a id="abrir">Abrir imagen completa</a></div>
+<figcaption>Arrastra la división o usa las flechas con el control enfocado. A la izquierda se ve la maqueta con los techos planos. A la derecha se ve el mismo entorno con la nueva geometría. El recuadro abarca lo visible de la parte seleccionada en ambas versiones.</figcaption>
+</figure>
+<aside aria-live="polite"><small id="tag"></small><h2 id="titulo"></h2><p id="texto"></p>
+<dl><dt>Conjunto anterior</dt><dd id="cantidad"></dd><dt>Conjunto actual</dt><dd id="ahora"></dd><dt>Tejado visible</dt><dd id="teja"></dd><dt>Parte de la imagen</dt><dd id="porcentaje"></dd></dl>
+<p id="nota"></p>
+<svg id="mini" viewBox="0 0 320 164" role="img" aria-label="Doce partes en proyección horizontal con el norte arriba"></svg>
+<p id="ref"></p>
+</aside></main>
+<footer><p>Geometría contrastada con la nube de septiembre de 2025. Lectura de las primeras superficies opacas a 1280 × 720 píxeles. Algunos renders se presentan al 65 % de esa resolución. El recuento incluye las doce casas y distingue los tejados de las paredes. El porcentaje corresponde a toda la superficie visible del conjunto actual. Las fachadas de estas piezas carecen aún de huecos.</p>
+<p><a href="Control.json">Control geométrico</a> · <a href="Camaras.json">Cámaras</a> · <a href="Oclusiones.json">Oclusiones</a> · <a href="Alcance.json">Ruta y giros</a> · <a href="Integracion.json">Control del GLB</a> · <a href="../Contraste.html">El tejado del Ayuntamiento</a> · <a href="../../../../Docs/Fuentes.md">Créditos</a></p>
+<p>Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Dirección General del Catastro, producto derivado sin carácter oficial. © Colaboradores de OpenStreetMap, ODbL. Vistas propias de Blender bajo CC BY-SA 4.0, con modelos realizados a partir de las fuentes acreditadas. No se reproducen fotos de Catastro.</p></footer>
+<script>
+const info=@@DATOS@@
+const $=id=>document.getElementById(id),bot=[]
+const n=i=>String(i).padStart(4,'0'),px=i=>i.toLocaleString('es-ES')+' px',puntos=Object.entries(info.camaras)
+let vista,activa,ampliar=false,resaltar=false
+function mover(x){
+ const v=Math.min(100,Math.max(0,Math.round(x)))
+ $('slider').value=v
+ $('vista').style.setProperty('--p',v+'%')
+ $('corte').hidden=v<1||v>99
+}
+function mapa(){
+ let f=m=>m.toFixed(3),x=u=>f(150+1.44*u),y=v=>f(-80-1.44*v)
+ $('mini').innerHTML='<path d="M14 27V9M10 15L14 9L18 15" stroke="#173d35" fill="none"/><text x="14" y="39" fill="#173d35" text-anchor="middle" font-size="10">N</text><path d="M238 147h57.6m-57.6 -3v6m57.6 -6v6" stroke="#173d35"/><text x="266.8" y="141" text-anchor="middle" font-size="10" fill="#173d35">40 m</text>'+
+ Object.entries(info.partes).map(([i,r])=>'<polygon points="'+r.map(([u,v])=>x(u)+','+y(v)).join(' ')+'" fill="'+(i===activa?'#aa4628':vista.cajas[i]?'#2b574c':'#d3c8b9')+'" stroke="#514436" stroke-width=".55"><title>Parte '+n(i)+'</title></polygon>').join('')
+}
+function zona(){
+ const c=vista.cajas[activa]
+ $('seleccion').hidden=!c
+ $('marca').hidden=!c||!resaltar
+ $('zona').setAttribute('aria-pressed',String(resaltar))
+ $('zoom').setAttribute('aria-pressed',String(ampliar))
+ $('zoom').textContent=ampliar?'Volver al encuadre':'Ampliar'
+ let z=1,u=0,v=0
+ if(c){
+  let [x1,y1,x2,y2]=c
+  x1=Math.max(x1-4,0);y1=Math.max(y1-4,0);x2=Math.min(x2+4,1280);y2=Math.min(y2+4,720)
+  if(ampliar){
+   z=Math.min(6,Math.max(1,Math.min(1280/(x2-x1),720/(y2-y1))*.8))
+   u=Math.max(1-z,Math.min(0,.5-z*(x1+x2)/2560))
+   v=Math.max(1-z,Math.min(0,.5-z*(y1+y2)/1440))
+  }
+  Object.assign($('marca').style,{left:100*(u+x1*z/1280)+'%',top:100*(v+y1*z/720)+'%',width:100*(x2-x1)*z/1280+'%',height:100*(y2-y1)*z/720+'%'})
+  $('ref').textContent='Parte '+n(activa)+' · '+px(vista.por_parte[activa][0])+' → '+px(vista.por_parte[activa][1])
+  $('zoom').hidden=(x2-x1>=1024||y2-y1>=576)
+ }else $('ref').textContent='Ninguna de las doce partes está a la vista.'
+ for(let i of ['base','actual'])$(i).style.transform='translate('+100*u+'%,'+100*v+'%) scale('+z+')'
+ mapa()
+}
+function mostrar(i){
+ let [k,d]=puntos[i]
+ vista=d
+ let [t,titulo,parte,txt,nota]=d.leyenda
+ activa=String(parte)
+ ampliar=false
+ resaltar=['EV114','C29','Aerea'].includes(k)
+ bot.forEach((e,n)=>e.setAttribute('aria-pressed',String(n===i)))
+ $('base').src=d.antes
+ $('actual').src=d.ahora
+ $('base').alt=t+' antes del ajuste'
+ $('actual').alt=t+' con la nueva cubierta'
+ $('abrir').href=d.ahora
+ $('tag').textContent=String(i+1).padStart(2,'0')+' / '+puntos.length+' · '+t
+ $('titulo').textContent=titulo
+ $('texto').textContent=txt
+ $('nota').textContent=nota
+ $('cantidad').textContent=px(d.anterior)
+ $('ahora').textContent=px(d.posterior)
+ $('teja').textContent=px(d.teja)
+ $('porcentaje').textContent=(100*d.posterior/921600).toLocaleString('es-ES',{maximumFractionDigits:3})+' %'
+ $('parte').replaceChildren(...Object.keys(d.cajas).map(id=>new Option(n(id),id)))
+ $('parte').value=activa
+ zona()
+ mover(k==='Torre'?13:32)
+}
+for(let i=0;i<puntos.length;i++){
+ let b=document.createElement('button')
+ b.textContent=puntos[i][1].leyenda[0]
+ b.onclick=()=>{mostrar(i);b.scrollIntoView({block:'nearest',inline:'nearest'})}
+ document.querySelector('nav').append(b);bot.push(b)
+}
+$('parte').onchange=e=>{activa=e.target.value;resaltar=true;ampliar=false;zona()}
+$('zona').onclick=()=>{resaltar=!resaltar;zona()}
+$('zoom').onclick=()=>{ampliar=!ampliar;zona()}
+$('slider').oninput=e=>mover(+e.target.value)
+$('izq').onclick=()=>mover(100);$('der').onclick=()=>mover(0)
+function arrastrar(e){let a=$('vista').getBoundingClientRect();mover(100*(e.clientX-a.left)/a.width)}
+$('vista').onpointerdown=e=>{if(e.isPrimary){$('vista').setPointerCapture(e.pointerId);arrastrar(e)}}
+$('vista').onpointermove=e=>{if($('vista').hasPointerCapture(e.pointerId))arrastrar(e)}
+mostrar(0)
+</script>
+</html>

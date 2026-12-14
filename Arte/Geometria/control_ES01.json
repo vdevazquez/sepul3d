@@ -1,0 +1,21 @@
+{
+  "archivos": {
+    "Texturas.json": "be667768a8833a5450bf1aca73a1fc6dd57567a70e4db1694bc7853ad5671f32",
+    "RGB.png": "5f9c79fb36804ac3ff1e4c0c677ba114bb454469d641637f18dfbe73ba74b519",
+    "Altura.png": "68b7e5bcfeb24b38d422228656dfee7f4d143b7f082ae74c834ef1f53548806b"
+  },
+  "mascara_sha256": "6c18ef45228ad1bbc10a36f4497b0cfe0c96f3391cc0df2cf5fb2a3a2a2b64b7",
+  "vertices": 2912,
+  "triangulos": 4698,
+  "bucles_uv": 14094,
+  "relieve_m": 0.018,
+  "error_uv_max_px": 0.0001249,
+  "uv_min": [
+    0.015568,
+    0.106803
+  ],
+  "uv_max": [
+    0.982813,
+    0.894406
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "sha_glb": "e46319f1fdbd0b7bce2a1531299b165c324d2db1d280066b36e18dc7ceee9991",
+  "paso_Z_m": 0.05,
+  "objeto": "Seis sólidos continuos de la mampostería. Se separan por conectividad después de soldar las posiciones idénticas. Cada arista debe tener dos caras. Cada sección debe ser simple y cerrada dentro de su propio cuerpo. Se ignoran interferencias entre cuerpos distintos.",
+  "resultados": [
+    {
+      "triangulos": 1920,
+      "vertices_unicos": 962,
+      "aristas_con_dos_caras": 2880,
+      "z": [
+        86.81,
+        94.63251
+      ],
+      "secciones": 157,
+      "anomalias": []
+    },
+    {
+      "triangulos": 1008,
+      "vertices_unicos": 506,
+      "aristas_con_dos_caras": 1512,
+      "z": [
+        94.09,
+        97.23079
+      ],
+      "secciones": 63,
+      "anomalias": [
+        95.761366,
+        95.811366,
+        95.861366,
+        95.911366,
+        95.961366,
+        96.011366,
+        96.361366,
+        97.011366,
+        97.061366,
+        97.111366
+      ]
+    },
+    {
+      "triangulos": 5152,
+      "vertices_unicos": 2578,
+      "aristas_con_dos_caras": 7728,
+      "z": [
+        86.87,
+        97.38748
+      ],
+      "secciones": 210,
+      "anomalias": []
+    },
+    {
+      "triangulos": 1280,
+      "vertices_unicos": 642,
+      "aristas_con_dos_caras": 1920,
+      "z": [
+        94.213,
+        96.93192
+      ],
+      "secciones": 54,
+      "anomalias": [
+        94.884367
+      ]
+    },
+    {
+      "triangulos": 2176,
+      "vertices_unicos": 1090,
+      "aristas_con_dos_caras": 3264,
+      "z": [
+        85.99,
+        95.8856
+      ],
+      "secciones": 198,
+      "anomalias": [
+        86.011368,
+        86.061368,
+        86.111368,
+        86.161368,
+        86.211368,
+        89.661368,
+        89.711368,
+        89.761368,
+        89.811368,
+        89.861368,
+        89.911368,
+        90.911368,
+        90.961368,
+        91.011368,
+        91.061368,
+        91.111368,
+        91.161368,
+        94.061368,
+        94.111368,
+        94.161368,
+        94.211368,
+        94.261368,
+        94.311368,
+        94.361368,
+        94.411368,
+        94.461368,
+        94.511368,
+        94.561368,
+        94.611368,
+        94.661368,
+        94.711368,
+        94.761368,
+        94.811368,
+        94.861368,
+        94.911368,
+        94.961368,
+        95.011368,
+        95.061368,
+        95.111368,
+        95.161368,
+        95.211368,
+        95.261368,
+        95.311368,
+        95.361368,
+        95.411368,
+        95.461368,
+        95.511368,
+        95.561368,
+        95.611368,
+        95.661368,
+        95.711368,
+        95.761368,
+        95.811368
+      ]
+    },
+    {
+      "triangulos": 2608,
+      "vertices_unicos": 1306,
+      "aristas_con_dos_caras": 3912,
+      "z": [
+        85.71,
+        94.2675
+      ],
+      "secciones": 171,
+      "anomalias": []
+    }
+  ],
+  "numero_de_cortes": 853,
+  "anomalias": 64
+}

@@ -1,0 +1,108 @@
+{
+  "metodo": "Tres vertientes por parte ajustadas con mínimos cuadrados robustos. Reserva aleatoria del 20 % después de la lectura preliminar de los planos. Comprobación interna del mismo vuelo. Coordenadas relativas en metros. Las columnas de cada plano son c, a, b de z = c + a X + b Y. Se conserva el menor valor en cada parte. La unión de las dos cubiertas junto al ala volada es incierta.",
+  "paso": {
+    "cuerpo": 534,
+    "paso_publico": "Sin comprobación. Mantener el bloqueo de la base y el vano solo como estudio.",
+    "coordenadas_bocas_xy": [
+      [
+        19.385,
+        6.435
+      ],
+      [
+        20.105,
+        11.64
+      ]
+    ],
+    "franja_extremos_m": [
+      1.9,
+      0.78
+    ],
+    "anchos_huella_catastral_m": [
+      2.383,
+      3.011
+    ],
+    "separacion_m": 5.255,
+    "ecos_clase2_en_huella": 9,
+    "extremos": [
+      {
+        "n": 5,
+        "z_local_mediana": 86.762
+      },
+      {
+        "n": 26,
+        "z_local_mediana": 86.524
+      }
+    ],
+    "z_max_interpolada_eje_m": 88.03,
+    "tramo_central_sin_ecos_clase2_m": 4.595,
+    "observacion": "Aumento de cota en la interpolación del interior respecto de los dos extremos. No se conoce la continuidad, el gálibo, el trazado de paso ni si está abierto hoy."
+  },
+  "535": {
+    "area_xy_m2": 144.3675,
+    "n_ecos": 799,
+    "residuo_reserva_20pc": {
+      "n": 146,
+      "mediana_m": 0.0189,
+      "p95_m": 0.1454,
+      "max_m": 1.0741
+    },
+    "residuo_total": {
+      "n": 799,
+      "mediana_m": 0.0191,
+      "p95_m": 0.0737,
+      "max_m": 1.4405
+    },
+    "z_max_local": 95.0693,
+    "alturas_internas_m": [
+      [
+        86.699964,
+        0.314975,
+        -0.139631
+      ],
+      [
+        105.378481,
+        -0.259292,
+        -0.27461
+      ],
+      [
+        104.083288,
+        -0.339074,
+        0.141853
+      ]
+    ]
+  },
+  "534": {
+    "area_xy_m2": 14.0698,
+    "n_ecos": 72,
+    "residuo_reserva_20pc": {
+      "n": 15,
+      "mediana_m": 0.0138,
+      "p95_m": 0.0338,
+      "max_m": 0.0368
+    },
+    "residuo_total": {
+      "n": 72,
+      "mediana_m": 0.0196,
+      "p95_m": 0.0698,
+      "max_m": 0.0981
+    },
+    "z_max_local": 93.4808,
+    "alturas_internas_m": [
+      [
+        85.597085,
+        0.393696,
+        -0.042053
+      ],
+      [
+        97.302839,
+        -0.008453,
+        -0.395462
+      ],
+      [
+        90.207043,
+        0.003089,
+        0.3482
+      ]
+    ]
+  }
+}

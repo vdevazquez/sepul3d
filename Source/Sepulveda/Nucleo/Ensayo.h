@@ -16,11 +16,41 @@ namespace SepGeo
         const std::uint8_t* Puntos;
         const std::uint8_t* Indices;
 
+        // El octeto superior de Medio especifica el material. Un valor cero
+        // conserva el sombreado de vértice de las ediciones anteriores.
+        bool Enrasada() const { return (Medio>>24)==5 && Parte!=2003; }
+        bool Caliza() const { return ((Medio>>24)==1 && Parte!=2003) || Enrasada(); }
+        std::uint32_t Plaza() const {
+            if (Parte!=2003) return 0;
+            return (Medio>>24)==2 ? 1u : (Medio>>24)==3 ? 5u : 0u;
+        }
+        bool Muro() const { return Parte>=2100 && (Medio>>24)==12; }
+        bool Trigo() const { return Parte==2003 && (Medio>>24)==4; }
+        bool Canal() const { return Parte==2003 && (Medio>>24)==6; }
+        bool Jardin() const { return Parte==2003 && (Medio>>24)==7; }
+        bool Asfalto() const { return Parte==2003 && (Medio>>24)==14; }
+        bool Tono() const { return Asfalto() || (Parte==2003 && (Medio>>24)==13); }
+        bool Atlas() const { return Canal() || Trigo(); }
+        std::uint32_t Calzada() const
+        {
+            const auto M=Medio>>24;
+            return Parte==2003 && M>=8 && M<=11 ? M : 0;
+        }
+        bool FirmeConMapa() const { return Plaza()!=0 || Atlas() || Jardin() || Tono() || Calzada()!=0; }
+        std::uint32_t ColorMedio() const { return Medio&0x00ffffff; }
+
         PuntoVisual Vertice(std::uint32_t I) const {
             const auto* P = Puntos + 36 * I;
+            double U=Escalar<float>(P+24),V=Escalar<float>(P+28);
+            if (Muro())
+            {
+                // La V del GLB ya incorpora la inversión hecha al exportar desde Blender.
+                U/=88./3.;
+                V=1.-(1.-V-75.5)/(44./3.);
+            }
             return {Unreal(Escalar<float>(P), Escalar<float>(P+4), Escalar<float>(P+8)),
                     {Escalar<float>(P+16), Escalar<float>(P+12), Escalar<float>(P+20)},
-                    Escalar<float>(P+24), Escalar<float>(P+28), P[32], P[33], P[34], P[35]};
+                    float(U), float(V), P[32], P[33], P[34], P[35]};
         }
         std::uint32_t Indice(std::uint32_t I) const {
             return Escalar<std::uint32_t>(Indices + 4 * I);
@@ -46,6 +76,7 @@ namespace SepGeo
             else if (Id == 551) Completos |= 2048;
             else if (Id == 821) Completos |= 4096;
             else if (Id == 2008) Completos |= 8192;
+            else if (Id == 2009) Completos |= 16384;
             else if (Id >= 2001 && Id <= 2007) Completos |= 16 << (Id - 2001);
             else if (Id < 2100 || Id >= 5000) return false;
             if (NV < 3 || NV > 500000 || NT < 1 || NT > 500000) return false;
@@ -53,6 +84,7 @@ namespace SepGeo
             if (Restante < Bytes) return false;
             Visual B{Id, NV, NT, Escalar<std::uint32_t>(P+12), Escalar<float>(P+16), Escalar<float>(P+20),
                      P+24, P+24+36*NV};
+            if ((B.Medio>>24)!=0 && (Figuras || (!B.Caliza() && !B.FirmeConMapa() && !B.Muro()))) return false;
             if (!(B.Rugosidad>=0 && B.Rugosidad<=1 && B.Metal>=0 && B.Metal<=1)) return false;
             for (std::uint32_t V = 0; V < NV; ++V) {
                 const auto Q = B.Vertice(V);
@@ -68,6 +100,6 @@ namespace SepGeo
             P += Bytes;
             Restante -= Bytes;
         }
-        return Restante == 0 && (Figuras || Completos == 16383);
+        return Restante == 0 && (Figuras || Completos == 32767);
     }
 }

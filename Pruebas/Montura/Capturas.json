@@ -1,0 +1,1682 @@
+{
+  "html": "165307cd859471b273d18d0d10fcb0e2962b047b95784651d12e4b434f01519c",
+  "toma": [
+    1280,
+    720
+  ],
+  "capturas": [
+    {
+      "nombre": "01_Trigo_costado.jpg",
+      "sha256": "47565856d453bd5d630f1f8ec06d7a8b6b46f25adaf7170ceeb5ae9c67858c98",
+      "estado": {
+        "escena": 0,
+        "modo": "pie",
+        "t": 0,
+        "fase": 0,
+        "rapido": false,
+        "pausa": false,
+        "orientacion": 2.1194545536291205,
+        "guiada": false,
+        "numero": 40,
+        "caras": 121812,
+        "llamadas": 124,
+        "carga": 1027000,
+        "este": 437276.5095454308,
+        "norte": 4572011.083472106,
+        "z": 977.3316703561181,
+        "pk": 19.089037878383067,
+        "pendiente": 0.004709076908548099,
+        "lugar": "Plaza del Trigo",
+        "aPie": true,
+        "aire": "En alto",
+        "apoyos": 4,
+        "distancia": 1.5567106346395903,
+        "velocidad": 0,
+        "galibo": 2.3863559027862635,
+        "ultima": null,
+        "aviso": "Plaza del Trigo · Pulsa E para montar.",
+        "brazo": 4.842,
+        "camara": [
+          23.33348511290569,
+          79.12726343473295,
+          36.64572359940736
+        ],
+        "ojo": 1.6730923158676916,
+        "contactos": null,
+        "casco_utm": [
+          [
+            437278.0551852085,
+            4572010.42787949,
+            977.3416848579302
+          ],
+          [
+            437278.2103603394,
+            4572010.134375352,
+            977.3457903685774
+          ],
+          [
+            437277.1152385738,
+            4572009.939980603,
+            977.3146080862515
+          ],
+          [
+            437277.27789202426,
+            4572009.632331688,
+            977.3211156141301
+          ]
+        ]
+      }
+    },
+    {
+      "nombre": "02_Rienda_y_estribo.jpg",
+      "sha256": "ed99b6b749699dfbbbdcc850223043575708a6326805b835d14a292168679d05",
+      "estado": {
+        "escena": 0,
+        "modo": "subir",
+        "t": 4.616666666666656,
+        "fase": 2.033333333333331,
+        "rapido": false,
+        "pausa": false,
+        "orientacion": 1.0844545536291204,
+        "guiada": false,
+        "numero": 40,
+        "caras": 83148,
+        "llamadas": 86,
+        "carga": 1027000,
+        "este": 437277.6536184289,
+        "norte": 4572010.0277993465,
+        "z": 977.3355894311379,
+        "pk": 19.674,
+        "pendiente": 0.025551770406249452,
+        "lugar": "Plaza del Trigo",
+        "aPie": false,
+        "aire": "En alto",
+        "apoyos": 4,
+        "distancia": 0.8148423160342135,
+        "velocidad": 0,
+        "galibo": 2.3863559027862635,
+        "ultima": null,
+        "aviso": "",
+        "brazo": 3.522,
+        "camara": [
+          26.506100128958753,
+          79.60919216740412,
+          36.55114064488793
+        ],
+        "ojo": 2.2414795408939057,
+        "contactos": {
+          "fase": 2.033333333333331,
+          "clave": 1.6452608741950674,
+          "botas": [
+            {
+              "enHierro": true,
+              "enSuelo": false,
+              "ajuste": 0,
+              "apoyo": 0,
+              "suelo": null,
+              "tobillo": 0
+            },
+            {
+              "enHierro": false,
+              "enSuelo": false,
+              "ajuste": 5.551115123125783e-17,
+              "apoyo": null,
+              "suelo": null,
+              "tobillo": 1.2412670766236366e-16
+            }
+          ],
+          "manos": [
+            {
+              "recoge": true,
+              "meta": 6.206335383118183e-17,
+              "rienda": 5.551115123125783e-17
+            },
+            {
+              "recoge": false,
+              "meta": 1.4946834900704541e-16,
+              "rienda": null
+            }
+          ],
+          "asiento": null,
+          "ajustePelvis": 0,
+          "elevacion": 0
+        },
+        "casco_utm": [
+          [
+            437278.0551852085,
+            4572010.42787949,
+            977.3416848579302
+          ],
+          [
+            437278.2103603394,
+            4572010.134375352,
+            977.3457903685774
+          ],
+          [
+            437277.1152385738,
+            4572009.939980603,
+            977.3146080862515
+          ],
+          [
+            437277.27789202426,
+            4572009.632331688,
+            977.3211156141301
+          ]
+        ]
+      }
+    },
+    {
+      "nombre": "03_Paso_sobre_la_silla.jpg",
+      "sha256": "4a829bf771e7cf1feba9f9ffb4f543210418fa14b0389eee98ac8006b1f803a8",
+      "estado": {
+        "escena": 0,
+        "modo": "subir",
+        "t": 5.483333333333319,
+        "fase": 2.8999999999999946,
+        "rapido": false,
+        "pausa": false,
+        "orientacion": 1.0844545536291204,
+        "guiada": false,
+        "numero": 40,
+        "caras": 81684,
+        "llamadas": 84,
+        "carga": 1027000,
+        "este": 437277.6536184289,
+        "norte": 4572010.0277993465,
+        "z": 977.3355894311379,
+        "pk": 19.674,
+        "pendiente": 0.025551770406249452,
+        "lugar": "Plaza del Trigo",
+        "aPie": false,
+        "aire": "En alto",
+        "apoyos": 4,
+        "distancia": 0.8148423160342135,
+        "velocidad": 0,
+        "galibo": 2.3863559027862635,
+        "ultima": null,
+        "aviso": "",
+        "brazo": 3.522,
+        "camara": [
+          26.579494085442768,
+          79.6287361981353,
+          36.606984631130636
+        ],
+        "ojo": 2.2661941936622725,
+        "contactos": {
+          "fase": 2.8999999999999946,
+          "clave": 2.486333539288576,
+          "botas": [
+            {
+              "enHierro": true,
+              "enSuelo": false,
+              "ajuste": 0,
+              "apoyo": 0,
+              "suelo": null,
+              "tobillo": 3.469446951953614e-18
+            },
+            {
+              "enHierro": false,
+              "enSuelo": false,
+              "ajuste": 0.011547008350368445,
+              "apoyo": null,
+              "suelo": null,
+              "tobillo": 0
+            }
+          ],
+          "manos": [
+            {
+              "recoge": true,
+              "meta": 2.0014830212433605e-16,
+              "rienda": 0
+            },
+            {
+              "recoge": false,
+              "meta": 1.6653345369377348e-16,
+              "rienda": null
+            }
+          ],
+          "asiento": null,
+          "ajustePelvis": 0,
+          "elevacion": 0
+        },
+        "casco_utm": [
+          [
+            437278.0551852085,
+            4572010.42787949,
+            977.3416848579302
+          ],
+          [
+            437278.2103603394,
+            4572010.134375352,
+            977.3457903685774
+          ],
+          [
+            437277.1152385738,
+            4572009.939980603,
+            977.3146080862515
+          ],
+          [
+            437277.27789202426,
+            4572009.632331688,
+            977.3211156141301
+          ]
+        ]
+      }
+    },
+    {
+      "nombre": "04_Castana_en_alto.jpg",
+      "sha256": "75cb6ce533aca1d4b1decce9f0ca37d4920236b5be85dcbf9ec54efebd726237",
+      "estado": {
+        "escena": 0,
+        "modo": "silla",
+        "t": 7.383333333333312,
+        "fase": 4.18,
+        "rapido": false,
+        "pausa": false,
+        "orientacion": 1.0844545536291204,
+        "guiada": false,
+        "numero": 40,
+        "caras": 109792,
+        "llamadas": 99,
+        "carga": 1027000,
+        "este": 437277.6536184289,
+        "norte": 4572010.0277993465,
+        "z": 977.3355894311379,
+        "pk": 19.674,
+        "pendiente": 0.025551770406249452,
+        "lugar": "Plaza del Trigo",
+        "aPie": false,
+        "aire": "En alto",
+        "apoyos": 4,
+        "distancia": 0.8148423160342135,
+        "velocidad": 0,
+        "galibo": 2.3863559027862635,
+        "ultima": null,
+        "aviso": "W al paso. Mayús para trotar. G para guiar el rumbo.",
+        "brazo": 4.842,
+        "camara": [
+          24.33865030446782,
+          79.26459205707377,
+          36.56781822323341
+        ],
+        "ojo": 1.834077377057838,
+        "contactos": {
+          "fase": 4.18,
+          "clave": 3.68,
+          "botas": [
+            {
+              "enHierro": true,
+              "enSuelo": false,
+              "ajuste": 0,
+              "apoyo": 0,
+              "suelo": null,
+              "tobillo": 6.938893903907228e-18
+            },
+            {
+              "enHierro": true,
+              "enSuelo": false,
+              "ajuste": 0,
+              "apoyo": 0,
+              "suelo": null,
+              "tobillo": 0
+            }
+          ],
+          "manos": [
+            {
+              "recoge": true,
+              "meta": 1.3877787807814457e-16,
+              "rienda": 1.1102230246251565e-16
+            },
+            {
+              "recoge": true,
+              "meta": 2.897767167584095e-16,
+              "rienda": 5.551115123125783e-17
+            }
+          ],
+          "asiento": 1.734723475976807e-18,
+          "ajustePelvis": 0,
+          "elevacion": 0
+        },
+        "casco_utm": [
+          [
+            437278.0551852085,
+            4572010.42787949,
+            977.3416848579302
+          ],
+          [
+            437278.2103603394,
+            4572010.134375352,
+            977.3457903685774
+          ],
+          [
+            437277.1152385738,
+            4572009.939980603,
+            977.3146080862515
+          ],
+          [
+            437277.27789202426,
+            4572009.632331688,
+            977.3211156141301
+          ]
+        ]
+      }
+    },
+    {
+      "nombre": "05_Azogue_limite.jpg",
+      "sha256": "1780d9fafd5fcb05727588bd2c5e044674f5ca9150b394819dfe6ec30d26d569",
+      "estado": {
+        "escena": 3,
+        "modo": "silla",
+        "t": 15.10000000000033,
+        "fase": 4.18,
+        "rapido": false,
+        "pausa": false,
+        "orientacion": -1.4314425762719953,
+        "guiada": true,
+        "numero": 40,
+        "caras": 122393,
+        "llamadas": 104,
+        "carga": 1027000,
+        "este": 437254.6804762933,
+        "norte": 4572123.5573400175,
+        "z": 976.9160501978644,
+        "pk": 162.41795449350784,
+        "pendiente": 0.13323628188354386,
+        "lugar": "Puerta del Azogue",
+        "aPie": false,
+        "aire": "En alto",
+        "apoyos": 4,
+        "distancia": 6.471324236275853,
+        "velocidad": 0,
+        "galibo": 2.3863559027862635,
+        "ultima": {
+          "tipo": "altura",
+          "disponible": 2.3863559027862635,
+          "necesario": 2.565,
+          "t": 14.10000000000028,
+          "m": 162.41795449350784
+        },
+        "aviso": "Dintel bajo. Desmonta y cruza a pie.",
+        "brazo": 4.842,
+        "camara": [
+          9.01909686961433,
+          79.42155059276857,
+          -74.93468646221608
+        ],
+        "ojo": 2.953426379831086,
+        "contactos": {
+          "fase": 4.18,
+          "clave": 3.68,
+          "botas": [
+            {
+              "enHierro": true,
+              "enSuelo": false,
+              "ajuste": 0,
+              "apoyo": 0,
+              "suelo": null,
+              "tobillo": 5.551115123125783e-17
+            },
+            {
+              "enHierro": true,
+              "enSuelo": false,
+              "ajuste": 0,
+              "apoyo": 0,
+              "suelo": null,
+              "tobillo": 5.721958498152797e-17
+            }
+          ],
+          "manos": [
+            {
+              "recoge": true,
+              "meta": 5.551115123125783e-17,
+              "rienda": 1.1102230246251565e-16
+            },
+            {
+              "recoge": true,
+              "meta": 1.0007415106216802e-16,
+              "rienda": 5.551115123125783e-17
+            }
+          ],
+          "asiento": 5.0306980803327406e-17,
+          "ajustePelvis": 0,
+          "elevacion": 0
+        },
+        "casco_utm": [
+          [
+            437254.1206725337,
+            4572123.468234738,
+            977.0004064928181
+          ],
+          [
+            437254.16678838246,
+            4572123.797016321,
+            976.9847677126289
+          ],
+          [
+            437255.16829532967,
+            4572123.313213846,
+            976.8564360099808
+          ],
+          [
+            437255.216633629,
+            4572123.657840323,
+            976.8466147073477
+          ]
+        ]
+      }
+    },
+    {
+      "nombre": "06_Descenso_en_pendiente.jpg",
+      "sha256": "6583a09e92b388cee65954391bb3d368c4e2b1ea6627d4fbf1c1ced1cd326dde",
+      "estado": {
+        "escena": 3,
+        "modo": "bajar",
+        "t": 17.166666666666973,
+        "fase": 2.1133333333333404,
+        "rapido": false,
+        "pausa": false,
+        "orientacion": -1.4314425762719953,
+        "guiada": false,
+        "numero": 40,
+        "caras": 139729,
+        "llamadas": 126,
+        "carga": 1027000,
+        "este": 437254.6804762933,
+        "norte": 4572123.5573400175,
+        "z": 976.9160501978644,
+        "pk": 162.41795449350784,
+        "pendiente": 0.13323628188354386,
+        "lugar": "Puerta del Azogue",
+        "aPie": false,
+        "aire": "En alto",
+        "apoyos": 4,
+        "distancia": 6.471324236275853,
+        "velocidad": 0,
+        "galibo": 2.3863559027862635,
+        "ultima": {
+          "tipo": "altura",
+          "disponible": 2.3863559027862635,
+          "necesario": 2.565,
+          "t": 14.10000000000028,
+          "m": 162.41795449350784
+        },
+        "aviso": "",
+        "brazo": 4.842,
+        "camara": [
+          9.105764102693641,
+          79.35831103816614,
+          -74.64913562800794
+        ],
+        "ojo": 2.943011693417702,
+        "contactos": {
+          "fase": 2.1133333333333404,
+          "clave": 1.72911282866496,
+          "botas": [
+            {
+              "enHierro": true,
+              "enSuelo": false,
+              "ajuste": 0,
+              "apoyo": 0,
+              "suelo": null,
+              "tobillo": 1.2412670766236366e-16
+            },
+            {
+              "enHierro": false,
+              "enSuelo": false,
+              "ajuste": 1.1102230246251565e-16,
+              "apoyo": null,
+              "suelo": null,
+              "tobillo": 5.551115123125783e-17
+            }
+          ],
+          "manos": [
+            {
+              "recoge": true,
+              "meta": 4.996003610813204e-16,
+              "rienda": 0
+            },
+            {
+              "recoge": false,
+              "meta": 1.7772239894833365e-16,
+              "rienda": null
+            }
+          ],
+          "asiento": null,
+          "ajustePelvis": 0,
+          "elevacion": 0
+        },
+        "casco_utm": [
+          [
+            437254.1206725337,
+            4572123.468234738,
+            977.0004064928181
+          ],
+          [
+            437254.16678838246,
+            4572123.797016321,
+            976.9847677126289
+          ],
+          [
+            437255.16829532967,
+            4572123.313213846,
+            976.8564360099808
+          ],
+          [
+            437255.216633629,
+            4572123.657840323,
+            976.8466147073477
+          ]
+        ]
+      }
+    },
+    {
+      "nombre": "07_En_tierra.jpg",
+      "sha256": "a2c2b30920d36c7648d6ad6ace1c123bd0ab0b318af83e3554a3153bea0b4506",
+      "estado": {
+        "escena": 3,
+        "modo": "pie",
+        "t": 19.6333333333335,
+        "fase": 0,
+        "rapido": false,
+        "pausa": false,
+        "orientacion": -0.006442576271995293,
+        "guiada": false,
+        "numero": 40,
+        "caras": 136265,
+        "llamadas": 124,
+        "carga": 1027000,
+        "este": 437254.63502773416,
+        "norte": 4572122.743766156,
+        "z": 976.9310931478775,
+        "pk": 162.4558442078046,
+        "pendiente": 0.006229647906427823,
+        "lugar": "Puerta del Azogue",
+        "aPie": true,
+        "aire": "En alto",
+        "apoyos": 4,
+        "distancia": 0.8148423160342094,
+        "velocidad": 0,
+        "galibo": 2.3863559027862635,
+        "ultima": {
+          "tipo": "altura",
+          "disponible": 2.3863559027862635,
+          "necesario": 2.565,
+          "t": 14.10000000000028,
+          "m": 162.41795449350784
+        },
+        "aviso": "Ya en tierra. R para llamar a Castaña.",
+        "brazo": 4.842,
+        "camara": [
+          9.125648663953143,
+          79.24961102854357,
+          -74.57679506227005
+        ],
+        "ojo": 2.8451595766770055,
+        "contactos": null,
+        "casco_utm": [
+          [
+            437254.1206725337,
+            4572123.468234738,
+            977.0004064928181
+          ],
+          [
+            437254.16678838246,
+            4572123.797016321,
+            976.9847677126289
+          ],
+          [
+            437255.16829532967,
+            4572123.313213846,
+            976.8564360099808
+          ],
+          [
+            437255.216633629,
+            4572123.657840323,
+            976.8466147073477
+          ]
+        ]
+      }
+    },
+    {
+      "nombre": "08_Llamada.jpg",
+      "sha256": "1faba287af43c1613b87308b0e4faa93515b5cf90a8e352eb297a5c5ae303d45",
+      "estado": {
+        "escena": 3,
+        "modo": "retorno",
+        "t": 41.33333333333227,
+        "fase": 0,
+        "rapido": false,
+        "pausa": false,
+        "orientacion": -0.5745829469738721,
+        "guiada": false,
+        "numero": 40,
+        "caras": 347200,
+        "llamadas": 427,
+        "carga": 1027000,
+        "este": 437239.85877125576,
+        "norte": 4572134.667594386,
+        "z": 979.32135470894,
+        "pk": 182.27514261967232,
+        "pendiente": 0.07052804411510454,
+        "lugar": "Calle de los Santos Justo y Pastor",
+        "aPie": true,
+        "aire": "Paso",
+        "apoyos": 2,
+        "distancia": 12.427463640114457,
+        "velocidad": 1.476,
+        "galibo": 2.3863559027862635,
+        "ultima": {
+          "tipo": "altura",
+          "disponible": 2.3863559027862635,
+          "necesario": 2.565,
+          "t": 14.10000000000028,
+          "m": 162.41795449350784
+        },
+        "aviso": "",
+        "brazo": 4.842,
+        "camara": [
+          -7.855977234620001,
+          81.00354569985562,
+          -87.92986083630626
+        ],
+        "ojo": 1.582110433988035,
+        "contactos": null,
+        "casco_utm": [
+          [
+            437247.04202603106,
+            4572125.215838158,
+            978.1491494738661
+          ],
+          [
+            437247.37177429564,
+            4572125.38832952,
+            977.9959315138508
+          ],
+          [
+            437247.8908685441,
+            4572124.760284603,
+            977.9122384849805
+          ],
+          [
+            437248.5965761459,
+            4572124.862092342,
+            977.8136414470229
+          ]
+        ]
+      }
+    },
+    {
+      "nombre": "09_Recuperacion.jpg",
+      "sha256": "39d521a6bad3dcb2c7497d4a8832be3246b12d8a5d500e4c15179291fac79fe5",
+      "estado": {
+        "escena": 3,
+        "modo": "retorno",
+        "t": 48.4166666666652,
+        "fase": 0,
+        "rapido": false,
+        "pausa": false,
+        "orientacion": -0.5745829469738721,
+        "guiada": false,
+        "numero": 40,
+        "caras": 348214,
+        "llamadas": 412,
+        "carga": 1027000,
+        "este": 437239.85877125576,
+        "norte": 4572134.667594386,
+        "z": 979.32135470894,
+        "pk": 182.27514261967232,
+        "pendiente": 0.07052804411510454,
+        "lugar": "Calle de los Santos Justo y Pastor",
+        "aPie": true,
+        "aire": "Paso",
+        "apoyos": 2,
+        "distancia": 2.2799620632504025,
+        "velocidad": 0.5949051521452834,
+        "galibo": 2.3863559027862635,
+        "ultima": {
+          "tipo": "altura",
+          "disponible": 2.3863559027862635,
+          "necesario": 2.565,
+          "t": 14.10000000000028,
+          "m": 162.41795449350784
+        },
+        "aviso": "",
+        "brazo": 4.842,
+        "camara": [
+          -7.767044391294053,
+          81.15475578691989,
+          -88.2191358338962
+        ],
+        "ojo": 1.7209245270251614,
+        "contactos": null,
+        "casco_utm": [
+          [
+            437240.7283826534,
+            4572133.052595078,
+            979.2147777641604
+          ],
+          [
+            437240.91712530324,
+            4572133.368100744,
+            979.2153833013856
+          ],
+          [
+            437241.36571358435,
+            4572132.045583964,
+            979.2040739466458
+          ],
+          [
+            437241.4486049964,
+            4572132.5753209265,
+            979.131311748803
+          ]
+        ]
+      }
+    },
+    {
+      "nombre": "10_Vuelta_a_la_silla.jpg",
+      "sha256": "bd5c31c4861ee4f9a9914b1adebae30bc421ad44073cab864ad884167885ef77",
+      "estado": {
+        "escena": 3,
+        "modo": "silla",
+        "t": 63.83333333333099,
+        "fase": 4.18,
+        "rapido": false,
+        "pausa": false,
+        "orientacion": -0.5836333970565531,
+        "guiada": false,
+        "numero": 40,
+        "caras": 171180,
+        "llamadas": 191,
+        "carga": 1027000,
+        "este": 437240.9921840298,
+        "norte": 4572132.951232387,
+        "z": 979.1899647590544,
+        "pk": 180.21834312846116,
+        "pendiente": 0.07493587843864245,
+        "lugar": "Calle de los Santos Justo y Pastor",
+        "aPie": false,
+        "aire": "En alto",
+        "apoyos": 4,
+        "distancia": 0.8148423160342153,
+        "velocidad": 0,
+        "galibo": 2.3863559027862635,
+        "ultima": {
+          "tipo": "altura",
+          "disponible": 2.3863559027862635,
+          "necesario": 2.565,
+          "t": 14.10000000000028,
+          "m": 162.41795449350784
+        },
+        "aviso": "W al paso. Mayús para trotar. G para guiar el rumbo.",
+        "brazo": 4.842,
+        "camara": [
+          -13.686627794389402,
+          81.56464529484813,
+          -82.13048614699669
+        ],
+        "ojo": 1.1107625013345483,
+        "contactos": {
+          "fase": 4.18,
+          "clave": 3.68,
+          "botas": [
+            {
+              "enHierro": true,
+              "enSuelo": false,
+              "ajuste": 0,
+              "apoyo": 0,
+              "suelo": null,
+              "tobillo": 0
+            },
+            {
+              "enHierro": true,
+              "enSuelo": false,
+              "ajuste": 0,
+              "apoyo": 0,
+              "suelo": null,
+              "tobillo": 6.938893903907228e-18
+            }
+          ],
+          "manos": [
+            {
+              "recoge": true,
+              "meta": 2.3263411494723067e-16,
+              "rienda": 8.441528768080324e-17
+            },
+            {
+              "recoge": true,
+              "meta": 2.7755575615628914e-17,
+              "rienda": 5.551115123125783e-17
+            }
+          ],
+          "asiento": 3.8163916471489756e-17,
+          "ajustePelvis": 0,
+          "elevacion": 0
+        },
+        "casco_utm": [
+          [
+            437240.5560652136,
+            4572133.310406491,
+            979.2332740374682
+          ],
+          [
+            437240.83092452865,
+            4572133.496703481,
+            979.2210398484915
+          ],
+          [
+            437241.13188472396,
+            4572132.423929138,
+            979.1635386009056
+          ],
+          [
+            437241.42227887263,
+            4572132.61569785,
+            979.136270490851
+          ]
+        ]
+      }
+    },
+    {
+      "nombre": "11_Apoyo_izquierdo.jpg",
+      "sha256": "d51511f0e0ff98ec81ca5efa5c897a1e43fec06270527838ebfabea7e22f9559",
+      "estado": {
+        "escena": 0,
+        "modo": "subir",
+        "t": 5.049999999999987,
+        "fase": 2.466666666666663,
+        "rapido": false,
+        "pausa": false,
+        "orientacion": 1.0844545536291204,
+        "guiada": false,
+        "numero": 40,
+        "caras": 138448,
+        "llamadas": 134,
+        "carga": 1027000,
+        "este": 437277.6536184289,
+        "norte": 4572010.0277993465,
+        "z": 977.3355894311379,
+        "pk": 19.674,
+        "pendiente": 0.025551770406249452,
+        "lugar": "Plaza del Trigo",
+        "aPie": false,
+        "aire": "En alto",
+        "apoyos": 4,
+        "distancia": 0.8148423160342135,
+        "velocidad": 0,
+        "galibo": 2.3863559027862635,
+        "ultima": null,
+        "aviso": "",
+        "brazo": 2.9979999999999998,
+        "camara": [
+          28.07239299919926,
+          79.1927793612183,
+          36.876929127399045
+        ],
+        "ojo": 1.862777530163612,
+        "contactos": {
+          "fase": 2.466666666666663,
+          "clave": 2.077892408138152,
+          "botas": [
+            {
+              "enHierro": true,
+              "enSuelo": false,
+              "ajuste": 0,
+              "apoyo": 0,
+              "suelo": null,
+              "tobillo": 0
+            },
+            {
+              "enHierro": false,
+              "enSuelo": false,
+              "ajuste": 0,
+              "apoyo": null,
+              "suelo": null,
+              "tobillo": 1.1102230246251565e-16
+            }
+          ],
+          "manos": [
+            {
+              "recoge": true,
+              "meta": 5.551115123125783e-17,
+              "rienda": 5.551115123125783e-17
+            },
+            {
+              "recoge": false,
+              "meta": 6.206335383118183e-17,
+              "rienda": null
+            }
+          ],
+          "asiento": null,
+          "ajustePelvis": 0,
+          "elevacion": 0
+        },
+        "casco_utm": [
+          [
+            437278.0551852085,
+            4572010.42787949,
+            977.3416848579302
+          ],
+          [
+            437278.2103603394,
+            4572010.134375352,
+            977.3457903685774
+          ],
+          [
+            437277.1152385738,
+            4572009.939980603,
+            977.3146080862515
+          ],
+          [
+            437277.27789202426,
+            4572009.632331688,
+            977.3211156141301
+          ]
+        ]
+      }
+    },
+    {
+      "nombre": "12_Trote_en_la_plaza.jpg",
+      "sha256": "b713b47380a5dcbdc159fb3ccc65dc7320ddd3a5882c38576227b8b240249361",
+      "estado": {
+        "escena": 0,
+        "modo": "silla",
+        "t": 10.483333333333434,
+        "fase": 4.18,
+        "rapido": false,
+        "pausa": false,
+        "orientacion": 1.0720688941666632,
+        "guiada": true,
+        "numero": 40,
+        "caras": 209540,
+        "llamadas": 241,
+        "carga": 1027000,
+        "este": 437283.9663967046,
+        "norte": 4572013.458132516,
+        "z": 977.430837833734,
+        "pk": 26.858591505097955,
+        "pendiente": 0.0065663465813662145,
+        "lugar": "Plaza del Trigo",
+        "aPie": false,
+        "aire": "Trote",
+        "apoyos": 2,
+        "distancia": 7.288769635764955,
+        "velocidad": 3.12,
+        "galibo": 2.3863559027862635,
+        "ultima": null,
+        "aviso": "",
+        "brazo": 2.9979999999999998,
+        "camara": [
+          31.34186113763063,
+          79.34851927354066,
+          37.96942458214053
+        ],
+        "ojo": 1.9779053545130125,
+        "contactos": {
+          "fase": 4.18,
+          "clave": 3.68,
+          "botas": [
+            {
+              "enHierro": true,
+              "enSuelo": false,
+              "ajuste": 0,
+              "apoyo": 0,
+              "suelo": null,
+              "tobillo": 5.561946577567963e-17
+            },
+            {
+              "enHierro": true,
+              "enSuelo": false,
+              "ajuste": 0,
+              "apoyo": 0,
+              "suelo": null,
+              "tobillo": 0
+            }
+          ],
+          "manos": [
+            {
+              "recoge": true,
+              "meta": 2.7755575615628914e-17,
+              "rienda": 1.1102230246251565e-16
+            },
+            {
+              "recoge": true,
+              "meta": 6.206335383118183e-17,
+              "rienda": 5.551115123125783e-17
+            }
+          ],
+          "asiento": 1.5570290778067972e-17,
+          "ajustePelvis": 0,
+          "elevacion": 0.011419728634081687
+        },
+        "casco_utm": [
+          [
+            437284.2372513074,
+            4572013.814648156,
+            977.6259689585743
+          ],
+          [
+            437284.5801566449,
+            4572013.602372698,
+            977.4436523624864
+          ],
+          [
+            437283.4872881887,
+            4572013.395685647,
+            977.4317872193135
+          ],
+          [
+            437283.48573027,
+            4572012.98092385,
+            977.6259716086465
+          ]
+        ]
+      }
+    },
+    {
+      "nombre": "13_Falta_anchura.jpg",
+      "sha256": "250f77eb2ead3d8363f98717d6c7c8e455b4f1d8f580c80b82c6c7ed66c14d93",
+      "estado": {
+        "escena": 2,
+        "modo": "silla",
+        "t": 13.50000000000025,
+        "fase": 4.18,
+        "rapido": false,
+        "pausa": false,
+        "orientacion": 0.2134002149005628,
+        "guiada": false,
+        "numero": 40,
+        "caras": 354500,
+        "llamadas": 248,
+        "carga": 1027000,
+        "este": 437302.8445848839,
+        "norte": 4572039.962868844,
+        "z": 978.9325038986992,
+        "pk": 60.47906956131658,
+        "pendiente": -0.049794303304222055,
+        "lugar": "Calle de la Barbacana",
+        "aPie": false,
+        "aire": "En alto",
+        "apoyos": 4,
+        "distancia": 6.4820602434717705,
+        "velocidad": 0,
+        "galibo": 2.3863559027862635,
+        "ultima": {
+          "tipo": "anchura",
+          "pieza": 817,
+          "distancia": 0.7159908054102713,
+          "t": 12.550000000000203,
+          "m": 60.47906956131658
+        },
+        "aviso": "Paso estrecho. Falta anchura para girar.",
+        "brazo": 4.842,
+        "camara": [
+          48.17452898437575,
+          80.96190280949546,
+          9.064274263252406
+        ],
+        "ojo": 2.1240011852230225,
+        "contactos": {
+          "fase": 4.18,
+          "clave": 3.68,
+          "botas": [
+            {
+              "enHierro": true,
+              "enSuelo": false,
+              "ajuste": 0,
+              "apoyo": 0,
+              "suelo": null,
+              "tobillo": 0
+            },
+            {
+              "enHierro": true,
+              "enSuelo": false,
+              "ajuste": 0,
+              "apoyo": 0,
+              "suelo": null,
+              "tobillo": 1.734723475976807e-18
+            }
+          ],
+          "manos": [
+            {
+              "recoge": true,
+              "meta": 3.0436364816617974e-16,
+              "rienda": 5.721958498152797e-17
+            },
+            {
+              "recoge": true,
+              "meta": 1.2412670766236366e-16,
+              "rienda": 0
+            }
+          ],
+          "asiento": 3.8163916471489756e-17,
+          "ajustePelvis": 0,
+          "elevacion": 0
+        },
+        "casco_utm": [
+          [
+            437302.79713739094,
+            4572040.527730539,
+            978.9348662880215
+          ],
+          [
+            437303.1216064536,
+            4572040.457418184,
+            978.8966434304207
+          ],
+          [
+            437302.5650393876,
+            4572039.494446688,
+            978.9847917598026
+          ],
+          [
+            437302.90514551353,
+            4572039.420745785,
+            978.9540579553017
+          ]
+        ]
+      }
+    },
+    {
+      "nombre": "14_Azogue_regreso.jpg",
+      "sha256": "2ccc1b4cf9fc22592b9bd53712827cddcc7314e23ca1814b44ec49815b18541b",
+      "estado": {
+        "escena": 4,
+        "modo": "silla",
+        "t": 16.86666666666699,
+        "fase": 4.18,
+        "rapido": false,
+        "pausa": false,
+        "orientacion": 2.475403856431463,
+        "guiada": true,
+        "numero": 40,
+        "caras": 177832,
+        "llamadas": 270,
+        "carga": 1027000,
+        "este": 437244.1672440624,
+        "norte": 4572128.50857838,
+        "z": 978.6271342402708,
+        "pk": 174.75372386067033,
+        "pendiente": -0.10775863659365047,
+        "lugar": "Calle de los Santos Justo y Pastor",
+        "aPie": false,
+        "aire": "En alto",
+        "apoyos": 4,
+        "distancia": 7.464584529119189,
+        "velocidad": 0,
+        "galibo": 2.3863559027862635,
+        "ultima": {
+          "tipo": "altura",
+          "disponible": 2.3863559027862635,
+          "necesario": 2.565,
+          "t": 15.916666666667037,
+          "m": 174.75372386067033
+        },
+        "aviso": "Dintel bajo. Desmonta y cruza a pie.",
+        "brazo": 4.842,
+        "camara": [
+          -8.713809139197776,
+          80.5569739611296,
+          -82.17371661512188
+        ],
+        "ojo": 1.4200921890197833,
+        "contactos": {
+          "fase": 4.18,
+          "clave": 3.68,
+          "botas": [
+            {
+              "enHierro": true,
+              "enSuelo": false,
+              "ajuste": 0,
+              "apoyo": 0,
+              "suelo": null,
+              "tobillo": 0
+            },
+            {
+              "enHierro": true,
+              "enSuelo": false,
+              "ajuste": 0,
+              "apoyo": 0,
+              "suelo": null,
+              "tobillo": 0
+            }
+          ],
+          "manos": [
+            {
+              "recoge": true,
+              "meta": 1.2412670766236366e-16,
+              "rienda": 5.551115123125783e-17
+            },
+            {
+              "recoge": true,
+              "meta": 2.5438405243138006e-16,
+              "rienda": 5.551115123125783e-17
+            }
+          ],
+          "asiento": 1.1636878843346593e-17,
+          "ajustePelvis": 0,
+          "elevacion": 0
+        },
+        "casco_utm": [
+          [
+            437244.6327032319,
+            4572128.1850544065,
+            978.5704860058637
+          ],
+          [
+            437244.3716905851,
+            4572127.979880339,
+            978.5764908158706
+          ],
+          [
+            437243.98453685566,
+            4572129.022565808,
+            978.6841865757608
+          ],
+          [
+            437243.7109452861,
+            4572128.807503833,
+            978.693507495012
+          ]
+        ]
+      }
+    },
+    {
+      "nombre": "15_Desmontar_hacia_la_plaza.jpg",
+      "sha256": "bf5827046cbcac39cd0ff2ac4d06393b1a9a52c49a1da992980c082fe5ea8369",
+      "estado": {
+        "escena": 4,
+        "modo": "bajar",
+        "t": 18.783333333333548,
+        "fase": 2.26333333333334,
+        "rapido": false,
+        "pausa": false,
+        "orientacion": 2.475403856431463,
+        "guiada": false,
+        "numero": 40,
+        "caras": 165993,
+        "llamadas": 167,
+        "carga": 1027000,
+        "este": 437244.1672440624,
+        "norte": 4572128.50857838,
+        "z": 978.6271342402708,
+        "pk": 174.75372386067033,
+        "pendiente": -0.10775863659365047,
+        "lugar": "Calle de los Santos Justo y Pastor",
+        "aPie": false,
+        "aire": "En alto",
+        "apoyos": 4,
+        "distancia": 7.464584529119189,
+        "velocidad": 0,
+        "galibo": 2.3863559027862635,
+        "ultima": {
+          "tipo": "altura",
+          "disponible": 2.3863559027862635,
+          "necesario": 2.565,
+          "t": 15.916666666667037,
+          "m": 174.75372386067033
+        },
+        "aviso": "",
+        "brazo": 4.771275362318841,
+        "camara": [
+          -4.231152987098533,
+          80.4854844075845,
+          -83.17435467718367
+        ],
+        "ojo": 1.5761582356120272,
+        "contactos": {
+          "fase": 2.26333333333334,
+          "clave": 1.8810492576212006,
+          "botas": [
+            {
+              "enHierro": true,
+              "enSuelo": false,
+              "ajuste": 0,
+              "apoyo": 0,
+              "suelo": null,
+              "tobillo": 8.673617379884035e-19
+            },
+            {
+              "enHierro": false,
+              "enSuelo": false,
+              "ajuste": 0,
+              "apoyo": null,
+              "suelo": null,
+              "tobillo": 1.5700924586837752e-16
+            }
+          ],
+          "manos": [
+            {
+              "recoge": true,
+              "meta": 5.551115123125783e-17,
+              "rienda": 1.1102230246251565e-16
+            },
+            {
+              "recoge": false,
+              "meta": 1.6653345369377348e-16,
+              "rienda": null
+            }
+          ],
+          "asiento": null,
+          "ajustePelvis": 0,
+          "elevacion": 0
+        },
+        "casco_utm": [
+          [
+            437244.6327032319,
+            4572128.1850544065,
+            978.5704860058637
+          ],
+          [
+            437244.3716905851,
+            4572127.979880339,
+            978.5764908158706
+          ],
+          [
+            437243.98453685566,
+            4572129.022565808,
+            978.6841865757608
+          ],
+          [
+            437243.7109452861,
+            4572128.807503833,
+            978.693507495012
+          ]
+        ]
+      }
+    }
+  ],
+  "entradas": [
+    [
+      "foto",
+      "01_Trigo_costado"
+    ],
+    [
+      "tecla",
+      "e"
+    ],
+    [
+      "pasos",
+      166
+    ],
+    [
+      "orbitar",
+      -91,
+      37
+    ],
+    [
+      "rueda",
+      -330
+    ],
+    [
+      "pasos",
+      111
+    ],
+    [
+      "foto",
+      "02_Rienda_y_estribo"
+    ],
+    [
+      "pasos",
+      52
+    ],
+    [
+      "foto",
+      "03_Paso_sobre_la_silla"
+    ],
+    [
+      "rueda",
+      330
+    ],
+    [
+      "orbitar",
+      84,
+      -42
+    ],
+    [
+      "pasos",
+      114
+    ],
+    [
+      "foto",
+      "04_Castana_en_alto"
+    ],
+    [
+      "tecla",
+      "4"
+    ],
+    [
+      "tecla",
+      "e"
+    ],
+    [
+      "pasos",
+      427
+    ],
+    [
+      "tecla",
+      "g"
+    ],
+    [
+      "mantener",
+      "w",
+      419
+    ],
+    [
+      "orbitar",
+      75,
+      24
+    ],
+    [
+      "pasos",
+      60
+    ],
+    [
+      "foto",
+      "05_Azogue_limite"
+    ],
+    [
+      "tecla",
+      "e"
+    ],
+    [
+      "pasos",
+      124
+    ],
+    [
+      "foto",
+      "06_Descenso_en_pendiente"
+    ],
+    [
+      "pasos",
+      148
+    ],
+    [
+      "foto",
+      "07_En_tierra"
+    ],
+    [
+      "tecla",
+      "g"
+    ],
+    [
+      "mantener",
+      "w",
+      924
+    ],
+    [
+      "pasos",
+      67
+    ],
+    [
+      "tecla",
+      "r"
+    ],
+    [
+      "pasos",
+      311
+    ],
+    [
+      "foto",
+      "08_Llamada"
+    ],
+    [
+      "pasos",
+      425
+    ],
+    [
+      "foto",
+      "09_Recuperacion"
+    ],
+    [
+      "pasos",
+      185
+    ],
+    [
+      "tecla",
+      "e"
+    ],
+    [
+      "pasos",
+      740
+    ],
+    [
+      "foto",
+      "10_Vuelta_a_la_silla"
+    ],
+    [
+      "tecla",
+      "1"
+    ],
+    [
+      "tecla",
+      "e"
+    ],
+    [
+      "pasos",
+      166
+    ],
+    [
+      "orbitar",
+      -176,
+      16
+    ],
+    [
+      "rueda",
+      -461
+    ],
+    [
+      "pasos",
+      137
+    ],
+    [
+      "foto",
+      "11_Apoyo_izquierdo"
+    ],
+    [
+      "pasos",
+      145
+    ],
+    [
+      "tecla",
+      "g"
+    ],
+    [
+      "pulsar",
+      "Shift"
+    ],
+    [
+      "mantener",
+      "w",
+      181
+    ],
+    [
+      "soltar",
+      "Shift"
+    ],
+    [
+      "foto",
+      "12_Trote_en_la_plaza"
+    ],
+    [
+      "tecla",
+      "3"
+    ],
+    [
+      "tecla",
+      "e"
+    ],
+    [
+      "pasos",
+      320
+    ],
+    [
+      "mantener",
+      "w",
+      433
+    ],
+    [
+      "pasos",
+      57
+    ],
+    [
+      "foto",
+      "13_Falta_anchura"
+    ],
+    [
+      "tecla",
+      "5"
+    ],
+    [
+      "tecla",
+      "e"
+    ],
+    [
+      "pasos",
+      430
+    ],
+    [
+      "tecla",
+      "g"
+    ],
+    [
+      "mantener",
+      "w",
+      525
+    ],
+    [
+      "pasos",
+      57
+    ],
+    [
+      "foto",
+      "14_Azogue_regreso"
+    ],
+    [
+      "tecla",
+      "e"
+    ],
+    [
+      "pasos",
+      115
+    ],
+    [
+      "foto",
+      "15_Desmontar_hacia_la_plaza"
+    ],
+    [
+      "tecla",
+      "Escape"
+    ],
+    [
+      "pasos",
+      100
+    ],
+    [
+      "tecla",
+      "Escape"
+    ]
+  ],
+  "errores": [],
+  "pausa": true
+}

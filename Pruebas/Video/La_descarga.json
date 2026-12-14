@@ -1,0 +1,1056 @@
+{
+  "juego_sha256": "38576ce45dbd354818db61c1a323c90592e8c8c96720fca1a7022be3aa548115",
+  "metodo": "Captura continua de pantalla por CDP. Navegador normal, sin qa. Entrada mediante teclado y clic. Sin ralentizar ni acelerar. Reloj de presentación del navegador. La salida a 25 Hz repite el último cuadro cada vez que el equipo no entrega uno nuevo.",
+  "navegador": "156.0.8078.79",
+  "vista": [
+    1152,
+    648
+  ],
+  "escala": 0.75,
+  "inicio": "Copia 06 importada por Ajustes, página recargada. Antes de la primera imagen, Mayús habilita el sonido sin mover al personaje.",
+  "instantes_recibidos": [
+    0.0,
+    0.2739,
+    0.5072,
+    0.7072,
+    0.9238,
+    1.0905,
+    1.2572,
+    1.4738,
+    1.6405,
+    1.8405,
+    2.0405,
+    2.2238,
+    2.3738,
+    2.6904,
+    2.9238,
+    3.2238,
+    7.6236,
+    8.1402,
+    8.5069,
+    8.8402,
+    9.1735,
+    9.5402,
+    9.8402,
+    10.0568,
+    10.3401,
+    10.6568,
+    11.0234,
+    11.2234,
+    11.4401,
+    11.7067,
+    12.0067,
+    12.2734,
+    12.6067,
+    12.9567,
+    13.2567,
+    13.5733,
+    13.84,
+    14.14,
+    14.44,
+    14.7066,
+    14.9233,
+    15.3066,
+    15.5566,
+    15.8232,
+    16.0732,
+    16.3066,
+    16.5232,
+    16.7399,
+    16.9565,
+    17.2899,
+    17.6065,
+    17.8565,
+    18.0565,
+    18.2898,
+    18.5065,
+    18.7065,
+    18.9065,
+    19.1064,
+    19.5564,
+    20.1064,
+    20.6397,
+    21.123,
+    21.473,
+    21.9563,
+    22.4063,
+    22.673,
+    22.9396,
+    27.2561,
+    27.4894,
+    27.8561,
+    28.1061,
+    28.4727,
+    28.9061,
+    29.1894,
+    29.4894,
+    29.7227,
+    30.056,
+    30.256,
+    30.5393,
+    30.7727,
+    31.0226,
+    31.256,
+    34.3225,
+    34.3558,
+    34.4058,
+    34.4725,
+    34.5058,
+    34.5392,
+    34.5725,
+    34.6058,
+    34.6558,
+    34.6892,
+    34.7058,
+    37.2891,
+    37.5724,
+    37.839
+  ],
+  "audio_offset": -1.0483,
+  "eventos": [
+    {
+      "punto": "S2 en la mula",
+      "t": 2.362,
+      "dialogo": "",
+      "estado": {
+        "version": 1,
+        "dia": 1,
+        "minuto": 797.1683333334727,
+        "revision": 11,
+        "escena": "calle",
+        "hechos": {
+          "InspeccionPrevia": true,
+          "Ocho": false,
+          "Seis": false,
+          "MarcaCorral": true,
+          "Testigo": false,
+          "Confesion": true,
+          "AroAusente": false,
+          "Reparacion": false,
+          "Comparacion": false,
+          "Cubierta": false,
+          "Grano": true,
+          "Huellas": true,
+          "ReconoceFalta": false,
+          "AcusacionFallida": false,
+          "OfertaSol": true
+        },
+        "sacos": {
+          "S1": "horno",
+          "S2": "mula"
+        },
+        "ramal": true,
+        "ovejas": [],
+        "resolucion": "abierta",
+        "diaDesenlace": null,
+        "pacto": true,
+        "reparacionTardia": false,
+        "deuda": {
+          "martin": 0,
+          "elvira": 1,
+          "acreedor": "sol"
+        },
+        "adelanto": "ofrecido",
+        "trabajo": null,
+        "permiso": true,
+        "intrusion": false,
+        "testigos": [],
+        "recuerdos": {},
+        "visitaNocturna": [],
+        "confianza": {
+          "ines": 0,
+          "martin": 1,
+          "domingo": 0,
+          "yusuf": 0,
+          "sancha": 0,
+          "lope": 0,
+          "sol": 1
+        },
+        "leidasPor": {},
+        "auxilio": false,
+        "buscaOvejas": false,
+        "historial": [
+          {
+            "dia": 1,
+            "minuto": 541.0966666666673,
+            "id": "grano",
+            "accion": "rastro"
+          },
+          {
+            "dia": 1,
+            "minuto": 550.8648333333392,
+            "id": "huellas",
+            "accion": "seguir"
+          },
+          {
+            "dia": 1,
+            "minuto": 553.6848333333407,
+            "id": "martin",
+            "accion": "permiso"
+          },
+          {
+            "dia": 1,
+            "minuto": 584.4620000000241,
+            "id": "corral",
+            "accion": "marca"
+          },
+          {
+            "dia": 1,
+            "minuto": 615.2313333333741,
+            "id": "martin",
+            "accion": "confesion"
+          },
+          {
+            "dia": 1,
+            "minuto": 616.4925000000414,
+            "id": "sol",
+            "accion": "trato"
+          },
+          {
+            "dia": 1,
+            "minuto": 616.4925000000414,
+            "id": "sol",
+            "accion": "pacto"
+          },
+          {
+            "dia": 1,
+            "minuto": 627.5688333333808,
+            "id": "mula",
+            "accion": "tomar"
+          },
+          {
+            "dia": 1,
+            "minuto": 666.0540000000683,
+            "id": "corral",
+            "accion": "cargarS1"
+          },
+          {
+            "dia": 1,
+            "minuto": 710.2026666667589,
+            "id": "ines",
+            "accion": "descargarS1"
+          },
+          {
+            "dia": 1,
+            "minuto": 749.8706666667804,
+            "id": "corral",
+            "accion": "cargarS2"
+          }
+        ]
+      }
+    },
+    {
+      "punto": "Elegir entrega",
+      "t": 2.938,
+      "dialogo": "×\nLOS DOS SACOS / CONVERSACIÓN\nInés · Panadera\n\nOcho salieron de aquí. Si Domingo dice seis, que me enseñe las otras dos bocas que ha alimentado. Devuélveme lo que falta y te adelanto para la recua.\n\n06:00–19:00 · 5 hogazas · 3 en la fila\n\n1\nContar las muescas de salida\n2\nPedir a Inés que lea la cuenta\n3\nEscena del relato · Entrar en el horno\n4\nEntregar el saco de la derecha\n5\nPedir ayuda con la entrega\n↩\nSeguir andando",
+      "estado": {
+        "version": 1,
+        "dia": 1,
+        "minuto": 797.1683333334727,
+        "revision": 11,
+        "escena": "calle",
+        "hechos": {
+          "InspeccionPrevia": true,
+          "Ocho": false,
+          "Seis": false,
+          "MarcaCorral": true,
+          "Testigo": false,
+          "Confesion": true,
+          "AroAusente": false,
+          "Reparacion": false,
+          "Comparacion": false,
+          "Cubierta": false,
+          "Grano": true,
+          "Huellas": true,
+          "ReconoceFalta": false,
+          "AcusacionFallida": false,
+          "OfertaSol": true
+        },
+        "sacos": {
+          "S1": "horno",
+          "S2": "mula"
+        },
+        "ramal": true,
+        "ovejas": [],
+        "resolucion": "abierta",
+        "diaDesenlace": null,
+        "pacto": true,
+        "reparacionTardia": false,
+        "deuda": {
+          "martin": 0,
+          "elvira": 1,
+          "acreedor": "sol"
+        },
+        "adelanto": "ofrecido",
+        "trabajo": null,
+        "permiso": true,
+        "intrusion": false,
+        "testigos": [],
+        "recuerdos": {},
+        "visitaNocturna": [],
+        "confianza": {
+          "ines": 0,
+          "martin": 1,
+          "domingo": 0,
+          "yusuf": 0,
+          "sancha": 0,
+          "lope": 0,
+          "sol": 1
+        },
+        "leidasPor": {},
+        "auxilio": false,
+        "buscaOvejas": false,
+        "historial": [
+          {
+            "dia": 1,
+            "minuto": 541.0966666666673,
+            "id": "grano",
+            "accion": "rastro"
+          },
+          {
+            "dia": 1,
+            "minuto": 550.8648333333392,
+            "id": "huellas",
+            "accion": "seguir"
+          },
+          {
+            "dia": 1,
+            "minuto": 553.6848333333407,
+            "id": "martin",
+            "accion": "permiso"
+          },
+          {
+            "dia": 1,
+            "minuto": 584.4620000000241,
+            "id": "corral",
+            "accion": "marca"
+          },
+          {
+            "dia": 1,
+            "minuto": 615.2313333333741,
+            "id": "martin",
+            "accion": "confesion"
+          },
+          {
+            "dia": 1,
+            "minuto": 616.4925000000414,
+            "id": "sol",
+            "accion": "trato"
+          },
+          {
+            "dia": 1,
+            "minuto": 616.4925000000414,
+            "id": "sol",
+            "accion": "pacto"
+          },
+          {
+            "dia": 1,
+            "minuto": 627.5688333333808,
+            "id": "mula",
+            "accion": "tomar"
+          },
+          {
+            "dia": 1,
+            "minuto": 666.0540000000683,
+            "id": "corral",
+            "accion": "cargarS1"
+          },
+          {
+            "dia": 1,
+            "minuto": 710.2026666667589,
+            "id": "ines",
+            "accion": "descargarS1"
+          },
+          {
+            "dia": 1,
+            "minuto": 749.8706666667804,
+            "id": "corral",
+            "accion": "cargarS2"
+          }
+        ]
+      }
+    },
+    {
+      "punto": "Descargar el saco derecho",
+      "t": 8.507,
+      "dialogo": "",
+      "estado": {
+        "version": 1,
+        "dia": 1,
+        "minuto": 797.1683333334727,
+        "revision": 11,
+        "escena": "calle",
+        "hechos": {
+          "InspeccionPrevia": true,
+          "Ocho": false,
+          "Seis": false,
+          "MarcaCorral": true,
+          "Testigo": false,
+          "Confesion": true,
+          "AroAusente": false,
+          "Reparacion": false,
+          "Comparacion": false,
+          "Cubierta": false,
+          "Grano": true,
+          "Huellas": true,
+          "ReconoceFalta": false,
+          "AcusacionFallida": false,
+          "OfertaSol": true
+        },
+        "sacos": {
+          "S1": "horno",
+          "S2": "mula"
+        },
+        "ramal": true,
+        "ovejas": [],
+        "resolucion": "abierta",
+        "diaDesenlace": null,
+        "pacto": true,
+        "reparacionTardia": false,
+        "deuda": {
+          "martin": 0,
+          "elvira": 1,
+          "acreedor": "sol"
+        },
+        "adelanto": "ofrecido",
+        "trabajo": null,
+        "permiso": true,
+        "intrusion": false,
+        "testigos": [],
+        "recuerdos": {},
+        "visitaNocturna": [],
+        "confianza": {
+          "ines": 0,
+          "martin": 1,
+          "domingo": 0,
+          "yusuf": 0,
+          "sancha": 0,
+          "lope": 0,
+          "sol": 1
+        },
+        "leidasPor": {},
+        "auxilio": false,
+        "buscaOvejas": false,
+        "historial": [
+          {
+            "dia": 1,
+            "minuto": 541.0966666666673,
+            "id": "grano",
+            "accion": "rastro"
+          },
+          {
+            "dia": 1,
+            "minuto": 550.8648333333392,
+            "id": "huellas",
+            "accion": "seguir"
+          },
+          {
+            "dia": 1,
+            "minuto": 553.6848333333407,
+            "id": "martin",
+            "accion": "permiso"
+          },
+          {
+            "dia": 1,
+            "minuto": 584.4620000000241,
+            "id": "corral",
+            "accion": "marca"
+          },
+          {
+            "dia": 1,
+            "minuto": 615.2313333333741,
+            "id": "martin",
+            "accion": "confesion"
+          },
+          {
+            "dia": 1,
+            "minuto": 616.4925000000414,
+            "id": "sol",
+            "accion": "trato"
+          },
+          {
+            "dia": 1,
+            "minuto": 616.4925000000414,
+            "id": "sol",
+            "accion": "pacto"
+          },
+          {
+            "dia": 1,
+            "minuto": 627.5688333333808,
+            "id": "mula",
+            "accion": "tomar"
+          },
+          {
+            "dia": 1,
+            "minuto": 666.0540000000683,
+            "id": "corral",
+            "accion": "cargarS1"
+          },
+          {
+            "dia": 1,
+            "minuto": 710.2026666667589,
+            "id": "ines",
+            "accion": "descargarS1"
+          },
+          {
+            "dia": 1,
+            "minuto": 749.8706666667804,
+            "id": "corral",
+            "accion": "cargarS2"
+          }
+        ]
+      }
+    },
+    {
+      "punto": "Dos sacos en el horno",
+      "t": 21.953,
+      "dialogo": "",
+      "estado": {
+        "version": 1,
+        "dia": 2,
+        "minuto": 540,
+        "revision": 12,
+        "escena": "calle",
+        "hechos": {
+          "InspeccionPrevia": true,
+          "Ocho": false,
+          "Seis": false,
+          "MarcaCorral": true,
+          "Testigo": false,
+          "Confesion": true,
+          "AroAusente": false,
+          "Reparacion": false,
+          "Comparacion": false,
+          "Cubierta": false,
+          "Grano": true,
+          "Huellas": true,
+          "ReconoceFalta": false,
+          "AcusacionFallida": false,
+          "OfertaSol": true
+        },
+        "sacos": {
+          "S1": "horno",
+          "S2": "horno"
+        },
+        "ramal": false,
+        "ovejas": [],
+        "resolucion": "privada",
+        "diaDesenlace": 1,
+        "pacto": true,
+        "reparacionTardia": false,
+        "deuda": {
+          "martin": 0,
+          "elvira": 1,
+          "acreedor": "sol"
+        },
+        "adelanto": "porte perdido",
+        "trabajo": null,
+        "permiso": true,
+        "intrusion": false,
+        "testigos": [],
+        "recuerdos": {},
+        "visitaNocturna": [],
+        "confianza": {
+          "ines": 1,
+          "martin": 1,
+          "domingo": 0,
+          "yusuf": 0,
+          "sancha": 0,
+          "lope": 0,
+          "sol": 1
+        },
+        "leidasPor": {},
+        "auxilio": false,
+        "buscaOvejas": false,
+        "historial": [
+          {
+            "dia": 1,
+            "minuto": 541.0966666666673,
+            "id": "grano",
+            "accion": "rastro"
+          },
+          {
+            "dia": 1,
+            "minuto": 550.8648333333392,
+            "id": "huellas",
+            "accion": "seguir"
+          },
+          {
+            "dia": 1,
+            "minuto": 553.6848333333407,
+            "id": "martin",
+            "accion": "permiso"
+          },
+          {
+            "dia": 1,
+            "minuto": 584.4620000000241,
+            "id": "corral",
+            "accion": "marca"
+          },
+          {
+            "dia": 1,
+            "minuto": 615.2313333333741,
+            "id": "martin",
+            "accion": "confesion"
+          },
+          {
+            "dia": 1,
+            "minuto": 616.4925000000414,
+            "id": "sol",
+            "accion": "trato"
+          },
+          {
+            "dia": 1,
+            "minuto": 616.4925000000414,
+            "id": "sol",
+            "accion": "pacto"
+          },
+          {
+            "dia": 1,
+            "minuto": 627.5688333333808,
+            "id": "mula",
+            "accion": "tomar"
+          },
+          {
+            "dia": 1,
+            "minuto": 666.0540000000683,
+            "id": "corral",
+            "accion": "cargarS1"
+          },
+          {
+            "dia": 1,
+            "minuto": 710.2026666667589,
+            "id": "ines",
+            "accion": "descargarS1"
+          },
+          {
+            "dia": 1,
+            "minuto": 749.8706666667804,
+            "id": "corral",
+            "accion": "cargarS2"
+          },
+          {
+            "dia": 1,
+            "minuto": 798.4138333334733,
+            "id": "ines",
+            "accion": "descargarS2"
+          }
+        ]
+      }
+    },
+    {
+      "punto": "Inés al día siguiente",
+      "t": 22.906,
+      "dialogo": "×\nLOS DOS SACOS / CONVERSACIÓN\nInés · Panadera\n\nLas dos hornadas a tiempo. Toma la hogaza de la punta, Elvira. El porte de buena paga ya ha salido. Sol tenía tu palabra antes que yo.\n\n07:00–17:00 · 12 hogazas · 2 en la fila\n\n1\nContar las muescas de salida\n2\nPedir a Inés que lea la cuenta\n3\nEscena del relato · Entrar en el horno\n↩\nSeguir andando",
+      "estado": {
+        "version": 1,
+        "dia": 2,
+        "minuto": 540,
+        "revision": 12,
+        "escena": "calle",
+        "hechos": {
+          "InspeccionPrevia": true,
+          "Ocho": false,
+          "Seis": false,
+          "MarcaCorral": true,
+          "Testigo": false,
+          "Confesion": true,
+          "AroAusente": false,
+          "Reparacion": false,
+          "Comparacion": false,
+          "Cubierta": false,
+          "Grano": true,
+          "Huellas": true,
+          "ReconoceFalta": false,
+          "AcusacionFallida": false,
+          "OfertaSol": true
+        },
+        "sacos": {
+          "S1": "horno",
+          "S2": "horno"
+        },
+        "ramal": false,
+        "ovejas": [],
+        "resolucion": "privada",
+        "diaDesenlace": 1,
+        "pacto": true,
+        "reparacionTardia": false,
+        "deuda": {
+          "martin": 0,
+          "elvira": 1,
+          "acreedor": "sol"
+        },
+        "adelanto": "porte perdido",
+        "trabajo": null,
+        "permiso": true,
+        "intrusion": false,
+        "testigos": [],
+        "recuerdos": {},
+        "visitaNocturna": [],
+        "confianza": {
+          "ines": 1,
+          "martin": 1,
+          "domingo": 0,
+          "yusuf": 0,
+          "sancha": 0,
+          "lope": 0,
+          "sol": 1
+        },
+        "leidasPor": {},
+        "auxilio": false,
+        "buscaOvejas": false,
+        "historial": [
+          {
+            "dia": 1,
+            "minuto": 541.0966666666673,
+            "id": "grano",
+            "accion": "rastro"
+          },
+          {
+            "dia": 1,
+            "minuto": 550.8648333333392,
+            "id": "huellas",
+            "accion": "seguir"
+          },
+          {
+            "dia": 1,
+            "minuto": 553.6848333333407,
+            "id": "martin",
+            "accion": "permiso"
+          },
+          {
+            "dia": 1,
+            "minuto": 584.4620000000241,
+            "id": "corral",
+            "accion": "marca"
+          },
+          {
+            "dia": 1,
+            "minuto": 615.2313333333741,
+            "id": "martin",
+            "accion": "confesion"
+          },
+          {
+            "dia": 1,
+            "minuto": 616.4925000000414,
+            "id": "sol",
+            "accion": "trato"
+          },
+          {
+            "dia": 1,
+            "minuto": 616.4925000000414,
+            "id": "sol",
+            "accion": "pacto"
+          },
+          {
+            "dia": 1,
+            "minuto": 627.5688333333808,
+            "id": "mula",
+            "accion": "tomar"
+          },
+          {
+            "dia": 1,
+            "minuto": 666.0540000000683,
+            "id": "corral",
+            "accion": "cargarS1"
+          },
+          {
+            "dia": 1,
+            "minuto": 710.2026666667589,
+            "id": "ines",
+            "accion": "descargarS1"
+          },
+          {
+            "dia": 1,
+            "minuto": 749.8706666667804,
+            "id": "corral",
+            "accion": "cargarS2"
+          },
+          {
+            "dia": 1,
+            "minuto": 798.4138333334733,
+            "id": "ines",
+            "accion": "descargarS2"
+          }
+        ]
+      }
+    },
+    {
+      "punto": "Cuaderno de Elvira",
+      "t": 34.26,
+      "dialogo": "×\nCUADERNO DE ELVIRA · DÍA 2\nLos dos sacos\n\nDel Trigo al Azogue · Otoño de 1300\n\nHe visto\nLas huellas remontan Barbacana hacia la puerta del Azogue.\nDos sacos del corral llevaban la espiga partida de Inés.\nEl rastro seguía a la mula de Martín.\n0 en el corral · 0 en la mula · 2 en el horno.\nMe han dicho\nMartín los dejó en prenda de un viaje que debía a Sol.\nSol acepta un viaje por la prenda.\nInés recibió ambos sacos. Martín conservó el porte.\nDebo a Sol un viaje.\nMe falta\nConfirmar el viaje con Sol.\nVolver a la plaza y escuchar a los vecinos.\nLa recua\n\nSaco 1 · horno\nSaco 2 · horno\n\nUn viaje pendiente para Sol\n\n1\nConsultar el mapa\n2\nCerrar el cuaderno",
+      "estado": {
+        "version": 1,
+        "dia": 2,
+        "minuto": 541.5980000000009,
+        "revision": 12,
+        "escena": "calle",
+        "hechos": {
+          "InspeccionPrevia": true,
+          "Ocho": false,
+          "Seis": false,
+          "MarcaCorral": true,
+          "Testigo": false,
+          "Confesion": true,
+          "AroAusente": false,
+          "Reparacion": false,
+          "Comparacion": false,
+          "Cubierta": false,
+          "Grano": true,
+          "Huellas": true,
+          "ReconoceFalta": false,
+          "AcusacionFallida": false,
+          "OfertaSol": true
+        },
+        "sacos": {
+          "S1": "horno",
+          "S2": "horno"
+        },
+        "ramal": false,
+        "ovejas": [],
+        "resolucion": "privada",
+        "diaDesenlace": 1,
+        "pacto": true,
+        "reparacionTardia": false,
+        "deuda": {
+          "martin": 0,
+          "elvira": 1,
+          "acreedor": "sol"
+        },
+        "adelanto": "porte perdido",
+        "trabajo": null,
+        "permiso": true,
+        "intrusion": false,
+        "testigos": [],
+        "recuerdos": {},
+        "visitaNocturna": [],
+        "confianza": {
+          "ines": 1,
+          "martin": 1,
+          "domingo": 0,
+          "yusuf": 0,
+          "sancha": 0,
+          "lope": 0,
+          "sol": 1
+        },
+        "leidasPor": {},
+        "auxilio": false,
+        "buscaOvejas": false,
+        "historial": [
+          {
+            "dia": 1,
+            "minuto": 541.0966666666673,
+            "id": "grano",
+            "accion": "rastro"
+          },
+          {
+            "dia": 1,
+            "minuto": 550.8648333333392,
+            "id": "huellas",
+            "accion": "seguir"
+          },
+          {
+            "dia": 1,
+            "minuto": 553.6848333333407,
+            "id": "martin",
+            "accion": "permiso"
+          },
+          {
+            "dia": 1,
+            "minuto": 584.4620000000241,
+            "id": "corral",
+            "accion": "marca"
+          },
+          {
+            "dia": 1,
+            "minuto": 615.2313333333741,
+            "id": "martin",
+            "accion": "confesion"
+          },
+          {
+            "dia": 1,
+            "minuto": 616.4925000000414,
+            "id": "sol",
+            "accion": "trato"
+          },
+          {
+            "dia": 1,
+            "minuto": 616.4925000000414,
+            "id": "sol",
+            "accion": "pacto"
+          },
+          {
+            "dia": 1,
+            "minuto": 627.5688333333808,
+            "id": "mula",
+            "accion": "tomar"
+          },
+          {
+            "dia": 1,
+            "minuto": 666.0540000000683,
+            "id": "corral",
+            "accion": "cargarS1"
+          },
+          {
+            "dia": 1,
+            "minuto": 710.2026666667589,
+            "id": "ines",
+            "accion": "descargarS1"
+          },
+          {
+            "dia": 1,
+            "minuto": 749.8706666667804,
+            "id": "corral",
+            "accion": "cargarS2"
+          },
+          {
+            "dia": 1,
+            "minuto": 798.4138333334733,
+            "id": "ines",
+            "accion": "descargarS2"
+          }
+        ]
+      }
+    },
+    {
+      "punto": "Comprobación fuera de cinta tras recargar",
+      "t": 48.852,
+      "dialogo": "",
+      "estado": {
+        "version": 1,
+        "dia": 2,
+        "minuto": 544.1986666666689,
+        "revision": 12,
+        "escena": "calle",
+        "hechos": {
+          "InspeccionPrevia": true,
+          "Ocho": false,
+          "Seis": false,
+          "MarcaCorral": true,
+          "Testigo": false,
+          "Confesion": true,
+          "AroAusente": false,
+          "Reparacion": false,
+          "Comparacion": false,
+          "Cubierta": false,
+          "Grano": true,
+          "Huellas": true,
+          "ReconoceFalta": false,
+          "AcusacionFallida": false,
+          "OfertaSol": true
+        },
+        "sacos": {
+          "S1": "horno",
+          "S2": "horno"
+        },
+        "ramal": false,
+        "ovejas": [],
+        "resolucion": "privada",
+        "diaDesenlace": 1,
+        "pacto": true,
+        "reparacionTardia": false,
+        "deuda": {
+          "martin": 0,
+          "elvira": 1,
+          "acreedor": "sol"
+        },
+        "adelanto": "porte perdido",
+        "trabajo": null,
+        "permiso": true,
+        "intrusion": false,
+        "testigos": [],
+        "recuerdos": {},
+        "visitaNocturna": [],
+        "confianza": {
+          "ines": 1,
+          "martin": 1,
+          "domingo": 0,
+          "yusuf": 0,
+          "sancha": 0,
+          "lope": 0,
+          "sol": 1
+        },
+        "leidasPor": {},
+        "auxilio": false,
+        "buscaOvejas": false,
+        "historial": [
+          {
+            "dia": 1,
+            "minuto": 541.0966666666673,
+            "id": "grano",
+            "accion": "rastro"
+          },
+          {
+            "dia": 1,
+            "minuto": 550.8648333333392,
+            "id": "huellas",
+            "accion": "seguir"
+          },
+          {
+            "dia": 1,
+            "minuto": 553.6848333333407,
+            "id": "martin",
+            "accion": "permiso"
+          },
+          {
+            "dia": 1,
+            "minuto": 584.4620000000241,
+            "id": "corral",
+            "accion": "marca"
+          },
+          {
+            "dia": 1,
+            "minuto": 615.2313333333741,
+            "id": "martin",
+            "accion": "confesion"
+          },
+          {
+            "dia": 1,
+            "minuto": 616.4925000000414,
+            "id": "sol",
+            "accion": "trato"
+          },
+          {
+            "dia": 1,
+            "minuto": 616.4925000000414,
+            "id": "sol",
+            "accion": "pacto"
+          },
+          {
+            "dia": 1,
+            "minuto": 627.5688333333808,
+            "id": "mula",
+            "accion": "tomar"
+          },
+          {
+            "dia": 1,
+            "minuto": 666.0540000000683,
+            "id": "corral",
+            "accion": "cargarS1"
+          },
+          {
+            "dia": 1,
+            "minuto": 710.2026666667589,
+            "id": "ines",
+            "accion": "descargarS1"
+          },
+          {
+            "dia": 1,
+            "minuto": 749.8706666667804,
+            "id": "corral",
+            "accion": "cargarS2"
+          },
+          {
+            "dia": 1,
+            "minuto": 798.4138333334733,
+            "id": "ines",
+            "accion": "descargarS2"
+          }
+        ]
+      }
+    }
+  ],
+  "errores": [],
+  "sha256": "533e45a45f6d2163d7fdfc40bc7b253a61bc62011578bf8304eeaf2548b088dc",
+  "audio": "Copia del canal de Web Audio. Opus con marcas de tiempo de MediaRecorder alineadas al primer cuadro. Remuestreo asíncrono a 48 kHz antes de codificar AAC."
+}

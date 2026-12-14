@@ -1,0 +1,879 @@
+{
+  "titulo": "Banda meridional de la Plaza de España · propuesta de apariencia sin cambios de altura ni colisión",
+  "fuente": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es.",
+  "vuelo": "437-4573, 13/09/2025, pasada 7531",
+  "ejes": "Metros locales X=E−437250, Y=N−4572050, Z=H−900. EPSG:25830. Ejes auxiliares u y v desde A, v aumenta hacia la acera sur.",
+  "A": [
+    56.5,
+    -22.25
+  ],
+  "u": [
+    0.914166836,
+    -0.405338125
+  ],
+  "v": [
+    -0.405338125,
+    -0.914166836
+  ],
+  "metodo": "Retornos a menos de 0,09 m de suelo2025, 45<X<95 y −49<Y<2. Intensidad de un solo vuelo normalizada por percentil 90 local. Corte 0,54. Ajuste robusto de una recta en ventanas alrededor de las transiciones. Se repite 32 veces por remuestreo con reemplazo y a dos umbrales distintos.",
+  "advertencia": "Muestras del mismo vuelo. La dispersión no incluye error sistemático ni constituye precisión topográfica. Intensidad sensible al material y ángulo. Sombras del vuelo óptico, coches, terrazas y zonas sin eco. P05 oeste, P06 y uniones redondeadas son especialmente provisionales. No se deduce despiece, bordillo, peralte, rampa ni escalón. P03 y extremos exteriores de P02 se conservan. Recortar contra Catastro.",
+  "n_en_banda": 6259,
+  "P90": 9472.0,
+  "p01_anterior": [
+    [
+      56.5,
+      -22.25
+    ],
+    [
+      60.5,
+      -13.25
+    ],
+    [
+      87.25,
+      -25
+    ],
+    [
+      83,
+      -34
+    ]
+  ],
+  "p04_anterior_ribete": [
+    [
+      67.5,
+      -31.25
+    ],
+    [
+      73.65,
+      -33.95
+    ],
+    [
+      81.81,
+      -36.68
+    ]
+  ],
+  "distancias_previas_al_canto_largo_m": [
+    3.769,
+    3.744,
+    2.932
+  ],
+  "cambios": [
+    {
+      "limite": "P01 oeste",
+      "eje_perpendicular": "u",
+      "desde_hasta_m": [
+        -9,
+        -1
+      ],
+      "semiancho_ventana_m": 1.25,
+      "n": 121,
+      "m_inicio_fin": [
+        0.632,
+        0.584
+      ],
+      "n_baja_alta": [
+        66,
+        55
+      ],
+      "medianas_I_P90": [
+        0.424,
+        0.774
+      ],
+      "coincidencia_umbral": 0.9669,
+      "desviacion_remuestreo_m": [
+        0.056,
+        0.053
+      ],
+      "limite_umbral_050_m": [
+        0.636,
+        0.616
+      ],
+      "limite_umbral_058_m": [
+        0.522,
+        0.601
+      ]
+    },
+    {
+      "limite": "P01 este",
+      "eje_perpendicular": "u",
+      "desde_hasta_m": [
+        -9,
+        -1
+      ],
+      "semiancho_ventana_m": 1.25,
+      "n": 132,
+      "m_inicio_fin": [
+        29.325,
+        29.376
+      ],
+      "n_baja_alta": [
+        84,
+        48
+      ],
+      "medianas_I_P90": [
+        0.375,
+        0.725
+      ],
+      "coincidencia_umbral": 0.9621,
+      "desviacion_remuestreo_m": [
+        0.068,
+        0.084
+      ],
+      "limite_umbral_050_m": [
+        29.256,
+        29.36
+      ],
+      "limite_umbral_058_m": [
+        29.418,
+        29.316
+      ]
+    },
+    {
+      "limite": "P01 norte",
+      "eje_perpendicular": "v",
+      "desde_hasta_m": [
+        1.2,
+        28.8
+      ],
+      "semiancho_ventana_m": 1.25,
+      "n": 335,
+      "m_inicio_fin": [
+        -9.838,
+        -10.089
+      ],
+      "n_baja_alta": [
+        197,
+        138
+      ],
+      "medianas_I_P90": [
+        0.449,
+        0.885
+      ],
+      "coincidencia_umbral": 0.8627,
+      "desviacion_remuestreo_m": [
+        0.088,
+        0.028
+      ],
+      "limite_umbral_050_m": [
+        -9.847,
+        -10.042
+      ],
+      "limite_umbral_058_m": [
+        -9.888,
+        -10.074
+      ]
+    },
+    {
+      "limite": "P01 sur",
+      "eje_perpendicular": "v",
+      "desde_hasta_m": [
+        0.5,
+        29.3
+      ],
+      "semiancho_ventana_m": 1.25,
+      "n": 353,
+      "m_inicio_fin": [
+        0.076,
+        0.159
+      ],
+      "n_baja_alta": [
+        215,
+        138
+      ],
+      "medianas_I_P90": [
+        0.375,
+        0.674
+      ],
+      "coincidencia_umbral": 0.8754,
+      "desviacion_remuestreo_m": [
+        0.083,
+        0.057
+      ],
+      "limite_umbral_050_m": [
+        -0.044,
+        0.172
+      ],
+      "limite_umbral_058_m": [
+        0.143,
+        0.204
+      ]
+    },
+    {
+      "limite": "P04 sur completo",
+      "eje_perpendicular": "v",
+      "desde_hasta_m": [
+        4.5,
+        31.9
+      ],
+      "semiancho_ventana_m": 0.9,
+      "n": 216,
+      "m_inicio_fin": [
+        2.601,
+        3.325
+      ],
+      "n_baja_alta": [
+        98,
+        118
+      ],
+      "medianas_I_P90": [
+        0.426,
+        0.688
+      ],
+      "coincidencia_umbral": 0.8472,
+      "desviacion_remuestreo_m": [
+        0.212,
+        0.115
+      ],
+      "limite_umbral_050_m": [
+        2.632,
+        3.474
+      ],
+      "limite_umbral_058_m": [
+        2.593,
+        3.244
+      ]
+    },
+    {
+      "limite": "P04 sur mitad oriental",
+      "eje_perpendicular": "v",
+      "desde_hasta_m": [
+        18,
+        29
+      ],
+      "semiancho_ventana_m": 0.9,
+      "n": 123,
+      "m_inicio_fin": [
+        2.975,
+        3.196
+      ],
+      "n_baja_alta": [
+        54,
+        69
+      ],
+      "medianas_I_P90": [
+        0.426,
+        0.65
+      ],
+      "coincidencia_umbral": 0.8943,
+      "desviacion_remuestreo_m": [
+        0.139,
+        0.062
+      ],
+      "limite_umbral_050_m": [
+        3.019,
+        3.237
+      ],
+      "limite_umbral_058_m": [
+        2.871,
+        3.193
+      ]
+    },
+    {
+      "limite": "P05 sur oeste",
+      "eje_perpendicular": "v",
+      "desde_hasta_m": [
+        5.5,
+        11
+      ],
+      "semiancho_ventana_m": 0.9,
+      "n": 46,
+      "m_inicio_fin": [
+        5.298,
+        5.431
+      ],
+      "n_baja_alta": [
+        21,
+        25
+      ],
+      "medianas_I_P90": [
+        0.426,
+        0.701
+      ],
+      "coincidencia_umbral": 0.8261,
+      "desviacion_remuestreo_m": [
+        0.197,
+        0.107
+      ],
+      "limite_umbral_050_m": [
+        5.276,
+        5.402
+      ],
+      "limite_umbral_058_m": [
+        5.298,
+        5.431
+      ]
+    },
+    {
+      "limite": "P05 sur centro",
+      "eje_perpendicular": "v",
+      "desde_hasta_m": [
+        10,
+        22
+      ],
+      "semiancho_ventana_m": 0.9,
+      "n": 96,
+      "m_inicio_fin": [
+        5.277,
+        7.972
+      ],
+      "n_baja_alta": [
+        51,
+        45
+      ],
+      "medianas_I_P90": [
+        0.451,
+        0.652
+      ],
+      "coincidencia_umbral": 0.8021,
+      "desviacion_remuestreo_m": [
+        0.073,
+        0.058
+      ],
+      "limite_umbral_050_m": [
+        5.283,
+        7.929
+      ],
+      "limite_umbral_058_m": [
+        5.298,
+        8.004
+      ]
+    },
+    {
+      "limite": "P05 sur este",
+      "eje_perpendicular": "v",
+      "desde_hasta_m": [
+        21,
+        31
+      ],
+      "semiancho_ventana_m": 0.9,
+      "n": 102,
+      "m_inicio_fin": [
+        8.089,
+        7.691
+      ],
+      "n_baja_alta": [
+        61,
+        41
+      ],
+      "medianas_I_P90": [
+        0.451,
+        0.752
+      ],
+      "coincidencia_umbral": 0.8627,
+      "desviacion_remuestreo_m": [
+        0.058,
+        0.102
+      ],
+      "limite_umbral_050_m": [
+        7.567,
+        7.646
+      ],
+      "limite_umbral_058_m": [
+        8.169,
+        7.704
+      ]
+    },
+    {
+      "limite": "P05 este",
+      "eje_perpendicular": "u",
+      "desde_hasta_m": [
+        3.5,
+        7.8
+      ],
+      "semiancho_ventana_m": 0.9,
+      "n": 44,
+      "m_inicio_fin": [
+        31.837,
+        32.064
+      ],
+      "n_baja_alta": [
+        21,
+        23
+      ],
+      "medianas_I_P90": [
+        0.451,
+        0.826
+      ],
+      "coincidencia_umbral": 0.9773,
+      "desviacion_remuestreo_m": [
+        0.085,
+        0.088
+      ],
+      "limite_umbral_050_m": [
+        31.825,
+        32.069
+      ],
+      "limite_umbral_058_m": [
+        31.837,
+        32.064
+      ]
+    }
+  ],
+  "contraste_2012": {
+    "fuente": "Fotografias/norte.jpg · Rowanwindwhistler · 18/08/2012 · CC BY-SA 3.0 · enlaces en Fotografias.csv",
+    "metodo": "12 referencias de edificios y 7 asientos de Lectura_moviles.json más la antigua esquina SE de P01 en (783,565) px. Banda exterior ajena al ajuste. La cámara para contrastar asientos se resuelve por separado solo con edificios.",
+    "pixeles_banda_exterior": [
+      [
+        243,
+        540
+      ],
+      [
+        310,
+        554
+      ],
+      [
+        460,
+        577
+      ],
+      [
+        630,
+        606
+      ],
+      [
+        830,
+        635
+      ],
+      [
+        955,
+        654
+      ]
+    ],
+    "variantes": [
+      {
+        "focal_px": 632.3582,
+        "pose": [
+          83.24823081,
+          -41.62756009,
+          80.35585984,
+          0.46140519,
+          0.18688076,
+          0.02090501
+        ],
+        "altura_m": 1.446,
+        "mediana_max_ajuste_px": [
+          6.67,
+          22.62
+        ],
+        "cruces_uv_m": [
+          [
+            18.165,
+            1.819
+          ],
+          [
+            22.49,
+            2.288
+          ],
+          [
+            25.982,
+            1.975
+          ],
+          [
+            28.611,
+            2.123
+          ],
+          [
+            30.233,
+            2.003
+          ],
+          [
+            30.941,
+            1.934
+          ]
+        ]
+      },
+      {
+        "focal_px": 665.6402,
+        "pose": [
+          83.45772055,
+          -42.67242435,
+          80.29707776,
+          0.45811609,
+          0.18176146,
+          0.01837253
+        ],
+        "altura_m": 1.629,
+        "mediana_max_ajuste_px": [
+          5.75,
+          29.28
+        ],
+        "cruces_uv_m": [
+          [
+            18.285,
+            2.201
+          ],
+          [
+            22.862,
+            2.859
+          ],
+          [
+            26.561,
+            2.764
+          ],
+          [
+            29.097,
+            2.887
+          ],
+          [
+            30.696,
+            2.724
+          ],
+          [
+            31.422,
+            2.669
+          ]
+        ]
+      },
+      {
+        "focal_px": 698.9222,
+        "pose": [
+          83.84160647,
+          -43.3994382,
+          80.2162116,
+          0.46244186,
+          0.17792914,
+          0.01656332
+        ],
+        "altura_m": 1.945,
+        "mediana_max_ajuste_px": [
+          6.89,
+          36.37
+        ],
+        "cruces_uv_m": [
+          [
+            19.579,
+            2.796
+          ],
+          [
+            23.418,
+            3.243
+          ],
+          [
+            27.031,
+            3.163
+          ],
+          [
+            29.592,
+            3.337
+          ],
+          [
+            31.21,
+            3.23
+          ],
+          [
+            31.914,
+            3.12
+          ]
+        ]
+      }
+    ]
+  },
+  "propuesta": [
+    {
+      "id": "P01",
+      "tipo": "adoquin_plaza",
+      "azimut": 24,
+      "puntos": [
+        [
+          57.0,
+          -22.56
+        ],
+        [
+          61.06,
+          -13.51
+        ],
+        [
+          87.4,
+          -24.91
+        ],
+        [
+          83.29,
+          -34.31
+        ]
+      ],
+      "m2_previos_al_recorte": 290.04
+    },
+    {
+      "id": "P02",
+      "tipo": "losa_clara",
+      "azimut": 114,
+      "puntos": [
+        [
+          50.69,
+          -11.28
+        ],
+        [
+          52.46,
+          -7.77
+        ],
+        [
+          59.56,
+          -9.08
+        ],
+        [
+          63.83,
+          -9.81
+        ],
+        [
+          71.36,
+          -10.84
+        ],
+        [
+          77.21,
+          -11.64
+        ],
+        [
+          77,
+          -15.58
+        ],
+        [
+          83.1,
+          -19.5
+        ],
+        [
+          89.4,
+          -22.4
+        ],
+        [
+          84.6,
+          -35.55
+        ],
+        [
+          83.29,
+          -34.31
+        ],
+        [
+          87.4,
+          -24.91
+        ],
+        [
+          61.06,
+          -13.51
+        ],
+        [
+          57.0,
+          -22.56
+        ],
+        [
+          50.31,
+          -25.61
+        ],
+        [
+          47.35,
+          -20.64
+        ]
+      ],
+      "m2_previos_al_recorte": 321.998
+    },
+    {
+      "id": "P03",
+      "tipo": "losa_clara",
+      "azimut": 135,
+      "puntos": [
+        [
+          47.35,
+          -20.64
+        ],
+        [
+          50.31,
+          -25.61
+        ],
+        [
+          46.98,
+          -24.83
+        ],
+        [
+          44.48,
+          -26.91
+        ],
+        [
+          41.53,
+          -28.82
+        ],
+        [
+          39.53,
+          -28.32
+        ]
+      ],
+      "m2_previos_al_recorte": 28.116
+    },
+    {
+      "id": "P04",
+      "tipo": "losa_clara",
+      "azimut": 114,
+      "puntos": [
+        [
+          50.31,
+          -25.61
+        ],
+        [
+          57.0,
+          -22.56
+        ],
+        [
+          83.29,
+          -34.31
+        ],
+        [
+          84.6,
+          -35.55
+        ],
+        [
+          84.3,
+          -38.05
+        ],
+        [
+          77.18,
+          -34.81
+        ],
+        [
+          69.89,
+          -31.51
+        ],
+        [
+          60.33,
+          -27.18
+        ],
+        [
+          59.28,
+          -27.25
+        ],
+        [
+          55.76,
+          -26.39
+        ],
+        [
+          55.24,
+          -26.32
+        ]
+      ],
+      "m2_previos_al_recorte": 102.947
+    },
+    {
+      "id": "P05",
+      "tipo": "adoquin_plaza",
+      "azimut": 24,
+      "puntos": [
+        [
+          60.33,
+          -27.18
+        ],
+        [
+          69.89,
+          -31.51
+        ],
+        [
+          77.18,
+          -34.81
+        ],
+        [
+          84.3,
+          -38.05
+        ],
+        [
+          82.69,
+          -42.28
+        ],
+        [
+          72.93,
+          -38.23
+        ],
+        [
+          63.91,
+          -31.44
+        ],
+        [
+          59.5,
+          -29.43
+        ]
+      ],
+      "m2_previos_al_recorte": 100.835
+    },
+    {
+      "id": "P06",
+      "tipo": "losa_clara",
+      "azimut": 114,
+      "puntos": [
+        [
+          59.28,
+          -27.25
+        ],
+        [
+          60.33,
+          -27.18
+        ],
+        [
+          59.5,
+          -29.43
+        ],
+        [
+          63.91,
+          -31.44
+        ],
+        [
+          72.93,
+          -38.23
+        ],
+        [
+          82.69,
+          -42.28
+        ],
+        [
+          84.3,
+          -38.05
+        ],
+        [
+          84.6,
+          -35.55
+        ],
+        [
+          86.41,
+          -37.89
+        ],
+        [
+          85.57,
+          -39.72
+        ],
+        [
+          84.81,
+          -41.46
+        ],
+        [
+          83.94,
+          -43.44
+        ],
+        [
+          80.28,
+          -45.1
+        ],
+        [
+          72.36,
+          -40.77
+        ],
+        [
+          71.43,
+          -39.3
+        ],
+        [
+          67.03,
+          -35.89
+        ],
+        [
+          63.22,
+          -33.16
+        ],
+        [
+          60.47,
+          -32.11
+        ],
+        [
+          57.99,
+          -31.16
+        ],
+        [
+          58.37,
+          -30.19
+        ]
+      ],
+      "m2_previos_al_recorte": 78.479
+    }
+  ]
+}

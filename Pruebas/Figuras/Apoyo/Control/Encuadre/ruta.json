@@ -1,0 +1,984 @@
+{
+  "tipo": "ruta",
+  "lotes": {
+    "Firme_P01": 2954,
+    "Firme_P02": 4905,
+    "Firme_P03": 279,
+    "Firme_P04": 1900,
+    "Firme_P05": 1800,
+    "Firme_P06": 2540,
+    "Firme_A01": 1536,
+    "Firme_A02": 339,
+    "Firme_A03": 377,
+    "Firme_A05": 79,
+    "Firme_A04": 555,
+    "Firme_T01": 1251,
+    "Firme_T02": 2035,
+    "Firme_T03": 688,
+    "Firme_M01": 413,
+    "Firme_B01": 350,
+    "Firme_B03": 510,
+    "Firme_B04": 822,
+    "Firme_B08": 1326,
+    "Firme_ES01": 10102
+  },
+  "cuadros": 6447,
+  "capturas": {
+    "ramal": {
+      "t": 15.03333333333366,
+      "m": 34.92573464824142,
+      "p": [
+        40.490981792430674,
+        -31.881317992467856
+      ],
+      "v": 1.650000000000109,
+      "a": 0.8091091786098514,
+      "visible": true,
+      "camara": {
+        "position": [
+          38.459266433364455,
+          -35.99811703768101
+        ],
+        "z": 80.81730343025518,
+        "arm": 4.886972477925265,
+        "shoulder": false,
+        "pitch": 0.33891189374793157,
+        "yaw": 0.5565391673433798
+      },
+      "pies": [
+        {
+          "enSuelo": true,
+          "centro": [
+            40.376382995860965,
+            77.75789519311135,
+            31.857982320154733
+          ],
+          "pantalla": [
+            -0.11188624113083612,
+            -0.490836507075501,
+            0.9804705956008021
+          ],
+          "vuelo": 0,
+          "enVista": true,
+          "recorteContorno_px": 0,
+          "deriva_mm": 0,
+          "giro_grados": 1.7075472925031877e-06,
+          "relieve_mm": 5.55805401702969e-12
+        },
+        {
+          "enSuelo": false,
+          "centro": [
+            40.673003173917714,
+            77.88607203666824,
+            31.840386711047387
+          ],
+          "pantalla": [
+            -0.061958877104885866,
+            -0.41811396051783406,
+            0.9809044337909281
+          ],
+          "vuelo": 0.10306080749463684,
+          "enVista": true,
+          "recorteContorno_px": 0
+        }
+      ],
+      "indice": 901,
+      "triangulos": 202273,
+      "llamadas": 326
+    },
+    "soltar": {
+      "t": 47.18333333333194,
+      "m": 87.99947057877324,
+      "p": [
+        41.758483000142306,
+        14.969634712198992
+      ],
+      "v": 1.6499999999999304,
+      "a": -0.744066994613271,
+      "visible": true,
+      "camara": {
+        "position": [
+          45.389356713592534,
+          12.79697068742597
+        ],
+        "z": 79.65482898603855,
+        "arm": 4.497119053270901,
+        "shoulder": false,
+        "pitch": 0.33081932093433525,
+        "yaw": -0.9434255790951063
+      },
+      "pies": [
+        {
+          "enSuelo": true,
+          "centro": [
+            41.73633748118599,
+            76.75534485714482,
+            -14.853294027211087
+          ],
+          "pantalla": [
+            -0.10396908734990479,
+            -0.5354778441949496,
+            0.9788296708791426
+          ],
+          "vuelo": 0,
+          "enVista": true,
+          "recorteContorno_px": 0,
+          "deriva_mm": 0,
+          "giro_grados": 0,
+          "relieve_mm": 0
+        },
+        {
+          "enSuelo": false,
+          "centro": [
+            41.734576223262486,
+            76.8649659737414,
+            -15.137346360857135
+          ],
+          "pantalla": [
+            -0.05300534663628304,
+            -0.46277016119162806,
+            0.9793553988049115
+          ],
+          "vuelo": 0.1051689745593852,
+          "enVista": true,
+          "recorteContorno_px": 0
+        }
+      ],
+      "indice": 2830,
+      "triangulos": 181433,
+      "llamadas": 305
+    },
+    "curva": {
+      "t": 75.18333333333035,
+      "m": 134.2027152218704,
+      "p": [
+        14.358036577343066,
+        51.79265807694722
+      ],
+      "v": 1.649999999999946,
+      "a": -0.4217306929128097,
+      "visible": true,
+      "camara": {
+        "position": [
+          15.938123018413737,
+          48.59782484732078
+        ],
+        "z": 78.08268016526168,
+        "arm": 3.6592485567394846,
+        "shoulder": false,
+        "pitch": 0.20099146590260572,
+        "yaw": -0.4359822114323305
+      },
+      "pies": [
+        {
+          "enSuelo": true,
+          "centro": [
+            14.275907306473105,
+            75.87517615661908,
+            -51.7411873281013
+          ],
+          "pantalla": [
+            -0.04837704912838636,
+            -0.6975493911394257,
+            0.9736114031485831
+          ],
+          "vuelo": 0,
+          "enVista": true,
+          "recorteContorno_px": 0,
+          "deriva_mm": 0,
+          "giro_grados": 0,
+          "relieve_mm": -2.3657291403633707e-12
+        },
+        {
+          "enSuelo": false,
+          "centro": [
+            14.43410604367725,
+            76.00718723883077,
+            -51.857629960360285
+          ],
+          "pantalla": [
+            0.00357667483397843,
+            -0.6299207775388351,
+            0.9736897193125371
+          ],
+          "vuelo": 0.11941161335041678,
+          "enVista": true,
+          "recorteContorno_px": 0
+        }
+      ],
+      "indice": 4510,
+      "triangulos": 200600,
+      "llamadas": 277
+    },
+    "desnivel_azogue": {
+      "t": 91.89999999999607,
+      "m": 161.8754359804816,
+      "p": [
+        5.191125904445952,
+        73.59564265709797
+      ],
+      "v": 1.6500000000000323,
+      "a": -1.5128103423365493,
+      "visible": true,
+      "camara": {
+        "position": [
+          8.798025797672164,
+          73.79638783122644
+        ],
+        "z": 78.81448861971779,
+        "arm": 3.6592485567394846,
+        "shoulder": false,
+        "pitch": 0.13245726689460274,
+        "yaw": -1.603389233581093
+      },
+      "pies": [
+        {
+          "enSuelo": true,
+          "centro": [
+            5.344127527954017,
+            76.83181349614722,
+            -73.50264385219265
+          ],
+          "pantalla": [
+            -0.051857628025623353,
+            -0.7680068859563248,
+            0.9719784503070524
+          ],
+          "vuelo": 0,
+          "enVista": true,
+          "recorteContorno_px": 0,
+          "deriva_mm": 8.881784197001252e-13,
+          "giro_grados": 0,
+          "relieve_mm": -3.788636071533347e-12,
+          "puntos": 30,
+          "contacto_mm": -0.003310543641683178,
+          "extremo_mm": 0.6065978581539784
+        },
+        {
+          "enSuelo": false,
+          "centro": [
+            4.875060098982545,
+            76.92289660920991,
+            -73.71015223321639
+          ],
+          "pantalla": [
+            0.010644763751184725,
+            -0.6165054740601528,
+            0.9750128245683228
+          ],
+          "vuelo": 0.03179216206015297,
+          "enVista": true,
+          "recorteContorno_px": 0
+        }
+      ],
+      "indice": 5513,
+      "triangulos": 179841,
+      "llamadas": 259
+    },
+    "azogue": {
+      "t": 92.5166666666627,
+      "m": 162.85452073718724,
+      "p": [
+        4.174074384214792,
+        73.62334877239104
+      ],
+      "v": 1.6499999999999815,
+      "a": -1.5570298902975714,
+      "visible": true,
+      "camara": {
+        "position": [
+          7.789306697153078,
+          73.60133027703392
+        ],
+        "z": 78.93511061412784,
+        "arm": 3.659248556739484,
+        "shoulder": false,
+        "pitch": 0.12753856907158256,
+        "yaw": -1.5417182020725746
+      },
+      "pies": [
+        {
+          "enSuelo": true,
+          "centro": [
+            4.19151197283759,
+            76.98914305680101,
+            -73.52804578638057
+          ],
+          "pantalla": [
+            -0.04935265833780597,
+            -0.7266513870702628,
+            0.9728596946487933
+          ],
+          "vuelo": 0,
+          "enVista": true,
+          "recorteContorno_px": 0,
+          "deriva_mm": 0,
+          "giro_grados": 0,
+          "relieve_mm": 8.188762168348518e-12,
+          "puntos": 30,
+          "contacto_mm": 8.188328487479524e-12,
+          "extremo_mm": 1.1167151535334991
+        },
+        {
+          "enSuelo": false,
+          "centro": [
+            4.073788564698197,
+            77.12966581223115,
+            -73.72073853540446
+          ],
+          "pantalla": [
+            0.003060856720715896,
+            -0.6328286410055918,
+            0.9735868460214545
+          ],
+          "vuelo": 0.11438003157640997,
+          "enVista": true,
+          "recorteContorno_px": 0
+        }
+      ],
+      "indice": 5550,
+      "triangulos": 180523,
+      "llamadas": 246
+    },
+    "desnivel_ruta": {
+      "t": 94.76666666666257,
+      "m": 166.47961867016144,
+      "p": [
+        0.5189205889427988,
+        74.07988143398426
+      ],
+      "v": 1.6499999999998802,
+      "a": -1.2718383275316774,
+      "visible": true,
+      "camara": {
+        "position": [
+          4.038784296791263,
+          73.25526087004036
+        ],
+        "z": 79.46521759023388,
+        "arm": 3.6592485567394837,
+        "shoulder": false,
+        "pitch": 0.12777134297449064,
+        "yaw": -1.317681769391307
+      },
+      "pies": [
+        {
+          "enSuelo": true,
+          "centro": [
+            0.7507535370337954,
+            77.48116932018081,
+            -73.9069348606081
+          ],
+          "pantalla": [
+            -0.057006469304758924,
+            -0.8116076747308898,
+            0.9710231093335983
+          ],
+          "vuelo": 0,
+          "enVista": true,
+          "recorteContorno_px": 0,
+          "deriva_mm": 0,
+          "giro_grados": 0,
+          "relieve_mm": 5.311723283440983e-12,
+          "puntos": 29,
+          "contacto_mm": 5.311723283440983e-12,
+          "extremo_mm": 2.0018708912772354e-11
+        },
+        {
+          "enSuelo": true,
+          "centro": [
+            0.24885942173775066,
+            77.56224066308482,
+            -74.26356873918323
+          ],
+          "pantalla": [
+            0.006939460293678352,
+            -0.6316218203375945,
+            0.9749704982567742
+          ],
+          "vuelo": 0,
+          "enVista": true,
+          "recorteContorno_px": 0,
+          "relieve_mm": 1.0408340855860843e-11,
+          "puntos": 29,
+          "contacto_mm": -0.003934835903244768,
+          "extremo_mm": 1.5829004957868587
+        }
+      ],
+      "indice": 5685,
+      "triangulos": 139577,
+      "llamadas": 187
+    },
+    "encuadre_ruta": {
+      "t": 96.94999999999578,
+      "m": 170.08208435535295,
+      "p": [
+        -2.9197797162117016,
+        75.15370601835076
+      ],
+      "v": 1.6499999999999082,
+      "a": -1.220728545063865,
+      "visible": true,
+      "camara": {
+        "position": [
+          -1.7925131053881693,
+          73.92984078682848
+        ],
+        "z": 79.66973646025494,
+        "arm": 1.6846153846165752,
+        "shoulder": false,
+        "pitch": 0.3189699126898109,
+        "yaw": -0.7443348655320415
+      },
+      "pies": [
+        {
+          "enSuelo": false,
+          "centro": [
+            -2.6835453131837794,
+            78.01973504693346,
+            -74.9652571969196
+          ],
+          "pantalla": [
+            0.026881048606268027,
+            -1.1806586797620726,
+            0.9427984891806332
+          ],
+          "vuelo": 0.025874978041074356,
+          "enVista": false,
+          "recorteContorno_px": 95.40222954238308
+        },
+        {
+          "enSuelo": true,
+          "centro": [
+            -3.0948767762554747,
+            78.06171465626613,
+            -75.30723227134084
+          ],
+          "pantalla": [
+            -0.011377485012289988,
+            -0.7611697296263826,
+            0.9550004923791037
+          ],
+          "vuelo": 0,
+          "enVista": true,
+          "recorteContorno_px": 0,
+          "deriva_mm": 0,
+          "giro_grados": 0,
+          "relieve_mm": 8.118505867571457e-12,
+          "puntos": 29,
+          "contacto_mm": -0.003514664417137228,
+          "extremo_mm": 0
+        }
+      ],
+      "indice": 5816,
+      "triangulos": 126582,
+      "llamadas": 157
+    }
+  },
+  "visibles": 6447,
+  "ocultos": 0,
+  "paresEnContacto": 6494,
+  "apoyos": 6780,
+  "apoyosEnPavimento": 1502,
+  "apoyosCompletos": 1455,
+  "fueraDelEncuadre": 19,
+  "ambosFueraDelEncuadre": 0,
+  "testigos": 43557,
+  "deriva_mm": 1.432144669219779e-11,
+  "giro_grados": 2.9575586669421963e-06,
+  "desfase_mm": 2.0175535360778956e-11,
+  "penetracion_mm": 0.003934835903244768,
+  "separacion_mm": 0.003934835903244768,
+  "marcas": [
+    [
+      0.9166666666666666,
+      true,
+      "Se calma al oírte. Te seguirá. Suelta el ramal antes de subir escaleras."
+    ],
+    [
+      47,
+      true,
+      "Aflojas el nudo. Puedes volver a tomarla o recuperarla en el descanso."
+    ],
+    [
+      107.45,
+      186.92227112330258,
+      "Fin del recorrido."
+    ]
+  ],
+  "muestrasPorFirme": {
+    "Firme_P03": 2473,
+    "Firme_P02": 16492,
+    "Firme_A02": 4370,
+    "Firme_A01": 20222
+  },
+  "picos": {
+    "desfase_mm": {
+      "j": 4988,
+      "pie": 1,
+      "t": 83.14999999999657,
+      "p": [
+        11.527952831182738,
+        64.42987377702458
+      ]
+    },
+    "perforacionRelieve_mm": {
+      "j": 3652,
+      "pie": 0,
+      "t": 60.88333333333116,
+      "p": [
+        26.467597427621342,
+        31.594835244674282
+      ]
+    },
+    "relieve_mm": {
+      "j": 1792,
+      "pie": 1,
+      "t": 29.883333333332917,
+      "p": [
+        52.07038970912605,
+        -11.079250824996247
+      ]
+    },
+    "deriva_mm": {
+      "j": 5280,
+      "pie": 0,
+      "t": 88.01666666666296,
+      "p": [
+        10.711004731095919,
+        70.46765709246176
+      ]
+    },
+    "giro_grados": {
+      "j": 1360,
+      "pie": 1,
+      "t": 22.683333333333326,
+      "p": [
+        48.58661489083429,
+        -22.2255439425394
+      ]
+    },
+    "entreSuperficies_mm": {
+      "j": 5513,
+      "pie": 0,
+      "t": 91.89999999999607,
+      "p": [
+        5.191125904445952,
+        73.59564265709797
+      ]
+    },
+    "penetracion_mm": {
+      "j": 5685,
+      "pie": 1,
+      "t": 94.76666666666257,
+      "p": [
+        0.5189205889427988,
+        74.07988143398426
+      ]
+    },
+    "separacion_mm": {
+      "j": 5685,
+      "pie": 1,
+      "t": 94.76666666666257,
+      "p": [
+        0.5189205889427988,
+        74.07988143398426
+      ]
+    },
+    "recorteContorno_px": {
+      "j": 5816,
+      "pie": 0,
+      "t": 96.94999999999578,
+      "p": [
+        -2.9197797162117016,
+        75.15370601835076
+      ]
+    },
+    "recorteCentro_px": {
+      "j": 5816,
+      "pie": 0,
+      "t": 96.94999999999578,
+      "p": [
+        -2.9197797162117016,
+        75.15370601835076
+      ]
+    }
+  },
+  "tramosOcultos": [],
+  "relieve_mm": 2.2663511692333493e-11,
+  "perforacionRelieve_mm": 1.6545792513866786e-11,
+  "entreSuperficies_mm": 0.00572547943172208,
+  "muestrasPorRelieve": {
+    "rejilla": 197767,
+    "Barbacana_0": 2192
+  },
+  "sinRelieve": 0,
+  "recorteCentro_px": 65.03712471434613,
+  "recorteContorno_px": 95.40222954238308,
+  "contornoFuera": 37,
+  "tramosRecorte": [
+    [
+      5809,
+      5819,
+      0
+    ],
+    [
+      5830,
+      5837,
+      1
+    ]
+  ],
+  "pistas": {
+    "indice": 56,
+    "filas": {
+      "grano": {
+        "p": [
+          22.49,
+          77.33140090942382,
+          42.42
+        ],
+        "rumbo": 1.2,
+        "vertices": 705,
+        "testigosPavimento": 0,
+        "menorCota_mm": -1.1506119451318297e-07,
+        "mayorCota_mm": 3.509552719188684,
+        "menorPavimento_mm": null
+      },
+      "huellas": {
+        "p": [
+          49,
+          78.66399841308593,
+          22.1
+        ],
+        "rumbo": 0.6,
+        "vertices": 752,
+        "testigosPavimento": 752,
+        "menorCota_mm": -1.8076553500584458e-06,
+        "mayorCota_mm": 9.60000217936286,
+        "menorPavimento_mm": -0.00044369227024387836
+      },
+      "rastro0": {
+        "p": [
+          8.72,
+          77.50519805908203,
+          44.08
+        ],
+        "rumbo": 0,
+        "vertices": 705,
+        "testigosPavimento": 0,
+        "menorCota_mm": -4.3721001471985765e-07,
+        "mayorCota_mm": 3.5095527241844633,
+        "menorPavimento_mm": null
+      },
+      "rastro1": {
+        "p": [
+          9.469296488991011,
+          77.4712291550042,
+          43.91662809425619
+        ],
+        "rumbo": 1.25,
+        "vertices": 705,
+        "testigosPavimento": 0,
+        "menorCota_mm": -3.410232790601597e-07,
+        "mayorCota_mm": 3.5095529156956,
+        "menorPavimento_mm": null
+      },
+      "rastro2": {
+        "p": [
+          10.21859297798202,
+          77.43125685442705,
+          44.286307790193845
+        ],
+        "rumbo": 2.5,
+        "vertices": 705,
+        "testigosPavimento": 0,
+        "menorCota_mm": -2.2384666082536642e-07,
+        "mayorCota_mm": 3.5095529009642292,
+        "menorPavimento_mm": null
+      },
+      "rastro3": {
+        "p": [
+          10.96788946697303,
+          77.40606973776144,
+          44.27125975260769
+        ],
+        "rumbo": 3.75,
+        "vertices": 705,
+        "testigosPavimento": 0,
+        "menorCota_mm": -2.1955567268763798e-07,
+        "mayorCota_mm": 3.509552698129746,
+        "menorPavimento_mm": null
+      },
+      "rastro4": {
+        "p": [
+          11.717185955964041,
+          77.3856714606587,
+          44.000835723872825
+        ],
+        "rumbo": 5,
+        "vertices": 705,
+        "testigosPavimento": 0,
+        "menorCota_mm": -2.312693811413677e-07,
+        "mayorCota_mm": 3.509552700609206,
+        "menorPavimento_mm": null
+      },
+      "rastro5": {
+        "p": [
+          12.464001769187785,
+          77.37515594053639,
+          44.22177560183064
+        ],
+        "rumbo": 6.25,
+        "vertices": 705,
+        "testigosPavimento": 0,
+        "menorCota_mm": -2.095019175502033e-07,
+        "mayorCota_mm": 3.509552701347828,
+        "menorPavimento_mm": null
+      },
+      "rastro6": {
+        "p": [
+          13.209699371787025,
+          77.37504738023713,
+          44.25237031390904
+        ],
+        "rumbo": 7.5,
+        "vertices": 705,
+        "testigosPavimento": 0,
+        "menorCota_mm": -1.1405278674617159e-07,
+        "mayorCota_mm": 3.509552736895163,
+        "menorPavimento_mm": null
+      },
+      "rastro7": {
+        "p": [
+          13.955396974386264,
+          77.35741269848845,
+          43.82602901720786
+        ],
+        "rumbo": 8.75,
+        "vertices": 705,
+        "testigosPavimento": 0,
+        "menorCota_mm": -1.0810304994918196e-07,
+        "mayorCota_mm": 3.5095527570522345,
+        "menorPavimento_mm": null
+      },
+      "rastro8": {
+        "p": [
+          14.701094576985502,
+          77.34425860268519,
+          43.88480864743883
+        ],
+        "rumbo": 10,
+        "vertices": 705,
+        "testigosPavimento": 0,
+        "menorCota_mm": -1.926286821024581e-07,
+        "mayorCota_mm": 3.5095527238839805,
+        "menorPavimento_mm": null
+      },
+      "rastro9": {
+        "p": [
+          15.446792179584742,
+          77.33000183105469,
+          44.05039031421322
+        ],
+        "rumbo": 11.25,
+        "vertices": 705,
+        "testigosPavimento": 0,
+        "menorCota_mm": -1.103360658047392e-07,
+        "mayorCota_mm": 3.5095527700506275,
+        "menorPavimento_mm": null
+      },
+      "rastro10": {
+        "p": [
+          16.19248978218398,
+          77.33000183105469,
+          43.65376713699103
+        ],
+        "rumbo": 12.5,
+        "vertices": 705,
+        "testigosPavimento": 0,
+        "menorCota_mm": -6.070428664947669e-09,
+        "mayorCota_mm": 3.5095526836812496,
+        "menorPavimento_mm": null
+      },
+      "rastro11": {
+        "p": [
+          16.93818738478322,
+          77.33000183105469,
+          43.556110885788556
+        ],
+        "rumbo": 13.75,
+        "vertices": 705,
+        "testigosPavimento": 0,
+        "menorCota_mm": -4.8456524058028416e-08,
+        "mayorCota_mm": 3.5095526836812496,
+        "menorPavimento_mm": null
+      },
+      "rastro12": {
+        "p": [
+          17.68388498738246,
+          77.32264486027654,
+          43.80488136726414
+        ],
+        "rumbo": 15,
+        "vertices": 705,
+        "testigosPavimento": 0,
+        "menorCota_mm": -2.2974433206562894e-07,
+        "mayorCota_mm": 3.509552886845211,
+        "menorPavimento_mm": null
+      },
+      "rastro13": {
+        "p": [
+          18.4295825899817,
+          77.29281713915493,
+          43.50465289716212
+        ],
+        "rumbo": 16.25,
+        "vertices": 705,
+        "testigosPavimento": 0,
+        "menorCota_mm": -2.2061667076522795e-07,
+        "mayorCota_mm": 3.5095527746883133,
+        "menorPavimento_mm": null
+      },
+      "rastro14": {
+        "p": [
+          19.156120669726693,
+          77.29312399594133,
+          43.153817221052954
+        ],
+        "rumbo": 17.5,
+        "vertices": 705,
+        "testigosPavimento": 0,
+        "menorCota_mm": -1.1637926240109023e-07,
+        "mayorCota_mm": 3.5095526075207792,
+        "menorPavimento_mm": null
+      },
+      "rastro15": {
+        "p": [
+          19.878968979434724,
+          77.30000305175781,
+          43.296690988931395
+        ],
+        "rumbo": 18.75,
+        "vertices": 705,
+        "testigosPavimento": 0,
+        "menorCota_mm": 0,
+        "mayorCota_mm": 3.5095526836812496,
+        "menorPavimento_mm": null
+      },
+      "rastro16": {
+        "p": [
+          20.60181728914275,
+          77.312034339387,
+          43.019463517021265
+        ],
+        "rumbo": 20,
+        "vertices": 705,
+        "testigosPavimento": 0,
+        "menorCota_mm": -1.161629473167558e-07,
+        "mayorCota_mm": 3.509552748637341,
+        "menorPavimento_mm": null
+      },
+      "rastro17": {
+        "p": [
+          21.32466559885078,
+          77.31999969482422,
+          42.5323942119626
+        ],
+        "rumbo": 21.25,
+        "vertices": 705,
+        "testigosPavimento": 0,
+        "menorCota_mm": -9.129620236886238e-08,
+        "mayorCota_mm": 3.5095528242380785,
+        "menorPavimento_mm": null
+      },
+      "rastro18": {
+        "p": [
+          22.04751390855881,
+          77.32095017599671,
+          42.616878600096754
+        ],
+        "rumbo": 22.5,
+        "vertices": 705,
+        "testigosPavimento": 0,
+        "menorCota_mm": -9.802962521593406e-08,
+        "mayorCota_mm": 3.5095526813293985,
+        "menorPavimento_mm": null
+      },
+      "rastro19": {
+        "p": [
+          22.753505577112954,
+          77.33000183105469,
+          42.45302847060812
+        ],
+        "rumbo": 23.75,
+        "vertices": 705,
+        "testigosPavimento": 0,
+        "menorCota_mm": -1.4210854715202004e-11,
+        "mayorCota_mm": 3.5095526836812496,
+        "menorPavimento_mm": null
+      },
+      "rastro20": {
+        "p": [
+          23.432892985987895,
+          77.32134212181657,
+          41.79184074616336
+        ],
+        "rumbo": 25,
+        "vertices": 705,
+        "testigosPavimento": 0,
+        "menorCota_mm": -7.22583902434959e-08,
+        "mayorCota_mm": 3.509552712011388,
+        "menorPavimento_mm": null
+      },
+      "rastro21": {
+        "p": [
+          24.111926306868348,
+          77.31496982552781,
+          41.639513444625976
+        ],
+        "rumbo": 26.25,
+        "vertices": 705,
+        "testigosPavimento": 0,
+        "menorCota_mm": -1.1476620001560356e-07,
+        "mayorCota_mm": 3.509552785532792,
+        "menorPavimento_mm": null
+      },
+      "rastro22": {
+        "p": [
+          24.79027805827753,
+          77.31580435996096,
+          41.54319686976342
+        ],
+        "rumbo": 27.5,
+        "vertices": 705,
+        "testigosPavimento": 0,
+        "menorCota_mm": -1.1177418539343176e-07,
+        "mayorCota_mm": 3.509552611117322,
+        "menorPavimento_mm": null
+      },
+      "rastro23": {
+        "p": [
+          25.46862980968671,
+          77.33936927872756,
+          40.89579284394516
+        ],
+        "rumbo": 28.75,
+        "vertices": 705,
+        "testigosPavimento": 0,
+        "menorCota_mm": -1.1588682812847806e-07,
+        "mayorCota_mm": 3.5095525764152034,
+        "menorPavimento_mm": null
+      }
+    }
+  },
+  "fovVertical": 56,
+  "pisadas": 286,
+  "sha256Html": "f379ce9cf2175b9bf8bcb33b64ceebdd6e51f35978d8d55208997bd8976639e9",
+  "chromium": "156.0.8078.79",
+  "vista": [
+    1280,
+    720
+  ],
+  "metodo": "Partida QA a 60 Hz. Se actualizan el controlador, la cámara, la postura y las matrices en cada paso. Solo se envían a WebGL los cuadros guardados. Las sondas usan los triángulos del terreno y los firmes en Stage.",
+  "errores": []
+}

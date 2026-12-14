@@ -1,0 +1,163 @@
+{
+  "proyecto": "Plaza de Eulogio Horcajo y Subida El Salvador",
+  "sustituye_visual": [
+    506,
+    507
+  ],
+  "sobre_parte": [],
+  "descripcion": "Cubiertas de 2025 y diez huecos visibles de dos alzados. El retranqueo noroeste de 0506 solo afecta a la coronación visual. Conservar íntegra la colisión catastral de las dos partes.",
+  "provisional": "La fachada de la Subida por el norte solo recoge el volumen, el revoco y el borde de cubierta. Posición y medidas de cada hueco, acabados, encuentros con las casas vecinas y terraza sin comprobación de campo. No abrir el paso de la esquina.",
+  "mobiliario": "mobiliario_eulogio.json",
+  "escala_m": 1.0,
+  "lectura_pie_camara_m": 1.65,
+  "creditos": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Dirección General del Catastro, 40227, producto derivado sin carácter oficial.",
+  "control": "Frentes/Ajuste.json",
+  "formas": "Frentes/Formas.json",
+  "vanos_de_lectura": [
+    {
+      "frente": "F0506-00-005",
+      "tipo": "Puerta de dos hojas",
+      "centro_xy_m": [
+        -21.8501,
+        9.3312
+      ],
+      "ancho_m": 1.084,
+      "base_local_m": 95.182,
+      "alto_m": 2.117
+    },
+    {
+      "frente": "F0506-00-005",
+      "tipo": "Ventana baja con reja",
+      "centro_xy_m": [
+        -21.3086,
+        13.0348
+      ],
+      "ancho_m": 1.169,
+      "base_local_m": 95.944,
+      "alto_m": 1.391
+    },
+    {
+      "frente": "F0506-00-005",
+      "tipo": "Balcón individual",
+      "centro_xy_m": [
+        -21.8501,
+        9.3312
+      ],
+      "ancho_m": 1.392,
+      "base_local_m": 98.004,
+      "alto_m": 1.808
+    },
+    {
+      "frente": "F0506-00-005",
+      "tipo": "Balcón individual",
+      "centro_xy_m": [
+        -21.3086,
+        13.0348
+      ],
+      "ancho_m": 1.09,
+      "base_local_m": 98.004,
+      "alto_m": 1.808
+    },
+    {
+      "frente": "F0506-00-005",
+      "tipo": "Ventana alta de galería",
+      "centro_xy_m": [
+        -21.9002,
+        8.9888
+      ],
+      "ancho_m": 0.676,
+      "base_local_m": 101.227,
+      "alto_m": 1.085
+    },
+    {
+      "frente": "F0506-00-005",
+      "tipo": "Puerta alta de galería",
+      "centro_xy_m": [
+        -21.4573,
+        12.0176
+      ],
+      "ancho_m": 0.947,
+      "base_local_m": 100.763,
+      "alto_m": 1.855
+    },
+    {
+      "frente": "F0507-00-006",
+      "tipo": "Acceso al fondo del quiebro",
+      "centro_xy_m": [
+        -20.8344,
+        16.236
+      ],
+      "ancho_m": 1.041,
+      "base_local_m": 95.064,
+      "alto_m": 2.048
+    },
+    {
+      "frente": "F0507-00-006",
+      "tipo": "Contraventana del paño retranqueado",
+      "centro_xy_m": [
+        -20.9506,
+        15.4606
+      ],
+      "ancho_m": 0.798,
+      "base_local_m": 98.759,
+      "alto_m": 1.074
+    },
+    {
+      "frente": "F0507-00-004",
+      "tipo": "Ventana baja enrejada del saliente",
+      "centro_xy_m": [
+        -18.8375,
+        19.6408
+      ],
+      "ancho_m": 1.225,
+      "base_local_m": 95.92,
+      "alto_m": 1.402
+    },
+    {
+      "frente": "F0507-00-004",
+      "tipo": "Contraventana del saliente",
+      "centro_xy_m": [
+        -18.8209,
+        19.7262
+      ],
+      "ancho_m": 0.892,
+      "base_local_m": 99.068,
+      "alto_m": 1.056
+    }
+  ],
+  "camaras": [
+    {
+      "id": "Eulogio_Giro",
+      "lente_mm": 22.200000762939453,
+      "xyz": [
+        -9.784000396728516,
+        19.238000869750977,
+        95.54695892333984
+      ]
+    },
+    {
+      "id": "Eulogio_Entrada",
+      "lente_mm": 19.600000381469727,
+      "xyz": [
+        -13.954999923706055,
+        15.151000022888184,
+        96.4951400756836
+      ]
+    },
+    {
+      "id": "Eulogio_Conjunto",
+      "lente_mm": 20.700000762939453,
+      "xyz": [
+        -10.534000396728516,
+        13.37600040435791,
+        94.88800048828125
+      ]
+    }
+  ],
+  "malla": {
+    "triangulos": 27612,
+    "primitivas": 5,
+    "bytes": 2651600
+  },
+  "comprobacion": "Frentes/Prueba_Three.json"
+}

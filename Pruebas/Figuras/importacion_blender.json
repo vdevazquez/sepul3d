@@ -1,0 +1,356 @@
+{
+  "blender": "4.3.2",
+  "unidades": "metros",
+  "datos": {
+    "corral": {
+      "triangulos": 3592,
+      "vertices": 4054,
+      "atributosColor": [
+        "Color"
+      ],
+      "dimensionesXYZ_m": [
+        1.617,
+        1.3454,
+        1.642904
+      ],
+      "errorMaxDimension_m": 0.0,
+      "pivoteLocalOrigen": true
+    },
+    "corral_abierto": {
+      "triangulos": 3592,
+      "vertices": 4054,
+      "atributosColor": [
+        "Color"
+      ],
+      "dimensionesXYZ_m": [
+        1.617,
+        1.3454,
+        1.642904
+      ],
+      "errorMaxDimension_m": 0.0,
+      "pivoteLocalOrigen": true
+    },
+    "cuenta": {
+      "triangulos": 852,
+      "vertices": 1044,
+      "atributosColor": [
+        "Color"
+      ],
+      "dimensionesXYZ_m": [
+        0.862,
+        0.608,
+        1.382018
+      ],
+      "errorMaxDimension_m": 0.0,
+      "pivoteLocalOrigen": true
+    },
+    "domingo": {
+      "triangulos": 5360,
+      "vertices": 3345,
+      "atributosColor": [
+        "Color"
+      ],
+      "dimensionesXYZ_m": [
+        0.687597,
+        0.45341,
+        1.735106
+      ],
+      "errorMaxDimension_m": 3e-08,
+      "pivoteLocalOrigen": true
+    },
+    "elvira": {
+      "triangulos": 6488,
+      "vertices": 4176,
+      "atributosColor": [
+        "Color"
+      ],
+      "dimensionesXYZ_m": [
+        0.607717,
+        0.484348,
+        1.675897
+      ],
+      "errorMaxDimension_m": 3e-08,
+      "pivoteLocalOrigen": true
+    },
+    "grano": {
+      "triangulos": 576,
+      "vertices": 705,
+      "atributosColor": [
+        "Color"
+      ],
+      "dimensionesXYZ_m": [
+        0.270803,
+        0.336012,
+        0.00351
+      ],
+      "errorMaxDimension_m": 1.5e-08,
+      "pivoteLocalOrigen": true
+    },
+    "horno": {
+      "triangulos": 2816,
+      "vertices": 4147,
+      "atributosColor": [
+        "Color"
+      ],
+      "dimensionesXYZ_m": [
+        3.6,
+        2.337,
+        2.3425
+      ],
+      "errorMaxDimension_m": 3e-08,
+      "pivoteLocalOrigen": true
+    },
+    "huellas": {
+      "triangulos": 1296,
+      "vertices": 752,
+      "atributosColor": [
+        "Color"
+      ],
+      "dimensionesXYZ_m": [
+        0.550024,
+        1.156504,
+        0.0096
+      ],
+      "errorMaxDimension_m": 6e-08,
+      "pivoteLocalOrigen": true
+    },
+    "ines": {
+      "triangulos": 5088,
+      "vertices": 3181,
+      "atributosColor": [
+        "Color"
+      ],
+      "dimensionesXYZ_m": [
+        0.669653,
+        0.43865,
+        1.591453
+      ],
+      "errorMaxDimension_m": 3e-08,
+      "pivoteLocalOrigen": true
+    },
+    "lope": {
+      "triangulos": 5352,
+      "vertices": 3371,
+      "atributosColor": [
+        "Color"
+      ],
+      "dimensionesXYZ_m": [
+        0.684883,
+        0.479322,
+        1.792797
+      ],
+      "errorMaxDimension_m": 0.0,
+      "pivoteLocalOrigen": true
+    },
+    "martin": {
+      "triangulos": 6176,
+      "vertices": 3889,
+      "atributosColor": [
+        "Color"
+      ],
+      "dimensionesXYZ_m": [
+        0.6378,
+        0.498589,
+        1.760746
+      ],
+      "errorMaxDimension_m": 3e-08,
+      "pivoteLocalOrigen": true
+    },
+    "molino": {
+      "triangulos": 2616,
+      "vertices": 3620,
+      "atributosColor": [
+        "Color"
+      ],
+      "dimensionesXYZ_m": [
+        3.6,
+        2.337,
+        2.3425
+      ],
+      "errorMaxDimension_m": 3e-08,
+      "pivoteLocalOrigen": true
+    },
+    "mula": {
+      "triangulos": 6096,
+      "vertices": 4407,
+      "atributosColor": [
+        "Color"
+      ],
+      "dimensionesXYZ_m": [
+        0.753277,
+        2.197331,
+        1.876042
+      ],
+      "errorMaxDimension_m": 6e-08,
+      "pivoteLocalOrigen": true
+    },
+    "oveja1": {
+      "triangulos": 2484,
+      "vertices": 1709,
+      "atributosColor": [
+        "Color"
+      ],
+      "dimensionesXYZ_m": [
+        0.468262,
+        1.128203,
+        0.955329
+      ],
+      "errorMaxDimension_m": 0.0,
+      "pivoteLocalOrigen": true
+    },
+    "oveja2": {
+      "triangulos": 2484,
+      "vertices": 1709,
+      "atributosColor": [
+        "Color"
+      ],
+      "dimensionesXYZ_m": [
+        0.468262,
+        1.128203,
+        0.955329
+      ],
+      "errorMaxDimension_m": 0.0,
+      "pivoteLocalOrigen": true
+    },
+    "oveja3": {
+      "triangulos": 2484,
+      "vertices": 1709,
+      "atributosColor": [
+        "Color"
+      ],
+      "dimensionesXYZ_m": [
+        0.468262,
+        1.128203,
+        0.955329
+      ],
+      "errorMaxDimension_m": 0.0,
+      "pivoteLocalOrigen": true
+    },
+    "pan": {
+      "triangulos": 208,
+      "vertices": 174,
+      "atributosColor": [
+        "Color"
+      ],
+      "dimensionesXYZ_m": [
+        0.278,
+        0.19782,
+        0.149
+      ],
+      "errorMaxDimension_m": 2e-09,
+      "pivoteLocalOrigen": true
+    },
+    "puesto": {
+      "triangulos": 1820,
+      "vertices": 2604,
+      "atributosColor": [
+        "Color"
+      ],
+      "dimensionesXYZ_m": [
+        1.876,
+        1.065061,
+        2.188057
+      ],
+      "errorMaxDimension_m": 6e-08,
+      "pivoteLocalOrigen": true
+    },
+    "saco1": {
+      "triangulos": 608,
+      "vertices": 336,
+      "atributosColor": [
+        "Color"
+      ],
+      "dimensionesXYZ_m": [
+        0.41814,
+        0.357504,
+        0.562
+      ],
+      "errorMaxDimension_m": 2.1e-08,
+      "pivoteLocalOrigen": true
+    },
+    "saco2": {
+      "triangulos": 608,
+      "vertices": 336,
+      "atributosColor": [
+        "Color"
+      ],
+      "dimensionesXYZ_m": [
+        0.41814,
+        0.357504,
+        0.562
+      ],
+      "errorMaxDimension_m": 2.1e-08,
+      "pivoteLocalOrigen": true
+    },
+    "sancha": {
+      "triangulos": 5664,
+      "vertices": 3499,
+      "atributosColor": [
+        "Color"
+      ],
+      "dimensionesXYZ_m": [
+        0.597122,
+        0.612249,
+        1.608248
+      ],
+      "errorMaxDimension_m": 3e-08,
+      "pivoteLocalOrigen": true
+    },
+    "sol": {
+      "triangulos": 5344,
+      "vertices": 3368,
+      "atributosColor": [
+        "Color"
+      ],
+      "dimensionesXYZ_m": [
+        0.645172,
+        0.466235,
+        1.692011
+      ],
+      "errorMaxDimension_m": 3e-08,
+      "pivoteLocalOrigen": true
+    },
+    "vecina": {
+      "triangulos": 5240,
+      "vertices": 3257,
+      "atributosColor": [
+        "Color"
+      ],
+      "dimensionesXYZ_m": [
+        0.606481,
+        0.442631,
+        1.636342
+      ],
+      "errorMaxDimension_m": 3e-08,
+      "pivoteLocalOrigen": true
+    },
+    "vecino": {
+      "triangulos": 5512,
+      "vertices": 3421,
+      "atributosColor": [
+        "Color"
+      ],
+      "dimensionesXYZ_m": [
+        0.64287,
+        0.442391,
+        1.711893
+      ],
+      "errorMaxDimension_m": 1.5e-08,
+      "pivoteLocalOrigen": true
+    },
+    "yusuf": {
+      "triangulos": 5572,
+      "vertices": 3509,
+      "atributosColor": [
+        "Color"
+      ],
+      "dimensionesXYZ_m": [
+        0.625035,
+        0.448616,
+        1.727783
+      ],
+      "errorMaxDimension_m": 3e-08,
+      "pivoteLocalOrigen": true
+    }
+  }
+}

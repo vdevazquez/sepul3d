@@ -1,0 +1,106 @@
+{
+  "A": {
+    "ojo_m": [
+      34.012844,
+      19.405441,
+      78.155418
+    ],
+    "objetivo_m": [
+      37.929115,
+      22.780603,
+      78.155418
+    ],
+    "altura_sobre_rasante_m": 1.65,
+    "focal_mm": 19.8,
+    "desplazamiento_y": 0.102,
+    "resolucion": [
+      1120,
+      700
+    ],
+    "muestras": 14,
+    "rayos": [
+      {
+        "abscisa_punteria_m": 1.65,
+        "objeto": "Barbacana_ensayo · Madera",
+        "punto_m": [
+          36.403858,
+          24.409466,
+          77.698288
+        ],
+        "relieve_m": 0.092
+      },
+      {
+        "abscisa_punteria_m": 3.96,
+        "objeto": "Barbacana_ensayo · Madera",
+        "punto_m": [
+          37.882027,
+          22.688194,
+          77.698647
+        ],
+        "relieve_m": 0.096
+      },
+      {
+        "abscisa_punteria_m": 6.04,
+        "objeto": "Barbacana_ensayo · Piedra",
+        "punto_m": [
+          39.28545,
+          21.165466,
+          77.692436
+        ],
+        "relieve_m": 0.027
+      }
+    ]
+  },
+  "B": {
+    "ojo_m": [
+      34.012844,
+      19.405441,
+      78.155418
+    ],
+    "objetivo_m": [
+      37.929115,
+      22.780603,
+      78.155418
+    ],
+    "altura_sobre_rasante_m": 1.65,
+    "focal_mm": 19.8,
+    "desplazamiento_y": 0.102,
+    "resolucion": [
+      1120,
+      700
+    ],
+    "muestras": 14,
+    "rayos": [
+      {
+        "abscisa_punteria_m": 1.65,
+        "objeto": "Barbacana_ensayo · Madera",
+        "punto_m": [
+          36.403858,
+          24.409466,
+          77.698288
+        ],
+        "relieve_m": 0.092
+      },
+      {
+        "abscisa_punteria_m": 3.96,
+        "objeto": "Barbacana_ensayo · Madera",
+        "punto_m": [
+          37.882027,
+          22.688194,
+          77.698647
+        ],
+        "relieve_m": 0.096
+      },
+      {
+        "abscisa_punteria_m": 6.04,
+        "objeto": "Barbacana_ensayo · Madera",
+        "punto_m": [
+          39.229065,
+          21.146643,
+          77.697388
+        ],
+        "relieve_m": 0.082
+      }
+    ]
+  }
+}

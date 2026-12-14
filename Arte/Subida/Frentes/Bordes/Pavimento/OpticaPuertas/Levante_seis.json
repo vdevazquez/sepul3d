@@ -1,0 +1,186 @@
+{
+ "piezas": [
+  {
+   "nombre": "Seis frentes de estudio · este",
+   "vertices": 40,
+   "triangulos": 76,
+   "aristas_no_manifold": 0,
+   "uv": 188,
+   "area_min_m2": 0.026386767625808716
+  }
+ ],
+ "intersecciones_triangulos": {
+  "Seis frentes de estudio · este": {
+   "suelo": 115,
+   "contexto": {
+    "Templo de referencia · Piedra": 0,
+    "Templo de referencia · Metal": 0,
+    "Templo de referencia · Madera": 0,
+    "Templo de referencia · Teja": 0,
+    "Poniente original · Piedra": 0,
+    "Poniente original · Metal": 0
+   }
+  }
+ },
+ "rayos_exteriores": {
+  "25": [
+   {
+    "suelo": 12,
+    "templo": 0,
+    "fuera_de_cuadro": 0,
+    "libre": 51
+   },
+   {
+    "suelo": 0,
+    "templo": 0,
+    "fuera_de_cuadro": 0,
+    "libre": 63
+   },
+   {
+    "suelo": 0,
+    "templo": 0,
+    "fuera_de_cuadro": 0,
+    "libre": 63
+   },
+   {
+    "suelo": 0,
+    "templo": 0,
+    "fuera_de_cuadro": 0,
+    "libre": 63
+   },
+   {
+    "suelo": 0,
+    "templo": 0,
+    "fuera_de_cuadro": 0,
+    "libre": 63
+   },
+   {
+    "suelo": 0,
+    "templo": 0,
+    "fuera_de_cuadro": 0,
+    "libre": 63
+   }
+  ],
+  "28": [
+   {
+    "suelo": 13,
+    "templo": 0,
+    "fuera_de_cuadro": 0,
+    "libre": 50
+   },
+   {
+    "suelo": 0,
+    "templo": 0,
+    "fuera_de_cuadro": 0,
+    "libre": 63
+   },
+   {
+    "suelo": 0,
+    "templo": 0,
+    "fuera_de_cuadro": 0,
+    "libre": 63
+   },
+   {
+    "suelo": 0,
+    "templo": 0,
+    "fuera_de_cuadro": 0,
+    "libre": 63
+   },
+   {
+    "suelo": 0,
+    "templo": 0,
+    "fuera_de_cuadro": 0,
+    "libre": 63
+   },
+   {
+    "suelo": 0,
+    "templo": 0,
+    "fuera_de_cuadro": 0,
+    "libre": 63
+   }
+  ],
+  "41": [
+   {
+    "suelo": 13,
+    "templo": 0,
+    "fuera_de_cuadro": 0,
+    "libre": 50
+   },
+   {
+    "suelo": 0,
+    "templo": 0,
+    "fuera_de_cuadro": 0,
+    "libre": 63
+   },
+   {
+    "suelo": 0,
+    "templo": 0,
+    "fuera_de_cuadro": 0,
+    "libre": 63
+   },
+   {
+    "suelo": 0,
+    "templo": 0,
+    "fuera_de_cuadro": 0,
+    "libre": 63
+   },
+   {
+    "suelo": 0,
+    "templo": 0,
+    "fuera_de_cuadro": 0,
+    "libre": 63
+   },
+   {
+    "suelo": 0,
+    "templo": 0,
+    "fuera_de_cuadro": 0,
+    "libre": 63
+   }
+  ],
+  "Frontal_E": [
+   {
+    "suelo": 12,
+    "templo": 0,
+    "fuera_de_cuadro": 0,
+    "libre": 51
+   },
+   {
+    "suelo": 0,
+    "templo": 0,
+    "fuera_de_cuadro": 0,
+    "libre": 63
+   },
+   {
+    "suelo": 0,
+    "templo": 0,
+    "fuera_de_cuadro": 0,
+    "libre": 63
+   },
+   {
+    "suelo": 0,
+    "templo": 0,
+    "fuera_de_cuadro": 0,
+    "libre": 63
+   },
+   {
+    "suelo": 0,
+    "templo": 0,
+    "fuera_de_cuadro": 0,
+    "libre": 63
+   },
+   {
+    "suelo": 0,
+    "templo": 0,
+    "fuera_de_cuadro": 0,
+    "libre": 63
+   }
+  ]
+ },
+ "nota": "Muestras contra el templo conservado y la superficie del entorno. En poniente se excluye la fachada sustituida. Las barras y jambas de la pieza sometida a examen no participan en este primer recuento.",
+ "blend": "Levante_seis.blend",
+ "blender": "4.3.2",
+ "sha256": "db7970daefe576e5373ed3e36cb6932fffc3ac046a81f6ee39a9c0c35f78c9ee",
+ "modelo_original": "59187d3a4c4b2b86ecc898c200239bd4c0508b2b70f95e7dceff0efc220e8956",
+ "sha256_datos": "ad39a3609242503c48381a55c302de1b09c8fdd86d2a4fc86c8ab492cfa90a76",
+ "sector": "E"
+}

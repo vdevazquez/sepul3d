@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trigo 5 · Dos alturas bajo un mismo pulso</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f1e8;color:#1d3433;font:16px/1.54 system-ui,sans-serif;--ocre:#854623;--oro:#d49e57;--bosque:#183a37}
+main{max-width:1330px;margin:0 auto;padding:26px clamp(15px,4vw,60px) 64px}
+header{display:flex;justify-content:space-between;align-items:center;gap:1em;border-top:2px solid var(--bosque);padding-top:13px;font-size:12px;line-height:1.3}
+.mayus{font-weight:700;letter-spacing:.13em;text-transform:uppercase;font-size:11px;color:var(--ocre)}header b{font-weight:600}
+h1,h2,h3,p{margin:0}h1{font:normal clamp(34px,5.7vw,65px)/1.08 Georgia,serif;letter-spacing:-.033em;margin:23px 0 18px}h2{font:normal clamp(24px,3.1vw,37px)/1.15 Georgia;margin:0 0 14px}
+h3{font:normal 24px/1.2 Georgia;margin:8px 0 14px}p{max-width:80ch;margin-bottom:11px}strong{color:var(--ocre)}
+.lead{max-width:76ch;font:normal clamp(18px,1.48vw,23px)/1.42 Georgia;color:#354843}
+button{font:600 14px system-ui;line-height:1.2;padding:10px 14px;min-height:40px;cursor:pointer;border:1px solid #afbaaa;color:#193a35;background:transparent;border-radius:5px;transition:background-color .15s}
+button[aria-pressed=true]{background:var(--bosque);color:#fff8e9;border-color:var(--bosque)}
+button:hover{border-color:#986239}input{accent-color:#a45e32}button:focus-visible,input:focus-visible,canvas:focus-visible,summary:focus-visible{outline:3px solid #b24e16;outline-offset:3px}
+.acciones{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.vistas{margin:26px 0 16px}.vistas button{font-size:15px;padding:12px 19px}
+.estudio{display:grid;grid-template-columns:minmax(0,1.78fr) minmax(267px,1fr);gap:25px;align-items:start}
+figure,section,aside{min-width:0;margin:0}canvas{display:block;width:100%;aspect-ratio:1.55;touch-action:none;cursor:grab;background:#102f2e}canvas:active{cursor:grabbing}
+.lamina{position:relative;aspect-ratio:16/9;background:#102f2e;overflow:hidden;cursor:ew-resize;touch-action:none;user-select:none}
+.lamina img{pointer-events:none;position:absolute;inset:0;height:100%;width:100%;object-fit:contain}
+.lamina i{position:absolute;left:var(--corte);top:0;width:2px;height:100%;background:#fddea0;filter:drop-shadow(0 0 2px #122)}
+.lamina label{position:absolute;top:10px;font:600 12px system-ui;padding:6px 10px;background:#0c2426d9;color:#f9eacd;border-radius:2px;pointer-events:none}.lamina label:first-of-type{left:10px}.lamina label:last-of-type{right:10px}
+.lamina img.b{clip-path:inset(0 0 0 var(--corte))}
+#barrido{width:100%;margin:14px 0;cursor:ew-resize}figcaption,.nota{font-size:13px;line-height:1.55;padding:9px 0;color:#4a625b}
+.panel{border-top:1px solid #89998e;padding:17px 0 0}aside p{font-size:15px}.panel select{border:1px solid #aebbb2;max-width:100%;width:100%;font:600 15px system-ui;background:#fffcf6;color:#193a35;padding:11px 6px}
+#medida{display:flex;gap:14px;align-items:baseline;margin:15px 0;border-bottom:1px solid #c8c8b7;padding-bottom:10px;font-size:13px}#medida b{font:normal 40px/1 Georgia;color:var(--ocre)}
+#pulsos{padding:14px 0 5px;border-bottom:1px solid #c8c8b7;margin-bottom:12px}#pulsos p{font-size:14px}
+.leyenda{font:13px system-ui;display:flex;flex-wrap:wrap;gap:9px 15px;margin:12px 0}.leyenda span:before{content:'';display:inline-block;width:10px;height:10px;margin-right:6px;border-radius:100%;background:var(--c);box-shadow:0 0 0 1px #0003}
+.datos{display:grid;grid-template-columns:1fr 1fr 1fr;margin:37px 0 28px;gap:24px}.datos>div{border-top:1px solid #89998e;padding-top:12px}.datos b{display:block;font:normal 30px Georgia;color:var(--ocre);margin-bottom:10px}.datos p{font-size:14px}
+details{border-top:1px solid #a7b1a5;padding:14px 0;font-size:14px;overflow-wrap:anywhere}summary{font-weight:700;cursor:pointer;margin-bottom:10px}a{color:inherit}
+footer{border-top:1px solid #a7b1a5;padding-top:16px;font-size:12px;line-height:1.55;color:#39514b}
+[hidden]{display:none!important}
+@media(max-width:855px){main{padding-top:15px}.estudio{grid-template-columns:1fr;gap:14px}.vistas{gap:5px}.vistas button{font-size:13px;flex:1;padding:10px 6px}.datos{grid-template-columns:1fr;gap:13px}.datos b{font-size:24px}.acciones button{font-size:12px;padding:9px}canvas{aspect-ratio:1.25}}
+</style>
+</head>
+<body><main>
+<header><div class="mayus">Sepúlveda · El peso del agua</div><b>Plaza del Trigo / 5 &nbsp; · &nbsp; 0543</b></header>
+<h1>Dos alturas bajo un mismo pulso</h1>
+<p class="lead">En la curva de Los Fueros, a la derecha de Elvira, la forma de la cubierta cambia entre dos vuelos. En septiembre de 2025 el láser encontró señales a distinta altura. Unirlas como si todas tocaran el suelo creaba picos.</p>
+<nav class="acciones vistas" aria-label="Lectura del solar">
+<button data-v="calle" aria-pressed="true">Desde la calle</button><button data-v="datos" aria-pressed="false">Los 106 puntos</button><button data-v="fotos" aria-pressed="false">Dos vuelos</button></nav>
+<div class="estudio">
+<section>
+<figure id="fotos">
+<div class="lamina" id="fondo"><img alt="Lectura inicial" class="a" /><img alt="Lectura posterior" class="b" /><i></i><label></label><label></label></div>
+<input id="barrido" type="range" min="0" max="1000" value="535" step="1" aria-label="Posición de la separación entre las imágenes">
+<div class="acciones"><button id="antes"></button><button id="partir">Comparar</button><button id="despues"></button></div>
+<figcaption id="pie"></figcaption>
+</figure>
+<figure id="datos" hidden>
+<canvas aria-label="Nube de retornos del solar en tres dimensiones" tabindex="0"></canvas>
+<div class="leyenda"><span style="--c:#83ddc8">89 de apoyo</span><span style="--c:#ffc462">16 elevados</span><span style="--c:#ef9388">1 aislado</span></div>
+<div class="acciones"><button data-m="despues" aria-pressed="true">Apoyo bajo</button><button data-m="antes">Malla previa</button><button data-m="">Solo puntos</button><button id="planta">Planta</button><button id="reiniciar">Girar al sur</button></div>
+<figcaption>Arrastra o pulsa las flechas con el foco sobre el gráfico para girar. Los puntos se dibujan siempre visibles para inspeccionar ambos niveles. La malla muestra solo la cara superior. Las cotas y la planta tienen la misma escala.</figcaption>
+</figure>
+</section>
+<aside class="panel">
+<div id="desde">
+<div class="mayus">A nivel de juego</div>
+<h3>La misma cámara, a las 9 de la mañana</h3>
+<p>Desliza la separación sobre el solar, junto a la pared del fondo. La imagen izquierda ensayaba una malla con 105 puntos. La derecha recoge los 89 del apoyo inferior. Los 33 clasificados como suelo siguen ahí.</p>
+<p>La corrección modifica solo la representación visual del solar. El perímetro catastral sigue cerrado. Entre ambas versiones también cambió el cálculo de los paños de pavimento.</p>
+<button data-ir="datos">Mostrar los ecos en 3D</button>
+</div>
+<div id="nube" hidden>
+<div class="mayus">Alturas sobre el nivel del mar</div>
+<h3>Seis pulsos con dos ecos</h3>
+<label for="par" class="nota">Elige un pulso para destacar los dos extremos</label>
+<select id="par"></select>
+<div id="medida" aria-live="polite"><b></b>de diferencia vertical</div>
+<div id="pulsos"></div>
+<p>Una sola pasada permite reconocer la separación. Sin fotografías de calle de esa fecha no sabemos a qué correspondía cada señal.</p>
+<p class="nota">ETRS89 / UTM 30N · EPSG 25830. E, N y cota en metros. Las posiciones están redondeadas para la lectura.</p>
+</div>
+<div id="campanas" hidden>
+<div class="mayus">Norte arriba</div>
+<h3>La cubierta vista desde el aire</h3>
+<p>Contrasta la zona dentro del contorno ocre. El dibujo marca la parte de 0543 que queda fuera de los planos de cubierta ajustados a los ecos altos de 2025. Las dos ortofotos se leen en la misma cuadrícula.</p>
+<p>Una cornisa puede aparecer desplazada respecto a la planta. Hay zonas en sombra y cubiertas que ocultan el suelo. La toma vertical no resuelve el cierre a la calle.</p>
+<button data-ir="calle">Volver al paso de Elvira</button>
+</div>
+</aside>
+</div>
+<section class="datos">
+<div><b>12,59 m²</b><p>Extensión de la nueva malla de apoyo. El recorte abierto observado en la cubierta abarca 32,35 m² de los 44,15 m² de la parte catastral.</p></div>
+<div><b>11,2 → 8,3 cm</b><p>Error mediano al retirar uno por uno los 89 ecos inferiores y estimar su altura a partir del resto del vuelo. El percentil 95 pasa de 70,7 a 33,6 cm.</p></div>
+<div><b>Un dato pendiente</b><p>Hace falta una vista frontal reciente y dos oblicuas desde la calle para contrastar el límite y la medianera. Evita incluir personas, matrículas o interiores.</p></div>
+</section>
+<details><summary>Cómo se distinguen las alturas</summary>
+<p>Se comparan la pasada, el canal y el tiempo de emisión de cada pulso. Seis primeros impactos tienen un segundo eco a más de 75 cm por debajo, uno fuera del recorte. Los retornos próximos por encima de la superficie de referencia se agrupan con esos primeros impactos. Hay tres grupos, de 3, 2 y 11 puntos. Otros 89 se conectan a la superficie inferior y queda uno aislado.</p>
+<p>La separación de los 16 puntos se mantiene al variar los tres umbrales en 27 combinaciones. La comparación de alturas usa el mismo vuelo y comparte una cuadrícula de referencia. Si se intentan predecir todas las alturas con el nivel bajo, incluidos los puntos elevados, el percentil 95 empeora de 84,1 a 102,4 cm. Por eso conservamos los ecos en esta vista. Se desconoce la ocupación posterior al vuelo.</p>
+<p id="firmas"></p>
+</details>
+<footer>Dirección General del Catastro · municipio 40227. © IGN · PNOA MA, julio de 2023, y OrtoExpeditaLIDAR 2025. Obra derivada de LiDAR-PNOA-cob3 2022-2025, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> scne.es · IGN · © Junta de Castilla y León / ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Escena de ficción sobre geometría provisional de Sepúlveda.</footer>
+</main>
+<script>
+'use strict'
+const D=/*DATOS_SIN_CONEXION*/null
+const el=id=>document.getElementById(id),por=(sel,fn)=>document.querySelectorAll(sel).forEach(fn)
+const panel=el('fondo'),barra=el('barrido'),cartas=panel.querySelectorAll('img'),labels=panel.querySelectorAll('label')
+const fuente=k=>new Promise(resolve=>{const a=new Image();a.onload=()=>resolve(a);a.src=k})
+let actual='calle',listaFotos
+function corte(x){
+ const valor=Math.min(1000,Math.max(0,Math.round(x)))
+ barra.value=valor
+ panel.style.setProperty('--corte',valor/10+'%')
+ labels[0].hidden=valor<230;labels[1].hidden=valor>770
+}
+barra.oninput=()=>corte(+barra.value)
+el('antes').onclick=()=>corte(1000);el('partir').onclick=()=>corte(actual==='calle'?595:500);el('despues').onclick=()=>corte(0)
+function mover(e){const r=panel.getBoundingClientRect();corte(1000*(e.clientX-r.left)/r.width)}
+panel.onpointerdown=e=>{panel.setPointerCapture(e.pointerId);mover(e)}
+panel.onpointermove=e=>{if(panel.hasPointerCapture(e.pointerId))mover(e)}
+async function orto(){
+ return Promise.all(D.ortos.map(async f=>{
+  const a=await fuente(f),c=document.createElement('canvas')
+  c.width=1280;c.height=720
+  const ctx=c.getContext('2d')
+  ctx.imageSmoothingEnabled=false
+  const u=x=>640+(x-9.5)*50,v=y=>360-(y+38.65)*50
+  ctx.drawImage(a,u(-225),v(225),22500,22500)
+  ctx.strokeStyle='#ffca59';ctx.lineWidth=3.5;ctx.beginPath()
+  for(const [x,y] of D.huella)ctx.lineTo(u(x),v(y))
+  ctx.closePath();ctx.stroke()
+  ctx.fillStyle='#f7f3df';ctx.font='bold 22px system-ui';ctx.shadowColor='black';ctx.shadowBlur=3
+  ctx.fillRect(44,664,250,6);ctx.fillText('5 m',44,650);ctx.fillText('LOS FUEROS',475,676)
+  return c.toDataURL()
+ }))
+}
+async function mostrar(v){
+ actual=v
+ por('[data-v]',b=>b.setAttribute('aria-pressed',b.dataset.v===v))
+ el('fotos').hidden=v==='datos';el('datos').hidden=v!=='datos'
+ el('desde').hidden=v!=='calle';el('nube').hidden=v!=='datos';el('campanas').hidden=v!=='fotos'
+ if(v==='datos'){dibujar();return}
+ const calle=v==='calle'
+ const fotos=calle?D.juego:await(listaFotos??=orto())
+ if(actual!==v)return
+ const nombres=calle?['Malla previa','Apoyo bajo']:['Julio de 2023','Septiembre de 2025']
+ for(let i=0;i<2;i++){
+  cartas[i].src=fotos[i];cartas[i].alt=nombres[i]
+  labels[i].textContent=nombres[i];el(i?'despues':'antes').textContent=nombres[i]
+ }
+ el('pie').textContent=calle?'Dos capturas de la partida en Three.js. La cámara, la posición de la mula y el instante se comprueban al empaquetar.':'Ortofotos del IGN ampliadas sin interpolar. Cada píxel del archivo original representa 25 cm en planta.'
+ corte(calle?595:500)
+}
+por('[data-v]',b=>b.onclick=()=>mostrar(b.dataset.v))
+por('[data-ir]',b=>b.onclick=()=>mostrar(b.dataset.ir))
+const canvas=document.querySelector('canvas'),g=canvas.getContext('2d'),sel=el('par')
+const pares=D.informe.primeras_con_par_cotejado
+const num=(x,n=2)=>x.toLocaleString('es-ES',{minimumFractionDigits:n,maximumFractionDigits:n})
+for(const [i,p] of pares.entries())sel.add(new Option('Pulso '+(i+1)+'  ·  '+num(p.diferencia_z_m,3)+' m',i))
+let giro=.29,elev=.56,modo='despues',agarre=null
+function pulso(){
+ const q=pares[+sel.value]
+ el('medida').querySelector('b').textContent=num(q.diferencia_z_m,3)+' m'
+ el('pulsos').innerHTML=[D.puntos[q.i],q.otro].map(([x,y,z],i)=>'<p><b>'+(i?'Segundo eco':'Primer eco')+' · '+num(z+900,3)+' m</b><br>E '+num(437250+x)+' &nbsp; N '+num(4572050+y)+'</p>').join('')+(q.j==null?'<p>El segundo eco cae fuera de los 106 puntos seleccionados.</p>':'')
+ dibujar()
+}
+sel.onchange=pulso
+function dibujar(){
+ if(actual!=='datos')return
+ const w=canvas.clientWidth,h=canvas.clientHeight,k=Math.min(devicePixelRatio||1,2)
+ canvas.width=w*k;canvas.height=h*k;g.setTransform(k,0,0,k,0,0)
+ const s=Math.min(w/11.5,h/10.7)
+ const ca=Math.cos(giro),sa=Math.sin(giro),ce=Math.cos(elev),se=Math.sin(elev)
+ function proy([x,y,z]){
+  x-=9.7;y+=38.38;z-=78.3
+  return [w*.5+(x*ca+y*sa)*s,h*.48-((-x*sa+y*ca)*se+z*ce)*s,(-x*sa+y*ca)*ce-z*se]
+ }
+ function linea(q,color,ancho=1,relleno=''){
+  g.beginPath()
+  q.forEach(([x,y])=>g.lineTo(x,y))
+  if(relleno){g.closePath();g.fillStyle=relleno;g.fill()}
+  g.strokeStyle=color;g.lineWidth=ancho;g.stroke()
+ }
+ function punto([x,y],r,c){
+  g.fillStyle=c;g.strokeStyle='#0e2625';g.lineWidth=.7;g.beginPath();g.arc(x,y,r,0,Math.PI*2);g.fill();g.stroke()
+ }
+ for(let j=-4;j<=5;j++){
+  linea([proy([5+j+4,-43,77]),proy([5+j+4,-34,77])],'#284844')
+  linea([proy([5,-39+j,77]),proy([14,-39+j,77])],'#284844')
+ }
+ linea([...D.huella,D.huella[0]].map(([x,y])=>proy([x,y,77])),'#8da79a',1.5)
+ if(modo){
+  let todos=[]
+  for(const p of D[modo]){
+   const m=p.techo.map(proy)
+   p.caras.forEach(t=>todos.push(t.map(i=>m[i])))
+  }
+  const med=q=>(q[0][2]+q[1][2]+q[2][2])/3
+  todos.sort((a,b)=>med(b)-med(a))
+  for(const f of todos){
+   const [a,b,c]=f
+   const ar=Math.abs((a[0]-b[0])*(a[1]-c[1])-(a[1]-b[1])*(a[0]-c[0]))
+   const luz=Math.min(1,ar/(s*s*.016))
+   linea(f,'#6f9c8a55',.6,'hsl(160,21%,'+(27+luz*15)+'%)')
+  }
+ }
+ D.puntos.forEach((p,i)=>punto(proy(p),w<420?2.7:3.7,D.informe.inferiores.includes(i)?'#82dfca':D.informe.aislados.includes(i)?'#f68e75':'#ffc76f'))
+ const u=pares[+sel.value],a=proy(D.puntos[u.i]),b=proy(u.otro)
+ linea([a,b],'#fff2bb',2.8);punto(a,6.5,'#ffbd4c');punto(b,6.5,'#9bffe5')
+ g.font='600 12px system-ui';g.fillStyle='#f2eada'
+ g.fillText('TRIGO 5    /    '+(modo==='despues'?'APOYO BAJO':modo==='antes'?'MALLA PREVIA':'ECOS'),15,25)
+ g.fillText('1 m',17,h-21);linea([[16,h-12],[16+s,h-12]],'#f2eada',3)
+ const x=w-28,y=40
+ linea([[x,y],[x+sa*20,y-ca*20]],'#edb566',2.5);g.fillText('N',x-4,y+21)
+}
+function giroNuevo(da,de){
+ giro+=da;elev=Math.min(Math.PI/2,Math.max(.05,elev+de));dibujar()
+}
+canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);agarre=[e.clientX,e.clientY]}
+canvas.onpointermove=e=>{
+ if(!agarre||!canvas.hasPointerCapture(e.pointerId))return
+ giroNuevo((e.clientX-agarre[0])*.012,(e.clientY-agarre[1])*.008)
+ agarre=[e.clientX,e.clientY]
+}
+canvas.onlostpointercapture=()=>agarre=null
+canvas.onkeydown=e=>{
+ const a={ArrowLeft:[-.15,0],ArrowRight:[.15,0],ArrowUp:[0,.12],ArrowDown:[0,-.12]}[e.code]
+ if(a){e.preventDefault();giroNuevo(...a)}
+}
+por('[data-m]',b=>b.onclick=()=>{
+ modo=b.dataset.m;por('[data-m]',a=>a.setAttribute('aria-pressed',a===b));dibujar()
+})
+el('planta').onclick=()=>{giro=0;elev=Math.PI/2;dibujar()}
+el('reiniciar').onclick=()=>{giro=.29;elev=.56;dibujar()}
+el('firmas').textContent=D.firmas.map(f=>f.version+' · Captura SHA-256 '+f.sha256_jpg).join(' / ')
+window.addEventListener('resize',dibujar)
+pulso();mostrar('calle')
+</script>
+</body>
+</html>

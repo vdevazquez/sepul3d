@@ -157,7 +157,7 @@ pivot=Vector((.33,75.5,read(root/'volumenes.json')[591][0]))
 m.from_pydata([Vector(p)-pivot for p in points],[],[[points[tuple(p)] for p in t] for t in r]);m.update()
 g=new_object(L,'Lab_0591 · gálibo de ensayo',m)
 g.location=pivot
-g['ancho_provisional_m']=2.1;g['z_dintel_local_m']=81.7
+g['ancho_provisional_m']=2.1;g['z_dintel_local_m']=80.48;g['desplazamiento_sobre_normal_osm_m']=1.13
 g['verificacion']='Pendiente de medida. No integrar en réplica.'
 setmat(g,clay);metricuv(g)
 # Recorte exactamente sobre nodos de MDT05, superficie original sin nivelación.
@@ -176,7 +176,7 @@ d=(b-a).normalized()
 u=Vector((-d.y,d.x))
 off=Vector((.33,75.5))
 origin=a+d*(off-a).dot(d)
-cpt=origin-d*3.48
+cpt=origin-d*3.48+u*1.13
 v=Vector((*cpt,height(*cpt)))
 # Escala 1,65 m abstracta, sin pretensiones de anatomía final.
 def refpiece(n,p,r,mat):
@@ -196,7 +196,7 @@ for i in [-1,1]:
 p=v+Vector((0,-.55,0))
 line(L,'Escala de 1,65 m',[p,p+Vector((0,0,1.65))],wire,.021)
 for h in (0,1.65):line(L,'Cota de escala',[p+Vector((0,a,h)) for a in (-.12,.12)],wire,.022)
-lab.camera=cam(L,'06 · Abertura técnica', (14,68,85),(.6,75.5,82.5),17)
+lab.camera=cam(L,'06 · Abertura técnica', (14,69,84.6),(.6,74.4,81.7),17)
 bpy.context.window.scene=study
 for screen in bpy.data.screens:
     for area in screen.areas:
@@ -207,4 +207,4 @@ for screen in bpy.data.screens:
             v.region_3d.view_rotation=overview.rotation_euler.to_quaternion()
             v.overlay.show_floor=False;v.overlay.show_extras=False
 bpy.context.preferences.filepaths.save_version=0
-bpy.ops.wm.save_as_mainfile(filepath=str(root/'Estudio_Sepulveda.blend'),compress=True)
+bpy.ops.wm.save_as_mainfile(filepath=str(root/os.environ.get('SEPULVEDA_ESTUDIO','Estudio_Sepulveda.blend')),compress=True)

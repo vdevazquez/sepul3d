@@ -1,0 +1,111 @@
+{
+  "proyecto": "Fernán González 5 · hastial de la Subida",
+  "sustituye_visual": [
+    527,
+    528,
+    529
+  ],
+  "sobre_parte": [],
+  "descripcion": "Cubierta conjunta de tres partes catastrales. Seis huecos de lectura en el hastial sur. El frente de la dirección de Fernán González se conserva sin deducir huecos.",
+  "provisional": "Cotas de alféizares, respiradero alto, orientación de antena, persianas, macetas, encuentros del hastial con las dos caras vecinas, cierres bajos y estado actual sin medición directa.",
+  "mobiliario": "mobiliario_fernan5.json",
+  "escala_m": 1.0,
+  "lectura_pie_camara_m": 1.65,
+  "creditos": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Dirección General del Catastro, 40227, producto derivado sin carácter oficial.",
+  "control": "Frentes/Ajuste.json",
+  "formas": "Frentes/Formas.json",
+  "vanos_de_lectura": [
+    {
+      "frente": "F0527-00-003 / F0527-00-002",
+      "tipo": "Puerta baja de dos hojas",
+      "centro_xy_m": [
+        13.3481,
+        10.9709
+      ],
+      "ancho_m": 1.3,
+      "base_local_m": 88.428,
+      "alto_m": 2.139
+    },
+    {
+      "frente": "F0527-00-003",
+      "tipo": "Hueco bajo enrejado oeste",
+      "centro_xy_m": [
+        11.156,
+        10.7238
+      ],
+      "ancho_m": 1.389,
+      "base_local_m": 88.706,
+      "alto_m": 1.787
+    },
+    {
+      "frente": "F0527-00-002",
+      "tipo": "Ventana baja enrejada este",
+      "centro_xy_m": [
+        15.6684,
+        11.2325
+      ],
+      "ancho_m": 0.876,
+      "base_local_m": 89.125,
+      "alto_m": 1.327
+    },
+    {
+      "frente": "F0527-00-003",
+      "tipo": "Balcón individual",
+      "centro_xy_m": [
+        11.4024,
+        10.7515
+      ],
+      "ancho_m": 1.295,
+      "base_local_m": 91.194,
+      "alto_m": 1.737
+    },
+    {
+      "frente": "F0527-00-002",
+      "tipo": "Balcón individual",
+      "centro_xy_m": [
+        15.6684,
+        11.2325
+      ],
+      "ancho_m": 1.121,
+      "base_local_m": 91.194,
+      "alto_m": 1.737
+    },
+    {
+      "frente": "F0527-00-002",
+      "tipo": "Respiradero alto parcialmente visible",
+      "centro_xy_m": [
+        13.9085,
+        11.0341
+      ],
+      "ancho_m": 0.388,
+      "base_local_m": 94.307,
+      "alto_m": 0.568
+    }
+  ],
+  "camaras": [
+    {
+      "id": "Fernan5_Encuentro",
+      "lente_mm": 17.65999984741211,
+      "xyz": [
+        8.637999534606934,
+        6.991000175476074,
+        90.66963958740234
+      ]
+    },
+    {
+      "id": "Fernan5_Hastial",
+      "lente_mm": 19.135000228881836,
+      "xyz": [
+        14.477999687194824,
+        4.61299991607666,
+        89.55715942382812
+      ]
+    }
+  ],
+  "malla": {
+    "triangulos": 14628,
+    "primitivas": 5,
+    "bytes": 1432724
+  },
+  "comprobacion": "Frentes/Prueba_Three.json"
+}

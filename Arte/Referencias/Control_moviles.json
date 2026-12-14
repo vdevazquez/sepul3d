@@ -1,0 +1,437 @@
+{
+  "sha256": "bab8602f2f52840336e844b1e10573d875cba5aa798720fdfb88a4a0924a1ac3",
+  "vertices_de_triangulos_bajo_caja": 21156,
+  "previas_comparadas": 39,
+  "muebles": {
+    "E1": {
+      "triangulos": 708,
+      "area_xy_m2": 0.70257,
+      "margen_caja_z_m": 0.00304,
+      "cota_relativa_al_suelo_min_max_m": [
+        -0.06076,
+        0.54071
+      ],
+      "distancia_eje65_m": 8.96983,
+      "distancia_actores_m": 4.15178,
+      "distancia_plantas_DGC_m": 3.22476,
+      "distancia_equipamiento_previo_m": 13.50939,
+      "distancia_mismo_lote_m": 2.74471,
+      "residuo_3D_mediana_max_m": [
+        0.0145,
+        0.101
+      ]
+    },
+    "E2": {
+      "triangulos": 708,
+      "area_xy_m2": 0.70258,
+      "margen_caja_z_m": 0.00302,
+      "cota_relativa_al_suelo_min_max_m": [
+        -0.04268,
+        0.5118
+      ],
+      "distancia_eje65_m": 12.84555,
+      "distancia_actores_m": 6.38872,
+      "distancia_plantas_DGC_m": 4.34807,
+      "distancia_equipamiento_previo_m": 11.49501,
+      "distancia_mismo_lote_m": 2.74471,
+      "residuo_3D_mediana_max_m": [
+        0.0175,
+        0.1199
+      ]
+    },
+    "E3": {
+      "triangulos": 708,
+      "area_xy_m2": 0.70258,
+      "margen_caja_z_m": 0.00303,
+      "cota_relativa_al_suelo_min_max_m": [
+        -0.05156,
+        0.51673
+      ],
+      "distancia_eje65_m": 16.8467,
+      "distancia_actores_m": 8.96089,
+      "distancia_plantas_DGC_m": 5.51588,
+      "distancia_equipamiento_previo_m": 8.85284,
+      "distancia_mismo_lote_m": 2.7447,
+      "residuo_3D_mediana_max_m": [
+        0.0271,
+        0.1903
+      ]
+    },
+    "E4": {
+      "triangulos": 708,
+      "area_xy_m2": 0.70259,
+      "margen_caja_z_m": 0.00298,
+      "cota_relativa_al_suelo_min_max_m": [
+        -0.04589,
+        0.51579
+      ],
+      "distancia_eje65_m": 20.87728,
+      "distancia_actores_m": 12.41117,
+      "distancia_plantas_DGC_m": 6.68377,
+      "distancia_equipamiento_previo_m": 7.67255,
+      "distancia_mismo_lote_m": 2.7447,
+      "residuo_3D_mediana_max_m": [
+        0.0015,
+        0.0015
+      ]
+    },
+    "E5": {
+      "triangulos": 708,
+      "area_xy_m2": 0.70258,
+      "margen_caja_z_m": 0.003,
+      "cota_relativa_al_suelo_min_max_m": [
+        -0.06086,
+        0.52772
+      ],
+      "distancia_eje65_m": 24.90786,
+      "distancia_actores_m": 16.18748,
+      "distancia_plantas_DGC_m": 7.85492,
+      "distancia_equipamiento_previo_m": 4.48164,
+      "distancia_mismo_lote_m": 2.7447,
+      "residuo_3D_mediana_max_m": [
+        0.0124,
+        0.0458
+      ]
+    },
+    "E6": {
+      "triangulos": 708,
+      "area_xy_m2": 0.70258,
+      "margen_caja_z_m": 0.00305,
+      "cota_relativa_al_suelo_min_max_m": [
+        -0.04504,
+        0.52443
+      ],
+      "distancia_eje65_m": 28.93844,
+      "distancia_actores_m": 20.10696,
+      "distancia_plantas_DGC_m": 9.94737,
+      "distancia_equipamiento_previo_m": 2.13331,
+      "distancia_mismo_lote_m": 2.7447,
+      "residuo_3D_mediana_max_m": [
+        0.0015,
+        0.1653
+      ]
+    },
+    "E7": {
+      "triangulos": 708,
+      "area_xy_m2": 0.70258,
+      "margen_caja_z_m": 0.00298,
+      "cota_relativa_al_suelo_min_max_m": [
+        -0.03934,
+        0.51831
+      ],
+      "distancia_eje65_m": 32.97074,
+      "distancia_actores_m": 24.09986,
+      "distancia_plantas_DGC_m": 8.76398,
+      "distancia_equipamiento_previo_m": 2.18925,
+      "distancia_mismo_lote_m": 2.7447,
+      "residuo_3D_mediana_max_m": [
+        0.0021,
+        0.0051
+      ]
+    },
+    "T1": {
+      "triangulos": 1216,
+      "area_xy_m2": 1.33151,
+      "margen_caja_z_m": 0.00805,
+      "cota_relativa_al_suelo_min_max_m": [
+        -0.04608,
+        0.87975
+      ],
+      "distancia_eje65_m": 8.44981,
+      "distancia_actores_m": 4.97554,
+      "distancia_plantas_DGC_m": 0.13554,
+      "distancia_equipamiento_previo_m": 15.80171,
+      "distancia_mismo_lote_m": 9.60683
+    },
+    "T2": {
+      "triangulos": 880,
+      "area_xy_m2": 0.17473,
+      "margen_caja_z_m": 0.00502,
+      "cota_relativa_al_suelo_min_max_m": [
+        -0.05365,
+        1.20346
+      ],
+      "distancia_eje65_m": 3.18408,
+      "distancia_actores_m": 6.91994,
+      "distancia_plantas_DGC_m": 0.178,
+      "distancia_equipamiento_previo_m": 9.25121,
+      "distancia_mismo_lote_m": 9.60683
+    }
+  },
+  "perfil": {
+    "n": 261,
+    "extremos": [
+      {
+        "m": 0.0,
+        "xyz": [
+          8.72,
+          -44.08,
+          77.5052
+        ],
+        "pendiente_pct": -5.08098,
+        "transversal_pct": 1.91629
+      },
+      {
+        "m": 65.0,
+        "xyz": [
+          51.3625,
+          -5.58285,
+          78.72397
+        ],
+        "pendiente_pct": -7.40747,
+        "transversal_pct": -4.93078
+      }
+    ],
+    "cota_min_max": [
+      {
+        "m": 10.25,
+        "xyz": [
+          18.91517,
+          -43.40898,
+          77.29
+        ],
+        "pendiente_pct": -0.6351,
+        "transversal_pct": 0.27797
+      },
+      {
+        "m": 56.0,
+        "xyz": [
+          51.84017,
+          -14.499,
+          79.03359
+        ],
+        "pendiente_pct": 0.73297,
+        "transversal_pct": -2.51623
+      }
+    ],
+    "pendiente_min_max": [
+      {
+        "m": 65.0,
+        "xyz": [
+          51.3625,
+          -5.58285,
+          78.72397
+        ],
+        "pendiente_pct": -7.40747,
+        "transversal_pct": -4.93078
+      },
+      {
+        "m": 45.75,
+        "xyz": [
+          47.52475,
+          -23.67666,
+          78.48053
+        ],
+        "pendiente_pct": 8.36931,
+        "transversal_pct": -6.19218
+      }
+    ],
+    "peralte_min_max": [
+      {
+        "m": 44.5,
+        "xyz": [
+          46.76399,
+          -24.66849,
+          78.36493
+        ],
+        "pendiente_pct": 7.25504,
+        "transversal_pct": -11.30901
+      },
+      {
+        "m": 0.25,
+        "xyz": [
+          8.96977,
+          -44.09083,
+          77.49
+        ],
+        "pendiente_pct": -5.11625,
+        "transversal_pct": 2.20583
+      }
+    ],
+    "max_dist_suelo_eje_izq_der_m": [
+      0.455,
+      1.029,
+      0.743
+    ],
+    "nodos_sin_punto_a_50cm_eje_izq_der": [
+      0,
+      42,
+      6
+    ],
+    "metodo": "Cada 25 cm sobre el eje blanco OSM. Pendiente en 2 m salvo extremos. Desnivel transversal de izquierda menos derecha con 1,80 m de ancho según el sentido de ida. Distancia en planta al retorno clasificado como suelo más próximo del mismo vuelo."
+  },
+  "nodos_osm": [
+    {
+      "id": 1733125843,
+      "fecha": "2025-10-10",
+      "xy": [
+        13.935,
+        -36.907
+      ],
+      "tipo": {
+        "amenity": "telephone"
+      },
+      "distancia_a_eje_m": 7.05874,
+      "parte_proxima": 541,
+      "distancia_dgc_m": 0.0,
+      "retornos_h_018_3m_radio_080m": 0
+    },
+    {
+      "id": 1733126244,
+      "fecha": "2021-07-15",
+      "xy": [
+        17.193,
+        -48.382
+      ],
+      "tipo": {
+        "amenity": "recycling"
+      },
+      "distancia_a_eje_m": 4.69891,
+      "parte_proxima": 549,
+      "distancia_dgc_m": 4.09737,
+      "retornos_h_018_3m_radio_080m": 0
+    },
+    {
+      "id": 5083441221,
+      "fecha": "2022-05-06",
+      "xy": [
+        25.936,
+        -37.522
+      ],
+      "tipo": {
+        "tourism": "information"
+      },
+      "distancia_a_eje_m": 2.96522,
+      "parte_proxima": 541,
+      "distancia_dgc_m": 6.47783,
+      "retornos_h_018_3m_radio_080m": 0
+    },
+    {
+      "id": 7714144586,
+      "fecha": "2020-07-14",
+      "xy": [
+        7.039,
+        -51.014
+      ],
+      "tipo": {
+        "tourism": "viewpoint"
+      },
+      "distancia_a_eje_m": 7.13485,
+      "parte_proxima": 543,
+      "distancia_dgc_m": 9.04534,
+      "retornos_h_018_3m_radio_080m": 8
+    },
+    {
+      "id": 13276145340,
+      "fecha": "2025-11-02",
+      "xy": [
+        26.086,
+        -45.439
+      ],
+      "tipo": {
+        "highway": "bus_stop"
+      },
+      "distancia_a_eje_m": 4.25944,
+      "parte_proxima": 550,
+      "distancia_dgc_m": 4.2469,
+      "retornos_h_018_3m_radio_080m": 0
+    },
+    {
+      "id": 13276145342,
+      "fecha": "2025-11-02",
+      "xy": [
+        21.744,
+        -38.229
+      ],
+      "tipo": {
+        "highway": "bus_stop"
+      },
+      "distancia_a_eje_m": 4.11242,
+      "parte_proxima": 541,
+      "distancia_dgc_m": 4.16718,
+      "retornos_h_018_3m_radio_080m": 0
+    },
+    {
+      "id": 13276145387,
+      "fecha": "2025-11-02",
+      "xy": [
+        32.213,
+        -46.569
+      ],
+      "tipo": {
+        "amenity": "drinking_water"
+      },
+      "distancia_a_eje_m": 7.97318,
+      "parte_proxima": 551,
+      "distancia_dgc_m": 0.39862,
+      "retornos_h_018_3m_radio_080m": 2
+    }
+  ],
+  "trigo8": {
+    "via_peatonal": 292739242,
+    "fecha_osm": "2025-11-02",
+    "n": 14,
+    "area_casco_convexo_m2": 1.33438,
+    "anillo_xy_m": [
+      [
+        41.551,
+        -36.742
+      ],
+      [
+        41.37,
+        -36.673
+      ],
+      [
+        41.326,
+        -36.154
+      ],
+      [
+        41.505,
+        -35.888
+      ],
+      [
+        43.049,
+        -35.099
+      ],
+      [
+        42.999,
+        -35.303
+      ],
+      [
+        42.825,
+        -35.814
+      ],
+      [
+        42.108,
+        -36.607
+      ],
+      [
+        41.551,
+        -36.742
+      ]
+    ],
+    "z_min_max_m": [
+      77.998,
+      78.81
+    ],
+    "h_relativa_suelo_min_max_m": [
+      0.41004,
+      1.91294
+    ],
+    "longitud_cruce_OSM_m": 1.06282,
+    "cruce_xy_m": [
+      [
+        41.378,
+        -36.076
+      ],
+      [
+        42.426,
+        -36.255
+      ]
+    ],
+    "distancia_ruta_principal_m": 3.59912,
+    "distancia_elemento_lote_m": 8.17529,
+    "reserva": "Interpretable como peto y remate de un cambio de cota. Revisar la sección y el paso de la vía peatonal. El envolvente convexo incluye huecos sin medir. No es una huella ni un obstáculo jugable."
+  },
+  "credito": "© OpenStreetMap contributors · ODbL 1.0. PNOA, Catastro y créditos completos en Espacio_publico.md y Docs/Fuentes.md."
+}

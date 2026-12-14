@@ -1,0 +1,136 @@
+{
+  "control_aplicado": "69cdb4a98c2e1ea57d952afdcec3005270aef85e129510fc2352375d5f1807b9",
+  "sha256_glb_de_prueba": "1c8230ac7ca0dedb9e2b684e2ec390a38716085103f31d59e92308b7b6bd9b86",
+  "procedimiento": "Comparación del primer impacto opaco frente a Geometria/Presencia sin alterar archivos de producción. Solo cambian los triángulos de Encuentro_Trigo7. Cámara 56 grados de campo vertical. Máscaras de la geometría, sin actores, vegetación, coches ni transparencias. La cobertura no estima el parecido.",
+  "vistas": [
+    {
+      "vista": "Banco_carcel",
+      "ancho_px": 720,
+      "alto_px": 405,
+      "visible_T7_pct": 0.0,
+      "visible_T8_pct": 0.0,
+      "paños": {}
+    },
+    {
+      "vista": "Calle",
+      "ancho_px": 720,
+      "alto_px": 405,
+      "visible_T7_pct": 22.87449,
+      "visible_T8_pct": 19.96879,
+      "paños": {
+        "F0542-00-030": {
+          "encuadre_anterior_pct": 22.66324,
+          "remanente_pct": 0.0,
+          "cubierto_de_ese_paño_pct": 100.0
+        },
+        "F0747-00-000": {
+          "encuadre_anterior_pct": 17.59088,
+          "remanente_pct": 0.05007,
+          "cubierto_de_ese_paño_pct": 99.7154
+        },
+        "F0748-00-008": {
+          "encuadre_anterior_pct": 2.42798,
+          "remanente_pct": 0.0,
+          "cubierto_de_ese_paño_pct": 100.0
+        }
+      }
+    },
+    {
+      "vista": "Calle",
+      "ancho_px": 1440,
+      "alto_px": 810,
+      "visible_T7_pct": 22.87663,
+      "visible_T8_pct": 19.96905,
+      "paños": {
+        "F0542-00-030": {
+          "encuadre_anterior_pct": 22.66341,
+          "remanente_pct": 0.0,
+          "cubierto_de_ese_paño_pct": 100.0
+        },
+        "F0747-00-000": {
+          "encuadre_anterior_pct": 17.58925,
+          "remanente_pct": 0.05024,
+          "cubierto_de_ese_paño_pct": 99.7144
+        },
+        "F0748-00-008": {
+          "encuadre_anterior_pct": 2.43004,
+          "remanente_pct": 0.0,
+          "cubierto_de_ese_paño_pct": 100.0
+        }
+      }
+    },
+    {
+      "vista": "I01",
+      "ancho_px": 320,
+      "alto_px": 180,
+      "visible_T7_pct": 0.06944,
+      "visible_T8_pct": 0.9566,
+      "paños": {
+        "F0747-00-000": {
+          "encuadre_anterior_pct": 0.47569,
+          "remanente_pct": 0.0,
+          "cubierto_de_ese_paño_pct": 100.0
+        },
+        "F0748-00-008": {
+          "encuadre_anterior_pct": 0.4566,
+          "remanente_pct": 0.0,
+          "cubierto_de_ese_paño_pct": 100.0
+        },
+        "F0541-00-000": {
+          "encuadre_anterior_pct": 6.88715,
+          "remanente_pct": 6.88715,
+          "cubierto_de_ese_paño_pct": 0.0
+        },
+        "F0549-00-001": {
+          "encuadre_anterior_pct": 13.79861,
+          "remanente_pct": 13.79861,
+          "cubierto_de_ese_paño_pct": 0.0
+        }
+      }
+    },
+    {
+      "vista": "I15",
+      "ancho_px": 320,
+      "alto_px": 180,
+      "visible_T7_pct": 23.46181,
+      "visible_T8_pct": 17.07292,
+      "paños": {
+        "F0542-00-030": {
+          "encuadre_anterior_pct": 23.06424,
+          "remanente_pct": 0.0,
+          "cubierto_de_ese_paño_pct": 100.0
+        },
+        "F0747-00-000": {
+          "encuadre_anterior_pct": 7.28646,
+          "remanente_pct": 0.01736,
+          "cubierto_de_ese_paño_pct": 99.7617
+        },
+        "F0748-00-008": {
+          "encuadre_anterior_pct": 9.68576,
+          "remanente_pct": 0.0,
+          "cubierto_de_ese_paño_pct": 100.0
+        }
+      }
+    },
+    {
+      "vista": "V22",
+      "ancho_px": 320,
+      "alto_px": 180,
+      "visible_T7_pct": 27.11632,
+      "visible_T8_pct": 0.10764,
+      "paños": {
+        "F0542-00-030": {
+          "encuadre_anterior_pct": 26.58854,
+          "remanente_pct": 0.0,
+          "cubierto_de_ese_paño_pct": 100.0
+        }
+      }
+    }
+  ],
+  "muestreo": {
+    "referencia": "Cámaras de ida y vuelta, cada 2 m y extremos. Radio de interés 9 m. Prueba discreta, no certifica el despeje de un avatar ni sustituye un recorrido con colisiones.",
+    "n_camaras": 62,
+    "n_cercanas": 36,
+    "minima_distancia_camara_m": 3.23454
+  }
+}

@@ -1,0 +1,134 @@
+{
+ "estado": "Comprobación del tramado de firme",
+ "verificados": 25,
+ "superficie": 2348.5909645600004,
+ "muestras": 340925,
+ "max_z": 0.00000865,
+ "max_dif_z": 0.00000699,
+ "max_perimetro": 0.0000069,
+ "normales_interiores": 3770,
+ "estres": [
+  {
+   "nombre": "caja",
+   "signo": 1,
+   "caras": 8,
+   "area": 1,
+   "alternativos": 0,
+   "excesoArea": 0,
+   "excesoPerimetro": 0
+  },
+  {
+   "nombre": "caja",
+   "signo": -1,
+   "caras": 8,
+   "area": 1,
+   "alternativos": 0,
+   "excesoArea": 0,
+   "excesoPerimetro": 0
+  },
+  {
+   "nombre": "concava",
+   "signo": 1,
+   "caras": 14,
+   "area": 0.2547,
+   "alternativos": 0,
+   "excesoArea": 0,
+   "excesoPerimetro": -0.00000488
+  },
+  {
+   "nombre": "concava",
+   "signo": -1,
+   "caras": 14,
+   "area": 0.2547,
+   "alternativos": 0,
+   "excesoArea": 0,
+   "excesoPerimetro": -0.00000488
+  },
+  {
+   "nombre": "discontinua",
+   "signo": 1,
+   "caras": 14,
+   "area": 0.0798,
+   "alternativos": 0,
+   "excesoArea": 0,
+   "excesoPerimetro": -0.00000183
+  },
+  {
+   "nombre": "discontinua",
+   "signo": -1,
+   "caras": 14,
+   "area": 0.0798,
+   "alternativos": 0,
+   "excesoArea": 0,
+   "excesoPerimetro": -0.00000183
+  },
+  {
+   "nombre": "aguja",
+   "signo": 1,
+   "caras": 9,
+   "area": 0.02,
+   "alternativos": 0,
+   "excesoArea": 0,
+   "excesoPerimetro": -1.3e-7
+  },
+  {
+   "nombre": "aguja",
+   "signo": -1,
+   "caras": 9,
+   "area": 0.02,
+   "alternativos": 0,
+   "excesoArea": 0,
+   "excesoPerimetro": -1.3e-7
+  },
+  {
+   "nombre": "cruz",
+   "signo": 1,
+   "caras": 20,
+   "area": 0.64,
+   "alternativos": 0,
+   "excesoArea": 0,
+   "excesoPerimetro": 0
+  },
+  {
+   "nombre": "cruz",
+   "signo": -1,
+   "caras": 20,
+   "area": 0.64,
+   "alternativos": 0,
+   "excesoArea": 0,
+   "excesoPerimetro": 0
+  },
+  {
+   "nombre": "escalera",
+   "signo": 1,
+   "caras": 12,
+   "area": 1.5,
+   "alternativos": 0,
+   "excesoArea": 0,
+   "excesoPerimetro": 0
+  },
+  {
+   "nombre": "escalera",
+   "signo": -1,
+   "caras": 12,
+   "area": 1.5,
+   "alternativos": 0,
+   "excesoArea": 0,
+   "excesoPerimetro": 0
+  }
+ ],
+ "sha": {
+  "tramado.js": "cf35ab9c44d4abd905023bbb8ec2307bf3e9f39fa981175ed1d9a0959946f883",
+  "Referencia.js.txt": "c3a727867f51142f2c44827a58f36257549be0b93661376864497f22f3162f28",
+  "control.mjs": "fb0e31bbc1f851fd442648e676880bb95abc5542b1a8632f16a40f4ba86316e1",
+  "mallas.mjs": "fffaa3a61a0f9ec7144aac0f9fc7cd547796fd80e0dfcff7a92ce5bfdac04423",
+  "borde.mjs": "8a6505b986f6cee42f29c2571a1c82ed4e522f6a3a08517722f35d8fa27d4a30",
+  "medir.mjs": "826bd340a730f03d4f7f2b4d981896f09c729be4b9c5d4e38e723a2211dd8dd1",
+  "normales.mjs": "ab9d901335ad7b8aeaef029dd8c54d1f1fa26953a8d0c8404998dadc054b8f50",
+  "tiempos.mjs": "3635a9af644c20ed17b639581106144e5cd4f591e5b2712b7d56054eac4565ea",
+  "Bordes.json": "ca094947b4d46976625d4cd0a52dd0ddcfb48c91fb9824c0d14eff12939de5ba",
+  "Muestras.json": "5a16707764d66fa9941c6378296c7ba1cb7280ce12cc5d6f2adadc8be169d172",
+  "Normales.json": "26df8dd8f782a803dcfeb973ad39893560fc458f6bb60d76283b2029b8fec87f",
+  "Tiempos.json": "e3ea22381af9b625b840a02d1dbbf7f7b863749a52fcfe94950b012a890323fe"
+ }
+}

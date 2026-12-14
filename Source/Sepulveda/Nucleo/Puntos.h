@@ -1,6 +1,7 @@
 #pragma once
 #include "Guardar.h"
 #include "Malla.h"
+#include "Convivencia.h"
 
 namespace Sep
 {
@@ -11,13 +12,16 @@ namespace Sep
         Estado Caso;
         SepGeo::Posicion Pie{}, Animal{};
         bool Laboratorio=false;
+        std::array<SepCalle::Caminante,3> EnCalle{}; // Lope, vecino y vecina.
         double Rumbo=0, Mirada=0, Inclinacion=0, Distancia=0, GiroMula=0, Fraccion=0, Tiempo=0;
     };
 
     inline bool LeerPunto(const std::uint8_t* P, std::size_t Bytes, int Seleccion, PuntoControl& Destino)
     {
         using SepGeo::Escalar;
-        if (!P || Bytes<12 || std::memcmp(P,"PUN1",4) ||
+        if (!P || Bytes<12) return false;
+        const bool Viajeros=std::memcmp(P,"PUN2",4)==0;
+        if ((!Viajeros && std::memcmp(P,"PUN1",4)) ||
             Escalar<std::int32_t>(P+4)!=VersionPartida || Escalar<std::int32_t>(P+8)!=9 ||
             Seleccion<1 || Seleccion>9) return false;
         P+=12;
@@ -52,6 +56,30 @@ namespace Sep
                 C.Tiempo<0 || C.Tiempo>86400 || std::abs(C.Inclinacion)>1.4) return false;
             P+=56;
             Bytes-=56;
+            if (Viajeros)
+            {
+                if (Bytes<60) return false;
+                for (int J=0;J<3;++J)
+                {
+                    const auto Presente=Escalar<std::uint32_t>(P);
+                    const double X=Escalar<float>(P+4),Y=Escalar<float>(P+8);
+                    const double A=Escalar<float>(P+12),V=Escalar<float>(P+16);
+                    P+=20;
+                    Bytes-=20;
+                    if (!Presente)
+                    {
+                        if (X!=0. || Y!=0. || A!=0. || V!=0.) return false;
+                        continue;
+                    }
+                    if (Presente!=1 || (!J && !C.Laboratorio) || !(std::abs(X)<150. && std::abs(Y)<150.) ||
+                        !(std::abs(A)<3.15 && V>=0. && V<=9.)) return false;
+                    const auto Pie=SepGeo::Unreal(X,Y,0.);
+                    if (SepCalle::Dist(Pie,C.Pie)<53.1 || SepCalle::Dist(Pie,C.Animal)<82.6) return false;
+                    for (int K=0;K<J;++K)
+                        if (C.EnCalle[K].Presente && SepCalle::Dist(Pie,C.EnCalle[K].Pos)<51.3) return false;
+                    C.EnCalle[J]={Pie,A,V*100.,true};
+                }
+            }
             Registro Ref{};
             const auto Esperados=Ref.size()*sizeof(std::int32_t);
             if (Bytes<16*std::size_t(Pasos)+Esperados) return false;

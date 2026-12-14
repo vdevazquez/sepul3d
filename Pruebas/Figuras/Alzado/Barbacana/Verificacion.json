@@ -1,0 +1,205 @@
+{
+  "pagina": "00fe0a0a6213d2e529879f7b3500e9ea427754001ba342817345b0bc17198562",
+  "pruebas": [
+    {
+      "vel": "0 km/h",
+      "marcas": [
+        "4,26 × 1,86 m",
+        "4,19 × 1,94 m"
+      ],
+      "ancho": 1180,
+      "fotos": 2,
+      "puntos": 174,
+      "fondo": "2025"
+    },
+    {
+      "vel": "15 km/h",
+      "marcas": [
+        "4,39 × 1,86 m",
+        "4,29 × 1,94 m"
+      ],
+      "ancho": 1180,
+      "fotos": 2,
+      "puntos": 174,
+      "fondo": "2025"
+    },
+    {
+      "vel": "30 km/h",
+      "marcas": [
+        "4,52 × 1,86 m",
+        "4,39 × 1,95 m"
+      ],
+      "ancho": 1180,
+      "fotos": 2,
+      "puntos": 174,
+      "fondo": "2025"
+    },
+    {
+      "vel": "0 km/h",
+      "marcas": [
+        "4,26 × 1,86 m",
+        "4,19 × 1,94 m"
+      ],
+      "ancho": 1180,
+      "fotos": 2,
+      "puntos": 174,
+      "fondo": "2023"
+    },
+    {
+      "vel": "15 km/h",
+      "marcas": [
+        "4,39 × 1,86 m",
+        "4,29 × 1,94 m"
+      ],
+      "ancho": 1180,
+      "fotos": 2,
+      "puntos": 174,
+      "fondo": "2023"
+    },
+    {
+      "vel": "30 km/h",
+      "marcas": [
+        "4,52 × 1,86 m",
+        "4,39 × 1,95 m"
+      ],
+      "ancho": 1180,
+      "fotos": 2,
+      "puntos": 174,
+      "fondo": "2023"
+    },
+    {
+      "vel": "0 km/h",
+      "marcas": [
+        "4,26 × 1,86 m",
+        "4,19 × 1,94 m"
+      ],
+      "ancho": 1180,
+      "fotos": 0,
+      "puntos": 174,
+      "fondo": "0"
+    },
+    {
+      "vel": "15 km/h",
+      "marcas": [
+        "4,39 × 1,86 m",
+        "4,29 × 1,94 m"
+      ],
+      "ancho": 1180,
+      "fotos": 0,
+      "puntos": 174,
+      "fondo": "0"
+    },
+    {
+      "vel": "30 km/h",
+      "marcas": [
+        "4,52 × 1,86 m",
+        "4,39 × 1,95 m"
+      ],
+      "ancho": 1180,
+      "fotos": 0,
+      "puntos": 174,
+      "fondo": "0"
+    },
+    {
+      "vel": "0 km/h",
+      "marcas": [
+        "4,26 × 1,86 m",
+        "4,19 × 1,94 m"
+      ],
+      "ancho": 390,
+      "fotos": 2,
+      "puntos": 174,
+      "fondo": "2025"
+    },
+    {
+      "vel": "15 km/h",
+      "marcas": [
+        "4,39 × 1,86 m",
+        "4,29 × 1,94 m"
+      ],
+      "ancho": 390,
+      "fotos": 2,
+      "puntos": 174,
+      "fondo": "2025"
+    },
+    {
+      "vel": "30 km/h",
+      "marcas": [
+        "4,52 × 1,86 m",
+        "4,39 × 1,95 m"
+      ],
+      "ancho": 390,
+      "fotos": 2,
+      "puntos": 174,
+      "fondo": "2025"
+    },
+    {
+      "vel": "0 km/h",
+      "marcas": [
+        "4,26 × 1,86 m",
+        "4,19 × 1,94 m"
+      ],
+      "ancho": 390,
+      "fotos": 2,
+      "puntos": 174,
+      "fondo": "2023"
+    },
+    {
+      "vel": "15 km/h",
+      "marcas": [
+        "4,39 × 1,86 m",
+        "4,29 × 1,94 m"
+      ],
+      "ancho": 390,
+      "fotos": 2,
+      "puntos": 174,
+      "fondo": "2023"
+    },
+    {
+      "vel": "30 km/h",
+      "marcas": [
+        "4,52 × 1,86 m",
+        "4,39 × 1,95 m"
+      ],
+      "ancho": 390,
+      "fotos": 2,
+      "puntos": 174,
+      "fondo": "2023"
+    },
+    {
+      "vel": "0 km/h",
+      "marcas": [
+        "4,26 × 1,86 m",
+        "4,19 × 1,94 m"
+      ],
+      "ancho": 390,
+      "fotos": 0,
+      "puntos": 174,
+      "fondo": "0"
+    },
+    {
+      "vel": "15 km/h",
+      "marcas": [
+        "4,39 × 1,86 m",
+        "4,29 × 1,94 m"
+      ],
+      "ancho": 390,
+      "fotos": 0,
+      "puntos": 174,
+      "fondo": "0"
+    },
+    {
+      "vel": "30 km/h",
+      "marcas": [
+        "4,52 × 1,86 m",
+        "4,39 × 1,95 m"
+      ],
+      "ancho": 390,
+      "fotos": 0,
+      "puntos": 174,
+      "fondo": "0"
+    }
+  ],
+  "errores": [],
+  "captura": "356a225b094056a9541d942875ef0eed4485f49ae9823993819331ea60f9cdfb"
+}

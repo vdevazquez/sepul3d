@@ -1,0 +1,62 @@
+{
+  "cartografia": {
+    "superficie_m2": 3995000.0,
+    "union_etrs89_30n": [
+      436140.573,
+      4572021.044
+    ],
+    "union_local_en": [
+      -1109.427,
+      -28.956
+    ],
+    "oeste_del_marco_m": 359.427,
+    "hitos": 8,
+    "capas_actuales": [
+      "picota",
+      "union",
+      "villa",
+      "caslilla",
+      "duraton"
+    ]
+  },
+  "lector": {
+    "signatura": "U/Bc Ms 158",
+    "folios": [
+      "07r",
+      "11r",
+      "20v"
+    ],
+    "pasajes": [
+      35,
+      49,
+      98,
+      99
+    ]
+  },
+  "rutas": 130,
+  "acciones": 2246,
+  "pruebas_navegador": 14,
+  "mando": "Gamepad API estándar simulada en Chromium. No se conectó un dispositivo físico.",
+  "firmas": {
+    "Agua_OSM.json": "1d4a6c7197ea80e386f5b0f398c33c64ab71ca78e5a0cc71a42aa9f5d062ea9d",
+    "Albas.json": "4e53da6270d1b50a54136ea802a17a1fcadb9c17d004634b84bb374e514e44fb",
+    "Cuaderno.html": "08d5c8d4386868ccc80eb4a4929285231e4b61dc15fec2288420285254947507",
+    "Cuaderno.html.in": "c9655923036cf771ba08be44e3cd8b8a58ec7703a47a856accfd60d572578100",
+    "Fuentes.json": "2f572da5c12d349aeace4bfc7c57b8a492997ba3e08e20bd2014834ddfd51116",
+    "Hitos.json": "2376a51942af26c48bd7ec0e3644281a8d3d8331c09c84d449debc25f945c89f",
+    "Manuscrito/Lector.html": "9faa148ae4800bd6625ebcb6f055bc06baf90340f9e1c9d542534943e0702fb1",
+    "Manuscrito/Lector.html.in": "96c9ec60a2d0b2ff232c6992c442f8a7728d3c82ba3929018056b6dfdd68d562",
+    "Manuscrito/Ms158_07r.jpg": "0280c168764480c4dd085cc6840864de81664e94a5535ba5105e66b167414f55",
+    "Manuscrito/Ms158_11r.jpg": "fafed1e0d78f3d0c032f51432a4a0af272d19e50f66b6a77ed310dddf1e5cce0",
+    "Manuscrito/Ms158_20v.jpg": "c474f599efb328fc407e039fcb90c005c80ef75e267c4712e14d55bcb3cfb688",
+    "Manuscrito/Pasajes.json": "1f9d3402e872f30040477d2b6d91ec62c48fd39aef8b2b34b3f7d759e3744bd1",
+    "Manuscrito/Procedencia.json": "5b3d9aa470c8e4a88ec5a8d14d72171ae807b79a19693f5b49181f664062c595",
+    "Manuscrito/extraer.py": "fbd944f38bc4b6bab48d73891c7d63243c9544f1d9885b3f977b3793febaea2a",
+    "Manuscrito/publicar.py": "392303336782c67cc227f7efa8d25ec0f35cf5c75ca07ed86c720619d100d005",
+    "Relieve_MDT25.json": "9d7cc454f349258f32502d56d63e92cff94bd58a50c3bd0b4bb2c8b184788468",
+    "cartografia.py": "4bbf88cf064f79bc9d433667b6374e8b6892beeb66bbae65a044bbe45a4d96c7",
+    "coloma.mjs": "4757b5b25533b287a8cbe6ee3c5139d034f1d865714010a522509d096c7815a0",
+    "compilar.py": "e6a7e7c0f066778aa93270c458bc3c2761633ec41a26c3bf128fb6a196ed3494",
+    "interfaz.js": "eee139bd67ffc22c86ea6df6d347f65b0f263b9f4fae409bd4ba063d15703712"
+  }
+}

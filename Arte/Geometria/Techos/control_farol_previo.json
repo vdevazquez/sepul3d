@@ -1,0 +1,28 @@
+{
+  "modelo_sha256": "37d075f38230b362eb1006ede9e84fcb6492c7b68622df57842b47db3fabb9d9",
+  "prueba": {
+    "osm": 1080409811,
+    "muestras": 580,
+    "impactos_2_13_m": 12,
+    "primer_impacto": [
+      19.79,
+      -23.3519,
+      -38.2871,
+      77.1485,
+      0.0275,
+      "Ensayo · Bajada_ensayo · Metal",
+      1.8415
+    ],
+    "minimo": [
+      19.95,
+      -23.5018,
+      -38.3429,
+      77.1616,
+      0.0007,
+      "Ensayo · Bajada_ensayo · Cristal",
+      1.6544
+    ],
+    "aviso": "Control provisional sobre suelo interpolado. El túnel 1080409812 queda excluido. No garantiza una conexión accesible."
+  },
+  "referencia": "Con el farol visible. Desde entonces se reserva en la colección oculta 03 del modelo Bajada_ensayo.blend. Pendiente de levantar el nivel real y comprobar la altura desde la acera inferior."
+}

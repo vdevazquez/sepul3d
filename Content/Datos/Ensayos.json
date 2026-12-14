@@ -1,28 +1,28 @@
 {
   "descripcion": "Ensayo únicamente visual, con colisiones independientes. ENU local en metros, normal ENU, UV, RGB lineal normalizado.",
-  "sha256": "ab27fa5a4916cc353ae6e84e15fccacd57c69463e2ec38722f94cdef1db41d3e",
-  "suelo_sha256": "2854263d525eae95228fce7cd4819b48023db3e054a1a74e736ae111c94ab9d7",
+  "sha256": "a33b698e008f092818d51248549a760b947be2ac9ebcc0653cbcfec695edb515",
+  "suelo_sha256": "6e27eab72dc4c88cae7b9d4fc13fa7200ec1d586fee14f4e99e6b6c73fb74138",
   "fuentes": [
     {
       "parte": 591,
       "archivo": "Arte/Geometria/Azogue_ensayo.glb",
-      "sha256": "7d7bb9da7ab0f9f156d1ce87baeab3ad53089ad6888c57863bcdc3234d8f83be",
-      "vertices": 30156,
-      "triangulos": 15380,
+      "sha256": "9c7cba6d39e905bbb460581e87ec5e00dd5054d0cd28f0bf23dfcbaaf352fe14",
+      "vertices": 46932,
+      "triangulos": 25492,
       "materiales": [
         "Piedra · Azogue_ensayo",
         "Madera · Azogue_ensayo",
-        "Cristal · Azogue_ensayo",
         "Metal · Azogue_ensayo",
+        "Cristal · Azogue_ensayo",
         "Teja · Azogue_ensayo"
       ],
       "minimo_ENU_m": [
         -4.1725009977817535,
-        71.73384857177734,
+        71.7283706665039,
         75.80000305175781
       ],
       "maximo_ENU_m": [
-        3.1361111104488373,
+        3.4661684930324554,
         78.15290832519531,
         89.07186126708984
       ]
@@ -30,9 +30,9 @@
     {
       "parte": 540,
       "archivo": "Arte/Geometria/Castillo_ensayo.glb",
-      "sha256": "1086332e1b25afde500c6b3ca21036ae04a44808cdf18d469f531a8654ed4710",
-      "vertices": 92410,
-      "triangulos": 46656,
+      "sha256": "9c926dcf2110e9f785a242827404c812ed8234838b48b14817bbc726d9a1f93a",
+      "vertices": 124560,
+      "triangulos": 56732,
       "materiales": [
         "Piedra · Castillo_ensayo",
         "Madera · Castillo_ensayo",
@@ -40,25 +40,27 @@
         "Metal · Castillo_ensayo",
         "Teja · Castillo_ensayo",
         "Vegetación · Castillo_ensayo",
-        "Esmalte · Castillo_ensayo"
+        "Esmalte · Castillo_ensayo",
+        "Mampostería · Castillo_ensayo",
+        "Mampostería clara · Castillo_ensayo"
       ],
       "minimo_ENU_m": [
         15.950000762939453,
-        -28.49081039428711,
-        77.16999816894531
+        -28.88088607788086,
+        76.87999725341797
       ],
       "maximo_ENU_m": [
         51.39159393310547,
         1.6499996185302734,
-        103.88300323486328
+        103.77100372314453
       ]
     },
     {
       "parte": 586,
       "archivo": "Arte/Referencias/Museo_ensayo.glb",
-      "sha256": "6df9edb665a0200e2921c29feb18921417c5100e1748b444fd7ff81fc3b8053e",
-      "vertices": 50946,
-      "triangulos": 26796,
+      "sha256": "18ac813b2b6d77dac9e9f85b0e069dd74949918ef89c65022838d4890daa2f06",
+      "vertices": 51210,
+      "triangulos": 26932,
       "materiales": [
         "Piedra · Museo_ensayo",
         "Cristal · Museo_ensayo",
@@ -100,14 +102,24 @@
         -67.8197250366211,
         67.24510192871094,
         136.1719970703125
-      ]
+      ],
+      "sustituye_visual": [
+        394,
+        395,
+        396
+      ],
+      "sobre_parte": [],
+      "ficha_sha256": "fad966fcf5018149d17b370763ef3fc76125342e5b42f75ca11f0dba71a1a08a",
+      "mobiliario": "Arte/Referencias/mobiliario_salvador.json",
+      "mobiliario_sha256": "18abe33cf214ec88d5b3a66b99fd95a38872d0eb67fa3a74a4ec73469540c79a",
+      "objetos": 2
     },
     {
       "parte": 551,
       "archivo": "Arte/Referencias/Trigo_ensayo.glb",
-      "sha256": "6d426ba0f873b4b9812f802baaf6a2219935b134d2573b5181802cf19648f4ee",
-      "vertices": 57534,
-      "triangulos": 30536,
+      "sha256": "f5887aa4de14fe8668f19bf6c8420a45782a245cb3e4049b4a4eee7f1a227aa6",
+      "vertices": 73416,
+      "triangulos": 38984,
       "materiales": [
         "Piedra · Trigo_ensayo",
         "Teja · Trigo_ensayo",
@@ -155,11 +167,12 @@
     {
       "parte": 2007,
       "archivo": "Arte/Geometria/Carcel_ensayo.glb",
-      "sha256": "5621bece8bfd937067dba5708ebd8dca6be983d0a47dfee3337b95937d2ab8f9",
-      "vertices": 86508,
-      "triangulos": 44816,
+      "sha256": "e051080cec7032480e0c3c760289f077e83e87cf76b23340ebe388bbedb2c19a",
+      "vertices": 67116,
+      "triangulos": 34964,
       "materiales": [
         "Piedra · Carcel_ensayo",
+        "Mampostería clara · Carcel_ensayo",
         "Madera · Carcel_ensayo",
         "Metal · Carcel_ensayo",
         "Teja · Carcel_ensayo",
@@ -249,11 +262,38 @@
       ]
     },
     {
+      "parte": 2009,
+      "archivo": "Arte/Subida/Frentes/Bordes/Copas/Curva/Ramaje_UE.glb",
+      "sha256": "3b6b5ed7a59fa04d6b8368006b2560b57d6c53742a9c7c6d54cdaa472fee522e",
+      "vertices": 142336,
+      "triangulos": 51792,
+      "materiales": [
+        "Ramaje · Madera",
+        "Ramaje · Ramillas",
+        "Ramaje · Ramillas"
+      ],
+      "minimo_ENU_m": [
+        -35.18675231933594,
+        21.11273956298828,
+        97.32476806640625
+      ],
+      "maximo_ENU_m": [
+        -14.751336097717285,
+        28.832252502441406,
+        105.46470642089844
+      ],
+      "sobre_parte": [
+        506,
+        507
+      ],
+      "ficha_sha256": "68eb35318a5c0e6bc79a6b9c52694c8aa92d5363444ac903d227efd06f500de9"
+    },
+    {
       "parte": 2005,
       "archivo": "Pruebas/Figuras/Alzado/Vehiculos.glb",
-      "sha256": "3cb9bd11e7a51cf7ae19a6b73485c947a3d3c20d54443d981e8886aaa83729fe",
-      "vertices": 18312,
-      "triangulos": 12324,
+      "sha256": "502839992b1afc5b3610a4794ff9bc760eb3c68d826968c861b6f962a9ad2011",
+      "vertices": 18600,
+      "triangulos": 12468,
       "materiales": [
         "Color_Vertice_Vehiculos_P23-V01",
         "Color_Vertice_Vehiculos_P23-V02",
@@ -261,12 +301,12 @@
       ],
       "minimo_ENU_m": [
         75.34419250488281,
-        -40.38564682006836,
+        -40.40740966796875,
         79.06904602050781
       ],
       "maximo_ENU_m": [
         82.74817657470703,
-        -32.64399337768555,
+        -32.62207794189453,
         80.66486358642578
       ],
       "objetos": 3,
@@ -279,9 +319,9 @@
     {
       "parte": 2001,
       "archivo": "Arte/Geometria/Techos/Casco_2025.glb",
-      "sha256": "8ef0fc923cf62c73ae694c8ce77d25b30494d7fcadebae595609dad9b673a117",
-      "vertices": 49522,
-      "triangulos": 28860,
+      "sha256": "cd0b4107eafc5795fbedf6d1d589e161c45d65b4bd3b82556f18f74b4b6faa06",
+      "vertices": 48933,
+      "triangulos": 28516,
       "materiales": [
         "Cubiertas de ensayo y volumen neutro",
         "Cubiertas de ensayo y volumen neutro",
@@ -328,9 +368,9 @@
     {
       "parte": 2002,
       "archivo": "Arte/Geometria/Norte_ensayo.glb",
-      "sha256": "48ca9e91aa83f7144b76a5cec376a538ecadee3e4e4f12ab00d478222e9c0ba3",
-      "vertices": 36519,
-      "triangulos": 18480,
+      "sha256": "dafe5bbdf75511dc49379836ca6e62ea582d8654e941f74336b44b8e1faf6554",
+      "vertices": 36927,
+      "triangulos": 18700,
       "materiales": [
         "Piedra · Norte_ensayo",
         "Teja · Norte_ensayo",
@@ -352,26 +392,118 @@
     },
     {
       "parte": 2100,
+      "archivo": "Arte/Geometria/Ala537_ensayo.glb",
+      "sha256": "da07f50ec026be49ff7d583e58ca6b2517edcb59389a9e045f463aaff7b0b73c",
+      "vertices": 15089,
+      "triangulos": 6696,
+      "materiales": [
+        "Piedra · Ala537_ensayo",
+        "Teja · Ala537_ensayo",
+        "Mampostería · Ala537_ensayo"
+      ],
+      "minimo_ENU_m": [
+        29.139999389648438,
+        -3.809999465942383,
+        76.41799926757812
+      ],
+      "maximo_ENU_m": [
+        42.04183578491211,
+        12.877557754516602,
+        94.19541931152344
+      ],
+      "sustituye_visual": [
+        537
+      ],
+      "sobre_parte": [],
+      "ficha_sha256": "f3737676713009d121346308edfb6eba4a5cd154b00f8b81b16b4246a9965f65"
+    },
+    {
+      "parte": 2101,
+      "archivo": "Arte/Geometria/Alfonso_ensayo.glb",
+      "sha256": "233ce3c5d7a56c432ddc18c6283cf012eb6f87b93300fdc2609feaba6927b047",
+      "vertices": 73273,
+      "triangulos": 39772,
+      "materiales": [
+        "Piedra · Alfonso_ensayo",
+        "Teja · Alfonso_ensayo",
+        "Madera · Alfonso_ensayo",
+        "Metal · Alfonso_ensayo",
+        "Cristal · Alfonso_ensayo"
+      ],
+      "minimo_ENU_m": [
+        8.134871482849121,
+        75.35875701904297,
+        74.02799987792969
+      ],
+      "maximo_ENU_m": [
+        22.360000610351562,
+        89.47000122070312,
+        85.89258575439453
+      ],
+      "sustituye_visual": [
+        556
+      ],
+      "sobre_parte": [],
+      "ficha_sha256": "47a2cc86221d053ab5fb7648b3b7a6f4ce9e9978416212b802b67779a73d54b0"
+    },
+    {
+      "parte": 2102,
+      "archivo": "Arte/Geometria/Bajada_ensayo.glb",
+      "sha256": "2bd0ce1e4a5a2fdfee73ded55bb4f1f54a7229391ea0bd09bbda6803c04869e5",
+      "vertices": 42828,
+      "triangulos": 22196,
+      "materiales": [
+        "Piedra · Bajada_ensayo",
+        "Teja · Bajada_ensayo",
+        "Madera · Bajada_ensayo",
+        "Metal · Bajada_ensayo",
+        "Cristal · Bajada_ensayo"
+      ],
+      "minimo_ENU_m": [
+        -31.1200008392334,
+        -40.47042465209961,
+        74.51000213623047
+      ],
+      "maximo_ENU_m": [
+        -5.892311096191406,
+        -28.590606689453125,
+        88.23564910888672
+      ],
+      "sustituye_visual": [
+        491
+      ],
+      "sobre_parte": [
+        492,
+        493
+      ],
+      "ficha_sha256": "b9a6bb5381ddc20ac408833decf62244fd2158f3c8cdd5e8186e0c2cfe1000ca",
+      "mobiliario": "Arte/Geometria/mobiliario_bajada.json",
+      "mobiliario_sha256": "c3e48dfaf3abe5833d01990b7388959470d22096d6555682cde75ebe71751de0",
+      "objetos": 8
+    },
+    {
+      "parte": 2103,
       "archivo": "Arte/Geometria/Barbacana_ensayo.glb",
-      "sha256": "9ac44c698e0b4f84ae30888c243174f27ab15568492bfb6cb394758b07cb610c",
-      "vertices": 103116,
-      "triangulos": 51508,
+      "sha256": "442f6c96e6580afb0bc57031e9cfb101c1d932b25b70d0df167bdd8201a85745",
+      "vertices": 118362,
+      "triangulos": 59284,
       "materiales": [
         "Piedra · Barbacana_ensayo",
         "Teja · Barbacana_ensayo",
         "Madera · Barbacana_ensayo",
         "Metal · Barbacana_ensayo",
         "Cristal · Barbacana_ensayo",
-        "Tejido · Barbacana_ensayo"
+        "Tejido · Barbacana_ensayo",
+        "Mampostería · Barbacana_ensayo"
       ],
       "minimo_ENU_m": [
         0.8699989318847656,
-        -7.129999160766602,
+        -7.190210342407227,
         69.87200164794922
       ],
       "maximo_ENU_m": [
         64.62000274658203,
-        67.07625770568848,
+        67.0110034942627,
         92.47991943359375
       ],
       "sustituye_visual": [
@@ -386,16 +518,47 @@
         815
       ],
       "sobre_parte": [
-        810
+        810,
+        585
       ],
-      "ficha_sha256": "ad5815ef47badf413df50ea934160456f4ecdb1503faccaee2c37e03203933be"
+      "ficha_sha256": "33580bb4168e43e490f3dc04efd06c82c2b7b443db1d45ce3f67a26a77257d63"
     },
     {
-      "parte": 2101,
+      "parte": 2104,
+      "archivo": "Arte/Geometria/Remate_ensayo.glb",
+      "sha256": "8c235f71762423005c1bc57428ac8ea60327e6ab6d0863f1e2c837cb8d9d7d9d",
+      "vertices": 8512,
+      "triangulos": 4620,
+      "materiales": [
+        "Piedra · Remate_ensayo",
+        "Teja · Remate_ensayo",
+        "Madera · Remate_ensayo",
+        "Cristal · Remate_ensayo",
+        "Metal · Remate_ensayo",
+        "Mampostería · Remate_ensayo"
+      ],
+      "minimo_ENU_m": [
+        7.510000228881836,
+        45.41059494018555,
+        75.24500274658203
+      ],
+      "maximo_ENU_m": [
+        13.94421672821045,
+        55.09000015258789,
+        86.24471282958984
+      ],
+      "sustituye_visual": [
+        585
+      ],
+      "sobre_parte": [],
+      "ficha_sha256": "e6931d4d67ecf51fb725fde562f22d235ae0342cace511158138569a855f774f"
+    },
+    {
+      "parte": 2105,
       "archivo": "Arte/Geometria/Santos_ensayo.glb",
-      "sha256": "36d125620885b0f1fdcf67a5d4ff8f5b2e4d9aaf2c8fc2de7603ed83968ea3ca",
-      "vertices": 63811,
-      "triangulos": 32096,
+      "sha256": "ef6895b64d4f35fa2002d703a5f71840d13ca1a498b81c794b6c306b40fcb4e0",
+      "vertices": 87415,
+      "triangulos": 47516,
       "materiales": [
         "Piedra · Santos_ensayo",
         "Teja · Santos_ensayo",
@@ -421,13 +584,161 @@
         583,
         587
       ],
-      "ficha_sha256": "c2e12194e33e9b92a7bf957ad97e2348cac1a6bf4f8d891aaacf8177b4f489d1",
+      "ficha_sha256": "aa36affff43ef6953e84eba1cd9fc6ca2b3767ecd28f77afc14b6a1cec8d530d",
       "mobiliario": "Arte/Geometria/mobiliario_santos.json",
-      "mobiliario_sha256": "1db62c717f2b53730a582392307fc3b656d16c4a9a95809eec97f33e355e70b1",
+      "mobiliario_sha256": "835d135965d4b3ee1b2c77712be098519e3aeea31c7d0fde58ba063c4548a6e6",
       "objetos": 9
     },
     {
-      "parte": 2102,
+      "parte": 2106,
+      "archivo": "Arte/Geometria/Terraza_ensayo.glb",
+      "sha256": "edff535d2f126722b978b69c728dab6e56f8f61b634ed026c5e05b968f0fa1ca",
+      "vertices": 3924,
+      "triangulos": 2008,
+      "materiales": [
+        "Piedra · Terraza_ensayo",
+        "Metal · Terraza_ensayo"
+      ],
+      "minimo_ENU_m": [
+        49.59651565551758,
+        0.5299999713897705,
+        76.80000305175781
+      ],
+      "maximo_ENU_m": [
+        52.45579147338867,
+        7.8537774085998535,
+        79.80899810791016
+      ],
+      "sustituye_visual": [],
+      "sobre_parte": [
+        815,
+        817
+      ],
+      "ficha_sha256": "600348287f9bd4e3a2a7710c0028fd3bd10e39278dded8e303bf4efa460009bc",
+      "mobiliario": "Arte/Geometria/mobiliario_terraza.json",
+      "mobiliario_sha256": "c1dbf4c36ef53b5f95cf3dd7a28ebb0d74735a76bcde14b6ff4dc479daf6ef67",
+      "objetos": 3
+    },
+    {
+      "parte": 2107,
+      "archivo": "Arte/Precision/Fueros_ensayo.glb",
+      "sha256": "968e28eb3dfc5ba91b6d342820981ca552263a14339f1527a0944cd4962a6209",
+      "vertices": 9724,
+      "triangulos": 5284,
+      "materiales": [
+        "Mampostería clara · Fueros_ensayo",
+        "Piedra · Fueros_ensayo"
+      ],
+      "minimo_ENU_m": [
+        -21.434032440185547,
+        -55.71653366088867,
+        74.72449493408203
+      ],
+      "maximo_ENU_m": [
+        19.807296752929688,
+        -40.543643951416016,
+        78.7047119140625
+      ],
+      "sustituye_visual": [],
+      "sobre_parte": [],
+      "ficha_sha256": "12a99e9b97da890fcda070f8916b6f19f9ca7d8c8ebaa53e7dc45ae3e1ac33d6",
+      "perfil": "Arte/Precision/Fueros/Perfil.json",
+      "perfil_sha256": "c5df96b833e1c730c74ee2b0fc4f26e57687a30d95f8b76a7049958ae2699684",
+      "prismas": 152,
+      "mobiliario": "Arte/Precision/mobiliario_fueros.json",
+      "mobiliario_sha256": "228a53db6caa594308e8da35aa803cc492608ac6697dc8b170dffbc694c3f8be",
+      "objetos": 22
+    },
+    {
+      "parte": 2108,
+      "archivo": "Arte/Precision/Merlones_ensayo.glb",
+      "sha256": "ea61f43bace97fedee163686b0b5d50ccab986b8a8c6c86da6ab9d9c75073ee5",
+      "vertices": 766,
+      "triangulos": 624,
+      "materiales": [
+        "Mampostería · Merlones_ensayo"
+      ],
+      "minimo_ENU_m": [
+        12.375948905944824,
+        26.834915161132812,
+        85.93699645996094
+      ],
+      "maximo_ENU_m": [
+        23.378049850463867,
+        45.41103744506836,
+        88.04450225830078
+      ],
+      "sustituye_visual": [],
+      "sobre_parte": [],
+      "ficha_sha256": "10d87a00172f5ef0aa3c1748ec24a022e4c280d816a0bb40be578af2d1c88974",
+      "mobiliario": "Arte/Precision/mobiliario_merlones.json",
+      "mobiliario_sha256": "709572750924cfe47e4bf0f506e093945d710e5ca37ca838aaeaa0b5bec585bc",
+      "objetos": 21
+    },
+    {
+      "parte": 2109,
+      "archivo": "Arte/Referencias/Cruce_ensayo.glb",
+      "sha256": "2e40b3be7f7e3bd2f8699406fd7a489e4d5dc24319ff62805598cacab131d58a",
+      "vertices": 64759,
+      "triangulos": 33296,
+      "materiales": [
+        "Piedra · Cruce_ensayo",
+        "Teja · Cruce_ensayo",
+        "Madera · Cruce_ensayo",
+        "Cristal · Cruce_ensayo",
+        "Metal · Cruce_ensayo"
+      ],
+      "minimo_ENU_m": [
+        -52.95000076293945,
+        84.20999908447266,
+        79.21099853515625
+      ],
+      "maximo_ENU_m": [
+        -22.554615020751953,
+        124.11405944824219,
+        94.29209899902344
+      ],
+      "sustituye_visual": [
+        566,
+        570
+      ],
+      "sobre_parte": [],
+      "ficha_sha256": "ed10dbea8c2ab2dde9a07ff2e816b3224b30c69fdd25ef4753385e738d0c9647"
+    },
+    {
+      "parte": 2110,
+      "archivo": "Arte/Referencias/Encuentro_ensayo.glb",
+      "sha256": "84a97f6b63add8f73def890863d6da4cb69ac7a6506d6b244b98bb3d6b9d0814",
+      "vertices": 41326,
+      "triangulos": 21866,
+      "materiales": [
+        "Mampostería clara · Encuentro_ensayo",
+        "Piedra · Encuentro_ensayo",
+        "Metal · Encuentro_ensayo",
+        "Cristal · Encuentro_ensayo",
+        "Madera · Encuentro_ensayo",
+        "Teja · Encuentro_ensayo"
+      ],
+      "minimo_ENU_m": [
+        17.147146224975586,
+        -39.32209396362305,
+        73.59500122070312
+      ],
+      "maximo_ENU_m": [
+        51.64044952392578,
+        -19.6299991607666,
+        89.83112335205078
+      ],
+      "sustituye_visual": [],
+      "sobre_parte": [
+        542,
+        747,
+        748
+      ],
+      "ficha_sha256": "b80cf5e9ce57f16822ae25b4bf7d15c45707efce82af1930ae569ba764e8be04"
+    },
+    {
+      "parte": 2111,
       "archivo": "Arte/Referencias/Esquina25_ensayo.glb",
       "sha256": "ab9be798a0c3389b21d52070729c0d01ca685a1fe887bb7093cd8a95d8df30e8",
       "vertices": 18756,
@@ -464,7 +775,7 @@
       "objetos": 4
     },
     {
-      "parte": 2103,
+      "parte": 2112,
       "archivo": "Arte/Referencias/Este11_ensayo.glb",
       "sha256": "8275c0319f58761b5be72398766295c1fb39281d5beed3b68e74f61e368de163",
       "vertices": 59550,
@@ -495,7 +806,7 @@
       "ficha_sha256": "32b1f0c61b2bacf54155fa28d23e3927f1276e22bd01e62f2f33366648d44513"
     },
     {
-      "parte": 2104,
+      "parte": 2113,
       "archivo": "Arte/Referencias/Este9_ensayo.glb",
       "sha256": "b11271a0cec9994724681c5c8c9a2b665c1edb85d86c177815f188aaac92eddf",
       "vertices": 75042,
@@ -525,7 +836,104 @@
       "ficha_sha256": "7e0c7e288fbf7d27166b2127a6c81d7a64fcb61d43411740be8389be3ef8a668"
     },
     {
-      "parte": 2105,
+      "parte": 2114,
+      "archivo": "Arte/Referencias/Fondo_ensayo.glb",
+      "sha256": "ebc00fafdf8786929d9210003385dedf349ff018ab5edc31cbbdee2a5f693a29",
+      "vertices": 2923,
+      "triangulos": 1280,
+      "materiales": [
+        "Teja · Fondo_ensayo",
+        "Revoco · Fondo_ensayo"
+      ],
+      "minimo_ENU_m": [
+        -88.51000213623047,
+        -165.4600067138672,
+        37.09400177001953
+      ],
+      "maximo_ENU_m": [
+        100.88999938964844,
+        -62.689998626708984,
+        72.6832504272461
+      ],
+      "sustituye_visual": [
+        280,
+        442,
+        444,
+        479,
+        480,
+        487,
+        726,
+        727,
+        732,
+        744,
+        779,
+        781
+      ],
+      "sobre_parte": [],
+      "ficha_sha256": "f6a2f6c42180ccba44d558a32c876babbb2e12887dd01d4eebd20826e22c4c92"
+    },
+    {
+      "parte": 2115,
+      "archivo": "Arte/Referencias/Ladera_ensayo.glb",
+      "sha256": "df1a9382e5b91660c1d3a182f0e872f7f01a0b14eda3f2a2a2ea9fa68fc8b07f",
+      "vertices": 54490,
+      "triangulos": 27716,
+      "materiales": [
+        "Piedra · Ladera_ensayo",
+        "Teja · Ladera_ensayo",
+        "Metal · Ladera_ensayo",
+        "Mampostería clara · Ladera_ensayo",
+        "Madera · Ladera_ensayo",
+        "Cristal · Ladera_ensayo"
+      ],
+      "minimo_ENU_m": [
+        -89.91999816894531,
+        -58.09456253051758,
+        73.0
+      ],
+      "maximo_ENU_m": [
+        -27.31311798095703,
+        -30.469999313354492,
+        93.75879669189453
+      ],
+      "sustituye_visual": [
+        488,
+        489,
+        490
+      ],
+      "sobre_parte": [],
+      "ficha_sha256": "0caf990914463c1efe0ce6191470f45c2bafec5e5e473acf7d95df23da968001"
+    },
+    {
+      "parte": 2116,
+      "archivo": "Arte/Referencias/Moviles_ensayo.glb",
+      "sha256": "bab8602f2f52840336e844b1e10573d875cba5aa798720fdfb88a4a0924a1ac3",
+      "vertices": 12072,
+      "triangulos": 7052,
+      "materiales": [
+        "Piedra · Moviles_ensayo",
+        "Madera · Moviles_ensayo",
+        "Metal · Moviles_ensayo"
+      ],
+      "minimo_ENU_m": [
+        21.915069580078125,
+        -33.05458068847656,
+        77.23377990722656
+      ],
+      "maximo_ENU_m": [
+        85.17037200927734,
+        -12.690085411071777,
+        79.87352752685547
+      ],
+      "sustituye_visual": [],
+      "sobre_parte": [],
+      "ficha_sha256": "cd5529ecc973589682df5ab28dc7e2afcd723481277bf38f56b0b0ed13e09fb2",
+      "mobiliario": "Arte/Referencias/mobiliario_moviles.json",
+      "mobiliario_sha256": "09d950766c715c832e4ab37ac8aaefa8721e69f13f5b8eb22aa847c5af9b5d76",
+      "objetos": 9
+    },
+    {
+      "parte": 2117,
       "archivo": "Arte/Referencias/Soportales_ensayo.glb",
       "sha256": "9a8b7bcffc00f9b4e836399eb829f3de899ba3ef961a465f6e9c73209e517bb5",
       "vertices": 84792,
@@ -561,7 +969,7 @@
       "objetos": 10
     },
     {
-      "parte": 2106,
+      "parte": 2118,
       "archivo": "Arte/Referencias/Sur13_ensayo.glb",
       "sha256": "8a6cf8a1158ff736ea66b2a4481b17e713472dfcb3233f84c198da87c595b2cf",
       "vertices": 25434,
@@ -600,7 +1008,7 @@
       "objetos": 2
     },
     {
-      "parte": 2107,
+      "parte": 2119,
       "archivo": "Arte/Referencias/Sur15_ensayo.glb",
       "sha256": "0da052551e7861cd50bd1aa3e1796ce7972b8335c8fe32084edc98a109c977f6",
       "vertices": 62256,
@@ -629,7 +1037,7 @@
       "ficha_sha256": "575cea8bc7e96eaf3b4658b886f72b3c11b297733f7959a7b2fae09b9937f30c"
     },
     {
-      "parte": 2108,
+      "parte": 2120,
       "archivo": "Arte/Referencias/Sur16_ensayo.glb",
       "sha256": "cd4bce14b38e1c231762d55cbc25f15e5567267a3dce0f78b54b8439e4fb14ee",
       "vertices": 51294,
@@ -658,7 +1066,7 @@
       "ficha_sha256": "f8680c38530ebae215e1048557b5b1ca64fbd36a4aa62f40108879121dbddd50"
     },
     {
-      "parte": 2109,
+      "parte": 2121,
       "archivo": "Arte/Referencias/Sur17_ensayo.glb",
       "sha256": "95be9c45b1cd262e6435a320e4e08018e8f83f0cf6bb9528884cca034ae6624d",
       "vertices": 13734,
@@ -691,7 +1099,7 @@
       "ficha_sha256": "34dba9a32b2897203c787bfcc77f3058ab17926d0110df67d44026d62c5ef88a"
     },
     {
-      "parte": 2110,
+      "parte": 2122,
       "archivo": "Arte/Referencias/Sur18_ensayo.glb",
       "sha256": "e8eb34f7f6faf7a6556363ce4f63070683b4a3b3e409d9a55be888ec29008740",
       "vertices": 67974,
@@ -725,7 +1133,7 @@
       "objetos": 2
     },
     {
-      "parte": 2111,
+      "parte": 2123,
       "archivo": "Arte/Referencias/Sur19_ensayo.glb",
       "sha256": "fd34ed82d87588672688c7ed462d3331e919fbc315839bf96797c545384cabb6",
       "vertices": 28332,
@@ -756,11 +1164,11 @@
       ],
       "ficha_sha256": "900d88b8feb2f653013909ccc5f1ef39fae0af3072455b606763d35c7fd6913a",
       "mobiliario": "Arte/Referencias/mobiliario_sur19.json",
-      "mobiliario_sha256": "9a9659a400f195130835a33ded8048d97a755a8db7c8c3252cc8bc9eeff764ae",
-      "objetos": 3
+      "mobiliario_sha256": "4e5ba77a8a812543db616dd201fa27e392997548dd3321cb4974896ad2d17403",
+      "objetos": 13
     },
     {
-      "parte": 2112,
+      "parte": 2124,
       "archivo": "Arte/Referencias/Sur24_ensayo.glb",
       "sha256": "064453b467c1f740a17885b4b74d98f42b89ae2eae3eb554a28c8a55ea1d9fc7",
       "vertices": 77868,
@@ -798,7 +1206,36 @@
       "objetos": 2
     },
     {
-      "parte": 2113,
+      "parte": 2125,
+      "archivo": "Arte/Subida/Cierre_ensayo.glb",
+      "sha256": "5b1d954121409c66a8978ce70fa154ea2964e6546cef71477df2986db9995aa2",
+      "vertices": 49143,
+      "triangulos": 18924,
+      "materiales": [
+        "Piedra · Cierre_estudio"
+      ],
+      "minimo_ENU_m": [
+        -37.69752883911133,
+        20.51950454711914,
+        94.70350646972656
+      ],
+      "maximo_ENU_m": [
+        -15.96548080444336,
+        27.45924186706543,
+        102.074951171875
+      ],
+      "sustituye_visual": [],
+      "sobre_parte": [
+        506,
+        507
+      ],
+      "ficha_sha256": "0cd446791368004e0ad108a032d751ee586fe8f4a48d06cc12a636e318fc4758",
+      "mobiliario": "Arte/Subida/Frentes/Bordes/prismas_cierre.json",
+      "mobiliario_sha256": "f514df5623e11d577f756d1c1c6a5f333e1f999a195de4745142e19528ee36c9",
+      "objetos": 48
+    },
+    {
+      "parte": 2126,
       "archivo": "Arte/Subida/Codo_ensayo.glb",
       "sha256": "46a9d0ff932289d4ab1b03af1df6467454b87315c8e82e6dd22a45f6dc399327",
       "vertices": 91798,
@@ -833,7 +1270,164 @@
       "objetos": 18
     },
     {
-      "parte": 2114,
+      "parte": 2127,
+      "archivo": "Arte/Subida/Eulogio_ensayo.glb",
+      "sha256": "23d41d38edf8220d36549ae6a4dee437c00ea9add04a13b0ade736262f7f2661",
+      "vertices": 56290,
+      "triangulos": 27612,
+      "materiales": [
+        "Piedra · Eulogio_estudio",
+        "Teja · Eulogio_estudio",
+        "Madera · Eulogio_estudio",
+        "Metal · Eulogio_estudio",
+        "Cristal · Eulogio_estudio"
+      ],
+      "minimo_ENU_m": [
+        -37.119998931884766,
+        7.108039379119873,
+        92.8949966430664
+      ],
+      "maximo_ENU_m": [
+        -18.14286994934082,
+        25.452192306518555,
+        105.50139617919922
+      ],
+      "sustituye_visual": [
+        506,
+        507
+      ],
+      "sobre_parte": [],
+      "ficha_sha256": "13e7462637a5a7885e1876999007e54f0b78b1468da244d2a4ae7958f9f0ee7f",
+      "mobiliario": "Arte/Subida/mobiliario_eulogio.json",
+      "mobiliario_sha256": "90513b2c0674cbbf0d97ec8c1c385b19bfe3fa9a3a5533c5e4be26dea2ce54e3",
+      "objetos": 13
+    },
+    {
+      "parte": 2128,
+      "archivo": "Arte/Subida/Fernan5_ensayo.glb",
+      "sha256": "47150d15a491e24044ec487e709bc609a6c7388228670b956930d0f09a1e79f8",
+      "vertices": 30360,
+      "triangulos": 14628,
+      "materiales": [
+        "Piedra · Fernan5_estudio",
+        "Teja · Fernan5_estudio",
+        "Madera · Fernan5_estudio",
+        "Cristal · Fernan5_estudio",
+        "Metal · Fernan5_estudio"
+      ],
+      "minimo_ENU_m": [
+        1.5900001525878906,
+        10.255255699157715,
+        85.15599822998047
+      ],
+      "maximo_ENU_m": [
+        18.070947647094727,
+        30.699999809265137,
+        96.29411315917969
+      ],
+      "sustituye_visual": [
+        527,
+        528,
+        529
+      ],
+      "sobre_parte": [],
+      "ficha_sha256": "aa559d4881aa65b4ef5a64fd6a94fa7b0a0e614f996cbb59b4519829ec83c0a4",
+      "mobiliario": "Arte/Subida/mobiliario_fernan5.json",
+      "mobiliario_sha256": "89236f2bdd9db1198a6ad9642d35d3d667e6c82ef3da7993515b66bab5394cfc",
+      "objetos": 10
+    },
+    {
+      "parte": 2129,
+      "archivo": "Arte/Subida/Fernan_ensayo.glb",
+      "sha256": "2b19f1bd1fd6d54d53f855212ec708b26444066a32ce2141aff99c22ae2222af",
+      "vertices": 32050,
+      "triangulos": 16416,
+      "materiales": [
+        "Piedra · Fernan_ensayo",
+        "Teja · Fernan_ensayo",
+        "Madera · Fernan_ensayo",
+        "Metal · Fernan_ensayo",
+        "Cristal · Fernan_ensayo",
+        "Esmalte · Fernan_ensayo",
+        "Vegetación · Fernan_ensayo"
+      ],
+      "minimo_ENU_m": [
+        6.520000457763672,
+        -15.024588584899902,
+        81.73999786376953
+      ],
+      "maximo_ENU_m": [
+        17.787033081054688,
+        1.1999998092651367,
+        97.11666107177734
+      ],
+      "sustituye_visual": [
+        508,
+        509
+      ],
+      "sobre_parte": [],
+      "ficha_sha256": "aea66e3fa558bc9ea7550318d0bcc61f27274d45a0a39b8452c55e801cf8b7cb",
+      "mobiliario": "Arte/Subida/mobiliario_fernan.json",
+      "mobiliario_sha256": "f9a92002972b94fb8e0b6a516d2145612c6a48bd1427cdf6b2d4e095e08f2b4d",
+      "objetos": 5
+    },
+    {
+      "parte": 2130,
+      "archivo": "Arte/Subida/Levante_ensayo.glb",
+      "sha256": "a77fa5a8f120a11e8b416a9819ddecd090cd87a5b83b26afdf3b4449f2b2fc93",
+      "vertices": 152,
+      "triangulos": 76,
+      "materiales": [
+        "Piedra · Levante_ensayo"
+      ],
+      "minimo_ENU_m": [
+        -76.06969857215881,
+        40.47797513008118,
+        108.64000275731087
+      ],
+      "maximo_ENU_m": [
+        -73.33367204666138,
+        45.41383767127991,
+        109.85628777742386
+      ],
+      "sustituye_visual": [],
+      "sobre_parte": [
+        394,
+        396
+      ],
+      "ficha_sha256": "8872b5eb1d04b6bf8edc1c4aa0ce23d23a5803acf8b475e857d48d8352b2b153",
+      "mobiliario": "Arte/Subida/Frentes/Bordes/Pavimento/AccesoEste/Prismas_estudio.json",
+      "mobiliario_sha256": "fc08f8fe1d5acc6b16b816a0bff2fa12429ff40a98f29dbc2428d11eb8d5b4a0",
+      "objetos": 6
+    },
+    {
+      "parte": 2131,
+      "archivo": "Arte/Subida/Pretil_ensayo.glb",
+      "sha256": "09e6b68c660f123a10adc7dd8668a31e85ab333c4888c2e71033d532891a7ed7",
+      "vertices": 27738,
+      "triangulos": 15440,
+      "materiales": [
+        "Piedra · Pretil_ensayo"
+      ],
+      "minimo_ENU_m": [
+        -92.22447967529297,
+        35.30904769897461,
+        105.58181762695312
+      ],
+      "maximo_ENU_m": [
+        -58.02398681640625,
+        41.35435104370117,
+        110.11376190185547
+      ],
+      "sustituye_visual": [],
+      "sobre_parte": [],
+      "ficha_sha256": "e34fd6d8108573695a96be40682226e4ec2f4fd7a6941e8138d6d9b3af8b11db",
+      "mobiliario": "Arte/Subida/mobiliario_pretil.json",
+      "mobiliario_sha256": "84085d76a8a2449a2fece18016fa93cbf80eca24b4d2d489564493d231adacf5",
+      "objetos": 41
+    },
+    {
+      "parte": 2132,
       "archivo": "Arte/Subida/Teatro_ensayo.glb",
       "sha256": "cfd6a99cc9ec538f44a21145abe85491823b911b2a58ad58737b522a4b588a18",
       "vertices": 7124,
@@ -863,211 +1457,174 @@
       "sobre_parte": [],
       "ficha_sha256": "236514ad413c14d2d23dfd74bf9800778914d59193f3a64f59aa6b597d26d6bd",
       "mobiliario": "Arte/Subida/mobiliario_teatro.json",
-      "mobiliario_sha256": "054e09d78affe458442d05600afa7a04ea2d2394da3e0ac7bc12445ec9078812",
+      "mobiliario_sha256": "ec0a3ce918784a5a681f2e9cb2ad428d5d744bf8526b09ede559bb2f277802f0",
+      "objetos": 7
+    },
+    {
+      "parte": 2133,
+      "archivo": "Arte/Trigo/Oeste_ensayo.glb",
+      "sha256": "62a90c3678ba972ec228f2ab9a0b77b3c638144f2782301729d348f47b8115a1",
+      "vertices": 29510,
+      "triangulos": 13404,
+      "materiales": [
+        "Piedra · Oeste_ensayo",
+        "Teja · Oeste_ensayo",
+        "Madera · Oeste_ensayo",
+        "Cristal · Oeste_ensayo",
+        "Metal · Oeste_ensayo",
+        "Lona · Oeste_ensayo",
+        "Residuo de altura · Oeste_ensayo"
+      ],
+      "minimo_ENU_m": [
+        -3.7189831733703613,
+        -41.90800094604492,
+        76.1500015258789
+      ],
+      "maximo_ENU_m": [
+        13.640000343322754,
+        -26.886821746826172,
+        89.19526672363281
+      ],
+      "sustituye_visual": [
+        543,
+        545
+      ],
+      "sobre_parte": [
+        544,
+        547
+      ],
+      "ficha_sha256": "38daea87a325d1f1ea619b8bf03e464e57efeac036e4e576c0cc3dc6494da7e0"
+    },
+    {
+      "parte": 2134,
+      "archivo": "Arte/Trigo/Sur_ensayo.glb",
+      "sha256": "30a3af72dc943ef1560f3c357f218ef1e7680e778b736172dc6fa463e2c5afb1",
+      "vertices": 19800,
+      "triangulos": 10336,
+      "materiales": [
+        "Piedra · Sur_ensayo",
+        "Teja · Sur_ensayo",
+        "Madera · Sur_ensayo",
+        "Cristal · Sur_ensayo",
+        "Metal · Sur_ensayo"
+      ],
+      "minimo_ENU_m": [
+        19.729999542236328,
+        -58.380001068115234,
+        67.28742218017578
+      ],
+      "maximo_ENU_m": [
+        51.150001525878906,
+        -37.540706634521484,
+        89.43299865722656
+      ],
+      "sustituye_visual": [
+        549,
+        550,
+        552
+      ],
+      "sobre_parte": [],
+      "ficha_sha256": "085942deabe84b2dcf769023be32980f90504ba62ac31e2a9d8bf4eec8d236ec",
+      "mobiliario": "Arte/Trigo/mobiliario_sur.json",
+      "mobiliario_sha256": "c6431cadab6224d2515b413df39bea5c55b5f5b55546fd7794d899ccfd8303c3",
       "objetos": 1
     },
     {
       "parte": 2003,
       "archivo": "Arte/Geometria/firmes.json",
-      "sha256": "d6c04d71c83cd6ee1428a203a280f22303a849fe4b5a1e31ce9d2e80ba4a3fe2",
-      "vertices": 142821,
-      "triangulos": 68644,
+      "sha256": "d1609ea5251ea402f96e0b37bcc7faf01a021d54adbef574616d2197ae89826e",
+      "vertices": 1709,
+      "triangulos": 3038,
       "materiales": [
-        "adoquin_plaza",
-        "adoquin_plaza",
-        "adoquin_plaza",
-        "adoquin_plaza",
-        "adoquin_plaza",
-        "adoquin_plaza",
         "adoquin_plaza"
       ],
       "elementos": [
         {
           "id": "P01",
-          "sector_m2": 288.0938,
-          "piezas_m2": 255.5309
+          "sector_m2": 290.0398,
+          "uv": {
+            "material": "M_Adoquin_P01",
+            "ancho_m": 3.84,
+            "fondo_m": 3.84,
+            "modulos_sha256": "25e804d0a5b5e434b7347c0f205e9c2b2811cb54cade1a20a570d3ef0cb5cc9a",
+            "texturas_sha256": "21c1c9c517c01eaeb5f5b3cd25260dbf7fb88ad6344cae67f1fd9ca6f3317984"
+          }
         }
       ],
       "minimo_ENU_m": [
-        56.5,
-        -34.0,
-        79.119
+        57.0,
+        -34.31,
+        79.14
       ],
       "maximo_ENU_m": [
-        87.25,
-        -13.25,
+        87.4,
+        -13.51,
         79.46000000000001
-      ],
-      "sectores": [
-        {
-          "celda_16m": [
-            3,
-            -2
-          ],
-          "vertices": 25045,
-          "triangulos": 12063
-        },
-        {
-          "celda_16m": [
-            3,
-            -1
-          ],
-          "vertices": 4435,
-          "triangulos": 2120
-        },
-        {
-          "celda_16m": [
-            4,
-            -3
-          ],
-          "vertices": 295,
-          "triangulos": 144
-        },
-        {
-          "celda_16m": [
-            4,
-            -2
-          ],
-          "vertices": 84192,
-          "triangulos": 40468
-        },
-        {
-          "celda_16m": [
-            4,
-            -1
-          ],
-          "vertices": 995,
-          "triangulos": 470
-        },
-        {
-          "celda_16m": [
-            5,
-            -3
-          ],
-          "vertices": 2468,
-          "triangulos": 1186
-        },
-        {
-          "celda_16m": [
-            5,
-            -2
-          ],
-          "vertices": 25391,
-          "triangulos": 12193
-        }
       ]
     },
     {
       "parte": 2003,
       "archivo": "Arte/Geometria/firmes.json",
-      "sha256": "d6c04d71c83cd6ee1428a203a280f22303a849fe4b5a1e31ce9d2e80ba4a3fe2",
-      "vertices": 55527,
-      "triangulos": 24870,
+      "sha256": "d1609ea5251ea402f96e0b37bcc7faf01a021d54adbef574616d2197ae89826e",
+      "vertices": 2755,
+      "triangulos": 4889,
       "materiales": [
-        "losa_clara",
-        "losa_clara",
-        "losa_clara",
-        "losa_clara",
-        "losa_clara",
-        "losa_clara",
         "losa_clara"
       ],
       "elementos": [
         {
           "id": "P02",
-          "sector_m2": 318.5049,
-          "piezas_m2": 308.3642
+          "sector_m2": 321.9229,
+          "uv": {
+            "material": "M_Adoquin_Losa",
+            "periodo_m": 3.25,
+            "texturas_sha256": "773e416c76bc350a8cc164554b1e61e7fe65643d2351b8087fe0031dd29992e5",
+            "origen_entero": [
+              22,
+              4
+            ]
+          }
         }
       ],
       "minimo_ENU_m": [
         47.35,
         -35.55,
-        77.7031794871795
+        77.7091794871795
       ],
       "maximo_ENU_m": [
         89.4,
         -7.77,
-        79.39611111111111
-      ],
-      "sectores": [
-        {
-          "celda_16m": [
-            2,
-            -2
-          ],
-          "vertices": 196,
-          "triangulos": 92
-        },
-        {
-          "celda_16m": [
-            3,
-            -2
-          ],
-          "vertices": 11684,
-          "triangulos": 5177
-        },
-        {
-          "celda_16m": [
-            3,
-            -1
-          ],
-          "vertices": 15245,
-          "triangulos": 6783
-        },
-        {
-          "celda_16m": [
-            4,
-            -2
-          ],
-          "vertices": 6039,
-          "triangulos": 2709
-        },
-        {
-          "celda_16m": [
-            4,
-            -1
-          ],
-          "vertices": 12958,
-          "triangulos": 5859
-        },
-        {
-          "celda_16m": [
-            5,
-            -3
-          ],
-          "vertices": 1130,
-          "triangulos": 509
-        },
-        {
-          "celda_16m": [
-            5,
-            -2
-          ],
-          "vertices": 8275,
-          "triangulos": 3741
-        }
+        79.39
       ]
     },
     {
       "parte": 2003,
       "archivo": "Arte/Geometria/firmes.json",
-      "sha256": "d6c04d71c83cd6ee1428a203a280f22303a849fe4b5a1e31ce9d2e80ba4a3fe2",
-      "vertices": 6215,
-      "triangulos": 2401,
+      "sha256": "d1609ea5251ea402f96e0b37bcc7faf01a021d54adbef574616d2197ae89826e",
+      "vertices": 157,
+      "triangulos": 233,
       "materiales": [
         "losa_clara"
       ],
       "elementos": [
         {
           "id": "P03",
-          "sector_m2": 28.1158,
-          "piezas_m2": 27.2083
+          "sector_m2": 10.7906,
+          "uv": {
+            "material": "M_Adoquin_Losa",
+            "periodo_m": 3.25,
+            "texturas_sha256": "773e416c76bc350a8cc164554b1e61e7fe65643d2351b8087fe0031dd29992e5",
+            "origen_entero": [
+              16,
+              6
+            ]
+          }
         }
       ],
       "minimo_ENU_m": [
-        39.53,
-        -28.82,
-        77.8704
+        44.94,
+        -25.75,
+        78.23240000000001
       ],
       "maximo_ENU_m": [
         50.31,
@@ -1078,132 +1635,204 @@
     {
       "parte": 2003,
       "archivo": "Arte/Geometria/firmes.json",
-      "sha256": "d6c04d71c83cd6ee1428a203a280f22303a849fe4b5a1e31ce9d2e80ba4a3fe2",
-      "vertices": 25915,
-      "triangulos": 10205,
+      "sha256": "d1609ea5251ea402f96e0b37bcc7faf01a021d54adbef574616d2197ae89826e",
+      "vertices": 1296,
+      "triangulos": 2194,
       "materiales": [
         "losa_clara"
       ],
       "elementos": [
         {
           "id": "P04",
-          "sector_m2": 116.8955,
-          "piezas_m2": 113.2071
+          "sector_m2": 102.9473,
+          "uv": {
+            "material": "M_Adoquin_Losa",
+            "periodo_m": 3.25,
+            "texturas_sha256": "773e416c76bc350a8cc164554b1e61e7fe65643d2351b8087fe0031dd29992e5",
+            "origen_entero": [
+              23,
+              1
+            ]
+          }
         }
       ],
       "minimo_ENU_m": [
         50.31,
-        -36.68,
-        78.6144
+        -38.05,
+        78.6204
       ],
       "maximo_ENU_m": [
         84.6,
-        -22.25,
+        -22.56,
         79.36
       ]
     },
     {
       "parte": 2003,
       "archivo": "Arte/Geometria/firmes.json",
-      "sha256": "d6c04d71c83cd6ee1428a203a280f22303a849fe4b5a1e31ce9d2e80ba4a3fe2",
-      "vertices": 40145,
-      "triangulos": 19571,
+      "sha256": "d1609ea5251ea402f96e0b37bcc7faf01a021d54adbef574616d2197ae89826e",
+      "vertices": 1229,
+      "triangulos": 2142,
       "materiales": [
-        "adoquin_azogue",
-        "adoquin_azogue",
-        "adoquin_azogue"
+        "adoquin_plaza"
       ],
       "elementos": [
         {
-          "id": "A01",
-          "sector_m2": 55.4819,
-          "piezas_m2": 48.3248
+          "id": "P05",
+          "sector_m2": 100.8352,
+          "uv": {
+            "material": "M_Adoquin_P05",
+            "ancho_m": 3.6,
+            "fondo_m": 3.52,
+            "modulos_sha256": "25e804d0a5b5e434b7347c0f205e9c2b2811cb54cade1a20a570d3ef0cb5cc9a",
+            "texturas_sha256": "21c1c9c517c01eaeb5f5b3cd25260dbf7fb88ad6344cae67f1fd9ca6f3317984"
+          }
         }
       ],
       "minimo_ENU_m": [
-        -9.68,
-        71.82,
-        76.73558490566039
+        59.5,
+        -42.28,
+        78.852
       ],
       "maximo_ENU_m": [
-        6.1,
-        83.37,
-        79.22849044585988
-      ],
-      "sectores": [
-        {
-          "celda_16m": [
-            -1,
-            4
-          ],
-          "vertices": 19978,
-          "triangulos": 9752
-        },
-        {
-          "celda_16m": [
-            -1,
-            5
-          ],
-          "vertices": 7242,
-          "triangulos": 3522
-        },
-        {
-          "celda_16m": [
-            0,
-            4
-          ],
-          "vertices": 12925,
-          "triangulos": 6297
-        }
+        84.3,
+        -27.18,
+        79.29
       ]
     },
     {
       "parte": 2003,
       "archivo": "Arte/Geometria/firmes.json",
-      "sha256": "d6c04d71c83cd6ee1428a203a280f22303a849fe4b5a1e31ce9d2e80ba4a3fe2",
-      "vertices": 7434,
-      "triangulos": 3436,
+      "sha256": "d1609ea5251ea402f96e0b37bcc7faf01a021d54adbef574616d2197ae89826e",
+      "vertices": 1292,
+      "triangulos": 2166,
+      "materiales": [
+        "losa_clara"
+      ],
+      "elementos": [
+        {
+          "id": "P06",
+          "sector_m2": 78.4416,
+          "uv": {
+            "material": "M_Adoquin_Losa",
+            "periodo_m": 3.25,
+            "texturas_sha256": "773e416c76bc350a8cc164554b1e61e7fe65643d2351b8087fe0031dd29992e5",
+            "origen_entero": [
+              25,
+              0
+            ]
+          }
+        }
+      ],
+      "minimo_ENU_m": [
+        57.99,
+        -45.1,
+        78.23960000000001
+      ],
+      "maximo_ENU_m": [
+        86.41,
+        -27.18,
+        79.38000000000001
+      ]
+    },
+    {
+      "parte": 2003,
+      "archivo": "Arte/Geometria/firmes.json",
+      "sha256": "d1609ea5251ea402f96e0b37bcc7faf01a021d54adbef574616d2197ae89826e",
+      "vertices": 1085,
+      "triangulos": 1915,
+      "materiales": [
+        "adoquin_azogue"
+      ],
+      "elementos": [
+        {
+          "id": "A01",
+          "sector_m2": 61.5266,
+          "uv": {
+            "material": "M_Adoquin_Azogue",
+            "periodo_m": 1.86,
+            "texturas_sha256": "af234b5e1575131356fdd1d935b865c898bfb25d69c1e0381b2e9ff9e06969f7",
+            "origen_entero": [
+              38,
+              18
+            ]
+          }
+        }
+      ],
+      "minimo_ENU_m": [
+        -9.68,
+        70.69,
+        76.802324
+      ],
+      "maximo_ENU_m": [
+        5.5409,
+        83.37,
+        79.22849044585988
+      ]
+    },
+    {
+      "parte": 2003,
+      "archivo": "Arte/Geometria/firmes.json",
+      "sha256": "d1609ea5251ea402f96e0b37bcc7faf01a021d54adbef574616d2197ae89826e",
+      "vertices": 214,
+      "triangulos": 347,
       "materiales": [
         "adoquin_plaza"
       ],
       "elementos": [
         {
           "id": "A02",
-          "sector_m2": 12.8984,
-          "piezas_m2": 11.4447
+          "sector_m2": 16.1644,
+          "uv": {
+            "material": "M_Adoquin_Plaza",
+            "periodo_m": 1.86,
+            "texturas_sha256": "0a41d82591c228fcbfc61b72b7c5bb57f88a2723dc88ae69744cff86c5d1df3f",
+            "origen_entero": [
+              38,
+              9
+            ]
+          }
         }
       ],
       "minimo_ENU_m": [
-        5.35,
-        70.26,
-        76.212
+        4.5142,
+        68.7923,
+        76.413064
       ],
       "maximo_ENU_m": [
-        10.66,
-        74.9,
-        76.84266943565167
+        9.0578,
+        74.1384,
+        76.90259093029395
       ]
     },
     {
       "parte": 2003,
       "archivo": "Arte/Geometria/firmes.json",
-      "sha256": "d6c04d71c83cd6ee1428a203a280f22303a849fe4b5a1e31ce9d2e80ba4a3fe2",
-      "vertices": 2677,
-      "triangulos": 1103,
+      "sha256": "d1609ea5251ea402f96e0b37bcc7faf01a021d54adbef574616d2197ae89826e",
+      "vertices": 228,
+      "triangulos": 363,
       "materiales": [
         "losa_clara"
       ],
       "elementos": [
         {
           "id": "A03",
-          "sector_m2": 9.2177,
-          "piezas_m2": 8.9327
+          "sector_m2": 13.7316,
+          "uv": {
+            "material": "M_Adoquin_Losa",
+            "periodo_m": 3.25,
+            "texturas_sha256": "773e416c76bc350a8cc164554b1e61e7fe65643d2351b8087fe0031dd29992e5",
+            "origen_entero": [
+              23,
+              6
+            ]
+          }
         }
       ],
       "minimo_ENU_m": [
         2.81,
-        73.87,
-        76.50871515151516
+        73.5487,
+        76.50999624987263
       ],
       "maximo_ENU_m": [
         8.44,
@@ -1214,9 +1843,44 @@
     {
       "parte": 2003,
       "archivo": "Arte/Geometria/firmes.json",
-      "sha256": "d6c04d71c83cd6ee1428a203a280f22303a849fe4b5a1e31ce9d2e80ba4a3fe2",
-      "vertices": 22373,
-      "triangulos": 10495,
+      "sha256": "d1609ea5251ea402f96e0b37bcc7faf01a021d54adbef574616d2197ae89826e",
+      "vertices": 62,
+      "triangulos": 91,
+      "materiales": [
+        "losa_clara"
+      ],
+      "elementos": [
+        {
+          "id": "A05",
+          "sector_m2": 2.283,
+          "uv": {
+            "material": "M_Adoquin_Losa",
+            "periodo_m": 3.25,
+            "texturas_sha256": "773e416c76bc350a8cc164554b1e61e7fe65643d2351b8087fe0031dd29992e5",
+            "origen_entero": [
+              21,
+              6
+            ]
+          }
+        }
+      ],
+      "minimo_ENU_m": [
+        3.7325,
+        68.7704,
+        76.540386
+      ],
+      "maximo_ENU_m": [
+        5.5043,
+        70.8044,
+        76.89460000000001
+      ]
+    },
+    {
+      "parte": 2003,
+      "archivo": "Arte/Geometria/firmes.json",
+      "sha256": "d1609ea5251ea402f96e0b37bcc7faf01a021d54adbef574616d2197ae89826e",
+      "vertices": 341,
+      "triangulos": 577,
       "materiales": [
         "adoquin_azogue"
       ],
@@ -1224,13 +1888,21 @@
         {
           "id": "A04",
           "sector_m2": 30.1818,
-          "piezas_m2": 26.2885
+          "uv": {
+            "material": "M_Adoquin_Azogue",
+            "periodo_m": 1.86,
+            "texturas_sha256": "af234b5e1575131356fdd1d935b865c898bfb25d69c1e0381b2e9ff9e06969f7",
+            "origen_entero": [
+              49,
+              -17
+            ]
+          }
         }
       ],
       "minimo_ENU_m": [
         -12.29,
         92.37,
-        79.8416
+        79.8476
       ],
       "maximo_ENU_m": [
         -5.99,
@@ -1241,50 +1913,66 @@
     {
       "parte": 2003,
       "archivo": "Arte/Geometria/firmes.json",
-      "sha256": "d6c04d71c83cd6ee1428a203a280f22303a849fe4b5a1e31ce9d2e80ba4a3fe2",
-      "vertices": 11009,
-      "triangulos": 4065,
+      "sha256": "d1609ea5251ea402f96e0b37bcc7faf01a021d54adbef574616d2197ae89826e",
+      "vertices": 27418,
+      "triangulos": 9806,
       "materiales": [
         "losa_clara"
       ],
       "elementos": [
         {
           "id": "T01",
-          "sector_m2": 60.4415,
-          "piezas_m2": 58.5171
+          "sector_m2": 88.8025,
+          "piezas_m2": 85.1868,
+          "despiece": {
+            "archivo": "Arte/Trigo/Firme/Losas.json",
+            "sha256": "c1f32ffb386ff6613219253a3923fdbab4920d0cd24c38225ab270d9c2ed8fb2",
+            "material": "M_Losas_T01",
+            "texturas_sha256": "7aafb2483a9ea8679a2ca0ba63b34af326acf6dae7fad559164c8e2992403973",
+            "piezas": 263,
+            "extremos_observados": 33
+          }
         }
       ],
       "minimo_ENU_m": [
-        26.53,
+        25.31,
         -49.45,
         76.88664204545455
       ],
       "maximo_ENU_m": [
         40.77,
-        -37.95,
-        77.40300737100738
+        -36.064,
+        77.56488
       ]
     },
     {
       "parte": 2003,
       "archivo": "Arte/Geometria/firmes.json",
-      "sha256": "d6c04d71c83cd6ee1428a203a280f22303a849fe4b5a1e31ce9d2e80ba4a3fe2",
-      "vertices": 22202,
-      "triangulos": 8528,
+      "sha256": "d1609ea5251ea402f96e0b37bcc7faf01a021d54adbef574616d2197ae89826e",
+      "vertices": 1244,
+      "triangulos": 2279,
       "materiales": [
         "losa_clara"
       ],
       "elementos": [
         {
           "id": "T02",
-          "sector_m2": 108.6229,
-          "piezas_m2": 105.1821
+          "sector_m2": 138.6159,
+          "uv": {
+            "material": "M_Adoquin_Losa",
+            "periodo_m": 3.25,
+            "texturas_sha256": "773e416c76bc350a8cc164554b1e61e7fe65643d2351b8087fe0031dd29992e5",
+            "origen_entero": [
+              -2,
+              -12
+            ]
+          }
         }
       ],
       "minimo_ENU_m": [
-        13.97,
-        -41.25,
-        77.194
+        13.557,
+        -42.843,
+        77.2
       ],
       "maximo_ENU_m": [
         33.98,
@@ -1295,9 +1983,44 @@
     {
       "parte": 2003,
       "archivo": "Arte/Geometria/firmes.json",
-      "sha256": "d6c04d71c83cd6ee1428a203a280f22303a849fe4b5a1e31ce9d2e80ba4a3fe2",
-      "vertices": 10351,
-      "triangulos": 4861,
+      "sha256": "d1609ea5251ea402f96e0b37bcc7faf01a021d54adbef574616d2197ae89826e",
+      "vertices": 407,
+      "triangulos": 682,
+      "materiales": [
+        "losa_clara"
+      ],
+      "elementos": [
+        {
+          "id": "T03",
+          "sector_m2": 23.2668,
+          "uv": {
+            "material": "M_Adoquin_Losa",
+            "periodo_m": 3.25,
+            "texturas_sha256": "773e416c76bc350a8cc164554b1e61e7fe65643d2351b8087fe0031dd29992e5",
+            "origen_entero": [
+              0,
+              -16
+            ]
+          }
+        }
+      ],
+      "minimo_ENU_m": [
+        38.308,
+        -37.95,
+        77.35740000000001
+      ],
+      "maximo_ENU_m": [
+        50.31,
+        -25.61,
+        78.6204
+      ]
+    },
+    {
+      "parte": 2003,
+      "archivo": "Arte/Geometria/firmes.json",
+      "sha256": "d1609ea5251ea402f96e0b37bcc7faf01a021d54adbef574616d2197ae89826e",
+      "vertices": 234,
+      "triangulos": 355,
       "materiales": [
         "adoquin_azogue"
       ],
@@ -1305,13 +2028,21 @@
         {
           "id": "M01",
           "sector_m2": 13.8277,
-          "piezas_m2": 12.0467
+          "uv": {
+            "material": "M_Adoquin_Azogue",
+            "periodo_m": 1.86,
+            "texturas_sha256": "af234b5e1575131356fdd1d935b865c898bfb25d69c1e0381b2e9ff9e06969f7",
+            "origen_entero": [
+              21,
+              56
+            ]
+          }
         }
       ],
       "minimo_ENU_m": [
         -26.05,
         103.12,
-        80.5747855513308
+        80.5807855513308
       ],
       "maximo_ENU_m": [
         -19.09,
@@ -1322,9 +2053,9 @@
     {
       "parte": 2003,
       "archivo": "Arte/Geometria/firmes.json",
-      "sha256": "d6c04d71c83cd6ee1428a203a280f22303a849fe4b5a1e31ce9d2e80ba4a3fe2",
-      "vertices": 2302,
-      "triangulos": 1030,
+      "sha256": "d1609ea5251ea402f96e0b37bcc7faf01a021d54adbef574616d2197ae89826e",
+      "vertices": 255,
+      "triangulos": 348,
       "materiales": [
         "losa_clara"
       ],
@@ -1332,13 +2063,21 @@
         {
           "id": "B01",
           "sector_m2": 5.2239,
-          "piezas_m2": 5.0497
+          "uv": {
+            "material": "M_Adoquin_Losa",
+            "periodo_m": 3.25,
+            "texturas_sha256": "773e416c76bc350a8cc164554b1e61e7fe65643d2351b8087fe0031dd29992e5",
+            "origen_entero": [
+              -3,
+              -12
+            ]
+          }
         }
       ],
       "minimo_ENU_m": [
         41.16,
         -4.12,
-        77.16012944616193
+        77.16612944616193
       ],
       "maximo_ENU_m": [
         46.5513,
@@ -1349,9 +2088,9 @@
     {
       "parte": 2003,
       "archivo": "Arte/Geometria/firmes.json",
-      "sha256": "d6c04d71c83cd6ee1428a203a280f22303a849fe4b5a1e31ce9d2e80ba4a3fe2",
-      "vertices": 3400,
-      "triangulos": 1504,
+      "sha256": "d1609ea5251ea402f96e0b37bcc7faf01a021d54adbef574616d2197ae89826e",
+      "vertices": 370,
+      "triangulos": 510,
       "materiales": [
         "losa_clara"
       ],
@@ -1359,13 +2098,21 @@
         {
           "id": "B03",
           "sector_m2": 8.4142,
-          "piezas_m2": 8.1505
+          "uv": {
+            "material": "M_Adoquin_Losa",
+            "periodo_m": 3.25,
+            "texturas_sha256": "773e416c76bc350a8cc164554b1e61e7fe65643d2351b8087fe0031dd29992e5",
+            "origen_entero": [
+              -3,
+              -10
+            ]
+          }
         }
       ],
       "minimo_ENU_m": [
         27.37,
         11.3,
-        76.334
+        76.34
       ],
       "maximo_ENU_m": [
         41.2847,
@@ -1376,9 +2123,9 @@
     {
       "parte": 2003,
       "archivo": "Arte/Geometria/firmes.json",
-      "sha256": "d6c04d71c83cd6ee1428a203a280f22303a849fe4b5a1e31ce9d2e80ba4a3fe2",
-      "vertices": 6074,
-      "triangulos": 2842,
+      "sha256": "d1609ea5251ea402f96e0b37bcc7faf01a021d54adbef574616d2197ae89826e",
+      "vertices": 675,
+      "triangulos": 1106,
       "materiales": [
         "losa_clara"
       ],
@@ -1386,13 +2133,21 @@
         {
           "id": "B04",
           "sector_m2": 7.8166,
-          "piezas_m2": 7.56
+          "uv": {
+            "material": "M_Adoquin_Losa",
+            "periodo_m": 3.25,
+            "texturas_sha256": "773e416c76bc350a8cc164554b1e61e7fe65643d2351b8087fe0031dd29992e5",
+            "origen_entero": [
+              4,
+              14
+            ]
+          }
         }
       ],
       "minimo_ENU_m": [
         35.0822,
         9.7698,
-        76.31881800000001
+        76.32481800000001
       ],
       "maximo_ENU_m": [
         48.6,
@@ -1403,9 +2158,9 @@
     {
       "parte": 2003,
       "archivo": "Arte/Geometria/firmes.json",
-      "sha256": "d6c04d71c83cd6ee1428a203a280f22303a849fe4b5a1e31ce9d2e80ba4a3fe2",
-      "vertices": 9906,
-      "triangulos": 4606,
+      "sha256": "d1609ea5251ea402f96e0b37bcc7faf01a021d54adbef574616d2197ae89826e",
+      "vertices": 1105,
+      "triangulos": 1784,
       "materiales": [
         "losa_clara"
       ],
@@ -1413,13 +2168,21 @@
         {
           "id": "B08",
           "sector_m2": 14.593,
-          "piezas_m2": 14.1334
+          "uv": {
+            "material": "M_Adoquin_Losa",
+            "periodo_m": 3.25,
+            "texturas_sha256": "773e416c76bc350a8cc164554b1e61e7fe65643d2351b8087fe0031dd29992e5",
+            "origen_entero": [
+              -7,
+              14
+            ]
+          }
         }
       ],
       "minimo_ENU_m": [
         14.9607,
         25.5405,
-        75.71837565217392
+        75.72437565217392
       ],
       "maximo_ENU_m": [
         35.37,
@@ -1430,109 +2193,215 @@
     {
       "parte": 2003,
       "archivo": "Arte/Subida/firme.json",
-      "sha256": "9767a768f041aa523aef710246439b65a57be6c62667be296beb2bb5218a99b2",
-      "vertices": 429884,
-      "triangulos": 301471,
+      "sha256": "6c18ef45228ad1bbc10a36f4497b0cfe0c96f3391cc0df2cf5fb2a3a2a2b64b7",
+      "vertices": 8945,
+      "triangulos": 16756,
       "materiales": [
-        "empedrado_irregular",
-        "empedrado_irregular",
-        "empedrado_irregular",
-        "empedrado_irregular",
-        "empedrado_irregular",
-        "empedrado_irregular",
-        "empedrado_irregular",
         "empedrado_irregular"
       ],
       "elementos": [
         {
           "id": "ES01",
-          "sector_m2": 281.1811,
-          "piezas_m2": 227.0683
+          "sector_m2": 331.7387,
+          "uv": {
+            "material": "M_Canal_ES01",
+            "ancho_m": 94.208,
+            "fondo_m": 16.384,
+            "texturas_sha256": "be667768a8833a5450bf1aca73a1fc6dd57567a70e4db1694bc7853ad5671f32"
+          }
         }
       ],
       "minimo_ENU_m": [
-        -61.520000000001666,
+        -61.52,
         1.18,
-        86.57411914893616
+        86.58011914893616
       ],
       "maximo_ENU_m": [
-        21.710000000001862,
-        41.060000000000066,
-        107.64260000000007
+        21.71,
+        41.06,
+        107.64260000000002
+      ]
+    },
+    {
+      "parte": 2003,
+      "archivo": "Arte/Precision/Fueros/LF01.json",
+      "sha256": "c2d4b21239e65a7ce56a8991ebd9dbb7cd8a24e9dca0b51251acccca1377514a",
+      "vertices": 5455,
+      "triangulos": 10180,
+      "materiales": [
+        "losa_clara"
       ],
-      "sectores": [
+      "elementos": [
         {
-          "celda_16m": [
-            -4,
-            2
-          ],
-          "vertices": 53028,
-          "triangulos": 37319
-        },
-        {
-          "celda_16m": [
-            -3,
-            1
-          ],
-          "vertices": 50343,
-          "triangulos": 36320
-        },
-        {
-          "celda_16m": [
-            -3,
-            2
-          ],
-          "vertices": 28009,
-          "triangulos": 19149
-        },
-        {
-          "celda_16m": [
-            -2,
-            1
-          ],
-          "vertices": 73314,
-          "triangulos": 51894
-        },
-        {
-          "celda_16m": [
-            -1,
-            0
-          ],
-          "vertices": 30287,
-          "triangulos": 20847
-        },
-        {
-          "celda_16m": [
-            -1,
-            1
-          ],
-          "vertices": 94506,
-          "triangulos": 66141
-        },
-        {
-          "celda_16m": [
-            0,
-            0
-          ],
-          "vertices": 79113,
-          "triangulos": 55081
-        },
-        {
-          "celda_16m": [
-            1,
-            0
-          ],
-          "vertices": 21284,
-          "triangulos": 14720
+          "id": "LF01",
+          "sector_m2": 54.3512,
+          "uv": {
+            "material": "M_Adoquin_Losa",
+            "periodo_m": 3.25,
+            "texturas_sha256": "773e416c76bc350a8cc164554b1e61e7fe65643d2351b8087fe0031dd29992e5",
+            "origen_entero": [
+              0,
+              0
+            ],
+            "curva": 98
+          }
         }
+      ],
+      "minimo_ENU_m": [
+        -21.596865,
+        -48.21907533,
+        77.20805057021057
+      ],
+      "maximo_ENU_m": [
+        26.00784,
+        -39.74322263,
+        77.95232217701293
+      ]
+    },
+    {
+      "parte": 2003,
+      "archivo": "Arte/Precision/Paso591/J01.json",
+      "sha256": "8c06d6396a0887fbe98e73fa75538a3d66b938a2713fcca0693f09285a588028",
+      "vertices": 11134,
+      "triangulos": 3042,
+      "materiales": [
+        "suelo_de_jardin"
+      ],
+      "elementos": [
+        {
+          "id": "J01",
+          "sector_m2": 211.7074,
+          "uv": {
+            "material": "M_Jardin",
+            "periodo_m": 1.86
+          }
+        }
+      ],
+      "minimo_ENU_m": [
+        -26.497,
+        77.203,
+        78.9957031261738
+      ],
+      "maximo_ENU_m": [
+        -8.74379857,
+        96.992,
+        85.26553369831379
+      ]
+    },
+    {
+      "parte": 2003,
+      "archivo": "Arte/Precision/Fueros/LF02.json",
+      "sha256": "710d4735d19085d1faff8e43da7cb81fe628d426e2d3da040532072b18ad4cf9",
+      "vertices": 2965,
+      "triangulos": 5580,
+      "materiales": [
+        "tono_intermedio"
+      ],
+      "elementos": [
+        {
+          "id": "LF02",
+          "sector_m2": 29.5968,
+          "uv": {
+            "material": "M_Tono_LF02",
+            "periodo_m": 1.82,
+            "texturas_sha256": "2da1af1112202bba9ffc26eaf9d0f9a5f26044cd079ffb0569f800789fb84d49",
+            "origen_entero": [
+              6,
+              28
+            ],
+            "desvanecer_m": 0.55
+          }
+        }
+      ],
+      "minimo_ENU_m": [
+        1.34562682,
+        -51.947964,
+        77.225
+      ],
+      "maximo_ENU_m": [
+        19.75,
+        -45.0103363,
+        77.85313177703466
+      ]
+    },
+    {
+      "parte": 2003,
+      "archivo": "Arte/Calzada/BA01.json",
+      "sha256": "8502fca4fd8db68122dc5c27708b97735f362d201c44d82e616665c5f1a33cdf",
+      "vertices": 7918,
+      "triangulos": 14836,
+      "materiales": [
+        "calzada"
+      ],
+      "elementos": [
+        {
+          "id": "BA01",
+          "sector_m2": 368.5,
+          "uv": {
+            "material": "M_Calzada",
+            "periodo_m": 1.82,
+            "texturas_sha256": "80a93c3db0ee29c97b7899db121fdaaab93f57abfa51e0ccec9627a4d1a42956",
+            "origen_entero": [
+              16,
+              -17
+            ],
+            "desvanecer_m": 0.58
+          }
+        }
+      ],
+      "minimo_ENU_m": [
+        7.782965,
+        -3.385726,
+        75.65302294
+      ],
+      "maximo_ENU_m": [
+        50.483072,
+        67.607449,
+        78.50314356
+      ]
+    },
+    {
+      "parte": 2003,
+      "archivo": "Arte/Calzada/BA02.json",
+      "sha256": "5bb1c776016c8057786132ed60cd6424107384761ed9e4a6ff43fdeaa51fd338",
+      "vertices": 1092,
+      "triangulos": 1891,
+      "materiales": [
+        "tono_intermedio"
+      ],
+      "elementos": [
+        {
+          "id": "BA02",
+          "sector_m2": 23.2716,
+          "uv": {
+            "material": "M_Tono_LF02",
+            "periodo_m": 1.82,
+            "texturas_sha256": "2da1af1112202bba9ffc26eaf9d0f9a5f26044cd079ffb0569f800789fb84d49",
+            "origen_entero": [
+              21,
+              -7
+            ],
+            "desvanecer_m": 0.28
+          }
+        }
+      ],
+      "minimo_ENU_m": [
+        30.483002,
+        4.815539,
+        76.36982532
+      ],
+      "maximo_ENU_m": [
+        45.20148,
+        23.324597,
+        77.71935968000001
       ]
     },
     {
       "parte": 2006,
       "archivo": "Arte/Geometria/apoyos_2025.json",
       "sha256": "09f921145787b0bab620789fcf14c5f19a5bdf20f8556d2dbc0fe49f648cf11c",
-      "vertices": 1236,
-      "triangulos": 618,
+      "vertices": 1176,
+      "triangulos": 588,
       "materiales": [
         "cierre_inferior"
       ],
@@ -1668,11 +2537,6 @@
           "hasta_m": 87.61
         },
         {
-          "parte": 570,
-          "desde_m": 83.8318,
-          "hasta_m": 83.34
-        },
-        {
           "parte": 571,
           "desde_m": 84.98,
           "hasta_m": 84.49
@@ -1680,12 +2544,7 @@
         {
           "parte": 583,
           "desde_m": 76.8526,
-          "hasta_m": 76.52
-        },
-        {
-          "parte": 585,
-          "desde_m": 79.3076,
-          "hasta_m": 75.72
+          "hasta_m": 76.16
         },
         {
           "parte": 617,
@@ -1742,6 +2601,12 @@
         142.8800048828125,
         139.02999877929688,
         116.24199676513672
+      ],
+      "ajustes": [
+        {
+          "archivo": "Arte/Precision/PieAzogue/Apoyo0583.json",
+          "sha256": "8febae3e7c9b58e67f31565db82586606bf1f69c94db06154feebb98caabe11c"
+        }
       ]
     }
   ]

@@ -1,0 +1,132 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>SEPÚLVEDA — El peso del agua · Los dos sacos</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;overflow:hidden;height:100%;background:#102224;color:#fcf4df;font:15px/1.45 system-ui,sans-serif;--gold:#ffda8d;--ink:#112b2c;--paper:#f6ecd7;--size:1}
+button{color:inherit;background:transparent;border:0;cursor:pointer;font:inherit;text-align:inherit}button:hover,button:focus-visible{color:var(--gold);outline:1px solid #efd29885}
+[hidden]{display:none!important}#view,#hud,#veil,#labels{position:absolute;inset:0;width:100%;height:100%;touch-action:none}#hud,#labels,#veil{pointer-events:none;user-select:none}#veil{background:linear-gradient(180deg,#0718199c 0%,transparent 23%,transparent 70%,#071819c2 100%),radial-gradient(ellipse at center,transparent 58%,#11211e24)}
+.transfer #mini,.transfer #tools,.transfer #labels{display:none}#hud button{pointer-events:auto}
+#head{position:absolute;left:3.1%;top:4%;display:flex;gap:15px;align-items:center;text-shadow:0 1px 5px #14211d}
+#where{font:clamp(22px,2.35vw,41px)/1.18 Georgia,serif;margin:3px 0}
+#mark{width:44px;color:var(--gold);filter:drop-shadow(0 1px 2px #16232380)}
+.cap,#period,#inventory,#tech,#intro small{font:bold 11px/1.6 system-ui;letter-spacing:2px;text-transform:uppercase;color:var(--gold)}
+#status{position:absolute;left:3.3%;bottom:4.7%;font-size:13px;text-shadow:0 1px 3px black}
+#inventory{margin-bottom:6px}
+#tools{position:absolute;right:3.3%;bottom:4.5%;display:flex;gap:15px;text-shadow:0 1px 5px #13201e;font-size:13px}
+#tools button{padding:3px}kbd,.key{display:inline-grid;place-items:center;min-width:24px;padding:2px 6px;border-radius:4px;border:1px solid #f7e9c796;color:#fff4d8;background:#10292e73;font:600 12px/1.5 system-ui;margin-right:5px;text-shadow:none}
+#intro,#message,#prompt{position:absolute;left:50%;transform:translateX(-50%);text-align:center;text-shadow:0 1px 4px #071819}
+#intro{bottom:15%;width:80%;transition:opacity 1s;filter:drop-shadow(0 1px 4px #0e211e)}
+#intro div{font:clamp(24px,3vw,44px) Georgia;letter-spacing:2px;margin:6px}
+#intro em{font:italic 17px Georgia}
+#message{top:17%;font:calc(18px * var(--size))/1.4 Georgia;max-width:640px;width:max-content;background:#102829ec;border-top:1px solid #be9b64;padding:12px 23px}
+#prompt{bottom:13%;font:calc(19px * var(--size)) Georgia;display:flex;gap:6px;align-items:center;border:1px solid #fff0c575;background:#102829f0;padding:10px 19px;box-shadow:0 4px 18px #131c1930}
+#mini{position:absolute;right:3.3%;top:4%;padding:0;border-radius:100%;filter:drop-shadow(0 3px 4px #0d25253d)}#compass{width:clamp(106px,12vw,174px);display:block}
+#tech{position:absolute;left:3.3%;bottom:1.45%;font-size:9px;letter-spacing:1.3px;color:#f5ebd6de;text-shadow:0 1px 3px #162126}
+#labels span{position:absolute;transform:translate(-50%,-100%);white-space:nowrap;display:block;text-align:center;font:600 12px system-ui;letter-spacing:.35px;text-shadow:0 1px 3px black;background:#102626c7;color:#fff6e3;padding:3px 8px;border-radius:2px;border-bottom:1px solid #e8ba6e}
+#labels span:after{position:absolute;left:calc(50% - 3px + var(--ancla,0px));bottom:-5px;width:6px;height:6px;background:#ffe29f;transform:rotate(45deg);content:''}
+#labels span:before{position:absolute;left:calc(50% + var(--desde,0px));bottom:-1px;width:var(--linea,0px);height:1px;background:#e8ba6e;box-shadow:0 1px 2px #102626;content:''}
+#sheet{position:absolute;top:50%;right:3.3%;transform:translateY(-50%);width:min(440px,92vw);max-height:91%;overflow:auto;background:linear-gradient(127deg,#203f3efc,#0d2527fc);box-shadow:0 16px 70px #0717175c,0 1px 3px #09212144;border:1px solid #ceab707d;padding:25px 26px 19px;scrollbar-color:#bca476 #203334;scrollbar-width:thin}
+#sheet h1{font:normal clamp(25px,2vw,34px)/1.08 Georgia;margin:9px 0 15px}
+#sheet h2{color:var(--gold);font:italic 21px Georgia;margin:18px 0 8px}
+#sheet p,#sheet li{font:calc(18px * var(--size))/1.44 Georgia;margin:9px 0 14px}
+#sheet ul{margin:0;padding-left:17px}
+#sheet small{font-size:13px;color:#deceb5}#sheet .answer{border-left:2px solid #e3b266;padding:6px 12px;color:#ffe1a0;font-style:italic}
+#sheet button{display:flex;width:100%;gap:10px;align-items:center;border-top:1px solid #f9e3b135;padding:10px 0;font:calc(14px * var(--size))/1.37 system-ui;text-align:left}
+#sheet button:hover,#sheet button:focus-visible{outline:none;background:#d7b26d16}#sheet button.close{width:auto;position:absolute;right:17px;top:9px;font-size:24px;border:0;padding:3px 7px}
+#sheet button i{min-width:20px;color:var(--gold);font:italic 17px Georgia;text-align:center}
+#sheet.wide{width:min(1040px,94vw);right:50%;transform:translate(50%,-50%)}#sheet .layout{display:grid;grid-template-columns:1.65fr 1fr;gap:23px}
+#sheet #map{width:100%;max-height:69vh;object-fit:contain;display:block;cursor:crosshair}
+#sheet label{display:flex;justify-content:space-between;margin:9px 0;align-items:center}input{accent-color:#e4b761}#sheet label:focus-within{color:var(--gold);outline:1px solid #e4b761;outline-offset:3px}
+#sheet .grid{display:grid;grid-template-columns:1fr 1fr;column-gap:12px}
+#sheet footer{font:12px system-ui;line-height:1.42;color:#c9c7b5;margin-top:12px}
+#sheet.diario{scroll-padding-block:58px 16px;outline:none}
+#sheet .pestanas{position:sticky;top:-25px;display:grid;grid-template-columns:repeat(5,1fr);margin:0 -9px;padding:1px 0 2px;background:#173536;z-index:2;box-shadow:0 7px 13px #11272624}
+#sheet .pestanas:after{content:"";position:absolute;inset:auto 0 0;height:2px;background:linear-gradient(to right,#efc07b var(--leido),#66827a var(--leido))}
+#sheet .pestanas button{display:block;border:0;padding:10px 1px;text-align:center;font:600 clamp(11px,3.4vw,13px) system-ui;color:#d7d9c8}
+#sheet .pestanas button[aria-current],#sheet .pestanas button:focus-visible,#sheet .pestanas button:hover{background:#315452;color:#ffe0a0}
+#sheet .avisoLectura{font:12px/1.43 system-ui;color:#d0cfbb;margin:11px 0 6px}
+#sheet .memoria{display:flex;align-items:center;justify-content:space-between;gap:12px;font:italic calc(17px * var(--size))/1.28 Georgia;color:#f2deba;padding:11px 0;border-bottom:1px solid #dfc8a238}
+@media(max-width:850px){#sheet .pestanas{top:-18px}}
+#load{position:absolute;inset:0;display:grid;place-content:center;background:#102628;color:var(--gold);text-align:center;font:23px Georgia;padding:5vw}
+@media(max-width:850px){#tools{gap:4px;font-size:11px}#tools button{font-size:0}#status{font-size:12px}#tech{font-size:8px}#mark{width:32px}#message{max-width:75%}#sheet .layout{display:block}#sheet{padding:18px}#head{gap:9px}#period{font-size:9px}}
+@media(max-height:550px){#compass{width:88px}#head{top:2%}#period{font-size:9px}#intro{bottom:18%}#tech{bottom:0}#status{bottom:5%}#prompt{bottom:16%}}
+#inspeccion{position:absolute;inset:0;touch-action:none;user-select:none;cursor:ew-resize;background:#122829;--limite:46%}
+#pareja{position:absolute;inset:0;margin:auto;overflow:hidden}
+#inspeccion.fotos{background:radial-gradient(ellipse at center,#203e3e,#0b2124)}
+#inspeccion.fotos #pareja{box-shadow:0 12px 55px #031512b3}
+#fuenteCampo a{color:var(--gold);text-decoration-thickness:1px;text-underline-offset:2px}
+#pieCampo small{white-space:normal}
+#inspeccion canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#inspeccion #antes{clip-path:inset(0 calc(100% - var(--limite)) 0 0)}
+#cursorCampo{position:absolute;left:var(--limite);inset-block:0;width:2px;box-shadow:0 0 3px #14232977;background:#ffdd91;pointer-events:none}
+#cursorCampo b{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:var(--gold);color:var(--ink);border-radius:1.6em;padding:.35em .6em;letter-spacing:1px;white-space:nowrap}
+.barraCampo{position:absolute;display:flex;align-items:center;gap:12px;left:50%;transform:translateX(-50%);cursor:default;background:#102829f0;border:1px solid #e6c69166;box-shadow:0 5px 29px #18202944;padding:8px 13px;max-width:96vw;white-space:nowrap;box-sizing:border-box}
+#navegarCampo{top:3%;font:15px system-ui;gap:8px}
+.barraCampo button,.barraCampo select{padding:7px 10px;max-width:100%;font:inherit}
+.barraCampo select{min-width:100px;width:345px;background:var(--ink);color:#fff3dc;cursor:pointer;border:1px solid #ad9c7188}
+.barraCampo button{color:var(--gold)}
+#pieCampo{bottom:3%;width:max-content;flex-wrap:wrap;justify-content:center;gap:7px 16px}
+#pieCampo div{flex:1}
+#pieCampo strong,#pieCampo small{display:block;font:12px system-ui;letter-spacing:.25px}
+#pieCampo small{color:#c5cabb;margin-top:3px}
+#pieCampo input{width:clamp(110px,21vw,370px);cursor:ew-resize}
+.selloCampo{position:absolute;top:15%;background:#102829e8;padding:8px 14px;font:italic 16px Georgia;pointer-events:none}
+#rotuloA{left:3%}#rotuloB{right:3%}#cargaCampo{top:25%;left:50%;transform:translateX(-50%)}
+#inspeccion.limpia .selloCampo,#inspeccion.limpia .barraCampo,#inspeccion.limpia b{display:none}
+@media(max-width:780px){
+ #navegarCampo{width:96%;font-size:13px;gap:3px;padding:4px}
+ .barraCampo button,.barraCampo select{padding:6px}
+ #pieCampo{width:96%;gap:3px;font-size:12px}
+ #pieCampo div{text-align:center;width:100%;flex-basis:100%}
+ #pieCampo strong,#pieCampo small{font-size:10px}
+ #pieCampo input{width:60%}.selloCampo{padding:7px;font-size:13px;top:20%}
+}
+#pieCampo strong{white-space:normal}
+@media(max-width:500px){
+ #navegarCampo select{width:auto;min-width:0;flex:1}
+ #navegarCampo button{font-size:12px;padding:7px 4px}
+ #inspeccion.fotos .selloCampo{top:12%;font-size:12px}
+ #inspeccion.fotos #pieCampo{bottom:1.75%}
+}
+@media(max-height:500px){
+ #navegarCampo{top:1%;font-size:12px;padding:2px}
+ #pieCampo{bottom:1%;font-size:11px;padding:2px 6px}
+ #pieCampo small,#pieCampo strong{font-size:10px}
+ #inspeccion.fotos .selloCampo{font-size:12px}
+}
+#fuero{padding:0;margin:0;border:none;position:fixed;inset:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#142725}
+#fuero::backdrop{background:#142725}
+#fuero iframe{display:block;width:100%;height:100%;border:0}
+</style>
+<body>
+<canvas id="view"></canvas><div id="veil"></div>
+<div id="hud">
+ <div id="head"><svg id="mark" viewBox="0 0 50 70" fill="none" stroke="currentColor" stroke-width="1.55"><path d="M25 2L47 16V50L25 67L3 50V16Z M25 12V56 M11 17V27Q12 36 25 37 Q38 36 39 27V17 M11 32V38 Q12 47 25 48 Q38 47 39 38V32 M17 13V20Q17 28 25 30 Q33 28 33 20V13"/><path fill="currentColor" d="M25 10Q18 19 25 25Q32 19 25 10 M12 24Q22 26 23 35Q13 34 12 24 M38 24Q28 26 27 35Q37 34 38 24 M12 35Q22 37 23 46Q13 45 12 35 M38 35Q28 37 27 46Q37 45 38 35"/></svg><div><div id="period"></div><div id="where"></div></div></div>
+ <button id="mini" aria-label="Abrir mapa"><canvas id="compass" width="360" height="360"></canvas></button>
+ <div id="labels"></div><div id="intro"><small>Capítulo I &nbsp; / &nbsp; El peso del agua</small><div>Los dos sacos</div><em>Sepúlveda de hoy. Una historia de 1300</em></div>
+ <div id="message" role="status" hidden></div><button id="prompt" hidden></button>
+ <div id="status"><div id="inventory"></div><div id="hint"></div></div>
+ <div id="tech"></div><div id="tools"></div>
+</div>
+<aside id="sheet" hidden aria-label="Cuaderno"></aside>
+<section id="inspeccion" aria-label="Comparar edificios desde la calle" hidden>
+ <div id="pareja"><canvas id="despues"></canvas><canvas id="antes"></canvas>
+ <div id="cursorCampo"><b>‹ ›</b></div></div>
+ <span id="rotuloA" class="selloCampo">Volúmenes del Catastro</span><span id="rotuloB" class="selloCampo">Arquitectura de ensayo</span>
+ <span id="cargaCampo" class="selloCampo" hidden>Cargando las fachadas…</span>
+ <div id="navegarCampo" class="barraCampo">
+  <button id="modoCampo" title="Alternar fotografías y estaciones de la calle · F">Fotos</button>
+  <button id="prevCampo" title="Vista anterior · Flecha izquierda" aria-label="Anterior">←</button>
+  <select id="estacion" aria-label="Vista de la calle"></select>
+  <button id="sigCampo" title="Vista siguiente · Flecha derecha" aria-label="Siguiente">→</button>
+  <button id="luzCampo" title="Cambiar la hora solar · L">09:00</button>
+  <button id="cerrarCampo" title="Cerrar y volver a la partida · Esc">Salir</button>
+ </div>
+ <div id="pieCampo" class="barraCampo">
+  <div><strong id="datoCampo"></strong><small id="estadoCampo"></small><small id="fuenteCampo" hidden><a id="creditoFoto" target="_blank" rel="noopener noreferrer"></a> · <a id="licenciaFoto" target="_blank" rel="noopener noreferrer"></a></small></div>
+  <input id="separar" aria-label="Porcentaje de maqueta catastral a la izquierda" type="range" min="0" max="100" step="0.1" value="46" title="Arrastra sobre la calle · C cambia la vista">
+  <button id="descargarCampo" title="Guardar comparación como PNG">Guardar PNG</button>
+ </div>
+</section>
+<div id="load">SEPÚLVEDA<br><small>Preparando el terreno…</small></div>
+<script>window.onerror=(msg,url,line)=>{document.querySelector('#load').hidden=false;document.querySelector('#load').textContent='No se ha podido iniciar la escena. Requiere WebGL 2 y un navegador moderno. '+msg+' · '+line}</script>
+<script>/*JUEGO*/</script></body></html>

@@ -1,0 +1,173 @@
+{
+  "variante": "B",
+  "paso_proyectado_m": 0.01,
+  "resolucion_px_m": {
+    "Borde": 69.81818,
+    "Remate_y_Merlones": 69.81818
+  },
+  "criterio": "Plano frontal U,H visto desde Barbacana. Color de vértices por textura en lineal con muestreo bilineal y sin luz ni sombras. La altura solo perturba normales. Un salto mide dos muestras contiguas en el mismo paño. El coeficiente de variación es desviación típica partida por la media.",
+  "limites": "La densidad es la de los modelos. No se conocen el aparejo unidad a unidad ni el albedo físico. Los dos procedimientos de material no tienen continuidad de junta individual.",
+  "error_metrico_UV_max_mm": {
+    "Borde": 0.0,
+    "Merlones": 0.003815,
+    "Remate": 0.001915
+  },
+  "paños": {
+    "Borde alto": {
+      "n": 1196731,
+      "luminancia_lineal": {
+        "media": 0.31296,
+        "mediana": 0.31014,
+        "p05": 0.24649,
+        "p95": 0.3893,
+        "cv": 0.13568
+      },
+      "altura_mm": {
+        "media": 26.82963,
+        "mediana": 28.06384,
+        "p05": 10.01178,
+        "p95": 40.76856,
+        "cv": 0.3426
+      },
+      "gradiente_medio_por_cm": 0.00814,
+      "gradiente_p90_por_cm": 0.01791,
+      "relieve_p90_mm_en_un_cm": 6.11123,
+      "fraccion_saltos_008": 0.00051
+    },
+    "Borde a la altura de la coronación": {
+      "n": 147000,
+      "luminancia_lineal": {
+        "media": 0.30856,
+        "mediana": 0.30551,
+        "p05": 0.24187,
+        "p95": 0.38825,
+        "cv": 0.13967
+      },
+      "altura_mm": {
+        "media": 27.21299,
+        "mediana": 28.33475,
+        "p05": 10.41375,
+        "p95": 41.47391,
+        "cv": 0.34254
+      },
+      "gradiente_medio_por_cm": 0.00812,
+      "gradiente_p90_por_cm": 0.01781,
+      "relieve_p90_mm_en_un_cm": 6.13787,
+      "fraccion_saltos_008": 0.00062
+    },
+    "Borde en encuentro": {
+      "n": 46371,
+      "luminancia_lineal": {
+        "media": 0.31675,
+        "mediana": 0.31814,
+        "p05": 0.23873,
+        "p95": 0.39382,
+        "cv": 0.14952
+      },
+      "altura_mm": {
+        "media": 27.90402,
+        "mediana": 29.77455,
+        "p05": 8.85817,
+        "p95": 44.06303,
+        "cv": 0.39661
+      },
+      "gradiente_medio_por_cm": 0.00905,
+      "gradiente_p90_por_cm": 0.01918,
+      "relieve_p90_mm_en_un_cm": 7.40801,
+      "fraccion_saltos_008": 0.00052
+    },
+    "Borde bajo": {
+      "n": 665846,
+      "luminancia_lineal": {
+        "media": 0.25883,
+        "mediana": 0.26237,
+        "p05": 0.16211,
+        "p95": 0.34519,
+        "cv": 0.216
+      },
+      "altura_mm": {
+        "media": 30.49483,
+        "mediana": 30.99135,
+        "p05": 16.97914,
+        "p95": 42.16772,
+        "cv": 0.24779
+      },
+      "gradiente_medio_por_cm": 0.00963,
+      "gradiente_p90_por_cm": 0.02106,
+      "relieve_p90_mm_en_un_cm": 3.69722,
+      "fraccion_saltos_008": 0.00014
+    },
+    "Merlones": {
+      "n": 250791,
+      "luminancia_lineal": {
+        "media": 0.30445,
+        "mediana": 0.30169,
+        "p05": 0.23645,
+        "p95": 0.38209,
+        "cv": 0.141
+      },
+      "altura_mm": {
+        "media": 26.51123,
+        "mediana": 27.81965,
+        "p05": 9.43961,
+        "p95": 40.62816,
+        "cv": 0.35359
+      },
+      "gradiente_medio_por_cm": 0.00799,
+      "gradiente_p90_por_cm": 0.01756,
+      "relieve_p90_mm_en_un_cm": 6.17873,
+      "fraccion_saltos_008": 0.00037
+    },
+    "Remate en encuentro": {
+      "n": 44806,
+      "luminancia_lineal": {
+        "media": 0.30664,
+        "mediana": 0.3065,
+        "p05": 0.22547,
+        "p95": 0.388,
+        "cv": 0.1606
+      },
+      "altura_mm": {
+        "media": 25.21504,
+        "mediana": 26.41707,
+        "p05": 7.91547,
+        "p95": 41.07835,
+        "cv": 0.41303
+      },
+      "gradiente_medio_por_cm": 0.0095,
+      "gradiente_p90_por_cm": 0.02028,
+      "relieve_p90_mm_en_un_cm": 7.09857,
+      "fraccion_saltos_008": 0.00062
+    },
+    "Remate alto": {
+      "n": 329830,
+      "luminancia_lineal": {
+        "media": 0.32046,
+        "mediana": 0.31696,
+        "p05": 0.24107,
+        "p95": 0.40851,
+        "cv": 0.15884
+      },
+      "altura_mm": {
+        "media": 27.08009,
+        "mediana": 28.64823,
+        "p05": 8.43449,
+        "p95": 42.59891,
+        "cv": 0.39502
+      },
+      "gradiente_medio_por_cm": 0.00988,
+      "gradiente_p90_por_cm": 0.02125,
+      "relieve_p90_mm_en_un_cm": 7.38231,
+      "fraccion_saltos_008": 0.00144
+    }
+  },
+  "sha256": {
+    "Geometria/Remate_ensayo.glb": "8c235f71762423005c1bc57428ac8ea60327e6ab6d0863f1e2c837cb8d9d7d9d",
+    "Precision/Merlones_ensayo.glb": "ea61f43bace97fedee163686b0b5d50ccab986b8a8c6c86da6ab9d9c75073ee5",
+    "Nube/Borde.json": "279dc0e448f33a646053852ee8b6e3681ab06a0ab542656dc641ce5ee3f93f9a",
+    "Geometria/Barbacana/Muro/Color.png": "1078000219654c05fec9f88020f76d8c4a60ba401237a9c652e625997a1ee61b",
+    "Geometria/Barbacana/Muro/Altura.png": "f63eedc96f8d3b634bbc761f92ed4c2b35212e095a5969e1b00e3e036da1529e",
+    "Luz/Caliza/Caliza_Color.png": "bfbe4e5e63f3b13098e1f4578c4509038dac9b7aee8786fe1378783ebd13e365",
+    "Luz/Caliza/Caliza_Altura.png": "1fff381ef696a6eb9cc291b3b01a855bba6c6ea661e986726b98430650f0791d"
+  }
+}

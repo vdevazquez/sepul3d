@@ -1,0 +1,49 @@
+{
+  "titulo": "Trigo 3 · enlace desde Los Fueros al Conde",
+  "via_osm": 292662910,
+  "epsg_local": 25830,
+  "origen_local": [
+    437250,
+    4572050
+  ],
+  "epsg_geografico": 4326,
+  "referencias": [
+    {
+      "punto": "P",
+      "x_local_m": -5.27,
+      "y_local_m": -32.15,
+      "lat": 41.297173,
+      "lon": -3.7495586,
+      "rumbo_verdadero_deg": 5.72,
+      "observacion": "Nudo inferior de la escalera con las vías peatonales."
+    },
+    {
+      "punto": "M",
+      "x_local_m": -5.0027,
+      "y_local_m": -29.6953,
+      "lat": 41.2971951,
+      "lon": -3.7495556,
+      "rumbo_verdadero_deg": 70.98,
+      "observacion": "Encuentro del eje con la normal al punto medio de F0547-00-000."
+    },
+    {
+      "punto": "Q",
+      "x_local_m": -4.56,
+      "y_local_m": -25.63,
+      "lat": 41.2972317,
+      "lon": -3.7495508,
+      "rumbo_verdadero_deg": 185.72,
+      "observacion": "Nudo de la escalera con el eje de la calle del Conde."
+    }
+  ],
+  "objetivo_M_local": [
+    -2.42,
+    -28.83
+  ],
+  "longitud_proyectada_m": 6.55854,
+  "aviso": "Referencias de mapa, ajenas a medidas en campo y a la posición del arranque y el desembarco reales.",
+  "credito": [
+    "Huellas derivadas de la Dirección General del Catastro, 40227. Producto derivado sin carácter oficial.",
+    "Ejes © colaboradores de OpenStreetMap · ODbL 1.0 · www.openstreetmap.org/copyright."
+  ]
+}

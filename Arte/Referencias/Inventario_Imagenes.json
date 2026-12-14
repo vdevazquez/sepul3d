@@ -1,0 +1,506 @@
+{
+  "alcance": "Arte/Referencias, bibliotecas de cada blend. Se comprueba por SHA-256 cada imagen empaquetada contra los mapas de material del taller. Los renders se excluyen.",
+  "blender": "4.3.2",
+  "n_archivos": 36,
+  "n_imagenes": 10,
+  "sin_correspondencia": 0,
+  "modelos": [
+    {
+      "archivo": "Cruce_ensayo.blend",
+      "sha256": "4c098418d77ce0b370c9a538388945c65a75500418c12d34e503d8eeb6432672",
+      "recursos": {
+        "images": 0,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": []
+    },
+    {
+      "archivo": "Encuentro_ensayo.blend",
+      "sha256": "fe64aead8b96631c5abbeff4304c292ebf99e7fa2a8d7f5bc7ea799653caddbf",
+      "recursos": {
+        "images": 2,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": [
+        {
+          "nombre": "Enrasada_Color.png",
+          "empaquetada": true,
+          "sha256": "172fda3b7234802562a2568fe8313caafe2fee8d7bc69b21c9ec4beb054fa795",
+          "origen_conocido": "Enrasada_Color.png"
+        },
+        {
+          "nombre": "Enrasada_Altura.png",
+          "empaquetada": true,
+          "sha256": "85bd0f8f6af07be1921d5fa33cdc38d8f22112d22e4f190a82923303692613a8",
+          "origen_conocido": "Enrasada_Altura.png"
+        }
+      ]
+    },
+    {
+      "archivo": "Entrada/Fachadas.blend",
+      "sha256": "b71e7684b7164f922df1fc5f3057a279cef536871bd97fa793f0fa8fe0834809",
+      "recursos": {
+        "images": 2,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": [
+        {
+          "nombre": "Enrasada_Color.png",
+          "empaquetada": true,
+          "sha256": "172fda3b7234802562a2568fe8313caafe2fee8d7bc69b21c9ec4beb054fa795",
+          "origen_conocido": "Enrasada_Color.png"
+        },
+        {
+          "nombre": "Enrasada_Altura.png",
+          "empaquetada": true,
+          "sha256": "85bd0f8f6af07be1921d5fa33cdc38d8f22112d22e4f190a82923303692613a8",
+          "origen_conocido": "Enrasada_Altura.png"
+        }
+      ]
+    },
+    {
+      "archivo": "Esquina25_ensayo.blend",
+      "sha256": "75c394398dfb717b5f8d53f4a26692ad03d9e2239a9c43ebb0b2a6c4994ba6fd",
+      "recursos": {
+        "images": 0,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": []
+    },
+    {
+      "archivo": "EsquinaCarcel/Anterior/Encuentro.blend",
+      "sha256": "57388729dd54fe3a6db8f8a7c826ac6820351652444141ecc15d7f7c3ed03297",
+      "recursos": {
+        "images": 0,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": []
+    },
+    {
+      "archivo": "EsquinaCarcel/Esquina_actual.blend",
+      "sha256": "d10d8e6bc9e0fdfdc61f50ce7c3f41b6f70d8fc71163a42302a058ac23959a52",
+      "recursos": {
+        "images": 0,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": []
+    },
+    {
+      "archivo": "EsquinaCarcel/Esquina_caliza.blend",
+      "sha256": "1692cdd1b1210b0cd953d1bbef9630acb62d860df5c2e8782c76cbb24f5c202f",
+      "recursos": {
+        "images": 2,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": [
+        {
+          "nombre": "Caliza_Color.png",
+          "empaquetada": true,
+          "sha256": "bfbe4e5e63f3b13098e1f4578c4509038dac9b7aee8786fe1378783ebd13e365",
+          "origen_conocido": "Caliza_Color.png"
+        },
+        {
+          "nombre": "Caliza_Altura.png",
+          "empaquetada": true,
+          "sha256": "1fff381ef696a6eb9cc291b3b01a855bba6c6ea661e986726b98430650f0791d",
+          "origen_conocido": "Caliza_Altura.png"
+        }
+      ]
+    },
+    {
+      "archivo": "EsquinaCarcel/Esquina_clara.blend",
+      "sha256": "e9b810af17ad481c3f0aa8cf4c0c77b166a13e91edd5e8c0390baa416ef90307",
+      "recursos": {
+        "images": 2,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": [
+        {
+          "nombre": "Enrasada_Color.png",
+          "empaquetada": true,
+          "sha256": "ab0f9d636c84f8de2443cb7a2473cc0ce50ee48fa6d62c8630026a3d8b4f61b5",
+          "origen_conocido": "Enrasada_Color.png"
+        },
+        {
+          "nombre": "Enrasada_Altura.png",
+          "empaquetada": true,
+          "sha256": "85bd0f8f6af07be1921d5fa33cdc38d8f22112d22e4f190a82923303692613a8",
+          "origen_conocido": "Enrasada_Altura.png"
+        }
+      ]
+    },
+    {
+      "archivo": "EsquinaCarcel/Esquina_cubierta.blend",
+      "sha256": "46b38c20dd36a98869492e58af329e4aebbe2a6b3f8a5e0cbab59a74cc1acaf0",
+      "recursos": {
+        "images": 0,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": []
+    },
+    {
+      "archivo": "Estacional/Terraza_2025.blend",
+      "sha256": "5e09d8edd312a8dca50f3a5b6d7218f436853be8c2691b6d2361fafb775f17b8",
+      "recursos": {
+        "images": 0,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": []
+    },
+    {
+      "archivo": "Este11_ensayo.blend",
+      "sha256": "01291447a643cb37ab45cd78099c85d13a60bea51ad74041dac87dc4341e3873",
+      "recursos": {
+        "images": 0,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": []
+    },
+    {
+      "archivo": "Este9_ensayo.blend",
+      "sha256": "5a471e45fc5783d0365f2f890238774154ea9b25ffda4dac8ae823688df62b93",
+      "recursos": {
+        "images": 0,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": []
+    },
+    {
+      "archivo": "Fondo_ensayo.blend",
+      "sha256": "96ad5f118db1dc492ca1c3410077cb5a4e96f894c54065840b4a68c434b76f30",
+      "recursos": {
+        "images": 0,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": []
+    },
+    {
+      "archivo": "Ladera_ensayo.blend",
+      "sha256": "2576c2cf154907af2c6a61f0d3bd7c0fa24a2d2bad6e96e0db380ae43cbda3aa",
+      "recursos": {
+        "images": 2,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": [
+        {
+          "nombre": "Enrasada_Color.png",
+          "empaquetada": true,
+          "sha256": "172fda3b7234802562a2568fe8313caafe2fee8d7bc69b21c9ec4beb054fa795",
+          "origen_conocido": "Enrasada_Color.png"
+        },
+        {
+          "nombre": "Enrasada_Altura.png",
+          "empaquetada": true,
+          "sha256": "85bd0f8f6af07be1921d5fa33cdc38d8f22112d22e4f190a82923303692613a8",
+          "origen_conocido": "Enrasada_Altura.png"
+        }
+      ]
+    },
+    {
+      "archivo": "Lucernarios/Anterior/Trigo.blend",
+      "sha256": "fc57b59ed343c073357f754eeb4a61a39d04c9d292305f007a0b2c56c3f2f407",
+      "recursos": {
+        "images": 0,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": []
+    },
+    {
+      "archivo": "Lucernarios/Fondo/Cubiertas.blend",
+      "sha256": "0e8ad23dbf32f3d2b44d4a5e91e80e545ef403b4d8c5531c64918b599cf7055f",
+      "recursos": {
+        "images": 0,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": []
+    },
+    {
+      "archivo": "Lucernarios/Sobre0551.blend",
+      "sha256": "0a808940dc8a57121acc023b165077e2267008d13007d66f802f81f75b785cae",
+      "recursos": {
+        "images": 0,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": []
+    },
+    {
+      "archivo": "Moviles_ensayo.blend",
+      "sha256": "c2f1eb9c8bb43328a6705c7eee933f62fb9a429da3e8b7fb832a91cb2457f648",
+      "recursos": {
+        "images": 0,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": []
+    },
+    {
+      "archivo": "Museo_ensayo.blend",
+      "sha256": "15bce7402ecd7c078133eb1a0c12ff79f7c445dfd20fb3c378147909b115e515",
+      "recursos": {
+        "images": 0,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": []
+    },
+    {
+      "archivo": "Optica551/Anterior.blend",
+      "sha256": "dba81fca4ae692bd8a7ea5a2dfc7c0f9613595a79909c5d8e1b43bab94403a47",
+      "recursos": {
+        "images": 0,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": []
+    },
+    {
+      "archivo": "Optica551/Casa_contraste.blend",
+      "sha256": "8cb67483b64ce81c9fe2aa5ebf4762317641f1c6cc151f95ab30798f740ff1d9",
+      "recursos": {
+        "images": 0,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": []
+    },
+    {
+      "archivo": "Plaza821_ensayo.blend",
+      "sha256": "f3d51fc5d39d0b1c6e1d845b85b4ea9e3194f1858db33aabee71675966ae6faa",
+      "recursos": {
+        "images": 0,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": []
+    },
+    {
+      "archivo": "Plaza834_ensayo.blend",
+      "sha256": "e5f276cf59e3d4b7ce545cbadde541a2abc9fc7fafa485dc6efc8d65a9167c75",
+      "recursos": {
+        "images": 0,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": []
+    },
+    {
+      "archivo": "Quiosco/Seccion.blend",
+      "sha256": "41bf9a0508851128f058675ad895f9ade5143135dd0f655eceaf9e252a2ee985",
+      "recursos": {
+        "images": 0,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": []
+    },
+    {
+      "archivo": "Salvador_ensayo.blend",
+      "sha256": "e43c346fab6683f7ddf890d571bf002ea74640eddde07ee8006b44925cb0cb7f",
+      "recursos": {
+        "images": 0,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": []
+    },
+    {
+      "archivo": "Soportales_ensayo.blend",
+      "sha256": "6701ed83e4495e2a29f4e6610db17124619267553e5f11ccf6c0c6e53952bade",
+      "recursos": {
+        "images": 0,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": []
+    },
+    {
+      "archivo": "Sur13_ensayo.blend",
+      "sha256": "ac97ec3293f3d81b93250d51c70a9eb6f9237709dc73e5cdc37c47cb4c905bc9",
+      "recursos": {
+        "images": 0,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": []
+    },
+    {
+      "archivo": "Sur15_ensayo.blend",
+      "sha256": "be0af5f83d12f71c7895ccd06f8dcc47141e22c611b865d4c142f66a71df6f19",
+      "recursos": {
+        "images": 0,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": []
+    },
+    {
+      "archivo": "Sur16_ensayo.blend",
+      "sha256": "bfa172c0ec623cefb2eb08db4afdf8c4824c7b4efc63c890d2e3b38eb2822de0",
+      "recursos": {
+        "images": 0,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": []
+    },
+    {
+      "archivo": "Sur17_ensayo.blend",
+      "sha256": "9c4a8426fc2ead493c6dcb03515dffb2493cdceb90ef9357d15ae787086d22ea",
+      "recursos": {
+        "images": 0,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": []
+    },
+    {
+      "archivo": "Sur18_ensayo.blend",
+      "sha256": "e2f8dc744058c4c55cbad4270016de546a2054f5af7188f9a64618255050be11",
+      "recursos": {
+        "images": 0,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": []
+    },
+    {
+      "archivo": "Sur19_ensayo.blend",
+      "sha256": "701d86a707ba76bdaf495cf0d3764c5a64736fd4159732acf45450499a5b9061",
+      "recursos": {
+        "images": 0,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": []
+    },
+    {
+      "archivo": "Sur24_ensayo.blend",
+      "sha256": "387e7ab984322c792441fc9ce190544ad96fd06da6013113ba5c7a10260b55a3",
+      "recursos": {
+        "images": 0,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": []
+    },
+    {
+      "archivo": "Trigo7/Encuentro_Trigo7.blend",
+      "sha256": "9f03be01c2caf61f59657341e2494d6a813dc0b0b930af058e33a420c47247d8",
+      "recursos": {
+        "images": 0,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": []
+    },
+    {
+      "archivo": "Trigo7/Pretil_Trigo8.blend",
+      "sha256": "b10fc259d03b9494b7ec7ffaa9e40832eb0212868ed6c13c878191cddbac8b17",
+      "recursos": {
+        "images": 0,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": []
+    },
+    {
+      "archivo": "Trigo_ensayo.blend",
+      "sha256": "0a676cd645e12339f5a36833df64356c824bc2520063cbe1b4da330b253ea7ba",
+      "recursos": {
+        "images": 0,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": []
+    }
+  ]
+}

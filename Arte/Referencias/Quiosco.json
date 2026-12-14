@@ -1,0 +1,44 @@
+{
+  "fuente": "LiDAR PNOA, clase 4. Referencia abierta de octubre de 2015 en Fotografias/plaza2015.jpg.",
+  "n_total": 84,
+  "n_cubierta": 72,
+  "n_frente_bajo": 12,
+  "centro_xy_m": [
+    84.011616,
+    -18.839579
+  ],
+  "angulo_x_este_radianes": -0.4031867,
+  "cota_central_m": 82.122434,
+  "pendiente_x": 0.289966,
+  "pendiente_y": 0.307762,
+  "mediana_p95_maximo_abs_m": [
+    0.0195,
+    0.0554,
+    0.1018
+  ],
+  "percentiles_1_y_99_en_ejes_cubierta_m": [
+    [
+      -1.6668,
+      1.6502
+    ],
+    [
+      -1.3851,
+      1.6703
+    ]
+  ],
+  "extremos_xyz_de_franja_baja_m": [
+    [
+      -1.2639,
+      0.8369
+    ],
+    [
+      -2.1065,
+      -1.4979
+    ],
+    [
+      81.268,
+      81.521
+    ]
+  ],
+  "reservas": "La clase 4 es vegetación media según la clasificación automática. La forma piramidal y la referencia de calle sustentan esta interpretación. Verificar posición, marquesina, base y estado actuales."
+}
