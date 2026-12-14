@@ -1,6 +1,8 @@
 SEPÚLVEDA · Visita 3D · Prueba de recorrido
+© 2026 vdevazquez
+Se reservan los derechos sobre la creación original. Los materiales de terceros se rigen por sus propias licencias.
 
-P inicia o pausa el paseo. T cambia de cámara. V alterna el vuelo. M abre el mapa. Q cambia la nitidez. K guarda una foto.
+W A S D para caminar en PC. En móvil, mueve el joystick izquierdo. Arrastra para mirar. Mayús o el botón Correr aceleran el paso. L permite viajar a pie o desde el aire. Mayús + 0–9 lleva directamente al suelo. P inicia o pausa el paseo. T cambia de cámara. V alterna el vuelo. M abre el mapa. Q cambia la nitidez. K guarda una foto.
 
 Los modelos y materiales son provisionales. Esta maqueta no verifica el acceso real ni la titularidad de las parcelas.
 

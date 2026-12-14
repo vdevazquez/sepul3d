@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="Recorre Sepúlveda con Elvira o sobrevuela la villa. Visita de prueba en 3D del Azogue a El Salvador."><meta name="theme-color" content="#161126"><link rel="icon" href="data:,"><title>Sepúlveda · Visita libre</title>
+<meta name="author" content="vdevazquez"><meta name="copyright" content="© 2026 vdevazquez">
+<meta name="description" content="Recorre Sepúlveda con Elvira o sobrevuela la villa. Visita de prueba en 3D del Azogue a El Salvador."><meta name="theme-color" content="#161126"><link rel="icon" href="data:,"><meta property="og:title" content="Sepúlveda · Visita libre en 3D"><meta property="og:description" content="Camina con Elvira, vuela sobre la villa y descubre sus plazas. Visita en construcción."><meta property="og:type" content="website"><meta property="og:image" content="https://vdevazquez.github.io/sepul3d/portada.jpg"><meta property="og:image:alt" content="Vista aérea del casco de Sepúlveda en la maqueta 3D"><meta property="og:image:width" content="1920"><meta property="og:image:height" content="1080"><meta name="twitter:card" content="summary_large_image"><link rel="preload" as="image" href="./portada.jpg"><link rel="license" href="./creditos.txt"><title>Sepúlveda · Visita libre</title>
 <script type="text/plain" data-ofl="BarlowCondensed">
 Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
 
@@ -201,14 +202,27 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 #esperar p{font-size:clamp(12px,1.3vw,16px);color:#fef5ff;margin:18px auto 0;max-width:90vw}
 #avance{border:0;width:85%;max-width:330px;height:4px;display:block;margin:20px auto 0;background:#ffffff30;border-radius:4px;overflow:hidden}
 #avance::-webkit-progress-bar{background:none}#avance::-webkit-progress-value{background:linear-gradient(90deg,#eb54e2,#ff6480,#ffc977)}
+#esperar .avisoInicial{font-size:13px;max-width:min(90vw,485px);margin:26px auto 0;line-height:1.7;color:white;text-shadow:0 2px 8px #100b23}
+#esperar .avisoInicial b{color:#8ef4fe;display:block}
+#esperar footer{margin-top:28px;font-size:12px;color:#eae5f5}
+#esperar p{min-height:24px}
+@media(max-height:510px){#esperar h1{font-size:65px;margin:2px 0}#esperar p,#esperar .avisoInicial,#esperar footer{margin-top:10px}}
+</style><style>
+html body #esperar:not([hidden]){background:linear-gradient(117deg,#160e30e8,#23172cb0 57%,#93264766),url('./portada.jpg') center/cover, #181324}
+#esperar h1{text-shadow:0 7px 28px #110b2b87}
+#esperar .avisoInicial{background:#131224bf;border-radius:15px;padding:13px 18px;border:1px solid #fff3;backdrop-filter:blur(14px)}
+#esperar footer{text-shadow:0 2px 5px #100e20}
+@media(max-height:410px){#esperar .avisoInicial{padding:6px}}
 </style>
 <body><canvas id="view" aria-label="Sepúlveda en tres dimensiones"></canvas>
 <section id="esperar"><small>SEGOVIA · VISITA LIBRE</small><h1>Sepúlveda</h1>
-<progress id="avance" max="1" value=".02"></progress><p id="paso" aria-live="polite">Leyendo el relieve y la ortofoto</p></section>
+<progress id="avance" max="1" value=".02"></progress><p id="paso" aria-live="polite">Leyendo el relieve y la ortofoto</p>
+<div class="avisoInicial"><b>Los edificios azules de la vista Alcance están en construcción.</b>Usa W A S D en el ordenador o el joystick izquierdo en el móvil.</div>
+<footer>© 2026 vdevazquez</footer></section>
 <script defer src="./villa1-63470a59486caa.js" integrity="sha384-yG8gq6EcSPQUCEbQ8Cm1MXQPd4AyFNFx2rYt3MnmKwVaE5iCef5tNBaIwSON1J/w" crossorigin="anonymous"></script>
 <script defer src="./villa2-48e9f4eb14e94b.js" integrity="sha384-w1kSM3JFpqcaRWznqcMhbc4mDYPtHBuV8kWXr3YtFzq12IdhSpAHdIsCNz4/yPGr" crossorigin="anonymous"></script>
 <script defer src="./villa3-16cd3c30451d06.js" integrity="sha384-5wT3wjOGfwsRga1CuldvSBU6sJVsKvSpj8o/QXj+dEqKRURVDhQ1adzROlukw1xg" crossorigin="anonymous"></script>
 <script defer src="./villa4-744b5534068c94.js" integrity="sha384-LXCQdskYw7xUV/LlGSzozQ3ohIYND7EYRu40OQbsGEBQEyTsnx0OmQ0gRzom7lzh" crossorigin="anonymous"></script>
 <script defer src="./villa5-5cb1552e785ef5.js" integrity="sha384-h0u+PTaTETowRMIWO8hDw4KZV7s4SVUVIL66kUTCwx4XMPBJIO7H9Rm60lq8ojk6" crossorigin="anonymous"></script>
 <script defer src="./villa6-9c6b18021a59c8.js" integrity="sha384-MyRby97ZJEyI3oeL3pB3ReSrGs1QeOT7q9XD/Sm9lDtUQH6MfHKK/IfXovvqbwiT" crossorigin="anonymous"></script>
-<script defer src="./paseo-ae9c244abf5aea.js" integrity="sha384-aWo7s8SSNujyyDSubkjZLGLcq/goDvYnGoh8IVpD9Sl/vs7QmX4sH7VgKR4PepE8" crossorigin="anonymous"></script></body></html>
+<script defer src="./paseo-7fe7e18e0a0ad0.js" integrity="sha384-DrIdcSLPPHP9LJ17lcIrsIZrd1MnO9KYzDfHYh9qaln/sD5Lz5BZhbB2kFrLu+aa" crossorigin="anonymous"></script></body></html>
