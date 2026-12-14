@@ -1,8 +1,0 @@
-{
- "fichero": "Reloj_E.blend",
- "sha256": "5ee7cf9a181c46732091d4aa7504205b705509ee992347bbb4cb1b63a8a70411",
- "componentes": 435,
- "unidos_por_caras": 435,
- "posibles_aislados": [],
- "criterio": "Intersección de caras entre sólidos con origen en el cuerpo central de apoyo. No acredita resistencia ni estabilidad constructiva. Tolerancia numérica de 0,1 micras en BVH."
-}

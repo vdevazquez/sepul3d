@@ -1,8 +1,0 @@
-{
-  "malla": {
-    "triangulos": 912,
-    "primitivas": 3,
-    "bytes": 84952
-  },
-  "uso": "Solo lectura aproximada y control de proyecciones. Incluido ya en la colección 03 del .blend. Sin colisión."
-}

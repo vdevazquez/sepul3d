@@ -1,7 +1,0 @@
-@echo off
-setlocal
-cd /d "%~dp0"
-echo SEPULVEDA - Estudio de Blender 4.3
-powershell.exe -NoProfile -Command "$ErrorActionPreference='Stop'; $m=Get-Content -Raw -LiteralPath 'Estudio.zip.json' | ConvertFrom-Json; $files=@($m.partes.PSObject.Properties | Sort-Object Name); $n=0; foreach($file in $files){$n++; if($file.Name -ne ('Estudio.zip.{0:000}' -f $n) -or (Get-FileHash -LiteralPath $file.Name -Algorithm SHA256).Hash -ne $file.Value){throw ('Revisar la parte '+$n)}}; $dst=Join-Path (Get-Location) 'Estudio.zip'; if(!(Test-Path -LiteralPath $dst)){$o=[IO.File]::Open($dst,[IO.FileMode]::CreateNew);try{foreach($file in $files){$i=[IO.File]::OpenRead((Resolve-Path -LiteralPath $file.Name).Path);try{$i.CopyTo($o)}finally{$i.Dispose()}}}finally{$o.Dispose()}}; if((Get-FileHash -LiteralPath $dst -Algorithm SHA256).Hash -ne $m.sha256){throw 'ZIP distinto de la entrega. Aparta esa copia antes de repetir.'}; if(Test-Path -LiteralPath 'Villa'){Write-Host 'El ZIP es correcto. Se conserva la carpeta Villa existente.'}else{Expand-Archive -LiteralPath $dst -DestinationPath 'Villa'; if(!(Test-Path -LiteralPath 'Villa/Arte/Geometria/Estudio_Sepulveda.blend')){throw 'No se encontro la escena.'}; Write-Host 'Abre Villa\Arte\Geometria\Estudio_Sepulveda.blend con Blender 4.3 o posterior.'}"
-if errorlevel 1 echo Comprueba que has extraido el repositorio completo y que estan todas las partes de Estudio.zip.
-pause
