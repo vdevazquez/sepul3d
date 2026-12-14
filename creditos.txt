@@ -1,5 +1,5 @@
 SEPÚLVEDA · Visita 3D · Prueba de recorrido
-© 2026 vdevazquez
+© 2026 Mario Vazquez
 Se reservan los derechos sobre la creación original. Los materiales de terceros se rigen por sus propias licencias.
 
 W A S D para caminar en PC. En móvil, mueve el joystick izquierdo. Arrastra para mirar. Mayús o el botón Correr aceleran el paso. L permite viajar a pie o desde el aire. Mayús + 0–9 lleva directamente al suelo. P inicia o pausa el paseo. T cambia de cámara. V alterna el vuelo. M abre el mapa. Q cambia la nitidez. K guarda una foto.
@@ -15,12 +15,20 @@ https://creativecommons.org/licenses/by/4.0/
 Dirección General del Catastro, Edificios y Direcciones INSPIRE 40227.
 Datos derivados sin carácter oficial.
 © colaboradores de OpenStreetMap. ODbL 1.0. Se incluyen vías, hitos y
-atributos de origen por separado en Datos_OSM.
+atributos de origen por separado en Datos_OSM del paquete de la visita.
 https://www.openstreetmap.org/copyright
 https://opendatacommons.org/licenses/odbl/1-0/
 Three.js y fzstd tienen sus respectivas licencias incluidas.
 Tipografía Barlow Condensed y Manrope. SIL Open Font License 1.1 en el
 HTML y en la carpeta Tipografia.
+
+Datos y condiciones de uso del mapa
+https://github.com/vdevazquez/sepul3d/blob/main/LICENCIAS.md
+https://github.com/vdevazquez/sepul3d/tree/main/Jugar
+
+
+Referencias de movimiento de Carnegie Mellon University
+The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
 
 
 THREE-LICENSE.txt
