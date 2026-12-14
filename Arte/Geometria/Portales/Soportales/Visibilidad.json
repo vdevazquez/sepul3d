@@ -4,11 +4,11 @@
   "origen": "AA",
   "sha256": {
     "tomas.json": "5e6f79f31ab6c005b476348273b6b94aa15c24e42a00e92dcd3de24a2396b955",
-    "control_glb.json": "de16d0b3db1b4090ef886b4e3234b442f2c15b8379ec5ce0b3a23d5f799a1f88",
-    "control_terreno.json": "5e1b2811ec10cc20cab0160d1065313f5916cbdcc6ecb8d27343edf000cdaa15",
+    "control_glb.json": "27fa6ff1c41cc3de3f0101ce5a3f0c231d94eb597bf959576e1c04713fc5c00d",
+    "control_terreno.json": "ab7670e1bb855bf68cd8f7bd49f0eea4d18f6927ec8c5f5e9702a5bb3184979a",
     "Perfiles.csv": "fc4c9ce72a7ca1a886869d9b763db0d7fa7b7e36da8f4aec065bb7bd20d9e627",
-    "Luces.json": "26b5b3d575be33dda66f0037a71e49c73e562a3ef5c4050232d058ea7162cc9d",
-    "Pilares.json": "0f34793ab10e608584065140cea2c8b4f09867ee6b1db7635cac2657263b9c3e"
+    "Luces.json": "a57536d2639cf3a419c2983297fd98e6082f0d1180ed88d9c0c13fa3159f0046",
+    "Pilares.json": "4f7ea868c0910b1830feda59cef1e6be25fb7435e7569da3843ee33b9d4350e0"
   },
   "bocas": [
     {

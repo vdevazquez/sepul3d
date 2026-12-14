@@ -50,7 +50,7 @@ function aristas(pol){
  }
  return lista
 }
-assert.equal(PLANO,8)
+assert.equal(PLANO,10)
 assert.equal(anillos.length,22)
 assert.equal(perfil.calle.length,150)
 assert.deepEqual(anillos,leer('Arte/Precision/mobiliario_fueros.json').map(q=>q.puntos))

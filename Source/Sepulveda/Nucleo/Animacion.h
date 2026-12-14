@@ -17,6 +17,7 @@ namespace SepGeo
     struct Ciclo {
         std::uint32_t Modelo = 0, N = 0, Partes = 0, Cuadros = 0;
         float Velocidad = 0, Duracion = 0;
+        bool EnEspera() const {return Modelo>=25 && Modelo<32;}
         const std::uint8_t* Rangos = nullptr;
         const std::uint8_t* Animacion = nullptr;
 
@@ -50,11 +51,11 @@ namespace SepGeo
 
     template<typename F>
     inline bool LeerCiclos(const std::uint8_t* P, std::size_t Restante, F Visitar) {
-        if (!P || Restante < 8 || std::memcmp(P,"ANM1",4) || Escalar<std::uint32_t>(P+4)!=5) return false;
+        if (!P || Restante < 8 || std::memcmp(P,"ANM1",4) || Escalar<std::uint32_t>(P+4)!=12) return false;
         Restante-=8;
         P+=8;
-        constexpr std::uint32_t Ids[5]={5,7,15,16,17};
-        for (std::uint32_t I=0; I<5; ++I) {
+        constexpr std::uint32_t Ids[12]={5,7,15,16,17,25,26,27,28,29,30,31};
+        for (std::uint32_t I=0; I<12; ++I) {
             if (Restante<24) return false;
             Ciclo C;
             C.Modelo=Escalar<std::uint32_t>(P);
@@ -64,7 +65,9 @@ namespace SepGeo
             C.Velocidad=Escalar<float>(P+16);
             C.Duracion=Escalar<float>(P+20);
             if (C.Modelo!=Ids[I] || C.N<3 || C.N>500000 || !C.Partes || C.Partes>512 || C.Partes<(C.Modelo==7?17U:(C.Modelo==16?12U:10U)) ||
-                C.Cuadros<2 || C.Cuadros>600 || !(C.Velocidad>0 && C.Velocidad<1000) ||
+                C.Cuadros<2 || C.Cuadros>600 ||
+                (C.EnEspera() ? (C.Velocidad!=0.f || C.Cuadros!=120 || C.Duracion!=12.f || C.Partes<13) :
+                                !(C.Velocidad>0 && C.Velocidad<1000)) ||
                 !(C.Duracion>.01f && C.Duracion<20)) return false;
             const auto Bytes = 36+8*C.Partes+(12+48*C.Partes)*C.Cuadros;
             if (Bytes>Restante) return false;

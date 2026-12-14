@@ -21,6 +21,13 @@ id;nombre;ancho_m;largo_m;alto_m;cota_minima_local_m;vertices;triangulos;bytes_e
 19;pan;0.278;0.1978;0.149;-0.001;182;208;9072;no;caja de banco;-Recurso=19 -Patron -HoraSolar=9 -Capturas;Pendiente de inspección en motor;sin medir;sin medir
 20;saco1;0.4181;0.3575;0.562;0.003;336;608;19416;no;caja de banco;-Recurso=20 -Patron -HoraSolar=9 -Capturas;Pendiente de inspección en motor;sin medir;sin medir
 21;saco2;0.4181;0.3575;0.562;0.003;336;608;19416;no;caja de banco;-Recurso=21 -Patron -HoraSolar=9 -Capturas;Pendiente de inspección en motor;sin medir;sin medir
-22;corral_abierto;1.617;1.3454;1.6429;0.0;4054;3592;189072;no;caja de banco;-Recurso=22 -Patron -HoraSolar=9 -Capturas;Pendiente de inspección en motor;sin medir;sin medir
+22;corral_abierto;1.617;1.3454;1.6055;0.0;4054;3592;189072;no;caja de banco;-Recurso=22 -Patron -HoraSolar=9 -Capturas;Pendiente de inspección en motor;sin medir;sin medir
 23;molino;3.6;2.337;2.3425;-0.151;3620;2616;161736;no;sin colisión;-Recurso=23 -Patron -HoraSolar=9 -Capturas;Pendiente de inspección en motor;sin medir;sin medir
 24;horno;3.6;2.337;2.3425;-0.151;4177;2816;184188;no;sin colisión;-Recurso=24 -Patron -HoraSolar=9 -Capturas;Pendiente de inspección en motor;sin medir;sin medir
+25;fila0;0.5803;0.4784;1.6757;-0.0108;3571;5644;196308;sí;caja de banco;-Recurso=25 -Patron -HoraSolar=9 -Capturas;Pendiente de inspección en motor;sin medir;sin medir
+26;fila1;0.6781;0.5288;1.618;-0.0082;3697;5932;204300;sí;caja de banco;-Recurso=26 -Patron -HoraSolar=9 -Capturas;Pendiente de inspección en motor;sin medir;sin medir
+27;fila2;0.5915;0.5324;1.7322;-0.0029;3719;5528;200244;sí;caja de banco;-Recurso=27 -Patron -HoraSolar=9 -Capturas;Pendiente de inspección en motor;sin medir;sin medir
+28;fila3;0.6209;0.5041;1.8341;-0.0034;3485;5488;191340;sí;caja de banco;-Recurso=28 -Patron -HoraSolar=9 -Capturas;Pendiente de inspección en motor;sin medir;sin medir
+29;fila4;0.6246;0.4082;1.6469;-0.0028;3485;5488;191340;sí;caja de banco;-Recurso=29 -Patron -HoraSolar=9 -Capturas;Pendiente de inspección en motor;sin medir;sin medir
+30;fila5;0.5923;0.5399;1.6842;-0.0062;3697;5932;204300;sí;caja de banco;-Recurso=30 -Patron -HoraSolar=9 -Capturas;Pendiente de inspección en motor;sin medir;sin medir
+31;fila6;0.5658;0.5829;1.7387;-0.0072;3485;5488;191340;sí;caja de banco;-Recurso=31 -Patron -HoraSolar=9 -Capturas;Pendiente de inspección en motor;sin medir;sin medir

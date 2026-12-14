@@ -1,0 +1,125 @@
+{
+ "origen": {
+  "Castillo/Mirada/Comparar.html": "fe845dd3e79791bdcc735848e2c10a8ab422155082f33a52d2ad597d3a9ab6f9",
+  "Portales/Corral/Comparar.html": "d300d6e010d3975a341cb9bfb8ce8bdcba2c6f1874a973b7dc069d35c1755c34",
+  "Portales/Revision/cotejos.py": "88d391dc673a881821ad31df5c9529d910fc034842e0a0ab43a650364e33ccd5",
+  "Portales/Revision/portable.py": "6162c9a02ebb6b0d53520b9fc8024f5580389c2e23b6884ed3d555b47620fd05",
+  "Portales/Revision/pareja.tmpl": "dbfd560f55de75e544c448a97ba648d6d43d9cae2327e57ef9723dd93bffb4d0"
+ },
+ "autonomos": {
+  "2025": {
+   "pagina": "La_espadaña_2025.html",
+   "imagenes": 7,
+   "bytes": 9098387,
+   "sha256": "e800669e62eb09b5d17fd2c1411bf573b769e6e5b1ad640ec9dfcffec18cf051"
+  },
+  "2018": {
+   "pagina": "La_espadaña_2018.html",
+   "imagenes": 6,
+   "bytes": 5991833,
+   "sha256": "f4570ad4f5c224e97a72b23f761fccfc1618d41d6ad2d363e2cfb052d25339a8"
+  },
+  "2016": {
+   "pagina": "La_espadaña_2016.html",
+   "imagenes": 6,
+   "bytes": 6145100,
+   "sha256": "22af51495e9177e3cfc71eaa4b854526996790c0de5b0057e23b591e48f46a66"
+  },
+  "corral": {
+   "pagina": "Alfonso_VI_1.html",
+   "imagenes": 6,
+   "bytes": 6978284,
+   "sha256": "cbecea6f5190b3bad21e6d9965656ee742cc83c59cc931eacd147a28835174dd"
+  }
+ },
+ "lecturas": [
+  {
+   "edicion": "plaza",
+   "ancho": 1380,
+   "alto": 855,
+   "pares": 10,
+   "imagenes": 20
+  },
+  {
+   "edicion": "portal",
+   "ancho": 1380,
+   "alto": 855,
+   "pares": 3,
+   "imagenes": 6
+  },
+  {
+   "edicion": "2025",
+   "ancho": 1380,
+   "alto": 855,
+   "pares": 4,
+   "imagenes": 8
+  },
+  {
+   "edicion": "2018",
+   "ancho": 1380,
+   "alto": 855,
+   "pares": 3,
+   "imagenes": 6
+  },
+  {
+   "edicion": "2016",
+   "ancho": 1380,
+   "alto": 855,
+   "pares": 3,
+   "imagenes": 6
+  },
+  {
+   "edicion": "corral",
+   "ancho": 1380,
+   "alto": 855,
+   "pares": 3,
+   "imagenes": 6
+  },
+  {
+   "edicion": "plaza",
+   "ancho": 390,
+   "alto": 825,
+   "pares": 10,
+   "imagenes": 20
+  },
+  {
+   "edicion": "portal",
+   "ancho": 390,
+   "alto": 825,
+   "pares": 3,
+   "imagenes": 6
+  },
+  {
+   "edicion": "2025",
+   "ancho": 390,
+   "alto": 825,
+   "pares": 4,
+   "imagenes": 8
+  },
+  {
+   "edicion": "2018",
+   "ancho": 390,
+   "alto": 825,
+   "pares": 3,
+   "imagenes": 6
+  },
+  {
+   "edicion": "2016",
+   "ancho": 390,
+   "alto": 825,
+   "pares": 3,
+   "imagenes": 6
+  },
+  {
+   "edicion": "corral",
+   "ancho": 390,
+   "alto": 825,
+   "pares": 3,
+   "imagenes": 6
+  }
+ ],
+ "fallos": [],
+ "peticiones_externas": [],
+ "version": "156.0.8078.79",
+ "prueba": "A, A / B, B, flecha, arrastre hasta 33 %, modo doble lateral o apilado, vuelta, tamaños nativos y desbordamiento en todas las pestañas. Sin peticiones de red."
+}

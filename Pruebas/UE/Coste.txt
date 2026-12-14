@@ -1,23 +1,23 @@
 g++ (Debian 14.2.0-19) 14.2.0
 model name	: AMD EPYC 9V74 80-Core Processor
-a33b698e008f092818d51248549a760b947be2ac9ebcc0653cbcfec695edb515  Content/Datos/Ensayos.spl
-67712c3cc5c74e62311c9f002adc59f364e2fc1503c341c8271a07e1acaf01d2  Content/Datos/Movimientos.spl
+f7fb00f469f3aeddd8b34643ec35c7200935f4bca0fffb52e304f16bb085629d  Content/Datos/Ensayos.spl
+ec8c84dcba32509f3a6f18c0bd6e7606596cf8b49d5856503ce48e468d9949c8  Content/Datos/Movimientos.spl
 64d1bbae661881ab9fded8973fd3c4f307c2d57133ed9c46ac4f2e50a1d440d9  Content/Datos/Suelo2025.spl
-d843be5a2bc8a103987b9477335b69f879eb99d75ebb7af11442e61704f486f9  Content/Datos/Borde.spl
+5f6159e37c38415b6024a9ca81e02c995e6526e254813afafd29673e9f42f7ee  Content/Datos/Borde.spl
 Prueba C++20 en un hilo de CPU, lecturas sobre datos residentes. Se omite la primera iteración.
 Sin creación de componentes, Chaos, copia a GPU ni renderizado. Rendimiento de UE y FPS sin medir.
-290 primitivas VIS1 · 1310208 triángulos · 102410588 bytes.
-Validación del archivo VIS1 · 25 iteraciones · mediana 13.3949 ms · p95 30.8698 ms · p99 35.2426 ms
-   CPU del proceso · mediana 9.8380 ms · p95 11.7670 ms · p99 12.4155 ms
-Base tangente y canales UV de la piedra y del pavimento · 40 iteraciones · mediana 7.5598 ms · p95 24.9727 ms · p99 29.4103 ms
-   CPU del proceso · mediana 6.9100 ms · p95 7.8443 ms · p99 8.9858 ms
-Interpolación de cinco ciclos y transformación de posiciones y normales · 900 iteraciones · mediana 0.1541 ms · p95 0.3158 ms · p99 0.7271 ms
-   CPU del proceso · mediana 0.1550 ms · p95 0.2920 ms · p99 0.4970 ms
-Suma de control 283175131.6166.
+308 primitivas VIS1 · 1524155 triángulos · 119499380 bytes.
+Validación del archivo VIS1 · 25 iteraciones · mediana 10.8026 ms · p95 52.9725 ms · p99 58.1149 ms
+   CPU del proceso · mediana 10.8070 ms · p95 52.9314 ms · p99 58.1163 ms
+Base tangente y canales UV de la piedra y del pavimento · 40 iteraciones · mediana 8.2093 ms · p95 89.2558 ms · p99 126.2922 ms
+   CPU del proceso · mediana 8.2110 ms · p95 89.2079 ms · p99 124.2884 ms
+Interpolación de cinco marchas y siete esperas con transformación de posiciones y normales · 900 iteraciones · mediana 0.3882 ms · p95 0.6351 ms · p99 0.7747 ms
+   CPU del proceso · mediana 0.3890 ms · p95 0.6380 ms · p99 0.7801 ms
+Suma de control 623591397.4003.
 Estimación geométrica sobre VIS1 con todas las capas visibles. Porcentaje de triángulos en cajas que tocan el campo visual.
 Muestras cada 0,5 m en la rasante con los ajustes de terreno. Cámara de control a 3,65 m, inclinación de 12,9 grados, campo vertical 56 grados y relación 16/9.
 Sin oclusión, maniobras, objetos móviles ni acortamiento del brazo. No se estiman milisegundos de GPU con esta prueba.
-Trigo al Museo · caja única 100.0000 % · cajas por sección 29.4927 %
-Subida · caja única 100.0000 % · cajas por sección 23.5486 %
-Bajada · caja única 100.0000 % · cajas por sección 68.9431 %
-Máximo residente del proceso de prueba 129.6172 MiB.
+Trigo al Museo · caja única 100.0000 % · cajas por sección 27.4109 %
+Subida · caja única 100.0000 % · cajas por sección 32.9767 %
+Bajada · caja única 100.0000 % · cajas por sección 63.9471 %
+Máximo residente del proceso de prueba 147.4648 MiB.

@@ -5,8 +5,11 @@ from scipy.sparse import csr_matrix
 from scipy.sparse.csgraph import connected_components
 file=Path(sys.argv[1])if len(sys.argv)>1 else root.parent/'Castillo_ensayo.glb'
 materials=list(glb(file))
-assert len(materials)==8+any(k.startswith('Mampostería clara · ')for k,*_ in materials)
-name,P,F,U=next(parts for parts in materials if parts[0]=='Mampostería · Castillo_ensayo')
+normalizada=any(k=='Sillería · Regidor'for k,*_ in materials)
+assert len(materials)==8+any(k.startswith('Mampostería clara · ')for k,*_ in materials)+normalizada
+name,P,F,U=next(parts for parts in materials if parts[0]==('Mampostería · Castillo' if normalizada else 'Mampostería · Castillo_ensayo'))
+# Regreso a metros a partir de las coordenadas normalizadas del atlas periódico.
+if normalizada:U=U*4
 i,j=F.ravel(),F[:,[1,2,0]].ravel()
 match=np.abs(P[:,2]+U[:,1]-80)<.00001
 # Los cuatro testeros planos desarrollan cada planta por separado. Separar
@@ -38,5 +41,6 @@ out=dict(material=name,primitivas=len(materials),triangulos_material=len(F),
     razon_uv_3d=np.percentile(metric/length,[1,50,99]).round(6).tolist(),costuras_m_y_puntos=branches,
     sha_glb=hashlib.sha256(file.read_bytes()).hexdigest(),
     version='U longitudinal. V de glTF igual a 80 menos Z local. Se agrupan los vértices coincidentes y se excluyen las tapas y otras caras sin esa proyección. La rugosidad añade pequeñas variaciones respecto al desarrollo.')
+if normalizada:out.update(periodo_m=[4.,4.],version='UV glTF multiplicadas por 4 m para la comprobación. '+out['version'])
 print(out)
 (file.parent/'control_uv.json'if len(sys.argv)>1 else root/'control_uv.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')

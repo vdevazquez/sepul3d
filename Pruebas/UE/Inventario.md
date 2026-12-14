@@ -2,52 +2,57 @@
 
 Resultado del conversor y sus lectores. No se inició el motor. Los conteos de triángulos describen archivos de intercambio y no indican cuántas caras renderizará una cámara.
 
-El archivo VIS1 contiene 290 secciones, 2.407.809 vértices y 1.310.208 triángulos. Incluye 48 GLB y las capas geométricas de ensayo.
+El archivo VIS1 contiene 308 secciones, 2.811.170 vértices y 1.524.155 triángulos. Incluye 54 GLB y las capas geométricas de ensayo.
 
-Hay 179 partes catastrales ocultas solo en el laboratorio más la excepción 0591, cuyo paso provisional tiene una colisión independiente. El resto de sustituciones mantiene las huellas de referencia. Se conservan 37 prolongaciones inferiores. Se omiten los apoyos de 0532, 0533, 0570, 0584, 0585, 0830 porque se oculta el volumen original.
+Hay 180 partes catastrales ocultas solo en el laboratorio más la excepción 0591, cuyo paso provisional tiene una colisión independiente. El resto de sustituciones mantiene las huellas de referencia. Se conservan 36 prolongaciones inferiores. Se omiten los apoyos de 0532, 0533, 0570, 0571, 0584, 0585, 0830 porque se oculta el volumen original.
 
-Los contornos de colisión comprenden 3 obstáculos del museo, 4 del frente de la casa consistorial y 386 prismas adicionales. Los 22 contornos del pretil de Los Fueros se dividen en 152 prismas convexos según los apoyos de su perfil, conservando las esquinas originales. El conjunto de 25 superficies de calle y jardín mide 2348,59 m² al sumar sus máscaras. Sus juntas y alturas están pendientes de medición.
+Los contornos de colisión comprenden 3 obstáculos del museo, 4 del frente de la casa consistorial y 453 prismas adicionales. Los 22 contornos del pretil de Los Fueros se dividen en 152 prismas convexos según los apoyos de su perfil, conservando las esquinas originales. El conjunto de 25 superficies de calle y jardín mide 2357,93 m² al sumar sus máscaras. Sus juntas y alturas están pendientes de medición.
 
 ## Implantación visual
 
 | Fuente | Sustituye | Superpuesta a | Triángulos | Obstáculos adicionales | SHA-256 abreviado |
 |---|---|---|---:|---:|---|
 | [Azogue_ensayo](../../Arte/Geometria/Azogue_ensayo.glb) | 0591 | — | 25.492 | 0 | `9c7cba6d39e9` |
-| [Castillo_ensayo](../../Arte/Geometria/Castillo_ensayo.glb) | 0540 | — | 56.732 | 0 | `9c926dcf2110` |
+| [Castillo_ensayo](../../Arte/Geometria/Castillo_ensayo.glb) | 0540 | — | 64.676 | 0 | `7644ced57e8a` |
 | [Museo_ensayo](../../Arte/Referencias/Museo_ensayo.glb) | 0586 | — | 26.932 | 0 | `18ac813b2b6d` |
-| [Salvador_ensayo](../../Arte/Referencias/Salvador_ensayo.glb) | 0394, 0395, 0396 | — | 50.192 | 2 | `59187d3a4c4b` |
+| [Salvador_H06](../../Arte/Subida/Poniente/Salvador_H06.glb) | 0394, 0395, 0396 | — | 50.368 | 2 | `f7164e4d8fea` |
 | [Trigo_ensayo](../../Arte/Referencias/Trigo_ensayo.glb) | 0551 | — | 38.984 | 0 | `f5887aa4de14` |
 | [Plaza821_ensayo](../../Arte/Referencias/Plaza821_ensayo.glb) | 0821 | — | 12.424 | 0 | `e7d9b149a6b9` |
 | [Carcel_ensayo](../../Arte/Geometria/Carcel_ensayo.glb) | — | 0539, 0541, 0542 | 34.964 | 0 | `e051080cec70` |
 | [Plaza834_ensayo](../../Arte/Referencias/Plaza834_ensayo.glb) | — | 0834 | 23.156 | 0 | `e714bfe7dac0` |
 | [Copas](../../Pruebas/Figuras/Alzado/Copas.glb) | — | — | 98.176 | 12 | `279d4696156e` |
 | [Ramaje_UE](../../Arte/Subida/Frentes/Bordes/Copas/Curva/Ramaje_UE.glb) | — | 0506, 0507 | 51.792 | 0 | `3b6b5ed7a59f` |
+| [RamajeMargen_UE](../../Arte/Subida/Ladera/RamajeMargen_UE.glb) | — | — | 174.564 | 0 | `7d70b1db9ba3` |
 | [Vehiculos](../../Pruebas/Figuras/Alzado/Vehiculos.glb) | — | — | 12.468 | 3 | `502839992b1a` |
 | [Casco_2025](../../Arte/Geometria/Techos/Casco_2025.glb) | [Selección de cubiertas](../../Arte/Geometria/Techos/partes.json) | — | 28.516 | 0 | `cd0b4107eafc` |
 | [Norte_ensayo](../../Arte/Geometria/Norte_ensayo.glb) | 0817, 0819 | — | 18.700 | 0 | `dafe5bbdf755` |
 | [Ala537_ensayo](../../Arte/Geometria/Ala537_ensayo.glb) | 0537 | — | 6.696 | 0 | `da07f50ec026` |
-| [Alfonso_ensayo](../../Arte/Geometria/Alfonso_ensayo.glb) | 0556 | — | 39.772 | 0 | `233ce3c5d7a5` |
+| [Alfonso_ensayo](../../Arte/Geometria/Alfonso_ensayo.glb) | 0556 | — | 42.580 | 0 | `dfb48e5dcaae` |
 | [Bajada_ensayo](../../Arte/Geometria/Bajada_ensayo.glb) | 0491 | 0492, 0493 | 22.196 | 8 | `2bd0ce1e4a5a` |
 | [Barbacana_ensayo](../../Arte/Geometria/Barbacana_ensayo.glb) | 0532, 0533, 0538, 0584, 0809, 0812, 0813, 0814, 0815 | 0810, 0585 | 59.284 | 0 | `442f6c96e658` |
+| [Cubierta571_ensayo](../../Arte/Geometria/Cubierta571_ensayo.glb) | 0571 | — | 4.872 | 0 | `d31bfbf753ee` |
 | [Remate_ensayo](../../Arte/Geometria/Remate_ensayo.glb) | 0585 | — | 4.620 | 0 | `8c235f717624` |
 | [Santos_ensayo](../../Arte/Geometria/Santos_ensayo.glb) | 0590 | 0582, 0583, 0587 | 47.516 | 9 | `ef6895b64d4f` |
 | [Terraza_ensayo](../../Arte/Geometria/Terraza_ensayo.glb) | — | 0815, 0817 | 2.008 | 3 | `edff535d2f12` |
 | [Fueros_ensayo](../../Arte/Precision/Fueros_ensayo.glb) | — | — | 5.284 | 22 | `968e28eb3dfc` |
 | [Merlones_ensayo](../../Arte/Precision/Merlones_ensayo.glb) | — | — | 624 | 21 | `ea61f43bace9` |
 | [Cruce_ensayo](../../Arte/Referencias/Cruce_ensayo.glb) | 0566, 0570 | — | 33.296 | 0 | `2e40b3be7f7e` |
+| [Curva_ensayo](../../Arte/Referencias/Curva_ensayo.glb) | — | — | 296 | 14 | `3abf62f6dcdd` |
 | [Encuentro_ensayo](../../Arte/Referencias/Encuentro_ensayo.glb) | — | 0542, 0747, 0748 | 21.866 | 0 | `84a97f6b63ad` |
 | [Esquina25_ensayo](../../Arte/Referencias/Esquina25_ensayo.glb) | 0747, 0748, 0750 | 0749 | 9.964 | 4 | `ab9be798a0c3` |
 | [Este11_ensayo](../../Arte/Referencias/Este11_ensayo.glb) | 0799, 0800, 0801 | — | 31.356 | 0 | `8275c0319f58` |
 | [Este9_ensayo](../../Arte/Referencias/Este9_ensayo.glb) | 0797, 0798 | — | 39.404 | 0 | `b11271a0cec9` |
+| [Fernan12_ensayo](../../Arte/Referencias/Fernan12_ensayo.glb) | — | 0571 | 2.428 | 9 | `bcded17e02d3` |
 | [Fondo_ensayo](../../Arte/Referencias/Fondo_ensayo.glb) | 0280, 0442, 0444, 0479, 0480, 0487, 0726, 0727, 0732, 0744, 0779, 0781 | — | 1.280 | 0 | `ebc00fafdf87` |
 | [Ladera_ensayo](../../Arte/Referencias/Ladera_ensayo.glb) | 0488, 0489, 0490 | — | 27.716 | 0 | `df1a9382e5b9` |
 | [Moviles_ensayo](../../Arte/Referencias/Moviles_ensayo.glb) | — | — | 7.052 | 9 | `bab8602f2f52` |
+| [Peana_ensayo](../../Arte/Referencias/Peana_ensayo.glb) | — | — | 60 | 1 | `2925e84be503` |
 | [Soportales_ensayo](../../Arte/Referencias/Soportales_ensayo.glb) | 0829, 0830, 0832 | 0831 | 44.188 | 10 | `9a8b7bcffc00` |
 | [Sur13_ensayo](../../Arte/Referencias/Sur13_ensayo.glb) | 0706, 0707, 0708, 0709, 0710, 0711, 0712, 0713 | — | 13.020 | 2 | `8a6cf8a1158f` |
 | [Sur15_ensayo](../../Arte/Referencias/Sur15_ensayo.glb) | — | 0807, 0808 | 32.784 | 0 | `0da052551e78` |
 | [Sur16_ensayo](../../Arte/Referencias/Sur16_ensayo.glb) | 0806 | — | 26.648 | 0 | `cd4bce14b38e` |
 | [Sur17_ensayo](../../Arte/Referencias/Sur17_ensayo.glb) | 0803, 0805 | 0802, 0804 | 7.216 | 0 | `95be9c45b1cd` |
-| [Sur18_ensayo](../../Arte/Referencias/Sur18_ensayo.glb) | 0762 | 0761 | 34.272 | 2 | `e8eb34f7f6fa` |
+| [Sur18_ensayo](../../Arte/Referencias/Sur18_ensayo.glb) | 0762 | 0761 | 38.388 | 2 | `62ed73b4a4ec` |
 | [Sur19_ensayo](../../Arte/Referencias/Sur19_ensayo.glb) | 0758 | 0759 | 15.096 | 13 | `fd34ed82d875` |
 | [Sur24_ensayo](../../Arte/Referencias/Sur24_ensayo.glb) | 0751 | 0752, 0753, 0756, 0757 | 41.020 | 2 | `064453b467c1` |
 | [Cierre_ensayo](../../Arte/Subida/Cierre_ensayo.glb) | — | 0506, 0507 | 18.924 | 48 | `5b1d95412140` |
@@ -56,6 +61,7 @@ Los contornos de colisión comprenden 3 obstáculos del museo, 4 del frente de l
 | [Fernan5_ensayo](../../Arte/Subida/Fernan5_ensayo.glb) | 0527, 0528, 0529 | — | 14.628 | 10 | `47150d15a491` |
 | [Fernan_ensayo](../../Arte/Subida/Fernan_ensayo.glb) | 0508, 0509 | — | 16.416 | 5 | `2b19f1bd1fd6` |
 | [Levante_ensayo](../../Arte/Subida/Levante_ensayo.glb) | — | 0394, 0396 | 76 | 6 | `a77fa5a8f120` |
+| [Margen_ensayo](../../Arte/Subida/Margen_ensayo.glb) | — | — | 13.844 | 43 | `dbd8ad3c9767` |
 | [Pretil_ensayo](../../Arte/Subida/Pretil_ensayo.glb) | — | — | 15.440 | 41 | `09e6b68c660f` |
 | [Teatro_ensayo](../../Arte/Subida/Teatro_ensayo.glb) | 0534, 0535 | — | 3.876 | 7 | `cfd6a99cc9ec` |
 | [Oeste_ensayo](../../Arte/Trigo/Oeste_ensayo.glb) | 0543, 0545 | 0544, 0547 | 13.404 | 0 | `62a90c3678ba` |
@@ -84,7 +90,7 @@ Los contornos de colisión comprenden 3 obstáculos del museo, 4 del frente de l
 | B03 | losa_clara | 8,414 | 510 |
 | B04 | losa_clara | 7,817 | 1.106 |
 | B08 | losa_clara | 14,593 | 1.784 |
-| ES01 | empedrado_irregular | 331,739 | 16.756 |
+| ES01 | empedrado_irregular | 341,077 | 19.611 |
 | LF01 | losa_clara | 54,351 | 10.180 |
 | J01 | suelo_de_jardin | 211,707 | 3.042 |
 | LF02 | tono_intermedio | 29,597 | 5.580 |
@@ -95,9 +101,11 @@ En T01 se han recortado 263 losas al contorno. En 33 de ellas se distinguen los 
 
 En P01 y P05 la [tesela de la plaza](Adoquin.json) sigue la superficie de 390,875 m² de los dos sectores. Se emplean dos normales de escala propia, una sola textura de color y rugosidad, y 10 mm de separación visual sobre la rasante.
 
-En LF02 y BA02 se insinúa un tono intermedio de grano fino. En BA01 se presenta el asfalto de la Barbacana. Las máscaras de color se desvanecen respectivamente en los últimos 55, 28 y 58 cm. No se añaden juntas, huellas de colisión ni cambios de sonido.
+El [paño T02](Carcel.json) usa una sola proyección de 24 × 12 m frente a la Cárcel. Los sectores LF02 y BA02 mantienen el tono intermedio de grano fino. En BA01 se ensaya un [adoquín oscuro](Barbacana.json) con las hiladas orientadas según el eje curvo de la calle. La opción `-Asfalto` devuelve a BA01 el material anterior. Las transiciones de LF02, BA02 y BA01 ocupan los 55, 28 y 58 cm finales. Se conservan las mallas físicas y el sonido de las pisadas.
 
-La [canaleta de la Subida](AtlasCanal.json) proyecta ES01 mediante UV con origen superior izquierdo. En J01, el [mantillo de ensayo](Mantillo.json) se proyecta sobre el plano dominante del talud. Ambos siguen la malla de origen a 10 mm de la rasante y carecen de colisión. J01 se excluye del registro de pisadas sobre adoquín.
+El [paño del Regidor](Regidor.json) mantiene el origen y la extensión de las UV de glTF. Los [torreones del Castillo](Torreones.json) repiten la mampostería cada 4 m. Son hipótesis de acabado sobre la geometría 0540, pendientes de cotejo en campo.
+
+La [canaleta de la Subida](AtlasCanal.json) proyecta ES01 mediante UV con origen superior izquierdo. En J01, el [mantillo de ensayo](Mantillo.json) se proyecta sobre el plano dominante del talud. El mantillo sigue la malla de origen a 10 mm y ES01 a 0,5 mm de la rasante y carecen de colisión. J01 se excluye del registro de pisadas sobre adoquín.
 
 El resto de sectores emplea las [tres familias de pavimento de Three](Calzadas.json) a 10 mm de la rasante. En LF01 la banda sigue el eje de 98 estaciones de Los Fueros. Se conserva un color por vértice para equipos sin estos mapas. La colisión sigue el terreno. El despiece es una hipótesis de estudio.
 
@@ -109,4 +117,4 @@ SHA-256 de la superficie de 2025
 
 SHA-256 de VIS1
 
-`a33b698e008f092818d51248549a760b947be2ac9ebcc0653cbcfec695edb515`
+`f7fb00f469f3aeddd8b34643ec35c7200935f4bca0fffb52e304f16bb085629d`

@@ -165,11 +165,23 @@ export function visibilidad(renderer,scene,camera){
  const draw=renderer.renderBufferDirect,memoria=memoriaSolar(renderer)
  // Three r170. El filtrado de la cámara nunca elimina por sí solo un objeto del mapa solar.
  const visible=lineasDeVision()
+ // El filtro de las teselas exteriores usa solo su caja geométrica. Los índices
+ // cambian con la distancia y no se reutilizan subrangos de otra retícula.
+ const cajas=new WeakMap()
+ function cubierta(m,geometry){
+   if(!geometry.boundingBox)geometry.computeBoundingBox()
+   let caja=cajas.get(geometry)
+   if(!caja){
+      const box=geometry.boundingBox.clone().applyMatrix4(m.matrixWorld)
+      cajas.set(geometry,caja={box,pts:esquinas(box)})
+   }
+   return !vista.ver(caja)
+ }
  let activo=false,solar=false,recogidos=false
  function recoger(){
    objetos.length=0
    scene.traverseVisible(m=>{
-    if(!m.userData.fija)return
+    if(!m.userData.fija||m.userData.indiceTemporal)return
     if(!cache.has(m))cache.set(m,datos(m))
     objetos.push(cache.get(m))
    })
@@ -194,7 +206,8 @@ export function visibilidad(renderer,scene,camera){
  scene.onAfterRender=()=>{activo=false}
  renderer.renderBufferDirect=function(cam,s,geometry,mat,m,group){
    if(activo&&s===null&&cam.isOrthographicCamera&&mat.isMeshDepthMaterial&&memoria.omitir(cam,m))return
-   if(!activo||!m.userData.fija||group||mat.wireframe||!cache.has(m))return draw.call(renderer,cam,s,geometry,mat,m,group)
+   if(activo&&cam===camera&&(m.userData.exterior||m.userData.indiceTemporal)&&cubierta(m,geometry))return
+   if(!activo||!m.userData.fija||m.userData.indiceTemporal||group||mat.wireframe||!cache.has(m))return draw.call(renderer,cam,s,geometry,mat,m,group)
    if(cam!==camera&&!solar){
     sol.preparar(cam,objetos,true);solar=true
     api.resumen.sol.caras=sol.proyectadas;api.resumen.sol.oclusoras=sol.paredes

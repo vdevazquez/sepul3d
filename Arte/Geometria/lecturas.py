@@ -5,7 +5,20 @@ root=Path(__file__).parent.resolve()
 read=lambda p:json.loads(p.read_text(encoding="utf-8"))
 ref=root.parent/'Referencias'
 def agregar(special):
+    special[586,41]=['Par de vanos de campanario. Una campana en el derecho.','teja sobre cornisa','piedra, revoco, madera y metal','revoco arena y sombra','campana, contrafuerte y reloj de sol','Arinaga · campanario.jpg y principal.jpg · Commons','25/09/2024','CC0 1.0','La torre ya estaba modelada en H05. Lectura corregida del inventario. Pendientes profundidad, grueso del muro y medida del reloj.']
+    if (root.parent/'Subida/Poniente/Salvador_H06.glb').is_file():
+        special[396,0]=['Un vano de medio punto con reja y remate horizontal.','faldón','piedra y hierro','caliza y hierro en sombra','paso nominal de 1,765 m entre jambas, cerrado','Rowanwindwhistler · vistas 17 y 19 de poniente · Commons y LiDAR 2025','2012 y 13/09/2025','CC BY-SA 3.0, adaptación CC BY-SA 4.0 · PNOA CC BY 4.0','Reja propuesta a 0,233 m de la jamba. Anclajes y herrajes inferiores pendientes. Galería sin acceso.']
+    if (ref/'Fernan12_ensayo.glb').is_file():
+        for r in read(ref/'Fernan12_ensayo.json')['tramos']:
+            j=int(r['tramo'][-3:])
+            special[571,j]=[r['alcance'],'alero sobre canecillos y teja curva','mampostería revocada, piedra, madera y hierro','arena y contraventana verdosa','un solo testero compartido por los tramos 005 y 006. Seis huecos en total.','Fernán González 12 · DGC exterior y PECH, ficha 390, pp. 257–258. LiDAR 2018 y 2025','13/04/2015, PECH de 2016 y vuelos de 2018 y 2025','DGC y PECH solo contraste. PNOA CC BY 4.0','Fondo y altura de la puerta, vuelo exacto y herrajes por medir. La cubierta y el pretil son provisionales.']
     if (root/'Castillo_ensayo.glb').exists() and read(root/'Castillo_ensayo.json').get('tambor_norte'):
+        if read(root/'Castillo_ensayo.json').get('variante')=='Reloj_E':
+            special[540,10][4]='reloj, escudo, balcón, cable, bajante y placas. En segundo plano espadaña con dos campanas y cruz'
+            special[540,10][5]='castillo.jpg, Castillo de Fernán González 2016, Plaza de España 2018. Ver Castillo/Mirada/LEEME.md'
+            special[540,10][6]='2016, 2018, 2025'
+            special[540,10][7]='Ver Castillo/Mirada/LEEME.md. PNOA CC BY 4.0'
+            special[540,10][8]='Espadaña sobre el cuerpo interior. Herrajes, nido variable y alturas sin medida de campo. Lectura condicionada por el recorte de las fotos.'
         special[539,9]=['Paramento continuo en la vista de control','torreón · cota según LiDAR de 2025','mampostería','caliza y ocres','placa, indicación y paso de cables','castillo.jpg y regidor.jpg','18/02/2025','CC BY-SA 4.0','Se conserva la arista DGC. La curvatura del remate, los salientes y las juntas requieren medición.']
     if (ref/'Ladera_ensayo.glb').exists():
         for r in read(ref/'Ladera_ensayo.json')['tramos']:
@@ -13,7 +26,11 @@ def agregar(special):
             special[i,j]=[r['alcance'],'alero estimado del vuelo 2025','mampostería y revoco con marcos de piedra','caliza con ocre','huecos y salientes sin nombres ni publicidad','Michael Jean · Sepúlveda, Segovia.jpg · Commons y contraste PECH 335','publicación 06/09/2013, toma sin fechar','CC BY-SA 3.0 · PECH solo observación','Alturas relativas y detalles de los marcos estimados. Falta el arranque en los portones y la situación tras la fecha de la fotografía.']
     if (root/'Alfonso_ensayo.glb').exists():
         for r in read(root/'Alfonso_ensayo.json')['tramos']:
-            special[556,int(r['tramo'][-3:])]=[r['alcance'],'doble vertiente de 2025','mampostería y recercados de piedra','ocres','farol, balcón corrido, dos balcones cortos y bajantes','DGC · Alfonso VI 1 y Barbacana 12','14/04/2015','consulta de contraste, original sin redistribuir','Ocultación ante el portal izquierdo. Dos niveles de suelo a corta distancia en el extremo oeste. Comprobar el salto y los testeros.']
+            j=int(r['tramo'][-3:])
+            if j in (4,5):
+                special[556,j]=[r['alcance'],'doble vertiente y hastial según LiDAR de 2025','mampostería, marcos de piedra, metal y madera','revoco claro y marcos ocres','tres plataformas, reja en arco y orificio de ventilación' if j==5 else 'esquina sobre la cubierta de 0554, sin portal','PECH, ficha 572. DGC 40227 BU y AD. Control de cubierta en vuelos de 2018 y 2025','ficha sin fecha de captura confirmada, vuelos de 2018 y 2025','DGC y PECH solo contraste. PNOA CC BY 4.0','Permanencia de balcones, luces y persianas, vuelo real de losa y profundidad de cierre por confirmar. El ángulo junto a 0554 tiene el pie oculto.']
+                continue
+            special[556,j]=[r['alcance'],'doble vertiente de 2025','mampostería y recercados de piedra','ocres','farol, balcón corrido, dos balcones cortos y bajantes','DGC · Alfonso VI 1 y Barbacana 12. Placa del número 1 en la noticia 9486 de El Pregonero','14/04/2015 y 2024','Información obtenida de la web de la Asociación Cultural “Arco de la Villa” de Sepúlveda. Solo consulta, sin reproducción gráfica.','Pie del portal izquierdo oculto. Desnivel interpolado al oeste, 57,71 grados en el terreno exterior. Franja de apoyo de la reja derecha y placa sin medir. Uso del hueco derecho pendiente.']
     if (root/'Bajada_ensayo.glb').exists():
         for r in read(root/'Bajada_ensayo.json')['tramos']:
             i,j=int(r['tramo'][1:5]),int(r['tramo'][-3:])

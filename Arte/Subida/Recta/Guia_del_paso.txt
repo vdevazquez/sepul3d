@@ -1,0 +1,30 @@
+SEPÚLVEDA — EL PESO DEL AGUA
+ELVIRA EN EL SALVADOR  ·  Ensayo interactivo de movimiento
+
+Descomprime el ZIP y abre Elvira_en_El_Salvador.html en un navegador
+con WebGL 2. El archivo funciona sin conexión. Si el teléfono solo muestra
+una vista previa del archivo, ábrelo desde el navegador de un ordenador.
+También puedes consultar las dos capturas PNG de la carpeta Capturas.
+
+1. Pulsa Reproducir para seguir a Elvira en la misma cuesta con dos apoyos.
+   La vista verde mantiene el terreno continuo del juego. En la vista ocre
+   se ensayan diez gradas sobre el mismo desnivel.
+2. Elige Botas, pulsa Bajar y selecciona ×¼. Observa cuándo cruza el talón
+   el canto y cómo se flexiona la rodilla antes de recibir el peso.
+3. Pulsa Espacio para pausar. Arrastra la barra o usa las flechas izquierda
+   y derecha para avanzar una muestra de 1/60 s. Con Mayús avanzas diez.
+   Inicio y Fin muestran los extremos del tramo. En 3D puedes comprobar
+   la separación entre las botas.
+
+Normal y Rápido limitan el avance central a 0,35 y 0,65 m/s. Los botones
+×1, ×½ y ×¼ cambian el ritmo de reproducción y conservan la misma marcha.
+
+Al pie de la iglesia se han estimado 2,92 m de avance y 2,00 m de subida.
+Las fotografías muestran nueve cantos oscuros bien alineados y un borde
+claro de interpretación dudosa. Falta contar y medir los peldaños allí.
+El despiece, el grosor de la sección y la animación son provisionales.
+
+Este visor permite inspeccionar una prueba del proyecto. No carga ni
+escribe partidas. Los créditos de datos y de Three.js se encuentran
+en Cómo leerlo, dentro del visor.
+

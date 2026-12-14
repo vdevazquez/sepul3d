@@ -15,6 +15,8 @@ namespace SepGeo
         float Rugosidad, Metal;
         const std::uint8_t* Puntos;
         const std::uint8_t* Indices;
+        // La variante histórica de BA01 se elige al crear el componente. VIS1 no cambia.
+        bool ReponerAsfalto=false;
 
         // El octeto superior de Medio especifica el material. Un valor cero
         // conserva el sombreado de vértice de las ediciones anteriores.
@@ -28,9 +30,16 @@ namespace SepGeo
         bool Trigo() const { return Parte==2003 && (Medio>>24)==4; }
         bool Canal() const { return Parte==2003 && (Medio>>24)==6; }
         bool Jardin() const { return Parte==2003 && (Medio>>24)==7; }
-        bool Asfalto() const { return Parte==2003 && (Medio>>24)==14; }
-        bool Tono() const { return Asfalto() || (Parte==2003 && (Medio>>24)==13); }
-        bool Atlas() const { return Canal() || Trigo(); }
+        bool Carcel() const { return Parte==2003 && (Medio>>24)==15; }
+        bool Regidor() const { return Parte==540 && (Medio>>24)==16; }
+        bool Torreones() const { return Parte==540 && (Medio>>24)==17; }
+        bool Fabrica() const { return Regidor() || Torreones(); }
+        bool Barbacana() const { return Parte==2003 && (Medio>>24)==18; }
+        bool Hiladas() const { return Barbacana() && !ReponerAsfalto; }
+        bool Asfalto() const { return (Parte==2003 && (Medio>>24)==14) || (Barbacana() && ReponerAsfalto); }
+        bool Tono() const { return Asfalto() || Hiladas() || (Parte==2003 && (Medio>>24)==13); }
+        bool Atlas() const { return Canal() || Trigo() || Carcel(); }
+        bool UVLimitada() const { return Atlas() || Regidor(); }
         std::uint32_t Calzada() const
         {
             const auto M=Medio>>24;
@@ -42,6 +51,12 @@ namespace SepGeo
         PuntoVisual Vertice(std::uint32_t I) const {
             const auto* P = Puntos + 36 * I;
             double U=Escalar<float>(P+24),V=Escalar<float>(P+28);
+            if (ReponerAsfalto && Barbacana())
+            {
+                // ENU local guardado en metros, con origen de tesela entero de BA01.
+                U=Escalar<float>(P)/1.82-16.;
+                V=1.-Escalar<float>(P+4)/1.82+17.;
+            }
             if (Muro())
             {
                 // La V del GLB ya incorpora la inversión hecha al exportar desde Blender.
@@ -68,7 +83,7 @@ namespace SepGeo
             if (Restante < 24) return false;
             const auto Id = Escalar<std::uint32_t>(P);
             const auto NV = Escalar<std::uint32_t>(P+4), NT = Escalar<std::uint32_t>(P+8);
-            if (Figuras) { if (Id!=I || Total!=25) return false; }
+            if (Figuras) { if (Id!=I || Total!=32) return false; }
             else if (Id == 591) Completos |= 1;
             else if (Id == 540) Completos |= 2;
             else if (Id == 586) Completos |= 4;
@@ -77,6 +92,7 @@ namespace SepGeo
             else if (Id == 821) Completos |= 4096;
             else if (Id == 2008) Completos |= 8192;
             else if (Id == 2009) Completos |= 16384;
+            else if (Id == 2010) Completos |= 32768;
             else if (Id >= 2001 && Id <= 2007) Completos |= 16 << (Id - 2001);
             else if (Id < 2100 || Id >= 5000) return false;
             if (NV < 3 || NV > 500000 || NT < 1 || NT > 500000) return false;
@@ -84,7 +100,7 @@ namespace SepGeo
             if (Restante < Bytes) return false;
             Visual B{Id, NV, NT, Escalar<std::uint32_t>(P+12), Escalar<float>(P+16), Escalar<float>(P+20),
                      P+24, P+24+36*NV};
-            if ((B.Medio>>24)!=0 && (Figuras || (!B.Caliza() && !B.FirmeConMapa() && !B.Muro()))) return false;
+            if ((B.Medio>>24)!=0 && (Figuras || (!B.Caliza() && !B.FirmeConMapa() && !B.Muro() && !B.Fabrica()))) return false;
             if (!(B.Rugosidad>=0 && B.Rugosidad<=1 && B.Metal>=0 && B.Metal<=1)) return false;
             for (std::uint32_t V = 0; V < NV; ++V) {
                 const auto Q = B.Vertice(V);
@@ -100,6 +116,6 @@ namespace SepGeo
             P += Bytes;
             Restante -= Bytes;
         }
-        return Restante == 0 && (Figuras || Completos == 32767);
+        return Restante == 0 && (Figuras || Completos == 65535);
     }
 }

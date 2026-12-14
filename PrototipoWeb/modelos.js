@@ -9,7 +9,8 @@ import trigo from '../Arte/Referencias/Trigo_ensayo.glb'
 import norte from '../Arte/Geometria/Norte_ensayo.glb'
 import sectores from '../Arte/Geometria/Techos/Casco_2025.glb'
 import cubiertas from '../Arte/Geometria/Techos/partes.json' with {type:'json'}
-import salvador from '../Arte/Referencias/Salvador_ensayo.glb'
+// El ensayo de poniente incluye la nave y la torre. El levante se carga aparte.
+import salvador from '../Arte/Subida/Poniente/Salvador_H06.glb'
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js'
 import museo from '../Arte/Referencias/Museo_ensayo.glb'
 import castillo from '../Arte/Geometria/Castillo_ensayo.glb'

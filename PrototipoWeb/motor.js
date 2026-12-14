@@ -1,8 +1,15 @@
+import {carreraAlta} from '../Arte/Subida/Recta/pendiente.js'
+import {limitarTechoSur,enGaleria,anticiparPilares} from '../Arte/Referencias/Sur18/techo.js'
+import {acercar,acompañar,despejar,resolverHombro,reservar,cabeceo} from './distancia.js'
+import {mando,avanzarTeclas,completarPaso} from './viraje.js'
+import {resguardo} from '../Arte/Subida/Ladera/camara.js'
+import {reservarLente} from '../Arte/Subida/Recta/lente.js'
 import {Vecinos} from './transeuntes.js'
 import {cuello,despeje as hueco,admitir,orientar,contacto as margenTestera} from './contactoMula.js'
 import {entrar,validarHilo,actualizarPista,pasoEntrada,registrarPaso,dejarGrano} from './llegada.js'
 import {PLANO,adaptarPlano} from './continuidad.js'
 import {nueva,actuar,avanzar,mundo,validar,contacto} from './mision.js'
+import {deFila,oyente} from './cola.js'
 import {main,pasoLab,centros,techoPaso,hill,access,places,height,clamp,dist,lerp,wall,clear,move,onStairs,cameraRay,nearObstacle,fixedObstacles} from './geo.js'
 import C from './control.json' with {type:'json'}
 import {usarNube} from './borde.js'
@@ -78,15 +85,22 @@ function puestoLibre(w,id,nominal){
  const {p,m,lab}=w.data
  // El puesto de Inés tiene 0,52 m de fondo desde el centro. Su radio de
  // bloqueo para una mula aproxima también las esquinas de los dos postes.
- const libre=q=>dist(q,p)>=.532&&dist(q,m)>=.827&&!w.solid.some(o=>
+ const libre=q=>dist(q,p)>=.532&&dist(q,m)>=(deFila(id)?.982:.827)&&!w.solid.some(o=>
   id==='ines'&&o[0]===places.puesto?dist(q,o[0])<.78:nearObstacle(q,o,.257))
  const reserva=w.reservas[id]
  if(reserva&&dist(nominal,p)<43.5&&libre(reserva))return reserva
  delete w.reservas[id]
  if(libre(nominal))return nominal
+ // Al abrir el horno con la mula encima de un turno, dejar a Elvira
+ // espacio para situarse junto a la albarda. Si la calle está ocupada se
+ // mantiene la búsqueda corta. Los turnos libres no cambian de sitio.
+ const holguras=deFila(id)&&dist(m,nominal)<1.36?[1.69,1.3,.827]:[.827]
  const start=bearing(dist(nominal,p)<dist(nominal,m)?p:m,nominal)
- for(const radio of [.63,.91,1.22,1.51,1.81])for(let i=0;i<20;i++){
+ for(const libreMula of holguras)for(const radio of [.63,.91,1.22,1.51,1.81])for(let i=0;i<20;i++){
   const q=offset(nominal,start+(i%2?-1:1)*Math.ceil(i*.5)*Math.PI/10,radio)
+  if(dist(q,m)<libreMula)continue
+  // Las dos cabeceras quedan libres para apoyar las manos y soltar el saco.
+  if(deFila(id)&&Math.abs(Math.abs(q[0]-places.puesto[0])-1.17)<.76&&Math.abs(q[1]-places.puesto[1]-.16)<.86)continue
   if(!libre(q)||wall(q,.28,lab)||w.solid.some(o=>nearObstacle(q,o,.28))||!clear(nominal,q,.12,lab))continue
   if(Math.abs(height(q)-height(nominal))>.31)continue
   return w.reservas[id]=q
@@ -118,8 +132,9 @@ export function restore(save){
 }
 export class World{
  constructor(data=spawn()){
-  this.data=restore(data);this.ajustePlano=adaptarPlano(data);this.speed=0;this.ms=0;this.vel=[0,0];this.pan=0;this.panTarget=0;this.arm=1;this.camLead=0;this.guiaPaso=0;this.side=0;this.slope=0;this.follow=null;this.info='';this.contactTime=0;this.sleep=0
+  this.data=restore(data);this.ajustePlano=adaptarPlano(data);this.speed=0;this.ms=0;this.vel=[0,0];this.pan=0;this.panTarget=0;this.arm=1;this.camLead=0;this.guiaPaso=0;this.side=0;this.retomaLateral=0;this.apoyoMano=0;this.slope=0;this.follow=null;this.info='';this.contactTime=0;this.sleep=0
   if(data.impulso&&!this.ajustePlano)this.vel=data.impulso.slice()
+  this.mando=mando(this.vel)
   this.reservas={};this.vecinos=new Vecinos()
   if(data.rondaLope&&!wall(data.rondaLope.p,.2565,data.lab))this.vecinos.lope=data.rondaLope
   if(data.paseo&&data.paseo.every(n=>!n||!wall(n.p,.2565,data.lab))){
@@ -217,9 +232,29 @@ export class World{
   return this.active.filter(k=>dist(p,this.pos[k])<C.alcance+(k==='mula'?.55:0)&&clear(p,this.pos[k],.08,lab))
     .sort((a,b)=>dist(p,this.pos[a])-dist(p,this.pos[b]))
  }
+ enLaFila(){
+  const {p,lab,s}=this.data
+  if(!this.state.abierto||s.escena!=='calle'||dist(p,places.ines)>12)return []
+  const cerca=[]
+  for(let i=0;i<this.state.cola;i++){
+   const id='fila'+i,q=this.pos[id],metros=dist(p,q)
+   if(metros>=C.alcance||!clear(p,q,.08,lab))continue
+   const v=oyente(s,id,true)
+   if(v)cerca.push({...v,metros})
+  }
+  return cerca.sort((a,b)=>a.metros-b.metros)
+ }
  context(k){
   const {p,s,m,lab}=this.data,q=this.pos[k]||p
   return {distanciaMula:dist(m,q),pasoMula:clear(m,q,.24,lab),mulaCerca:dist(m,q)<4.4&&clear(m,q,.09,lab),testigos:this.state.activos.filter(id=>dist(this.pos[id],q)<6.5&&clear(q,this.pos[id],.1,lab)),revision:s.revision}
+ }
+ contextoDiario(){
+  // «En el Trigo» es proximidad con vista al puesto, no un límite catastral.
+  // Poder entregar exige además que el juego esté ofreciendo la interacción.
+  const {p,lab}=this.data
+  const enPuesto=this.nearby().includes('ines')
+  const enTrigo=enPuesto||dist(p,places.ines)<=10.5&&clear(p,places.ines,.08,lab)
+  return {enTrigo,enPuesto,...this.context('ines')}
  }
  reunida(){
   const d=this.data
@@ -227,7 +262,8 @@ export class World{
  }
  act(id,choice,rev=this.data.s.revision){
   const d=this.data,s=d.s
-  if(!['descanso','escena'].includes(id)&&!this.nearby().includes(id)&&!(id==='mula'&&s.ramal&&choice==='soltar'))return {ok:false,texto:'Acércate un poco más.'}
+  const cliente=deFila(id)&&this.enLaFila().some(c=>c.id===id)
+  if(!cliente&&!['descanso','escena'].includes(id)&&!this.nearby().includes(id)&&!(id==='mula'&&s.ramal&&choice==='soltar'))return {ok:false,texto:'Acércate un poco más.'}
   if(choice==='tomar'&&(onStairs(d.p)||onStairs(d.m)))return {ok:false,escalera:true,texto:'Sal de los peldaños. Solo puedes tomar el ramal desde la calle.'}
   let to=null
   const sinTraslado=choice==='pedirAyuda'&&this.reunida()
@@ -259,7 +295,7 @@ export class World{
   }
   this.follow={line,direction,speed,end:end??(direction>0?line.length:0),stall:0}
  }
- stop(){this.follow=null;this.vel=[0,0];this.speed=0;delete this.data.impulso}
+ stop(){this.follow=null;this.mando=mando();this.vel=[0,0];this.speed=0;delete this.data.impulso}
  step(dt,input={}){
   const d=this.data,{s}=d
   this.info='';d.t+=dt
@@ -319,12 +355,11 @@ export class World{
   if(stairs)targetSpeed=Math.min(targetSpeed,height(offset(d.p,dir,.4))>height(d.p)?C.subir:C.bajar)
   if(s.ramal)targetSpeed=Math.min(targetSpeed,this.state.carga?C.cargada:C.ramal)
   if(!stairs&&!f&&!s.ramal&&input.run)targetSpeed=pasoLateral(d.p,dir,targetSpeed)
-  const desired=offset([0,0],dir,targetSpeed)
-  this.vel=lerp(this.vel,desired,Math.min(1,dt*(targetSpeed?C.aceleracion:C.frenada)/(dist(this.vel,desired)||1e-6)))
-  if(d.hilo){
-   if(this.vel[0]||this.vel[1])d.impulso=this.vel.slice()
-   else delete d.impulso
-  }
+  if(usarNube&&d.lab&&!stairs&&!f&&!s.ramal)targetSpeed=carreraAlta(ejeFinal,height,d.p,dir,targetSpeed,C.andar,C.correr)
+  if(f){
+   const desired=offset([0,0],dir,targetSpeed)
+   this.vel=lerp(this.vel,desired,Math.min(1,dt*(targetSpeed?C.aceleracion:C.frenada)/(dist(this.vel,desired)||1e-6)))
+  }else this.vel=avanzarTeclas(this.vel,d.a,this.mando.giro,dir,targetSpeed,dt,this.mando.rozamiento)
   const proposed=[d.p[0]+dt*this.vel[0],d.p[1]+dt*this.vel[1]]
   const margen=dist(d.p,d.m)
   const bloquear=margen>distanciaAnimal-.0005&&margen<1.45
@@ -343,7 +378,11 @@ export class World{
   }
   this.speed=dist(dest,d.p)/dt
   if(f)f.stall=this.speed<.015?f.stall+dt:0
-  if(this.speed>.025)d.a=turn(d.a,bearing(d.p,dest),C.giro*dt)
+  completarPaso(this,d.p,dest,dt,targetSpeed>0?dir:null,!!f)
+  if(d.hilo){
+   if(this.vel[0]||this.vel[1])d.impulso=this.vel.slice()
+   else delete d.impulso
+  }
   d.p=dest
   this.animal(dt,cuelloActual)
   actualizarPista(this)
@@ -425,13 +464,14 @@ export class World{
    this.camLead=proxima
    this.side=.98*proxima
   }
+  const sinVista=!this.vistaIniciada
   this.vistaIniciada=true
   this.camLead+=((d.s.ramal?1:proxima)-this.camLead)*(1-Math.exp(-dt*2.15))
   const incline=(height(offset(d.p,d.yaw,1.3))-height(d.p))/1.3
   this.slope+=(clamp(incline,-.36,.34)-this.slope)*blend
   let eye=height(d.p)+(first?C.ojo:1.38)
   let pitch=clamp(d.pitch+.17*this.camLead-this.slope*(lowMotion?.24:.48),-.42,1.08)
-  let length=d.zoom+1.02*this.camLead
+  let length=acercar(this,dt,lowMotion)+1.02*this.camLead
   const portal=d.lab&&Math.abs(d.p[0])<15&&Math.abs(d.p[1]-75)<14?pasoLab.near(d.p):null
   const zona=portal?influencia(portal.m)*alisar((4.25-portal.d)/2.5):0
   // Cuando Elvira gira hacia el Museo, la mula y la cámara siguen todavía bajo el arco.
@@ -459,8 +499,12 @@ export class World{
    }
    pitch=normal
   }
+  // Tras el último codo de El Salvador, ajustar la lente al murete y las copas.
+  const ladera=first||!usarNube||!d.lab||d.s.ramal||this.camLead>.05?0:resguardo.proximidad(d.p)
+  const ramaje=ladera&&(this.layers&1)
+  if(ramaje)pitch=resguardo.inclinar(d.p,eye,d.yaw,pitch)
   const center=offset(d.p,d.yaw,-length*Math.cos(pitch))
-  const endY=eye+length*Math.sin(pitch)
+  let endY=eye+length*Math.sin(pitch)
   // Pasar al otro hombro al doblar la jamba y volver por la curva exterior.
   const codo=salida*alisar((fase+.55)/2.5)*alisar((5.5-fase)/2.3)
   let bias=(.26+1.18*this.camLead)*(1-zona*.72)-.95*codo
@@ -482,32 +526,59 @@ export class World{
     if(cameraRay(d.p,eye,offset(center,d.yaw+Math.PI/2,amount),endY,d.lab,this.fixed)>.98){ideal=amount;break}
     tope=amount
   }
+  const preciso=!zona&&!guiado&&this.camLead>.05
   // Con la mula en cuadro, repartir el cambio de hombro al rozar la jamba.
-  if((vuelta||salida)&&tope<0){
+  if(((vuelta||salida)&&tope<0)||(preciso&&tope>0&&ideal>0)){
    for(let j=0;j<4;j++){
     const a=(tope+ideal)*.5
     if(cameraRay(d.p,eye,offset(center,d.yaw+Math.PI/2,a),endY,d.lab,this.fixed)>.98)ideal=a
     else tope=a
    }
   }
-  // Reducir el brazo lateral antes de tocar una esquina. Reservar 45 cm de margen al girar.
+  // Reducir el brazo lateral antes de tocar una esquina. Reservar margen al girar.
+  const libre=a=>{
+   const endpoint=offset(center,d.yaw+Math.PI/2,a)
+   for(let t=.28;t<1.01;t+=.08)if(wall(lerp(d.p,endpoint,t),.54,d.lab))return false
+   return true
+  }
+  let inseguro=null
   for(let i=0;i<8&&ideal>0;i++){
-    const endpoint=offset(center,d.yaw+Math.PI/2,ideal)
-    let safe=true
-    for(let t=.28;t<1.01;t+=.08)if(wall(lerp(d.p,endpoint,t),.54,d.lab)){safe=false;break}
-    if(safe)break
+    if(libre(ideal))break
+    inseguro=ideal
     ideal=Math.max(0,ideal-.18)
   }
-  const rango=guiado?1.65*dt:10
-  this.side+=clamp((ideal-this.side)*(ideal<this.side?1-Math.exp(-dt*12):guiado?1-Math.exp(-dt*5):blend),-rango,rango)
+  if(preciso&&inseguro!==null&&(ideal>1e-6||libre(0)))for(let i=0;i<5;i++){
+    const c=.5*(ideal+inseguro)
+    if(libre(c))ideal=c
+    else inseguro=c
+  }
+  const galeria=usarNube&&d.lab&&!first?enGaleria(d.p):0
+  const rango=guiado?1.65*dt:galeria?(1.38+9*(1-galeria))*dt:!this.follow&&!zona&&!ladera?2.16*dt:10
+  let cambio=clamp((ideal-this.side)*(ideal<this.side?1-Math.exp(-dt*12):guiado?1-Math.exp(-dt*5):blend),-rango,rango)
+  // Una esquina libera de golpe el lateral. Recuperar el encuadre con aceleración
+  // limitada y ceder sin demora al acercarse a un muro. El vano conserva su guía.
+  if(dt>0){
+   if(!guiado&&!zona&&this.side>=0&&cambio>0){
+    cambio=Math.min(cambio,dt*Math.min(2.2,this.retomaLateral+10*dt))
+    this.retomaLateral=cambio/dt
+   }else this.retomaLateral=0
+  }
+  this.side+=cambio
   let target=offset(center,d.yaw+Math.PI/2,this.side)
-  let fraction=cameraRay(d.p,eye,target,endY,d.lab,this.fixed)
-  if(fraction<.87){
+  // Los 1,82 m de transición deben afectar al arrastre, a la reserva lateral y a la mirada.
+  const manual=!first&&!lowMotion&&!this.follow&&!d.s.ramal&&!zona&&galeria<1&&!ladera
+  const retraso=acompañar(this,dt,manual?1:0)
+  const pesoVista=manual?(1-galeria)*alisar((length-1.42)/.92):0
+  if(pesoVista&&Math.hypot(...retraso)>1e-5){
+    target=[target[0]+retraso[0]*pesoVista,target[1]+retraso[1]*pesoVista]
+  }
+  let fraction=cameraRay(d.p,eye,target,endY,d.lab,this.fixed,preciso||!this.follow)
+  if(fraction<.87&&!galeria&&(this.follow||zona||ladera)){
    let direct=cameraRay(d.p,eye,center,endY,d.lab,this.fixed)
    if(direct>fraction+.14){
     for(let i=1;i<=16;i++){
       const trial=this.side*(1-i/16),dest=offset(center,d.yaw+Math.PI/2,trial),ratio=cameraRay(d.p,eye,dest,endY,d.lab,this.fixed)
-      if(ratio>=direct-.03){fraction=ratio;target=dest;this.side=trial;break}
+      if(ratio>=direct-.03){fraction=ratio;target=dest;this.side=trial;this.retomaLateral=0;break}
     }
    }
   }
@@ -538,18 +609,67 @@ export class World{
    const peso=alisar((portal.m-158.75)/1.9)*alisar((171.2-portal.m)/3.2)
    fraction=Math.min(fraction,1-.16*vuelta*peso)
   }
-  this.arm=Math.min(fraction,this.arm+(1-this.arm)*Math.min(1,dt*(lowMotion?3.6:6))+(dt>0?.0001:0))
-  const shoulder=this.arm*length<1.17||first
-  // Al salir desde el Teatro ocultar el cuerpo cercano y alejar la vista sin el salto al hombro.
-  const cerca=shoulder&&!first&&(this.follow?.line===access||wall(d.p,2,d.lab)?.id==='Pretil')
-  const factor=cerca?clamp(this.arm*length/1.17,0,1):1
-  const position=shoulder&&!cerca?d.p:lerp(d.p,target,this.arm)
-  const z=shoulder&&!cerca?height(d.p)+C.ojo:eye+(endY-eye)*this.arm+.27*(1-factor)**2
-  const camYaw=shoulder?d.yaw:d.yaw+this.pan-Math.atan2(this.side*.68,Math.max(1,length*Math.cos(pitch)))
+  if(ladera)fraction=resguardo.retirar(d.p,eye,target,endY,fraction,ramaje,pitch)
+  if(ladera)fraction=reservarLente(d.p,eye,target,endY,fraction,ramaje,height,dt,this.arm,length,sinVista)
+  if(usarNube&&d.lab&&!first){
+    const bajo=limitarTechoSur(d.p,eye,target,endY,1)
+    if(bajo){
+      endY=bajo.altura;pitch+=bajo.giro
+      fraction=Math.min(fraction,bajo.tope??1,cameraRay(d.p,eye,target,endY,true,this.fixed,true))
+    }
+    if(galeria)fraction=Math.min(fraction,1-galeria*(1-anticiparPilares(d.p,target)))
+  }
+  // Al terminar la guía de bajada se recupera el margen lateral del paseo.
+  // Preparar el brazo antes de ceder el control junto al saliente del Teatro.
+  if(!first&&this.follow?.line===hill&&this.follow.direction===-1&&this.follow.end===0){
+    const pesoTeatro=alisar((2.72-hill.near(d.p).m)/2.37)
+    if(pesoTeatro){
+      const margen=despejar(this,eye,target,endY,fraction)
+      fraction=Math.min(fraction,Math.max(this.arm-6.5*dt/length,fraction+pesoTeatro*(margen-fraction)))
+    }
+  }
+  const ordinaria=!this.follow&&!first&&!zona&&!ladera
+  if(ordinaria&&galeria<1){
+   const margen=despejar(this,eye,target,endY,fraction)
+   const transicion=margen+galeria*(fraction-margen)
+   fraction=reservar(this,dt,fraction,transicion,length,lowMotion,eye,target,endY,galeria)
+  }else if(dt>0){
+   this.reserva=null;this.giroLente=null;this.ritmoLente=0;this.ritmoBrazo=0
+   // La mirada sigue amortiguada dentro del soportal, aunque el brazo lo limite la viga.
+   if(!ordinaria)this.inclinacionSuave=null
+  }
+  this.arm=Math.min(fraction,this.arm+(1-this.arm)*Math.min(1,dt*(lowMotion?3.6:6-2.15*galeria))+(dt>0?.0001:0))
+  // La geometría reduce el brazo real. La rueda por sí sola ya no cambia a
+  // primera persona. Deslizar el centro de la lente y la mirada en todo el
+  // tramo corto evita saltar un metro al cruzar el antiguo umbral de 1,17 m.
+  const metros=first?0:this.arm*length
+  const factor=alisar((metros-.05)/1.44)
+  const presencia=first?0:resolverHombro(this,metros,dt)
+  const shoulder=first||presencia<=0
+  let position=first?d.p:lerp(d.p,target,this.arm)
+  let z=first?eye:eye+(endY-eye)*this.arm+.27*(1-factor)
+  // Ajuste leve cuando el lomo se solapa con la mano del ramal.
+  // Al girar al costado o al entrar en un vano se recupera el encuadre libre.
+  const exponer=d.s.ramal&&!first&&!guiado&&!zona?
+    alisar((this.speed-.55)/.88)*alisar((this.ms-.45)/.8)*
+    alisar((Math.cos(d.yaw-bearing(d.m,d.p))-.84)/.14)*
+    alisar((Math.cos(d.yaw-d.a)-.85)/.135)*
+    alisar((1.39-this.side)/.43)*alisar((this.arm-.83)/.16):0
+  this.apoyoMano+=(exponer-this.apoyoMano)*(1-Math.exp(-dt*(lowMotion?3:5)))
+  if(!shoulder&&!zona&&!guiado&&this.apoyoMano>.0001){
+    const ajuste=.15*this.apoyoMano
+    const tope=offset(position,d.yaw+Math.PI/2,-ajuste)
+    if(cameraRay(d.p,eye,tope,z+ajuste,d.lab,this.fixed)===1){
+      position=tope
+      z+=ajuste
+    }
+  }
+  const camYaw=d.yaw+factor*(this.pan-Math.atan2(this.side*.68,Math.max(1,length*Math.cos(pitch))))
   // Margen inferior durante el porte. No cambia la altura de la cámara ni el brazo.
   const margen=zona*this.camLead*.05+.057*alisar((this.slope-.22)/.12)
   const framing=clamp((3.45-length*this.arm)*.115,0,.19)+margen
-  const inclinacion=Math.min(pitch,.12)*(1-factor)+(pitch-.028+framing)*factor
-  return {position,z,arm:shoulder?0:Math.hypot(dist(position,d.p),z-eye),shoulder,pitch:first?d.pitch-.225:shoulder&&!cerca?Math.min(pitch,.12):inclinacion,yaw:camYaw}
+  const libremente=(d.pitch-.225)*(1-factor)+(pitch-.028+framing)*factor
+  const inclinacion=ordinaria?d.pitch+cabeceo(this,dt,libremente-d.pitch,lowMotion):libremente
+  return {position,z,arm:first?0:Math.hypot(dist(position,d.p),z-eye),shoulder,presencia,pitch:inclinacion,yaw:camYaw}
  }
 }

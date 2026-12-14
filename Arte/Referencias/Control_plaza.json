@@ -850,8 +850,8 @@
     }
   },
   "Sur18": {
-    "glb_sha256": "e8eb34f7f6faf7a6556363ce4f63070683b4a3b3e409d9a55be888ec29008740",
-    "triangulos": 34272,
+    "glb_sha256": "62ed73b4a4ec8ab2b92cb4ab45cdc73abe93921b3a2406926be78861d607905b",
+    "triangulos": 38388,
     "dependencia_sha256": "cd0b4107eafc5795fbedf6d1d589e161c45d65b4bd3b82556f18f74b4b6faa06",
     "partes": {
       "762": {
@@ -975,6 +975,96 @@
         "Z": 78.79174,
         "diferencia_diagonales_m": 0.0012,
         "alto": 2.444
+      },
+      {
+        "XY": [
+          75.899,
+          -45.136
+        ],
+        "Z": 77.53231,
+        "diferencia_diagonales_m": 0.00606,
+        "alto": 5.264
+      },
+      {
+        "XY": [
+          78.665,
+          -46.656
+        ],
+        "Z": 77.77669,
+        "diferencia_diagonales_m": 0.0344,
+        "alto": 3.832
+      },
+      {
+        "XY": [
+          76.747,
+          -45.503
+        ],
+        "Z": 77.68823,
+        "diferencia_diagonales_m": 0.00021,
+        "alto": 3.714
+      },
+      {
+        "XY": [
+          76.784,
+          -45.442
+        ],
+        "Z": 77.77411,
+        "diferencia_diagonales_m": 0.02081,
+        "alto": 3.608
+      },
+      {
+        "XY": [
+          74.52,
+          -44.164
+        ],
+        "Z": 77.98639,
+        "diferencia_diagonales_m": 0.00708,
+        "alto": 3.569
+      },
+      {
+        "XY": [
+          74.551,
+          -44.112
+        ],
+        "Z": 78.07348,
+        "diferencia_diagonales_m": 0.01849,
+        "alto": 3.362
+      },
+      {
+        "XY": [
+          73.401,
+          -43.492
+        ],
+        "Z": 78.24607,
+        "diferencia_diagonales_m": 0.00167,
+        "alto": 1.223
+      },
+      {
+        "XY": [
+          73.432,
+          -43.44
+        ],
+        "Z": 78.30731,
+        "diferencia_diagonales_m": 0.01204,
+        "alto": 0.976
+      },
+      {
+        "XY": [
+          76.802,
+          -45.412
+        ],
+        "Z": 77.81554,
+        "diferencia_diagonales_m": 0.03161,
+        "alto": 0.059
+      },
+      {
+        "XY": [
+          76.802,
+          -45.412
+        ],
+        "Z": 77.81554,
+        "diferencia_diagonales_m": 0.03161,
+        "alto": 0.059
       }
     ]
   },
@@ -1111,8 +1201,8 @@
     ]
   },
   "Trigo": {
-    "glb_sha256": "27f71fe3500a6fc88aa6c80e72d843c75896d7e3b0d22c7f8b5837aa89b30a3c",
-    "triangulos": 38624,
+    "glb_sha256": "f5887aa4de14fe8668f19bf6c8420a45782a245cb3e4049b4a4eee7f1a227aa6",
+    "triangulos": 38984,
     "dependencia_sha256": null,
     "partes": {
       "551": {
@@ -1120,17 +1210,17 @@
         "vertical": {
           "observaciones": 790,
           "sin_corte": 0,
-          "sesgo_mediano": 0.014,
-          "error_abs_mediano": 0.023,
-          "p95_abs": 0.085,
+          "sesgo_mediano": 0.016,
+          "error_abs_mediano": 0.024,
+          "p95_abs": 0.091,
           "maximo_abs": 7.183,
           "porcentaje_menor_05_m": 96.08
         },
         "espacial": {
           "observaciones": 790,
           "sin_corte": 0,
-          "sesgo_mediano": 0.01,
-          "error_abs_mediano": 0.01,
+          "sesgo_mediano": 0.009,
+          "error_abs_mediano": 0.009,
           "p95_abs": 0.048,
           "maximo_abs": 1.401,
           "porcentaje_menor_05_m": 99.87

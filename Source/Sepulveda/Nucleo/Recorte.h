@@ -1,5 +1,6 @@
 #pragma once
 #include "Relieve.h"
+#include "Tabicas.h"
 
 namespace SepGeo
 {
@@ -29,6 +30,7 @@ namespace SepGeo
     struct Recorte
     {
         int Originales=0,Exteriores=0;
+        SepTabicas::Presentacion Escalones;
         const std::uint8_t* Tri=nullptr;
         int Indice(int I) const {return Escalar<std::int32_t>(Tri+I*40);}
         Posicion Vertice(int I,int J) const {
@@ -44,7 +46,9 @@ namespace SepGeo
         R.Originales=Escalar<std::int32_t>(P+4);
         R.Exteriores=Escalar<std::int32_t>(P+8);
         if (R.Originales<1 || R.Originales>CarasLab || R.Exteriores<1 || R.Exteriores>CarasLab ||
-            Bytes!=std::size_t(12+4*R.Originales+40*R.Exteriores)) return false;
+            Bytes<std::size_t(12+4*R.Originales+40*R.Exteriores)) return false;
+        const auto Fin=std::size_t(12+4*R.Originales+40*R.Exteriores);
+        if (!SepTabicas::Leer(P+Fin,Bytes-Fin,R.Escalones)) return false;
         std::memset(Mascara,0,Espacio);
         int Previa=-1;
         for (int I=0;I<R.Originales;++I)

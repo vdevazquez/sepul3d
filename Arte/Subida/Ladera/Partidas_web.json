@@ -1,0 +1,92 @@
+[
+ {
+  "id": "Margen/libre",
+  "activa": true,
+  "ajuste": false,
+  "plano": 10,
+  "segundaCorreccion": false,
+  "ms": 0.7000000029802322,
+  "tiempo": 11
+ },
+ {
+  "id": "Margen/extremos",
+  "activa": false,
+  "ajuste": true,
+  "plano": 10,
+  "segundaCorreccion": false,
+  "ms": 10,
+  "tiempo": 13.599999994039536
+ },
+ {
+  "id": "Margen/cuello y ramal",
+  "activa": false,
+  "ajuste": true,
+  "plano": 10,
+  "segundaCorreccion": false,
+  "ms": 197.20000000298023,
+  "tiempo": 228.10000000149012
+ },
+ {
+  "id": "Margen/solo ramal",
+  "activa": false,
+  "ajuste": true,
+  "plano": 10,
+  "segundaCorreccion": false,
+  "ms": 15.300000004470348,
+  "tiempo": 16.30000000447035
+ },
+ {
+  "id": "Curva/libre",
+  "activa": true,
+  "ajuste": false,
+  "plano": 10,
+  "segundaCorreccion": false,
+  "ms": 0.10000000149011612,
+  "tiempo": 0.7999999970197678
+ },
+ {
+  "id": "Curva/extremos",
+  "activa": false,
+  "ajuste": true,
+  "plano": 10,
+  "segundaCorreccion": false,
+  "ms": 89.70000000298023,
+  "tiempo": 97.39999999850988
+ },
+ {
+  "id": "Curva/cuello y ramal",
+  "activa": false,
+  "ajuste": true,
+  "plano": 10,
+  "segundaCorreccion": false,
+  "ms": 62.599999994039536,
+  "tiempo": 65.80000000447035
+ },
+ {
+  "id": "Peana/libre",
+  "activa": true,
+  "ajuste": false,
+  "plano": 10,
+  "segundaCorreccion": false,
+  "ms": 0.10000000149011612,
+  "tiempo": 0.7000000029802322
+ },
+ {
+  "id": "Peana/extremos",
+  "activa": false,
+  "ajuste": true,
+  "plano": 10,
+  "segundaCorreccion": false,
+  "ms": 9.599999994039536,
+  "tiempo": 13.299999997019768
+ },
+ {
+  "id": "Peana/cuello y ramal",
+  "activa": false,
+  "ajuste": true,
+  "plano": 10,
+  "segundaCorreccion": false,
+  "ms": 74.19999999552965,
+  "tiempo": 84.60000000149012
+ }
+]

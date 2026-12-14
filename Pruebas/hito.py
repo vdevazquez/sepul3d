@@ -115,21 +115,123 @@ def ejecutar(cmd):
         print(proc.stdout.decode('utf-8',errors='replace')[-2600:])
         proc.check_returncode()
     return {'estado':'correcto','lineas_salida':len(proc.stdout.splitlines())}
+def verificar_villa(cfg):
+    sys.path.insert(0,str(B/'Herramientas'))
+    from ediciones import ediciones, empaquetar
+    p=Path('Pruebas/Visita/H06')
+    z=ediciones(B)
+    a,b=z['Visitar'],z['Jugar']
+    informe={'hito':'06','entregas':{f:firma('Jugar/'+f) for f in ['Visitar.zip','Sepulveda.zip']}}
+    for n,key,num in [('Visitar','Visita',92),('Jugar','Juego',17)]:
+        k=n+'.html'
+        h=firma('PrototipoWeb/'+k)
+        reg=leer(p/(key+'.json'))
+        exigir(hashlib.sha256(z[n][k]).hexdigest()==h==reg['html'],k+' no coincide con la prueba de navegador')
+        exigir(len(reg['pruebas'])==num and not reg.get('fallos',reg.get('errores')),k+' con fallos')
+        informe[n]={'sha256':h,'controles':num,'vistas':len(reg['vistas'])}
+    exigir(leer(p/'Juego.json')['inicio_y_regreso_identicos'],'Vuelta desde el mapa')
+    exigir(a['geometria-visita.json']==b['geometria.json'],'Mallas distintas en juego y visita')
+    exigir(a['capas-visita.json']==b['capas.json'],'Capas distintas en juego y visita')
+    modelos=json.loads(a['geometria-visita.json'])
+    capas=json.loads(a['capas-visita.json'])
+    exigir(len(modelos)==len(set(f['archivo']for f in modelos))==53,'Inventario de modelos')
+    archivos={}
+    for f in (B/'Arte').rglob('*.glb'):archivos.setdefault(f.name,[]).append(f)
+    for f in modelos:
+        exigir(any(q.stat().st_size==f['original'] and firma(q)==f['sha256'] for q in archivos.get(f['archivo'],())),f['archivo'])
+    raices=['BaseOriginal/Base_Sepulveda/MDT05.json','Arte/Luz/Oclusion.json','Arte/Nube/suelo2025.json']
+    exigir(len(capas)==len(raices),'Número de capas')
+    for ruta,c in zip(raices,capas):exigir(firma(ruta)==c['sha256'],ruta)
+    informe.update(mallas=len(modelos),capas=len(capas))
+    q=json.loads(a['Territorio.json'])
+    exigir(q['ortofoto_cm']==25 and len(q['sha256'])==6,'Resolución de ortofotos')
+    for name,h in q['sha256'].items():
+        prefijo='Arte/Referencias/IGN/'+(''if name.startswith('PNOA_')else 'Villa/')
+        exigir(firma(prefijo+name)==h,name)
+    informe['ortofotos']=list(q['sha256'])
+    m=leer(p/'Montaje.json')
+    f=leer('Arte/Villa/Estudio_Villa.json')
+    censo=leer('Arte/Villa/Exterior/Puente.json')['censo']
+    s=leer('Arte/Villa/Exterior/Lienzo.json')
+    exigir(censo['partes']==censo['de_estudio']+censo['cubiertas']+censo['volumenes']==1123,'Partes catastrales')
+    exigir(m['sha256']==f['sha256'] and len(m['bibliotecas'])==4 and len(m['referencias'])==75 and len(m['estaciones'])==42,'Registro de reapertura')
+    exigir(s['fisica']['interiores_sin_pareja']==0 and s['fisica']['desfase_maximo_m']==0,'Junta de terreno')
+    if cfg.blender:
+        comparar={'Estudio_Villa.blend':f['sha256'],**f['fuentes']}
+        for name,h in comparar.items():
+            raiz='Arte/Geometria/' if name=='Estudio_Sepulveda.blend' else 'Arte/Villa/'
+            exigir(firma(raiz+name)==h,name)
+        with tempfile.TemporaryDirectory()as d:
+            ejecutar(['blender','-b','Arte/Villa/Estudio_Villa.blend','-t','2','--python-exit-code','1',
+                      '--python','Arte/Villa/verificar.py','--',d])
+            comp=leer(Path(d)/'Reapertura.json')
+            for k in ('sha256','bibliotecas','referencias','estaciones','suelo','plantacion','triangulos_visibles','cuerpos_propios'):
+                exigir(comp[k]==m[k],'Montaje diferente en '+k)
+            informe['blender']=comp['version']
+    informe['partes']=censo
+    informe['terreno']=s['fisica']['triangulos']
+    informe['camaras']=len(m['estaciones'])
+    d=leer(p/'Detalle.json')
+    exigir(d['sha256']==informe['Visitar']['sha256'] and len(d['casos'])==21 and not d['errores'],'Ensayo de detalle')
+    exigir(all(c['huellas'][0]==c['huellas'][2] and c['error_reposo']==0 for c in d['casos'].values()),'Recuperación de detalle')
+    informe['reposo']=len(d['casos'])
+    ampliacion=leer(p/'Ampliacion.json')
+    for nombre in ('Visitar.zip','Sepulveda.zip'):
+        exigir(ampliacion['ediciones'][nombre]==informe['entregas'][nombre],nombre)
+    for enlace,tipo in [('descargas','Visitar'),('juego','Jugar')]:
+        exigir(len(ampliacion[enlace])==2 and all(r[1]==informe[tipo]['sha256'] for r in ampliacion[enlace]),enlace)
+    exigir(not ampliacion['fallos'] and not ampliacion['conexiones'],'Reconstrucción sin conexión')
+    ligera=leer(p/'Ligera.json')
+    exigir(ligera['sha256']==informe['entregas']['Visitar.zip'] and not ligera['fallos'] and len(ligera['pruebas'])==92,'Pruebas de visita ligera')
+    informe['ligera']=len(ligera['pruebas'])
+    if cfg.logica:
+        informe['node']=subprocess.check_output(['node','--version'],text=True).strip()
+        with tempfile.TemporaryDirectory()as d:
+            informe['pruebas_node']={k:ejecutar(['node','--no-warnings',f'Pruebas/Visita/{k}.mjs',str(Path(d)/k)]) for k in ('terreno','picota','campo','castron','ramas')}
+    if cfg.nativo:
+        ue=leer('Unreal/huellas.json')
+        partes=leer('Unreal/Sepulveda_UE5.zip.json')
+        exigir(ue['sha256']==partes['sha256'],'El lote del editor no coincide con su inventario')
+        for k,h in ue['huellas_sha256'].items():
+            exigir(firma(k)==h,'Fichero del editor distinto de la distribución en '+k)
+        informe['editor']={'archivos':len(ue['huellas_sha256']),'sha256':ue['sha256']}
+        informe['C++_sin_motor']={p:ejecutar(['bash',p])for p in ['Herramientas/portatil.sh','Pruebas/UE/portatil_extendido.sh']}
+    if cfg.navegador:
+        with tempfile.TemporaryDirectory()as d:
+            hd,juego=empaquetar(Path(d),B)
+            ligera=B/'Jugar/Visitar.zip'
+            extra=B/'Jugar/Sepulveda.zip'
+            for script,zip_,nombre in [('visita',hd,'Visita'),('partida',juego,'Juego'),('visita',ligera,'Ligera')]:
+                dst=Path(d)/nombre
+                ejecutar([sys.executable,f'Pruebas/Visita/{script}.py',zip_,dst,'--simple'])
+                medido=leer(dst/'Prueba.json')
+                control=leer(p/(nombre+'.json'))
+                for k in ('html','pruebas'):
+                    exigir(medido[k]==control[k],'Registro de navegador distinto en '+k)
+                exigir(not medido.get('errores',medido.get('fallos')) and medido['vistas'].keys()==control['vistas'].keys(),nombre)
+                if nombre=='Visita':informe['navegador']=medido['navegador']
+            dst=Path(d)/'Ampliar'
+            ejecutar([sys.executable,'Pruebas/Visita/ampliar.py',ligera,hd,extra,dst,juego])
+            actual=leer(dst/'Ampliacion.json')
+            for k in ('fallos','conexiones','descargas','juego'):exigir(actual[k]==ampliacion[k],'Ampliación '+k)
+    return informe
+
 def main():
     a=argparse.ArgumentParser(description=__doc__)
-    a.add_argument('--hito',default='05')
+    a.add_argument('--hito',default='06')
+    a.add_argument('--blender',action='store_true',help='Abre y comprueba el montaje completo del hito 06')
     for k in ('logica','nativo','navegador','guardar'):a.add_argument('--'+k,action='store_true')
     cfg=a.parse_args()
     if not cfg.hito.isascii() or not cfg.hito.isdigit() or len(cfg.hito)!=2:a.error('Usa dos cifras para el hito')
     if not __debug__:a.error('Para estas pruebas no se debe usar Python con -O')
-    informe=verificar(cfg.hito)
-    if cfg.logica:
+    informe=verificar_villa(cfg) if cfg.hito=='06' else verificar(cfg.hito)
+    if cfg.hito!='06' and cfg.logica:
         informe['node']=subprocess.check_output(['node','--version'],text=True).strip()
         informe['pruebas_node']={p:ejecutar(['node','Pruebas/'+p+'.mjs','--sin-escribir']) for p in REGLAS}
         informe['pruebas_node']['balcon']=ejecutar(['node','Pruebas/cruces.mjs','--balcon'])
-    if cfg.nativo:
+    if cfg.hito!='06' and cfg.nativo:
         informe['C++_sin_motor']={p:ejecutar(['bash',p]) for p in ['Herramientas/portatil.sh','Pruebas/UE/portatil_extendido.sh']}
-    if cfg.navegador:
+    if cfg.hito!='06' and cfg.navegador:
         with tempfile.TemporaryDirectory() as tmp:
             ejecutar([sys.executable,'Pruebas/entrega.py','Jugar/Sepulveda.zip',tmp])
             d=json.loads((Path(tmp)/'prueba.json').read_text(encoding='utf-8'))

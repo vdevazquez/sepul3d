@@ -1,0 +1,33 @@
+{
+ "escena": "94b289d65fea310b2764b955dfca99e4ad5fec22d8cd5aebe8800081265b9c79",
+ "criterio": "Recorte óptico de detalle por focal y desplazamiento del sensor. Mantiene centro de cámara e inclinación del estudio de 2012, sin distorsión radial. Se desactiva una de las dos colecciones de fábrica en cada vista. Metal fijo en el plano A.",
+ "detalles": {
+  "Poniente_17_C_detalle.png": {
+   "sha256": "db9fb7dade34ba6eece54418f6101223faed888cbe0110129764440c8a98f4e6",
+   "anterior": 24.704198837280273,
+   "focal": 116.10973358154297,
+   "shift": [
+    -1.32615327835083,
+    -0.4322330951690674
+   ]
+  },
+  "Poniente_17_A_detalle.png": {
+   "sha256": "fc2c18f8d493766c7e6ccf143b7fbd3f058877d1443522324729c1bb52be6c3e",
+   "anterior": 24.704198837280273,
+   "focal": 116.10973358154297,
+   "shift": [
+    -1.32615327835083,
+    -0.4322330951690674
+   ]
+  },
+  "Poniente_19_C_detalle.png": {
+   "sha256": "f3abf55db6ee20a11d0c67cf24f3f135598e13c89ebd7a28d46786f633557e84",
+   "anterior": 24.704198837280273,
+   "focal": 91.40553283691406,
+   "shift": [
+    -0.004038363695144653,
+    -0.8093059659004211
+   ]
+  }
+ }
+}

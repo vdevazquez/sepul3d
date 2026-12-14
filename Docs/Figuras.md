@@ -8,6 +8,22 @@ Abre [Galeria.html](../Pruebas/Figuras/Galeria.html) en un navegador con WebGL 2
 
 Las primeras diez vistas muestran figuras, animales y objetos en un plano de inspección. Las tres últimas reproducen fragmentos de 14 × 14 m del relieve del juego con su triangulación de 0,50 m y los triángulos locales del desembarco superior, sin edificios. La línea clara sigue el eje de OpenStreetMap. Las fichas muestran este y norte en metros ETRS89 / UTM 30N, cota estimada y pendiente local. Se puede inspeccionar la [bajada](../Pruebas/Figuras/Capturas/descenso.png) a 3,81 m del extremo alto y la [curva de Barbacana a Santos Justo y Pastor](../Pruebas/Figuras/Capturas/curva.png) a 152,27 m del arranque en el Trigo.
 
+## Elvira a la altura de los ojos
+
+[Elvira en la calle](../Arte/Figuras/Elvira/Comparar.html) compara fotogramas de la página de referencia con una prueba de gesto sobre la misma malla y otra de vestuario de viaje. Al hablar con Sol mantiene la mano izquierda cerca de la bandolera y abre la derecha. La prueba conserva los pies del juego. En la vista de seguimiento se mantiene además la cámara habitual. Para examinar el rostro y las prendas se emplea una cámara de observación a 1,65 m sobre la calle.
+
+El archivo reúne 24 capturas sin retoque, repartidas en diez encuadres con el mismo instante y la misma lente para cada pareja. [La subida desde la espalda](../Arte/Figuras/Elvira/Vistas/subida_viaje.jpg) y [la vista desde arriba](../Arte/Figuras/Elvira/Vistas/rodilla_viaje.jpg) permiten comparar cómo cae la saya en el metro 89,4 del eje. El [archivo de Blender](../Arte/Figuras/Elvira/Elvira.blend) conserva cuatro poses editables.
+
+Estas variantes de arte se entregan aparte. El [cuaderno de vestuario](../Arte/Figuras/Elvira/LEEME.md) señala las miniaturas del siglo XIII consultadas, las decisiones de ficción, los límites del ajuste y la fuente de las mallas. La carga, el agarre del ramal y los personajes de la partida continúan usando los modelos principales.
+
+## El puesto de Inés
+
+[Compara las ocho vistas de la fila](../Pruebas/Figuras/Espera/Comparar.html) con el ratón, el dedo o las flechas del teclado. Elige «Silencio» para ver el efecto de dejar a Inés sin amparo al terminar el primer día. Siete vecinos esperan ante tres hogazas. El primer cliente sujeta su bolsa y mira al mostrador. La segunda cliente sostiene una cesta vacía. Al fondo, un vecino mantiene ambas manos a la espalda.
+
+![La fila del puesto de Inés en la rama del silencio](../Pruebas/Figuras/Espera/CalleH/09.jpg)
+
+Las decisiones siguen determinando la oferta y la cola. En la reparación posterior quedan ocho hogazas y cuatro clientes. La [prueba de los cuatro desenlaces](../Pruebas/Figuras/Espera/LEEME.md) contrasta los objetos visibles y la conversación con Inés. Las siete siluetas añaden 1.732 triángulos y cuatro llamadas al dibujarlas juntas en el estudio. El banco para Unreal incluye siete mallas y 840 poses. Los gestos y el vestuario son interpretaciones para la ficción. En 239 de las 608 posturas de presión contra otra figura aún se intersecan triángulos, incluidos 33 casos con un artículo de la fila.
+
 ## Qué se ha creado
 
 Las personas, herramientas y animales son modelos provisionales propios de la ficción. Su fuente es [figuras.js](../PrototipoWeb/figuras.js). El vestuario, la albarda, los colores y los patrones tienen carácter interpretativo. La forma del aro necesita revisión histórica. El sello del horno es inventado. Las muescas visibles cuentan ocho en el puesto y seis junto a Domingo. El molino y el horno son decorados independientes.
@@ -15,7 +31,7 @@ Las personas, herramientas y animales son modelos provisionales propios de la fi
 | Recurso en reposo | Ancho × altura × fondo en metros | Observación |
 |---|---|---|
 | Elvira | 0,61 × 1,68 × 0,48 | Manteleta rojiza, saya azul, zurrón y ramal |
-| Mula | 0,75 × 1,88 × 2,20 | El ancho con los dos sacos alcanza 1,09 m |
+| Mula | 0,75 × 1,88 × 2,20 | El ancho con los dos sacos alcanza 1,05 m |
 | Carro | 1,62 × 1,64 × 1,35 | Lona cerrada o recogida, dos cargas independientes |
 | Puesto | 1,88 × 2,19 × 1,07 | Entre cero y catorce hogazas visibles |
 | Cuenta | 0,86 × 1,38 × 0,61 | Tabla de recepción y pieza retirada |
@@ -97,9 +113,17 @@ Las [pistas de la misión](../Pruebas/Figuras/Apoyo/pistas.json) son elementos d
 
 *Vuelta con S2, cuadro 311 del recorrido de laboratorio, con la cabeza y el torso de Elvira señalados en ambas vistas. A la izquierda, Lope y la mula se cruzan delante de ella. A la derecha, el nuevo seguimiento la muestra al acercarse a la puerta. La abertura y la forma de las jambas son provisionales.*
 
-El [álbum de diez parejas](../Pruebas/Figuras/Apoyo/Ramal/Comparar.html) muestra la marcha, el cambio de hombro de la cámara, la suelta y la nueva toma del ramal desde ambos lados del umbral. La [planta de la maniobra](../Pruebas/Figuras/Apoyo/Ramal/Planta.svg) explica una corrección anterior. El disco de la mula pasaba por la puerta, pero el saco derecho sobresalía y penetraba 21,0 mm en la jamba. Tras centrar el paso, S2 deja 26,4 cm de margen al ir y 44,1 cm al volver a 60 Hz. Las seis pasadas con las tres cargas en ambos sentidos suman 3 740 cuadros comprobados, sin cruces con las jambas.
+El [álbum de diez parejas](../Pruebas/Figuras/Apoyo/Ramal/Comparar.html) muestra la marcha, el cambio de hombro de la cámara, la suelta y la nueva toma del ramal desde ambos lados del umbral. La [planta de la maniobra](../Pruebas/Figuras/Apoyo/Ramal/Planta.svg) explica una corrección anterior. El disco de la mula pasaba por la puerta, pero el saco derecho sobresalía y penetraba 21,0 mm en la jamba. En la [prueba con la albarda ajustada](../Pruebas/Figuras/Corral/Azogue.json), con S2 como única carga, quedan 27,8 cm de margen al ir y 45,7 cm al volver a 60 Hz. El ensayo suma 3.740 cuadros en seis recorridos, con la mula vacía, con S2 y con los dos sacos en ambos sentidos. No se detectaron cruces con las jambas de la malla de ensayo.
 
 En 30 arranques el deslizamiento máximo del casco apoyado pasó de 78,56 mm a menos de 0,01 mm. Al tomar la cuerda por primera vez, el desplazamiento de la punta de la oreja entre cuadros se redujo de 39,99 a 6,97 cm. Se conservaron las trayectorias y las 18 acciones de los ocho ensayos. El [informe de la mula](../Pruebas/Figuras/Apoyo/Ramal/LEEME.md) recoge también las interposiciones breves que persisten, la rapidez de algunos pasos fuera del apoyo y la prueba de proximidad a la cabeza en pendientes. El ajuste corresponde al prototipo Three.js.
+
+## La mano y el ramal
+
+En la [maniobra de Barbacana](../Pruebas/Figuras/Continuidad/Maniobra/LEEME.md) se suelta el ramal antes de retomarlo un cuarto de segundo después. El cabo corre por la mano y el salto entre dibujos al volver al agarre pasa de 86,05 a 5,91 cm. La suelta se prolonga solo al caminar en espacio libre con la mula por detrás. La toma tardía desde el suelo y algunas posturas contra muros conservan problemas de contacto. La cabeza y el cuello del animal pueden tapar la mano durante el cruce de peatones.
+
+La [prueba de visibilidad de la mano](../Pruebas/Figuras/Continuidad/Maniobra/Lectura/LEEME.md) cambia el giro del brazo y la caída del cordón manteniendo la trayectoria de cámara. Entre 40 y 42 s, con cámara normal, hay 37 cuadros de 60 con al menos diez píxeles de mano y cinco del segundo tramo, frente a 14 en el control. Con cámara suave se pasa de 17 a 44. El primer tramo aún puede quedar oculto. Los roces con la saya y las intersecciones bajo presión deliberada se contabilizan aparte.
+
+El [control de Fernán González](../Pruebas/Figuras/Fernan/LEEME.md) comprueba que la pareja se detiene frente al pretil, conserva una ruta por cada cota y puede girar sin atravesar el cierre. Las dos guías ensayadas desplazan la marcha dentro de la calle sin mover el eje cartográfico. El control separa los intentos de paso en marcha de la adaptación de antiguas partidas cuyo origen quedaría dentro de un obstáculo nuevo.
 
 ## El traslado de cada saco
 
@@ -111,7 +135,11 @@ Elige la carga en el corral o la entrega a Inés. Durante el traslado, **Esc** c
 
 [porte.js](../PrototipoWeb/porte.js) lee el ID y la posición anterior a la decisión. Oculta solo las copias fijas del saco seleccionado y traslada una malla entre los puntos de origen y destino. Elvira flexiona las rodillas, se inclina, toma la tela con ambas manos y da pasos calculados en las coordenadas del juego. Camina alrededor del carro, de la mula y de la cola de clientes. La albarda desciende con el peso y se inclina hacia el costado cargado. Cada saco llega a su extremo de la mesa, donde queda sitio para el pan de la jornada. La hornada de más de ocho hogazas vuelve a ocupar la mesa.
 
+Si la mula llega a ocupar el costado de trabajo, el controlador puede apartarla unos pasos antes del traslado. Al descargar, el primer cliente puede ceder el paso y volver a su turno. En el [ensayo de cascos](../Pruebas/Figuras/Corral/LEEME.md) doscientas trayectorias cubren avances, retrocesos y pasos laterales entre 14 y 165 cm, sobre el terreno del corral y planos inclinados de prueba. En cada muestra quedan al menos dos cascos apoyados.
+
 El controlador mantiene el mundo en pausa hasta que se completa o cancela el gesto. La partida conserva la posición jugable de Elvira. El plano de detalle usa una figura temporal que se sitúa al alcance de la carga. Al volver al control hay un cambio de plano. Durante el gesto se ocultan el ramal, los rótulos y los viandantes de paso que invaden el espacio de trabajo. El relato permite pedir ayuda. En ese caso sigue siendo Elvira quien aparece trasladando el saco. Quedan pendientes el mozo, la sujeción de las ataduras y la simulación del peso y la deformación del grano. Las manos y el giro de la mula emplean animación calculada.
+
+Las fotografías de esta tabla conservan la versión anterior del carro y la postura de toma, antes de apartar la mula y de que el primer cliente cediese el paso.
 
 | Escena Three.js | Toma | Elevación | Recorrido | Depósito | Retirada |
 |---|---|---|---|---|---|
@@ -128,10 +156,10 @@ El controlador mantiene el mundo en pausa hasta que se completa o cancela el ges
 
 [porte.json](../Pruebas/Figuras/porte.json) recoge 16 combinaciones a 60 Hz en las posiciones de las partidas 05 y 06. Se cambió el reparto de los dos sacos en copias de prueba para ensayar ambos órdenes. Se usaron pantalla apaisada 16∶9 y pantalla vertical 9∶16 con cámara suave. El evento de carga o descarga se aplicó una sola vez al final. Se comprobó que la animación conservaba la partida y la identidad del otro saco.
 
-- **Contacto.** El origen y el destino coincidieron con las transformaciones de las mallas fijas. Se midieron 11 772 posiciones de palma durante el agarre. En 2 952 mediciones entre los triángulos de la palma y de la tela, la compresión visual sobre el eje de contacto fue de 1,78 a 2,36 mm, con objetivo de 2 mm. Esta prueba solo mide ese eje. Es posible que se crucen bordes de mangas, falda y elementos del carro. La deriva máxima del pie apoyado quedó por debajo de 0,01 mm en el modelo.
-- **Cámara.** En 6 976 instantes se comprobó el encuadre y la línea de visión según la colisión del motor. El personaje y la cámara permanecieron fuera de los muros. Los controles de oclusión sobre personas próximas, la mula y la utilería usan 3 504 rayos a intervalos de ocho cuadros. En apaisado el centro del saco y la cabeza permanecieron visibles en todas las muestras. En vertical hubo dos oclusiones breves del centro del saco. Las palmas quedaron parcialmente ocultas en 35 comprobaciones entre ambas vistas.
-- **Coste.** La actualización en Node.js tardó 0,208 ms de mediana, 1,095 ms en el percentil 95, 11,382 ms en el 99 y 158,86 ms de máximo. El 0,75 % superó 16,67 ms en esta ejecución. Preparar una ruta y su cámara costó entre 5,38 y 400,85 ms al iniciar cada traslado. Una [segunda ejecución](../Pruebas/Figuras/Apoyo/porteActual.json) conservó los resultados geométricos con una mediana de 0,212 ms y un máximo de 31,25 ms para la actualización. La primera reacción puede demorarse en un equipo cargado. Son tiempos de JavaScript en una máquina compartida, sin dibujar el mapa. El coste gráfico y la frecuencia de presentación se miden por separado.
-- **Colocaciones adicionales.** [variantesPorte.json](../Pruebas/Figuras/variantesPorte.json) revisa 168 casos sintéticos admitidos por la misión. Se varió la posición de la mula entre 1,73 y 5,30 m y se activó la ayuda en la distancia larga. Se ensayó la cancelación antes de la transacción. Tras ajustar la flexión en los peraltes y la entrada lateral en huecos angostos, no hubo fallos de alcance superiores a 5 mm, rutas sin resolver ni pérdidas de encuadre en las muestras. Otros ángulos y obstáculos requieren más pruebas.
+- El **contacto** se midió en 11.552 posiciones de palma durante el agarre. En 2.904 mediciones entre los triángulos de la palma y de la tela, la compresión visual sobre el eje de contacto fue de 1,78 a 2,71 mm, con objetivo de 2 mm. Es una medida sobre un eje. No descarta cruces entre los bordes de mangas, falda y elementos del carro. La deriva máxima del pie apoyado fue de 0,00179 mm en el modelo.
+- Para la **cámara** se comprobaron 6.864 instantes. El personaje y la cámara permanecieron fuera de los muros. Los controles de oclusión sobre personas próximas, la mula y la utilería usan 3.456 rayos a intervalos de ocho cuadros. En las dos orientaciones de pantalla quedaron libres los rayos al centro del saco, la cabeza y las palmas. La prueba no incluye la posible ocultación de una mano por el saco o por el propio cuerpo de Elvira.
+- El **tiempo de actualización** de JavaScript en Node.js fue de 0,379 ms de mediana, 16,0 ms en el percentil 95, 46,7 ms en el 99 y 250,1 ms de máximo. El 4,72 % de las actualizaciones superó 16,67 ms en esta ejecución. Preparar una ruta y su cámara costó entre 12,9 y 796,1 ms al iniciar cada traslado. Son tiempos transcurridos en una máquina compartida, sin dibujar el mapa. La primera reacción puede demorarse en un equipo cargado. La prueba de fotogramas por segundo se realiza por separado.
+- Las **colocaciones adicionales** conservan la posición de Elvira, varían la de la mula entre 1,73 y 5,30 m y piden ayuda en la distancia larga. En [el plano 10](../Pruebas/Figuras/variantesPorte.json) se admitieron 154 casos sintéticos. Hubo 36 retiradas previas de la mula y 8 gestos del primer cliente para dejar paso. [Al migrar desde el plano 9](../Pruebas/Figuras/Corral/DesdePlano9.json) se admitieron 162 casos con 41 retiradas y 8 gestos. En ambos grupos se comprobó la cancelación sin cambiar la partida. No aparecieron fallos de alcance superiores a 5 mm, rutas sin resolver ni pérdidas de encuadre en las muestras. La [explicación de los filtros](../Pruebas/Figuras/Corral/LEEME.md) distingue ambas series del control anterior de 168 casos.
 
 ## Escucha de los animales
 
@@ -173,6 +201,12 @@ node Pruebas/Figuras/paso.mjs
 node Pruebas/Figuras/recorrido.mjs
 node Pruebas/Figuras/porte.mjs
 node Pruebas/Figuras/variantesPorte.mjs
+node Pruebas/Figuras/variantesPorte.mjs --desde-guardado
+node Pruebas/Figuras/variantesPorte.mjs --sin-obras
+node Pruebas/Figuras/Corral/posiciones.mjs
+node Pruebas/Figuras/Corral/apoyos.mjs
+node Pruebas/Figuras/Corral/carga.mjs
+node Pruebas/Figuras/Corral/huellas.mjs
 python Pruebas/Figuras/capturasPorte.py
 node Pruebas/Figuras/galeria.mjs
 python Pruebas/Figuras/capturas.py

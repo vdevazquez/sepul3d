@@ -2,6 +2,7 @@ import assert from 'node:assert/strict'
 import {writeFileSync} from 'node:fs'
 import {superficie} from '../PrototipoWeb/tramado.js'
 import {height} from '../PrototipoWeb/geo.js'
+import {bordeApoyo} from '../PrototipoWeb/borde.js'
 import plazas from '../Arte/Geometria/firmes.json' with {type:'json'}
 import cuesta from '../Arte/Subida/firme.json' with {type:'json'}
 import lf1 from '../Arte/Precision/Fueros/LF01.json' with {type:'json'}
@@ -17,7 +18,7 @@ function z0(x,y){
 }
 for(const zona of [...plazas,...cuesta,lf1,lf2,jardin,ba1,ba2]){
  const geo=superficie(zona),p=geo.attributes.position,J=geo.index.array
- const info={...geo.userData,t:J.length/3,n:0,errorMax_m:0,errorAnterior_m:0,exceso1cm:0,perdida_m2:0}
+ const info={...geo.userData,t:J.length/3,n:0,errorMax_m:0,errorAnterior_m:0,diferenciaMarcha_m:0,exceso1cm:0,perdida_m2:0}
  const v=i=>[p.getX(i),-p.getZ(i),p.getY(i)]
  let total=0
  for(let k=0;k<J.length;k+=3){
@@ -27,7 +28,8 @@ for(const zona of [...plazas,...cuesta,lf1,lf2,jardin,ba1,ba2]){
   for(let i=0;i<8;i++)for(let j=0;j<8-i;j++){
    const u=(i+.3333)/8,t=(j+.3333)/8,r=1-u-t
    const x=a[0]*r+b[0]*u+c[0]*t,y=a[1]*r+b[1]*u+c[1]*t,z=a[2]*r+b[2]*u+c[2]*t
-   const s=height([x,y]),err=Math.abs(z-s),old=Math.abs(z0(x,y)-s)
+   const marcha=height([x,y]),s=bordeApoyo(x,y)??marcha,err=Math.abs(z-s),old=Math.abs(z0(x,y)-s)
+   info.diferenciaMarcha_m=Math.max(info.diferenciaMarcha_m,Math.abs(z-marcha))
    if(err>info.errorMax_m){info.errorMax_m=err;info.critico=[x,y,z,s]}
    info.errorAnterior_m=Math.max(info.errorAnterior_m,old)
    if(old>.01)info.exceso1cm++
@@ -44,4 +46,5 @@ if(process.argv.includes('--guardar'))writeFileSync(new URL('Web/firmes.json',im
 console.table(report.zonas.map(a=>[a.id,a.anterior,a.t,+a.errorAnterior_m.toFixed(5),+a.errorMax_m.toFixed(6),+a.perdida_m2.toFixed(5),+a.vertical.toFixed(2)]))
 console.log(report.t_antes,report.t_actual,report.n,report.antes,report.ahora)
 assert(report.ahora<.0005)
+assert(report.zonas.every(q=>q.diferenciaMarcha_m<(q.id==='ES01'?.08:.0005)))
 assert(report.zonas.every(q=>Math.abs(q.perdida_m2)<.002))

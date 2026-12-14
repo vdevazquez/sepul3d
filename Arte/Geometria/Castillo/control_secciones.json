@@ -1,5 +1,5 @@
 {
-  "sha_glb": "9c926dcf2110e9f785a242827404c812ed8234838b48b14817bbc726d9a1f93a",
+  "sha_glb": "7644ced57e8a5a1f8d5e7c877b3fc03379b26c2bc6f477c97d87454350d8069a",
   "paso_Z_m": 0.05,
   "objeto": "Seis sólidos continuos de la mampostería. Se separan por conectividad después de soldar las posiciones idénticas. Cada arista debe tener dos caras. Cada sección debe ser simple y cerrada dentro de su propio cuerpo. Se ignoran interferencias entre cuerpos distintos.",
   "resultados": [

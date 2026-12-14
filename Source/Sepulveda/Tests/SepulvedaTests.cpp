@@ -11,6 +11,11 @@
 #include "Nucleo/Lectura.h"
 #include "Nucleo/Fueros.h"
 #include "Nucleo/Levante.h"
+#include "Nucleo/Fernan.h"
+#include "Nucleo/Muretes.h"
+#include "Nucleo/Tabicas.h"
+#include "Nucleo/Voces.h"
+#include "Nucleo/Cordon.h"
 #include "Nucleo/Muestreo.h"
 #include "Nucleo/Reguero.h"
 #include "Nucleo/Soportal.h"
@@ -100,17 +105,22 @@ bool FSepEjes::RunTest(const FString& Parameters)
     }));
     TestEqual(TEXT("Partes catastrales"),Partes,1123);
     TestTrue(TEXT("Fachadas empaquetadas"),FFileHelper::LoadFileToArray(Bytes,*FPaths::Combine(Carpeta,TEXT("Ensayos.spl"))));
+    int32 Regidor=0,Torreones=0,CarcelT02=0,HiladasBA01=0,VersionAsfalto=0;
     int32 ParedAlta=0,Asfalto=0,Intermedio=0,Piedras=0,Curvas=0;
     int32 Tangentes=0,Enrasadas=0,PlazaP01=0,PlazaP05=0,TrigoT01=0,CanalES01=0,JardinJ01=0;
     TestTrue(TEXT("VIS1"),SepGeo::LeerEnsayo(Bytes.GetData(),Bytes.Num(),[&](const SepGeo::Visual& B)
     {
-        if (!B.Caliza() && !B.FirmeConMapa() && !B.Muro()) return;
+        if (!B.Caliza() && !B.FirmeConMapa() && !B.Muro() && !B.Fabrica()) return;
         TArray<SepCaliza::Derivadas> Base;
         Base.SetNum(int32(B.N));
         TestTrue(TEXT("Tangentes de mampostería y pavimento"),SepCaliza::Tangentes(B,Base.GetData(),Base.Num(),
             [&](uint32,SepGeo::Posicion,bool bInvertir,bool bPlano)
             {
                 if (B.Muro()) ++ParedAlta;
+                else if (B.Regidor()) ++Regidor;
+                else if (B.Torreones()) ++Torreones;
+                else if (B.Hiladas()) ++HiladasBA01;
+                else if (B.Carcel() && !bInvertir && !bPlano) ++CarcelT02;
                 else if (B.Enrasada()) ++Enrasadas;
                 else if (B.Caliza()) ++Tangentes;
                 else if (B.Canal() && bInvertir && !bPlano) ++CanalES01;
@@ -124,7 +134,22 @@ bool FSepEjes::RunTest(const FString& Parameters)
                 else if (B.Plaza()==5) ++PlazaP05;
                 else if (B.Trigo()) ++TrigoT01;
             }));
+        if (B.Barbacana())
+        {
+            SepGeo::Visual Comparar=B;
+            Comparar.ReponerAsfalto=true;
+            TestTrue(TEXT("Segunda proyección de BA01"),SepCaliza::Tangentes(Comparar,Base.GetData(),Base.Num(),
+                [&](uint32,SepGeo::Posicion,bool bInvertir,bool bPlano)
+                {
+                    if (Comparar.Asfalto() && !bInvertir && !bPlano) ++VersionAsfalto;
+                }));
+        }
     }));
+    TestEqual(TEXT("Sillería del Regidor"),Regidor,11280);
+    TestEqual(TEXT("Torreones del Castillo"),Torreones,51100);
+    TestEqual(TEXT("Losas de la Cárcel"),CarcelT02,1244);
+    TestEqual(TEXT("Hiladas en Barbacana"),HiladasBA01,7918);
+    TestEqual(TEXT("Mismo paño de asfalto en Barbacana"),VersionAsfalto,HiladasBA01);
     TestTrue(TEXT("Mampostería con UV"),Tangentes>0 && ParedAlta>0);
     TestTrue(TEXT("Teselas en planta y eje de Los Fueros"),Piedras>0 && Curvas>0);
     TestTrue(TEXT("Dos tonos difusos en la calzada"),Intermedio>0 && Asfalto>0);
@@ -150,14 +175,18 @@ bool FSepCapa::RunTest(const FString& Parameters)
     SepGeo::Parche B;
     if (!TestTrue(TEXT("BOR1"),Abrir(TEXT("Borde.spl")) &&
         SepGeo::LeerBorde(Bytes.GetData(),Bytes.Num(),Mascara.GetData(),Mascara.Num(),B))) return false;
-    TestEqual(TEXT("Celdas ajustadas en la villa"),B.Celdas,2073u);
+    TestEqual(TEXT("Celdas ajustadas en la villa"),B.Celdas,2533u);
+    // El índice conserva vistas a los bytes también al abrir la cuadrícula de cotas.
+    const TArray<uint8> DatosBorde=MoveTemp(Bytes);
+    TestTrue(TEXT("Datos de BOR1 retenidos"),DatosBorde.Num()>0);
     int32 VerticesMuro=0;
     TestTrue(TEXT("Paño único de la Barbacana"),SepTalud::Resolver(B,
         [&](uint32,const SepTalud::Punto&) {++VerticesMuro;}));
     TestEqual(TEXT("324 triángulos de muralla"),VerticesMuro,972);
     TestTrue(TEXT("Plaza. La mula queda detrás del hombro"),SepVista::PresenciaMula(0.,0.,-240.,0.,0.)==1.);
     TestTrue(TEXT("Azogue. Prevalece la guía del arco"),SepVista::PresenciaMula(7500.,0.,7300.,0.,0.)==0.);
-    TestFalse(TEXT("El ramaje no mueve el brazo"),SepVista::ProtegeFachada(2009));
+    TestFalse(TEXT("El ramaje no mueve el brazo"),SepVista::ProtegeFachada(2009) || SepVista::ProtegeFachada(2010));
+    TestTrue(TEXT("Frondas del margen"),!SepVista::MostrarGrupo(2010,false,0) && SepVista::MostrarGrupo(2010,true,1));
     TestTrue(TEXT("La vegetación se puede retirar"),!SepVista::MostrarGrupo(2009,false,0) && SepVista::MostrarGrupo(2009,true,1));
     SepGeo::Muestreo Sonda;
     if (!TestTrue(TEXT("Preparar cotas del laboratorio"),Sonda.Preparar(B))) return false;
@@ -167,7 +196,7 @@ bool FSepCapa::RunTest(const FString& Parameters)
         SepGeo::Interpolar(Bytes.GetData(),Bytes.Num(),[&](SepGeo::Posicion P){ Sonda.Anotar(P); ++Vertices; },
             [&](int,int,int){ ++Caras; },Mascara.GetData()));
     TestEqual(TEXT("Muestras del parche"),Vertices,611*611);
-    TestEqual(TEXT("Superficie con el cambio de borde"),Caras,746906);
+    TestEqual(TEXT("Superficie con el cambio de borde"),Caras,748070);
     const auto Cota=[&](SepGeo::Posicion P)
     {
         double Z=0.;
@@ -183,12 +212,39 @@ bool FSepCapa::RunTest(const FString& Parameters)
              FMath::Abs(Pie.Y+7439.2264)<.001 && Acemila.X==-4408. && Acemila.Y==872.);
     TestFalse(TEXT("Libre al volver al laboratorio"),SepLevante::Estorba(Pie,Acemila,Giro,false,Cota));
     TestTrue(TEXT("No ajustar de nuevo"),SepLevante::Recuperar(Pie,Acemila,Giro,false,8,true,Cota)==SepRescate::Resultado::SinCambio);
+    SepGeo::Posicion Antigua{7431.530213591011,-2919.487724557924,0.};
+    SepGeo::Posicion MulaAnterior{7539.231594458776,-3087.5370404124565,0.};
+    Antigua.Z=Cota(Antigua);
+    MulaAnterior.Z=Cota(MulaAnterior);
+    double RumboAnterior=-4.142443584713513;
+    TestTrue(TEXT("El pretil de Fernán 12 separa niveles"),SepFernan::Estorba(Antigua,MulaAnterior,RumboAnterior,true,Cota));
+    TestTrue(TEXT("Ajuste desde el plano 8"),SepFernan::Recuperar(Antigua,MulaAnterior,RumboAnterior,true,8,true,Cota)==SepRescate::Resultado::Reubicada);
+    TestTrue(TEXT("Ubicación del ramal en Fernán 12"),FMath::Abs(Antigua.X-7402.816378)<.001 && FMath::Abs(Antigua.Y+2937.207067)<.001 &&
+             FMath::Abs(MulaAnterior.X-7536.163233)<.001 && FMath::Abs(MulaAnterior.Y+3107.932795)<.001);
+    TestTrue(TEXT("El guardado actual mantiene su posición"),SepFernan::Recuperar(Antigua,MulaAnterior,RumboAnterior,true,9,true,Cota)==SepRescate::Resultado::SinCambio);
+    SepGeo::Posicion EnCuesta{3341.9384786796145,-3880.671539490101,0.};
+    SepGeo::Posicion JuntoAlMuro{3414.224371914098,-4092.687457853069,0.};
+    EnCuesta.Z=Cota(EnCuesta);
+    JuntoAlMuro.Z=Cota(JuntoAlMuro);
+    double RumboCuesta=1.8993821994724094;
+    TestTrue(TEXT("El margen afecta al ramal del plano 9"),SepMuretes::Estorba(EnCuesta,JuntoAlMuro,RumboCuesta,true,Cota));
+    TestTrue(TEXT("Conservar sin laboratorio"),SepMuretes::Recuperar(EnCuesta,JuntoAlMuro,RumboCuesta,true,9,false,Cota)==SepRescate::Resultado::SinCambio);
+    TestTrue(TEXT("Retirar la mula del pretil"),SepMuretes::Recuperar(EnCuesta,JuntoAlMuro,RumboCuesta,true,9,true,Cota)==SepRescate::Resultado::Reubicada);
+    TestTrue(TEXT("Conservar a Elvira y el rumbo"),FMath::Abs(EnCuesta.X-3341.938479)<.001 &&
+             FMath::Abs(EnCuesta.Y+3880.671539)<.001 && FMath::Abs(RumboCuesta-1.8993821994724094)<1.e-8 &&
+             FMath::Abs(JuntoAlMuro.X-3441.653281)<.001 && FMath::Abs(JuntoAlMuro.Y+4078.980698)<.001);
+    TestFalse(TEXT("Sin segundo contacto"),SepMuretes::Estorba(EnCuesta,JuntoAlMuro,RumboCuesta,true,Cota));
+    TestTrue(TEXT("No desplazar por segunda vez"),SepMuretes::Recuperar(EnCuesta,JuntoAlMuro,RumboCuesta,true,10,true,Cota)==SepRescate::Resultado::SinCambio);
     SepGeo::Recorte R;
     Mascara.SetNumZeroed(SepGeo::CarasLab);
     if (!TestTrue(TEXT("REC1"),Abrir(TEXT("Recorte.spl")) &&
         SepGeo::LeerRecorte(Bytes.GetData(),Bytes.Num(),Mascara.GetData(),Mascara.Num(),R))) return false;
     TestTrue(TEXT("Enmascarado de presentación"),R.Originales==942 && R.Exteriores==105);
-    int32 Estaciones=0;
+    TestTrue(TEXT("TAB1. Un mismo perfil de marcha"),R.Escalones.Compatible(B));
+    TestEqual(TEXT("Superficie de piedra en cinco fragmentos"),R.Escalones.Malla.Tri,5222u);
+    SepTabicas::Contacto Tabicas;
+    TestTrue(TEXT("Índice de apoyo visible"),Tabicas.Preparar(R.Escalones));
+    int32 Estaciones=0,Nuevas=0,Controles=0;
     bool bPlazaNorte=false,bFueros=false,bLadera=false,bAccesoEste=false;
     TestTrue(TEXT("CAM1"),Abrir(TEXT("Camaras.spl")) &&
         SepVista::LeerTomas(Bytes.GetData(),Bytes.Num(),[&](const SepVista::Toma& T)
@@ -204,9 +260,30 @@ bool FSepCapa::RunTest(const FString& Parameters)
                 bLadera=FMath::Abs(T.Focal-9.8)<.00001 && T.HorizontalGrados()>120.;
             if (T.Numero==93)
                 bAccesoEste=FMath::Abs(T.Pie.Y+6880.)<.001 && FMath::Abs(T.Pie.X-4130.)<.001;
+            if (T.Numero>=94 && T.Numero<=98)
+            {
+                constexpr double Focales[]={18.75,23.5,30.375,17.,22.5};
+                if (FMath::Abs(T.Focal-Focales[T.Numero-94])<.00001) Nuevas|=1<<(T.Numero-94);
+            }
+            if (T.Numero>=99 && T.Numero<=109)
+            {
+                // Norte, este y lente horizontal en las once fichas de control de Blender.
+                constexpr double Datos[][3]={
+                    {71.290001,26.530001,19.45},{-17.507923,77.008644,19.042355},
+                    {-25.825663,73.726662,19.042355},{-19.698023,73.453636,19.042355},
+                    {71.449997,18.700001,27.5},{73.599998,15.800000,23.},
+                    {33.589474,-46.336494,19.042355},{35.080090,-49.595993,19.042355},
+                    {35.921276,-51.435402,19.042355},{-17.581417,54.578384,25.},
+                    {-23.623177,48.765186,32.}};
+                const int32 K=T.Numero-99;
+                if (FMath::Abs(T.Pie.X-100.*Datos[K][0])<.001 && FMath::Abs(T.Pie.Y-100.*Datos[K][1])<.001 &&
+                    FMath::Abs(T.Focal-Datos[K][2])<.00001) Controles|=1<<K;
+            }
             ++Estaciones;
         }));
-    TestTrue(TEXT("Estaciones de a pie"),Estaciones>=90);
+    TestTrue(TEXT("Estaciones de a pie"),Estaciones>=106);
+    TestEqual(TEXT("C99 a C109. Alfonso VI, Castillo y Subida"),Controles,2047);
+    TestEqual(TEXT("C94 a C98. Ópticas de Fernán 12, calle del Vado y pórtico"),Nuevas,31);
     TestTrue(TEXT("C90. Gran angular en la llegada"),bLadera);
     TestTrue(TEXT("C93. Acceso este del pórtico"),bAccesoEste);
     TestTrue(TEXT("C49. Lente libre de pretil"),bFueros);
@@ -219,7 +296,7 @@ bool FSepCapa::RunTest(const FString& Parameters)
             if (Figura.Parte==10 || Figura.Parte==23)
                 TestTrue(TEXT("Aro sustituible"),SepOficio::Molinero(int32(Figura.Parte)).EsCompatible(Figura));
         },true));
-    TestEqual(TEXT("Modelos en el banco"),Cantidades.Num(),25);
+    TestEqual(TEXT("Modelos en el banco"),Cantidades.Num(),32);
     TestTrue(TEXT("HIL1"),Abrir(TEXT("Hilos.spl")) &&
         SepTejido::LeerHilos(Bytes.GetData(),Bytes.Num(),[&](const SepTejido::Pieza& H)
         {
@@ -230,11 +307,24 @@ bool FSepCapa::RunTest(const FString& Parameters)
         SepGeo::LeerCiclos(Bytes.GetData(),Bytes.Num(),[&](const SepGeo::Ciclo& C)
         {
             ++Ciclos;
+            if (C.EnEspera()) TestTrue(TEXT("Ciclos en la fila del puesto"),
+                C.Cuadros==120 && C.Duracion==12.f && C.Velocidad==0.f && C.Partes>=40 && C.Partes<=42);
             if (C.Modelo==7)
                 TestTrue(TEXT("Remiendo del aparejo"),C.Partes==18 && C.Inicio(17)==4479 && C.Cantidad(17)==118);
             TestTrue(TEXT("Rangos del modelo"),Cantidades.IsValidIndex(int32(C.Modelo)) && Cantidades[int32(C.Modelo)]==C.N);
         }));
-    TestEqual(TEXT("Ciclos de marcha"),Ciclos,5);
+    TestEqual(TEXT("Cinco marchas y siete esperas"),Ciclos,12);
+    SepCordon::Escena Recua;
+    Recua.Mano={130.,0.,80.};Recua.PalmaActual={127.,0.,80.};
+    Recua.Anilla={0.,0.,120.};Recua.Detras=180.;
+    SepCordon::Cabo Cordon;
+    const auto Llano=[](SepGeo::Posicion){return 0.;};
+    Cordon.Avanzar(Recua,true,165.,1./60.,Llano);
+    Cordon.Avanzar(Recua,false,165.,1./60.,Llano);
+    TestTrue(TEXT("Salto visual evitado al soltar en marcha"),Cordon.Anclado && !Cordon.Activo);
+    for (int32 I=0;I<60;++I) Cordon.Avanzar(Recua,false,0.,1./60.,Llano);
+    TestTrue(TEXT("El cabo conserva la anilla al caer"),Cordon.Suelto && Cordon.Tramos==9 &&
+             (Cordon.Puntos[Cordon.Tramos]-Recua.Anilla).Largo()<.0001);
     return true;
 }
 
@@ -251,6 +341,10 @@ bool FSepPersistencia::RunTest(const FString& Parameters)
     auto* Antes=Cast<USepPartida>(UGameplayStatics::CreateSaveGameObject(USepPartida::StaticClass()));
     if (!Antes) return false;
     Sep::Reloj(E,Antes->Reloj,75.,false);
+    SepVoces::Historia Oidas;
+    TestTrue(TEXT("Guardar una voz mientras se lleva S1"),Oidas.Escuchar(E,0,0,E.Revision,true));
+    TestFalse(TEXT("La respuesta solo se anota una vez"),Oidas.Escuchar(E,0,0,E.Revision,true));
+    Antes->OidoEnElTrigo.Append(Oidas.Datos.data(),3*Oidas.Largo);
     const auto Datos=Sep::Guardar(E);
     Antes->Registro.Append(Datos.data(),int32(Datos.size()));
     Antes->Pies=FVector(-3680.,3100.,7600.);
@@ -278,6 +372,9 @@ bool FSepPersistencia::RunTest(const FString& Parameters)
     auto* Despues=Cast<USepPartida>(UGameplayStatics::LoadGameFromMemory(Memoria));
     if (!TestTrue(TEXT("USepPartida leída"),IsValid(Despues))) return false;
     TestTrue(TEXT("Estado de carga"),Despues->Registro==Antes->Registro);
+    SepVoces::Historia Voces;
+    TestTrue(TEXT("Historial de hornadas"),Voces.Leer(Despues->OidoEnElTrigo.GetData(),Despues->OidoEnElTrigo.Num(),E)
+             && Voces.Largo==1 && Voces.Recuerda(0) && Voces.Oido(E));
     TestTrue(TEXT("Tiempo y capa"),Despues->Reloj==.25 && Despues->bLaboratorio);
     TestTrue(TEXT("Ubicaciones"),Despues->Pies.Equals(Antes->Pies) && Despues->Mula.Equals(Antes->Mula));
     TestTrue(TEXT("Conserva el lado del arco"),Despues->bRondaLope && Despues->PieLope.Equals(Antes->PieLope) &&
@@ -285,7 +382,7 @@ bool FSepPersistencia::RunTest(const FString& Parameters)
     TestTrue(TEXT("Recupera el paseo"),Despues->Paseantes.Num()==2 && Despues->Paseantes[1].bPresente &&
               !Despues->Paseantes[0].bPresente && Despues->Paseantes[1].Rumbo==Antes->Paseantes[1].Rumbo &&
               Despues->Paseantes[1].Posicion.Equals(Antes->Paseantes[1].Posicion));
-    TestTrue(TEXT("Plano y siembra"),Despues->Grano==Antes->Grano && Despues->Plano==7 &&
+    TestTrue(TEXT("Plano y siembra"),Despues->Grano==Antes->Grano && Despues->Plano==SepFueros::Plano &&
              Despues->Impulso.Equals(Antes->Impulso));
     TestTrue(TEXT("Direcciones y cámara"),Despues->Version==4 && Despues->bVistaOjos &&
              Despues->GiroElvira==Antes->GiroElvira && Despues->GiroMula==Antes->GiroMula);

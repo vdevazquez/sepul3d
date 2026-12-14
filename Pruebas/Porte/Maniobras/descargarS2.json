@@ -1,0 +1,167 @@
+{
+ "version": 2,
+ "plano": 9,
+ "s": {
+  "version": 1,
+  "dia": 1,
+  "minuto": 799.8865000001408,
+  "revision": 11,
+  "escena": "calle",
+  "hechos": {
+   "InspeccionPrevia": true,
+   "Ocho": false,
+   "Seis": false,
+   "MarcaCorral": true,
+   "Testigo": false,
+   "Confesion": true,
+   "AroAusente": false,
+   "Reparacion": false,
+   "Comparacion": false,
+   "Cubierta": false,
+   "Grano": true,
+   "Huellas": true,
+   "ReconoceFalta": false,
+   "AcusacionFallida": false,
+   "OfertaSol": true
+  },
+  "sacos": {
+   "S1": "horno",
+   "S2": "mula"
+  },
+  "ramal": true,
+  "ovejas": [],
+  "resolucion": "abierta",
+  "diaDesenlace": null,
+  "pacto": true,
+  "reparacionTardia": false,
+  "diaDevolucionTardia": null,
+  "deuda": {
+   "martin": 0,
+   "elvira": 1,
+   "acreedor": "sol"
+  },
+  "adelanto": "ofrecido",
+  "trabajo": null,
+  "permiso": true,
+  "intrusion": false,
+  "testigos": [],
+  "recuerdos": {},
+  "visitaNocturna": [],
+  "confianza": {
+   "ines": 0,
+   "martin": 1,
+   "domingo": 0,
+   "yusuf": 0,
+   "sancha": 0,
+   "lope": 0,
+   "sol": 1
+  },
+  "leidasPor": {},
+  "auxilio": false,
+  "buscaOvejas": false,
+  "historial": [
+   {
+    "dia": 1,
+    "minuto": 541.0966666666673,
+    "id": "grano",
+    "accion": "rastro"
+   },
+   {
+    "dia": 1,
+    "minuto": 550.8648333333392,
+    "id": "huellas",
+    "accion": "seguir"
+   },
+   {
+    "dia": 1,
+    "minuto": 553.6848333333407,
+    "id": "martin",
+    "accion": "permiso"
+   },
+   {
+    "dia": 1,
+    "minuto": 584.4620000000241,
+    "id": "corral",
+    "accion": "marca"
+   },
+   {
+    "dia": 1,
+    "minuto": 615.2313333333741,
+    "id": "martin",
+    "accion": "confesion"
+   },
+   {
+    "dia": 1,
+    "minuto": 616.4925000000414,
+    "id": "sol",
+    "accion": "trato"
+   },
+   {
+    "dia": 1,
+    "minuto": 619.359500000043,
+    "id": "sol",
+    "accion": "pacto"
+   },
+   {
+    "dia": 1,
+    "minuto": 630.451500000049,
+    "id": "mula",
+    "accion": "tomar"
+   },
+   {
+    "dia": 1,
+    "minuto": 669.27350000007,
+    "id": "corral",
+    "accion": "cargarS1"
+   },
+   {
+    "dia": 1,
+    "minuto": 714.1115000000943,
+    "id": "ines",
+    "accion": "descargarS1"
+   },
+   {
+    "dia": 1,
+    "minuto": 755.0485000001165,
+    "id": "corral",
+    "accion": "cargarS2"
+   }
+  ]
+ },
+ "p": [
+  27.086723662334084,
+  -38.535668355380736
+ ],
+ "a": -1.1805974053040937,
+ "yaw": 18.40229184956816,
+ "pitch": 0.48666666666666664,
+ "zoom": 5.349999999999999,
+ "m": [
+  28.948101864517117,
+  -38.56851220800764
+ ],
+ "ma": 11.013217367653214,
+ "entry": -1,
+ "lab": true,
+ "t": 552.9499999998258,
+ "trail": [],
+ "sceneTime": 0,
+ "paseo": [
+  {
+   "p": [
+    30.70748846541614,
+    -37.33021111905553
+   ],
+   "a": 7.452444813026162,
+   "v": 1.2699825572737922
+  },
+  {
+   "p": [
+    45.082837649670786,
+    -25.479785305548578
+   ],
+   "a": 6.946839436153109,
+   "v": 1.1225147194645961
+  }
+ ]
+}

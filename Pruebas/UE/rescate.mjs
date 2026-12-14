@@ -10,7 +10,7 @@ import {strict as assert} from 'node:assert'
 const destino=new URL('./rescates.txt',import.meta.url)
 const origen=new URL('../Web/recinto.json',import.meta.url)
 const control=JSON.parse(readFileSync(origen,'utf8'))
-assert.equal(PLANO,8)
+assert.equal(PLANO,10)
 // El control histórico conserva la versión en que se introdujo el recinto.
 assert(control.plano>=5&&control.plano<=PLANO)
 const antiguo=[...parts[506][1],...parts[507][1],...cerca

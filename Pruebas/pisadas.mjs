@@ -8,7 +8,7 @@ import {sobreAdoquin} from '../PrototipoWeb/firme.js'
 import {Sound} from '../PrototipoWeb/sonido.js'
 import {createHash} from 'node:crypto'
 import {readFileSync,writeFileSync,mkdirSync} from 'node:fs'
-const ficheros=['motor','pisadas','sonido','figuras','escena','juego']
+const ficheros=['motor','viraje','pisadas','sonido','figuras','locomocion','escena','juego']
 const informes={metodo:'Integración a 60 Hz en ambos recorridos. Al pasar de un vuelo de al menos 12 mm a su primer contacto con el suelo se dispara una sola pisada. El timbre cambia con el firme. Se cotejan las llamadas de síntesis sin sintetizar o medir la latencia del altavoz.',sha256:Object.fromEntries(ficheros.map(k=>[k,createHash('sha256').update(readFileSync(new URL('../PrototipoWeb/'+k+'.js',import.meta.url))).digest('hex')]))}
 const dest=new URL('Sonido/',import.meta.url)
 if(process.argv.includes('--guardar'))mkdirSync(dest,{recursive:true})
@@ -44,7 +44,8 @@ for(const [kind,line] of [['ruta',main],['subida',hill]]){
    }
    if(id==='mula'&&r>=28)continue
    for(const [numero,pie] of obj.userData.apoyos.entries()){
-    const u=pie.userData,ant=alturas.get(pie)??0,v=u.vuelo
+    // El talón puede estar levantado mientras la punta sigue en contacto.
+    const u=pie.userData,ant=alturas.get(pie)??0,v=u.despeje??u.vuelo??0
     if(q[id].includes(numero)){
      assert(v<=1e-6&&ant>1e-6&&!u.cambioForzado)
      eventos[id].push([i+1,numero,dato(d.t),dato(line.near(d.p).m),dato(ant),piedra?1:0])

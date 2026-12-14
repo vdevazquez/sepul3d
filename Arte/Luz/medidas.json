@@ -22,18 +22,19 @@
       "Teja · Alfonso_ensayo",
       "Madera · Alfonso_ensayo",
       "Metal · Alfonso_ensayo",
-      "Cristal · Alfonso_ensayo"
+      "Cristal · Alfonso_ensayo",
+      "Mampostería clara · Alfonso_ensayo"
     ],
     "limite_m": 0.85,
     "metodo": "Local al modelo. Hemisferio coseno, giro áureo, sin luz direccional. Aproximación de material.",
     "rayos": 24,
-    "sha256": "233ce3c5d7a56c432ddc18c6283cf012eb6f87b93300fdc2609feaba6927b047",
+    "sha256": "dfb48e5dcaae46e859780b20003c5aeb79664282cc8e1627adb4df9515c5104a",
     "transmision_p10_mediana_p90": [
       0.4,
       0.4,
-      0.9255
+      0.9294
     ],
-    "vertices": 73273
+    "vertices": 79057
   },
   "Azogue_ensayo": {
     "canales": [
@@ -125,19 +126,45 @@
       "Teja · Castillo_ensayo",
       "Vegetación · Castillo_ensayo",
       "Esmalte · Castillo_ensayo",
-      "Mampostería · Castillo_ensayo",
-      "Mampostería clara · Castillo_ensayo"
+      "Mampostería · Castillo",
+      "Mampostería clara · Castillo_ensayo",
+      "Sillería · Regidor"
     ],
     "limite_m": 0.85,
     "metodo": "Local al modelo. Hemisferio coseno, giro áureo, sin luz direccional. Aproximación de material.",
     "rayos": 24,
-    "sha256": "9c926dcf2110e9f785a242827404c812ed8234838b48b14817bbc726d9a1f93a",
+    "sha256": "7644ced57e8a5a1f8d5e7c877b3fc03379b26c2bc6f477c97d87454350d8069a",
     "transmision_p10_mediana_p90": [
       0.4,
-      0.7294,
+      0.7333,
       1.0
     ],
-    "vertices": 124560
+    "vertices": 141745
+  },
+  "Castron_ensayo": {
+    "canales": [
+      "Teja · Castron_ensayo",
+      "Revoco · Castron_ensayo",
+      "Metal · Castron_ensayo",
+      "Mampostería · Castron_ensayo",
+      "Piedra · Castron_ensayo",
+      "Madera · Castron_ensayo",
+      "Cristal · Castron_ensayo",
+      "Firme claro · Castron_ensayo",
+      "Patio del ábside · Castron_ensayo",
+      "Parterre · Castron_ensayo",
+      "Bordillo claro · Castron_ensayo"
+    ],
+    "limite_m": 0.85,
+    "metodo": "Local al modelo. Hemisferio coseno, giro áureo, sin luz direccional. Aproximación de material.",
+    "rayos": 24,
+    "sha256": "532677c23874bac73cb1231b3c77c4255db7a19f4039ac2b6104a183a5adcf7c",
+    "transmision_p10_mediana_p90": [
+      0.4,
+      0.4118,
+      1.0
+    ],
+    "vertices": 132883
   },
   "Cierre_ensayo": {
     "canales": [
@@ -193,6 +220,37 @@
       1.0
     ],
     "vertices": 64759
+  },
+  "Cubierta571_ensayo": {
+    "canales": [
+      "Piedra · Cubierta571_ensayo",
+      "Teja · Cubierta571_ensayo"
+    ],
+    "limite_m": 0.85,
+    "metodo": "Local al modelo. Hemisferio coseno, giro áureo, sin luz direccional. Aproximación de material.",
+    "rayos": 24,
+    "sha256": "d31bfbf753ee64a283d947f49bcf4c60d104c65e7a4afff75f6c88f8ff6b39df",
+    "transmision_p10_mediana_p90": [
+      0.5098,
+      0.5686,
+      1.0
+    ],
+    "vertices": 11436
+  },
+  "Curva_ensayo": {
+    "canales": [
+      "Mampostería clara · Curva_ensayo"
+    ],
+    "limite_m": 0.85,
+    "metodo": "Local al modelo. Hemisferio coseno, giro áureo, sin luz direccional. Aproximación de material.",
+    "rayos": 24,
+    "sha256": "3abf62f6dcdd7fe06c66753fe55927ccc531150429437fd71b0290a0ba87aeec",
+    "transmision_p10_mediana_p90": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "vertices": 554
   },
   "Encuentro_ensayo": {
     "canales": [
@@ -291,6 +349,26 @@
     ],
     "vertices": 56290
   },
+  "Fernan12_ensayo": {
+    "canales": [
+      "Mampostería · Fernan12_ensayo",
+      "Remate · Fernan12_ensayo",
+      "Piedra · Fernan12_ensayo",
+      "Madera · Fernan12_ensayo",
+      "Vidrio · Fernan12_ensayo",
+      "Metal · Fernan12_ensayo"
+    ],
+    "limite_m": 0.85,
+    "metodo": "Local al modelo. Hemisferio coseno, giro áureo, sin luz direccional. Aproximación de material.",
+    "rayos": 24,
+    "sha256": "bcded17e02d349bad35fc175fe992d5182cd445c5b35a81361618eedb1c0661a",
+    "transmision_p10_mediana_p90": [
+      0.4,
+      0.5412,
+      1.0
+    ],
+    "vertices": 4428
+  },
   "Fernan5_ensayo": {
     "canales": [
       "Piedra · Fernan5_estudio",
@@ -330,6 +408,27 @@
       1.0
     ],
     "vertices": 32050
+  },
+  "Figon_ensayo": {
+    "canales": [
+      "Teja · Figon_ensayo",
+      "Revoco · Figon_ensayo",
+      "Piedra · Figon_ensayo",
+      "Metal · Figon_ensayo",
+      "Mampostería · Figon_ensayo",
+      "Madera · Figon_ensayo",
+      "Cristal · Figon_ensayo"
+    ],
+    "limite_m": 0.85,
+    "metodo": "Local al modelo. Hemisferio coseno, giro áureo, sin luz direccional. Aproximación de material.",
+    "rayos": 24,
+    "sha256": "a2a5847cee5d869278e716e62520162b771857eb441790402f812c4cf7cb2527",
+    "transmision_p10_mediana_p90": [
+      0.4,
+      0.5098,
+      1.0
+    ],
+    "vertices": 49918
   },
   "Fondo_ensayo": {
     "canales": [
@@ -397,6 +496,21 @@
       1.0
     ],
     "vertices": 152
+  },
+  "Margen_ensayo": {
+    "canales": [
+      "Piedra · Margen_ensayo"
+    ],
+    "limite_m": 0.85,
+    "metodo": "Local al modelo. Hemisferio coseno, giro áureo, sin luz direccional. Aproximación de material.",
+    "rayos": 24,
+    "sha256": "dbd8ad3c9767a36fd407bad5d905019dde36e8e0fd06c2999adb1b3dfd3c631b",
+    "transmision_p10_mediana_p90": [
+      0.4,
+      0.6,
+      1.0
+    ],
+    "vertices": 23532
   },
   "Merlones_ensayo": {
     "canales": [
@@ -492,6 +606,48 @@
     ],
     "vertices": 29510
   },
+  "Peana_ensayo": {
+    "canales": [
+      "Piedra · Peana_ensayo"
+    ],
+    "limite_m": 0.85,
+    "metodo": "Local al modelo. Hemisferio coseno, giro áureo, sin luz direccional. Aproximación de material.",
+    "rayos": 24,
+    "sha256": "2925e84be503866e84ee75cf48868ec6df778b960ee16230d0969749d48e1d3f",
+    "transmision_p10_mediana_p90": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "vertices": 112
+  },
+  "Pena_ensayo": {
+    "canales": [
+      "Teja · Pena_ensayo",
+      "Sillería · Pena_ensayo",
+      "Sillería fina · Pena_ensayo",
+      "Madera · Pena_ensayo",
+      "Piedra · Pena_ensayo",
+      "Metal · Pena_ensayo",
+      "Revoco · Pena_ensayo",
+      "Cristal · Pena_ensayo",
+      "Adoquín de Campo · Pena_ensayo",
+      "Patio del ábside · Pena_ensayo",
+      "Borde de cruz · Pena_ensayo",
+      "Cruz de la plaza · Pena_ensayo",
+      "Seto · Pena_ensayo"
+    ],
+    "limite_m": 0.85,
+    "metodo": "Local al modelo. Hemisferio coseno, giro áureo, sin luz direccional. Aproximación de material.",
+    "rayos": 24,
+    "sha256": "d8500456b908a912d5cc98fe51e5328925074780f6b83453ef44036727cb1c73",
+    "transmision_p10_mediana_p90": [
+      0.4,
+      0.7059,
+      1.0
+    ],
+    "vertices": 188489
+  },
   "Plaza821_ensayo": {
     "canales": [
       "Piedra · Plaza821_ensayo",
@@ -565,23 +721,25 @@
     ],
     "vertices": 8512
   },
-  "Salvador_ensayo": {
+  "Salvador_H06": {
     "canales": [
-      "Piedra · Salvador_ensayo",
-      "Metal · Salvador_ensayo",
-      "Madera · Salvador_ensayo",
-      "Teja · Salvador_ensayo"
+      "Piedra · Templo de referencia",
+      "Metal · Templo de referencia",
+      "Madera · Templo de referencia",
+      "Teja · Templo de referencia",
+      "Metal · A Poniente · lectura del hierro",
+      "Piedra · Puerta oeste · posición de estudio"
     ],
     "limite_m": 0.85,
     "metodo": "Local al modelo. Hemisferio coseno, giro áureo, sin luz direccional. Aproximación de material.",
     "rayos": 24,
-    "sha256": "59187d3a4c4b2b86ecc898c200239bd4c0508b2b70f95e7dceff0efc220e8956",
+    "sha256": "f7164e4d8feafc591db31a59864ca51ed4f3ba1f41d374cbefeb887ac8a82fd1",
     "transmision_p10_mediana_p90": [
       0.4,
-      0.5451,
+      0.549,
       1.0
     ],
-    "vertices": 95424
+    "vertices": 95706
   },
   "Santos_ensayo": {
     "canales": [
@@ -707,13 +865,13 @@
     "limite_m": 0.85,
     "metodo": "Local al modelo. Hemisferio coseno, giro áureo, sin luz direccional. Aproximación de material.",
     "rayos": 24,
-    "sha256": "e8eb34f7f6faf7a6556363ce4f63070683b4a3b3e409d9a55be888ec29008740",
+    "sha256": "62ed73b4a4ec8ab2b92cb4ab45cdc73abe93921b3a2406926be78861d607905b",
     "transmision_p10_mediana_p90": [
       0.4,
       0.498,
-      0.9686
+      0.9647
     ],
-    "vertices": 67974
+    "vertices": 75984
   },
   "Sur19_ensayo": {
     "canales": [

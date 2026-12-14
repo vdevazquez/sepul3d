@@ -21,7 +21,7 @@ for k,c in sorted(opticas.items()):
  views[k]=dict(id=k,nombre=label,p=p,objetivo=q,focal=f)
 assert len(views)==len(opticas)-2 and len(views)>=90
 dest=src/'PrototipoWeb'/'vistas.json'
-dest.write_text('[\n'+',\n'.join(' '+json.dumps(views[k],ensure_ascii=False) for k in sorted(views))+'\n]\n',encoding='utf8')
+dest.write_text('[\n'+',\n'.join(' '+json.dumps(views[k],ensure_ascii=False) for k in sorted(views,key=lambda k:int(k[1:])))+'\n]\n',encoding='utf8')
 print(len(views), 'vistas. Se omiten la aérea y los encuadres propios de las fotografías.')
 # Vistas por fotografías abiertas. Los encuadres son ajustados, su altura es propia.
 ref=src/'Arte'/'Referencias'

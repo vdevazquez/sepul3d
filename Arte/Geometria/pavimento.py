@@ -19,6 +19,8 @@ lf02=lf01.with_name('LF02.json')
 mezcla=root.parents[1]/'PrototipoWeb/mezcla.js'
 tonos={'LF02':lf02,**{i:root.parent/'Calzada'/(i+'.json')for i in ('BA01','BA02')}}
 sources.extend(k for k in tonos.values() if k.exists())
+adoquin=tonos['BA01'].parent/'Adoquin'
+hiladas=adoquin/'Hiladas.json'
 calzadas=root.parent/'Luz/Calzadas'
 claves={'losa_clara':'Losa','adoquin_azogue':'Azogue','adoquin_plaza':'Plaza'}
 def all_patches():
@@ -26,7 +28,7 @@ def all_patches():
     assert len({r['id'] for r in records})==len(records)
     return records
 def checksum():
-    return hashlib.sha256(b''.join(p.read_bytes() for p in sources+recortes.sources+[root/'curva.mjs',lf01.with_name('banda.js'),root/'tono.mjs',mezcla] if p.exists())).hexdigest()
+    return hashlib.sha256(b''.join(p.read_bytes() for p in sources+recortes.sources+[root/'curva.mjs',lf01.with_name('banda.js'),root/'tono.mjs',mezcla,hiladas] if p.exists())).hexdigest()
 def recortar(destino=None):
     import shapely as sh
     out={'sha256':np.asarray(checksum())}
@@ -53,9 +55,12 @@ def recortar(destino=None):
         F=F[abs(area)>1e-8].astype(np.int32)
         covered=abs(area[abs(area)>1e-8]).sum()
         assert abs(covered-g.area)<.001
-        if 'eje' in r and 'origen_uv' in r and 'periodo' in r:
+        # La geometría de BA01 y la transición lateral se mantienen. Solo el
+        # desarrollo de juntas usa el eje suavizado y el arranque comunes.
+        banda=read(hiladas)if i=='BA01'else r
+        if 'eje' in banda and 'origen_uv' in banda and 'periodo' in banda:
             import subprocess
-            datos={**r,'puntos':V.tolist()}
+            datos={**banda,'puntos':V.tolist()}
             temp=subprocess.run(['node',str(root/'curva.mjs')],input=json.dumps(datos),text=True,check=True,capture_output=True)
             uv=np.asarray(json.loads(temp.stdout))
             assert uv.shape==V.shape and np.isfinite(uv).all()
@@ -255,15 +260,21 @@ def colorear_jardin(m,ll):
             ll.data[j].uv=((-y if nx>ny else x)/1.86,(z-.004)/1.86)
 
 def tono_lateral(bpy,i):
-    folder=tonos[i].parent if i=='BA01' else lf02.parent/'Tono'
+    folder=adoquin if i=='BA01' else lf02.parent/'Tono'
     prefijo='BA01' if i=='BA01' else 'LF02'
     meta=read(folder/'Texturas.json')
-    assert meta['ancho_m']==meta['fondo_m']==1.82
+    if i=='BA01':
+        patron=read(hiladas)
+        assert all(meta[k]==patron[k]for k in ('eje','periodo','origen_uv'))
+        assert patron['secciones_sha256']==hashlib.sha256((folder.parent/'Secciones.csv').read_bytes()).hexdigest()
+        assert meta['ancho_m']==meta['fondo_m']==patron['periodo']==2.16
+    else:assert meta['ancho_m']==meta['fondo_m']==1.82
     mat=bpy.data.materials.new(i+' · '+{'LF02':'Tono intermedio de Los Fueros','BA02':'Banda oeste de la Barbacana','BA01':'Calzada de la Barbacana'}[i])
     mat.diffuse_color=(.289,.247,.201,1.)
     mat.use_nodes=True
     mat['periodo_m']=meta['ancho_m']
-    mat['nota']=read(tonos[i])['estado']
+    mat['nota']=meta['lectura']if i=='BA01'else read(tonos[i])['estado']
+    if i=='BA01':mat['sha256_hiladas']=hashlib.sha256(hiladas.read_bytes()).hexdigest()
     aplicar_mapas(bpy,mat,folder,prefijo,meta,'REPEAT')
     nd=mat.node_tree.nodes
     link=mat.node_tree.links.new
@@ -279,12 +290,14 @@ def tono_lateral(bpy,i):
 
 def incorporar(bpy,collection,ground):
     from mathutils import Vector
+    from losas_carcel import losas_carcel
     patches=np.load(atlas,allow_pickle=False)
     assert patches['sha256'].item()==checksum()
     materials={}
     for r in all_patches():
         i=r['id'];kind=r['tipo'];theta=math.radians(r['azimut']);si=math.sin(theta);co=math.cos(theta)
         if i=='T01':material,proyectar=losas(bpy)
+        elif i=='T02':material,proyectar=losas_carcel(bpy)
         elif i in tonos:material,proyectar=tono_lateral(bpy,i)
         elif i=='ES01':material,proyectar=firme_subida(bpy)
         elif i=='J01':
@@ -311,7 +324,7 @@ def incorporar(bpy,collection,ground):
         m.from_pydata(coords,[],F.tolist())
         assert not m.validate() and all(q.normal.z>0 for q in m.polygons)
         m.update()
-        ll=m.uv_layers.new(name={**{k:k+' · XY de 1,82 m'for k in tonos},'LF01':'LF01 · progresiva de 3,25 m','J01':'J01 · plano dominante 1,86 m','ES01':'ES01 · 94,208 × 16,384 m','T01':'T01 · 16 × 8 m','P01':'P01 · 3,84 × 3,84 m','P05':'P05 · 3,60 × 3,52 m'}.get(i,'Paño gráfico · '+str(material.get('periodo_m','varios'))+' m'))
+        ll=m.uv_layers.new(name={**{k:k+' · XY de 1,82 m'for k in tonos},'LF01':'LF01 · progresiva de 3,25 m','BA01':'BA01 · progresiva de 2,16 m','J01':'J01 · plano dominante 1,86 m','ES01':'ES01 · 94,208 × 16,384 m','T01':'T01 · 16 × 8 m','T02':'T02 · 24 × 12 m','P01':'P01 · 3,84 × 3,84 m','P05':'P05 · 3,60 × 3,52 m'}.get(i,'Paño gráfico · '+str(material.get('periodo_m','varios'))+' m'))
         for q in m.loops:ll.data[q.index].uv=uv[q.vertex_index]
         m.polygons.foreach_set('use_smooth',np.ones(len(F),dtype=bool))
         if i=='J01':colorear_jardin(m,ll)
@@ -321,6 +334,7 @@ def incorporar(bpy,collection,ground):
         m.materials.append(material)
         o=bpy.data.objects.new(m.name,m);collection.objects.link(o)
         o['fuente']=r['fuente'];o['estado']=r['estado']
+        if i in ('BA01','T02'):o['estado']=material['nota']
         o['uso']='Solo gráfico. 4 mm de separación técnica. No usar para colisión ni para medición de altura.'
         o.visible_shadow=False
 if __name__=='__main__':recortar()

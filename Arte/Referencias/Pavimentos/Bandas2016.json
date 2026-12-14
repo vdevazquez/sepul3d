@@ -1,0 +1,151 @@
+{
+ "sha256": "66ff34cfe94dd6fa03d37ca0a9c0c3b97aa6c52b4c7e4793c3828e5419c412a9",
+ "lectura": "Luminosidad media sRGB. Desviación local 7 × 7 px dividida por 1,15 + media/80. Muestreo en planta cada 2 cm. Dependencia espacial, recorte de sombras y oclusiones.",
+ "muestras": 141468,
+ "perfil_desde_calzada_10cm": [
+  1.096684,
+  0.808252,
+  0.763034,
+  0.712275,
+  0.71335,
+  0.696887,
+  0.845082,
+  0.884737,
+  0.683736,
+  0.754221,
+  0.824071,
+  0.910361,
+  0.828918,
+  0.7162,
+  0.780445,
+  0.824726,
+  0.848559,
+  0.839559,
+  0.906162,
+  1.461641,
+  1.279387,
+  1.453922,
+  1.416889,
+  1.351077,
+  1.298478,
+  1.2615,
+  1.336494,
+  1.449638,
+  1.384753,
+  1.486906,
+  1.406232,
+  1.343263,
+  1.431699,
+  1.487814,
+  1.300501
+ ],
+ "transicion_m": 1.9,
+ "medianas_antes_despues": [
+  0.824071,
+  1.395493
+ ],
+ "ventanas": [
+  {
+   "ventana_m": [
+    0.08,
+    0.35
+   ],
+   "picos_m": [
+    0.7,
+    1.94,
+    4.34,
+    5.5,
+    6.78,
+    9.5
+   ]
+  },
+  {
+   "ventana_m": [
+    0.36,
+    0.63
+   ],
+   "picos_m": [
+    1.94,
+    2.5,
+    3.7,
+    4.34,
+    4.82,
+    5.5,
+    7.86,
+    9.66
+   ]
+  },
+  {
+   "ventana_m": [
+    0.64,
+    0.91
+   ],
+   "picos_m": [
+    0.74,
+    3.18,
+    4.34,
+    5.98,
+    6.74
+   ]
+  },
+  {
+   "ventana_m": [
+    0.92,
+    1.19
+   ],
+   "picos_m": [
+    0.62,
+    3.18,
+    4.3,
+    6.66
+   ]
+  },
+  {
+   "ventana_m": [
+    1.2,
+    1.47
+   ],
+   "picos_m": [
+    3.18
+   ]
+  }
+ ],
+ "limite_picos": "Máximos positivos de luminosidad por intervalos de 4 cm. Asociación entre ventanas distintas a menos de 11 cm.",
+ "juntas_compartidas_m": [
+  0.66,
+  1.94,
+  3.18,
+  4.34,
+  5.5,
+  6.7
+ ],
+ "diferencias_entre_04_y_85_m": [
+  1.28,
+  1.24,
+  1.16,
+  1.16,
+  1.2
+ ],
+ "ensayo_interior": {
+  "giro": 2.8,
+  "paso_m": 3.55,
+  "lisa": {
+   "n": 31352,
+   "min_med_p90_max": [
+    0.25,
+    1.36761,
+    2.983601,
+    4.0
+   ]
+  },
+  "árido": {
+   "n": 33941,
+   "min_med_p90_max": [
+    0.25,
+    1.544314,
+    2.892828,
+    4.0
+   ]
+  }
+ }
+}

@@ -34,6 +34,34 @@ def integrar(s):
     informe=control(s)
     (root/'control_ramaje.json').write_text(json.dumps(informe,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     return informe
+def agregar_margen(s):
+    lugar=root.parent/'Subida'/'Ladera'
+    lote='Ramaje Margen'
+    registro=json.loads((lugar/'Intercambio.json').read_text(encoding="utf-8"))
+    path=lugar/'Ramaje.blend'
+    assert sha(path)==registro['blend_sha256']
+    assert all(sha(lugar/q)==h for q,h in registro['fuentes'].items())
+    assert lote not in s.collection.children
+    with bpy.data.libraries.load(str(path),link=False)as (src,dst):
+        assert lote in src.collections,src.collections
+        dst.collections=[lote]
+    co=dst.collections[0]
+    s.collection.children.link(co)
+    bpy.context.view_layer.update()
+    assert len(co.objects)==len(registro['blend'])==3
+    for k,j in registro['blend'].items():
+        o=co.objects[lote+' · '+k]
+        assert len(o.data.vertices)==j['vertices'] and len(o.data.polygons)==j['triangulos']
+        assert o.visible_shadow==j['sombra'] and not o.library and not o.data.library
+        assert list(o.users_scene)==[s]
+    im=bpy.data.images[lote+' · Máscara y nervaduras procedimentales']
+    assert im.packed_file and list(im.size)==[256,256]
+    informe=dict(escena=s.name,coleccion=co.name,modelo=path.relative_to(root.parents[1]).as_posix(),
+                sha256_blend=sha(path),sha256_fuentes=registro['fuentes'],mallas=registro['blend'],
+                vertices=sum(v['vertices']for v in registro['blend'].values()),triangulos=sum(v['triangulos']for v in registro['blend'].values()),
+                mascara_rgba_incrustada_px=list(im.size),nota='Vegetación de ensayo por encima del muro. Sin colisión.')
+    (root/'control_ramaje_margen.json').write_text(json.dumps(informe,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    return informe
 if __name__=='__main__':
     estudio=root/'Estudio_Sepulveda.blend'
     assert Path(bpy.data.filepath).resolve()==estudio

@@ -1,3 +1,5 @@
+import {losaContinua} from './calidad.js'
+import {uvCarcel} from '../Arte/Referencias/Pavimentos/carcel.js'
 import {mezclaEnBorde} from './mezcla.js'
 import * as T from 'three'
 import {height} from './geo.js'
@@ -46,6 +48,7 @@ export function superficie(tramo){
    ids.set(k,pos.length/3)
    pos.push(x,z,-y)
    if(id==='T01')uv.push(...uvLosa(x,y))
+   else if(id==='T02'&&!losaContinua)uv.push(...uvCarcel(x,y))
    else if(id==='P01'||id==='P05')uv.push(...uvPlaza(id,x,y))
    else uv.push(x*f+y*g,x*g-y*f)
    uv2.push(x/305+.5,y/305+.5)

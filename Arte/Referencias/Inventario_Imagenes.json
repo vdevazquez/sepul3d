@@ -1,8 +1,8 @@
 {
   "alcance": "Arte/Referencias, bibliotecas de cada blend. Se comprueba por SHA-256 cada imagen empaquetada contra los mapas de material del taller. Los renders se excluyen.",
   "blender": "4.3.2",
-  "n_archivos": 36,
-  "n_imagenes": 10,
+  "n_archivos": 39,
+  "n_imagenes": 14,
   "sin_correspondencia": 0,
   "modelos": [
     {
@@ -16,6 +16,31 @@
         "fonts": 0
       },
       "imagenes": []
+    },
+    {
+      "archivo": "Curva_ensayo.blend",
+      "sha256": "c51675c279e53dbf19979443fa57a743250d0ab81f364b07f15a4ff648a97fbe",
+      "recursos": {
+        "images": 2,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": [
+        {
+          "nombre": "Enrasada_Color.png",
+          "empaquetada": true,
+          "sha256": "172fda3b7234802562a2568fe8313caafe2fee8d7bc69b21c9ec4beb054fa795",
+          "origen_conocido": "Enrasada_Color.png"
+        },
+        {
+          "nombre": "Enrasada_Altura.png",
+          "empaquetada": true,
+          "sha256": "85bd0f8f6af07be1921d5fa33cdc38d8f22112d22e4f190a82923303692613a8",
+          "origen_conocido": "Enrasada_Altura.png"
+        }
+      ]
     },
     {
       "archivo": "Encuentro_ensayo.blend",
@@ -202,6 +227,31 @@
       "imagenes": []
     },
     {
+      "archivo": "Fernan12_ensayo.blend",
+      "sha256": "bd7b1354ab2f8473204b0a2606248c474cc97615d2ffeac7fb4061dafc11daf8",
+      "recursos": {
+        "images": 2,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": [
+        {
+          "nombre": "Caliza_Color.png",
+          "empaquetada": true,
+          "sha256": "bfbe4e5e63f3b13098e1f4578c4509038dac9b7aee8786fe1378783ebd13e365",
+          "origen_conocido": "Caliza_Color.png"
+        },
+        {
+          "nombre": "Caliza_Altura.png",
+          "empaquetada": true,
+          "sha256": "1fff381ef696a6eb9cc291b3b01a855bba6c6ea661e986726b98430650f0791d",
+          "origen_conocido": "Caliza_Altura.png"
+        }
+      ]
+    },
+    {
       "archivo": "Fondo_ensayo.blend",
       "sha256": "96ad5f118db1dc492ca1c3410077cb5a4e96f894c54065840b4a68c434b76f30",
       "recursos": {
@@ -323,6 +373,18 @@
       "imagenes": []
     },
     {
+      "archivo": "Peana_ensayo.blend",
+      "sha256": "bbd0ced3c08fb3bbe3b98c2a4422a05107ff7bbb5c269cdf2778d31ffae348a1",
+      "recursos": {
+        "images": 0,
+        "sounds": 0,
+        "movieclips": 0,
+        "texts": 0,
+        "fonts": 0
+      },
+      "imagenes": []
+    },
+    {
       "archivo": "Plaza821_ensayo.blend",
       "sha256": "f3d51fc5d39d0b1c6e1d845b85b4ea9e3194f1858db33aabee71675966ae6faa",
       "recursos": {
@@ -432,7 +494,7 @@
     },
     {
       "archivo": "Sur18_ensayo.blend",
-      "sha256": "e2f8dc744058c4c55cbad4270016de546a2054f5af7188f9a64618255050be11",
+      "sha256": "16d25adfd6ff1471cee3ac94d648d12cb962ca0d104ffa73b2751468164bbca7",
       "recursos": {
         "images": 0,
         "sounds": 0,

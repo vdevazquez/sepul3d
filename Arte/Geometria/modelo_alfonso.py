@@ -1,5 +1,6 @@
 """Ensayo en Blender de la casa que da al cruce entre la Barbacana y la Puerta."""
 import sys
+sys.dont_write_bytecode=True
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).parent))
 from paño import *
@@ -57,7 +58,15 @@ for u,z,top,w,op,closed in [
     (5.62,81.56,83.434,.89,'balcon',.042),(8.80,81.56,83.45,.906,'balcon',.061)]:
     x,X=u-w/2,u+w/2
     f.entry(x,X,z,top,vary(stone,.06),dark,.198,(vary(blind,.087),closed) if closed else None,op=='madera')
-    if op=='reja':f.grate(x,X,z,top,.157,7 if z>76 else 9)
+    if op=='reja' and z<76.:
+        from Portales.Corral.apoyo import reja_al_pie
+        reja_al_pie(f,x,X,z,top,stone,col('373335'))
+    elif op=='reja':
+        f.grate(x,X,z,top,.157,7)
+# Dos observaciones del número exterior, 2015 y 2024. Altura y tamaño provisionales.
+# La caja ocupa únicamente el plano del dintel y carece de colisión.
+B(2.238,2.382,.111,.125,77.995,78.143,col('fff5e0'))
+B(2.301,2.319,.124,.130,78.030,78.108,col('101340'))
 for a,b,h,d in [(4.61,6.65,78.51,.525),(7.81,9.86,78.51,.52),(4.59,9.79,81.56,.535)]:
     f.slab(a,b,h,d,'losa',steel,1)
     f.bands(a,b,.055,d-.021,h-.179,h-.121,scale(stone,.83))
@@ -68,12 +77,25 @@ M.pipe([(0,.165,79.16),(.914,.165,79.16),(1.428,.165,79.17),(1.47,.165,78.71),(1
 B(1.64,1.84,.045,.221,78.614,78.96,col('898581'),'Metal')
 M.pipe([(1.73,.168,78.68),(1.75,.168,78.187)],.018,col('37312f'))
 f.lamp(W-.127,79.932)
-floor2025(s,l,(13,79),19)
-camera(s,l,(8.21,71.69,77.46),(13.3,79.21,79.64),19.6)
+from Portales.Corral.rasante import base
+grid=read(root.parent/'Nube/suelo2025.json')
+pie556=read(root/'Portales/Corral/Pie0556.json')
+ob=base(l,grid,[pie556],(109,185,293,369),nombre='LiDAR 2025 · ensayo junto al portal 0556',tinte=(.315,.338,.365,1.))
+s['créditos_LiDAR']=read(root/'Techos/singulares.json')['credito']
+bpy.context.view_layer.update()
+hit,pt,_,_=ob.ray_cast(Vector((8.21,71.69,180)),Vector((0,0,-1)),distance=220)
+assert hit
+camera(s,l,(8.21,71.69,pt.z+1.65),(13.3,79.21,79.64),19.6)
 info={'origen':'UTM 30N ETRS89 trasladado. Metros Blender, glTF (x,z,−y).','referencia':M.reference,
     'sustituye_visual':[556],'sobre_parte':[],'colision':'Huella DGC. Sin acceso interior verificado.',
-    'tramos':[{'tramo':'F0556-00-006','alcance':'Dos portales y reja. Dos plantas altas con dos balconeras y una ventana a la izquierda. Balcón superior compartido, bajantes, cableado y farol.'},
+    'tramos':[{'tramo':'F0556-00-006','alcance':'Puerta de madera con número 1 y dos cierres de reja. Dos plantas altas con dos balconeras y una ventana a la izquierda. Balcón superior compartido, bajantes, cableado y farol.'},
               {'tramo':'F0556-00-000','alcance':'Extremo corto del mismo frente, cadena, bajante y encuentro de cornisa.'}],
     'cubierta':'Techos/control_conexiones.json','frente_quebrado_m':round(W,4),'huecos_en_ensayo':9,
-    'limites':'Lectura exterior de 2015. El pie del portal izquierdo queda oculto. Se omiten objetos provisionales, coches y aceras sin medida. El dibujo de la piedra y los herrajes es ilustrativo. Las dimensiones de los huecos, vuelos, testeros y encuentros quedan por contrastar.'}
-write(s,M,info)
+    'limites':'Lectura exterior de 2015. El pie del portal izquierdo queda oculto. El uso del hueco derecho queda por verificar. La placa se aprecia también en 2024, sin medición del tamaño. Se omiten objetos provisionales, coches y aceras sin medida. El dibujo de la piedra y los herrajes es ilustrativo. Las dimensiones de los huecos, vuelos, testeros y encuentros quedan por contrastar.'}
+info.update(variante_reja='B',apoyo_reja='Portales/Corral/Reja.json',
+        placa=dict(u_m=2.31,z_m=78.069,d_m=.125,numero=1,observaciones='Portales/Corral/LEEME.md'),
+        suelo_aislado='Portales/Corral/Pie0556.json')
+bpy.context.preferences.filepaths.save_version=0
+sys.path.insert(0,str(root.parent/'Referencias'/'Alfonso'))
+from hastial import finalizar
+finalizar(s,M,info)

@@ -43,8 +43,10 @@ alturas=json.loads(historico.read_text())
 prueba={'sha256':{f.name:sha(f) for f in [previas,historico,vigentes,G/'control_terreno.json',G/'control_glb.json']},
     'criterio':'221 rayos por posición a esquinas, eje óptico y pasos iguales en pantalla. Ambas poses miran la escena vigente de Blender con el pretil. Se comprueba profundidad axial mayor de 25 cm. El muestreo de cámara no es una verificación de accesibilidad peatonal.'}
 opticas_foto={'C48','C76'}
-caminables=sorted(set(actual)-opticas_foto)
-assert len(caminables)==90 and all(actual[k]==alturas[k] for k in opticas_foto)
+caminables=sorted(set(actual)-opticas_foto,key=lambda k:int(k[1:]))
+ultimo=max(int(k[1:])for k in actual)
+assert ultimo>=114 and set(actual)=={f'C{i:02d}'for i in range(1,ultimo+1)if i!=17}
+assert all(actual[k]==alturas[k] for k in opticas_foto)
 rasante=next(o for o in s.objects if o.name.startswith('Rasante de ensayo'))
 conjunto=[]
 for k in caminables:
@@ -69,7 +71,7 @@ for k,cam in archivo.items():
     r=datos[k]['vigente']
     print(k,datos[k]['anterior']['centro'].get('distancia_m'), r['centro'].get('distancia_m'), r['profundidad_min_m'],r['impactos_antes_de_25cm'])
     assert r['centro']['distancia_m']>3 and r['impactos_antes_de_25cm']==0
-for k in [f'C{i}' for i in range(18,26)]+['C90','C91','C92','C93']:
+for k in [f'C{i}' for i in range(18,26)]+[f'C{i}'for i in range(90,ultimo+1)]:
     if k in actual:
         r=radio(s,deps,actual[k])
         datos[k]={'vigente':r}

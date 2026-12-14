@@ -6,7 +6,7 @@ def sha(a):return hashlib.sha256(a).hexdigest()
 emit=base/'Unreal'
 emit.mkdir(exist_ok=True)
 dest=emit/'Sepulveda_UE5.zip'
-paths=[base/x for x in ('Sepulveda.uproject','Herramientas/portatil.sh','BaseOriginal/Base_Sepulveda/PNOA.jpg','PrototipoWeb/package.json','Docs/Unreal.md','Docs/Fuentes.md','Docs/Mision.md','Docs/Historia.md','PrototipoWeb/THREE-LICENSE.txt','PrototipoWeb/mision.js','PrototipoWeb/mision.json','PrototipoWeb/control.json','PrototipoWeb/lugares.json','BaseOriginal/Base_Sepulveda/Calles_OSM.json','BaseOriginal/Base_Sepulveda/Hitos_OSM.json','Arte/Calles/Atributos_OSM.json')]
+paths=[base/x for x in ('Sepulveda.uproject','Herramientas/portatil.sh','BaseOriginal/Base_Sepulveda/PNOA.jpg','PrototipoWeb/package.json','Docs/Unreal.md','Docs/Fuentes.md','Docs/Mision.md','Docs/Historia.md','PrototipoWeb/THREE-LICENSE.txt','PrototipoWeb/mision.js','PrototipoWeb/mision.json','PrototipoWeb/cola.js','PrototipoWeb/voces.json','PrototipoWeb/control.json','PrototipoWeb/lugares.json','BaseOriginal/Base_Sepulveda/Calles_OSM.json','BaseOriginal/Base_Sepulveda/Hitos_OSM.json','Arte/Calles/Atributos_OSM.json')]
 for folder in ('Config','Source','Content','Pruebas/UE'):
  for f in (base/folder).rglob('*'):
   if f.is_file() and not any(k in f.relative_to(base).parts for k in ('Binaries','Saved','DerivedDataCache','__pycache__','Intermediate','.git','Temporal','tmp')) and f.suffix not in ('.log','.pyc','.tmp','.bak','.url','.pdb','.obj','.exe','.env','.so','.dll','.key','.user'):
@@ -35,8 +35,8 @@ Extrae todo. Sigue Docs/Unreal.md antes de abrir o compilar.
 Los binarios del motor se obtienen por separado con licencia de Epic Games.
 Este ZIP se entrega en código fuente, con datos de ejecución y pruebas del
 núcleo portátil de C++. El editor y la compilación del motor están pendientes.
-La prueba jugable de escritorio se abre en el navegador desde el archivo
-independiente Jugar/Sepulveda.zip disponible en el repositorio.
+La visita 3D del navegador está en Jugar/Visitar.zip. El segundo ZIP,
+Jugar/Sepulveda.zip, amplía la visita a HD y permite guardar Jugar.html.
 
 El ensayo del núcleo aislado se ejecuta en Linux con g++ y C++20 desde la
 carpeta Sepulveda con bash Herramientas/portatil.sh. Ejecuta también

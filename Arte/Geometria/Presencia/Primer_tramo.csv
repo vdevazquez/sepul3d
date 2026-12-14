@@ -10,7 +10,7 @@ F0551-00-001;Parte_0551;candidato;aproximado;visible;Plaza del Trigo;PZ TRIGO 1;
 F0541-00-005;Parte_0541;candidato;aproximado;visible;Plaza del Trigo;;10.688;17;0.0;38.0;V15;19.9462;Banco_carcel;47.2181;0.0;Banco_carcel;47.2181
 F0817-00-000;Parte_0817;candidato;aproximado;visible;Plaza de España;PZ ESPAÑA 2;7.22;21;20.0;57.30317;I31;45.4705;Mirada;11.3467;0.0;I31;45.4705
 F0542-00-029;Parte_0542;candidato;aproximado;visible;Plaza de España;;10.961;24;20.0;57.30317;I22;33.0764;Calle;13.7737;0.0;I22;33.0764
-F0540-00-010;Parte_0540;candidato;aproximado;visible;Plaza de España;PZ ESPAÑA 1;9.938;23;24.0;57.30317;V30;32.1458;Puestos;15.9513;0.0;V30;32.1458
+F0540-00-010;Parte_0540;candidato;aproximado;visible;Plaza de España;PZ ESPAÑA 1;9.938;23;24.0;57.30317;V30;31.7153;Puestos;15.8254;0.0;V30;31.7153
 F0542-00-030;Parte_0542;candidato;aproximado;visible;Plaza de España;PZ TRIGO 7;6.984;28;0.0;52.0;V22;26.9219;Calle;22.8872;0.0122;V22;26.9219
 F0542-00-031;Parte_0542;candidato;aproximado;visible;Plaza del Trigo;;7.675;14;0.0;34.0;I08;23.8264;Banco_carcel;16.6564;0.0;I08;23.8264
 F0821-00-007;Parte_0821;candidato;aproximado;visible;Plaza de España;PZ ESPAÑA 3;7.6;18;20.0;52.0;I26;8.1059;Mirada;23.2188;0.0;Mirada;23.2188
@@ -75,7 +75,7 @@ F0493-00-005;Parte_0493;candidato;aproximado;visible;vía sin nombre;;0.377;3;0.
 F0805-00-002;Parte_0805;candidato;aproximado;visible;Calle de Subida a La Picota;;4.252;0;;;;0;Banco_norte;0.3152;0.0;Banco_norte;0.3152
 F0591-00-001;Parte_0591;candidato;aproximado;visible;Calle de los Santos Justo y Pastor;;4.818;0;;;;0;Azogue;0.2984;0.0;Azogue;0.2984
 F0797-00-000;Parte_0797;candidato;aproximado;visible;Calle de Subida a La Picota;PZ ESPAÑA 8;7.944;0;;;;0;Banco_norte;0.2932;0.0;Banco_norte;0.2932
-F0571-00-004;Parte_0571;candidato;pendiente;visible;vía sin nombre;;5.39;0;;;;0;Azogue;0.287;0.287;Azogue;0.287
+F0571-00-004;Parte_0571;candidato;pendiente;visible;vía sin nombre;;5.39;0;;;;0;Azogue;0.287;0.0;Azogue;0.287
 F0370-00-002;Parte_0370;candidato;pendiente;visible;Calle del Conde de Sepúlveda;;6.215;5;0.0;8.0;V01;0.2431;;0;0.2431;V01;0.2431
 F0543-00-006;Parte_0543;candidato;pendiente;visible;Calle de Los Fueros;PZ TRIGO 5;4.121;2;2.0;4.0;V02;0.2188;;0;0.0;V02;0.2188
 F0829-00-002;Parte_0829;candidato;pendiente;visible;Plaza de España;;3.247;0;;;;0;Banco_norte;0.1962;0.0;Banco_norte;0.1962
@@ -95,7 +95,7 @@ F0371-00-003;Parte_0371;candidato;pendiente;visible;Calle del Conde de Sepúlved
 F0559-00-008;Parte_0559;candidato;pendiente;visible;vía sin nombre;;0.796;0;;;;0;Azogue;0.0549;0.0549;Azogue;0.0549
 F0830-00-000;Parte_0830;candidato;aproximado;visible;vía sin nombre;;6.891;0;;;;0;Banco_norte;0.0494;0.0;Banco_norte;0.0494
 F0539-00-008;Parte_0539;candidato;pendiente;visible;Calle de la Barbacana;;1.584;0;;;;0;Mirada;0.0484;0.0;Mirada;0.0484
-F0571-00-003;Parte_0571;candidato;pendiente;visible;vía sin nombre;;0.26;0;;;;0;Azogue;0.0473;0.0473;Azogue;0.0473
+F0571-00-003;Parte_0571;candidato;pendiente;visible;vía sin nombre;;0.26;0;;;;0;Azogue;0.0473;0.0;Azogue;0.0473
 F0834-00-000;Parte_0834;posible medianera;fuera del registro;visible;;;5.391;4;42.0;48.0;I25;0.0434;Portal;0.0391;0.0434;I25;0.0434
 F0545-00-003;Parte_0545;candidato;aproximado;visible;Calle de Los Fueros;;2.404;1;10.0;10.0;V06;0.0312;;0;0.0;V06;0.0312
 F0570-00-003;Parte_0570;candidato;pendiente;visible;vía sin nombre;;0.881;0;;;;0;Azogue;0.0309;0.0;Azogue;0.0309
@@ -110,6 +110,7 @@ F0375-00-005;Parte_0375;candidato;pendiente;sin muestra;Calle Victoriano de la S
 F0376-00-000;Parte_0376;candidato;pendiente;sin muestra;Calle Victoriano de la Serna;;6.732;0;;;;0;;0;0;;0
 F0376-00-001;Parte_0376;candidato;pendiente;sin muestra;Calle del Conde de Sepúlveda;;6.774;0;;;;0;;0;0;;0
 F0395-00-003;Parte_0395;candidato;aproximado;sin muestra;vía sin nombre;;7.834;0;;;;0;;0;0;;0
+F0396-00-000;Parte_0396;candidato;aproximado;sin muestra;Calle de El Corpus;;16.254;0;;;;0;;0;0;;0
 F0396-00-004;Parte_0396;candidato;aproximado;sin muestra;Calle Subida El Salvador;CL SUBIDA SALVADOR 10;4.056;0;;;;0;;0;0;;0
 F0396-00-005;Parte_0396;candidato;aproximado;sin muestra;vía sin nombre;;22.232;0;;;;0;;0;0;;0
 F0488-00-004;Parte_0488;candidato;aproximado;sin muestra;Calle de Los Fueros;;6.294;0;;;;0;;0;0;;0
@@ -207,7 +208,8 @@ F0549-00-000;Parte_0549;candidato;pendiente;sin muestra;Plaza del Trigo;;0.141;0
 F0552-00-001;Parte_0552;candidato;pendiente;sin muestra;vía sin nombre;;8.813;0;;;;0;;0;0;;0
 F0556-00-000;Parte_0556;candidato;aproximado;sin muestra;Calle del Vado;;0.707;0;;;;0;;0;0;;0
 F0556-00-001;Parte_0556;candidato;pendiente;sin muestra;Calle del Vado;;3.9;0;;;;0;;0;0;;0
-F0556-00-005;Parte_0556;candidato;pendiente;sin muestra;Calle de Alfonso VI;;7.277;0;;;;0;;0;0;;0
+F0556-00-004;Parte_0556;candidato;aproximado;sin muestra;Calle de Alfonso VI;;1.232;0;;;;0;;0;0;;0
+F0556-00-005;Parte_0556;candidato;aproximado;sin muestra;Calle de Alfonso VI;;7.277;0;;;;0;;0;0;;0
 F0556-00-006;Parte_0556;candidato;aproximado;sin muestra;Calle del Vado;;10.559;0;;;;0;;0;0;;0
 F0560-00-003;Parte_0560;candidato;pendiente;sin muestra;vía sin nombre;;0.636;0;;;;0;;0;0;;0
 F0560-00-004;Parte_0560;candidato;pendiente;sin muestra;vía sin nombre;;5.976;0;;;;0;;0;0;;0
@@ -215,6 +217,8 @@ F0566-00-002;Parte_0566;candidato;aproximado;sin muestra;Calle de los Santos Jus
 F0566-00-003;Parte_0566;candidato;aproximado;sin muestra;Calle de los Santos Justo y Pastor;;10.223;0;;;;0;;0;0;;0
 F0566-00-004;Parte_0566;candidato;aproximado;sin muestra;vía sin nombre;;3.405;0;;;;0;;0;0;;0
 F0570-00-002;Parte_0570;candidato;pendiente;sin muestra;vía sin nombre;;0.255;0;;;;0;;0;0;;0
+F0571-00-005;Parte_0571;candidato;aproximado;sin muestra;vía sin nombre;;1.054;0;;;;0;;0;0;;0
+F0571-00-006;Parte_0571;candidato;aproximado;sin muestra;vía sin nombre;;4.512;0;;;;0;;0;0;;0
 F0582-00-000;Parte_0582;candidato;pendiente;sin muestra;vía sin nombre;;8.989;0;;;;0;;0;0;;0
 F0582-00-002;Parte_0582;candidato;aproximado;sin muestra;Calle de los Santos Justo y Pastor;;1.794;0;;;;0;;0;0;;0
 F0582-00-006;Parte_0582;candidato;pendiente;sin muestra;Calle de Fernán González;CL FERNAN GONZALEZ 10;9.948;0;;;;0;;0;0;;0
@@ -232,7 +236,7 @@ F0586-00-001;Parte_0586;candidato;pendiente;sin muestra;Calle de los Santos Just
 F0586-00-002;Parte_0586;candidato;pendiente;sin muestra;Calle San Millán;;1.025;0;;;;0;;0;0;;0
 F0586-00-003;Parte_0586;candidato;pendiente;sin muestra;Calle San Millán;;6.546;0;;;;0;;0;0;;0
 F0586-00-004;Parte_0586;candidato;pendiente;sin muestra;Calle San Millán;;1.787;0;;;;0;;0;0;;0
-F0586-00-041;Parte_0586;candidato;pendiente;sin muestra;Calle de los Santos Justo y Pastor;;6.373;0;;;;0;;0;0;;0
+F0586-00-041;Parte_0586;candidato;aproximado;sin muestra;Calle de los Santos Justo y Pastor;;6.373;0;;;;0;;0;0;;0
 F0586-00-042;Parte_0586;candidato;pendiente;sin muestra;Calle de los Santos Justo y Pastor;;1.435;0;;;;0;;0;0;;0
 F0587-00-002;Parte_0587;candidato;aproximado;sin muestra;Calle de los Santos Justo y Pastor;CL SANTOS JUSTO Y PASTOR 2A;1.843;0;;;;0;;0;0;;0
 F0590-00-004;Parte_0590;candidato;aproximado;sin muestra;Calle de los Santos Justo y Pastor;;1.499;0;;;;0;;0;0;;0

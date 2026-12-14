@@ -1,5 +1,6 @@
 <!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
 <title>SEPÚLVEDA — El peso del agua · Los dos sacos</title>
+<!--TIPOGRAFIA-->
 <style>
 *{box-sizing:border-box}html,body{margin:0;overflow:hidden;height:100%;background:#102224;color:#fcf4df;font:15px/1.45 system-ui,sans-serif;--gold:#ffda8d;--ink:#112b2c;--paper:#f6ecd7;--size:1}
 button{color:inherit;background:transparent;border:0;cursor:pointer;font:inherit;text-align:inherit}button:hover,button:focus-visible{color:var(--gold);outline:1px solid #efd29885}
@@ -14,7 +15,7 @@ button{color:inherit;background:transparent;border:0;cursor:pointer;font:inherit
 #tools{position:absolute;right:3.3%;bottom:4.5%;display:flex;gap:15px;text-shadow:0 1px 5px #13201e;font-size:13px}
 #tools button{padding:3px}kbd,.key{display:inline-grid;place-items:center;min-width:24px;padding:2px 6px;border-radius:4px;border:1px solid #f7e9c796;color:#fff4d8;background:#10292e73;font:600 12px/1.5 system-ui;margin-right:5px;text-shadow:none}
 #intro,#message,#prompt{position:absolute;left:50%;transform:translateX(-50%);text-align:center;text-shadow:0 1px 4px #071819}
-#intro{bottom:15%;width:80%;transition:opacity 1s;filter:drop-shadow(0 1px 4px #0e211e)}
+#intro{bottom:15%;width:80%;transition:opacity .09s linear;filter:drop-shadow(0 1px 4px #0e211e)}
 #intro div{font:clamp(24px,3vw,44px) Georgia;letter-spacing:2px;margin:6px}
 #intro em{font:italic 17px Georgia}
 #message{top:17%;font:calc(18px * var(--size))/1.4 Georgia;max-width:640px;width:max-content;background:#102829ec;border-top:1px solid #be9b64;padding:12px 23px}
@@ -96,11 +97,122 @@ button{color:inherit;background:transparent;border:0;cursor:pointer;font:inherit
 #fuero{padding:0;margin:0;border:none;position:fixed;inset:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#142725}
 #fuero::backdrop{background:#142725}
 #fuero iframe{display:block;width:100%;height:100%;border:0}
+
+.conversa #status,.conversa #tools,.conversa #mini,.conversa #inventory,.conversa #compass,
+.conversa #tech,.conversa #head,.conversa #message{visibility:hidden}
+.conversa #sheet{right:3.3vw;width:min(440px,47vw);scrollbar-color:#bd9863 #142f30;scrollbar-width:thin}
+@media(max-height:700px){
+ #sheet.diario{padding-block:15px}
+ #sheet.diario .pestanas{top:-15px}
+ #sheet.diario .avisoLectura{margin:8px 0 3px}
+ #sheet.diario p{font-size:calc(16px * var(--size));line-height:1.35;margin:7px 0 10px}
+ #sheet.diario h2{margin:12px 0 6px}
+ #sheet.diario button{padding-block:8px}
+}
+@media(max-width:670px) and (min-height:510px),(max-aspect-ratio:3/4){
+ .conversa #sheet{top:auto;bottom:2.4%;right:3.5%;width:93%;max-height:53%;transform:none;padding:17px 19px}
+ .conversa #sheet h1{font-size:22px;margin:6px 0 9px}
+ .conversa #sheet p{font-size:calc(16px * var(--size));line-height:1.34;margin:7px 0 9px}
+ .conversa #sheet button{padding-block:8px}
+ .conversa #sheet button.close{top:0}
+}
+/* Presentación de la visita y de los mandos. El contenido narrativo mantiene su tipografía. */
+:root{--ui:Manrope,system-ui,sans-serif;--tit:BarlowCondensed,Impact,sans-serif;--fondoUI:linear-gradient(135deg,#221f34f7,#0d0e1df7);--noche:#111121e6;--degrade:linear-gradient(110deg,#ffbd75,#ff7b78 48%,#ff60ad);--sombraUI:0 1px 3px #0a0a18,0 3px 15px #110b1e80}
+#hud{font:650 14px/1.36 var(--ui);color:#fff}
+#head{left:3vw;top:3.8vh;gap:12px;align-items:center;text-shadow:var(--sombraUI)}
+#head .solVilla{width:53px;filter:drop-shadow(0 2px 6px #0e091b88)}
+#where{font:italic 800 clamp(28px,2.7vw,46px)/1.07 var(--tit);margin:0;text-transform:uppercase;max-width:50vw}
+#period{font:800 11px/1.36 var(--ui);letter-spacing:1.75px;color:#fff;margin:0 0 3px 2px}
+#head>div{display:flex;flex-direction:column-reverse}
+#period:before,#inventory:before{content:'';display:inline-block;width:25px;height:4px;background:var(--degrade);transform:skewX(-19deg);border-radius:1px;margin:0 8px 2px 0}
+#mini{top:auto;left:3vw;bottom:calc(3.7vh + 13px);right:auto;display:block;padding:0;overflow:hidden;border:1px solid #fff9;box-shadow:0 4px 19px #02041560,0 0 0 4px #0e0a1c80;border-radius:16px;opacity:.94;filter:none}
+#compass{width:clamp(170px,15.2vw,264px);height:clamp(115px,10.4vw,176px)}
+#tools{bottom:calc(3.7vh + 13px);right:3vw;display:flex;gap:7px;align-items:center;text-shadow:none}
+#tools button,#prompt,#message{font:760 13px/1.25 var(--ui);display:flex;gap:7px;align-items:center;text-align:left;background:var(--noche);border:1px solid #fff2;box-shadow:0 3px 16px #0d0a1e45;border-radius:15px;min-height:44px;padding:0 11px;transition:background-color .15s}
+#hud kbd,#sheet.mandos kbd{color:#faf9ff;font:800 12px/1 var(--ui);padding:0 5px;min-width:22px;height:22px;border-radius:6px;display:inline-grid;place-items:center;box-shadow:inset 0 0 0 1px #fff6,inset 0 -2px 0 #fff4;background:#fff2;margin:0;border:0;text-shadow:none}
+#hud .trazo,#sheet .trazo{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+#tools button[data-k=aire]{background:var(--degrade);color:#1b1024}
+#tools button[data-k=aire] kbd,#tools button:hover kbd,#tools button:focus-visible kbd{color:inherit;box-shadow:inset 0 0 0 1px #17112677,inset 0 -2px 0 #17112662}
+#tools button:hover,#tools button:focus-visible{background:white;color:#1b1225;outline:none}
+#status{bottom:calc(3.7vh + 13px);left:calc(3vw + clamp(170px,15.2vw,264px) + 22px);max-width:calc(93vw - clamp(170px,15.2vw,264px) - 693px);text-shadow:var(--sombraUI)}
+#inventory{margin:0 0 4px;color:#fff;font:800 12px/1.38 var(--ui);letter-spacing:1.2px}
+#hint{font:650 12px/1.5 var(--ui)}
+#tech{font:650 9.5px/1.38 var(--ui);text-transform:none;letter-spacing:.1px;left:auto;right:3vw;bottom:calc(3.7vh - 9px);color:#e6e5f4;text-shadow:var(--sombraUI)}
+#prompt{bottom:17%;min-height:48px;display:flex;padding-inline:16px;font-size:calc(15px * var(--size));max-width:80vw;text-shadow:none;justify-content:center}
+#prompt kbd{color:#170d29;background:var(--degrade);box-shadow:none;height:26px;min-width:26px}
+#message{font-weight:680;min-height:40px;padding:10px 20px;top:14%;font-size:calc(14px * var(--size))}
+#labels span{font:780 12px/1.2 var(--ui);letter-spacing:0;border-radius:13px;border:1px solid #fff4;box-shadow:0 2px 8px #120e2866;background:var(--noche);color:#fff;line-height:1.2;padding:4px 10px;text-shadow:none}
+#labels span:before,#labels span:after{background:#ff99a7}
+#labels span:after{border-radius:50%;box-shadow:0 1px 3px #20182d}
+body.transfer #status{left:3vw;max-width:60vw}
+#intro{bottom:18.5%}
+#intro small{color:white;font:800 11px/1.4 var(--ui);letter-spacing:2.1px}
+#intro div{color:white;font:italic 800 clamp(37px,4vw,67px)/1 var(--tit);letter-spacing:.3px;text-transform:uppercase}
+#intro em{font:680 14px/1.2 var(--ui);color:white}
+#load{background:radial-gradient(ellipse at 87% 113%,#fe9051,#8f275b 24%,transparent 62%),radial-gradient(ellipse at 32% 75%,#5f2966,#16122f 72%);font:italic 800 clamp(51px,10vw,148px)/1 var(--tit);color:white;letter-spacing:-.02em}
+#load small{font:650 15px/1.4 var(--ui);letter-spacing:0;margin-top:18px}
+#sheet.mandos{--gold:#ff98b0;--ink:#131326;--paper:#fff;background:var(--fondoUI);border:1px solid #fff2;border-radius:22px;color:white;font:650 14px/1.45 var(--ui);scrollbar-color:#9186aa transparent;box-shadow:0 16px 70px #10071c80}
+#sheet.mandos .cap{font:800 11px/1.4 var(--ui);letter-spacing:2px;color:#ff93a5;max-width:calc(100% - 35px)}
+#sheet.mandos h1,#sheet.mandos h2{color:white;font:italic 800 clamp(29px,2.7vw,45px)/1 var(--tit);letter-spacing:.15px;text-transform:uppercase;max-width:calc(100% - 35px)}
+#sheet.mandos h2{font-size:23px;margin:19px 0 11px}
+#sheet.mandos .close{top:12px;right:12px;border-radius:50%;background:#fff2;display:grid;place-items:center;padding:0;width:36px;height:36px;min-height:0;font:500 24px/1 var(--ui)}
+#sheet.mandos p,#sheet.mandos small,#sheet.mandos footer{display:block;color:#dbdaeb;font:570 calc(13.5px * var(--size))/1.55 var(--ui)}
+#sheet.mandos p small{margin-bottom:13px}
+#sheet.mandos small{font-size:calc(12.5px * var(--size));margin-bottom:12px}
+#sheet.mandos footer{font-size:11.5px;color:#b5b4ce}
+#sheet.mandos button:not(.close){color:white;border-top:0;font:710 calc(14px * var(--size))/1.36 var(--ui);padding:10px 9px;border-radius:12px;min-height:44px}
+#sheet.mandos button i{border-radius:7px;font:800 12px/1.2 var(--ui);color:#7bffe6;min-width:23px;padding:4px 2px;background:#ffffff0e}
+#sheet.mandos button:hover,#sheet.mandos button:focus-visible{background:#ffffff1a;outline:none}
+#sheet.mandos button:focus-visible{box-shadow:inset 0 0 0 2px #77fbe3}
+#sheet.mandos input{accent-color:#70ffe8}
+#sheet.mandos label{padding:5px 8px;margin:3px 0}
+#sheet.mandos label:focus-within{color:white;outline:1px solid #71fce4;border-radius:8px}
+#sheet.mandos input[type=checkbox]{appearance:none;width:32px;height:18px;border:0;border-radius:10px;background:#fff3;cursor:pointer;position:relative;flex-shrink:0;margin:0}
+#sheet.mandos input[type=checkbox]:before{content:'';position:absolute;top:3px;left:3px;border-radius:50%;width:12px;height:12px;background:white}
+#sheet.mandos input[type=checkbox]:checked{background:#70ffe8}
+#sheet.mandos input[type=checkbox]:checked:before{left:17px;background:#16152a}
+#sheet.mandos .grid{gap:5px}
+#sheet.mandos .grid button{background:#fff1;padding:8px}
+#sheet.mandos .grid button:hover{background:#ffffff24}
+#sheet.mandos .grid button i{display:none}
+#sheet.mandos .grid button span{width:100%;display:flex;align-items:center;justify-content:space-between;font-size:calc(13px * var(--size));gap:5px}
+#sheet.mandos .grid button kbd{flex-shrink:0;max-width:52%;white-space:normal;overflow-wrap:anywhere;min-height:22px;height:auto;padding-block:4px}
+#sheet.mandos .grid button .separador{display:inline;font-size:0;width:0;height:0}
+#sheet.mandos.wide{width:94vw;max-width:1824px;height:92vh;max-height:92vh;overflow:hidden;display:flex;flex-direction:column}
+#sheet.mandos.wide h1{margin:3px 0 14px}
+#sheet.mandos.wide .layout{display:grid;grid-template-columns:1fr minmax(295px,30%);min-height:0;flex:1;gap:18px}
+#sheet.mandos.wide .layout>div:first-child{position:relative;min-width:0;min-height:0;display:grid;grid-template-rows:minmax(0,1fr) auto}
+#sheet.mandos.wide .layout>div+div{overflow:auto;min-height:0;padding:0 7px 5px 0;scrollbar-width:thin}
+#sheet.mandos.wide #map{height:100%;max-height:none;object-fit:fill;touch-action:none;border-radius:14px}
+#sheet.mandos.wide #abrirVuelo{background:var(--degrade);font-weight:790;color:#1b1029;margin-bottom:12px;padding:10px 13px}
+#sheet.mandos.wide #abrirVuelo i{background:transparent;color:currentColor}
+#sheet.mandos.wide .layout>div+div button:not(#abrirVuelo){font-size:calc(13px * var(--size))}
+#jOrientar{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:5px}
+#sheet.mandos.wide #jOrientar button{padding:0;width:36px;min-height:36px;background:var(--noche);border:1px solid #fff3;justify-content:center}
+#sheet.mandos.wide #jOrientar button:hover{background:#463155}
+#jEscala{position:absolute;top:20px;left:16px;border:solid white;border-width:0 1px 2px;font:800 11px var(--ui);padding-bottom:2px;text-align:center;pointer-events:none;white-space:nowrap;filter:drop-shadow(0 1px 3px #131223)}
+#sheet.mandos.wide #point{display:flex;flex-wrap:wrap;gap:6px;align-items:center;text-align:left;font-size:12px;line-height:1.36}
+#sheet.mandos.wide #point button{display:inline-flex!important;width:auto!important;font-size:12px!important;background:#fff1;min-height:34px!important;padding:4px 9px!important}
+#sheet.mandos.wide #point button:hover{color:#79ffef}
+body:has(#sheet.mandos.wide:not([hidden])) #hud{visibility:hidden}
+body:has(#sheet.mandos:not([hidden])) #tools{visibility:hidden}
+@media(min-width:1500px){#tools button{font-size:15px;padding-inline:15px}#hint{font-size:14px}#status{max-width:calc(93vw - clamp(170px,15.2vw,264px) - 814px)}}
+@media(max-width:1190px){#tools .trazo{display:none}#tools button{font-size:12px;padding-inline:10px}#status{max-width:calc(93vw - 741px)}}
+@media(max-width:1010px){#tools button span{display:none}#tools .trazo{display:block}#tools button{gap:5px;padding-inline:9px}#status{max-width:calc(93vw - 587px)}}
+@media(max-width:840px){#tools .trazo{display:none}#status{max-width:calc(93vw - 451px)}#tech{font-size:8px}#sheet.mandos.wide{overflow:auto;display:block}#sheet.mandos.wide .layout{display:block}#sheet.mandos.wide #map{height:46vh;min-height:225px}#sheet.mandos.wide .layout>div:first-child{display:block}}
+@media(max-width:650px){#head .solVilla{width:42px}#period{font-size:9px}#where{font-size:23px;max-width:73vw}#head{gap:9px}#tools{top:15vh;right:3vw;bottom:auto;flex-direction:column;gap:4px}#tools button{min-height:37px;padding:0 7px;border-radius:12px}#tools .trazo{display:block}#tools button kbd{display:none}#compass{width:134px;height:91px}#status{left:calc(3vw + 149px);max-width:calc(94vw - 152px);bottom:calc(3.7vh + 16px)}#inventory{font-size:11px;letter-spacing:.45px}#hint{font-size:11px}#tech{font-size:8px;max-width:90vw}#intro{bottom:24%}#prompt{bottom:23%}#sheet.mandos{padding:17px 16px}#sheet.mandos .grid{grid-template-columns:1fr}#sheet.mandos.wide #point{font-size:11px}}
+@media(max-height:500px){#compass{width:136px;height:81px}#where{font-size:23px}#period{font-size:10px}#head .solVilla{width:39px}#status{left:calc(3vw + 155px)}#intro{bottom:19%}#intro div{font-size:31px}#tools button{min-height:35px}#intro small{font-size:10px}#intro em{font-size:11px}#prompt{bottom:28%}}
 </style>
 <body>
 <canvas id="view"></canvas><div id="veil"></div>
 <div id="hud">
- <div id="head"><svg id="mark" viewBox="0 0 50 70" fill="none" stroke="currentColor" stroke-width="1.55"><path d="M25 2L47 16V50L25 67L3 50V16Z M25 12V56 M11 17V27Q12 36 25 37 Q38 36 39 27V17 M11 32V38 Q12 47 25 48 Q38 47 39 38V32 M17 13V20Q17 28 25 30 Q33 28 33 20V13"/><path fill="currentColor" d="M25 10Q18 19 25 25Q32 19 25 10 M12 24Q22 26 23 35Q13 34 12 24 M38 24Q28 26 27 35Q37 34 38 24 M12 35Q22 37 23 46Q13 45 12 35 M38 35Q28 37 27 46Q37 45 38 35"/></svg><div><div id="period"></div><div id="where"></div></div></div>
+ <div id="head"><svg viewBox="0 0 64 64" aria-hidden="true" class="solVilla">
+<defs><linearGradient id="tintaCalle" x1="30%" y1="0%" x2="65%" y2="95%">
+<stop stop-color="#ffe393"/><stop offset=".37" stop-color="#ff9957"/><stop offset=".69" stop-color="#ff4c89"/><stop offset="1" stop-color="#e257ff"/></linearGradient>
+<mask id="siluetaCalle"><circle cx="32" cy="32" r="31" fill="#fff"/>
+<path fill="#000" d="M0 37l9-1 5-3 5 1 2-8h4l1-6h3v4h2v-4h3v10h2V13h3v5h3v-5h3v13l5 3 3-2 6 5 5-1v6H0ZM0 42h64v2H0ZM0 49h64v3H0ZM0 57h64v3H0Z"/>
+<path fill="#fff" d="M30 37v-3a3.6 3.6 0 0 1 7.2 0v3Z"/></mask></defs>
+<path mask="url(#siluetaCalle)" fill="url(#tintaCalle)" d="M0 0h64v64H0Z"/></svg><div><div id="period"></div><div id="where"></div></div></div>
  <button id="mini" aria-label="Abrir mapa"><canvas id="compass" width="360" height="360"></canvas></button>
  <div id="labels"></div><div id="intro"><small>Capítulo I &nbsp; / &nbsp; El peso del agua</small><div>Los dos sacos</div><em>Sepúlveda de hoy. Una historia de 1300</em></div>
  <div id="message" role="status" hidden></div><button id="prompt" hidden></button>

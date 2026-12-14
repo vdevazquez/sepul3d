@@ -3,9 +3,9 @@
   "interprete": "7.4.19",
   "alcance": "Cuerpo PowerShell aislado. Quedan pendientes cmd.exe y Windows.",
   "Blender": {
-    "partes": 16,
+    "partes": 18,
     "archivos": 3,
-    "sha256": "c8e4ddc29ae346f7ed072fe592da134f341f7b51e96545011e21bf1b7e91da65",
+    "sha256": "43737e2bdb4b4a351029a5ad09d49f821a504c99399fe95fe709f23d77799a4c",
     "comando_sha256": "ef4dd5db749fea6974920953602260f0ab709d6b7aabd5dda7e1fb7408910b79",
     "controles": [
       "Se rechaza la parte truncada antes de montar",
@@ -15,15 +15,28 @@
     ]
   },
   "Unreal": {
-    "partes": 13,
-    "archivos": 277,
-    "sha256": "f96288bf81ca8de92ced8a6ef3a24278ae5113750e006fdf332481ad6f93e701",
+    "partes": 18,
+    "archivos": 357,
+    "sha256": "6b24c8c12fec84e3e010900fd237f18a056b7c3989adbeaadf3ae1e25dbc8730",
     "comando_sha256": "591301b8a403cd8ce1f087b5fd7b02528b98887e29e33ddb87ca5d3deb6eac9e",
     "controles": [
       "Se rechaza la parte truncada antes de montar",
       "Extracción íntegra, ruta acentuada con espacios",
       "Se conserva la edición local",
       "Se avisa de un ZIP local distinto"
+    ]
+  },
+  "Villa": {
+    "archivos": 32,
+    "ortofotos": 6,
+    "partes": 37,
+    "sha256": "7d7cfa752d6476d589e7806b131b2b5f4b7b52606cc50b83cda6e77643234988",
+    "comando_sha256": "9f468ba510794c0c75fa9e5f9758d4df10531377e613f29deb9ca10a9e158954",
+    "controles": [
+      "Parte truncada",
+      "Ortofoto alterada",
+      "Ambos lotes, las ortofotos y el inventario íntegros",
+      "Se conserva un cambio local"
     ]
   }
 }

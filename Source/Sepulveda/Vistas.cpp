@@ -7,6 +7,7 @@
 #include "GameFramework/PlayerController.h"
 #include "HAL/FileManager.h"
 #include "HAL/PlatformTime.h"
+#include "HAL/PlatformMisc.h"
 #include "Misc/DateTime.h"
 #include "Misc/FileHelper.h"
 #include "Misc/Parse.h"
@@ -17,6 +18,8 @@ bool AElvira::IniciarVistas(const TCHAR* Comando)
 {
     bSerieVistas=Foto>=0;
     Foto=-1;
+    if (bSerieVistas && FParse::Value(Comando,TEXT("SerieVistas="),SerieVistas) && SerieVistas<=0)
+        return false;
     if (!Calle->bLaboratorio || !Calle->bAislada || !ACalle::CargarVistas(Estaciones) || Estaciones.IsEmpty()) return false;
     int32 Primera=Estaciones[0].Numero,Ultima=Estaciones.Last().Numero;
     FParse::Value(Comando,TEXT("VistaInicial="),Primera);
@@ -28,9 +31,10 @@ bool AElvira::IniciarVistas(const TCHAR* Comando)
     if (VistaActual<0 || UltimaVista<VistaActual) return false;
     if (bSerieVistas)
     {
-        const auto Sello=FDateTime::UtcNow().ToString(TEXT("%Y%m%d_%H%M%S_%s"));
+        const FString Sello=SerieVistas>0 ? FString::FromInt(SerieVistas) : FDateTime::UtcNow().ToString(TEXT("%Y%m%d_%H%M%S_%s"));
         CarpetaVistas=FPaths::ConvertRelativePathToFull(FPaths::Combine(FPaths::ProjectSavedDir(),TEXT("Ensayos"),TEXT("Vistas"),Sello));
-        if (!IFileManager::Get().MakeDirectory(*CarpetaVistas,true)) return false;
+        if (IFileManager::Get().DirectoryExists(*CarpetaVistas) ||
+            !IFileManager::Get().MakeDirectory(*CarpetaVistas,true)) return false;
         ListaVistas=TEXT("archivo;minuto_solar;este_m;norte_m;cota_ojo_m;azimut_grados;inclinacion_grados;focal_mm;campo_horizontal_grados;ancho;alto\n");
     }
     CamaraControl=GetWorld()->SpawnActor<ACameraActor>();
@@ -52,8 +56,8 @@ void AElvira::EnfocarVista()
     const FVector Ojo=Calle->Piso(FVector(T.Pie.X,T.Pie.Y,0))+FVector(0,0,165.);
     if (Ojo.Z<3500 || Ojo.Z>15000)
     {
-        bSerieVistas=false;
         EstadoVista=FString::Printf(TEXT("C%02d    Falta el apoyo de terreno. Revisa la colisión del ensayo."),T.Numero);
+        FinVistas(false);
         return;
     }
     const FRotator Giro(T.InclinarGrados(Ojo.Z),T.RumboGrados(),0.);
@@ -91,7 +95,7 @@ void AElvira::RegistrarVista()
     {
         if (Ahora<ProximaVista+15.) return;
         EstadoVista=TEXT("No se pudo escribir la captura. Revisa permisos y espacio disponible en Saved/Ensayos/Vistas.");
-        bSerieVistas=false;
+        FinVistas(false);
         return;
     }
     int32 Ancho=0,Alto=0;
@@ -101,14 +105,14 @@ void AElvira::RegistrarVista()
         FFileHelper::EEncodingOptions::ForceUTF8WithoutBOM))
     {
         EstadoVista=TEXT("La captura se guardó, pero faltó escribir su ficha en Saved/Ensayos/Vistas.");
-        bSerieVistas=false;
+        FinVistas(false);
         return;
     }
     ArchivoVista.Empty();
     if (bDetalleVista && VistaActual==UltimaVista)
     {
-        bSerieVistas=false;
         EstadoVista=TEXT("Serie terminada    /    Imágenes y datos en Saved/Ensayos/Vistas");
+        FinVistas(true);
         return;
     }
     if (bDetalleVista) ++VistaActual;
@@ -116,10 +120,22 @@ void AElvira::RegistrarVista()
     EnfocarVista();
 }
 
+void AElvira::FinVistas(bool bCompleta)
+{
+    bSerieVistas=false;
+    // Solo se cierra una sesión solicitada por el lanzador. La serie manual sigue abierta.
+    if (SerieVistas<=0) return;
+    if (!bCompleta)
+    {
+        UE_LOG(LogTemp,Error,TEXT("Serie de vistas %d interrumpida. %s"),SerieVistas,*EstadoVista);
+    }
+    FPlatformMisc::RequestExit(false);
+}
+
 void AElvira::DejarVistas()
 {
     bVistas=false;
-    bSerieVistas=false;
+    FinVistas(false);
     Calle->Contraste(true,540);
     GetCharacterMovement()->SetMovementMode(MOVE_Walking);
     Colocar(Calle->Piso(FVector(188.67,2121,0)),FRotator(-12.9,-65.,0));

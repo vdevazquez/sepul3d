@@ -26,7 +26,7 @@ def verificar():
     muestras=bytearray(trama[18:])
     muestras[0::4],muestras[2::4]=muestras[2::4],muestras[0::4]
     assert huella(muestras)==ficha['sha256_rgba']
-    assert struct.unpack_from('<4sI',b)==(b'HIL1',16)
+    assert struct.unpack_from('<4sI',b)==(b'HIL1',23)
     cursor=8
     for m in ficha['modelos']:
         modelo,n=struct.unpack_from('<II',b,cursor)

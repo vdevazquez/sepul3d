@@ -1,8 +1,8 @@
 {
   "referencia_espacial": "ETRS89 / UTM 30N. Metros locales ENU. Altura menos 900 m. Imagen con origen en la esquina superior izquierda.",
   "fuente": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Dirección General del Catastro, 40227, producto derivado sin carácter oficial.",
-  "control_glb_sha256": "de16d0b3db1b4090ef886b4e3234b442f2c15b8379ec5ce0b3a23d5f799a1f88",
-  "control_terreno_sha256": "5e1b2811ec10cc20cab0160d1065313f5916cbdcc6ecb8d27343edf000cdaa15",
+  "control_glb_sha256": "27fa6ff1c41cc3de3f0101ce5a3f0c231d94eb597bf959576e1c04713fc5c00d",
+  "control_terreno_sha256": "ab7670e1bb855bf68cd8f7bd49f0eea4d18f6927ec8c5f5e9702a5bb3184979a",
   "calculo": "Primera cara visible en la escena estática vigente desde las dos poses. Solo actúan las mallas del ensayo. Los triángulos verticales se asocian al segmento DGC más próximo.",
   "aviso": "La toma de vídeo de la vuelta es anterior al montaje definitivo de esta revisión. Se reproducen las coordenadas de la cámara sobre las mallas vigentes. Sin personajes, mobiliario de juego, interfaz ni sombras. Cada eco se elige por distancia horizontal. Puede corresponder a otro nivel o a una clase equivocada.",
   "barbacana_f001350": {
@@ -1525,8 +1525,8 @@
       },
       {
         "arista": "F0762-00-002",
-        "muestras": 6812,
-        "porcentaje": 1.24406
+        "muestras": 6240,
+        "porcentaje": 1.1396
       },
       {
         "arista": "F0804-00-001",

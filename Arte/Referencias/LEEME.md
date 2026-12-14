@@ -56,7 +56,7 @@ El primer contraste del Museo mostró que los faldones septentrionales y la cubi
 
 [Comparar la terraza de septiembre](Estacional/Terraza.html) · [Alcance del estudio estacional](Estacional/LEEME.md). Las dos mallas opcionales se mantienen separadas del montaje jugable y del recuento de las 18 escenas.
 
-[Abrir la comparación de calle y modelo](Plazas.html) · [Auditoría del espacio público](Espacio_publico.md) · [Ficha de 26 controles](Tomas_plazas.csv).
+[Abrir la comparación de calle y modelo](Plazas.html) · [Auditoría del espacio público](Espacio_publico.md) · [Ficha de 28 controles](Tomas_plazas.csv).
 
 El módulo **Moviles_ensayo** incorpora siete bancos de piedra, un banco de madera y una papelera. Son 7.052 triángulos y tres primitivas con [nueve huellas](mobiliario_moviles.json). La [prueba de las cámaras](Rayos_moviles.json) localiza el efecto de los objetos en C01, C03, C04 y C21. Faltan observaciones recientes en la fachada de la Cárcel.
 
@@ -108,7 +108,7 @@ En la [prueba tridimensional](prueba_paso.json) Blender importa los GLB y lanza 
 
 [Comparar el giro del Trigo](Trigo7/Contraste.html) · [Mediciones, alcance y fotografías pendientes](Trigo7/LEEME.md) · [Estudio de la obra anunciada junto al quiosco](F01.md)
 
-[Direcciones.csv](Direcciones.csv) aporta 61 portales públicos de las cuatro vías del encargo, de Santos Justo y Pastor, de Fernán González y de la travesía de Caballeros Pardos. Se procesan los registros hasta 130 m del origen y se incluye España 13 por continuidad. Los perímetros exteriores de las partes de 60 registros se cotejaron por número y cercanía de vértices, con tolerancia de 9 mm entre las dos ediciones digitales que se comparan. Esta tolerancia solo identifica contornos. Queda sin cruce Subida Salvador 11. Revisar sobre el terreno los puntos que caen fuera de la fachada. En particular, la dirección oficial Santos Justo y Pastor 8 concuerda con la parte 0586. La 0590 del marcador inicial pertenece al inmueble del número 2. Algunas entradas se refieren a varios cuerpos edificados.
+[Direcciones.csv](Direcciones.csv) aporta 63 portales públicos de las cuatro vías del encargo, de Santos Justo y Pastor, de Fernán González, de la travesía de Caballeros Pardos y de Alfonso VI. Se procesan los registros hasta 130 m del origen y se incluye España 13 por continuidad. Los perímetros exteriores de las partes de 62 registros se cotejaron por número y cercanía de vértices, con tolerancia de 9 mm entre las dos ediciones digitales que se comparan. Esta tolerancia solo identifica contornos. Queda sin cruce Subida Salvador 11. Revisar sobre el terreno los puntos que caen fuera de la fachada. En particular, la dirección oficial Santos Justo y Pastor 8 concuerda con la parte 0586. La 0590 del marcador inicial pertenece al inmueble del número 2. Algunas entradas se refieren a varios cuerpos edificados. Alfonso VI 1 agrupa las partes 0554, 0555 y 0556. La placa visible en 0556 queda lejos del punto de dirección, que dista 5,603 m incluso del borde más próximo. Fernán González 12 corresponde a la parte 0571.
 
 Las capas de detalle hacia la calle del [taller](taller_plaza.py) comparten el sistema de la escena. El campo `sustituye_visual` de cada JSON identifica las partes de la maqueta cuya apariencia reemplaza el modelo. `sobre_parte` conserva la geometría y cubierta de [Casco_2025](../Geometria/Techos/Casco_2025.glb). Las colisiones originales de los edificios se conservan salvo prueba específica de paso. Los pilares, bancos y jardineras se registran por polígonos en planta y altura aproximada en metros. Las capturas individuales pueden mostrar testeros sin el resto de la manzana. Para ver el contexto, consultar el montaje urbano.
 
@@ -125,7 +125,7 @@ Las capas de detalle hacia la calle del [taller](taller_plaza.py) comparten el s
 | [Sur15](Sur15_ensayo.json) | 0807, 0808 | España 14 y 15. Los balcones corridos cambian de cota en la medianera. |
 | [Sur16](Sur16_ensayo.json) | 0806 | España 16. Nueve balconeras en un paño y dos miradores acristalados en el otro. Se omiten los identificadores comerciales. |
 | [Sur17](Sur17_ensayo.json) | 0802–0805 | España 17. Dos alzados, cuatro cuerpos y un hastial que cruza sus encuentros. |
-| [Sur18](Sur18_ensayo.json) | 0761, 0762 | España 18. Dos balconeras por piso, esgrafiado de interpretación propia y dos soportes. La sombra oculta los huecos de la planta baja, que quedan sin restituir. |
+| [Sur18](Sur18_ensayo.json) | 0761, 0762 | España 18. Dos balconeras por piso, esgrafiado de interpretación propia, dos soportes y [escaparate hacia el 19](Sur18/LEEME.md). [Comparar el cierre](Sur18/Comparar.html) · [Pruebas de cámara y mapa](Sur18/Recorridos/LEEME.md). Resto de huecos inferiores pendiente. |
 | [Sur19](Sur19_ensayo.json) | 0758, 0759 | España 19. Entramado alto y tres soportes bajo el vuelo. Los [diez contornos del fondo](../Geometria/Portales/Soportales/Medida19.json) se añaden después de los tres soportes en [la colisión](mobiliario_sur19.json) para que la cámara respete los cercos, la reja y los vidrios. Revisar umbrales y luz de paso en campo. |
 | [Esquina25](Esquina25_ensayo.json) | 0747–0750 | España 25 y Trigo 8 pertenecen al mismo inmueble. Frentes de 4,981 y 11,635 m. Revisar escalones privados y posición de banco y jardineras. |
 | [Encuentro](Encuentro_ensayo.json) | 0542, 0747 y 0748 | [Reloj, alero y cubierta del 7](EsquinaCarcel/Contraste.html) y testero del 8. Tres paños sobre edificios ya presentes, sin colisiones nuevas. El [portal del 7 y pretil hacia el 9](Trigo7/Contraste.html) se conservan solo como estudios. |
@@ -135,7 +135,7 @@ En España la serie de direcciones AD de esta edición contiene 24 números, del
 
 La [lectura de alzados](lectura_alzados.py) rectifica el plano de pared sobre fotografías abiertas con cuatro anclas por toma. Los CSV conservan las dimensiones de referencia y los cuadriláteros leídos en la imagen. Se aproximan las jambas, retranqueos, corrimientos por lente y bases ocultas. Los datos de imagen y los ajustes artísticos no acreditan precisión de 0,15 m. La comprobación de uso privado de las vistas institucionales se explica en [Fuentes](../../Docs/Fuentes.md).
 
-El [control de las plazas](Control_plaza.json) evalúa los GLB ya exportados. Repite el método de intersección vertical y mínima distancia espacial con los retornos de clase 6 separados al menos 40 cm del contorno, en las teselas 437-4573 y 437-4572. Ejemplos de lectura en la 0551, 790 retornos, mediana vertical absoluta de 0,023 m y p95 de 0,085 m, con un máximo de 7,183 m. En la 0750 el p95 vertical llega a 5,820 m y el espacial a 0,662 m. Una fachada bajo un vuelo y los cambios de superficie producen errores altos que no se deben descartar. La 0747 solo conserva seis observaciones. Es el mismo vuelo que se usó para ajustar las cubiertas. La comprobación tampoco valida las ventanas ni las cotas del firme interior. El control calcula además la sensibilidad al cambio de diagonal entre triángulos del suelo. En los apoyos de Trigo y Sur19, con la diagonal alternativa, la diferencia en el centro de las colisiones queda por debajo de 4 mm.
+El [control de las plazas](Control_plaza.json) evalúa los GLB ya exportados. Repite el método de intersección vertical y mínima distancia espacial con los retornos de clase 6 separados al menos 40 cm del contorno, en las teselas 437-4573 y 437-4572. Ejemplos de lectura en la 0551, 790 retornos, mediana vertical absoluta de 0,024 m y p95 de 0,091 m, con un máximo de 7,183 m. En la 0750 el p95 vertical llega a 5,820 m y el espacial a 0,662 m. Una fachada bajo un vuelo y los cambios de superficie producen errores altos que no se deben descartar. La 0747 solo conserva seis observaciones. Es el mismo vuelo que se usó para ajustar las cubiertas. La comprobación tampoco valida las ventanas ni las cotas del firme interior. El control calcula además la sensibilidad al cambio de diagonal entre triángulos del suelo. Con la diagonal alternativa, los cuatro apoyos de Trigo y los tres pilares de Sur19 se mantienen por debajo de 4 mm de diferencia en el centro. Los diez prismas restantes del 19 fijan sus propias cotas de muro y herrajes. La superficie bajo ellos llega a variar 34,4 mm.
 
 El [resumen de las plazas](Resumen_plaza.json) suma las 40 partes de los 14 módulos con control de cubierta, con 27 volúmenes de sustitución y 13 partes conservadas de Casco. La franja 0762 es demasiado estrecha para conservar retornos después del margen de 40 cm. La 0800 conserva uno solo. Se contaron 7.821 puntos diferentes, de los que 7.574 quedan a menos de 0,50 m en vertical y 7.675 en distancia espacial. [Control adicional del Ayuntamiento y del portal 3](Control_trigo.json) con ajuste de dos faldones por inmueble. Las diferencias respecto a las superficies digitalizadas no son errores de posición certificados.
 
@@ -186,7 +186,7 @@ python prueba_paso.py
 python prueba_laminas.py
 ```
 
-El [control de Blender 4.3.2](control_blender.json) reabre los 19 modelos de esta carpeta, 508.510 triángulos y 99 primitivas en total. Los 15 módulos arquitectónicos de las dos plazas suman 391.038 triángulos y 80 primitivas, sin contar Casco. Se registran 27 obstáculos para esos 15 módulos. Comprobó la escala de un metro, las capas de color, las UV, los bordes de dos caras por pieza, las tres cámaras de cada escena y el recuento frente al GLB. Museo tiene 26.932 triángulos en 7 primitivas y El Salvador, 50.192 en 4. Queda por resolver el riesgo de solapes entre elementos ensamblados y la unión de zócalos con el firme real.
+El [control de Blender 4.3.2](control_blender.json) reabre los 24 modelos de ensayo de la raíz de esta carpeta, con 544.766 triángulos y 115 primitivas en total. Los 15 módulos arquitectónicos de las dos plazas suman 395.514 triángulos y 80 primitivas, sin contar Casco. Se registran 37 prismas de colisión para esos 15 módulos. Comprobó la escala de un metro, las capas de color, las UV, los bordes de dos caras por pieza, el número de cámaras previsto para cada escena y el recuento frente al GLB. Museo tiene 26.932 triángulos en 7 primitivas y El Salvador, 50.192 en 4. Queda por resolver el riesgo de solapes entre elementos ensamblados y la unión de zócalos con el firme real.
 
 La última prueba usa Playwright y Chromium. Lee cada imagen local en memoria, comprueba los enlaces internos y el ancho a 1440 × 1080 y 390 × 844. [Resultados de navegador](prueba_laminas.json). El entorno de trabajo impide navegar directamente a URL de archivo. Playwright intercepta todas las solicitudes y sirve cada archivo desde disco, sin servidor ni red. Se verificaron 28 sumas SHA-256, 70 imágenes, 14 enlaces internos de navegación y 4.234 observaciones del mapa de cubiertas.
 
@@ -196,4 +196,22 @@ La última prueba usa Playwright y Chromium. Lee cada imagen local en memoria, c
 
 [Comparador de fachadas y suelo](Entrada/Comparar.html) · [Modelo de las partes 0488, 0489 y 0490](Entrada/LEEME.md) · [Calzada de estudio y pruebas de ida y vuelta](Entrada/Segunda/LEEME.md) · [Auditoría de imágenes de Blender](Inventario_Imagenes.json).
 
-El lote Ladera añade detalle al frente sur y a la silueta. El contraste de las cotas de 2018 y 2025 se conserva como prueba separada. La galería de El Salvador contiene un segundo control de las pasadas antiguas. Los recuentos del control general que precede a este apartado corresponden a la tanda original, antes de incorporar este lote.
+El lote Ladera añade detalle al frente sur y a la silueta. El contraste de las cotas de 2018 y 2025 se conserva como prueba separada. La galería de El Salvador contiene un segundo control de las pasadas antiguas. Los recuentos del control general ya incluyen este lote.
+
+## La bifurcación de Fernán González
+
+[Comparar la doble rasante](Fernan/Comparar.html) y consultar [las medidas, los controles de paso y los límites de interpretación](Fernan/LEEME.md). La pieza Fernan12 conserva la huella 0571 y se apoya en el cuerpo de Cubierta571 de Geometría.
+
+## El hastial y el pretil de Alfonso VI
+
+[Comparar el lateral del número 1 en Blender](Alfonso/Comparar.html) · [Inventario, límites de la restitución y pruebas del plano 10](Alfonso/LEEME.md) · [Observaciones del pavimento de Barbacana](Alfonso/Indice.csv).
+
+El hastial forma parte del modelo de Alfonso VI en Geometría. Curva y Peana son lotes de mobiliario de esta carpeta. No se incorporan ni una colisión aérea en el rellano ni una réplica del bronce de 2024. Las fotos externas de consulta quedan fuera de los archivos.
+
+En la [prueba del comparador](Alfonso/Navegador.json) se recorren las dos vistas en pantalla de escritorio y móvil. El [inventario de imágenes](Inventario_Imagenes.json) identifica por SHA-256 las 14 imágenes empaquetadas en los 39 archivos de Blender de la carpeta y sus subcarpetas.
+
+## Pavimentos de las dos plazas
+
+[Piedra de la Cárcel, T02](Pavimentos/LEEME.md#la-explanada-de-la-cárcel-en-el-trigo) · [Comparador en navegador](Pavimentos/Comparar.html) · [Captura del Trigo](Pavimentos/Vistas/Plaza_B.jpg). Dos vistas en direcciones opuestas sirven para estimar la cenefa de la calzada y las fajas que enmarcan los paños de piedra menuda. El estudio conserva íntegra la superficie navegable de 138,616 m².
+
+[Obras y contraste de fechas](Pavimentos/LEEME.md) · [Cronología de observaciones](Pavimentos/Cronologia.csv). El anuncio de licitación de diciembre de 2025 y la noticia del inicio de trabajos de febrero de 2026 muestran la misma imagen de la escalera del quiosco. No documentan el resultado final.

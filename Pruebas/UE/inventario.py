@@ -56,7 +56,7 @@ for f in mallas:
     previas=f.get('sobre_parte',apoyos.get(parte,[]))
     assert not set(elimina)&previstas
     previstas.update(elimina)
-    if parte>=2100 or parte in (394,2009):
+    if parte>=2100 or parte in (394,2009,2010):
         assert sha(raiz/p.with_suffix('.json'))==f['ficha_sha256'],p.with_suffix('.json')
         if f.get('mobiliario'): assert sha(raiz/f['mobiliario'])==f['mobiliario_sha256'],f['mobiliario']
     txt='[Selección de cubiertas](../../Arte/Geometria/Techos/partes.json)' if parte==2001 else ids(elimina)
@@ -88,7 +88,7 @@ for p in plaza:
     assert sha(raiz/'Arte/Plaza/Texturas.json')==uv['texturas_sha256']
     assert uv['material']=='M_Adoquin_'+p['id']
 L.extend(['','En P01 y P05 la [tesela de la plaza](Adoquin.json) sigue la superficie de 390,875 m² de los dos sectores. Se emplean dos normales de escala propia, una sola textura de color y rugosidad, y 10 mm de separación visual sobre la rasante.'])
-for p in (m['elementos'][0] for m in firmes if m['elementos'][0]['id'] not in ('T01','P01','P05','ES01','J01','LF02','BA01','BA02')):
+for p in (m['elementos'][0] for m in firmes if m['elementos'][0]['id'] not in ('T01','T02','P01','P05','ES01','J01','LF02','BA01','BA02')):
     nom=p['uv']['material'].removeprefix('M_Adoquin_')
     assert nom in ('Losa','Azogue','Plaza')
     assert p['uv']['texturas_sha256']==sha(raiz/'Arte/Luz/Calzadas'/(nom+'.json'))
@@ -96,13 +96,27 @@ for p in (m['elementos'][0] for m in firmes if m['elementos'][0]['id'] not in ('
 lf02=next(p['elementos'][0] for p in firmes if p['elementos'][0]['id']=='LF02')
 assert lf02['uv']['texturas_sha256']==sha(raiz/'Arte/Precision/Fueros/Tono/Texturas.json')
 assert lf02['uv']['material']=='M_Tono_LF02' and lf02['uv']['desvanecer_m']==.55
-for codigo,ruta,d in (('BA01','Arte/Calzada/Texturas.json',.58),('BA02','Arte/Precision/Fueros/Tono/Texturas.json',.28)):
+for codigo,ruta,d in (('BA01','Arte/Calzada/Adoquin/Texturas.json',.58),('BA02','Arte/Precision/Fueros/Tono/Texturas.json',.28)):
     tramo=next(p['elementos'][0] for p in firmes if p['elementos'][0]['id']==codigo)
     assert tramo['uv']['texturas_sha256']==sha(raiz/ruta) and tramo['uv']['desvanecer_m']==d
-L.extend(['','En LF02 y BA02 se insinúa un tono intermedio de grano fino. En BA01 se presenta el asfalto de la Barbacana. Las máscaras de color se desvanecen respectivamente en los últimos 55, 28 y 58 cm. No se añaden juntas, huellas de colisión ni cambios de sonido.'])
+ba01=next(p['elementos'][0]['uv'] for p in firmes if p['elementos'][0]['id']=='BA01')
+assert ba01['material']=='M_Adoquin_BA01' and ba01['eje_sha256']==sha(raiz/'Arte/Calzada/Adoquin/Hiladas.json')
+assert ba01['asfalto']['material']=='M_Calzada' and ba01['asfalto']['texturas_sha256']==sha(raiz/'Arte/Calzada/Texturas.json')
+t02=next(p['elementos'][0]['uv'] for p in firmes if p['elementos'][0]['id']=='T02')
+assert t02['material']=='M_Losas_T02' and t02['texturas_sha256']==sha(raiz/'Arte/Referencias/Pavimentos/Texturas.json')
+castillo=next(p for p in mallas if p['parte']==540)
+assert {'Sillería · Regidor','Mampostería · Castillo'}<=set(castillo['materiales'])
+L.extend(['','El [paño T02](Carcel.json) usa una sola proyección de 24 × 12 m frente a la Cárcel. '
+          'Los sectores LF02 y BA02 mantienen el tono intermedio de grano fino. En BA01 se ensaya un '
+          '[adoquín oscuro](Barbacana.json) con las hiladas orientadas según el eje curvo de la calle. '
+          'La opción `-Asfalto` devuelve a BA01 el material anterior. Las transiciones de LF02, BA02 y BA01 '
+          'ocupan los 55, 28 y 58 cm finales. Se conservan las mallas físicas y el sonido de las pisadas.',
+          '', 'El [paño del Regidor](Regidor.json) mantiene el origen y la extensión de las UV de glTF. '
+          'Los [torreones del Castillo](Torreones.json) repiten la mampostería cada 4 m. '
+          'Son hipótesis de acabado sobre la geometría 0540, pendientes de cotejo en campo.'])
 es01=next(p['elementos'][0] for p in firmes if p['elementos'][0]['id']=='ES01')
 assert es01['uv']['texturas_sha256']==sha(raiz/'Arte/Subida/Frentes/Bordes/Pavimento/Texturas.json')
-L.extend(['','La [canaleta de la Subida](AtlasCanal.json) proyecta ES01 mediante UV con origen superior izquierdo. En J01, el [mantillo de ensayo](Mantillo.json) se proyecta sobre el plano dominante del talud. Ambos siguen la malla de origen a 10 mm de la rasante y carecen de colisión. J01 se excluye del registro de pisadas sobre adoquín.'])
+L.extend(['','La [canaleta de la Subida](AtlasCanal.json) proyecta ES01 mediante UV con origen superior izquierdo. En J01, el [mantillo de ensayo](Mantillo.json) se proyecta sobre el plano dominante del talud. El mantillo sigue la malla de origen a 10 mm y ES01 a 0,5 mm de la rasante y carecen de colisión. J01 se excluye del registro de pisadas sobre adoquín.'])
 L.extend(['','El resto de sectores emplea las [tres familias de pavimento de Three](Calzadas.json) a 10 mm de la rasante. En LF01 la banda sigue el eje de 98 estaciones de Los Fueros. Se conserva un color por vértice para equipos sin estos mapas. La colisión sigue el terreno. El despiece es una hipótesis de estudio.','',
           'El [inventario completo](../../Content/Datos/Ensayos.json) contiene las procedencias, las cajas espaciales y las huellas SHA-256. El [registro de pruebas](resultados.txt) permite comprobar el lector C++ y el resto de datos del cliente.','',
           'SHA-256 de la superficie de 2025','',f"`{ficha['suelo_sha256']}`",'','SHA-256 de VIS1','',f"`{ficha['sha256']}`",''])

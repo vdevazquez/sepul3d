@@ -50,8 +50,8 @@ with sync_playwright() as pw:
     p.locator('#pave').uncheck()
     p.locator('#portales').check()
     results['direcciones']=p.locator('#portal option').count()
-    assert results['direcciones']==70 and p.evaluate('data.portales.filter(q=>q.placa_x).length===6')
-    for via,camara,etiqueta in [('PZ TRIGO 1','C76','Trigo1'),('CL BARBACANA 9','C89','Barbacana9')]:
+    assert results['direcciones']==72 and p.evaluate('data.portales.filter(q=>q.placa_x).length===8')
+    for via,camara,etiqueta in [('PZ TRIGO 1','C76','Trigo1'),('PZ ESPAÑA 1','C108','Espana1'),('CL BARBACANA 9','C89','Barbacana9')]:
         p.locator('#portal').select_option(label=via)
         assert 'Placa de ensayo' in p.locator('#datoPortal').inner_text()
         assert camara in p.locator('#views').inner_text()
@@ -84,13 +84,13 @@ with sync_playwright() as pw:
     assert p.locator('#pictureTitle').inner_text().startswith('C48')
     p.keyboard.press('Escape')
     assert not p.locator('#preview').is_visible()
-    assert {'0551','perfil_2','0583','0591','fueros','levante','encaje'} <= set(results['recortes'])
+    assert {'0551','perfil_2','0583','0591','fueros','levante','encaje','0571','0556','0762'} <= set(results['recortes'])
     p.locator('#select').select_option('F0540-00-010')
     p.locator('#views button').first.click()
     p.wait_for_function('document.querySelector("#shot").naturalWidth>0',timeout=5000)
     p.screenshot(path=str(root/'Capturas/Atlas_Castillo.png'))
     p.locator('#exit').click()
-    for target,code,short in [('F0488-00-004','C90','Ladera488'),('F0489-00-004','C90','Ladera489'),('F0490-00-006','C91','Ladera490'),('F0490-00-005','C92','LaderaOriente'),('F0396-00-004','C93','Levante'),('F0810-00-005','C86','Muro'),('F0585-00-000','C87','Esquina'),('F0809-00-000','C88','Doce'),('F0584-00-003','C89','Nueve'),('F0531-00-003','C83','Cierre'),('F0542-00-029','C84','Tramo29'),('F0542-00-032','C85','Bajante'),('F0585-00-005','C66','Remate'),('F0815-00-005','C65','Terraza'),('F0491-00-002','C69','Bajada'),('F0556-00-006','C67','Alfonso'),('F0542-00-030','C73','Encuentro'),('F0551-00-001','C76','Ayuntamiento'),('F0537-00-002','C77','Ala537'),('F0506-00-005','C78','Eulogio'),('F0527-00-002','C80','Fernan5')]:
+    for target,code,short in [('F0540-00-010','C108','PortadaUno'),('F0542-00-029','C109','NombreTrigo'),('F0556-00-005','C99','Hastial'),('F0539-00-009','C100','Reloj25'),('F0540-00-010','C101','Reloj16'),('F0540-00-010','C102','Reloj18'),('F0571-00-006','C94','Testero12'),('F0556-00-006','C95','Umbral'),('F0396-00-000','C96','Poniente'),('F0571-00-006','C97','Pretil12'),('F0582-00-000','C98','Cruce12'),('F0488-00-004','C90','Ladera488'),('F0489-00-004','C90','Ladera489'),('F0490-00-006','C91','Ladera490'),('F0490-00-005','C92','LaderaOriente'),('F0396-00-004','C93','Levante'),('F0810-00-005','C86','Muro'),('F0585-00-000','C87','Esquina'),('F0809-00-000','C88','Doce'),('F0584-00-003','C89','Nueve'),('F0531-00-003','C83','Cierre'),('F0542-00-029','C84','Tramo29'),('F0542-00-032','C85','Bajante'),('F0585-00-005','C66','Remate'),('F0815-00-005','C65','Terraza'),('F0491-00-002','C69','Bajada'),('F0556-00-006','C67','Alfonso'),('F0542-00-030','C73','Encuentro'),('F0551-00-001','C76','Ayuntamiento'),('F0537-00-002','C77','Ala537'),('F0506-00-005','C78','Eulogio'),('F0527-00-002','C80','Fernan5')]:
         p.locator('#select').select_option(target)
         p.locator('#views button').filter(has_text=code).click()
         p.wait_for_function('document.querySelector("#shot").naturalWidth>0',timeout=8000)
@@ -131,8 +131,8 @@ with sync_playwright() as pw:
     p.locator('#pave').uncheck()
     p.locator('#portales').check()
     results['direcciones']=p.locator('#portal option').count()
-    assert results['direcciones']==70 and p.evaluate('data.portales.filter(q=>q.placa_x).length===6')
-    for via,camara,etiqueta in [('PZ TRIGO 1','C76','Trigo1'),('CL BARBACANA 9','C89','Barbacana9')]:
+    assert results['direcciones']==72 and p.evaluate('data.portales.filter(q=>q.placa_x).length===8')
+    for via,camara,etiqueta in [('PZ TRIGO 1','C76','Trigo1'),('PZ ESPAÑA 1','C108','Espana1'),('CL BARBACANA 9','C89','Barbacana9')]:
         p.locator('#portal').select_option(label=via)
         assert 'Placa de ensayo' in p.locator('#datoPortal').inner_text()
         assert camara in p.locator('#views').inner_text()
@@ -151,6 +151,36 @@ with sync_playwright() as pw:
     p.wait_for_function('document.querySelector("#shot").naturalWidth===960',timeout=5000)
     assert p.evaluate('document.querySelector("#preview").scrollWidth<=390')
     p.screenshot(path=str(root/'Capturas/Atlas_C48_movil.png'))
+    p.locator('#exit').click()
+    # Galería independiente de la arista. La cámara C103 mira al pretil y
+    # puede quedar fuera de las mejores lecturas de cualquier fachada.
+    results['galeria']=p.locator('#gallery option').count()
+    assert results['galeria']==results['camaras']
+    p.locator('#gallery').select_option('C103')
+    p.locator('#openGallery').click()
+    def imagen(codigo):
+        p.wait_for_function('''k=>{const el=document.querySelector("#shot")
+          return el.complete && el.naturalWidth>0 && el.currentSrc.endsWith('/Piloto_'+k+'.png')}''',arg=codigo,timeout=5000)
+        assert p.locator('#pictureTitle').inner_text().startswith(codigo)
+        assert p.evaluate('document.querySelector("#preview").scrollWidth<=390')
+    imagen('C103')
+    assert not p.locator('#mark').is_visible()
+    assert not p.locator('#area').is_visible()
+    p.locator('#camset button').last.click()
+    imagen('C104')
+    ultimo=p.locator('#gallery option').last.get_attribute('value')
+    for indice in range(105,int(ultimo[1:])+1):
+        p.keyboard.press('ArrowRight')
+        imagen('C'+str(indice))
+    p.screenshot(path=str(root/'Capturas/Atlas_Galeria_movil.png'))
+    p.keyboard.press('ArrowRight')
+    imagen('C01')
+    p.keyboard.press('ArrowLeft')
+    imagen(ultimo)
+    p.keyboard.press('Escape')
+    p.locator('#views button').first.click()
+    assert p.locator('#mark').is_visible()
+    imagen('C48')
     p.locator('#exit').click()
     results['chromium']=chrome.version
     chrome.close()

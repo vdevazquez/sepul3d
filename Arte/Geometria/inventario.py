@@ -185,6 +185,11 @@ for i,(floors,rings) in enumerate(v):
                 h=next(h for h,row in enumerate(ri) if row[-1]==street)
                 u=Point((5.81,73.61) if j==4 else (-7.24,80.30)) if i==591 else rd[h].interpolate(rd[h].project(a))
                 match=(h,u)
+            if manual and (i,j)==(556,4):
+                # Banda alta del hastial exterior sobre la cubierta 0554. El pie
+                # queda oculto por el edificio contiguo. C99 en el eje de Alfonso VI.
+                h=next(h for h,row in enumerate(ri) if row[-1]=='32451179')
+                match=(h,Point(26.53,71.29))
             if manual and (i,j)==(537,2):
                 # Banda alta del Teatro. La visibilidad es vertical sobre el 0533.
                 # La posible medianera inferior se conserva en colindantes_aparentes.
@@ -205,7 +210,8 @@ for i,(floors,rings) in enumerate(v):
             if not match:continue
             prio=next((key for key,dist in [('Inicio',15),('Subida',12),('Enlace',10),('Museo',16),('Plaza',23)] if sections[key].distance(a)<dist),'resto')
             if manual and i in [395,396,506,507,527]:prio='Subida'
-            if manual and i==539:prio='Inicio'
+            if manual and i in (539,556):prio='Inicio'
+            if manual and i==571:prio='Museo'
             if manual and i in [488,489,490,491,492,493]:prio='Enlace'
             if manual and (plaza or (i,j) in nuevos_plaza) and prio=='resto':prio='Plaza'
             details=manual or ['pendiente']*5+['','','','faltan levantamiento y contraste lateral']
@@ -217,7 +223,7 @@ for i,(floors,rings) in enumerate(v):
             front.append([key,part(i),prio,n or 'vía sin nombre',oid,credit,lic,round(bearing,2),round(L,3),round(ht(*A),3),round(ht(*B),3),floors,*details,state,*[round(ht25(*point),3) if ht25(*point) is not None else '' for point in (A,B)]])
             if prio!='resto':
                 shots.append([key,part(i),prio,n,round2(437250+A[0]),round2(4572050+A[1]),round2(437250+B[0]),round2(4572050+B[1]),round2(437250+u.x),round2(4572050+u.y),round2((ht25(u.x,u.y) or ht(u.x,u.y))+1.65),round((math.degrees(math.atan2(x-u.x,y-u.y))+360)%360,2),
-                    'frontal, dos oblicuas, cota de calle baja frente al farol, altura del brazo y sección del acceso al paso inferior' if key=='F0491-00-002' else 'frontal y dos oblicuas desde vía pública, una ida y una vuelta, rasante, huecos, alero y redes','comprobar itinerario y seguridad in situ','pendiente'])
+                    'frontal, dos oblicuas, cota de calle baja frente al farol, altura del brazo y sección del acceso al paso inferior' if key=='F0491-00-002' else 'escarpe de la cubierta vecina, perfil alto del hastial, apoyo de balcones y lectura lateral desde Alfonso VI' if key in ['F0556-00-004','F0556-00-005'] else 'frontal y dos oblicuas desde vía pública, una ida y una vuelta, rasante, huecos, alero y redes','comprobar itinerario y seguridad in situ','pendiente'])
             if manual:acount+=1
 assert acount==len(special)
 table('Tramos_DGC','id|parte|anillo|indice_arista|local_X0|local_Y0|local_X1|local_Y1|ancho_m|azimut_exterior_grados|cota_MDT_m|clasificacion|colindantes_aparentes',edges)

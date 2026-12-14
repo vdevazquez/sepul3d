@@ -33,7 +33,8 @@ const out={criterio:'Comparación con los parámetros guardados en Blender. Altu
  distancias_m:[1,2,4,8,16,32,64],por_distancia:25,numero:salida.length,controles:salida.reduce((t,r)=>t+r.pruebas,0),
  maxima_posicion_mm:maxima(salida.map(r=>r.error_ojo_mm)),maximo_px:maxima(salida.map(r=>r.error_max_px)),camaras:salida}
 console.log(out.numero,out.controles,out.maxima_posicion_mm,out.maximo_px,salida.filter(o=>o.error_ojo_mm>.1||o.error_max_px>.1).slice(0,5))
-assert.equal(out.numero,90)
+assert(out.numero>=95)
+assert.deepEqual(vistas.map(v=>v.id).sort(),Object.keys(opticas).filter(k=>!['C17','C48','C76'].includes(k)).sort())
 assert(out.maxima_posicion_mm<.1&&out.maximo_px<.2)
 if(process.argv.includes('--guardar'))writeFileSync(new URL('Camaras.json',import.meta.url),JSON.stringify(out,null,2)+'\n')
 

@@ -2,7 +2,7 @@
 // Perfil de Los Fueros en EPSG:25830, origen 437250, 4572050, 900.
 // Huellas derivadas de Catastro 40227, sin carácter oficial.
 // Perfil.json SHA-256 c5df96b833e1c730c74ee2b0fc4f26e57687a30d95f8b76a7049958ae2699684
-inline constexpr int Plano=8;
+inline constexpr int Plano=10;
 inline constexpr int PrimerPretil=6;
 inline constexpr P Pretil[]={
     P{-4443.94040000,-2143.68650000,0.},

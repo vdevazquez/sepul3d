@@ -1,28 +1,27 @@
 ﻿via;id;estado;clasificacion;eje_candidato;portal_DGC_proximo;vistas;primera_muestra_m;ultima_muestra_m;vista_max;porcentaje_max;vista_max_neutro;porcentaje_max_neutro
 Barbacana;F0817-00-001;pendiente;candidato;Calle de la Barbacana;;35;0.0;62.0;BV214;41.6597;;0.0
-Barbacana;F0540-00-009;pendiente;candidato;Calle de la Barbacana;;17;0.0;34.0;BV208;32.7569;;0.0
+Barbacana;F0540-00-009;pendiente;candidato;Calle de la Barbacana;;17;0.0;34.0;BV208;32.8316;;0.0
 Barbacana;F0537-00-003;pendiente;candidato;Calle de la Barbacana;;13;0.0;24.0;BI223;20.1476;;0.0
 Barbacana;F0809-00-002;pendiente;candidato;Calle de la Barbacana;;6;86.0;94.8151;BV292;17.1493;;0.0
 Barbacana;F0532-00-000;pendiente;candidato;Calle de la Barbacana;CL BARBACANA 5;21;52.0;92.0;BV256;11.9167;;0.0
 Barbacana;F0539-00-008;pendiente;candidato;Calle de la Barbacana;;10;12.0;30.0;BV216;9.9861;;0.0
 Barbacana;F0809-00-001;pendiente;candidato;Calle de la Barbacana;;6;86.0;94.8151;BV288;8.8125;;0.0
 Barbacana;F0583-00-005;fuera del registro;posible medianera;;;19;48.0;84.0;BI285;4.7031;BI285;4.7031
-Barbacana;F0554-00-005;pendiente;candidato;Calle de Alfonso VI;;10;78.0;94.8151;BI297;3.9635;BI297;3.9635
+Barbacana;F0554-00-005;pendiente;candidato;Calle de Alfonso VI;;10;78.0;94.8151;BI297;3.9201;BI297;3.9201
 Barbacana;F0585-00-000;pendiente;candidato;Calle de la Barbacana;;26;40.0;94.8151;BI271;3.4427;;0.0
-Barbacana;F0838-00-000;pendiente;candidato;vía sin nombre;;7;84.0;94.8151;BI297;3.0972;BI297;3.0972
 Barbacana;F0815-00-004;pendiente;candidato;Calle de la Barbacana;;30;0.0;64.0;BI213;3.026;;0.0
-Barbacana;F0556-00-005;pendiente;candidato;Calle de Alfonso VI;;10;78.0;94.8151;BI279;2.875;;0.0
-Barbacana;F0837-00-001;pendiente;candidato;Calle de la Barbacana;;3;90.0;94.0;BI295;2.7153;BI295;2.7153
+Barbacana;F0838-00-000;pendiente;candidato;vía sin nombre;;7;84.0;94.8151;BI297;2.6979;BI297;2.6979
+Barbacana;F0837-00-001;pendiente;candidato;Calle de la Barbacana;;3;90.0;94.0;BI295;2.4167;BI295;2.4167
 Barbacana;F0539-00-007;pendiente;candidato;Calle de la Barbacana;;4;14.0;20.0;BV216;2.2205;;0.0
 Barbacana;F0585-00-002;pendiente;candidato;Calle de Fernán González;;22;26.0;68.0;BI269;1.3229;;0.0
 Barbacana;F0837-00-000;pendiente;candidato;vía sin nombre;;1;94.0;94.0;BI295;0.8003;BI295;0.8003
-Barbacana;F0554-00-003;pendiente;candidato;Calle de Alfonso VI;;4;82.0;88.0;BI285;0.309;BI285;0.309
 Barbacana;F0526-00-006;pendiente;candidato;Calle de Fernán González;;2;94.0;94.8151;BV298;0.3056;BV298;0.3056
+Barbacana;F0554-00-003;pendiente;candidato;Calle de Alfonso VI;;4;82.0;88.0;BI285;0.2188;BI285;0.2188
 Barbacana;F0583-00-008;pendiente;candidato;Calle de Fernán González;;14;52.0;78.0;BI277;0.217;;0.0
 Barbacana;F0770-00-003;pendiente;candidato;Calle Lope Tablada de Diego;;4;0.0;6.0;BV202;0.2101;BV202;0.2101
-Barbacana;F0555-00-003;fuera del registro;posible medianera;;;8;78.0;94.8151;BI281;0.2049;BI281;0.2049
-Barbacana;F0554-00-004;pendiente;candidato;Calle de Alfonso VI;;4;82.0;88.0;BI283;0.1892;BI283;0.1892
+Barbacana;F0555-00-003;fuera del registro;posible medianera;;;5;78.0;86.0;BI281;0.1771;BI281;0.1771
 Barbacana;F0582-00-004;fuera del registro;sin eje visible en planta;;;5;54.0;62.0;BI255;0.1545;BI255;0.1545
+Barbacana;F0554-00-004;pendiente;candidato;Calle de Alfonso VI;CL ALFONSO VI 1;4;82.0;88.0;BI283;0.151;BI283;0.151
 Barbacana;F0771-00-003;pendiente;candidato;Calle Lope Tablada de Diego;;1;0.0;0.0;BV202;0.1424;BV202;0.1424
 Barbacana;F0585-00-003;pendiente;candidato;Calle de Fernán González;;2;94.0;94.8151;BV298;0.1163;;0.0
 Barbacana;F0536-00-003;fuera del registro;sin eje visible en planta;;;9;64.0;92.0;BV266;0.0833;BV266;0.0833
@@ -34,7 +33,7 @@ Barbacana;F0770-00-002;fuera del registro;sin eje visible en planta;;;1;6.0;6.0;
 Barbacana;F0761-00-001;fuera del registro;posible medianera;;;1;4.0;4.0;BV206;0.0312;BV206;0.0312
 Barbacana;F0817-00-000;aproximado;candidato;Plaza de España;PZ ESPAÑA 2;9;0.0;20.0;BI203;36.0694;;0.0
 Barbacana;F0814-00-003;aproximado;candidato;Calle de la Barbacana;CL BARBACANA 4;38;0.0;70.0;BI225;35.1163;;0.0
-Barbacana;F0556-00-006;aproximado;candidato;Calle del Vado;;15;68.0;94.8151;BI297;34.3785;;0.0
+Barbacana;F0556-00-006;aproximado;candidato;Calle del Vado;;15;68.0;94.8151;BI297;34.5625;;0.0
 Barbacana;F0584-00-003;aproximado;candidato;Calle de la Barbacana;;31;36.0;94.8151;BV298;34.3559;;0.0
 Barbacana;F0813-00-000;aproximado;candidato;Calle de la Barbacana;CL BARBACANA 6;44;0.0;86.0;BV246;30.934;;0.0
 Barbacana;F0533-00-004;aproximado;candidato;Calle de la Barbacana;CL BARBACANA 3;39;20.0;90.0;BV246;26.5608;;0.0
@@ -57,6 +56,7 @@ Barbacana;F0583-00-004;aproximado;candidato;Calle de los Santos Justo y Pastor;;
 Barbacana;F0751-00-003;aproximado;candidato;Plaza de España;;18;0.0;34.0;BV202;6.7812;;0.0
 Barbacana;F0590-00-001;aproximado;candidato;Calle del Vado;;17;56.0;88.0;BI287;4.2726;;0.0
 Barbacana;F0591-00-004;aproximado;candidato;Calle de los Santos Justo y Pastor;;16;56.0;86.0;BI287;2.9705;;0.0
+Barbacana;F0556-00-005;aproximado;candidato;Calle de Alfonso VI;;10;78.0;94.8151;BI279;2.559;;0.0
 Barbacana;F0551-00-001;aproximado;candidato;Plaza del Trigo;PZ TRIGO 1;3;0.0;4.0;BV202;2.5347;;0.0
 Barbacana;F0748-00-003;aproximado;candidato;Plaza de España;PZ TRIGO 8;5;0.0;8.0;BV202;2.2986;;0.0
 Barbacana;F0748-00-002;aproximado;candidato;Plaza de España;;5;0.0;8.0;BV202;2.0;;0.0
@@ -68,10 +68,11 @@ Barbacana;F0756-00-004;aproximado;candidato;Plaza de España;PZ ESPAÑA 21;4;0.0
 Barbacana;F0752-00-001;aproximado;candidato;Plaza de España;PZ ESPAÑA 23;9;0.0;26.0;BV204;1.1545;BV206;0.0295
 Barbacana;F0804-00-001;aproximado;candidato;Plaza de España;;2;4.0;6.0;BV208;0.7639;BV208;0.0017
 Barbacana;F0751-00-002;aproximado;candidato;Plaza de España;;15;0.0;28.0;BV202;0.7622;;0.0
-Barbacana;F0762-00-002;aproximado;candidato;Calle Lope Tablada de Diego;;4;0.0;6.0;BV204;0.3819;;0.0
+Barbacana;F0762-00-002;aproximado;candidato;Calle Lope Tablada de Diego;;4;0.0;6.0;BV202;0.3646;;0.0
 Barbacana;F0552-00-000;aproximado;candidato;vía sin nombre;PZ TRIGO 9;3;0.0;4.0;BV206;0.2604;;0.0
 Barbacana;F0747-00-001;aproximado;candidato;Plaza de España;;3;0.0;4.0;BV202;0.184;;0.0
 Barbacana;F0542-00-029;aproximado;candidato;Plaza de España;;3;0.0;4.0;BV202;0.1823;;0.0
+Barbacana;F0556-00-004;aproximado;candidato;Calle de Alfonso VI;;5;78.0;90.0;BI279;0.1667;;0.0
 Barbacana;F0759-00-001;aproximado;candidato;Plaza de España;;4;0.0;6.0;BV204;0.1354;;0.0
 Barbacana;F0805-00-001;aproximado;candidato;Plaza de España;;1;6.0;6.0;BV208;0.0677;;0.0
 Barbacana;F0758-00-001;aproximado;candidato;Plaza de España;PZ ESPAÑA 19;2;4.0;6.0;BV206;0.0503;;0.0
@@ -167,13 +168,12 @@ Enlace;F0490-00-006;aproximado;candidato;Calle de Los Fueros;;4;2.0;8.0;EI101;0.
 Enlace;F0750-00-001;aproximado;candidato;Plaza de España;;3;0.0;4.0;EV100;0.2066;;0.0
 Enlace;F0542-00-030;aproximado;candidato;Plaza de España;PZ TRIGO 7;1;2.0;2.0;EV100;0.0625;;0.0
 Inicio;F0817-00-001;pendiente;candidato;Calle de la Barbacana;;43;42.0;120.0;IV396;41.7188;;0.0
-Inicio;F0540-00-009;pendiente;candidato;Calle de la Barbacana;;17;56.0;90.0;IV390;33.1163;;0.0
+Inicio;F0540-00-009;pendiente;candidato;Calle de la Barbacana;;17;56.0;90.0;IV390;33.1719;;0.0
 Inicio;F0809-00-002;pendiente;candidato;Calle de la Barbacana;;18;144.0;178.0;IV482;30.7517;;0.0
 Inicio;F0537-00-003;pendiente;candidato;Calle de la Barbacana;;13;58.0;82.0;II405;18.8299;;0.0
 Inicio;F0549-00-001;pendiente;candidato;Plaza del Trigo;;3;0.0;4.0;II325;13.3455;;0.0
 Inicio;F0532-00-000;pendiente;candidato;Calle de la Barbacana;CL BARBACANA 5;25;110.0;164.0;IV438;10.6927;;0.0
 Inicio;F0539-00-008;pendiente;candidato;Calle de la Barbacana;;11;68.0;88.0;IV396;10.3247;;0.0
-Inicio;F0586-00-041;pendiente;candidato;Calle de los Santos Justo y Pastor;;7;176.0;187.0212;II509;9.5573;;0.0
 Inicio;F0582-00-000;pendiente;candidato;vía sin nombre;;5;180.0;187.0212;IV512;9.4271;IV512;9.4271
 Inicio;F0582-00-001;pendiente;candidato;Calle de los Santos Justo y Pastor;;15;154.0;187.0212;IV506;7.3906;IV506;7.3906
 Inicio;F0809-00-001;pendiente;candidato;Calle de la Barbacana;;12;144.0;166.0;IV470;7.1354;;0.0
@@ -182,50 +182,47 @@ Inicio;F0541-00-000;fuera del registro;posible medianera;;;1;0.0;0.0;II325;5.911
 Inicio;F0560-00-004;pendiente;candidato;vía sin nombre;;11;168.0;187.0212;II513;4.2465;II513;4.2465
 Inicio;F0815-00-004;pendiente;candidato;Calle de la Barbacana;;30;52.0;120.0;IV404;4.224;;0.0
 Inicio;F0559-00-007;pendiente;candidato;vía sin nombre;;11;150.0;187.0212;II513;3.9601;II513;3.9601
-Inicio;F0554-00-005;pendiente;candidato;Calle de Alfonso VI;;7;136.0;148.0;II473;3.8889;II473;3.8889
+Inicio;F0554-00-005;pendiente;candidato;Calle de Alfonso VI;;7;136.0;148.0;II473;3.8524;II473;3.8524
 Inicio;F0585-00-000;pendiente;candidato;Calle de la Barbacana;;29;92.0;160.0;II451;3.6493;;0.0
 Inicio;F0583-00-001;fuera del registro;sin eje visible en planta;;;7;176.0;187.0212;IV502;3.0087;IV502;3.0087
-Inicio;F0556-00-005;pendiente;candidato;Calle de Alfonso VI;;8;134.0;148.0;II461;2.8333;;0.0
 Inicio;F0372-00-005;pendiente;candidato;Calle del Conde de Sepúlveda;;3;0.0;4.0;IV328;2.7535;IV328;2.7535
-Inicio;F0837-00-001;pendiente;candidato;Calle de la Barbacana;;6;146.0;166.0;IV486;2.6267;IV486;2.6267
+Inicio;F0837-00-001;pendiente;candidato;Calle de la Barbacana;;6;146.0;166.0;IV486;2.5312;IV486;2.5312
 Inicio;F0543-00-005;pendiente;candidato;Plaza del Trigo;;10;0.0;18.0;IV332;2.4965;;0.0
 Inicio;F0559-00-006;fuera del registro;posible medianera;;;10;168.0;187.0212;II513;2.4722;II513;2.4722
-Inicio;F0838-00-000;pendiente;candidato;vía sin nombre;;4;142.0;148.0;II471;2.0035;II471;2.0035
-Inicio;F0837-00-000;pendiente;candidato;vía sin nombre;;5;158.0;166.0;IV484;1.8993;IV484;1.8993
+Inicio;F0837-00-000;pendiente;candidato;vía sin nombre;;5;158.0;166.0;IV484;1.8576;IV484;1.8576
 Inicio;F0539-00-007;pendiente;candidato;Calle de la Barbacana;;4;72.0;78.0;IV398;1.7882;;0.0
 Inicio;F0810-00-000;fuera del registro;posible medianera;;;9;156.0;172.0;IV492;1.7465;IV492;1.7465
-Inicio;F0571-00-006;pendiente;candidato;vía sin nombre;;5;162.0;170.0;II495;1.6458;II495;1.6458
+Inicio;F0838-00-000;pendiente;candidato;vía sin nombre;;4;142.0;148.0;II471;1.3854;II471;1.3854
+Inicio;F0571-00-004;pendiente;candidato;vía sin nombre;;11;152.0;172.0;II495;1.2899;;0.0
 Inicio;F0559-00-008;pendiente;candidato;vía sin nombre;;10;150.0;187.0212;II511;1.2656;II511;1.2656
 Inicio;F0551-00-000;pendiente;candidato;Plaza del Trigo;;16;0.0;56.0;IV352;1.0868;;0.0
-Inicio;F0571-00-004;pendiente;candidato;vía sin nombre;;11;152.0;172.0;II495;1.0312;II495;1.0312
 Inicio;F0543-00-004;pendiente;candidato;Plaza del Trigo;;11;0.0;26.0;IV334;1.026;;0.0
 Inicio;F0585-00-002;pendiente;candidato;Calle de Fernán González;;20;84.0;126.0;II449;0.9948;;0.0
 Inicio;F0570-00-003;pendiente;candidato;vía sin nombre;;5;176.0;184.0;II509;0.9514;;0.0
 Inicio;F0837-00-005;pendiente;candidato;vía sin nombre;;4;158.0;164.0;IV484;0.8003;IV484;0.8003
 Inicio;F0524-00-004;pendiente;candidato;vía sin nombre;;2;186.0;187.0212;IV514;0.6441;IV514;0.6441
 Inicio;F0560-00-003;pendiente;candidato;vía sin nombre;;10;170.0;187.0212;II513;0.5434;II513;0.5434
-Inicio;F0571-00-005;pendiente;candidato;vía sin nombre;;6;160.0;170.0;II495;0.5017;II495;0.5017
-Inicio;F0554-00-003;pendiente;candidato;Calle de Alfonso VI;;5;140.0;148.0;II465;0.3733;II465;0.3733
 Inicio;F0582-00-003;fuera del registro;posible medianera;;;2;186.0;187.0212;IV514;0.3403;IV514;0.3403
 Inicio;F0565-00-004;pendiente;candidato;Calle de los Santos Justo y Pastor;;3;184.0;187.0212;II513;0.3247;II513;0.3247
 Inicio;F0570-00-002;pendiente;candidato;vía sin nombre;;6;176.0;186.0;II509;0.3056;;0.0
 Inicio;F0526-00-006;pendiente;candidato;Calle de Fernán González;;2;152.0;154.0;IV478;0.2743;IV478;0.2743
+Inicio;F0554-00-003;pendiente;candidato;Calle de Alfonso VI;;5;140.0;148.0;II465;0.2674;II465;0.2674
 Inicio;F0370-00-002;pendiente;candidato;Calle del Conde de Sepúlveda;;5;0.0;8.0;IV326;0.2535;IV326;0.2535
-Inicio;F0555-00-003;fuera del registro;posible medianera;;;7;136.0;148.0;II461;0.2257;II461;0.2257
 Inicio;F0583-00-008;pendiente;candidato;Calle de Fernán González;;15;108.0;136.0;II457;0.2135;;0.0
 Inicio;F0543-00-006;pendiente;candidato;Calle de Los Fueros;PZ TRIGO 5;2;2.0;4.0;IV328;0.2118;;0.0
 Inicio;F0369-00-005;fuera del registro;posible medianera;;;3;0.0;4.0;IV326;0.2031;IV326;0.2031
 Inicio;F0770-00-003;pendiente;candidato;Calle Lope Tablada de Diego;;1;62.0;62.0;IV388;0.1944;IV388;0.1944
+Inicio;F0555-00-003;fuera del registro;posible medianera;;;4;136.0;142.0;II461;0.1927;II461;0.1927
 Inicio;F0559-00-009;fuera del registro;posible medianera;;;6;176.0;186.0;II505;0.1771;II505;0.1771
 Inicio;F0586-00-001;pendiente;candidato;Calle de los Santos Justo y Pastor;;8;174.0;187.0212;II513;0.1597;;0.0
-Inicio;F0554-00-004;pendiente;candidato;Calle de Alfonso VI;;3;140.0;144.0;II465;0.1528;II465;0.1528
 Inicio;F0582-00-004;fuera del registro;sin eje visible en planta;;;5;110.0;118.0;II437;0.1476;II437;0.1476
 Inicio;F0586-00-024;pendiente;candidato;Calle del Vado;;1;154.0;154.0;II479;0.1406;;0.0
+Inicio;F0554-00-004;pendiente;candidato;Calle de Alfonso VI;CL ALFONSO VI 1;3;140.0;144.0;II465;0.125;II465;0.125
+Inicio;F0571-00-003;pendiente;candidato;vía sin nombre;;4;156.0;172.0;II497;0.1198;;0.0
 Inicio;F0836-00-000;pendiente;candidato;vía sin nombre;;1;156.0;156.0;IV482;0.1181;IV482;0.1181
 Inicio;F0585-00-003;pendiente;candidato;Calle de Fernán González;;3;150.0;154.0;IV478;0.1111;;0.0
 Inicio;F0369-00-006;pendiente;candidato;Calle del Conde de Sepúlveda;;2;0.0;2.0;IV326;0.1076;IV326;0.1076
 Inicio;F0370-00-001;fuera del registro;posible medianera;;;4;0.0;6.0;IV326;0.0955;IV326;0.0955
-Inicio;F0571-00-003;pendiente;candidato;vía sin nombre;;4;156.0;172.0;II497;0.0885;II497;0.0885
 Inicio;F0589-00-004;pendiente;candidato;Calle del Vado;;1;154.0;154.0;II479;0.0868;II479;0.0868
 Inicio;F0590-00-000;pendiente;candidato;Calle del Vado;;6;144.0;156.0;II475;0.0868;;0.0
 Inicio;F0565-00-005;fuera del registro;posible medianera;;;4;182.0;187.0212;II511;0.0851;II511;0.0851
@@ -247,7 +244,7 @@ Inicio;F0751-00-008;pendiente;candidato;vía sin nombre;;1;0.0;0.0;II325;0.0347;
 Inicio;F0762-00-001;pendiente;candidato;Plaza de España;;1;60.0;60.0;IV386;0.0312;;0.0
 Inicio;F0591-00-004;aproximado;candidato;Calle de los Santos Justo y Pastor;;38;112.0;187.0212;II489;36.4965;;0.0
 Inicio;F0591-00-001;aproximado;candidato;Calle de los Santos Justo y Pastor;;19;150.0;187.0212;IV498;36.4253;;0.0
-Inicio;F0540-00-010;aproximado;candidato;Plaza de España;PZ ESPAÑA 1;33;24.0;82.0;II379;34.8611;;0.0
+Inicio;F0540-00-010;aproximado;candidato;Plaza de España;PZ ESPAÑA 1;33;24.0;82.0;II379;34.8594;;0.0
 Inicio;F0814-00-003;aproximado;candidato;Calle de la Barbacana;CL BARBACANA 4;39;56.0;126.0;IV420;34.7361;;0.0
 Inicio;F0817-00-000;aproximado;candidato;Plaza de España;PZ ESPAÑA 2;26;20.0;74.0;II383;34.4219;;0.0
 Inicio;F0584-00-003;aproximado;candidato;Calle de la Barbacana;;33;92.0;156.0;IV478;34.0451;;0.0
@@ -262,7 +259,7 @@ Inicio;F0585-00-005;aproximado;candidato;Calle de la Barbacana;CL BARBACANA 9;39
 Inicio;F0810-00-005;aproximado;candidato;Calle de la Barbacana;CL BARBACANA 10;46;64.0;166.0;II433;24.5191;;0.0
 Inicio;F0590-00-004;aproximado;candidato;Calle de los Santos Justo y Pastor;;9;172.0;187.0212;IV500;23.8819;;0.0
 Inicio;F0542-00-030;aproximado;candidato;Plaza de España;PZ TRIGO 7;25;0.0;52.0;IV366;23.6441;II349;0.0087
-Inicio;F0556-00-006;aproximado;candidato;Calle del Vado;;17;126.0;164.0;II475;23.5521;;0.0
+Inicio;F0556-00-006;aproximado;candidato;Calle del Vado;;17;126.0;164.0;II475;23.5347;;0.0
 Inicio;F0815-00-005;aproximado;candidato;Calle de la Barbacana;CL BARBACANA 2;40;50.0;126.0;II401;23.4288;;0.0
 Inicio;F0590-00-005;aproximado;candidato;Calle de los Santos Justo y Pastor;CL SANTOS JUSTO Y PASTOR 2;16;170.0;187.0212;IV514;23.3021;;0.0
 Inicio;F0538-00-001;aproximado;candidato;Calle de la Barbacana;CL BARBACANA 1;18;58.0;90.0;II389;22.6406;;0.0
@@ -284,6 +281,7 @@ Inicio;F0538-00-000;aproximado;candidato;Calle de la Barbacana;;10;66.0;88.0;IV4
 Inicio;F0537-00-002;aproximado;candidato;Calle de la Barbacana;;27;64.0;136.0;IV414;12.1632;;0.0
 Inicio;F0538-00-002;aproximado;candidato;Calle de la Barbacana;;12;58.0;88.0;II385;11.316;;0.0
 Inicio;F0748-00-008;aproximado;candidato;vía sin nombre;;16;0.0;30.0;II353;9.8108;;0.0
+Inicio;F0586-00-041;aproximado;candidato;Calle de los Santos Justo y Pastor;;7;176.0;187.0212;II509;9.5573;;0.0
 Inicio;F0751-00-003;aproximado;candidato;Plaza de España;;19;56.0;92.0;IV384;8.5781;;0.0
 Inicio;F0821-00-007;aproximado;candidato;Plaza de España;PZ ESPAÑA 3;17;20.0;52.0;II373;8.0451;;0.0
 Inicio;F0550-00-000;aproximado;candidato;Plaza del Trigo;;24;0.0;56.0;IV352;7.625;;0.0
@@ -301,7 +299,9 @@ Inicio;F0819-00-002;aproximado;candidato;Plaza de España;;18;18.0;52.0;II377;3.
 Inicio;F0832-00-004;aproximado;candidato;vía sin nombre;PZ ESPAÑA 5;4;40.0;46.0;II369;3.1076;;0.0
 Inicio;F0542-00-032;aproximado;candidato;Plaza del Trigo;;6;2.0;12.0;II335;2.7899;;0.0
 Inicio;F0492-00-000;aproximado;candidato;vía sin nombre;;4;0.0;6.0;IV326;2.5903;;0.0
+Inicio;F0556-00-005;aproximado;candidato;Calle de Alfonso VI;;8;134.0;148.0;II461;2.5729;;0.0
 Inicio;F0556-00-000;aproximado;candidato;Calle del Vado;;16;124.0;154.0;II479;2.4132;;0.0
+Inicio;F0571-00-006;aproximado;candidato;vía sin nombre;;6;160.0;170.0;II495;2.3837;;0.0
 Inicio;F0582-00-002;aproximado;candidato;Calle de los Santos Justo y Pastor;;7;176.0;187.0212;IV502;2.3576;IV502;2.3576
 Inicio;F0493-00-003;aproximado;candidato;vía sin nombre;;2;0.0;2.0;IV328;2.3038;IV328;0.0365
 Inicio;F0753-00-003;aproximado;candidato;Plaza de España;PZ ESPAÑA 22;4;58.0;64.0;IV386;2.0885;IV386;0.0139
@@ -319,14 +319,15 @@ Inicio;F0566-00-003;aproximado;candidato;Calle de los Santos Justo y Pastor;;10;
 Inicio;F0539-00-056;aproximado;candidato;Plaza del Trigo;;4;0.0;6.0;II325;0.6597;;0.0
 Inicio;F0831-00-003;aproximado;candidato;vía sin nombre;PZ ESPAÑA 6;2;42.0;44.0;II367;0.5955;;0.0
 Inicio;F0493-00-005;aproximado;candidato;vía sin nombre;;3;0.0;4.0;IV326;0.3559;;0.0
-Inicio;F0762-00-002;aproximado;candidato;Calle Lope Tablada de Diego;;3;60.0;64.0;IV388;0.3316;;0.0
+Inicio;F0762-00-002;aproximado;candidato;Calle Lope Tablada de Diego;;3;60.0;64.0;IV388;0.3229;;0.0
 Inicio;F0803-00-001;aproximado;candidato;Plaza de España;PZ ESPAÑA 17;1;62.0;62.0;IV388;0.3108;;0.0
+Inicio;F0571-00-005;aproximado;candidato;vía sin nombre;;6;160.0;170.0;II495;0.1823;;0.0
 Inicio;F0759-00-001;aproximado;candidato;Plaza de España;;3;60.0;64.0;IV386;0.1753;;0.0
+Inicio;F0556-00-004;aproximado;candidato;Calle de Alfonso VI;;6;136.0;146.0;II463;0.1632;;0.0
 Inicio;F0758-00-001;aproximado;candidato;Plaza de España;PZ ESPAÑA 19;3;60.0;64.0;IV386;0.0642;;0.0
 Inicio;F0751-00-004;aproximado;candidato;Calle de Subida a La Picota;;3;58.0;64.0;IV384;0.0434;;0.0
 Museo;F0586-00-001;pendiente;candidato;Calle de los Santos Justo y Pastor;;13;0.0;23.0433;MI323;31.533;;0.0
 Museo;F0582-00-000;pendiente;candidato;vía sin nombre;;13;0.0;23.0433;MV300;9.2535;MV300;9.2535
-Museo;F0586-00-041;pendiente;candidato;Calle de los Santos Justo y Pastor;;6;0.0;23.0433;MI301;7.7118;;0.0
 Museo;F0560-00-004;pendiente;candidato;vía sin nombre;;5;0.0;8.0;MI305;7.3142;MI305;7.3142
 Museo;F0582-00-001;pendiente;candidato;Calle de los Santos Justo y Pastor;;13;0.0;23.0433;MV300;4.0104;MV300;4.0104
 Museo;F0559-00-007;pendiente;candidato;vía sin nombre;;3;0.0;4.0;MI299;3.7951;MI299;3.7951
@@ -363,6 +364,7 @@ Museo;F0590-00-005;aproximado;candidato;Calle de los Santos Justo y Pastor;CL SA
 Museo;F0586-00-000;aproximado;candidato;Calle de los Santos Justo y Pastor;CL SANTOS JUSTO Y PASTOR 8;13;0.0;23.0433;MI317;25.5035;;0.0
 Museo;F0566-00-004;aproximado;candidato;vía sin nombre;;7;0.0;12.0;MI311;22.0955;;0.0
 Museo;F0590-00-006;aproximado;candidato;Calle de los Santos Justo y Pastor;;10;6.0;23.0433;MV312;17.8681;;0.0
+Museo;F0586-00-041;aproximado;candidato;Calle de los Santos Justo y Pastor;;6;0.0;23.0433;MI301;7.7118;;0.0
 Museo;F0591-00-001;aproximado;candidato;Calle de los Santos Justo y Pastor;;13;0.0;23.0433;MV300;4.8837;;0.0
 Museo;F0590-00-004;aproximado;candidato;Calle de los Santos Justo y Pastor;;13;0.0;23.0433;MV300;3.0833;;0.0
 Museo;F0582-00-002;aproximado;candidato;Calle de los Santos Justo y Pastor;;13;0.0;23.0433;MV300;1.4271;MV300;0.8785
@@ -380,7 +382,7 @@ Plaza;F0771-00-003;pendiente;candidato;Calle Lope Tablada de Diego;;2;6.0;8.0;PI
 Plaza;F0761-00-001;fuera del registro;posible medianera;;;3;12.0;16.0;PI185;0.0642;PI185;0.0642
 Plaza;F0762-00-001;pendiente;candidato;Plaza de España;;3;14.0;18.0;PI187;0.059;;0.0
 Plaza;F0539-00-008;pendiente;candidato;Calle de la Barbacana;;5;20.0;28.546;PV192;0.0365;;0.0
-Plaza;F0540-00-010;aproximado;candidato;Plaza de España;PZ ESPAÑA 1;16;0.0;28.546;PV170;94.8299;;0.0
+Plaza;F0540-00-010;aproximado;candidato;Plaza de España;PZ ESPAÑA 1;16;0.0;28.546;PV170;91.2274;;0.0
 Plaza;F0817-00-000;aproximado;candidato;Plaza de España;PZ ESPAÑA 2;12;8.0;28.546;PV184;14.3333;;0.0
 Plaza;F0542-00-029;aproximado;candidato;Plaza de España;;14;4.0;28.546;PV178;14.0608;;0.0
 Plaza;F0797-00-001;aproximado;candidato;vía sin nombre;;16;0.0;28.546;PI197;13.5278;;0.0
@@ -408,7 +410,7 @@ Plaza;F0806-00-002;aproximado;candidato;Calle de Subida a La Picota;PZ ESPAÑA 1
 Plaza;F0805-00-002;aproximado;candidato;Calle de Subida a La Picota;;12;8.0;28.546;PI199;2.1858;;0.0
 Plaza;F0542-00-030;aproximado;candidato;Plaza de España;PZ TRIGO 7;4;8.0;14.0;PV182;2.0312;;0.0
 Plaza;F0798-00-003;aproximado;candidato;Calle de Subida a La Picota;PZ ESPAÑA 9;13;6.0;28.546;PI199;1.783;;0.0
-Plaza;F0762-00-002;aproximado;candidato;Calle Lope Tablada de Diego;;14;0.0;26.0;PI187;1.6128;;0.0
+Plaza;F0762-00-002;aproximado;candidato;Calle Lope Tablada de Diego;;14;0.0;26.0;PI187;1.5278;;0.0
 Plaza;F0804-00-002;aproximado;candidato;Plaza de España;;16;0.0;28.546;PI199;1.3316;PI191;0.0174
 Plaza;F0539-00-009;aproximado;candidato;Calle de la Barbacana;;12;8.0;28.546;PV188;1.0642;;0.0
 Plaza;F0807-00-003;aproximado;candidato;Calle de Subida a La Picota;PZ ESPAÑA 15;9;14.0;28.546;PI199;0.8941;;0.0

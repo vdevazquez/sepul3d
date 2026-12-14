@@ -1,7 +1,7 @@
 {
   "descripcion": "Figuras y ciclos provisionales. Coordenadas relativas al pivote. Conversión a NEU en cm.",
-  "sha256": "d45711f6dbb1016d8a41d7f28468ca39dd8f73fab5e2ef51a2c23be293707fc6",
-  "sha256_animacion": "67712c3cc5c74e62311c9f002adc59f364e2fc1503c341c8271a07e1acaf01d2",
+  "sha256": "688597678924b365f982bfe8121c1200f7eb8b8626da70ae77f675e85e24553f",
+  "sha256_animacion": "ec8c84dcba32509f3a6f18c0bd6e7606596cf8b49d5856503ce48e468d9949c8",
   "fuentes": [
     {
       "parte": 0,
@@ -371,7 +371,7 @@
     {
       "parte": 18,
       "archivo": "Pruebas/Figuras/GLB/puesto.glb",
-      "sha256": "c350f1569a775c74e7d24ac688151d318f4ed3b8f9a092a5f1f6d6ec4f58419d",
+      "sha256": "06fb6774398b477ae439aa58291aaa606f2699ca142c9ea88d44c76796a91d1b",
       "vertices": 2626,
       "triangulos": 1820,
       "materiales": [
@@ -451,7 +451,7 @@
     {
       "parte": 22,
       "archivo": "Pruebas/Figuras/GLB/corral_abierto.glb",
-      "sha256": "195fc0be6fa16f5c39bfb29cf62de37c2427b4bef86376c815ceb4e96f8b4937",
+      "sha256": "4e5e8110baf9fc519e95cfc1adde7c1202652a2d16348de00e95f446e35868fa",
       "vertices": 4054,
       "triangulos": 3592,
       "materiales": [
@@ -465,7 +465,7 @@
       "maximo_ENU_m": [
         0.8084999918937683,
         0.6726999878883362,
-        1.6429035663604736
+        1.6054999828338623
       ]
     },
     {
@@ -507,6 +507,202 @@
         1.1684999465942383,
         2.191499948501587
       ]
+    },
+    {
+      "parte": 25,
+      "archivo": "Pruebas/Figuras/Espera/GLB/fila0.glb",
+      "sha256": "24bbe8b49d65c95f9d76b42c0598d6dbb113597dd716cf82d62fb2ab342daead",
+      "vertices": 3571,
+      "triangulos": 5644,
+      "materiales": [
+        "Color_Vertice"
+      ],
+      "minimo_ENU_m": [
+        -0.2868809401988983,
+        -0.1676948517560959,
+        -0.010832914151251316
+      ],
+      "maximo_ENU_m": [
+        0.29344242811203003,
+        0.3106748163700104,
+        1.6649067401885986
+      ],
+      "espera": {
+        "este": 25.65,
+        "norte": -37.4,
+        "z": 77.36800231933594,
+        "rumbo": 76.92370913290742,
+        "desviorad": 0.18999999999999972
+      },
+      "sha256_ciclo": "3db5d834f271289a3145b853d96a1f2d836a861b6739150fac0b533712c2a4e3"
+    },
+    {
+      "parte": 26,
+      "archivo": "Pruebas/Figuras/Espera/GLB/fila1.glb",
+      "sha256": "83979963635b66816240b988d080f7e63d0df970a2f4ddaa51dae313e31a1b51",
+      "vertices": 3697,
+      "triangulos": 5932,
+      "materiales": [
+        "Color_Vertice"
+      ],
+      "minimo_ENU_m": [
+        -0.34367308020591736,
+        -0.1818770170211792,
+        -0.008211929351091385
+      ],
+      "maximo_ENU_m": [
+        0.3343891203403473,
+        0.3469122052192688,
+        1.6098343133926392
+      ],
+      "espera": {
+        "este": 24.83,
+        "norte": -37.79,
+        "z": 77.36839920043946,
+        "rumbo": 109.25449163978685,
+        "desviorad": 0.78
+      },
+      "sha256_ciclo": "b1324ddcbfbe9c50e7ed58ef26d764ce9accf75d4ecabff1892fe3281c7b74b8"
+    },
+    {
+      "parte": 27,
+      "archivo": "Pruebas/Figuras/Espera/GLB/fila2.glb",
+      "sha256": "63adfa97cdf01c67d58b32f8df873f64d13f9d0f235a28e7c10d5ec3e897e650",
+      "vertices": 3719,
+      "triangulos": 5528,
+      "materiales": [
+        "Color_Vertice"
+      ],
+      "minimo_ENU_m": [
+        -0.3008597791194916,
+        -0.20387709140777588,
+        -0.0028635442722588778
+      ],
+      "maximo_ENU_m": [
+        0.2906321585178375,
+        0.32850444316864014,
+        1.7293723821640015
+      ],
+      "espera": {
+        "este": 24.009999999999998,
+        "norte": -38.18,
+        "z": 77.35639984130859,
+        "rumbo": 42.218429609480516,
+        "desviorad": -0.39
+      },
+      "sha256_ciclo": "6ecff29fcb3535d19930ceed87baf66a4fa8562f8884d368a9e6339f01f3dd95"
+    },
+    {
+      "parte": 28,
+      "archivo": "Pruebas/Figuras/Espera/GLB/fila3.glb",
+      "sha256": "979462070a364f2eabb5f767c417be1c357ed7b7dc56e392a0089a063861d8c6",
+      "vertices": 3485,
+      "triangulos": 5488,
+      "materiales": [
+        "Color_Vertice"
+      ],
+      "minimo_ENU_m": [
+        -0.2994307279586792,
+        -0.18913201987743378,
+        -0.003394979052245617
+      ],
+      "maximo_ENU_m": [
+        0.3214642107486725,
+        0.31499505043029785,
+        1.8306868076324463
+      ],
+      "espera": {
+        "este": 23.189999999999998,
+        "norte": -38.57,
+        "z": 77.3586003112793,
+        "rumbo": 88.6280110150772,
+        "desviorad": 0.42000000000000015
+      },
+      "sha256_ciclo": "410dc91311afa4f4063acb7a846dd065a402463ad631d1a83bc44afca67726c3"
+    },
+    {
+      "parte": 29,
+      "archivo": "Pruebas/Figuras/Espera/GLB/fila4.glb",
+      "sha256": "5b931bffe076c29cc437930a6924975feb487efddf12722de0bfdbe659494a9f",
+      "vertices": 3485,
+      "triangulos": 5488,
+      "materiales": [
+        "Color_Vertice"
+      ],
+      "minimo_ENU_m": [
+        -0.3237422704696655,
+        -0.16442228853702545,
+        -0.002787735080346465
+      ],
+      "maximo_ENU_m": [
+        0.300891250371933,
+        0.2437620460987091,
+        1.644100308418274
+      ],
+      "espera": {
+        "este": 22.369999999999997,
+        "norte": -38.96,
+        "z": 77.35339920043944,
+        "rumbo": 35.34293606791064,
+        "desviorad": -0.51
+      },
+      "sha256_ciclo": "486039b2af58875acaeb0ff2f49461d463cc44cad9235fc42a7a28e01ff45d46"
+    },
+    {
+      "parte": 30,
+      "archivo": "Pruebas/Figuras/Espera/GLB/fila5.glb",
+      "sha256": "f7f51544b66829bc81aaa824906cf4b0c281ebefcc651686ee4254d900b53bbc",
+      "vertices": 3697,
+      "triangulos": 5932,
+      "materiales": [
+        "Color_Vertice"
+      ],
+      "minimo_ENU_m": [
+        -0.29740315675735474,
+        -0.1855335235595703,
+        -0.0061571369878947735
+      ],
+      "maximo_ENU_m": [
+        0.29492852091789246,
+        0.3543508052825928,
+        1.6780915260314941
+      ],
+      "espera": {
+        "este": 21.549999999999997,
+        "norte": -39.35,
+        "z": 77.36200103759765,
+        "rumbo": 122.66170404584811,
+        "desviorad": 1.014
+      },
+      "sha256_ciclo": "bda5fa8fc01a83fd405ea5f3ba3b02723b7356b2b7a7c90e962aef9a090c2973"
+    },
+    {
+      "parte": 31,
+      "archivo": "Pruebas/Figuras/Espera/GLB/fila6.glb",
+      "sha256": "6aecd624e620b7a7082c47f910b4f1a73d8cd24ad8a010352563c847b4d97fe6",
+      "vertices": 3485,
+      "triangulos": 5488,
+      "materiales": [
+        "Color_Vertice"
+      ],
+      "minimo_ENU_m": [
+        -0.27302661538124084,
+        -0.29032155871391296,
+        -0.007163866423070431
+      ],
+      "maximo_ENU_m": [
+        0.2927497327327728,
+        0.2925950288772583,
+        1.731566309928894
+      ],
+      "espera": {
+        "este": 20.729999999999997,
+        "norte": -39.739999999999995,
+        "z": 77.36040069580079,
+        "rumbo": 54.82350110235904,
+        "desviorad": -0.17000000000000004
+      },
+      "sha256_ciclo": "f96e618e7b757f914fac3e5c7ec11bf586bcf625919978f52fefc4550953c52b"
     }
   ]
 }

@@ -25,7 +25,7 @@
       "dimensionesXYZ_m": [
         1.617,
         1.3454,
-        1.642904
+        1.6055
       ],
       "errorMaxDimension_m": 0.0,
       "pivoteLocalOrigen": true
@@ -171,8 +171,8 @@
       "pivoteLocalOrigen": true
     },
     "mula": {
-      "triangulos": 6096,
-      "vertices": 4407,
+      "triangulos": 6232,
+      "vertices": 4525,
       "atributosColor": [
         "Color"
       ],

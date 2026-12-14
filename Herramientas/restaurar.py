@@ -70,14 +70,19 @@ def instalar(archivo,base,modo='desarrollo',solo=False):
         return len(nombres),nuevos
 
 def instalar_juego(base,verificar):
-    p=BASE/'Jugar/Sepulveda.zip'
-    with zipfile.ZipFile(p) as z:
-        info=dict(fila.split('  ',1)[::-1]for fila in z.read('CONTENIDO.sha256').decode().splitlines())
-        name='PrototipoWeb/Jugar.html'
+    import io
+    from ediciones import ediciones
+    instalados=0
+    archivos=ediciones(BASE)
+    for nombre,edicion in archivos.items():
+        h=nombre+'.html'
+        path='PrototipoWeb/'+h
+        datos=edicion[h]
         if verificar:
-            if digest(base/name)!=info['Jugar.html']:raise ValueError(name)
-            return 1,0
-        with z.open('Jugar.html') as f:return 1,guardar(base,name,f,info['Jugar.html'])
+            if digest(base/path)!=sha(datos):raise ValueError(path)
+        else:
+            instalados+=guardar(base,path,io.BytesIO(datos),sha(datos))
+    return len(archivos),instalados
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)

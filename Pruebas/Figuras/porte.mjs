@@ -7,7 +7,8 @@ import {createHash} from 'node:crypto';
 import {performance} from 'node:perf_hooks';
 import assert from 'node:assert/strict';
 import {World,bearing} from '../../PrototipoWeb/motor.js';
-import {persona,mula,objeto,sueloVisual} from '../../PrototipoWeb/figuras.js';
+import {situar} from '../../PrototipoWeb/pisadas.js';
+import {persona,personaFila,rumboFila,mula,objeto,sueloVisual} from '../../PrototipoWeb/figuras.js';
 import {iniciarPorte} from '../../PrototipoWeb/porte.js';
 import {cameraRay,wall,places,dist} from '../../PrototipoWeb/geo.js';
 const requireWeb=createRequire(new URL('../../PrototipoWeb/package.json',import.meta.url));
@@ -35,16 +36,27 @@ function prueba(cargar,n,aspect,ambos){
     d.s.sacos[k]=cargar?'corral':'mula';
     d.s.sacos[otro]=ambos?(cargar?'mula':'horno'):(cargar?'corral':'mula');
     const world=new World(d),stage=crear(aspect),cam=stage.cam,antes=JSON.stringify(d);
-    const visibles=[];
-    for(let i=0;i<world.state.cola;i++)visibles.push([persona(i%2?'vecina':'vecino'),world.pos['fila'+i],1.18]);
-    for(const id of world.state.activos)visibles.push([persona(id),world.pos[id],bearing(world.pos[id],d.p)]);
+    // La fila de Stage lleva el atuendo, el rumbo y el paso lateral de cada
+    // cliente. Las referencias a sus mallas siguen el gesto durante el porte.
     const personas=[];
-    for(const [o,q,a] of visibles) {
-        if(dist(q,d.p)>9)continue;
-        o.position.set(q[0],sueloVisual(q),-q[1]);o.rotation.y=-a;
-        o.userData.animate(d.t,0);o.updateMatrixWorld(true);
+    function presente(id,o,q,a){
+        if(dist(q,d.p)>9)return;
+        stage.nodes[id]=o;
+        stage.scene.add(o);
+        const suelo=situar(o,q,a);
+        o.userData.animate(d.t,0,0,false,suelo);
+        o.updateMatrixWorld(true);
         o.traverseVisible(obj=>{if(obj.isMesh)personas.push(obj)});
     }
+    for(let i=0;i<world.state.cola;i++){
+        const id='fila'+i,q=world.pos[id];
+        presente(id,personaFila(i),q,rumboFila(i,q,world.pos[i?'fila'+(i-1):'ines']));
+    }
+    for(const id of world.state.activos){
+        const q=world.pos[id];
+        presente(id,persona(id),q,dist(q,d.p)<3.6?bearing(q,d.p):id==='lope'?1.55:Math.PI);
+    }
+    const iniciales=stage.scene.children.slice();
     // Partir de la colocación de Stage, con el puesto girado 180 grados.
     for(const [o,q,a] of [[stage.nodes.puesto,places.puesto,Math.PI],[stage.nodes.corral,places.corral,Math.PI],[stage.nodes.mula,d.m,d.ma]]){
         const c=Math.cos(a),s=Math.sin(a);
@@ -115,6 +127,7 @@ function prueba(cargar,n,aspect,ambos){
                 const impacto=ray.intersectObjects(superficies,false)[0];
                 if(impacto&&impacto.distance<limite-.095) {
                     bloqueos[nombre]++;
+                    if(nombre==='saco'&&process.env.DETALLE)console.log('saco oculto',k,t,impacto.object.name,impacto.object.parent.name);
                     const nombrePieza=impacto.object.name;
                     impedimentos[nombrePieza]=(impedimentos[nombrePieza]||0)+1;
                 }
@@ -153,7 +166,8 @@ function prueba(cargar,n,aspect,ambos){
     piel.sort((a,b)=>a-b);
     p.liberar();p.liberar();
     assert.deepEqual(Object.values(stage.nodes).map(o=>o.rotation.toArray()),orientaciones);
-    assert.equal(stage.scene.children.length,4);
+    assert.equal(stage.scene.children.length,iniciales.length);
+    assert(stage.scene.children.every((o,i)=>o===iniciales[i]));
     assert.equal(JSON.stringify(d),antes);
     const golpe=world.act(cargar?'corral':'ines',(cargar?'cargar':'descargar')+k);
     assert.ok(golpe.ok,golpe.texto);
@@ -171,7 +185,7 @@ function prueba(cargar,n,aspect,ambos){
         origen:JSON.parse(antes).m,rumbo:ms(d.ma),duracion_s:ms(p.duracion),muestras:muestras.length,margen,ruta,
         contactoPalmas:contacto,puntosFuera5mm:sinAlcance,errorPalmas_mm:ms(alcance*1000),pico:maxAlcance.at(-1),
         contactoMalla_mm:{n:piel.length,min:ms(piel[0]),mediana:ms(piel[ Math.floor(piel.length*.5)]),max:ms(piel.at(-1))},
-        bloqueos,impedimentos,
+        bloqueos,impedimentos,cesion:!!p.inspeccion.cesion,preparar_s:ms(p.preparar??0),
         errorOrigen_mm:ms(inicio*1000),errorDestino_mm:ms(fin*1000),sacoRecorrido_m:ms(desplazamiento),saltoSaco_mm:ms(salto*1000),
         maxDerivaPie_mm:ms(patina*1000),maxPenetracionPie_mm:ms(penetracion*1000),
         maxXproyectada:ms(u),maxYproyectada:ms(v),rayosCortados:rayos,muestrasDentroDeMuro:muro,saltoCamara_mm:ms(saltoCamara*1000),

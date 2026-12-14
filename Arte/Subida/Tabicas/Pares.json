@@ -1,0 +1,107 @@
+{
+ "Bota_15": {
+  "modo": "Cámara de inspección en la copia del motor",
+  "progresiva": 78.665,
+  "pares_exactos_en_pose_y_luz": true,
+  "pixeles_cambio_rgb_mayor_8": 182493,
+  "total": 589824,
+  "triangulos": [
+   154030,
+   163910
+  ],
+  "llamadas_dibujo": [
+   168,
+   169
+  ]
+ },
+ "Bota_9": {
+  "modo": "Cámara de inspección en la copia del motor",
+  "progresiva": 78.665,
+  "pares_exactos_en_pose_y_luz": true,
+  "pixeles_cambio_rgb_mayor_8": 180905,
+  "total": 589824,
+  "triangulos": [
+   154030,
+   163910
+  ],
+  "llamadas_dibujo": [
+   168,
+   169
+  ]
+ },
+ "Bota2_9": {
+  "modo": "Cámara de inspección en la copia del motor",
+  "progresiva": 82.49,
+  "pares_exactos_en_pose_y_luz": true,
+  "pixeles_cambio_rgb_mayor_8": 153210,
+  "total": 589824,
+  "triangulos": [
+   167067,
+   176631
+  ],
+  "llamadas_dibujo": [
+   173,
+   174
+  ]
+ },
+ "Paseo_9": {
+  "modo": "Marcha guiada con la cámara del motor",
+  "progresiva": 77.72851436975267,
+  "pares_exactos_en_pose_y_luz": true,
+  "pixeles_cambio_rgb_mayor_8": 25057,
+  "total": 589824,
+  "triangulos": [
+   177512,
+   186008
+  ],
+  "llamadas_dibujo": [
+   157,
+   158
+  ]
+ },
+ "Centro_9": {
+  "modo": "Cámara de inspección en la copia del motor",
+  "progresiva": 77.88,
+  "pares_exactos_en_pose_y_luz": true,
+  "pixeles_cambio_rgb_mayor_8": 23761,
+  "total": 589824,
+  "triangulos": [
+   156320,
+   164816
+  ],
+  "llamadas_dibujo": [
+   152,
+   153
+  ]
+ },
+ "Centro_15": {
+  "modo": "Cámara de inspección en la copia del motor",
+  "progresiva": 77.88,
+  "pares_exactos_en_pose_y_luz": true,
+  "pixeles_cambio_rgb_mayor_8": 22437,
+  "total": 589824,
+  "triangulos": [
+   156320,
+   164816
+  ],
+  "llamadas_dibujo": [
+   152,
+   153
+  ]
+ },
+ "Vuelta_15": {
+  "modo": "Marcha guiada con la cámara del motor",
+  "progresiva": 84.62731033333306,
+  "pares_exactos_en_pose_y_luz": true,
+  "pixeles_cambio_rgb_mayor_8": 2128,
+  "total": 589824,
+  "triangulos": [
+   696633,
+   705321
+  ],
+  "llamadas_dibujo": [
+   728,
+   728
+  ]
+ }
+}

@@ -1,0 +1,56 @@
+{
+  "ediciones": {
+    "Sepulveda_Villa.zip": "3e009f0793ac48f3b82dbaa8728ccc1f8280f9acfe93ef3979ce35a18e4260dc",
+    "Sepulveda_Pena_HD.zip": "2217a8ff37d4855943696203b46cea5a07a82c3fd6a3cadf4549eda35e0cc7a3",
+    "Sepulveda_Ampliar_Pena.zip": "8070bb0f5e29b280340cd7c3dd29c52cc343e35243d69ba6a4993ed12513f114"
+  },
+  "fallos": [],
+  "descargas": [
+    [
+      "Visitar.html",
+      "b74e1f37d1f77e8233e2763c863e80e2b792df3fb142533d23de92ebd36801e9"
+    ],
+    [
+      "Sepulveda_Villa.zip",
+      "b74e1f37d1f77e8233e2763c863e80e2b792df3fb142533d23de92ebd36801e9"
+    ]
+  ],
+  "entorno": "Chromium con los dos documentos servidos en memoria en un origen local de prueba. Peticiones adicionales denegadas. No se ha comprobado file://.",
+  "origen_incompatible": "Elige Sepulveda_Villa.zip o el Visitar.html que contiene. Se conserva tu archivo sin cambios.",
+  "vista": {
+    "modo": "aire",
+    "capa": "modelo",
+    "coches": true,
+    "arboles": true,
+    "panorama": true,
+    "hora": 11.5,
+    "etiquetas": true,
+    "rumbo": 0,
+    "picada": 1.5707963267948966,
+    "radio": 1710,
+    "centro": [
+      0,
+      0
+    ],
+    "lugar": 1,
+    "seleccion": null,
+    "pie": null,
+    "vertical": true,
+    "velocidad": [
+      0,
+      0
+    ],
+    "inclinacion": 0,
+    "utm": [
+      437250,
+      4572050,
+      987.11
+    ],
+    "latlon": [
+      41.297462939210135,
+      -3.7494989323914627
+    ],
+    "zona": "Calle Subida El Salvador"
+  },
+  "conexiones": []
+}

@@ -42,7 +42,7 @@ function recorrer({clase,sentido,valor,carrera,pasos}){
    elvira.updateMatrixWorld(true);
    let enTierra=0;
    for(const [k,pie] of elvira.userData.apoyos.entries()){
-     const d=pie.userData,vuelo=d.vuelo??0;
+     const d=pie.userData,vuelo=d.despeje??d.vuelo??0;
      if(d.cambioForzado)vuelos[k]=0;
      vuelos[k]=Math.max(vuelos[k],vuelo);
      const descansa=vuelo<=1e-6;

@@ -1,0 +1,273 @@
+{
+ "fuentes": {
+  "motor.js": "e3962c596550e97ce99e763e5b0b55644f16ad5470c728ed8856904b90eab0cc",
+  "geo.js": "0d6d709cbe59a19d85d6e560da3e775c926af5db445c1a7e95c2a2f82224a823",
+  "control.json": "7d200b88ce5fa1c72390d9550c545dae02c72cff913a44ab89eb73c00afd906c",
+  "viraje.js": "d4ffb2cf1d74f52cf5527539c6a7350192e03bd76b40f0c40a9e6cb40cb71956",
+  "distancia.js": "567a3cc2f23f8c7c0ad89bc1bb4bae95b689c6ac72184fe0b029b6d48f88a136",
+  "entrada": "dfe22eae138798de6c4776329d9cec9590fa03ad6bdf9a0c8c549af0e3aa6e1d",
+  "giros": "a4b21946efdf31a0c558ffd99ac8371de5b493ac5bc6f1ff7dba4604dbe37cef"
+ },
+ "node": "v24.22.3",
+ "plataforma": "linux",
+ "arquitectura": "x64",
+ "unidad": "microsegundos",
+ "cpu": "hilo principal",
+ "transcurrido": "reloj monotónico",
+ "perfiles": [
+  "prisaS",
+  "deriva",
+  "giroSuave",
+  "trigo",
+  "quinaI144g88",
+  "giroD240"
+ ],
+ "verificacion": {
+  "cpu": {
+   "media": 1.51,
+   "sinIncremento": 2997
+  },
+  "transcurrido": {
+   "n": 3000,
+   "media": 37.99,
+   "p50": 0.511,
+   "p95": 0.891,
+   "p99": 1.192,
+   "max": 112213.174
+  }
+ },
+ "repeticiones": [
+  {
+   "simulacion": {
+    "cpu": {
+     "media": 47.28,
+     "sinIncremento": 3686
+    },
+    "transcurrido": {
+     "n": 3845,
+     "media": 2565.54,
+     "p50": 33.079,
+     "p95": 188.794,
+     "p99": 89856.774,
+     "max": 610054.85
+    }
+   },
+   "camara": {
+    "cpu": {
+     "media": 113.07,
+     "sinIncremento": 3559
+    },
+    "transcurrido": {
+     "n": 3845,
+     "media": 4698.48,
+     "p50": 76.835,
+     "p95": 1486.589,
+     "p99": 182496.497,
+     "max": 584294.112
+    }
+   },
+   "consulta": {
+    "cpu": {
+     "media": 83.82,
+     "sinIncremento": 3652
+    },
+    "transcurrido": {
+     "n": 3845,
+     "media": 3502.62,
+     "p50": 59.569,
+     "p95": 192.419,
+     "p99": 160440.174,
+     "max": 482410.906
+    }
+   },
+   "total": {
+    "cpu": {
+     "media": 244.17,
+     "sinIncremento": 3307
+    },
+    "transcurrido": {
+     "n": 3845,
+     "media": 10766.65,
+     "p50": 183.647,
+     "p95": 84602.011,
+     "p99": 214248.418,
+     "max": 610172.507
+    }
+   }
+  },
+  {
+   "simulacion": {
+    "cpu": {
+     "media": 54.08,
+     "sinIncremento": 3745
+    },
+    "transcurrido": {
+     "n": 3845,
+     "media": 2820.84,
+     "p50": 28.393,
+     "p95": 148.073,
+     "p99": 152995.898,
+     "max": 561642.971
+    }
+   },
+   "camara": {
+    "cpu": {
+     "media": 108.5,
+     "sinIncremento": 3647
+    },
+    "transcurrido": {
+     "n": 3845,
+     "media": 5955.59,
+     "p50": 72.509,
+     "p95": 265.67,
+     "p99": 200209.426,
+     "max": 517628.909
+    }
+   },
+   "consulta": {
+    "cpu": {
+     "media": 68.82,
+     "sinIncremento": 3728
+    },
+    "transcurrido": {
+     "n": 3845,
+     "media": 3620.59,
+     "p50": 52.76,
+     "p95": 154.032,
+     "p99": 183840.801,
+     "max": 406267.924
+    }
+   },
+   "total": {
+    "cpu": {
+     "media": 231.4,
+     "sinIncremento": 3454
+    },
+    "transcurrido": {
+     "n": 3845,
+     "media": 12397.02,
+     "p50": 169.775,
+     "p95": 148428.704,
+     "p99": 209551.482,
+     "max": 561805.526
+    }
+   }
+  },
+  {
+   "simulacion": {
+    "cpu": {
+     "media": 66.14,
+     "sinIncremento": 3743
+    },
+    "transcurrido": {
+     "n": 3845,
+     "media": 3765.05,
+     "p50": 31.287,
+     "p95": 161.454,
+     "p99": 120963.71,
+     "max": 1547352.637
+    }
+   },
+   "camara": {
+    "cpu": {
+     "media": 130.63,
+     "sinIncremento": 3634
+    },
+    "transcurrido": {
+     "n": 3845,
+     "media": 5935.34,
+     "p50": 75.583,
+     "p95": 306.151,
+     "p99": 160504.115,
+     "max": 1212286.628
+    }
+   },
+   "consulta": {
+    "cpu": {
+     "media": 103.19,
+     "sinIncremento": 3676
+    },
+    "transcurrido": {
+     "n": 3845,
+     "media": 4867.28,
+     "p50": 66.349,
+     "p95": 177.137,
+     "p99": 150424.144,
+     "max": 1449044.438
+    }
+   },
+   "total": {
+    "cpu": {
+     "media": 299.96,
+     "sinIncremento": 3409
+    },
+    "transcurrido": {
+     "n": 3845,
+     "media": 14567.68,
+     "p50": 187.512,
+     "p95": 103004.465,
+     "p99": 201930.75,
+     "max": 1598638.582
+    }
+   }
+  }
+ ],
+ "conjunto": {
+  "simulacion": {
+   "cpu": {
+    "media": 55.83,
+    "sinIncremento": 11174
+   },
+   "transcurrido": {
+    "n": 11535,
+    "media": 3050.48,
+    "p50": 31.047,
+    "p95": 165.489,
+    "p99": 126689.701,
+    "max": 1547352.637
+   }
+  },
+  "camara": {
+   "cpu": {
+    "media": 117.4,
+    "sinIncremento": 10840
+   },
+   "transcurrido": {
+    "n": 11535,
+    "media": 5529.81,
+    "p50": 74.823,
+    "p95": 310.477,
+    "p99": 194438.579,
+    "max": 1212286.628
+   }
+  },
+  "consulta": {
+   "cpu": {
+    "media": 85.28,
+    "sinIncremento": 11056
+   },
+   "transcurrido": {
+    "n": 11535,
+    "media": 3996.83,
+    "p50": 61.613,
+    "p95": 172.86,
+    "p99": 162958.228,
+    "max": 1449044.438
+   }
+  },
+  "total": {
+   "cpu": {
+    "media": 258.51,
+    "sinIncremento": 10170
+   },
+   "transcurrido": {
+    "n": 11535,
+    "media": 12577.11,
+    "p50": 179.941,
+    "p95": 105833.108,
+    "p99": 208067.238,
+    "max": 1598638.582
+   }
+  }
+ }
+}

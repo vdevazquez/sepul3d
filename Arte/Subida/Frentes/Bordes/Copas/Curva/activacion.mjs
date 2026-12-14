@@ -7,7 +7,7 @@ const path=f=>new URL(f,import.meta.url),sha=f=>createHash('sha256').update(file
 const s=new Scene(),activar=flight(s)
 const {coches,copas,seto}=activar.capas
 assert.equal(copas.children.length,12)
-assert.equal(seto.children.length,1)
+assert.equal(seto.children.length,2)
 assert.ok(!copas.visible&&!coches.visible&&!seto.visible)
 assert.equal(seto.parent,copas.parent)
 const cambios=[]

@@ -1,0 +1,103 @@
+{
+ "anterior": "233ce3c5d7a56c432ddc18c6283cf012eb6f87b93300fdc2609feaba6927b047",
+ "actual": "35444173cff26a6e7cd3a9f4578e175f40747d5630e2427962bf963d3cbb15c3",
+ "retirados": {
+  "Piedra": {
+   "total": 32300,
+   "diferentes": 0
+  },
+  "Teja": {
+   "total": 172,
+   "diferentes": 0
+  },
+  "Madera": {
+   "total": 1824,
+   "diferentes": 0
+  },
+  "Metal": {
+   "total": 5368,
+   "diferentes": 126,
+   "reja": {
+    "triangulos": 126,
+    "inferior_udz_m": [
+     -0.668185,
+     0.140993,
+     75.290001
+    ],
+    "superior_udz_m": [
+     0.667912,
+     0.173004,
+     77.985001
+    ]
+   },
+   "normal_minima": 0.9999999749798595
+  },
+  "Cristal": {
+   "total": 108,
+   "diferentes": 0
+  }
+ },
+ "repuestos": {
+  "Piedra": {
+   "total": 32336,
+   "diferentes": 36,
+   "placa": {
+    "triangulos": 24,
+    "inferior_udz_m": [
+     -6.562379,
+     0.111,
+     77.995003
+    ],
+    "superior_udz_m": [
+     -6.418336,
+     0.130003,
+     78.142998
+    ]
+   },
+   "reja": {
+    "triangulos": 12,
+    "inferior_udz_m": [
+     -0.667485,
+     0.065995,
+     75.473
+    ],
+    "superior_udz_m": [
+     0.667257,
+     0.171998,
+     75.559998
+    ]
+   },
+   "normal_minima": 0.999999966113773
+  },
+  "Teja": {
+   "total": 172,
+   "diferentes": 0
+  },
+  "Madera": {
+   "total": 1824,
+   "diferentes": 0
+  },
+  "Metal": {
+   "total": 5368,
+   "diferentes": 126,
+   "reja": {
+    "triangulos": 126,
+    "inferior_udz_m": [
+     -0.671183,
+     0.095998,
+     75.557999
+    ],
+    "superior_udz_m": [
+     0.670939,
+     0.173004,
+     77.985001
+    ]
+   },
+   "normal_minima": 0.9999999749798594
+  },
+  "Cristal": {
+   "total": 108,
+   "diferentes": 0
+  }
+ }
+}

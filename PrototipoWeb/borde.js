@@ -1,8 +1,13 @@
-// Una sola superficie para colisión y dibujo en el Trigo, Barbacana y la Subida.
+import bajo18 from '../Arte/Referencias/Sur18/Pie0762.json' with {type:'json'}
+// La marcha y el dibujo comparten malla salvo los cinco cantos de la Subida.
 import consistorio from '../Arte/Trigo/Firme/Pie0551.json' with {type:'json'}
 import superior from '../Arte/Subida/Planeamiento/Perfil_2.json' with {type:'json'}
+import relieve from '../Arte/Subida/Tabicas/Visible.json' with {type:'json'}
+import {superficieTabicas} from '../Arte/Subida/Tabicas/tabicas.js'
 import levante from '../Arte/Subida/Frentes/Bordes/Pavimento/AccesoEste/Rasante_estudio.json' with {type:'json'}
 import encaje from '../Arte/Subida/Frentes/Bordes/Pavimento/AccesoEste/Encaje_estudio.json' with {type:'json'}
+import pretilFernan from '../Arte/Referencias/Fernan/Pie0571.json' with {type:'json'}
+import umbralCorral from '../Arte/Geometria/Portales/Corral/Pie0556.json' with {type:'json'}
 import codo from '../Arte/Subida/Pie0530B.json' with {type:'json'}
 import desembarco from '../Arte/Subida/Desembarco.json' with {type:'json'}
 import pie from '../Arte/Nube/Pie0584.json' with {type:'json'}
@@ -13,21 +18,31 @@ import terraza from '../Arte/Precision/Terraza/Pie0817.json' with {type:'json'}
 import pretil from '../Arte/Subida/PiePretil.json' with {type:'json'}
 import raw from '../Arte/Nube/Borde.json' with {type:'json'}
 export const usarNube=typeof location==='undefined'||!new URLSearchParams(location.search).has('mdt05')
-const piezas=[raw,pie,codo,desembarco,terraza,pretil,consistorio,superior,esquinaAzogue,jamba,fueros,levante,encaje]
+export const usarTabicas=usarNube&&(typeof location==='undefined'||!new URLSearchParams(location.search).has('perfilContinuo'))
+const piezas=[raw,pie,codo,desembarco,terraza,pretil,consistorio,superior,esquinaAzogue,jamba,fueros,levante,encaje,pretilFernan,umbralCorral,bajo18]
 export const bordeCells=new Set(usarNube?piezas.flatMap(p=>p.celdas.map(([i,j])=>i*1000+j)):[])
 if(usarNube&&bordeCells.size!==piezas.reduce((n,z)=>n+z.celdas.length,0))throw Error('Se solapan dos superficies de suelo')
-export const bordeFaces=[],bordeVertices=[]
-for(const zona of piezas){
- const first=bordeVertices.length
- bordeFaces.push(...zona.triangulos.map(([a,b,c,t])=>[a+first,b+first,c+first,t]))
- bordeVertices.push(...zona.vertices.map(p=>p.map(Math.fround)))
+function agrupar(zonas){
+ const caras=[],vertices=[]
+ for(const zona of zonas){
+  const first=vertices.length
+  caras.push(...zona.triangulos.map(([a,b,c,t])=>[a+first,b+first,c+first,t]))
+  vertices.push(...zona.vertices.map(p=>p.map(Math.fround)))
+ }
+ return [caras,vertices]
 }
-const xmin=Math.min(...bordeVertices.map(v=>v[0])),xmax=Math.max(...bordeVertices.map(v=>v[0]))
-const ymin=Math.min(...bordeVertices.map(v=>v[1])),ymax=Math.max(...bordeVertices.map(v=>v[1]))
+const codigo=({celdas})=>celdas.map(([i,j])=>i*1000+j).sort((a,b)=>a-b).join(' ')
+if(codigo(relieve)!==codigo(superior))throw Error('Se ha desplazado el límite de las tabicas')
+const marcha=agrupar(piezas)
+export const [marchaFaces,marchaVertices]=marcha
+export const [bordeFaces,bordeVertices]=usarTabicas?agrupar(piezas.map(z=>z===superior?relieve:z)):marcha
+const enTabica=superficieTabicas(relieve,usarTabicas)
+const xmin=Math.min(...marchaVertices.map(v=>v[0])),xmax=Math.max(...marchaVertices.map(v=>v[0]))
+const ymin=Math.min(...marchaVertices.map(v=>v[1])),ymax=Math.max(...marchaVertices.map(v=>v[1]))
 const buckets=new Map()
 const address=(x,y)=>(Math.floor((152.5-y)*2)*1000+Math.floor((152.5+x)*2))
-if(usarNube)for(const [i,j,k] of bordeFaces){
- const [a,b,c]=[bordeVertices[i],bordeVertices[j],bordeVertices[k]]
+if(usarNube)for(const [i,j,k] of marchaFaces){
+ const [a,b,c]=[marchaVertices[i],marchaVertices[j],marchaVertices[k]]
  const [x,y,z]=a,u=b[0]-x,v=b[1]-y,w=c[0]-x,r=c[1]-y,D=u*r-v*w
  const entry=[x,y,z,b[2]-z,c[2]-z,r/D,-w/D,-v/D,u/D]
  let lo=address(Math.min(x,b[0],c[0]),Math.max(y,b[1],c[1]))
@@ -47,4 +62,9 @@ export function bordeZ(x,y){
    const dx=x-x0,dy=y-y0,u=ux*dx+uy*dy,v=vx*dx+vy*dy
    if(u>=-1e-8&&v>=-1e-8&&u+v<=1.00000001)return z0+u*bz+v*cz
  }
+}
+// La raíz del cuerpo y la cámara conservan la rasante transitable.
+// Para un apoyo en el canto compartido se usa la cara alta de la piedra.
+export function bordeApoyo(x,y){
+ return enTabica(x,y)??bordeZ(x,y)
 }

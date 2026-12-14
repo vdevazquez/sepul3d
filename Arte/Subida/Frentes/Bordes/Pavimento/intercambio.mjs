@@ -6,7 +6,7 @@ import {createHash} from 'node:crypto'
 import {canto,density} from '../../../../../PrototipoWeb/humedad.js'
 import {sobreCanal} from './canaleta.js'
 import bandas from './Bandas_estudio.json' with {type:'json'}
-import firme from './Firme_estudio.json' with {type:'json'}
+import firme from './../../../firme.json' with {type:'json'}
 const w=4096,h=1024,dx=.023,dy=.016,wm=w*dx,hm=h*dy,u0=-20.5,v0=6.4
 const a=294*Math.PI/180,ux=Math.sin(a),uy=Math.cos(a),vx=Math.cos(a),vy=-Math.sin(a)
 const b=firme[0].azimut*Math.PI/180,f=Math.sin(b)/1.86,g=Math.cos(b)/1.86
@@ -122,7 +122,7 @@ const info={id:'ES01',tipo:'empedrado_irregular',ancho_px:w,alto_px:h,ancho_m:wm
  rgb:{archivo:'RGB.png',sha256:hash(colores),bytes:colores.length,canales:3,espacio:'sRGB',pixeles_sha256:hash(rgb)},
  altura:{archivo:'Altura.png',sha256:hash(alturas),bytes:alturas.length,canales:1,espacio:'lineal',pixeles_sha256:hash(relieve),escala_mm:18},
  filtro_png:'Sub',muestras_por_pixel:4,pixeles_utiles_con_margen:n,
- shader_sha256:hash(readFileSync(ruta('canaleta.js'))),secciones_sha256:hash(readFileSync(ruta('Bandas_estudio.json'))),mascara_sha256:hash(readFileSync(ruta('Firme_estudio.json'))),
+ shader_sha256:hash(readFileSync(ruta('canaleta.js'))),secciones_sha256:hash(readFileSync(ruta('Bandas_estudio.json'))),mascara_sha256:hash(readFileSync(ruta('../../../firme.json'))),
  limites:'Material procedural. El pigmento base no incluye humedad dinámica, cielo, oclusión o iluminación. El relieve es solo para normal o bump. No desplazar vértices ni usar para colisión. El margen externo no amplía la geometría.',
  procedencia:bandas.referencias}
 console.log(info.rgb,info.altura,n)

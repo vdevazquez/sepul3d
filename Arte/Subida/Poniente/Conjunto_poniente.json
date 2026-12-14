@@ -1,0 +1,368 @@
+{
+ "copia": "94b289d65fea310b2764b955dfca99e4ad5fec22d8cd5aebe8800081265b9c79",
+ "base": "db4e051afb3f6c8dde9639ff9486ea906f78e0d4275e8562330cfb1b49ed43dd",
+ "apoyos": "9087821bb9fca17b4c9af759eb267cd4804643ebeec6c18edde6584791b61d62",
+ "GLB": {
+  "archivo": "Poniente_C.glb",
+  "bytes": 89812,
+  "sha256": "b818a35d985128a9379db0e7991e6acdc9fc9d5cf487500f0c88a506336930c2"
+ },
+ "pared": {
+  "nombre": "C · Fábrica junto al vano de poniente",
+  "vertices": 284,
+  "triangulos": 444,
+  "area_minima": 0.007977431,
+  "uv": 888,
+  "cerrada": true,
+  "intersecciones": {
+   "Templo de referencia · Piedra": 315,
+   "Templo de referencia · Metal": 0,
+   "Templo de referencia · Madera": 0,
+   "Templo de referencia · Teja": 20,
+   "Losa de contraste · oeste": 2,
+   "Terreno 2025 · recorte regular": 297
+  },
+  "reserva_anterior": {
+   "Templo de referencia · Piedra": 273,
+   "Templo de referencia · Metal": 0,
+   "Templo de referencia · Madera": 0,
+   "Templo de referencia · Teja": 97,
+   "Losa de contraste · oeste": 3,
+   "Terreno 2025 · recorte regular": 277
+  }
+ },
+ "metal": {
+  "bloques": [
+   {
+    "nombre": "A Poniente · lectura del hierro · Metal",
+    "vertices": 268,
+    "triangulos": 480,
+    "area_minima": 0.000423081,
+    "uv": 804,
+    "cerrada": true
+   },
+   {
+    "nombre": "A Poniente · bandas inferiores · Metal",
+    "vertices": 24,
+    "triangulos": 36,
+    "area_minima": 0.000350958,
+    "uv": 72,
+    "cerrada": true
+   }
+  ],
+  "interseccion": {
+   "A Poniente · lectura del hierro · Metal": {
+    "Templo de referencia · Piedra": 0,
+    "Templo de referencia · Metal": 0,
+    "Templo de referencia · Madera": 0,
+    "Templo de referencia · Teja": 0,
+    "Fábrica de poniente": 14,
+    "Apoyo provisional": 260,
+    "Suelo anterior": 222
+   },
+   "A Poniente · bandas inferiores · Metal": {
+    "Templo de referencia · Piedra": 0,
+    "Templo de referencia · Metal": 0,
+    "Templo de referencia · Madera": 0,
+    "Templo de referencia · Teja": 0,
+    "Fábrica de poniente": 0,
+    "Apoyo provisional": 0,
+    "Suelo anterior": 0
+   }
+  },
+  "perfiles": [
+   {
+    "s": 0.1089,
+    "terreno": 111.4996872,
+    "suelo_menos_metal": 0.0216872
+   },
+   {
+    "s": 0.24148,
+    "terreno": 111.493515,
+    "suelo_menos_metal": 0.015515
+   },
+   {
+    "s": 0.3563,
+    "terreno": 111.4917374,
+    "suelo_menos_metal": 0.0137374
+   },
+   {
+    "s": 0.4887,
+    "terreno": 111.4907837,
+    "suelo_menos_metal": 0.0127837
+   },
+   {
+    "s": 0.63865,
+    "terreno": 111.489418,
+    "suelo_menos_metal": 0.011418
+   },
+   {
+    "s": 0.75911,
+    "terreno": 111.4876862,
+    "suelo_menos_metal": 0.0096862
+   },
+   {
+    "s": 0.9059,
+    "terreno": 111.4859619,
+    "suelo_menos_metal": 0.0079619
+   },
+   {
+    "s": 1.02031,
+    "terreno": 111.4857483,
+    "suelo_menos_metal": 0.0077483
+   },
+   {
+    "s": 1.13758,
+    "terreno": 111.4855347,
+    "suelo_menos_metal": 0.0075347
+   },
+   {
+    "s": 1.26064,
+    "terreno": 111.4852982,
+    "suelo_menos_metal": 0.0072982
+   },
+   {
+    "s": 1.38361,
+    "terreno": 111.4790802,
+    "suelo_menos_metal": 0.0010802
+   },
+   {
+    "s": 1.50357,
+    "terreno": 111.4728775,
+    "suelo_menos_metal": -0.0051225
+   },
+   {
+    "s": 1.68481,
+    "terreno": 111.4647522,
+    "suelo_menos_metal": -0.0132478
+   }
+  ],
+  "vistas": {
+   "17": {
+    "muestras_visibles_por_vertical_de_11": [
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     0,
+     0,
+     0
+    ],
+    "con_alguna_muestra_visible": 10,
+    "bandas_de_101": [
+     {
+      "Fábrica de poniente": 24,
+      "libre": 77
+     },
+     {
+      "libre": 101
+     },
+     {
+      "Fábrica de poniente": 25,
+      "libre": 76
+     },
+     {
+      "Fábrica de poniente": 25,
+      "libre": 76
+     }
+    ],
+    "hueco_superior": {
+     "libre": 873
+    },
+    "registro": {
+     "recolocada_A": [
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre"
+     ],
+     "recolocada_B": [
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre"
+     ],
+     "anterior_A": [
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "muro",
+      "muro",
+      "muro",
+      "muro",
+      "muro"
+     ],
+     "anterior_B": [
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "muro"
+     ]
+    }
+   },
+   "19": {
+    "muestras_visibles_por_vertical_de_11": [
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11
+    ],
+    "con_alguna_muestra_visible": 13,
+    "bandas_de_101": [
+     {
+      "libre": 101
+     },
+     {
+      "libre": 101
+     },
+     {
+      "libre": 101
+     },
+     {
+      "libre": 101
+     }
+    ],
+    "hueco_superior": {
+     "A Poniente · lectura del hierro · Metal": 205,
+     "libre": 3323
+    },
+    "registro": {
+     "recolocada_A": [
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre"
+     ],
+     "recolocada_B": [
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre"
+     ],
+     "anterior_A": [
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre"
+     ],
+     "anterior_B": [
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre",
+      "libre"
+     ]
+    }
+   },
+   "Frontal_O": {
+    "muestras_visibles_por_vertical_de_11": [
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11,
+     11
+    ],
+    "con_alguna_muestra_visible": 13,
+    "bandas_de_101": [
+     {
+      "libre": 101
+     },
+     {
+      "libre": 101
+     },
+     {
+      "libre": 101
+     },
+     {
+      "libre": 101
+     }
+    ],
+    "hueco_superior": {
+     "libre": 3177
+    }
+   }
+  }
+ },
+ "movidos": {
+  "0.0": 50,
+  "-0.616": 50,
+  "0.147": 60,
+  "-0.13": 60,
+  "0.045": 20,
+  "-0.139": 20
+ }
+}

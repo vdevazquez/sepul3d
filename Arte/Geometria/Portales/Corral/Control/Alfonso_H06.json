@@ -1,0 +1,38 @@
+{
+  "origen": "UTM 30N ETRS89 trasladado. Metros Blender, glTF (x,z,−y).",
+  "referencia": "DGC INSPIRE Edificios y Direcciones 40227. Vista exterior de 14/04/2015 y contraste de esquina de la misma fecha, sin imagen incluida. Cubierta según LiDAR de 2025. Sin validación en calle.",
+  "sustituye_visual": [
+    556
+  ],
+  "sobre_parte": [],
+  "colision": "Huella DGC. Sin acceso interior verificado.",
+  "tramos": [
+    {
+      "tramo": "F0556-00-006",
+      "alcance": "Puerta de madera con número 1 y dos cierres de reja. Dos plantas altas con dos balconeras y una ventana a la izquierda. Balcón superior compartido, bajantes, cableado y farol."
+    },
+    {
+      "tramo": "F0556-00-000",
+      "alcance": "Extremo corto del mismo frente, cadena, bajante y encuentro de cornisa."
+    }
+  ],
+  "cubierta": "Techos/control_conexiones.json",
+  "frente_quebrado_m": 11.2666,
+  "huecos_en_ensayo": 9,
+  "limites": "Lectura exterior de 2015. El pie del portal izquierdo queda oculto. El uso del hueco derecho queda por verificar. La placa se aprecia también en 2024, sin medición del tamaño. Se omiten objetos provisionales, coches y aceras sin medida. El dibujo de la piedra y los herrajes es ilustrativo. Las dimensiones de los huecos, vuelos, testeros y encuentros quedan por contrastar.",
+  "variante_reja": "B",
+  "apoyo_reja": "Portales/Corral/Reja.json",
+  "placa": {
+    "u_m": 2.31,
+    "z_m": 78.069,
+    "d_m": 0.125,
+    "numero": 1,
+    "observaciones": "Portales/Corral/LEEME.md"
+  },
+  "suelo_aislado": "Portales/Corral/Pie0556.json",
+  "malla": {
+    "triangulos": 39808,
+    "primitivas": 5,
+    "bytes": 3475100
+  }
+}

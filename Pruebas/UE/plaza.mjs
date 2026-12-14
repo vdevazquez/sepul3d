@@ -45,8 +45,10 @@ try {
   for(let i=0;i<inicio.readUInt32LE(4);++i){
     const sec=bloque(pos,24)
     const n=sec.readUInt32LE(4), caras=sec.readUInt32LE(8), marca=sec[15]
-    if (marca===5||marca===12) assert.notEqual(sec.readUInt32LE(0),2003)
-    else if ([6,7,8,9,10,11,13,14].includes(marca)) assert.equal(sec.readUInt32LE(0),2003)
+    // Los paños de fábrica del Regidor (16) y del Castillo (17) se
+    // comprueban en mortero.py. Las bandas T02 (15) y BA01 (18) en bandas.mjs.
+    if ([5,12,16,17].includes(marca)) assert.notEqual(sec.readUInt32LE(0),2003)
+    else if ([6,7,8,9,10,11,13,14,15,18].includes(marca)) assert.equal(sec.readUInt32LE(0),2003)
     else if (marca>=2) {
       assert.equal(sec.readUInt32LE(0),2003)
       assert([2,3,4].includes(marca))

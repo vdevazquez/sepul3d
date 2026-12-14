@@ -3,26 +3,34 @@
   "nota": "Archivos auxiliares de la escena y pruebas. Los grupos se pueden restaurar por separado. Sin descargas de red.",
   "lotes": [
     {
+      "ruta": "Blender/Acabados.zip",
+      "grupo": "blender",
+      "bytes": 15057099,
+      "sha256": "204db86cd169d912c35a7ba6300716c1a4a0f28abc2514c15b3d28685ff03654",
+      "dividido": true,
+      "archivos": 10
+    },
+    {
       "ruta": "Blender/Alternativas.zip",
       "grupo": "blender",
-      "bytes": 33476538,
-      "sha256": "a5fce1b85c25ee8f38abf9d9e7d4483955ff93accb7b74bce22afdddcd3d01f3",
+      "bytes": 60688551,
+      "sha256": "a750af2828b6f49fc93b56983705c0ab7c3960043d852cdb0fa7b083a01fe1e3",
       "dividido": true,
-      "archivos": 49
+      "archivos": 68
     },
     {
       "ruta": "Blender/Estudio.zip",
       "grupo": "blender",
-      "bytes": 108795915,
-      "sha256": "c8e4ddc29ae346f7ed072fe592da134f341f7b51e96545011e21bf1b7e91da65",
+      "bytes": 127174084,
+      "sha256": "43737e2bdb4b4a351029a5ad09d49f821a504c99399fe95fe709f23d77799a4c",
       "dividido": true,
       "archivos": 1
     },
     {
       "ruta": "Blender/Materiales.zip",
       "grupo": "blender",
-      "bytes": 30979728,
-      "sha256": "e077ddc95b9007e29d020f38287a4c735061cbbfc00cf08cd836d692cee40475",
+      "bytes": 31028443,
+      "sha256": "8008cd1cd97ba11e5e5c871dc558385741870b122db11007aafa629d5334484a",
       "dividido": true,
       "archivos": 30
     },
@@ -35,12 +43,20 @@
       "archivos": 1
     },
     {
+      "ruta": "Blender/Taller_Figuras.zip",
+      "grupo": "blender",
+      "bytes": 540042,
+      "sha256": "23551c158f9ae0646dec8272245630b30346d1a5376b3de0590c422da76c74b6",
+      "dividido": false,
+      "archivos": 1
+    },
+    {
       "ruta": "Blender/Taller_Geometria.zip",
       "grupo": "blender",
-      "bytes": 90870757,
-      "sha256": "57687838c6ebd28179b689e48a6148889f2d4ca9968cde32d3f86e5979a77330",
+      "bytes": 155865827,
+      "sha256": "52818deb2abd083d46250f9b46cad0dd529c908f59242ed7f867b3097d29062e",
       "dividido": true,
-      "archivos": 33
+      "archivos": 42
     },
     {
       "ruta": "Blender/Taller_Montura.zip",
@@ -61,18 +77,18 @@
     {
       "ruta": "Blender/Taller_Referencias.zip",
       "grupo": "blender",
-      "bytes": 44585187,
-      "sha256": "ec019f5e7ec8afd23de8b9febf6c94827663661028aade3190547ed7f02422e9",
+      "bytes": 49796248,
+      "sha256": "a7a106352768061a57fcc30be74279f5b946e8b05bb5d2480f098e279e851192",
       "dividido": true,
-      "archivos": 36
+      "archivos": 39
     },
     {
       "ruta": "Blender/Taller_Subida.zip",
       "grupo": "blender",
-      "bytes": 23142739,
-      "sha256": "818d23314236d2d17c3b1735b1f6e99dd17ae17e6b2772a097e2c9f38a685c9b",
+      "bytes": 36983993,
+      "sha256": "da52a99954618db02138f1f4ce7302d3e3cb063260376b3e1b17711c45e5ca03",
       "dividido": true,
-      "archivos": 20
+      "archivos": 27
     },
     {
       "ruta": "Blender/Taller_Trigo.zip",
@@ -83,10 +99,34 @@
       "archivos": 2
     },
     {
+      "ruta": "Blender/Territorio.zip",
+      "grupo": "blender",
+      "bytes": 136307750,
+      "sha256": "7f3a81270366b02d26cd665d8acd8333fb688ec5ab5d154ab8f9069ba43c50f4",
+      "dividido": true,
+      "archivos": 24
+    },
+    {
+      "ruta": "Evidencias/Alfonso.zip",
+      "grupo": "pruebas",
+      "bytes": 4079143,
+      "sha256": "68d628ee59e896b1e3b02f2276cc333a78782ebf8fc7197d5e8f4f0770d14273",
+      "dividido": false,
+      "archivos": 4
+    },
+    {
+      "ruta": "Evidencias/Antecedentes.zip",
+      "grupo": "pruebas",
+      "bytes": 9842074,
+      "sha256": "661bf4a426adef0c7dd8dd140f6faa02fbc3da13edd3fbe7d291d30c1e376ab1",
+      "dividido": true,
+      "archivos": 13
+    },
+    {
       "ruta": "Evidencias/Atlas.zip",
       "grupo": "pruebas",
-      "bytes": 6607305,
-      "sha256": "21ca0cc3a493c643aafc54d29006ff480cae2bcf911c3198baf13907fc1b23b1",
+      "bytes": 6611228,
+      "sha256": "f056d77bd2ad5e5351354be5993fba5e2954b05069b7af309eba0b6d68ee0295",
       "dividido": false,
       "archivos": 3
     },
@@ -117,16 +157,16 @@
     {
       "ruta": "Evidencias/Camaras.zip",
       "grupo": "pruebas",
-      "bytes": 82439936,
-      "sha256": "371b2822e0ec9a376cf8967b31f31dff3537b4c398bb5f7f760147b3adbf09ed",
+      "bytes": 101529747,
+      "sha256": "7fdcfda9edee5b4aae2ea121f37bdab16b1b97834830073774eb47ce362a8f03",
       "dividido": true,
-      "archivos": 93
+      "archivos": 114
     },
     {
       "ruta": "Evidencias/Capturas.zip",
       "grupo": "pruebas",
-      "bytes": 67115955,
-      "sha256": "ba55d34ca2556079f1338ae84c7df9dbdafed518693ad19fd905a99806c6e2da",
+      "bytes": 67415237,
+      "sha256": "0cac7c835bed91858291e342b6671046962c50ea7309a9004a01e7dbfd262d4a",
       "dividido": true,
       "archivos": 52
     },
@@ -163,6 +203,14 @@
       "archivos": 4
     },
     {
+      "ruta": "Evidencias/Fernan.zip",
+      "grupo": "pruebas",
+      "bytes": 10586354,
+      "sha256": "3f264396c63b97dd47b3ae464151b8cbab1f30f70588b3c26026252744bdb9f8",
+      "dividido": true,
+      "archivos": 9
+    },
+    {
       "ruta": "Evidencias/Figuras.zip",
       "grupo": "pruebas",
       "bytes": 926573,
@@ -173,18 +221,26 @@
     {
       "ruta": "Evidencias/Geometria.zip",
       "grupo": "pruebas",
-      "bytes": 34226849,
-      "sha256": "8140170658dbb322d3a64c04d0109b2511280b561710ea432765b1872231c420",
+      "bytes": 38496604,
+      "sha256": "51cbc047c3457ec5d6a0ad3cd0340a287f4e52a59066b66193522d057c0ed5cc",
       "dividido": true,
-      "archivos": 24
+      "archivos": 28
     },
     {
       "ruta": "Evidencias/Ilustraciones.zip",
       "grupo": "pruebas",
-      "bytes": 99093921,
-      "sha256": "26e6abaaa12fa2838d3c9cbf577d2d829f005c7f0b9b633cd66b9219bc7cff6d",
+      "bytes": 95776495,
+      "sha256": "1007632022230ffcc455d63e0693659bc6bcceb3b744e14522c407fa06261e67",
       "dividido": true,
-      "archivos": 221
+      "archivos": 215
+    },
+    {
+      "ruta": "Evidencias/Ladera.zip",
+      "grupo": "pruebas",
+      "bytes": 7978300,
+      "sha256": "0771ab44b244f18433b66ed491395362c4f2df01e79a825ec8196618d9e133db",
+      "dividido": true,
+      "archivos": 7
     },
     {
       "ruta": "Evidencias/Lucernarios.zip",
@@ -197,10 +253,10 @@
     {
       "ruta": "Evidencias/Medidas.zip",
       "grupo": "pruebas",
-      "bytes": 24691795,
-      "sha256": "4cdb1393775e80926b96a78603b5f26d0af02367facb9707e04fee491cef0e44",
+      "bytes": 26848427,
+      "sha256": "736d73b40b74e6d55879d102537f2df7ebef73f0fb45acf73f4711fefb66a9e3",
       "dividido": true,
-      "archivos": 138
+      "archivos": 172
     },
     {
       "ruta": "Evidencias/Navegador.zip",
@@ -213,8 +269,8 @@
     {
       "ruta": "Evidencias/Nube.zip",
       "grupo": "pruebas",
-      "bytes": 7625887,
-      "sha256": "eea958a08eca58ce01289564f1c77c26f4dcdd718eabb07fadd5343304065b40",
+      "bytes": 7664400,
+      "sha256": "c90ea9a1f1ddbae02970fecad8aa0113ef9f1e68adcbcfce3f8d991c3c46e9e2",
       "dividido": true,
       "archivos": 4
     },
@@ -225,6 +281,22 @@
       "sha256": "7477cb9470d41c89fbdb6292e35820327efbe3c09bbf116306a42563832ca3ea",
       "dividido": false,
       "archivos": 4
+    },
+    {
+      "ruta": "Evidencias/Pavimentos.zip",
+      "grupo": "pruebas",
+      "bytes": 1152514,
+      "sha256": "1aecc0adf5171bbd27bf4ccb91c403c0452c98e298ede4205ef053832ddfd328",
+      "dividido": false,
+      "archivos": 3
+    },
+    {
+      "ruta": "Evidencias/Plazas.zip",
+      "grupo": "pruebas",
+      "bytes": 46375886,
+      "sha256": "2eb0aeb169a79862fe000b8acc2f3207045f21074b1b777cacfbe742c22132e8",
+      "dividido": true,
+      "archivos": 84
     },
     {
       "ruta": "Evidencias/Pruebas_Coloma.zip",
@@ -245,8 +317,8 @@
     {
       "ruta": "Evidencias/Pruebas_Mision.zip",
       "grupo": "pruebas",
-      "bytes": 10777915,
-      "sha256": "e76e685d5245f76db21e1fa0ec732a04e09f6553ae58ab06c7b7ae1ef0dc62a6",
+      "bytes": 10784994,
+      "sha256": "4da32719a3e7705803c47748af5d32c7eb6df722b6ea5ef30e72abb746092b31",
       "dividido": true,
       "archivos": 53
     },
@@ -293,18 +365,18 @@
     {
       "ruta": "Evidencias/Revision.zip",
       "grupo": "pruebas",
-      "bytes": 18860499,
-      "sha256": "950d24e7be46240f600d32f9c62bc4bbd46fe96f5adcf62bdb37f7ef7bb62b80",
+      "bytes": 24749029,
+      "sha256": "cb224fc5a5ae048bf74401552087ead03b1a193609acc46282fc2ca1bb758e97",
       "dividido": true,
-      "archivos": 157
+      "archivos": 181
     },
     {
       "ruta": "Evidencias/Subida.zip",
       "grupo": "pruebas",
-      "bytes": 59539962,
-      "sha256": "6c326eaa80f5e8a453fe350c143bde699b8d6655a08f68ef36f5f7a2a1b39339",
+      "bytes": 87755807,
+      "sha256": "413d7c05e6f8bede59f988604cdebc4bc4307cf49a0d4f74e6d34d44506afef9",
       "dividido": true,
-      "archivos": 62
+      "archivos": 103
     },
     {
       "ruta": "Evidencias/Superficies.zip",
@@ -321,6 +393,14 @@
       "sha256": "e2ab06cb32e521ad8ef786633719e3a8e9b070af2c4ba893f3f24c5d0771ac32",
       "dividido": true,
       "archivos": 13
+    },
+    {
+      "ruta": "Evidencias/Villa.zip",
+      "grupo": "pruebas",
+      "bytes": 10004037,
+      "sha256": "9a0046fde3e9a6844635ced4d2f67ad1dafd06c5f7eb8784ad4c557855d6384c",
+      "dividido": true,
+      "archivos": 20
     },
     {
       "ruta": "Videos/Sepulveda_El_segundo_saco.zip",
@@ -349,10 +429,10 @@
     {
       "ruta": "Datos/Arquitectura.zip",
       "grupo": "web",
-      "bytes": 24307160,
-      "sha256": "3ed8ac66fa35ed650a7e734e1dd31b1d704f1fd5b0033308ff7d64a9c71cc709",
+      "bytes": 30563289,
+      "sha256": "12ceb53b02411e90403a44452e83f224daa7c31869d74aab3ecd01616dd8c3f2",
       "dividido": true,
-      "archivos": 49
+      "archivos": 58
     },
     {
       "ruta": "Datos/Cartografia.zip",
@@ -373,10 +453,10 @@
     {
       "ruta": "Datos/Figuras.zip",
       "grupo": "web",
-      "bytes": 4830398,
-      "sha256": "452ea0bd253cf054be78441a7656417e04e308b27b006e84dc18d2f02cf89b2d",
+      "bytes": 5578702,
+      "sha256": "4e8f98860bb2914d9623646917d85ca1b8453a03d6325da97cf691b9f446679a",
       "dividido": false,
-      "archivos": 27
+      "archivos": 34
     },
     {
       "ruta": "Datos/Fotografias.zip",
@@ -389,8 +469,8 @@
     {
       "ruta": "Datos/Lectura.zip",
       "grupo": "web",
-      "bytes": 1269394,
-      "sha256": "29e546eddbb8fd7fb8e972cf297099a2c782b52928e459f16d0b1fb0aa90e36f",
+      "bytes": 1552084,
+      "sha256": "365116295ff0e8b02b37ca91b8bcd1548a691012d829ec4e3ebc9e4f4a74fbe2",
       "dividido": false,
       "archivos": 2
     },

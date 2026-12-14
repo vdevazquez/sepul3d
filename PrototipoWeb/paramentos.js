@@ -1,3 +1,4 @@
+import {vecindad} from './acabadoVilla.js'
 // Variación material de la caliza, cal y mampostería. Se evalúa en metros del modelo.
 // Es un acabado de estudio con la luz del juego. No modifica la forma ni la edad de las fachadas.
 import * as T from 'three'
@@ -37,11 +38,11 @@ export function mampuesto(mat,clara=false){
  mat.roughness=.91
  mat.color.multiplyScalar(clara?1.12:1.34)
 }
-export function paramento(mat){
- mat.customProgramCacheKey=()=> 'caliza-pie-v1'
+export function paramento(mat,fuera=false){
+ mat.customProgramCacheKey=()=>fuera?'caliza-villa-v1':'caliza-pie-v1'
  mat.onBeforeCompile=shader=>{
   shader.uniforms.uFachada=density
-  shader.uniforms.uRasante=rasante
+  shader.uniforms.uRasante=fuera?{value:vecindad()}:rasante
   shader.vertexShader='varying vec3 vSillar;\n'+shader.vertexShader.replace('#include <begin_vertex>',
    '#include <begin_vertex>\n vSillar=(modelMatrix*vec4(transformed,1.)).xyz;')
   shader.fragmentShader='varying vec3 vSillar; uniform sampler2D uFachada; uniform sampler2D uRasante;\n'+shader.fragmentShader
@@ -53,7 +54,7 @@ export function paramento(mat){
     vec3 amplio=texture2D(uFachada,frente*vec2(.165,.103)).rgb;
     vec3 fino=texture2D(uFachada,fondo*vec2(.82,.79)+frente*vec2(.47,.02)).rgb;
     float vena=texture2D(uFachada,frente*vec2(.55,.044)+fondo*vec2(-.61,.011)).g;
-    float rasante=dot(texture2D(uRasante,vSillar.xz/305.5+.5).rg,vec2(652.8,2.55));
+    float rasante=dot(texture2D(uRasante,vSillar.xz/${fuera?'1496.25':'305.5'}+.5).rg,vec2(652.8,2.55))${fuera?'-40.96':''};
     float distancia=vSillar.y-rasante;
     float agua=(1.-smoothstep(.0,.32+.77*amplio.b+.26*fino.g,distancia))*
               smoothstep(-1.75,-.10,distancia);

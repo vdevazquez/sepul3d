@@ -1,0 +1,63 @@
+{
+  "fuentes": {
+    "geo.js": "2c1817d92007d7286f561330ca397216ddf9edf32c2233493093fc1403fa6221",
+    "motor.js": "81dcde1853d8bca1382733349679b33ce2c510bddf58f06127721777466fd631",
+    "continuidad.js": "b1005a994e0bdd07bd54b4086b697070d4c406949f03616f10c5beb286845b1f",
+    "recuperarFernan.js": "917e2f432f8f000665ef84f42ec13beb67bddfce581f860d40d0cf29c23d378f",
+    "contactoMula.js": "5fbbf0d1f911f212ed9f83362ab15fe536d839683cb41a8eb864100afec9530c",
+    "contornos.json": "b7d488f8ed86f6a84e5de0f32275c9628fecd44a030a6036c7e98dce8ce7c2bb",
+    "../Arte/Referencias/Fernan/Pie0571.json": "9667958fbdbaae01fa870307d8f8780733be831dada871b78c54100c2d9f8485"
+  },
+  "cada": {
+    "cruce": {
+      "muestras": 990,
+      "inicioInvalido": 495,
+      "antes": 605,
+      "llegan": 0,
+      "soloLegal": 495,
+      "completanLegales": 0,
+      "maxDesnivel": 0.0348143
+    },
+    "calle": {
+      "muestras": 30,
+      "inicioInvalido": 0,
+      "antes": 30,
+      "llegan": 30,
+      "soloLegal": 30,
+      "completanLegales": 30,
+      "maxDesnivel": 0.4715237
+    },
+    "servicio": {
+      "muestras": 30,
+      "inicioInvalido": 0,
+      "antes": 30,
+      "llegan": 30,
+      "soloLegal": 30,
+      "completanLegales": 30,
+      "maxDesnivel": 0.5208346
+    }
+  },
+  "ejes": {
+    "292739207": {
+      "inicio": 55.8387007,
+      "fin": 73.7840645,
+      "menor": 0.0008796,
+      "s": 57.9987007,
+      "pt": [
+        -20.7308056,
+        66.4053025
+      ],
+      "tramo": [
+        56.5687007,
+        62.4987007
+      ]
+    },
+    "292739247": {
+      "inicio": 23.2476793,
+      "fin": 40.6069242,
+      "menor": null,
+      "tramo": null
+    }
+  },
+  "errores": []
+}

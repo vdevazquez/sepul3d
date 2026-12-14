@@ -1,3 +1,6 @@
+import {texturasLigeras,losaContinua,calzadaContinua} from './calidad.js'
+import {superficieCarcel} from '../Arte/Referencias/Pavimentos/carcel.js'
+import {superficieBarbacana,juntasBarbacana} from './barbacana.js'
 import {canaleta} from '../Arte/Subida/Frentes/Bordes/Pavimento/canaleta.js'
 import lf from '../Arte/Precision/Fueros/LF01.json' with {type:'json'}
 import lateral from '../Arte/Precision/Fueros/LF02.json' with {type:'json'}
@@ -68,7 +71,9 @@ export function firmes(scene,ao){
    const geo=superficie(tramo)
    if(id==='LF01')uvBanda(geo,tramo.eje,tramo.periodo,tramo.origen_uv)
    const piedra=id==='P01'||id==='P05'
-   const clave=id==='T01'||id==='ES01'?id:piedra?'P01+05':tipo
+   const carcel=id==='T02'&&!losaContinua
+   const clave=id==='T01'||carcel||id==='ES01'?id:piedra?'P01+05':tipo
+   if(carcel)tiles[clave]=pavimento(ao,superficieCarcel(texturasLigeras?1024:2048))
    if(id==='T01')tiles[clave]=pavimento(ao,superficieLosa())
    if(piedra&&!tiles[clave])tiles[clave]=pavimento(ao,superficiePlaza(),true)
    if(!tiles[clave]){
@@ -80,21 +85,30 @@ export function firmes(scene,ao){
    const tile=new T.Mesh(geo,tiles[clave]);tile.name='Firme_'+id;tile.receiveShadow=true;tile.userData.fija='firme';group.add(tile)
  }
  group.add(sueloJardin(T,superficie,ao))
- // El tono se extingue hacia el límite de lectura de la ortofoto. Se mantiene
- // el terreno bajo la banda y su sonido, sin atribuirle un adoquinado.
+ // El fondo de BA01 se delimita por contraste aéreo. La fotografía de calle
+ // sugiere despiece. Con ?asfalto se recupera la lectura continua de OSM.
  const intermedio=pavimento(ao,composicion(),true)
- const asfalto=pavimento(ao,composicion('calzada'),true)
+ const centro=pavimento(ao,calzadaContinua?composicion('calzada'):superficieBarbacana(texturasLigeras?512:1024),true)
  for(const t of [lateral,calzada,franja]){
-  const m=t.tipo==='calzada'?asfalto:intermedio,g=superficie(t)
+  const m=t.tipo==='calzada'?centro:intermedio,g=superficie(t)
   transicion(T,g,m,t)
+  if(t===calzada&&!calzadaContinua){
+   juntasBarbacana(g)
+   m.name='Barbacana · adoquín de estudio'
+  }
   const margen=new T.Mesh(g,m)
+   // Estas tres capas se funden con el suelo. El centro de BA01 queda a
+   // media calle. Al rebasarlo, ordenar solo por distancia ocultaría el
+   // contacto de los pies bajo el adoquín hasta el final de Barbacana.
+   margen.renderOrder=-2
   margen.receiveShadow=true;margen.name='Firme_'+t.id;margen.userData.fija='firme'
   group.add(margen)
  }
  scene.add(group)
  return v=>group.visible=v
 }
-export const sobreAdoquin=p=>tramos.some(({puntos:q})=>{
+const piezas=calzadaContinua?tramos:tramos.concat(calzada)
+export const sobreAdoquin=p=>piezas.some(({puntos:q})=>{
  let inside=false
  for(let i=0,j=q.length-1;i<q.length;j=i++){
    const [x,y]=q[i],[u,v]=q[j]

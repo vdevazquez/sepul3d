@@ -45,6 +45,20 @@ def placas():
     T=leer(G.parent.parent/'BaseOriginal/Base_Sepulveda/Volumenes_Catastro.json')
     p=np.asarray(T[551][1][0],float);a=p[2];u=unit(p[1]-a)
     out={('PZ TRIGO','1'):verificar(G.parent/'Referencias/Trigo_ensayo.glb',a+7.358*u+.096*normal(u),u,80.11,1)}
+    ref=leer(G/'Castillo_ensayo.json')['placa']
+    axis=unit(np.array([3.34,9.36]))
+    pos=np.array([47.35,-20.64])+ref['u_m']*axis+ref['d_m']*normal(axis)
+    out[('PZ ESPAÑA','1')]=verificar(G/'Castillo_ensayo.glb',pos,axis,ref['z_m'],1)
+    # Anclaje de la placa sobre F0556/6. La arista 0 gira ligeramente antes
+    # de este paño. El saliente conserva el encuentro en inglete de paño.py.
+    ref=leer(G/'Alfonso_ensayo.json')['placa']
+    p=np.asarray(T[556][1][0],float)
+    a,b,c=p[[1,0,6]]
+    t=unit(c-b);v=normal(t);v0=normal(unit(b-a))
+    bis=(v+v0)/(1+v@v0);x=ref['u_m']-np.linalg.norm(b-a)
+    w=bis+(v-bis)*x/np.linalg.norm(c-b)
+    assert 0<x<np.linalg.norm(c-b) and ref['numero']==1
+    out[('CL ALFONSO VI','1')]=verificar(G/'Alfonso_ensayo.glb',b+x*t+ref['d_m']*w,t,ref['z_m'],1)
     data={r['numero']:r for r in leer(G/'Techos/control_barbacana.json')}
     for n,x,h,d in [(5,6.516,2.641,.059),(8,6.53,2.75,.137),(10,8.14,3.031,.137),(12,3.46,2.457,.127),(9,7.95,78.627,.137)]:
         f=data[n];a=np.array(f['desde']);b=np.array(f['hasta']);u=unit(b-a);w=normal(u)
@@ -87,11 +101,14 @@ def main():
     filas_censo=[];res=Counter();inicial=Counter();marcas=[]
     notas={('PZ TRIGO','5'):'Restos y vacío en el vuelo de 2025, sin frente actual restituido.',
            ('PZ TRIGO','7'):'Cuerpo de fachada documentado. Acceso exacto pendiente.',
+           ('PZ ESPAÑA','1'):'Cifra a la izquierda del dintel en F0540-00-010. La placa de nombre de la Plaza del Trigo queda en el lateral F0542-00-029.',
            ('PZ ESPAÑA','7'):'Soportal. La dirección cae más cerca del fondo que de la cara de los arcos.',
            ('PZ ESPAÑA','18'):'Soportal. Falta confirmar qué puerta le corresponde.',
            ('CL BARBACANA','5'):'El punto cae junto a un quiebro. La placa se ensaya en la arista larga contigua.',
            ('CL BARBACANA','9'):'Dos partes en un solo paño. La dirección queda cerca de 0585 y la segunda puerta en 0584.',
            ('CL BARBACANA','10'):'Hay placa. La cifra resulta del registro de direcciones.',
+           ('CL ALFONSO VI','1'):'Cifra visible en 2015 y 2024 sobre la puerta izquierda de F0556/6. La dirección corresponde a la finca con 0554–0556 y se conserva en su posición oficial.',
+           ('CL FERNAN GONZALEZ','12'):'Fachada del testero documentada en 2015 y en la ficha 390. La posición del acceso queda por verificar.',
            ('CL SUBIDA SALVADOR','11'):'Sin parte coincidente. Se conserva como dirección sin asignación.'}
     pares=set()
     for r in dirs:
@@ -123,6 +140,9 @@ def main():
         filas_censo.append(dict(via=v,numero=n,serie='principal'if (v,n) in pares1 else 'enlace',x=p.x,y=p.y,arista_DGC=k,separacion_m=r['distancia_segmento_m'],estado=estado,
             alzado_proximo_mismo_inmueble=j,distancia_alzado_m=round(d,4) if j else '',relacion=tipo,camaras=' '.join(vis[j]),cifra=caso,
             arista_placa=rplaca,saliente_m=dplaca,placa_x=Q[0],placa_y=Q[1],placa_z=Q[2],distancia_XY_cifra_m=g,desfase_longitudinal_m=h,observacion=notas.get(i,'')))
+    assert len(marcas)==len(detalles)
+    assert next(i['frente_placa']for i in marcas if i['via']=='CL ALFONSO VI')=='F0556-00-006'
+    assert next(i['frente_placa']for i in marcas if i['via']=='PZ ESPAÑA'and i['numero']=='1')=='F0540-00-010'
     tabla(D/'Censo.csv',filas_censo)
     resumen=dict(direcciones=len(filas_censo),encuentros=dict(res),en_cuatro_vias=dict(inicial),serie_principal=dict(Counter(r['estado']for r in filas_censo if r['serie']=='principal')),relacion=dict(Counter(r['relacion']for r in filas_censo)),
         lectura=dict(Counter(r['cifra']for r in filas_censo)),marcas=marcas,

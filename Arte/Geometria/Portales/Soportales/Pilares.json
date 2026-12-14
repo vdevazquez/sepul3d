@@ -2,10 +2,11 @@
   "sha256": {
     "volumenes": "f43bcfed8adc9ec4446bc8bda77bdafb8c71d5df9b41f6b69d8c591f14a9df01",
     "suelo": "6e27eab72dc4c88cae7b9d4fc13fa7200ec1d586fee14f4e99e6b6c73fb74138",
-    "contornos": "6c522e2112138d436483f86b7ae8518918e91398a974320db9cf18cf070f85a6",
+    "contornos": "3cfc47c94f6b6e33bdd7b9021853ebaa2b8ed393321cb0a9520c83a600d1d42e",
+    "Sur18/Pie0762.json": "ca425013d3cd630616aec7890c01ea6fd619bc7fab268257e5f7a07360e653f7",
     "Soportales_ensayo.glb": "9a8b7bcffc00f9b4e836399eb829f3de899ba3ef961a465f6e9c73209e517bb5",
     "mobiliario_soportales.json": "758027555688c20231664675fa109597aedbe82f315b13b955c95833b2686e9c",
-    "Sur18_ensayo.glb": "e8eb34f7f6faf7a6556363ce4f63070683b4a3b3e409d9a55be888ec29008740",
+    "Sur18_ensayo.glb": "62ed73b4a4ec8ab2b92cb4ab45cdc73abe93921b3a2406926be78861d607905b",
     "mobiliario_sur18.json": "1709412d5cbb82a1b293beff97e91e173fcc913ff74466279e1dd99ce9cfaa30",
     "Sur19_ensayo.glb": "fd34ed82d87588672688c7ed462d3331e919fbc315839bf96797c545384cabb6",
     "mobiliario_sur19.json": "4e5ba77a8a812543db616dd201fa27e392997548dd3321cb4974896ad2d17403",

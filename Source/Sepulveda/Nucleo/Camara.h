@@ -5,12 +5,12 @@ namespace SepVista
 {
     constexpr bool ProtegeFachada(unsigned int Parte)
     {
-        return (Parte<2003 || Parte>2006) && Parte!=2009;
+        return (Parte<2003 || Parte>2006) && Parte!=2009 && Parte!=2010;
     }
     constexpr bool MostrarGrupo(unsigned int Parte,bool Ortofoto,int Referencias)
     {
         if (Parte==2003) return !Ortofoto;
-        if (Parte==2004 || Parte==2009) return Referencias>0;
+        if (Parte==2004 || Parte==2009 || Parte==2010) return Referencias>0;
         return Parte!=2005 || Referencias>1;
     }
     constexpr double Radianes=.017453292519943295769;
@@ -43,7 +43,14 @@ namespace SepVista
             if (!Sentido) return 0.;
             return Suave((DesdeEntrada+1080.)/385.)*Suave((1100.-Fase)/445.);
         }
-        double Acortar() const { return 62.*Ventana(); }
+        // Al volver hacia la plaza, librar el saco en el costado sin
+        // lanzar el brazo contra la jamba. Distancias en centímetros desde
+        // el segundo umbral. La ventana se cierra antes de alcanzarlo.
+        double PasoDelSaco() const
+        {
+            return Sentido<0?Suave((Fase+395.)/118.)*Suave((-59.-Fase)/77.):0.;
+        }
+        double Acortar() const { return 62.*Ventana()+12.*PasoDelSaco(); }
         double Inclinacion(double Base,double Z,double Longitud) const
         {
             Base+=Ventana()*8.*Radianes;
@@ -65,8 +72,8 @@ namespace SepVista
             // mientras las dos curvas dejan márgenes distintos en cada sentido.
             // La sonda y el margen óptico limitan después la posición real.
             const double Meta=Sentido>0 ?
-                55.+21.*Suave((Fase+232.)/121.)-48.*Suave((Fase+40.)/208.)+43.*Suave((Fase-328.)/132.)+42.*Suave((Fase-472.)/99.) :
-               -110.+94.*Suave((DesdeEntrada+122.)/207.)-56.*Suave((Fase+241.)/146.)+46.*Suave((Fase-93.)/213.);
+                55.+21.*Suave((Fase+232.)/121.)-48.*Suave((Fase+40.)/208.)+43.*Suave((Fase-328.)/132.)+42.*Suave((Fase-528.)/110.) :
+               -110.+94.*Suave((DesdeEntrada+122.)/207.)-56.*Suave((Fase+241.)/146.)+46.*Suave((Fase-93.)/213.)-18.*PasoDelSaco();
             return Base+(Meta-Base)*Ventana();
         }
         double Encuadrar(double Largo) const
@@ -120,15 +127,29 @@ namespace SepVista
     // Mira primero por el hombro previsto. En la esquina, compara la distancia útil en
     // el centro y en ambos lados antes de aceptar un retroceso muy corto.
     template<typename Sonda>
-    inline double Hombro(double Adelanto,bool Izquierdo,Sonda Barrer)
+    inline double Hombro(double Adelanto,bool Izquierdo,Sonda Barrer,bool Afinar=false)
     {
         const double Maximo=26.+118.*Adelanto;
         const double Lados[3]={Izquierdo ? -32. : Maximo,Izquierdo ? -18. : Maximo*.6,Izquierdo ? 0. : Maximo*.3};
-        double Mejor=-1.,Lado=0.;
+        double Mejor=-1.,Lado=0.,Bloqueado=0.;
         for (const double Q:Lados)
         {
             const double Libre=Barrer(Q);
-            if (Libre>=.99) return Q;
+            if (Libre>=.99)
+            {
+                if (!Afinar || Q<=0. || Bloqueado<=Q || Adelanto<=.05) return Q;
+                // El barrido devuelve la fracción exacta del trayecto. El
+                // intervalo que subdividimos aquí es el de los dos hombros.
+                double Seguro=Q;
+                for (int I=0;I<5;++I)
+                {
+                    const double Medio=(Seguro+Bloqueado)*.5;
+                    if (Barrer(Medio)>=.99) Seguro=Medio;
+                    else Bloqueado=Medio;
+                }
+                return Seguro;
+            }
+            Bloqueado=Q;
             if (Libre>Mejor) {Mejor=Libre;Lado=Q;}
         }
         const double Centro=Barrer(0.);
@@ -152,11 +173,19 @@ namespace SepVista
         return .60*Distancia*std::tan(.5*Radianes*HorizontalGrados);
     }
     template<typename Sonda>
-    inline double AnticiparHombro(double Adelanto,bool Izquierdo,double Margen,bool EnMarcha,Sonda Barrer)
+    inline double AnticiparHombro(double Adelanto,bool Izquierdo,double Margen,bool EnMarcha,Sonda Barrer,bool Afinar=false)
     {
         const auto Limite=[&](double Q){return std::fmax(-Margen,std::fmin(Margen,Q));};
-        const auto Ahora=[&](double Q){return Barrer(Limite(Q),0.);};
-        double Mejor=Limite(Hombro(Adelanto,Izquierdo,Ahora));
+        const auto Ahora=[&](double Q)
+        {
+            const double Valor=Limite(Q),DesdeAqui=Barrer(Valor,0.);
+            // Si al retroceder el hombro aún roza una esquina, una búsqueda
+            // solo en el instante actual devuelve el límite antes del filtrado.
+            // Reservar espacio a 180 ms evita recolocar de golpe el brazo.
+            return Afinar && EnMarcha && Adelanto>.05 && Q>0. ?
+                std::fmin(DesdeAqui,Barrer(Valor,.18)) : DesdeAqui;
+        };
+        double Mejor=Limite(Hombro(Adelanto,Izquierdo,Ahora,Afinar));
         const double Instante=EnMarcha ? .30 : 0.;
         const auto Prueba=[&](double Q)
         {
@@ -180,6 +209,25 @@ namespace SepVista
             }
         }
         return Mejor;
+    }
+
+    inline bool FueraDelVano(const PasoGuiado& Paso)
+    {
+        return Paso.Zona<=0. && Paso.Ventana()<=0.;
+    }
+    // Velocidad y aceleración de salida de esquina en cm/s y cm/s².
+    // Se conserva la recogida inmediata y el perfil guiado del Azogue.
+    inline double Retomar(double Actual,double Ideal,double Dt,double& Velocidad,bool Calle)
+    {
+        if (Dt<=0.) return Actual;
+        const double Deseada=Amortiguar(Actual,Ideal,Dt,10.);
+        if (!Calle || Actual<0. || Deseada<=Actual)
+        {
+            Velocidad=0.;
+            return Deseada;
+        }
+        Velocidad=std::fmin((Deseada-Actual)/Dt,std::fmin(220.,Velocidad+1000.*Dt));
+        return Actual+Velocidad*Dt;
     }
 
     // Adelanta la contracción del brazo si la trayectoria actual se aproxima a una esquina.

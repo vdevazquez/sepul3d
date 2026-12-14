@@ -1,0 +1,56 @@
+{
+  "ediciones": {
+    "Sepulveda_Mapa.zip": "95ec2f8c1fd79047357d80a1a363525abb77f27e2658190f4bde9191fc874016",
+    "AltaV9.zip": "c842d3e6c2df3f153252b6280900753e3242d2b6b898669dd4b609a17c321377",
+    "Sepulveda_Ampliar.zip": "dd3ecf0b6255e6c5aba20ecf459247d4297207b41f35b842f270e90028e8ca3c"
+  },
+  "fallos": [],
+  "descargas": [
+    [
+      "Visitar.html",
+      "54d897c345875d515c34009d72bc684d5e18a42bf62970f096bc9e21ee919276"
+    ],
+    [
+      "Sepulveda_Mapa.zip",
+      "54d897c345875d515c34009d72bc684d5e18a42bf62970f096bc9e21ee919276"
+    ]
+  ],
+  "entorno": "Chromium con los dos documentos servidos en memoria en un origen local de prueba. Peticiones adicionales denegadas. No se ha comprobado file://.",
+  "origen_incompatible": "Elige la edición ligera del apartado 136. Se conserva tu archivo sin cambios.",
+  "vista": {
+    "modo": "aire",
+    "capa": "modelo",
+    "coches": true,
+    "arboles": true,
+    "panorama": true,
+    "hora": 11.5,
+    "etiquetas": true,
+    "rumbo": 0,
+    "picada": 1.5707963267948966,
+    "radio": 1710,
+    "centro": [
+      0,
+      0
+    ],
+    "lugar": 1,
+    "seleccion": null,
+    "pie": null,
+    "vertical": true,
+    "velocidad": [
+      0,
+      0
+    ],
+    "inclinacion": 0,
+    "utm": [
+      437250,
+      4572050,
+      987.11
+    ],
+    "latlon": [
+      41.297462939210135,
+      -3.7494989323914627
+    ],
+    "zona": "Calle Subida El Salvador"
+  },
+  "conexiones": []
+}

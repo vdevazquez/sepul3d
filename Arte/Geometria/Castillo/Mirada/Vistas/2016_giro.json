@@ -1,0 +1,88 @@
+{
+ "archivo": "2016_giro.png",
+ "sha256": "19f02aacef7ecff295cb51d22815f6d2fd22768014edfc735d919c3769f6eeda",
+ "dimensiones": [
+  960,
+  540
+ ],
+ "control_camara_modo": "giro",
+ "focal_mm": 19.042354583740234,
+ "factor": 1,
+ "origen_recorte_uv": [
+  480.0,
+  270.0
+ ],
+ "error_maximo_px": 7.61951162833851e-05,
+ "marcas": {
+  "punta_cruz": {
+   "ref_m": [
+    43.00667190551758,
+    -17.851062774658203,
+    103.77100372314453
+   ],
+   "primera_pieza": "Ensayo · Castillo_ensayo · Metal",
+   "diferencia_m": -0.03671081612213811,
+   "error_px": 4.611146040496554e-05
+  },
+  "centro_cruz": {
+   "ref_m": [
+    43.00666809082031,
+    -17.851062774658203,
+    103.33499908447266
+   ],
+   "primera_pieza": "Ensayo · Castillo_ensayo · Metal",
+   "diferencia_m": -0.0364846940235779,
+   "error_px": 7.61951162833851e-05
+  },
+  "arco": {
+   "ref_m": [
+    43.29850769042969,
+    -18.02550506591797,
+    100.77899932861328
+   ],
+   "primera_pieza": "Ensayo · Castillo_ensayo · Piedra",
+   "diferencia_m": 0.0,
+   "error_px": 3.494341298923463e-05
+  },
+  "perfil_izquierdo": {
+   "ref_m": [
+    42.807228088378906,
+    -18.886390686035156,
+    101.8030014038086
+   ],
+   "primera_pieza": "Ensayo · Castillo_ensayo · Piedra",
+   "diferencia_m": 0.0,
+   "error_px": 3.624657579562021e-05
+  },
+  "campana_alta": {
+   "ref_m": [
+    43.00667190551758,
+    -17.851062774658203,
+    99.40499877929688
+   ],
+   "primera_pieza": "Ensayo · Castillo_ensayo · Metal",
+   "diferencia_m": -0.062359577477437256,
+   "error_px": 5.427815961592201e-05
+  },
+  "campana_baja": {
+   "ref_m": [
+    43.00667190551758,
+    -17.851062774658203,
+    98.13600158691406
+   ],
+   "primera_pieza": "Ensayo · Castillo_ensayo · Piedra",
+   "diferencia_m": -0.48402214395417786,
+   "error_px": 5.5630083693234215e-05
+  },
+  "reloj": {
+   "ref_m": [
+    49.18408203125,
+    -15.443643569946289,
+    88.85299682617188
+   ],
+   "primera_pieza": "Ensayo · Castillo_ensayo · Metal",
+   "diferencia_m": -0.06679640143459409,
+   "error_px": 2.4387593216250016e-05
+  }
+ }
+}

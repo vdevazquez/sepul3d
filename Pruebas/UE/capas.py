@@ -200,12 +200,17 @@ def ajustes(arte):
             arte/'Precision'/'PieAzogue'/'Pie0583.json',arte/'Precision'/'Paso591'/'Pie0591.json',
             arte/'Precision'/'Fueros'/'PieFueros.json',
             arte/'Subida'/'Frentes'/'Bordes'/'Pavimento'/'AccesoEste'/'Rasante_estudio.json',
-            arte/'Subida'/'Frentes'/'Bordes'/'Pavimento'/'AccesoEste'/'Encaje_estudio.json']
+            arte/'Subida'/'Frentes'/'Bordes'/'Pavimento'/'AccesoEste'/'Encaje_estudio.json',
+            arte/'Referencias'/'Fernan'/'Pie0571.json',
+            arte/'Geometria'/'Portales'/'Corral'/'Pie0556.json',
+            arte/'Referencias'/'Sur18'/'Pie0762.json']
 
-def rasante(arte):
-    """Planos de la envolvente física que sustituyen celdas del suelo regular."""
+def rasante(arte,visible=False):
+    """Superficie de control o de presentación para el recorte de pavimentos."""
     tabla={}
     for ruta in ajustes(arte):
+        if visible and ruta.name=='Perfil_2.json':
+            ruta=arte/'Subida'/'Tabicas'/'Visible.json'
         parche=leer(ruta)
         celdas={(c-305,304-r):[] for r,c in parche['celdas']}
         for i,j,k,material in parche['triangulos']:
@@ -331,6 +336,23 @@ class CanalSubida:
                  for i in range(int(u*self.w)-1,int(u*self.w)+2) if 0<=i<self.w and 0<=j<self.h]
         return sum(round(sum(self.rgb[p+c] for p in indices)/len(indices))<<(16-8*c) for c in range(3))
 
+class PatioCarcel(CanalSubida):
+    """Atlas T02. De la UV inferior de Blender a las filas superiores de glTF."""
+    sector='T02'
+    marca=15
+    def __init__(self,carpeta):
+        from png8 import leer as leer_png
+        atlas=carpeta/'Texturas.json'
+        d=leer(atlas)
+        u,(a,b,c)=d['uv_blender_desde_abajo']
+        self.uv=(u,(-a,-b,1.-c))
+        self.w,self.h=d['w'],d['h']
+        archivo=(carpeta/'Color.png').read_bytes()
+        assert hashlib.sha256(archivo).hexdigest()==d['color']
+        self.rgb=leer_png(archivo,(self.w,self.h),3,'sRGB')
+        self.traza=dict(material='M_Losas_T02',ancho_m=d['ancho_m'],fondo_m=d['fondo_m'],
+                         texturas_sha256=hashlib.sha256(atlas.read_bytes()).hexdigest())
+
 class Jardin:
     sector='J01'
     marca=7
@@ -376,7 +398,10 @@ def firme(q,f,tabla,despiece=None,adoquin=None):
         capa=CapaJardin(2003,(adoquin.marca<<24)|0x6d6745,adoquin)
     elif isinstance(adoquin,Tono):
         assert f['id'] in ('LF02','BA01','BA02') and despiece is None
-        capa=Capa(2003,(adoquin.marca<<24)|(0x6c6c6b if adoquin.marca==14 else 0x9d9992),adoquin)
+        capa=Capa(2003,(adoquin.marca<<24)|(0x6c6c6b if adoquin.marca in (14,18) else 0x9d9992),adoquin)
+    elif isinstance(adoquin,PatioCarcel):
+        assert losa and f['id']=='T02' and despiece is None
+        capa=Capa(2003,(adoquin.marca<<24)|0xbeb6a6,adoquin)
     elif isinstance(adoquin,Calzada):
         assert f['id']==adoquin.sector and despiece is None
         capa=Capa(2003,(adoquin.marca<<24)|(0xbeb6a6 if losa else 0x6a6865),adoquin)
@@ -408,7 +433,7 @@ def firme(q,f,tabla,despiece=None,adoquin=None):
                     if adoquin:
                         # Una lámina continua al nivel de las antiguas piezas. La tesela
                         # ya contiene juntas, relieve y cambios de tono entre piedras.
-                        if area(p)>1.e-10:obtener(p,.010,adoquin.tono(p) if canal or isinstance(adoquin,Calzada) else 0x6a6865)
+                        if area(p)>1.e-10:obtener(p,.0005 if canal else .010,adoquin.tono(p) if isinstance(adoquin,(CanalSubida,Calzada)) else 0x6a6865)
                         continue
                     obtener(p,.004,0x897d6b if losa else 0x3e4242)
                     if despiece is not None:
@@ -430,12 +455,13 @@ def firme(q,f,tabla,despiece=None,adoquin=None):
 
 def generar(arte):
     q=leer(arte/'Nube'/'suelo2025.json')
-    tabla=rasante(arte)
+    tabla=rasante(arte,visible=True)
     for firmes,panos in sectores(arte):
         for f in panos:
             plano=LosasTrigo(arte/'Trigo'/'Firme'/'Losas.json') if f['id']=='T01' else None
             piedra=AdoquinPlaza(arte/'Plaza',f['id']) if f['id'] in AdoquinPlaza.MARCA else None
             if f['id']=='ES01':piedra=CanalSubida(arte/'Subida/Frentes/Bordes/Pavimento')
+            if f['id']=='T02':piedra=PatioCarcel(arte/'Referencias/Pavimentos')
             if piedra is None and plano is None:piedra=Calzada(f)
             capa,area_f=firme(q,f,tabla,plano,piedra)
             yield capa.exportar(firmes,f['tipo'],[area_f])

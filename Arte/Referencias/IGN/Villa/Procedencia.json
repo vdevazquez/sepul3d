@@ -1,0 +1,134 @@
+{
+  "atribucion": "Obra derivada de PNOA MA y MDT05 · IGN / SCNE · CC BY 4.0 scne.es",
+  "licencia": "https://creativecommons.org/licenses/by/4.0/",
+  "fecha_consulta": "2026-12-14",
+  "crs": "EPSG:25830",
+  "origen_m": [
+    437250,
+    4572050,
+    900
+  ],
+  "escala": "Los tamaños por píxel corresponden a la consulta. La fecha de consulta no certifica el año de vuelo ni la resolución nativa del mosaico. Los JPG son respuestas del WMS sin retoque. El solape de cada tesela es de dos metros en cada lado del cuadrante nominal.",
+  "imagenes": [
+    {
+      "archivo": "NO3016.jpg",
+      "url": "https://www.ign.es/wms-inspire/pnoa-ma?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=OI.OrthoimageCoverage&STYLES=&CRS=EPSG:25830&BBOX=436498,4572048,437252,4572802&WIDTH=3016&HEIGHT=3016&FORMAT=image/jpeg",
+      "sha256": "46a8a5058a63172f2ad80aefceb31077049efcb9b7703846465f4877672cd588",
+      "limites_m": [
+        436498,
+        4572048,
+        437252,
+        4572802
+      ],
+      "lado_px": 3016,
+      "metros_por_pixel": 0.25
+    },
+    {
+      "archivo": "NE3016.jpg",
+      "url": "https://www.ign.es/wms-inspire/pnoa-ma?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=OI.OrthoimageCoverage&STYLES=&CRS=EPSG:25830&BBOX=437248,4572048,438002,4572802&WIDTH=3016&HEIGHT=3016&FORMAT=image/jpeg",
+      "sha256": "bdff19f62d7bb18bea52102a69010d1c371e1476343c6a4c912dac5562e1e80e",
+      "limites_m": [
+        437248,
+        4572048,
+        438002,
+        4572802
+      ],
+      "lado_px": 3016,
+      "metros_por_pixel": 0.25
+    },
+    {
+      "archivo": "SO3016.jpg",
+      "url": "https://www.ign.es/wms-inspire/pnoa-ma?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=OI.OrthoimageCoverage&STYLES=&CRS=EPSG:25830&BBOX=436498,4571298,437252,4572052&WIDTH=3016&HEIGHT=3016&FORMAT=image/jpeg",
+      "sha256": "c6611cb08d63bf21cea0b5e3b18b080d2811679dea0906531b0b04f78465b43e",
+      "limites_m": [
+        436498,
+        4571298,
+        437252,
+        4572052
+      ],
+      "lado_px": 3016,
+      "metros_por_pixel": 0.25
+    },
+    {
+      "archivo": "SE3016.jpg",
+      "url": "https://www.ign.es/wms-inspire/pnoa-ma?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=OI.OrthoimageCoverage&STYLES=&CRS=EPSG:25830&BBOX=437248,4571298,438002,4572052&WIDTH=3016&HEIGHT=3016&FORMAT=image/jpeg",
+      "sha256": "32a1f4a351af8940d22801edceb88a9f02745e4df149611472211d69ae9a0c40",
+      "limites_m": [
+        437248,
+        4571298,
+        438002,
+        4572052
+      ],
+      "lado_px": 3016,
+      "metros_por_pixel": 0.25
+    },
+    {
+      "archivo": "1500.jpg",
+      "url": "https://www.ign.es/wms-inspire/pnoa-ma?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=OI.OrthoimageCoverage&STYLES=&CRS=EPSG:25830&BBOX=436500,4571300,438000,4572800&WIDTH=1500&HEIGHT=1500&FORMAT=image/jpeg",
+      "sha256": "113b1c2b1185e8af9a298fb538c2c7f6feaa84eaf1d413baa0a2637db64d245e",
+      "limites_m": [
+        436500,
+        4571300,
+        438000,
+        4572800
+      ],
+      "lado_px": 1500,
+      "metros_por_pixel": 1.0
+    },
+    {
+      "archivo": "Campo2500.jpg",
+      "url": "https://www.ign.es/wms-inspire/pnoa-ma?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=OI.OrthoimageCoverage&STYLES=&CRS=EPSG:25830&BBOX=434750,4569550,439750,4574550&WIDTH=2500&HEIGHT=2500&FORMAT=image/jpeg",
+      "sha256": "25abd09aa1318e943ac675cd38ec42ee4a28d1abfdcdb33e3dcc0d9230a1e892",
+      "limites_m": [
+        434750,
+        4569550,
+        439750,
+        4574550
+      ],
+      "lado_px": 2500,
+      "metros_por_pixel": 2.0
+    },
+    {
+      "archivo": "Campo750.jpg",
+      "url": "https://www.ign.es/wms-inspire/pnoa-ma?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=OI.OrthoimageCoverage&STYLES=&CRS=EPSG:25830&BBOX=434750,4569550,439750,4574550&WIDTH=750&HEIGHT=750&FORMAT=image/jpeg",
+      "sha256": "c4b51485ca5be22285bfc89614198ec322ff5ff4bc4303488dd47b834bd0e8b3",
+      "limites_m": [
+        434750,
+        4569550,
+        439750,
+        4574550
+      ],
+      "lado_px": 750,
+      "metros_por_pixel": 6.666666666666667
+    }
+  ],
+  "fondo": {
+    "url": "https://servicios.idee.es/wcs-inspire/mdt?SERVICE=WCS&VERSION=2.0.1&REQUEST=GetCoverage&COVERAGEID=Elevacion25830_5&SUBSET=x(434750,439750)&SUBSET=y(4569550,4574550)&FORMAT=image/tiff",
+    "sha256": "734f7b3eee1161631058a51ca79ee69a52acbd88779a052cfbf785525d51b19a",
+    "tamanio_px": [
+      1000,
+      1000
+    ],
+    "paso_m": 5,
+    "caja_m": [
+      434750,
+      4569550,
+      439750,
+      4574550
+    ],
+    "transformacion": "Se conservan los desniveles en una retícula de paso adaptado a la distancia. La unión con la zona interior se realiza en su borde exacto."
+  },
+  "centro": {
+    "archivo": "../PNOA_2023_07_25cm.jpg",
+    "sha256": "d6f5f8befa9fa6b645a0ec58ce5a5969aca354b1280071113e003475c1983134",
+    "lado_px": 1800,
+    "metros_por_pixel": 0.25,
+    "limites_m": [
+      437025,
+      4571825,
+      437475,
+      4572275
+    ],
+    "fuente": "Base entregada. Georreferenciación de PNOA_2023_07_25cm.jgw."
+  }
+}

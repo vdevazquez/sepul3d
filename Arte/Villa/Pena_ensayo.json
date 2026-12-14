@@ -1,0 +1,39 @@
+{
+  "sustituye_visual": [
+    428,
+    429,
+    430,
+    431,
+    432,
+    433
+  ],
+  "sobre_parte": [],
+  "origen": [
+    437250,
+    4572050,
+    900
+  ],
+  "estado": "Estudio de los alzados del santuario. Sin comprobación in situ.",
+  "limites": "Las cotas de cubierta se han ajustado al vuelo de 2025. Huecos, herrajes, espesor, talla y color están interpretados. No se ha reconstruido la iglesia interior. Continúan pendientes los anexos, los paramentos no observados y los accesos.",
+  "referencia": "DGC Edificios y Direcciones 40227. Vuelo PNOA 2025 y comparación 2017. Lecturas de arquitectura en LaPena/Referencias.json y Camaras.json. Alzados de estudio, sin medición de campo.",
+  "control": "LaPena/Cubiertas.json",
+  "mobiliario": "LaPena/Obstaculos.json",
+  "aproximados": [
+    "F0429-00-000",
+    "F0429-00-024",
+    "F0429-00-025",
+    "F0429-00-026",
+    "F0430-00-002",
+    "F0430-00-003",
+    "F0430-00-004",
+    "F0433-00-008",
+    "F0433-00-009",
+    "F0433-00-010",
+    "F0433-00-011"
+  ],
+  "malla": {
+    "triangulos": 95916,
+    "primitivas": 13,
+    "bytes": 9155564
+  }
+}

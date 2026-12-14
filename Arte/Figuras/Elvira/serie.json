@@ -1,0 +1,16 @@
+[
+  {"tomas":[{"vista":"cuerpo"},{"vista":"espalda","formas":["base","viaje"]}]},
+  {"pasos":48,"andar":"recto","tomas":[
+    {"vista":"marcha","grados":-48},{"vista":"juego","formas":["base","viaje"]}
+  ]},
+  {"estado":"02","pasos":39,"andar":"sol","charla":true,"tomas":[
+    {"vista":"frente","grados":17},
+    {"vista":"retrato","grados":44,"escucha":1,"formas":["base","viaje"]},
+    {"vista":"pareja","sentido":-1,"grados":-15,"pregunta":1},
+    {"vista":"escucha","escucha":1,"grados":22,"formas":["base","viaje"]}
+  ]},
+  {"pasos":4666,"andar":"subida","tomas":[
+    {"id":"subida","vista":"juego","formas":["base","viaje"]},
+    {"id":"rodilla","vista":"marcha","grados":-38,"distancia":2.63,"altura":0.84,"fov":43,"formas":["base","viaje"]}
+  ]}
+]

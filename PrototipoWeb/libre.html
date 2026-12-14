@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sepúlveda · Visita libre</title>
+<!--TIPOGRAFIA-->
+<style>
+*{box-sizing:border-box}body{margin:0;overflow:hidden;background:#100e1d;color:white;font:560 14px Manrope,system-ui,sans-serif}
+#view{display:block;width:100vw;height:100dvh}
+#esperar:not([hidden]){position:fixed;inset:0;display:grid;place-content:center;text-align:center;background:radial-gradient(ellipse at 87% 113%,#fe9051,#8f275b 24%,transparent 62%),radial-gradient(ellipse at 32% 75%,#5f2966,#16122f 72%)}
+#esperar small{letter-spacing:.38em;color:#ffbc97;font-size:clamp(10px,1.35vw,15px);font-weight:780}
+#esperar h1{font:italic 800 clamp(56px,12vw,165px)/.95 BarlowCondensed,Impact,sans-serif;letter-spacing:-.02em;margin:10px 0 20px;text-transform:uppercase;filter:drop-shadow(0 5px 25px #ec3e652c)}
+#esperar p{font-size:clamp(12px,1.3vw,16px);color:#fef5ff;margin:18px auto 0;max-width:90vw}
+#avance{border:0;width:85%;max-width:330px;height:4px;display:block;margin:20px auto 0;background:#ffffff30;border-radius:4px;overflow:hidden}
+#avance::-webkit-progress-bar{background:none}#avance::-webkit-progress-value{background:linear-gradient(90deg,#eb54e2,#ff6480,#ffc977)}
+</style>
+<body><canvas id="view" aria-label="Sepúlveda en tres dimensiones"></canvas>
+<section id="esperar"><small>SEGOVIA · VISITA LIBRE</small><h1>Sepúlveda</h1>
+<progress id="avance" max="1" value=".02"></progress><p id="paso" aria-live="polite">Leyendo el relieve y la ortofoto</p></section>
+<script>/*JUEGO*/</script></body></html>

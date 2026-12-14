@@ -1,4 +1,8 @@
 import * as T from 'three'
+import {bordeCells,bordeFaces,bordeVertices,usarTabicas} from './borde.js'
+import {height} from './geo.js'
+import {contactosTabicas} from '../Arte/Subida/Tabicas/sombra.js'
+const sombraEnPiedra=contactosTabicas(T,bordeCells,bordeFaces,bordeVertices,height,usarTabicas)
 
 // Oclusión de contacto sobre la misma rasante visual que usan los tobillos.
 // El mapa solar sigue resolviendo el resto de la sombra. No alumbra de noche.
@@ -43,9 +47,11 @@ export function huellaSombra(actor,ancho,fondo){
 }
 export function apoyar(sh,actor,suelo){
  sh.visible=true;sh.position.copy(actor.position);sh.position.y+=.009;sh.rotation.y=actor.rotation.y
- const a=sh.geometry.attributes.position
- for(let i=0;i<a.count;i++)a.setY(i,suelo(a.getX(i),a.getZ(i)))
- a.needsUpdate=true
+ if(!sombraEnPiedra(sh,actor)){
+  const a=sh.geometry.attributes.position
+  for(let i=0;i<a.count;i++)a.setY(i,suelo(a.getX(i),a.getZ(i)))
+  a.needsUpdate=true
+ }
  const pies=actor.userData.apoyos
  if(!pies||!sh.material?.uniforms?.pies)return
  const marcas=sh.material.uniforms.pies.value

@@ -18,7 +18,7 @@ registerHooks({load(url,ctx,next){
 const {World,spawn,C,bearing}=await import('../../../../PrototipoWeb/motor.js')
 const {height,dist,invadido,wall,move}=await import('../../../../PrototipoWeb/geo.js')
 const z=JSON.parse(bytes('Luces.json')),traza=[]
-const sumas=Object.fromEntries(['motor.js','geo.js','control.json','contornos.json'].map(k=>[k,huella('../../../../PrototipoWeb/'+k)]))
+const sumas=Object.fromEntries(['motor.js','geo.js','control.json','contornos.json','viraje.js','distancia.js','contactoMula.js','borde.js','../Arte/Referencias/Sur18/techo.js','../Arte/Subida/Ladera/camara.js'].map(k=>[k,huella('../../../../PrototipoWeb/'+k)]))
 const dt=1/C.simulacionHz
 const larga=process.argv.includes('--larga')
 const pruebas=larga?z.franjas.filter(f=>f.numero!==7).map(o=>{

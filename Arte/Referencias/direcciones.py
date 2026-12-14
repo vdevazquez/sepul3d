@@ -20,7 +20,7 @@ src=Path(sys.argv[3])
 P=json.loads((src/'Base_Sepulveda/Volumenes_Catastro.json').read_text(encoding='utf-8'))
 vias={ident(i).split('.')[-1]:i.find('.//{*}text').text.strip() for i in AD.iterfind('.//{*}ThoroughfareName')}
 nombres=['PZ TRIGO','PZ ESPAÑA','CL BARBACANA','CL SUBIDA SALVADOR']
-extras={'CL FERNAN GONZALEZ':{'8','10'},'CL SANTOS JUSTO Y PASTOR':{'1','2','2A','8'},'TR CABALLEROS PARDOS':{'2'}}
+extras={'CL FERNAN GONZALEZ':{'8','10','12'},'CL SANTOS JUSTO Y PASTOR':{'1','2','2A','8'},'TR CABALLEROS PARDOS':{'2'},'CL ALFONSO VI':{'1'}}
 nombres.extend(extras)
 idx=collections.defaultdict(list)
 for i,(_,pol) in enumerate(P):

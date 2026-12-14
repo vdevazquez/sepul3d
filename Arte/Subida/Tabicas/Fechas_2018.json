@@ -1,0 +1,3764 @@
+{
+ "registro": {
+  "archivo": "436_4574.laz",
+  "sha256": "459f36d26eb48644b53defd12e322a8b109398cff7403ac629ce88ea81122900",
+  "consulta": "https://centrodedescargas.cnig.es/CentroDescargas/detalleArchivo?sec=10302473",
+  "credito": "Obra derivada de LiDAR-PNOA-cob2 2017 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es.",
+  "referencia": -0.09258,
+  "criterio": "Mediana de 55 bloques vecinos de la iglesia. Independiente del ajuste de los escalones, puede compartir puntos con la zona estudiada.",
+  "fuente_registro": "Arte/Referencias/Entrada/Segunda/Registro0396.json",
+  "sha256_registro": "751e9f6c26cbedec0da4e2477bfc195b7aaf7608b291e9d9de34e833c8b274ae"
+ },
+ "lectura_directa": true,
+ "cobertura": {
+  "fichero": "PNOA-LIDAR-2025-CyL_H05-0431_3-2_437-4573_NPC01.laz",
+  "fecha": "2025-09-13",
+  "sha256": "b3045b595c2072013df96e2b82339e80076faafc784068c0cbeb44eec6fb1af8",
+  "clase": 2,
+  "n": 3143,
+  "descripcion": "Corredor de 4,80 m a cada lado. Se excluyen retornos withheld.",
+  "producto": "Suelo.csv.gz",
+  "producto_sha256": "564365b507e0dcf1e100bd433b87b0495cd18872f232493eba2a2e5a3a496889",
+  "fuente": "https://centrodedescargas.cnig.es/CentroDescargas/detalleArchivo?sec=12911462",
+  "credito": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es."
+ },
+ "estimacion": {
+  "forma": "U",
+  "curva": true,
+  "orientar": "sin",
+  "sigma": 0.08,
+  "libres": true,
+  "indices": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "escala_robusta": 0.024,
+  "base": [
+   103.837306136,
+   0.610267862,
+   0.003492308,
+   0.00690942,
+   -0.002202387,
+   0.047190114
+  ],
+  "altura": [
+   0.1447482,
+   0.0913398,
+   0.1228035,
+   0.126292,
+   0.1234252
+  ],
+  "centros": [
+   78.573736,
+   80.575187,
+   82.612496,
+   84.52368,
+   86.592054
+  ],
+  "angulos": [],
+  "errores": {
+   "n": 112,
+   "mediana": -0.00058,
+   "mae": 0.013891,
+   "rms": 0.017625,
+   "p95_abs": 0.033455,
+   "max_abs": 0.052152
+  },
+  "bic": -829.10862,
+  "aic": -872.6046,
+  "nfev": 10
+ },
+ "fechas": {
+  "agosto": {
+   "completo_1.0": {
+    "n": 16,
+    "fecha": "2018-08-15",
+    "ext": {
+     "n": 84,
+     "mediana": -0.040893,
+     "n_bloques": 34,
+     "mediana_bloques": -0.037606,
+     "percentiles_bloques": [
+      -0.236624,
+      -0.114209,
+      -0.037606,
+      0.121837,
+      0.197406
+     ],
+     "dispersion_bloques": 0.048731
+    },
+    "base": -0.037606,
+    "pred": {
+     "cambio_Se": [
+      0.0,
+      0.0
+     ],
+     "base_modelo_tabicas": [
+      {
+       "n": 16,
+       "mediana": -0.034599,
+       "mae": 0.044228,
+       "rms": 0.052086,
+       "p95_abs": 0.08677,
+       "max_abs": 0.092601
+      },
+      {
+       "n": 16,
+       "mediana": -0.036658,
+       "mae": 0.043714,
+       "rms": 0.056041,
+       "p95_abs": 0.098003,
+       "max_abs": 0.11454
+      },
+      {
+       "n": 16,
+       "mediana": -0.036658,
+       "mae": 0.045394,
+       "rms": 0.059072,
+       "p95_abs": 0.115595,
+       "max_abs": 0.118763
+      }
+     ],
+     "sin_mediana": [
+      {
+       "n": 16,
+       "mediana": 0.0,
+       "mae": 0.028367,
+       "rms": 0.034909,
+       "p95_abs": 0.05958,
+       "max_abs": 0.064313
+      },
+      {
+       "n": 16,
+       "mediana": 0.0,
+       "mae": 0.031648,
+       "rms": 0.037577,
+       "p95_abs": 0.061345,
+       "max_abs": 0.077881
+      },
+      {
+       "n": 16,
+       "mediana": 0.0,
+       "mae": 0.033376,
+       "rms": 0.040581,
+       "p95_abs": 0.078937,
+       "max_abs": 0.082105
+      }
+     ],
+     "escala_libre": {
+      "escala": 0.6166,
+      "error_formal": 0.32098,
+      "rms_basico": 0.028096,
+      "rms_modelo": 0.025467,
+      "rms_reescalado": 0.023661
+     },
+     "ganan_bruto": [
+      8,
+      8
+     ],
+     "n": 16
+    },
+    "pares": [
+     {
+      "pares": 1,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 1,
+      "medianas": [
+       0.081596,
+       0.081596
+      ],
+      "intervalo_total": [
+       0.081596,
+       0.081596,
+       0.081596,
+       0.081596,
+       0.081596
+      ],
+      "individuales_rango": [
+       0.081596,
+       0.081596,
+       0.081596,
+       0.081596,
+       0.081596
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 3,
+      "independientes": 1,
+      "puntos_bajos": 2,
+      "puntos_altos": 2,
+      "medianas": [
+       0.087312,
+       0.087312
+      ],
+      "intervalo_total": [
+       0.080061,
+       0.080786,
+       0.087312,
+       0.156121,
+       0.163766
+      ],
+      "individuales_rango": [
+       0.087312,
+       0.087312,
+       0.087312,
+       0.087312,
+       0.087312
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 1,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 1,
+      "medianas": [
+       0.050662,
+       0.050662
+      ],
+      "intervalo_total": [
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662
+      ],
+      "individuales_rango": [
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 0,
+      "independientes": 0
+     },
+     {
+      "pares": 0,
+      "independientes": 0
+     }
+    ],
+    "simples": 16,
+    "sensibilidad": {
+     "casos": 25,
+     "continua": 2,
+     "a_plomo": 0
+    }
+   },
+   "1.0": {
+    "n": 16,
+    "fecha": "2018-08-15",
+    "ext": {
+     "n": 84,
+     "mediana": -0.040893,
+     "n_bloques": 34,
+     "mediana_bloques": -0.037606,
+     "percentiles_bloques": [
+      -0.236624,
+      -0.114209,
+      -0.037606,
+      0.121837,
+      0.197406
+     ],
+     "dispersion_bloques": 0.048731
+    },
+    "base": -0.037606,
+    "pred": {
+     "cambio_Se": [
+      0.0,
+      0.0
+     ],
+     "base_modelo_tabicas": [
+      {
+       "n": 16,
+       "mediana": -0.034599,
+       "mae": 0.044228,
+       "rms": 0.052086,
+       "p95_abs": 0.08677,
+       "max_abs": 0.092601
+      },
+      {
+       "n": 16,
+       "mediana": -0.036658,
+       "mae": 0.043714,
+       "rms": 0.056041,
+       "p95_abs": 0.098003,
+       "max_abs": 0.11454
+      },
+      {
+       "n": 16,
+       "mediana": -0.036658,
+       "mae": 0.045394,
+       "rms": 0.059072,
+       "p95_abs": 0.115595,
+       "max_abs": 0.118763
+      }
+     ],
+     "sin_mediana": [
+      {
+       "n": 16,
+       "mediana": 0.0,
+       "mae": 0.028367,
+       "rms": 0.034909,
+       "p95_abs": 0.05958,
+       "max_abs": 0.064313
+      },
+      {
+       "n": 16,
+       "mediana": 0.0,
+       "mae": 0.031648,
+       "rms": 0.037577,
+       "p95_abs": 0.061345,
+       "max_abs": 0.077881
+      },
+      {
+       "n": 16,
+       "mediana": 0.0,
+       "mae": 0.033376,
+       "rms": 0.040581,
+       "p95_abs": 0.078937,
+       "max_abs": 0.082105
+      }
+     ],
+     "escala_libre": {
+      "escala": 0.6166,
+      "error_formal": 0.32098,
+      "rms_basico": 0.028096,
+      "rms_modelo": 0.025467,
+      "rms_reescalado": 0.023661
+     },
+     "ganan_bruto": [
+      8,
+      8
+     ],
+     "n": 16
+    },
+    "pares": [
+     {
+      "pares": 1,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 1,
+      "medianas": [
+       0.081596,
+       0.081596
+      ],
+      "intervalo_total": [
+       0.081596,
+       0.081596,
+       0.081596,
+       0.081596,
+       0.081596
+      ],
+      "individuales_rango": [
+       0.081596,
+       0.081596,
+       0.081596,
+       0.081596,
+       0.081596
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 3,
+      "independientes": 1,
+      "puntos_bajos": 2,
+      "puntos_altos": 2,
+      "medianas": [
+       0.087312,
+       0.087312
+      ],
+      "intervalo_total": [
+       0.080061,
+       0.080786,
+       0.087312,
+       0.156121,
+       0.163766
+      ],
+      "individuales_rango": [
+       0.087312,
+       0.087312,
+       0.087312,
+       0.087312,
+       0.087312
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 1,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 1,
+      "medianas": [
+       0.050662,
+       0.050662
+      ],
+      "intervalo_total": [
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662
+      ],
+      "individuales_rango": [
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 0,
+      "independientes": 0
+     },
+     {
+      "pares": 0,
+      "independientes": 0
+     }
+    ],
+    "simples": 16,
+    "sensibilidad": {
+     "casos": 25,
+     "continua": 2,
+     "a_plomo": 0
+    }
+   },
+   "completo_1.15": {
+    "n": 19,
+    "fecha": "2018-08-15",
+    "ext": {
+     "n": 84,
+     "mediana": -0.040893,
+     "n_bloques": 34,
+     "mediana_bloques": -0.037606,
+     "percentiles_bloques": [
+      -0.236624,
+      -0.114209,
+      -0.037606,
+      0.121837,
+      0.197406
+     ],
+     "dispersion_bloques": 0.048731
+    },
+    "base": -0.037606,
+    "pred": {
+     "cambio_Se": [
+      0.0,
+      0.0
+     ],
+     "base_modelo_tabicas": [
+      {
+       "n": 19,
+       "mediana": -0.03168,
+       "mae": 0.045265,
+       "rms": 0.057319,
+       "p95_abs": 0.097057,
+       "max_abs": 0.137156
+      },
+      {
+       "n": 19,
+       "mediana": -0.041204,
+       "mae": 0.045053,
+       "rms": 0.057779,
+       "p95_abs": 0.107585,
+       "max_abs": 0.11454
+      },
+      {
+       "n": 19,
+       "mediana": -0.041204,
+       "mae": 0.046469,
+       "rms": 0.060268,
+       "p95_abs": 0.114962,
+       "max_abs": 0.118763
+      }
+     ],
+     "sin_mediana": [
+      {
+       "n": 19,
+       "mediana": 0.0,
+       "mae": 0.032072,
+       "rms": 0.041376,
+       "p95_abs": 0.065801,
+       "max_abs": 0.105476
+      },
+      {
+       "n": 19,
+       "mediana": 0.0,
+       "mae": 0.032724,
+       "rms": 0.039029,
+       "p95_abs": 0.066381,
+       "max_abs": 0.073335
+      },
+      {
+       "n": 19,
+       "mediana": 0.0,
+       "mae": 0.03418,
+       "rms": 0.041341,
+       "p95_abs": 0.073758,
+       "max_abs": 0.077559
+      }
+     ],
+     "escala_libre": {
+      "escala": 0.5317,
+      "error_formal": 0.25046,
+      "rms_basico": 0.027052,
+      "rms_modelo": 0.026211,
+      "rms_reescalado": 0.023066
+     },
+     "ganan_bruto": [
+      10,
+      10
+     ],
+     "n": 19
+    },
+    "pares": [
+     {
+      "pares": 1,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 1,
+      "medianas": [
+       0.081596,
+       0.081596
+      ],
+      "intervalo_total": [
+       0.081596,
+       0.081596,
+       0.081596,
+       0.081596,
+       0.081596
+      ],
+      "individuales_rango": [
+       0.081596,
+       0.081596,
+       0.081596,
+       0.081596,
+       0.081596
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 3,
+      "independientes": 1,
+      "puntos_bajos": 2,
+      "puntos_altos": 2,
+      "medianas": [
+       0.087312,
+       0.087312
+      ],
+      "intervalo_total": [
+       0.080061,
+       0.080786,
+       0.087312,
+       0.156121,
+       0.163766
+      ],
+      "individuales_rango": [
+       0.087312,
+       0.087312,
+       0.087312,
+       0.087312,
+       0.087312
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 1,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 1,
+      "medianas": [
+       0.050662,
+       0.050662
+      ],
+      "intervalo_total": [
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662
+      ],
+      "individuales_rango": [
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 1,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 1,
+      "medianas": [
+       0.06967,
+       0.06967
+      ],
+      "intervalo_total": [
+       0.06967,
+       0.06967,
+       0.06967,
+       0.06967,
+       0.06967
+      ],
+      "individuales_rango": [
+       0.06967,
+       0.06967,
+       0.06967,
+       0.06967,
+       0.06967
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 0,
+      "independientes": 0
+     }
+    ],
+    "simples": 18,
+    "sensibilidad": {
+     "casos": 25,
+     "continua": 21,
+     "a_plomo": 12
+    }
+   },
+   "1.15": {
+    "n": 18,
+    "fecha": "2018-08-15",
+    "ext": {
+     "n": 84,
+     "mediana": -0.040893,
+     "n_bloques": 34,
+     "mediana_bloques": -0.037606,
+     "percentiles_bloques": [
+      -0.236624,
+      -0.114209,
+      -0.037606,
+      0.121837,
+      0.197406
+     ],
+     "dispersion_bloques": 0.048731
+    },
+    "base": -0.037606,
+    "pred": {
+     "cambio_Se": [
+      0.0,
+      0.0
+     ],
+     "base_modelo_tabicas": [
+      {
+       "n": 18,
+       "mediana": -0.034599,
+       "mae": 0.047727,
+       "rms": 0.058889,
+       "p95_abs": 0.099285,
+       "max_abs": 0.137156
+      },
+      {
+       "n": 18,
+       "mediana": -0.036658,
+       "mae": 0.045267,
+       "rms": 0.058562,
+       "p95_abs": 0.107972,
+       "max_abs": 0.11454
+      },
+      {
+       "n": 18,
+       "mediana": -0.036658,
+       "mae": 0.046761,
+       "rms": 0.061153,
+       "p95_abs": 0.115173,
+       "max_abs": 0.118763
+      }
+     ],
+     "sin_mediana": [
+      {
+       "n": 18,
+       "mediana": 0.0,
+       "mae": 0.032041,
+       "rms": 0.041115,
+       "p95_abs": 0.070049,
+       "max_abs": 0.102557
+      },
+      {
+       "n": 18,
+       "mediana": 0.0,
+       "mae": 0.034542,
+       "rms": 0.040525,
+       "p95_abs": 0.071313,
+       "max_abs": 0.077881
+      },
+      {
+       "n": 18,
+       "mediana": 0.0,
+       "mae": 0.036078,
+       "rms": 0.043023,
+       "p95_abs": 0.078515,
+       "max_abs": 0.082105
+      }
+     ],
+     "escala_libre": {
+      "escala": 0.58662,
+      "error_formal": 0.27902,
+      "rms_basico": 0.027717,
+      "rms_modelo": 0.025639,
+      "rms_reescalado": 0.02341
+     },
+     "ganan_bruto": [
+      10,
+      10
+     ],
+     "n": 18
+    },
+    "pares": [
+     {
+      "pares": 1,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 1,
+      "medianas": [
+       0.081596,
+       0.081596
+      ],
+      "intervalo_total": [
+       0.081596,
+       0.081596,
+       0.081596,
+       0.081596,
+       0.081596
+      ],
+      "individuales_rango": [
+       0.081596,
+       0.081596,
+       0.081596,
+       0.081596,
+       0.081596
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 3,
+      "independientes": 1,
+      "puntos_bajos": 2,
+      "puntos_altos": 2,
+      "medianas": [
+       0.087312,
+       0.087312
+      ],
+      "intervalo_total": [
+       0.080061,
+       0.080786,
+       0.087312,
+       0.156121,
+       0.163766
+      ],
+      "individuales_rango": [
+       0.087312,
+       0.087312,
+       0.087312,
+       0.087312,
+       0.087312
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 1,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 1,
+      "medianas": [
+       0.050662,
+       0.050662
+      ],
+      "intervalo_total": [
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662
+      ],
+      "individuales_rango": [
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 1,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 1,
+      "medianas": [
+       0.06967,
+       0.06967
+      ],
+      "intervalo_total": [
+       0.06967,
+       0.06967,
+       0.06967,
+       0.06967,
+       0.06967
+      ],
+      "individuales_rango": [
+       0.06967,
+       0.06967,
+       0.06967,
+       0.06967,
+       0.06967
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 0,
+      "independientes": 0
+     }
+    ],
+    "simples": 18,
+    "sensibilidad": {
+     "casos": 25,
+     "continua": 15,
+     "a_plomo": 0
+    }
+   },
+   "completo_1.3": {
+    "n": 21,
+    "fecha": "2018-08-15",
+    "ext": {
+     "n": 84,
+     "mediana": -0.040893,
+     "n_bloques": 34,
+     "mediana_bloques": -0.037606,
+     "percentiles_bloques": [
+      -0.236624,
+      -0.114209,
+      -0.037606,
+      0.121837,
+      0.197406
+     ],
+     "dispersion_bloques": 0.048731
+    },
+    "base": -0.037606,
+    "pred": {
+     "cambio_Se": [
+      0.0,
+      0.0
+     ],
+     "base_modelo_tabicas": [
+      {
+       "n": 21,
+       "mediana": -0.03168,
+       "mae": 0.046694,
+       "rms": 0.060242,
+       "p95_abs": 0.117377,
+       "max_abs": 0.137156
+      },
+      {
+       "n": 21,
+       "mediana": -0.042398,
+       "mae": 0.047967,
+       "rms": 0.059717,
+       "p95_abs": 0.106813,
+       "max_abs": 0.11454
+      },
+      {
+       "n": 21,
+       "mediana": -0.042398,
+       "mae": 0.049289,
+       "rms": 0.061952,
+       "p95_abs": 0.11454,
+       "max_abs": 0.118763
+      }
+     ],
+     "sin_mediana": [
+      {
+       "n": 21,
+       "mediana": 0.0,
+       "mae": 0.034457,
+       "rms": 0.044016,
+       "p95_abs": 0.085697,
+       "max_abs": 0.105476
+      },
+      {
+       "n": 21,
+       "mediana": 0.0,
+       "mae": 0.032831,
+       "rms": 0.038501,
+       "p95_abs": 0.064414,
+       "max_abs": 0.072141
+      },
+      {
+       "n": 21,
+       "mediana": 0.0,
+       "mae": 0.034189,
+       "rms": 0.040622,
+       "p95_abs": 0.072141,
+       "max_abs": 0.076365
+      }
+     ],
+     "escala_libre": {
+      "escala": 0.53899,
+      "error_formal": 0.19199,
+      "rms_basico": 0.027539,
+      "rms_modelo": 0.026174,
+      "rms_reescalado": 0.022028
+     },
+     "ganan_bruto": [
+      11,
+      11
+     ],
+     "n": 21
+    },
+    "pares": [
+     {
+      "pares": 1,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 1,
+      "medianas": [
+       0.081596,
+       0.081596
+      ],
+      "intervalo_total": [
+       0.081596,
+       0.081596,
+       0.081596,
+       0.081596,
+       0.081596
+      ],
+      "individuales_rango": [
+       0.081596,
+       0.081596,
+       0.081596,
+       0.081596,
+       0.081596
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 3,
+      "independientes": 1,
+      "puntos_bajos": 2,
+      "puntos_altos": 2,
+      "medianas": [
+       0.087312,
+       0.087312
+      ],
+      "intervalo_total": [
+       0.080061,
+       0.080786,
+       0.087312,
+       0.156121,
+       0.163766
+      ],
+      "individuales_rango": [
+       0.087312,
+       0.087312,
+       0.087312,
+       0.087312,
+       0.087312
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 1,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 1,
+      "medianas": [
+       0.050662,
+       0.050662
+      ],
+      "intervalo_total": [
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662
+      ],
+      "individuales_rango": [
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 2,
+      "independientes": 2,
+      "puntos_bajos": 2,
+      "puntos_altos": 2,
+      "medianas": [
+       0.098053,
+       0.098053
+      ],
+      "intervalo_total": [
+       0.06967,
+       0.072508,
+       0.098053,
+       0.123598,
+       0.126437
+      ],
+      "individuales_rango": [
+       0.06967,
+       0.072508,
+       0.098053,
+       0.123598,
+       0.126437
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 0,
+      "independientes": 0
+     }
+    ],
+    "simples": 20,
+    "sensibilidad": {
+     "casos": 25,
+     "continua": 25,
+     "a_plomo": 20
+    }
+   },
+   "1.3": {
+    "n": 20,
+    "fecha": "2018-08-15",
+    "ext": {
+     "n": 84,
+     "mediana": -0.040893,
+     "n_bloques": 34,
+     "mediana_bloques": -0.037606,
+     "percentiles_bloques": [
+      -0.236624,
+      -0.114209,
+      -0.037606,
+      0.121837,
+      0.197406
+     ],
+     "dispersion_bloques": 0.048731
+    },
+    "base": -0.037606,
+    "pred": {
+     "cambio_Se": [
+      0.0,
+      0.0
+     ],
+     "base_modelo_tabicas": [
+      {
+       "n": 20,
+       "mediana": -0.034599,
+       "mae": 0.048981,
+       "rms": 0.061729,
+       "p95_abs": 0.118366,
+       "max_abs": 0.137156
+      },
+      {
+       "n": 20,
+       "mediana": -0.045221,
+       "mae": 0.048305,
+       "rms": 0.060494,
+       "p95_abs": 0.107199,
+       "max_abs": 0.11454
+      },
+      {
+       "n": 20,
+       "mediana": -0.045221,
+       "mae": 0.049693,
+       "rms": 0.062809,
+       "p95_abs": 0.114751,
+       "max_abs": 0.118763
+      }
+     ],
+     "sin_mediana": [
+      {
+       "n": 20,
+       "mediana": 0.0,
+       "mae": 0.034548,
+       "rms": 0.043743,
+       "p95_abs": 0.083766,
+       "max_abs": 0.102557
+      },
+      {
+       "n": 20,
+       "mediana": 0.0,
+       "mae": 0.034413,
+       "rms": 0.039294,
+       "p95_abs": 0.061977,
+       "max_abs": 0.069318
+      },
+      {
+       "n": 20,
+       "mediana": 0.0,
+       "mae": 0.035839,
+       "rms": 0.041388,
+       "p95_abs": 0.069529,
+       "max_abs": 0.073542
+      }
+     ],
+     "escala_libre": {
+      "escala": 0.56875,
+      "error_formal": 0.20157,
+      "rms_basico": 0.028219,
+      "rms_modelo": 0.025841,
+      "rms_reescalado": 0.022223
+     },
+     "ganan_bruto": [
+      11,
+      11
+     ],
+     "n": 20
+    },
+    "pares": [
+     {
+      "pares": 1,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 1,
+      "medianas": [
+       0.081596,
+       0.081596
+      ],
+      "intervalo_total": [
+       0.081596,
+       0.081596,
+       0.081596,
+       0.081596,
+       0.081596
+      ],
+      "individuales_rango": [
+       0.081596,
+       0.081596,
+       0.081596,
+       0.081596,
+       0.081596
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 3,
+      "independientes": 1,
+      "puntos_bajos": 2,
+      "puntos_altos": 2,
+      "medianas": [
+       0.087312,
+       0.087312
+      ],
+      "intervalo_total": [
+       0.080061,
+       0.080786,
+       0.087312,
+       0.156121,
+       0.163766
+      ],
+      "individuales_rango": [
+       0.087312,
+       0.087312,
+       0.087312,
+       0.087312,
+       0.087312
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 1,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 1,
+      "medianas": [
+       0.050662,
+       0.050662
+      ],
+      "intervalo_total": [
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662
+      ],
+      "individuales_rango": [
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 2,
+      "independientes": 2,
+      "puntos_bajos": 2,
+      "puntos_altos": 2,
+      "medianas": [
+       0.098053,
+       0.098053
+      ],
+      "intervalo_total": [
+       0.06967,
+       0.072508,
+       0.098053,
+       0.123598,
+       0.126437
+      ],
+      "individuales_rango": [
+       0.06967,
+       0.072508,
+       0.098053,
+       0.123598,
+       0.126437
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 0,
+      "independientes": 0
+     }
+    ],
+    "simples": 20,
+    "sensibilidad": {
+     "casos": 25,
+     "continua": 25,
+     "a_plomo": 20
+    }
+   },
+   "completo_1.5": {
+    "n": 25,
+    "fecha": "2018-08-15",
+    "ext": {
+     "n": 84,
+     "mediana": -0.040893,
+     "n_bloques": 34,
+     "mediana_bloques": -0.037606,
+     "percentiles_bloques": [
+      -0.236624,
+      -0.114209,
+      -0.037606,
+      0.121837,
+      0.197406
+     ],
+     "dispersion_bloques": 0.048731
+    },
+    "base": -0.037606,
+    "pred": {
+     "cambio_Se": [
+      0.0,
+      0.0
+     ],
+     "base_modelo_tabicas": [
+      {
+       "n": 25,
+       "mediana": -0.037519,
+       "mae": 0.058887,
+       "rms": 0.075359,
+       "p95_abs": 0.153557,
+       "max_abs": 0.159325
+      },
+      {
+       "n": 25,
+       "mediana": -0.048045,
+       "mae": 0.059242,
+       "rms": 0.073471,
+       "p95_abs": 0.137558,
+       "max_abs": 0.147848
+      },
+      {
+       "n": 25,
+       "mediana": -0.048045,
+       "mae": 0.060352,
+       "rms": 0.075009,
+       "p95_abs": 0.138403,
+       "max_abs": 0.147848
+      }
+     ],
+     "sin_mediana": [
+      {
+       "n": 25,
+       "mediana": 0.0,
+       "mae": 0.045839,
+       "rms": 0.058165,
+       "p95_abs": 0.118725,
+       "max_abs": 0.121806
+      },
+      {
+       "n": 25,
+       "mediana": 0.0,
+       "mae": 0.042909,
+       "rms": 0.052162,
+       "p95_abs": 0.098897,
+       "max_abs": 0.116987
+      },
+      {
+       "n": 25,
+       "mediana": 0.0,
+       "mae": 0.04405,
+       "rms": 0.053387,
+       "p95_abs": 0.098897,
+       "max_abs": 0.116987
+      }
+     ],
+     "escala_libre": {
+      "escala": 0.47205,
+      "error_formal": 0.21617,
+      "rms_basico": 0.031222,
+      "rms_modelo": 0.032032,
+      "rms_reescalado": 0.027761
+     },
+     "ganan_bruto": [
+      14,
+      14
+     ],
+     "n": 25
+    },
+    "pares": [
+     {
+      "pares": 1,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 1,
+      "medianas": [
+       0.081596,
+       0.081596
+      ],
+      "intervalo_total": [
+       0.081596,
+       0.081596,
+       0.081596,
+       0.081596,
+       0.081596
+      ],
+      "individuales_rango": [
+       0.081596,
+       0.081596,
+       0.081596,
+       0.081596,
+       0.081596
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 3,
+      "independientes": 1,
+      "puntos_bajos": 2,
+      "puntos_altos": 2,
+      "medianas": [
+       0.087312,
+       0.087312
+      ],
+      "intervalo_total": [
+       0.080061,
+       0.080786,
+       0.087312,
+       0.156121,
+       0.163766
+      ],
+      "individuales_rango": [
+       0.087312,
+       0.087312,
+       0.087312,
+       0.087312,
+       0.087312
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 1,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 1,
+      "medianas": [
+       0.050662,
+       0.050662
+      ],
+      "intervalo_total": [
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662
+      ],
+      "individuales_rango": [
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 3,
+      "independientes": 2,
+      "puntos_bajos": 3,
+      "puntos_altos": 2,
+      "medianas": [
+       0.06967,
+       0.065442
+      ],
+      "intervalo_total": [
+       0.061214,
+       0.062059,
+       0.06967,
+       0.12076,
+       0.126437
+      ],
+      "individuales_rango": [
+       0.061214,
+       0.061637,
+       0.065442,
+       0.069247,
+       0.06967
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 0,
+      "independientes": 0
+     }
+    ],
+    "simples": 23,
+    "sensibilidad": {
+     "casos": 25,
+     "continua": 25,
+     "a_plomo": 20
+    }
+   },
+   "1.5": {
+    "n": 23,
+    "fecha": "2018-08-15",
+    "ext": {
+     "n": 84,
+     "mediana": -0.040893,
+     "n_bloques": 34,
+     "mediana_bloques": -0.037606,
+     "percentiles_bloques": [
+      -0.236624,
+      -0.114209,
+      -0.037606,
+      0.121837,
+      0.197406
+     ],
+     "dispersion_bloques": 0.048731
+    },
+    "base": -0.037606,
+    "pred": {
+     "cambio_Se": [
+      0.0,
+      0.0
+     ],
+     "base_modelo_tabicas": [
+      {
+       "n": 23,
+       "mediana": -0.037519,
+       "mae": 0.057039,
+       "rms": 0.071197,
+       "p95_abs": 0.135178,
+       "max_abs": 0.157658
+      },
+      {
+       "n": 23,
+       "mediana": -0.048045,
+       "mae": 0.056173,
+       "rms": 0.069593,
+       "p95_abs": 0.114448,
+       "max_abs": 0.143313
+      },
+      {
+       "n": 23,
+       "mediana": -0.048045,
+       "mae": 0.05738,
+       "rms": 0.071354,
+       "p95_abs": 0.118341,
+       "max_abs": 0.143313
+      }
+     ],
+     "sin_mediana": [
+      {
+       "n": 23,
+       "mediana": 0.0,
+       "mae": 0.042857,
+       "rms": 0.054479,
+       "p95_abs": 0.111728,
+       "max_abs": 0.120139
+      },
+      {
+       "n": 23,
+       "mediana": 0.0,
+       "mae": 0.042004,
+       "rms": 0.050223,
+       "p95_abs": 0.092391,
+       "max_abs": 0.116987
+      },
+      {
+       "n": 23,
+       "mediana": 0.0,
+       "mae": 0.043244,
+       "rms": 0.051604,
+       "p95_abs": 0.092813,
+       "max_abs": 0.116987
+      }
+     ],
+     "escala_libre": {
+      "escala": 0.51036,
+      "error_formal": 0.22217,
+      "rms_basico": 0.031417,
+      "rms_modelo": 0.031105,
+      "rms_reescalado": 0.027244
+     },
+     "ganan_bruto": [
+      13,
+      13
+     ],
+     "n": 23
+    },
+    "pares": [
+     {
+      "pares": 1,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 1,
+      "medianas": [
+       0.081596,
+       0.081596
+      ],
+      "intervalo_total": [
+       0.081596,
+       0.081596,
+       0.081596,
+       0.081596,
+       0.081596
+      ],
+      "individuales_rango": [
+       0.081596,
+       0.081596,
+       0.081596,
+       0.081596,
+       0.081596
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 3,
+      "independientes": 1,
+      "puntos_bajos": 2,
+      "puntos_altos": 2,
+      "medianas": [
+       0.087312,
+       0.087312
+      ],
+      "intervalo_total": [
+       0.080061,
+       0.080786,
+       0.087312,
+       0.156121,
+       0.163766
+      ],
+      "individuales_rango": [
+       0.087312,
+       0.087312,
+       0.087312,
+       0.087312,
+       0.087312
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 1,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 1,
+      "medianas": [
+       0.050662,
+       0.050662
+      ],
+      "intervalo_total": [
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662
+      ],
+      "individuales_rango": [
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 3,
+      "independientes": 2,
+      "puntos_bajos": 3,
+      "puntos_altos": 2,
+      "medianas": [
+       0.06967,
+       0.065442
+      ],
+      "intervalo_total": [
+       0.061214,
+       0.062059,
+       0.06967,
+       0.12076,
+       0.126437
+      ],
+      "individuales_rango": [
+       0.061214,
+       0.061637,
+       0.065442,
+       0.069247,
+       0.06967
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 0,
+      "independientes": 0
+     }
+    ],
+    "simples": 23,
+    "sensibilidad": {
+     "casos": 25,
+     "continua": 25,
+     "a_plomo": 20
+    }
+   },
+   "completo_1.7": {
+    "n": 29,
+    "fecha": "2018-08-15",
+    "ext": {
+     "n": 84,
+     "mediana": -0.040893,
+     "n_bloques": 34,
+     "mediana_bloques": -0.037606,
+     "percentiles_bloques": [
+      -0.236624,
+      -0.114209,
+      -0.037606,
+      0.121837,
+      0.197406
+     ],
+     "dispersion_bloques": 0.048731
+    },
+    "base": -0.037606,
+    "pred": {
+     "cambio_Se": [
+      0.0,
+      0.0
+     ],
+     "base_modelo_tabicas": [
+      {
+       "n": 29,
+       "mediana": -0.045181,
+       "mae": 0.063611,
+       "rms": 0.079012,
+       "p95_abs": 0.149457,
+       "max_abs": 0.159325
+      },
+      {
+       "n": 29,
+       "mediana": -0.050721,
+       "mae": 0.063979,
+       "rms": 0.079225,
+       "p95_abs": 0.143679,
+       "max_abs": 0.147848
+      },
+      {
+       "n": 29,
+       "mediana": -0.050721,
+       "mae": 0.064936,
+       "rms": 0.080458,
+       "p95_abs": 0.143679,
+       "max_abs": 0.147848
+      }
+     ],
+     "sin_mediana": [
+      {
+       "n": 29,
+       "mediana": 0.0,
+       "mae": 0.049512,
+       "rms": 0.059589,
+       "p95_abs": 0.113477,
+       "max_abs": 0.120733
+      },
+      {
+       "n": 29,
+       "mediana": 0.0,
+       "mae": 0.046427,
+       "rms": 0.054796,
+       "p95_abs": 0.095557,
+       "max_abs": 0.119664
+      },
+      {
+       "n": 29,
+       "mediana": 0.0,
+       "mae": 0.04741,
+       "rms": 0.055761,
+       "p95_abs": 0.095557,
+       "max_abs": 0.119664
+      }
+     ],
+     "escala_libre": {
+      "escala": 0.47881,
+      "error_formal": 0.18364,
+      "rms_basico": 0.029633,
+      "rms_modelo": 0.030272,
+      "rms_reescalado": 0.0259
+     },
+     "ganan_bruto": [
+      16,
+      16
+     ],
+     "n": 29
+    },
+    "pares": [
+     {
+      "pares": 3,
+      "independientes": 2,
+      "puntos_bajos": 2,
+      "puntos_altos": 3,
+      "medianas": [
+       0.107638,
+       0.098023
+      ],
+      "intervalo_total": [
+       0.081596,
+       0.0842,
+       0.107638,
+       0.113768,
+       0.114449
+      ],
+      "individuales_rango": [
+       0.081596,
+       0.083239,
+       0.098023,
+       0.112807,
+       0.114449
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 3,
+      "independientes": 1,
+      "puntos_bajos": 2,
+      "puntos_altos": 2,
+      "medianas": [
+       0.087312,
+       0.087312
+      ],
+      "intervalo_total": [
+       0.080061,
+       0.080786,
+       0.087312,
+       0.156121,
+       0.163766
+      ],
+      "individuales_rango": [
+       0.087312,
+       0.087312,
+       0.087312,
+       0.087312,
+       0.087312
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 1,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 1,
+      "medianas": [
+       0.050662,
+       0.050662
+      ],
+      "intervalo_total": [
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662
+      ],
+      "individuales_rango": [
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 4,
+      "independientes": 2,
+      "puntos_bajos": 4,
+      "puntos_altos": 2,
+      "medianas": [
+       0.07778,
+       0.065442
+      ],
+      "intervalo_total": [
+       0.061214,
+       0.062482,
+       0.07778,
+       0.120355,
+       0.126437
+      ],
+      "individuales_rango": [
+       0.061214,
+       0.061637,
+       0.065442,
+       0.069247,
+       0.06967
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 0,
+      "independientes": 0
+     }
+    ],
+    "simples": 26,
+    "sensibilidad": {
+     "casos": 25,
+     "continua": 25,
+     "a_plomo": 21
+    }
+   },
+   "1.7": {
+    "n": 26,
+    "fecha": "2018-08-15",
+    "ext": {
+     "n": 84,
+     "mediana": -0.040893,
+     "n_bloques": 34,
+     "mediana_bloques": -0.037606,
+     "percentiles_bloques": [
+      -0.236624,
+      -0.114209,
+      -0.037606,
+      0.121837,
+      0.197406
+     ],
+     "dispersion_bloques": 0.048731
+    },
+    "base": -0.037606,
+    "pred": {
+     "cambio_Se": [
+      0.0,
+      0.0
+     ],
+     "base_modelo_tabicas": [
+      {
+       "n": 26,
+       "mediana": -0.04135,
+       "mae": 0.059578,
+       "rms": 0.072674,
+       "p95_abs": 0.132211,
+       "max_abs": 0.157658
+      },
+      {
+       "n": 26,
+       "mediana": -0.049383,
+       "mae": 0.059827,
+       "rms": 0.074983,
+       "p95_abs": 0.137144,
+       "max_abs": 0.143923
+      },
+      {
+       "n": 26,
+       "mediana": -0.049383,
+       "mae": 0.060895,
+       "rms": 0.076433,
+       "p95_abs": 0.137175,
+       "max_abs": 0.143923
+      }
+     ],
+     "sin_mediana": [
+      {
+       "n": 26,
+       "mediana": 0.0,
+       "mae": 0.04559,
+       "rms": 0.055624,
+       "p95_abs": 0.111182,
+       "max_abs": 0.116902
+      },
+      {
+       "n": 26,
+       "mediana": 0.0,
+       "mae": 0.045371,
+       "rms": 0.053395,
+       "p95_abs": 0.094388,
+       "max_abs": 0.118325
+      },
+      {
+       "n": 26,
+       "mediana": 0.0,
+       "mae": 0.046467,
+       "rms": 0.054522,
+       "p95_abs": 0.094388,
+       "max_abs": 0.118325
+      }
+     ],
+     "escala_libre": {
+      "escala": 0.49695,
+      "error_formal": 0.19502,
+      "rms_basico": 0.029777,
+      "rms_modelo": 0.02987,
+      "rms_reescalado": 0.025706
+     },
+     "ganan_bruto": [
+      14,
+      14
+     ],
+     "n": 26
+    },
+    "pares": [
+     {
+      "pares": 3,
+      "independientes": 2,
+      "puntos_bajos": 2,
+      "puntos_altos": 3,
+      "medianas": [
+       0.107638,
+       0.098023
+      ],
+      "intervalo_total": [
+       0.081596,
+       0.0842,
+       0.107638,
+       0.113768,
+       0.114449
+      ],
+      "individuales_rango": [
+       0.081596,
+       0.083239,
+       0.098023,
+       0.112807,
+       0.114449
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 3,
+      "independientes": 1,
+      "puntos_bajos": 2,
+      "puntos_altos": 2,
+      "medianas": [
+       0.087312,
+       0.087312
+      ],
+      "intervalo_total": [
+       0.080061,
+       0.080786,
+       0.087312,
+       0.156121,
+       0.163766
+      ],
+      "individuales_rango": [
+       0.087312,
+       0.087312,
+       0.087312,
+       0.087312,
+       0.087312
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 1,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 1,
+      "medianas": [
+       0.050662,
+       0.050662
+      ],
+      "intervalo_total": [
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662
+      ],
+      "individuales_rango": [
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662,
+       0.050662
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 4,
+      "independientes": 2,
+      "puntos_bajos": 4,
+      "puntos_altos": 2,
+      "medianas": [
+       0.07778,
+       0.065442
+      ],
+      "intervalo_total": [
+       0.061214,
+       0.062482,
+       0.07778,
+       0.120355,
+       0.126437
+      ],
+      "individuales_rango": [
+       0.061214,
+       0.061637,
+       0.065442,
+       0.069247,
+       0.06967
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 0,
+      "independientes": 0
+     }
+    ],
+    "simples": 26,
+    "sensibilidad": {
+     "casos": 25,
+     "continua": 20,
+     "a_plomo": 20
+    }
+   }
+  },
+  "septiembre": {
+   "completo_1.0": {
+    "n": 20,
+    "fecha": "2018-09-13",
+    "ext": {
+     "n": 79,
+     "mediana": -0.128215,
+     "n_bloques": 30,
+     "mediana_bloques": -0.127448,
+     "percentiles_bloques": [
+      -0.205312,
+      -0.17731,
+      -0.127448,
+      0.016604,
+      0.171131
+     ],
+     "dispersion_bloques": 0.028369
+    },
+    "base": -0.127448,
+    "pred": {
+     "cambio_Se": [
+      0.0,
+      0.0
+     ],
+     "base_modelo_tabicas": [
+      {
+       "n": 20,
+       "mediana": -0.033167,
+       "mae": 0.039641,
+       "rms": 0.04614,
+       "p95_abs": 0.075535,
+       "max_abs": 0.085017
+      },
+      {
+       "n": 20,
+       "mediana": -0.000389,
+       "mae": 0.031503,
+       "rms": 0.04497,
+       "p95_abs": 0.099277,
+       "max_abs": 0.114707
+      },
+      {
+       "n": 20,
+       "mediana": 0.00414,
+       "mae": 0.029907,
+       "rms": 0.043993,
+       "p95_abs": 0.099987,
+       "max_abs": 0.117519
+      }
+     ],
+     "sin_mediana": [
+      {
+       "n": 20,
+       "mediana": 0.0,
+       "mae": 0.030577,
+       "rms": 0.036408,
+       "p95_abs": 0.066486,
+       "max_abs": 0.072208
+      },
+      {
+       "n": 20,
+       "mediana": 0.0,
+       "mae": 0.031503,
+       "rms": 0.044839,
+       "p95_abs": 0.098889,
+       "max_abs": 0.114318
+      },
+      {
+       "n": 20,
+       "mediana": 0.0,
+       "mae": 0.029633,
+       "rms": 0.045177,
+       "p95_abs": 0.104126,
+       "max_abs": 0.121659
+      }
+     ],
+     "escala_libre": {
+      "escala": 0.62548,
+      "error_formal": 0.30756,
+      "rms_basico": 0.031241,
+      "rms_modelo": 0.028721,
+      "rms_reescalado": 0.027211
+     },
+     "ganan_bruto": [
+      13,
+      12
+     ],
+     "n": 20
+    },
+    "pares": [
+     {
+      "pares": 2,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 2,
+      "medianas": [
+       0.126211,
+       0.118306
+      ],
+      "intervalo_total": [
+       0.118306,
+       0.119097,
+       0.126211,
+       0.133326,
+       0.134116
+      ],
+      "individuales_rango": [
+       0.118306,
+       0.118306,
+       0.118306,
+       0.118306,
+       0.118306
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 0,
+      "independientes": 0
+     },
+     {
+      "pares": 1,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 1,
+      "medianas": [
+       0.027894,
+       0.027894
+      ],
+      "intervalo_total": [
+       0.027894,
+       0.027894,
+       0.027894,
+       0.027894,
+       0.027894
+      ],
+      "individuales_rango": [
+       0.027894,
+       0.027894,
+       0.027894,
+       0.027894,
+       0.027894
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 2,
+      "independientes": 1,
+      "puntos_bajos": 2,
+      "puntos_altos": 1,
+      "medianas": [
+       0.038817,
+       0.048044
+      ],
+      "intervalo_total": [
+       0.02959,
+       0.030512,
+       0.038817,
+       0.047122,
+       0.048044
+      ],
+      "individuales_rango": [
+       0.048044,
+       0.048044,
+       0.048044,
+       0.048044,
+       0.048044
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 0,
+      "independientes": 0
+     }
+    ],
+    "simples": 14,
+    "sensibilidad": {
+     "casos": 25,
+     "continua": 2,
+     "a_plomo": 0
+    }
+   },
+   "1.0": {
+    "n": 14,
+    "fecha": "2018-09-13",
+    "ext": {
+     "n": 79,
+     "mediana": -0.128215,
+     "n_bloques": 30,
+     "mediana_bloques": -0.127448,
+     "percentiles_bloques": [
+      -0.205312,
+      -0.17731,
+      -0.127448,
+      0.016604,
+      0.171131
+     ],
+     "dispersion_bloques": 0.028369
+    },
+    "base": -0.127448,
+    "pred": {
+     "cambio_Se": [
+      0.0,
+      0.0
+     ],
+     "base_modelo_tabicas": [
+      {
+       "n": 14,
+       "mediana": -0.039778,
+       "mae": 0.038492,
+       "rms": 0.045901,
+       "p95_abs": 0.073694,
+       "max_abs": 0.085017
+      },
+      {
+       "n": 14,
+       "mediana": -0.001159,
+       "mae": 0.031812,
+       "rms": 0.04654,
+       "p95_abs": 0.10415,
+       "max_abs": 0.114707
+      },
+      {
+       "n": 14,
+       "mediana": 0.004926,
+       "mae": 0.034376,
+       "rms": 0.048139,
+       "p95_abs": 0.105523,
+       "max_abs": 0.117519
+      }
+     ],
+     "sin_mediana": [
+      {
+       "n": 14,
+       "mediana": 0.0,
+       "mae": 0.027496,
+       "rms": 0.032436,
+       "p95_abs": 0.057276,
+       "max_abs": 0.059651
+      },
+      {
+       "n": 14,
+       "mediana": 0.0,
+       "mae": 0.031812,
+       "rms": 0.046166,
+       "p95_abs": 0.102991,
+       "max_abs": 0.113548
+      },
+      {
+       "n": 14,
+       "mediana": 0.0,
+       "mae": 0.033984,
+       "rms": 0.049608,
+       "p95_abs": 0.11045,
+       "max_abs": 0.122445
+      }
+     ],
+     "escala_libre": {
+      "escala": 0.91099,
+      "error_formal": 0.42439,
+      "rms_basico": 0.02346,
+      "rms_modelo": 0.018275,
+      "rms_reescalado": 0.018218
+     },
+     "ganan_bruto": [
+      8,
+      7
+     ],
+     "n": 14
+    },
+    "pares": [
+     {
+      "pares": 0,
+      "independientes": 0
+     },
+     {
+      "pares": 0,
+      "independientes": 0
+     },
+     {
+      "pares": 0,
+      "independientes": 0
+     },
+     {
+      "pares": 2,
+      "independientes": 1,
+      "puntos_bajos": 2,
+      "puntos_altos": 1,
+      "medianas": [
+       0.038817,
+       0.048044
+      ],
+      "intervalo_total": [
+       0.02959,
+       0.030512,
+       0.038817,
+       0.047122,
+       0.048044
+      ],
+      "individuales_rango": [
+       0.048044,
+       0.048044,
+       0.048044,
+       0.048044,
+       0.048044
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 0,
+      "independientes": 0
+     }
+    ],
+    "simples": 14,
+    "sensibilidad": {
+     "casos": 25,
+     "continua": 0,
+     "a_plomo": 0
+    }
+   },
+   "completo_1.15": {
+    "n": 25,
+    "fecha": "2018-09-13",
+    "ext": {
+     "n": 79,
+     "mediana": -0.128215,
+     "n_bloques": 30,
+     "mediana_bloques": -0.127448,
+     "percentiles_bloques": [
+      -0.205312,
+      -0.17731,
+      -0.127448,
+      0.016604,
+      0.171131
+     ],
+     "dispersion_bloques": 0.028369
+    },
+    "base": -0.127448,
+    "pred": {
+     "cambio_Se": [
+      0.0,
+      0.0
+     ],
+     "base_modelo_tabicas": [
+      {
+       "n": 25,
+       "mediana": -0.032178,
+       "mae": 0.037735,
+       "rms": 0.044203,
+       "p95_abs": 0.073548,
+       "max_abs": 0.085017
+      },
+      {
+       "n": 25,
+       "mediana": -0.00352,
+       "mae": 0.033143,
+       "rms": 0.046385,
+       "p95_abs": 0.096303,
+       "max_abs": 0.114707
+      },
+      {
+       "n": 25,
+       "mediana": 3.2e-05,
+       "mae": 0.031867,
+       "rms": 0.045629,
+       "p95_abs": 0.096783,
+       "max_abs": 0.117519
+      }
+     ],
+     "sin_mediana": [
+      {
+       "n": 25,
+       "mediana": 0.0,
+       "mae": 0.03014,
+       "rms": 0.036104,
+       "p95_abs": 0.066597,
+       "max_abs": 0.071219
+      },
+      {
+       "n": 25,
+       "mediana": 0.0,
+       "mae": 0.033003,
+       "rms": 0.045158,
+       "p95_abs": 0.092783,
+       "max_abs": 0.111186
+      },
+      {
+       "n": 25,
+       "mediana": 0.0,
+       "mae": 0.031866,
+       "rms": 0.045639,
+       "p95_abs": 0.096815,
+       "max_abs": 0.117551
+      }
+     ],
+     "escala_libre": {
+      "escala": 0.48324,
+      "error_formal": 0.22383,
+      "rms_basico": 0.030023,
+      "rms_modelo": 0.030463,
+      "rms_reescalado": 0.026757
+     },
+     "ganan_bruto": [
+      15,
+      14
+     ],
+     "n": 25
+    },
+    "pares": [
+     {
+      "pares": 2,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 2,
+      "medianas": [
+       0.126211,
+       0.118306
+      ],
+      "intervalo_total": [
+       0.118306,
+       0.119097,
+       0.126211,
+       0.133326,
+       0.134116
+      ],
+      "individuales_rango": [
+       0.118306,
+       0.118306,
+       0.118306,
+       0.118306,
+       0.118306
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 0,
+      "independientes": 0
+     },
+     {
+      "pares": 1,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 1,
+      "medianas": [
+       0.027894,
+       0.027894
+      ],
+      "intervalo_total": [
+       0.027894,
+       0.027894,
+       0.027894,
+       0.027894,
+       0.027894
+      ],
+      "individuales_rango": [
+       0.027894,
+       0.027894,
+       0.027894,
+       0.027894,
+       0.027894
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 4,
+      "independientes": 2,
+      "puntos_bajos": 2,
+      "puntos_altos": 2,
+      "medianas": [
+       0.028393,
+       0.028393
+      ],
+      "intervalo_total": [
+       0.008741,
+       0.011509,
+       0.028393,
+       0.045276,
+       0.048044
+      ],
+      "individuales_rango": [
+       0.008741,
+       0.010706,
+       0.028393,
+       0.046079,
+       0.048044
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 1,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 1,
+      "medianas": [
+       0.10058,
+       0.10058
+      ],
+      "intervalo_total": [
+       0.10058,
+       0.10058,
+       0.10058,
+       0.10058,
+       0.10058
+      ],
+      "individuales_rango": [
+       0.10058,
+       0.10058,
+       0.10058,
+       0.10058,
+       0.10058
+      ],
+      "porcentaje_positivo": 100.0
+     }
+    ],
+    "simples": 17,
+    "sensibilidad": {
+     "casos": 25,
+     "continua": 0,
+     "a_plomo": 0
+    }
+   },
+   "1.15": {
+    "n": 17,
+    "fecha": "2018-09-13",
+    "ext": {
+     "n": 79,
+     "mediana": -0.128215,
+     "n_bloques": 30,
+     "mediana_bloques": -0.127448,
+     "percentiles_bloques": [
+      -0.205312,
+      -0.17731,
+      -0.127448,
+      0.016604,
+      0.171131
+     ],
+     "dispersion_bloques": 0.028369
+    },
+    "base": -0.127448,
+    "pred": {
+     "cambio_Se": [
+      0.0,
+      0.0
+     ],
+     "base_modelo_tabicas": [
+      {
+       "n": 17,
+       "mediana": -0.032178,
+       "mae": 0.036136,
+       "rms": 0.043607,
+       "p95_abs": 0.071081,
+       "max_abs": 0.085017
+      },
+      {
+       "n": 17,
+       "mediana": 1.2e-05,
+       "mae": 0.028776,
+       "rms": 0.043038,
+       "p95_abs": 0.101714,
+       "max_abs": 0.114707
+      },
+      {
+       "n": 17,
+       "mediana": 0.002743,
+       "mae": 0.030889,
+       "rms": 0.044463,
+       "p95_abs": 0.102755,
+       "max_abs": 0.117519
+      }
+     ],
+     "sin_mediana": [
+      {
+       "n": 17,
+       "mediana": 0.0,
+       "mae": 0.028926,
+       "rms": 0.034028,
+       "p95_abs": 0.055661,
+       "max_abs": 0.066948
+      },
+      {
+       "n": 17,
+       "mediana": 0.0,
+       "mae": 0.028776,
+       "rms": 0.043041,
+       "p95_abs": 0.101726,
+       "max_abs": 0.114719
+      },
+      {
+       "n": 17,
+       "mediana": 0.0,
+       "mae": 0.030724,
+       "rms": 0.045084,
+       "p95_abs": 0.105498,
+       "max_abs": 0.120262
+      }
+     ],
+     "escala_libre": {
+      "escala": 0.27358,
+      "error_formal": 0.29072,
+      "rms_basico": 0.022104,
+      "rms_modelo": 0.027001,
+      "rms_reescalado": 0.021186
+     },
+     "ganan_bruto": [
+      10,
+      9
+     ],
+     "n": 17
+    },
+    "pares": [
+     {
+      "pares": 0,
+      "independientes": 0
+     },
+     {
+      "pares": 0,
+      "independientes": 0
+     },
+     {
+      "pares": 0,
+      "independientes": 0
+     },
+     {
+      "pares": 4,
+      "independientes": 2,
+      "puntos_bajos": 2,
+      "puntos_altos": 2,
+      "medianas": [
+       0.028393,
+       0.028393
+      ],
+      "intervalo_total": [
+       0.008741,
+       0.011509,
+       0.028393,
+       0.045276,
+       0.048044
+      ],
+      "individuales_rango": [
+       0.008741,
+       0.010706,
+       0.028393,
+       0.046079,
+       0.048044
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 0,
+      "independientes": 0
+     }
+    ],
+    "simples": 17,
+    "sensibilidad": {
+     "casos": 25,
+     "continua": 3,
+     "a_plomo": 0
+    }
+   },
+   "completo_1.3": {
+    "n": 26,
+    "fecha": "2018-09-13",
+    "ext": {
+     "n": 79,
+     "mediana": -0.128215,
+     "n_bloques": 30,
+     "mediana_bloques": -0.127448,
+     "percentiles_bloques": [
+      -0.205312,
+      -0.17731,
+      -0.127448,
+      0.016604,
+      0.171131
+     ],
+     "dispersion_bloques": 0.028369
+    },
+    "base": -0.127448,
+    "pred": {
+     "cambio_Se": [
+      0.0,
+      0.0
+     ],
+     "base_modelo_tabicas": [
+      {
+       "n": 26,
+       "mediana": -0.031701,
+       "mae": 0.037126,
+       "rms": 0.043557,
+       "p95_abs": 0.073176,
+       "max_abs": 0.085017
+      },
+      {
+       "n": 26,
+       "mediana": -0.001754,
+       "mae": 0.032099,
+       "rms": 0.0455,
+       "p95_abs": 0.095763,
+       "max_abs": 0.114707
+      },
+      {
+       "n": 26,
+       "mediana": 0.001387,
+       "mae": 0.030873,
+       "rms": 0.044758,
+       "p95_abs": 0.096212,
+       "max_abs": 0.117519
+      }
+     ],
+     "sin_mediana": [
+      {
+       "n": 26,
+       "mediana": 0.0,
+       "mae": 0.029376,
+       "rms": 0.03538,
+       "p95_abs": 0.066033,
+       "max_abs": 0.070742
+      },
+      {
+       "n": 26,
+       "mediana": 0.0,
+       "mae": 0.032099,
+       "rms": 0.044881,
+       "p95_abs": 0.094009,
+       "max_abs": 0.112953
+      },
+      {
+       "n": 26,
+       "mediana": 0.0,
+       "mae": 0.030871,
+       "rms": 0.045186,
+       "p95_abs": 0.0976,
+       "max_abs": 0.118906
+      }
+     ],
+     "escala_libre": {
+      "escala": 0.46181,
+      "error_formal": 0.22175,
+      "rms_basico": 0.029759,
+      "rms_modelo": 0.030734,
+      "rms_reescalado": 0.026852
+     },
+     "ganan_bruto": [
+      16,
+      15
+     ],
+     "n": 26
+    },
+    "pares": [
+     {
+      "pares": 2,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 2,
+      "medianas": [
+       0.126211,
+       0.118306
+      ],
+      "intervalo_total": [
+       0.118306,
+       0.119097,
+       0.126211,
+       0.133326,
+       0.134116
+      ],
+      "individuales_rango": [
+       0.118306,
+       0.118306,
+       0.118306,
+       0.118306,
+       0.118306
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 0,
+      "independientes": 0
+     },
+     {
+      "pares": 1,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 1,
+      "medianas": [
+       0.027894,
+       0.027894
+      ],
+      "intervalo_total": [
+       0.027894,
+       0.027894,
+       0.027894,
+       0.027894,
+       0.027894
+      ],
+      "individuales_rango": [
+       0.027894,
+       0.027894,
+       0.027894,
+       0.027894,
+       0.027894
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 4,
+      "independientes": 2,
+      "puntos_bajos": 2,
+      "puntos_altos": 2,
+      "medianas": [
+       0.028393,
+       0.028393
+      ],
+      "intervalo_total": [
+       0.008741,
+       0.011509,
+       0.028393,
+       0.045276,
+       0.048044
+      ],
+      "individuales_rango": [
+       0.008741,
+       0.010706,
+       0.028393,
+       0.046079,
+       0.048044
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 1,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 1,
+      "medianas": [
+       0.10058,
+       0.10058
+      ],
+      "intervalo_total": [
+       0.10058,
+       0.10058,
+       0.10058,
+       0.10058,
+       0.10058
+      ],
+      "individuales_rango": [
+       0.10058,
+       0.10058,
+       0.10058,
+       0.10058,
+       0.10058
+      ],
+      "porcentaje_positivo": 100.0
+     }
+    ],
+    "simples": 18,
+    "sensibilidad": {
+     "casos": 25,
+     "continua": 0,
+     "a_plomo": 0
+    }
+   },
+   "1.3": {
+    "n": 18,
+    "fecha": "2018-09-13",
+    "ext": {
+     "n": 79,
+     "mediana": -0.128215,
+     "n_bloques": 30,
+     "mediana_bloques": -0.127448,
+     "percentiles_bloques": [
+      -0.205312,
+      -0.17731,
+      -0.127448,
+      0.016604,
+      0.171131
+     ],
+     "dispersion_bloques": 0.028369
+    },
+    "base": -0.127448,
+    "pred": {
+     "cambio_Se": [
+      0.0,
+      0.0
+     ],
+     "base_modelo_tabicas": [
+      {
+       "n": 18,
+       "mediana": -0.031701,
+       "mae": 0.035345,
+       "rms": 0.042691,
+       "p95_abs": 0.07021,
+       "max_abs": 0.085017
+      },
+      {
+       "n": 18,
+       "mediana": 0.001378,
+       "mae": 0.027511,
+       "rms": 0.041849,
+       "p95_abs": 0.100902,
+       "max_abs": 0.114707
+      },
+      {
+       "n": 18,
+       "mediana": 0.004384,
+       "mae": 0.029508,
+       "rms": 0.043233,
+       "p95_abs": 0.101832,
+       "max_abs": 0.117519
+      }
+     ],
+     "sin_mediana": [
+      {
+       "n": 18,
+       "mediana": 0.0,
+       "mae": 0.02789,
+       "rms": 0.033092,
+       "p95_abs": 0.05529,
+       "max_abs": 0.066471
+      },
+      {
+       "n": 18,
+       "mediana": 0.0,
+       "mae": 0.027509,
+       "rms": 0.042219,
+       "p95_abs": 0.102279,
+       "max_abs": 0.116084
+      },
+      {
+       "n": 18,
+       "mediana": 0.0,
+       "mae": 0.029199,
+       "rms": 0.04425,
+       "p95_abs": 0.106216,
+       "max_abs": 0.121903
+      }
+     ],
+     "escala_libre": {
+      "escala": 0.20658,
+      "error_formal": 0.30215,
+      "rms_basico": 0.023199,
+      "rms_modelo": 0.028981,
+      "rms_reescalado": 0.022721
+     },
+     "ganan_bruto": [
+      11,
+      10
+     ],
+     "n": 18
+    },
+    "pares": [
+     {
+      "pares": 0,
+      "independientes": 0
+     },
+     {
+      "pares": 0,
+      "independientes": 0
+     },
+     {
+      "pares": 0,
+      "independientes": 0
+     },
+     {
+      "pares": 4,
+      "independientes": 2,
+      "puntos_bajos": 2,
+      "puntos_altos": 2,
+      "medianas": [
+       0.028393,
+       0.028393
+      ],
+      "intervalo_total": [
+       0.008741,
+       0.011509,
+       0.028393,
+       0.045276,
+       0.048044
+      ],
+      "individuales_rango": [
+       0.008741,
+       0.010706,
+       0.028393,
+       0.046079,
+       0.048044
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 0,
+      "independientes": 0
+     }
+    ],
+    "simples": 18,
+    "sensibilidad": {
+     "casos": 25,
+     "continua": 3,
+     "a_plomo": 0
+    }
+   },
+   "completo_1.5": {
+    "n": 33,
+    "fecha": "2018-09-13",
+    "ext": {
+     "n": 79,
+     "mediana": -0.128215,
+     "n_bloques": 30,
+     "mediana_bloques": -0.127448,
+     "percentiles_bloques": [
+      -0.205312,
+      -0.17731,
+      -0.127448,
+      0.016604,
+      0.171131
+     ],
+     "dispersion_bloques": 0.028369
+    },
+    "base": -0.127448,
+    "pred": {
+     "cambio_Se": [
+      0.0,
+      0.0
+     ],
+     "base_modelo_tabicas": [
+      {
+       "n": 33,
+       "mediana": -0.0219,
+       "mae": 0.038828,
+       "rms": 0.045637,
+       "p95_abs": 0.077609,
+       "max_abs": 0.085017
+      },
+      {
+       "n": 33,
+       "mediana": -0.00506,
+       "mae": 0.034156,
+       "rms": 0.046794,
+       "p95_abs": 0.09198,
+       "max_abs": 0.114707
+      },
+      {
+       "n": 33,
+       "mediana": -0.001959,
+       "mae": 0.033263,
+       "rms": 0.046379,
+       "p95_abs": 0.092219,
+       "max_abs": 0.117519
+      }
+     ],
+     "sin_mediana": [
+      {
+       "n": 33,
+       "mediana": 0.0,
+       "mae": 0.03399,
+       "rms": 0.040308,
+       "p95_abs": 0.062837,
+       "max_abs": 0.091726
+      },
+      {
+       "n": 33,
+       "mediana": 0.0,
+       "mae": 0.033773,
+       "rms": 0.045164,
+       "p95_abs": 0.087571,
+       "max_abs": 0.109646
+      },
+      {
+       "n": 33,
+       "mediana": 0.0,
+       "mae": 0.033187,
+       "rms": 0.045802,
+       "p95_abs": 0.09026,
+       "max_abs": 0.11556
+      }
+     ],
+     "escala_libre": {
+      "escala": 0.5631,
+      "error_formal": 0.18171,
+      "rms_basico": 0.034442,
+      "rms_modelo": 0.032541,
+      "rms_reescalado": 0.029433
+     },
+     "ganan_bruto": [
+      20,
+      19
+     ],
+     "n": 33
+    },
+    "pares": [
+     {
+      "pares": 2,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 2,
+      "medianas": [
+       0.126211,
+       0.118306
+      ],
+      "intervalo_total": [
+       0.118306,
+       0.119097,
+       0.126211,
+       0.133326,
+       0.134116
+      ],
+      "individuales_rango": [
+       0.118306,
+       0.118306,
+       0.118306,
+       0.118306,
+       0.118306
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 0,
+      "independientes": 0
+     },
+     {
+      "pares": 1,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 1,
+      "medianas": [
+       0.027894,
+       0.027894
+      ],
+      "intervalo_total": [
+       0.027894,
+       0.027894,
+       0.027894,
+       0.027894,
+       0.027894
+      ],
+      "individuales_rango": [
+       0.027894,
+       0.027894,
+       0.027894,
+       0.027894,
+       0.027894
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 6,
+      "independientes": 3,
+      "puntos_bajos": 3,
+      "puntos_altos": 4,
+      "medianas": [
+       0.038817,
+       0.048044
+      ],
+      "intervalo_total": [
+       0.008741,
+       0.013355,
+       0.038817,
+       0.133721,
+       0.138938
+      ],
+      "individuales_rango": [
+       0.008741,
+       0.012671,
+       0.048044,
+       0.111068,
+       0.118071
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 5,
+      "independientes": 3,
+      "puntos_bajos": 3,
+      "puntos_altos": 3,
+      "medianas": [
+       0.10058,
+       0.10058
+      ],
+      "intervalo_total": [
+       0.074047,
+       0.078333,
+       0.10058,
+       0.143004,
+       0.148311
+      ],
+      "individuales_rango": [
+       0.09548,
+       0.09599,
+       0.10058,
+       0.119657,
+       0.121777
+      ],
+      "porcentaje_positivo": 100.0
+     }
+    ],
+    "simples": 23,
+    "sensibilidad": {
+     "casos": 25,
+     "continua": 5,
+     "a_plomo": 0
+    }
+   },
+   "1.5": {
+    "n": 23,
+    "fecha": "2018-09-13",
+    "ext": {
+     "n": 79,
+     "mediana": -0.128215,
+     "n_bloques": 30,
+     "mediana_bloques": -0.127448,
+     "percentiles_bloques": [
+      -0.205312,
+      -0.17731,
+      -0.127448,
+      0.016604,
+      0.171131
+     ],
+     "dispersion_bloques": 0.028369
+    },
+    "base": -0.127448,
+    "pred": {
+     "cambio_Se": [
+      0.0,
+      0.0
+     ],
+     "base_modelo_tabicas": [
+      {
+       "n": 23,
+       "mediana": -0.031224,
+       "mae": 0.040479,
+       "rms": 0.047531,
+       "p95_abs": 0.080333,
+       "max_abs": 0.085017
+      },
+      {
+       "n": 23,
+       "mediana": -0.000273,
+       "mae": 0.028864,
+       "rms": 0.04238,
+       "p95_abs": 0.096481,
+       "max_abs": 0.114707
+      },
+      {
+       "n": 23,
+       "mediana": 3.2e-05,
+       "mae": 0.030402,
+       "rms": 0.043432,
+       "p95_abs": 0.09702,
+       "max_abs": 0.117519
+      }
+     ],
+     "sin_mediana": [
+      {
+       "n": 23,
+       "mediana": 0.0,
+       "mae": 0.036003,
+       "rms": 0.043313,
+       "p95_abs": 0.071376,
+       "max_abs": 0.10105
+      },
+      {
+       "n": 23,
+       "mediana": 0.0,
+       "mae": 0.028852,
+       "rms": 0.042325,
+       "p95_abs": 0.096263,
+       "max_abs": 0.114434
+      },
+      {
+       "n": 23,
+       "mediana": 0.0,
+       "mae": 0.0304,
+       "rms": 0.043437,
+       "p95_abs": 0.097046,
+       "max_abs": 0.117551
+      }
+     ],
+     "escala_libre": {
+      "escala": 0.16432,
+      "error_formal": 0.24999,
+      "rms_basico": 0.025382,
+      "rms_modelo": 0.032641,
+      "rms_reescalado": 0.025046
+     },
+     "ganan_bruto": [
+      15,
+      14
+     ],
+     "n": 23
+    },
+    "pares": [
+     {
+      "pares": 0,
+      "independientes": 0
+     },
+     {
+      "pares": 0,
+      "independientes": 0
+     },
+     {
+      "pares": 0,
+      "independientes": 0
+     },
+     {
+      "pares": 6,
+      "independientes": 3,
+      "puntos_bajos": 3,
+      "puntos_altos": 4,
+      "medianas": [
+       0.038817,
+       0.048044
+      ],
+      "intervalo_total": [
+       0.008741,
+       0.013355,
+       0.038817,
+       0.133721,
+       0.138938
+      ],
+      "individuales_rango": [
+       0.008741,
+       0.012671,
+       0.048044,
+       0.111068,
+       0.118071
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 1,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 1,
+      "medianas": [
+       0.09548,
+       0.09548
+      ],
+      "intervalo_total": [
+       0.09548,
+       0.09548,
+       0.09548,
+       0.09548,
+       0.09548
+      ],
+      "individuales_rango": [
+       0.09548,
+       0.09548,
+       0.09548,
+       0.09548,
+       0.09548
+      ],
+      "porcentaje_positivo": 100.0
+     }
+    ],
+    "simples": 23,
+    "sensibilidad": {
+     "casos": 25,
+     "continua": 15,
+     "a_plomo": 4
+    }
+   },
+   "completo_1.7": {
+    "n": 40,
+    "fecha": "2018-09-13",
+    "ext": {
+     "n": 79,
+     "mediana": -0.128215,
+     "n_bloques": 30,
+     "mediana_bloques": -0.127448,
+     "percentiles_bloques": [
+      -0.205312,
+      -0.17731,
+      -0.127448,
+      0.016604,
+      0.171131
+     ],
+     "dispersion_bloques": 0.028369
+    },
+    "base": -0.127448,
+    "pred": {
+     "cambio_Se": [
+      0.0,
+      0.0
+     ],
+     "base_modelo_tabicas": [
+      {
+       "n": 40,
+       "mediana": -0.031701,
+       "mae": 0.039709,
+       "rms": 0.045866,
+       "p95_abs": 0.075358,
+       "max_abs": 0.085017
+      },
+      {
+       "n": 40,
+       "mediana": -0.007404,
+       "mae": 0.037623,
+       "rms": 0.051282,
+       "p95_abs": 0.102248,
+       "max_abs": 0.114707
+      },
+      {
+       "n": 40,
+       "mediana": -0.004291,
+       "mae": 0.037089,
+       "rms": 0.051354,
+       "p95_abs": 0.102616,
+       "max_abs": 0.117519
+      }
+     ],
+     "sin_mediana": [
+      {
+       "n": 40,
+       "mediana": 0.0,
+       "mae": 0.032202,
+       "rms": 0.039341,
+       "p95_abs": 0.070828,
+       "max_abs": 0.101527
+      },
+      {
+       "n": 40,
+       "mediana": 0.0,
+       "mae": 0.036906,
+       "rms": 0.048322,
+       "p95_abs": 0.094844,
+       "max_abs": 0.107302
+      },
+      {
+       "n": 40,
+       "mediana": 0.0,
+       "mae": 0.036801,
+       "rms": 0.049713,
+       "p95_abs": 0.098325,
+       "max_abs": 0.113228
+      }
+     ],
+     "escala_libre": {
+      "escala": 0.44447,
+      "error_formal": 0.16785,
+      "rms_basico": 0.033602,
+      "rms_modelo": 0.035218,
+      "rms_reescalado": 0.030516
+     },
+     "ganan_bruto": [
+      23,
+      22
+     ],
+     "n": 40
+    },
+    "pares": [
+     {
+      "pares": 2,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 2,
+      "medianas": [
+       0.126211,
+       0.118306
+      ],
+      "intervalo_total": [
+       0.118306,
+       0.119097,
+       0.126211,
+       0.133326,
+       0.134116
+      ],
+      "individuales_rango": [
+       0.118306,
+       0.118306,
+       0.118306,
+       0.118306,
+       0.118306
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 0,
+      "independientes": 0
+     },
+     {
+      "pares": 1,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 1,
+      "medianas": [
+       0.027894,
+       0.027894
+      ],
+      "intervalo_total": [
+       0.027894,
+       0.027894,
+       0.027894,
+       0.027894,
+       0.027894
+      ],
+      "individuales_rango": [
+       0.027894,
+       0.027894,
+       0.027894,
+       0.027894,
+       0.027894
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 7,
+      "independientes": 3,
+      "puntos_bajos": 4,
+      "puntos_altos": 4,
+      "medianas": [
+       0.02959,
+       0.048044
+      ],
+      "intervalo_total": [
+       0.008741,
+       0.013337,
+       0.02959,
+       0.132678,
+       0.138938
+      ],
+      "individuales_rango": [
+       0.008741,
+       0.012671,
+       0.048044,
+       0.111068,
+       0.118071
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 5,
+      "independientes": 3,
+      "puntos_bajos": 3,
+      "puntos_altos": 3,
+      "medianas": [
+       0.10058,
+       0.10058
+      ],
+      "intervalo_total": [
+       0.074047,
+       0.078333,
+       0.10058,
+       0.143004,
+       0.148311
+      ],
+      "individuales_rango": [
+       0.09548,
+       0.09599,
+       0.10058,
+       0.119657,
+       0.121777
+      ],
+      "porcentaje_positivo": 100.0
+     }
+    ],
+    "simples": 30,
+    "sensibilidad": {
+     "casos": 25,
+     "continua": 0,
+     "a_plomo": 0
+    }
+   },
+   "1.7": {
+    "n": 30,
+    "fecha": "2018-09-13",
+    "ext": {
+     "n": 79,
+     "mediana": -0.128215,
+     "n_bloques": 30,
+     "mediana_bloques": -0.127448,
+     "percentiles_bloques": [
+      -0.205312,
+      -0.17731,
+      -0.127448,
+      0.016604,
+      0.171131
+     ],
+     "dispersion_bloques": 0.028369
+    },
+    "base": -0.127448,
+    "pred": {
+     "cambio_Se": [
+      0.0,
+      0.0
+     ],
+     "base_modelo_tabicas": [
+      {
+       "n": 30,
+       "mediana": -0.036217,
+       "mae": 0.041268,
+       "rms": 0.047392,
+       "p95_abs": 0.076359,
+       "max_abs": 0.085017
+      },
+      {
+       "n": 30,
+       "mediana": -0.005269,
+       "mae": 0.03472,
+       "rms": 0.049747,
+       "p95_abs": 0.102733,
+       "max_abs": 0.114707
+      },
+      {
+       "n": 30,
+       "mediana": -0.002667,
+       "mae": 0.036171,
+       "rms": 0.050955,
+       "p95_abs": 0.106776,
+       "max_abs": 0.117519
+      }
+     ],
+     "sin_mediana": [
+      {
+       "n": 30,
+       "mediana": 0.0,
+       "mae": 0.032774,
+       "rms": 0.040961,
+       "p95_abs": 0.074276,
+       "max_abs": 0.106043
+      },
+      {
+       "n": 30,
+       "mediana": 0.0,
+       "mae": 0.034365,
+       "rms": 0.047965,
+       "p95_abs": 0.097464,
+       "max_abs": 0.109437
+      },
+      {
+       "n": 30,
+       "mediana": 0.0,
+       "mae": 0.036152,
+       "rms": 0.050087,
+       "p95_abs": 0.10411,
+       "max_abs": 0.114852
+      }
+     ],
+     "escala_libre": {
+      "escala": 0.10631,
+      "error_formal": 0.2454,
+      "rms_basico": 0.028432,
+      "rms_modelo": 0.035555,
+      "rms_reescalado": 0.028316
+     },
+     "ganan_bruto": [
+      18,
+      17
+     ],
+     "n": 30
+    },
+    "pares": [
+     {
+      "pares": 0,
+      "independientes": 0
+     },
+     {
+      "pares": 0,
+      "independientes": 0
+     },
+     {
+      "pares": 0,
+      "independientes": 0
+     },
+     {
+      "pares": 7,
+      "independientes": 3,
+      "puntos_bajos": 4,
+      "puntos_altos": 4,
+      "medianas": [
+       0.02959,
+       0.048044
+      ],
+      "intervalo_total": [
+       0.008741,
+       0.013337,
+       0.02959,
+       0.132678,
+       0.138938
+      ],
+      "individuales_rango": [
+       0.008741,
+       0.012671,
+       0.048044,
+       0.111068,
+       0.118071
+      ],
+      "porcentaje_positivo": 100.0
+     },
+     {
+      "pares": 1,
+      "independientes": 1,
+      "puntos_bajos": 1,
+      "puntos_altos": 1,
+      "medianas": [
+       0.09548,
+       0.09548
+      ],
+      "intervalo_total": [
+       0.09548,
+       0.09548,
+       0.09548,
+       0.09548,
+       0.09548
+      ],
+      "individuales_rango": [
+       0.09548,
+       0.09548,
+       0.09548,
+       0.09548,
+       0.09548
+      ],
+      "porcentaje_positivo": 100.0
+     }
+    ],
+    "simples": 30,
+    "sensibilidad": {
+     "casos": 25,
+     "continua": 3,
+     "a_plomo": 0
+    }
+   }
+  }
+ }
+}

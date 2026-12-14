@@ -5,8 +5,9 @@
  * Se agrupa la geometría por hueso con colores de vértice, sin mapas externos.
  */
 import * as T from 'three';
-import {height as cotaMDT} from './geo.js';
-import {bordeZ,bordeCells,bordeFaces,bordeVertices} from './borde.js';
+import {locomocion} from './locomocion.js';
+import {height as cotaMDT,extendida} from './geo.js';
+import {bordeApoyo,bordeCells,bordeFaces,bordeVertices} from './borde.js';
 import sombras from './oclusionFiguras.json' with {type:'json'};
 
 // Mismas diagonales y misma precisión que PlaneGeometry de paisaje.js.
@@ -17,9 +18,10 @@ for(let f=0;f<=610;f++) for(let c=0;c<=610;c++) centro[f*611+c]=cotaMDT([c/2-152
 function nodoMalla(c,f){return Math.fround(cotaMDT([c*5-747.5,747.5-f*5]));}
 export function sueloVisual([este,norte]) {
     // Los tramos detallados de Barbacana y El Salvador tienen caras propias.
-    const borde=bordeZ(este,norte);
+    const borde=bordeApoyo(este,norte);
     if(borde!==undefined)return borde;
     const cerca= Math.abs(este)<=152.5 && Math.abs(norte)<=152.5;
+    if(!cerca&&extendida)return cotaMDT([este,norte]);
     const c=cerca?2*(este+152.5):Math.max(0,Math.min(299,(este+747.5)/5));
     const f=cerca?2*(152.5-norte):Math.max(0,Math.min(299,(747.5-norte)/5));
     const x=Math.min(cerca?609:298,c|0), z=Math.min(cerca?609:298,f|0);
@@ -449,8 +451,8 @@ function tejido(c,id,f,n) {
     if(c===f[2]||c===f[3]||c===f[4]||c===f[8]&&c!==cuero)return 1;
     return 0;
 }
-function acabado(raiz,id) {
-    const datos=sombras[id],f=reparto[id];
+function acabado(raiz,id,f=reparto[id]) {
+    const datos=sombras[id];
     if(!datos)return;
     const oclusion=atob(datos),normal=v3();
     const oficio=id==='lope'||id==='sol'?1:id==='ines'||id==='domingo'?2:
@@ -470,7 +472,7 @@ function acabado(raiz,id) {
             const x=p.getX(i),y=p.getY(i),z=p.getZ(i),c=tintes[i];
             const tipo=tejido(c,id,f,o.name);
             if(!tipos.includes(tipo))tipos.push(tipo);
-            const bajo=tipo===2?-largoFalda(id):tipo===3?id==='lope'?.169:id==='sancha'?.207:.306:0;
+            const bajo=tipo===2?-(f.oficio?.bajo??largoFalda(id)):tipo===3?(f.oficio?.vuelo??(id==='lope'?.169:id==='sancha'?.207:.306)):0;
             hilo[4*i]=x;hilo[4*i+1]=y-bajo;hilo[4*i+2]=tipo===8||tipo===18?color(f[6]).g:z;hilo[4*i+3]=tipo+32*oficio;
             const ao=oclusion.charCodeAt(cursor++)/255;
             const intensidad=tipo===7||tipo===8||c===0xe8c6a1?.36:.74;
@@ -479,7 +481,7 @@ function acabado(raiz,id) {
                 const angulo=atan2(x,z*(tipo===2?1.34:1.55));
                 l*=1-.126*cos((tipo===2?16:13)*angulo)+min(.13,y-bajo);
                 // Las dos filas del vivo bastan para sugerir el hilo en COLOR_0.
-                if(oficio<4&&y-bajo>.007&&y-bajo<.024){
+                if((oficio<4||f?.oficio?.orla)&&y-bajo>.007&&y-bajo<.024){
                     l*=1+.23*(y-bajo<.019?1:-1)*cos((tipo===2?16:13)*angulo);
                 }
             }
@@ -523,10 +525,11 @@ function acabado(raiz,id) {
 function cabeza(tronco,id,ficha) {
     const [,,saya,manto,vivo,pelo,piel,tocado]=ficha;
     const varon=['birrete','gorro','capirote'].includes(tocado);
+    const corte=ficha.oficio, punta=corte?.punta??.15;
     const b=new Lote(), e=varon?.089:.083;
     b.perfil([[-.068,.042,.044,-.040],[-.046,.066,.075,-.018],[.002,e,.088,-.010],
         [.057,e*.99,.095,-.005],[.102,e*.87,.087,.007],[.133,.054,.061,.013],[.14,.015,.025,.02]],piel,14);
-    b.bola(0,.012,.023,.091,.121,.092,pelo);
+    b.bola(0,.012,.023,corte?.085:.091,corte?.112:.121,corte?.087:.092,pelo);
     for(const s of [-1,1]) {
         b.bola(s*.083,0,.001,.012,.025,.013,piel,0,0,0,6);
         b.bola(s*.078,.037,-.031,.013,.046,.026,pelo,-.17);
@@ -540,7 +543,7 @@ function cabeza(tronco,id,ficha) {
     b.bola(0,-.029,-.093,.021,.0045,.004,0x904635,0,0,0,6);
     if(varon) {
         const largo=id==='lope'||id==='yusuf';
-        b.perfil([[largo?-.123:-.081,.023,.032,-.060],[-.061,.059,.067,-.038],[-.032,.073,.072,-.021]],pelo,12,.05);
+        b.perfil([[corte?-corte.barba:largo?-.123:-.081,.023,.032,-.060],[-.061,.059,.067,-.038],[-.032,.073,.072,-.021]],pelo,12,.05);
         for(const s of [-1,1]) {
             b.bola(s*.064,-.027,-.039,.02,.046,.025,pelo,0,0,-s*.28,6);
             b.bola(s*.021,-.023,-.094,.027,.009,.009,pelo,0,-s*.28,-s*.28,6);
@@ -548,7 +551,7 @@ function cabeza(tronco,id,ficha) {
     } else {
         for(const s of [-1,1]) {
             b.bola(s*.052,.054,-.070,.045,.016,.018,pelo,.1,-s*.35,-s*.37);
-            b.bola(s*.069,.013,.047,.034,.084,.063,pelo,.19);
+            b.bola(s*(corte?.059:.069),.013,.047,corte?.03:.034,corte?.077:.084,corte?.049:.063,pelo,.19);
         }
         if(id==='elvira') {
             // Recogido de lana y nudo en la nuca
@@ -563,13 +566,13 @@ function cabeza(tronco,id,ficha) {
         b.perfil([[.074,.104,.119],[.082,.104,.12]],vivo);
         flor(b,0,.096,-.118,.015);
     } else if(tocado==='gorro'||tocado==='capirote') {
-        b.perfil([[.05,.096,.112,.009],[.092,.098,.109,.011],[.13,.073,.091,.026],[.15,.024,.042,.04]],tocado==='capirote'?manto:saya,14,.025);
-        b.perfil([[.049,.101,.117,.009],[.071,.102,.115,.008]],tocado==='gorro'?manto:vivo);
+        b.perfil([[.05,.096,.112,.009],[.092,.098,.109,.011],[.13+.52*(punta-.15),.073,.091,.026],[punta,.024,.042,.04+.52*(punta-.15)]],tocado==='capirote'?manto:saya,14,.025);
+        b.perfil([[.049,corte?.indice===4?.154:.101,corte?.indice===4?.151:.117,.009],[.071,.102,.115,.008]],tocado==='gorro'?manto:vivo);
     } else {
-        const tela=tocado==='velo'||tocado==='cofia'?crudo:manto;
-        b.perfil([[.056,.098,.112,.012],[.074,.1,.115,.01],[.115,.084,.096,.018],[.14,.056,.065,.025],[.15,.02,.023,.025]],tela,16,.012);
+        const tela=corte?.velo??(tocado==='velo'||tocado==='cofia'?crudo:manto);
+        b.perfil([[.056,.098,.112,.012],[.074,.1,.115,.01],[.115,.084,.096,.018],[.14+.64*(punta-.15),.056,.065,.025],[punta,.02,.023,.025]],tela,16,.012);
         b.perfil([[.063,.1,.116,.01],[.071,.102,.117,.011]],vivo);
-        if(id!=='elvira') b.perfil([[-.115,.125,.061,.083],[-.035,.10,.060,.075],[.069,.098,.072,.054],[.11,.075,.05,.058]],tela,16,.04);
+        if(id!=='elvira') b.perfil([[corte?-corte.caida:-.115,.125,.061,.083],[-.035,corte?.112:.10,corte?.073:.060,.075],[.069,corte?.11:.098,corte?.084:.072,.054],[.11,corte?.087:.075,corte?.068:.05,.058]],tela,16,.04);
     }
     return b.unir(tronco,'Cabeza y tocado',0,.655,-.024);
 }
@@ -580,10 +583,16 @@ function troncoDe(p,id,f) {
     b.perfil([[.029,.146,.11],[.049,.158,.115],[.092,.144,.109],[.28,.177,.125,-.009],[.36,.18,.13,-.014],[.43,.197,.11],[.49,.113,.09]],saya,22,.036);
     b.perfil([[.441,.067,.067],[.626,.058,.063,-.012]],f[6],10);
     // Manteleta corta, vista por ambos lados
-    const l=id==='lope'?.169:id==='sancha'?.207:.306;
+    const l=f.oficio?.vuelo??(id==='lope'?.169:id==='sancha'?.207:.306);
     b.codigo=3;
     b.perfil([[l,.292,.184],[l+.011,.289,.184,0,0,vivo],[l+.023,.287,.183,0,0,vivo],[l+.028,.281,.183],
         [.41,.259,.161],[.465,.218,.14],[.52,.118,.112],[.545,.092,.10]],manto,26,.036);
+    if(f.oficio){
+        // Mantener el cuello cerrado y dejar el borde de la capa abierto.
+        // Las mangas salen bajo la lana sin cruzar una cara interior.
+        const tapas=b.tri.splice(-6*(26-2));
+        for(let i=3;i<tapas.length;i+=6)b.tri.push(tapas[i],tapas[i+1],tapas[i+2]);
+    }
     b.codigo=0;
     b.perfil([[.459,.188,.161],[.466,.185,.16,0,0,vivo],[.473,.177,.155,0,0,vivo],[.479,.169,.151],[.517,.14,.133,.008],[.536,.124,.12]],manto,20,.02);
     // Capucha de quita y pon, echada hacia la espalda
@@ -683,13 +692,14 @@ function piernas(p,id) {
 // Cada sección de tela envuelve la trayectoria de ambos muslos y pantorrillas.
 // El bajo acompaña la rodilla que sube. La zona cubierta de cada pierna se omite.
 function sayaDe(p,id,f) {
-    const b=new Lote(), fin=largoFalda(id), n=32;
+    const b=new Lote(), fin=f.oficio?.bajo??largoFalda(id), n=32;
     const cotas=[fin,fin-.014,fin-.032,.74*fin,.52*fin,.27*fin,.09*fin,0,-.063];
     for(let i=0;i<cotas.length;i++) {
         const d=cotas[i], a=sat(d/fin), pliegue=.012+.029*a;
         for(let j=0;j<n;j++){
             const angle=TAU*j/n, s=sin(angle), co=cos(angle), l=1+pliegue*(j%2?1:-1);
-            const c=f[8]&&co<-.71&&d<fin-.014?f[8]:i===1?f[4]:f[2];
+            const paño=f.oficio?.frente??f[8];
+            const c=paño&&co<-.71&&d<fin-.014?paño:i===1?f[4]:f[2];
             const rx=d<0?.153:.185+.077*Math.sqrt(a);
             const rz=d<0?.116:.137+.059*Math.sqrt(a);
             b.punto(rx*l*s,-d,rz*l*co,c,(.92-a*.12)*(j%2?1:.86));
@@ -1008,7 +1018,8 @@ function separarBotas(raiz,objetivos,tiempo,vel,suelo) {
     const q=libre;
     q.x+=q.p.s*min(.085,corregir+.005);
     q.separar=true;
-    soporte(raiz,q.p.pie,tiempo,vel,suelo,q.x,q.z,q.vuelo,q.yaw,1,1,q);
+    if(q.colocar)q.colocar();
+    else soporte(raiz,q.p.pie,tiempo,vel,suelo,q.x,q.z,q.vuelo,q.yaw,1,1,q);
 }
 
 // En una arista la media cuadrática puede dejar una punta mucho más alta
@@ -1033,7 +1044,7 @@ function equilibrarSuela(muestras,gx,gz) {
     }
     return [u,v];
 }
-function soporte(raiz,pie,tiempo,vel,suelo,x,z,vuelo,yaw,ax=1,az=1,orden) {
+function soporte(raiz,pie,tiempo,vel,suelo,x,z,vuelo,yaw,ax=1,az=1,orden,manual=false) {
     // Conserva la referencia del contacto en el plano mundial durante el apoyo,
     // siempre que no haya salto de zona, pausa, giro brusco ni parada completa.
     const orientacion=raiz.rotation.y, co=cos(orientacion), si=sin(orientacion);
@@ -1041,11 +1052,11 @@ function soporte(raiz,pie,tiempo,vel,suelo,x,z,vuelo,yaw,ax=1,az=1,orden) {
     const d=pie.userData, dt=tiempo-d.instante, avanza=hypot(px-d.px,pz-d.pz);
     if(vuelo<1e-6) vuelo=0;
     const fija=vuelo===0&&d.plantado&&dt>0&&dt<.19&&vel>.09&&avanza>.0001;
-    if(!orden?.separar&&dt===0&&d.anguloRaiz===orientacion&&d.velocidad===vel&&avanza===0&&d.cota===raiz.position.y&&d.terreno===(suelo!==plano)) return;
+    if(!manual&&!orden?.separar&&dt===0&&d.anguloRaiz===orientacion&&d.velocidad===vel&&avanza===0&&d.cota===raiz.position.y&&d.terreno===(suelo!==plano)) return;
     const velocidadAnterior=d.velocidad;
     d.terreno=suelo!==plano;d.anguloRaiz=orientacion;d.velocidad=vel;d.cota=raiz.position.y;
     let mismaHuella=!!orden?.anclado;
-    if(!orden){
+    if(!orden&&!manual){
         d.soltarGiro=false;
         // Si hay que liberar una huella en curva se inicia un paso corto, levantado
         // desde su posición mundial. Al pasar al vuelo normal se disipa también
@@ -1105,7 +1116,7 @@ function soporte(raiz,pie,tiempo,vel,suelo,x,z,vuelo,yaw,ax=1,az=1,orden) {
         normal.set(-gx*ax/az,1,-gz).normalize();
         pie.quaternion.setFromUnitVectors(ejeY,normal);
         pie.quaternion.multiply(giroPie.setFromAxisAngle(ejeY,yaw));
-        if(vuelo>0) pie.quaternion.multiply(giroPie.setFromAxisAngle(ejeX,-vuelo*.68));
+        if(vuelo>0&&!orden?.marcha) pie.quaternion.multiply(giroPie.setFromAxisAngle(ejeX,-vuelo*.68));
         // Al cruzar la unión de celdas del MDT el plano de apoyo puede cambiar
         // dentro de una sola suela. Se comprueba cada vértice de su contorno.
         if(!d.contorno) {
@@ -1148,15 +1159,16 @@ function soporte(raiz,pie,tiempo,vel,suelo,x,z,vuelo,yaw,ax=1,az=1,orden) {
                 normal.set(-px*ax/az,1,-pz).normalize();
                 pie.quaternion.setFromUnitVectors(ejeY,normal);
                 pie.quaternion.multiply(giroPie.setFromAxisAngle(ejeY,yaw));
-                if(vuelo>0) pie.quaternion.multiply(giroPie.setFromAxisAngle(ejeX,-vuelo*.68));
+                if(vuelo>0&&!orden?.marcha) pie.quaternion.multiply(giroPie.setFromAxisAngle(ejeX,-vuelo*.68));
             }
         }
         if(orden&&vuelo>.004&&dt>0&&dt<.19){
             // En vuelo la suela puede cruzar varias caras en un solo cuadro.
             const anterior=giroPie.setFromAxisAngle(ejeY,d.angulo-orientacion).multiply(d.rotacion);
             const arco=anterior.angleTo(pie.quaternion);
-            if(arco>8.5*dt){
-                const avance=mix(1,8.5*dt/arco,sat((vuelo-.004)/.041));
+            const limite=orden.marcha?13.5:8.5;
+            if(arco>limite*dt){
+                const avance=mix(1,limite*dt/arco,sat((vuelo-.004)/.041));
                 pie.quaternion.copy(anterior.slerp(pie.quaternion,avance));
             }
         }
@@ -1203,16 +1215,21 @@ function aparejoPorte(raiz,torso,cabeza,brazos,piernas,falda) {
     const palma=v3(0,-.287,-.008), ejePalma=palma.clone().normalize(), abajo=v3(0,-1);
     const humero=.285, mano=palma.length(), alcance=humero+mano-.0001;
     const metas=[v3(),v3()], direccion=v3(), codo=v3(), u=v3(), v=v3(), q=new T.Quaternion();
-    const base=torso.position.clone();
+    const base=torso.position.clone(),origen=brazos.map(b=>b.superior.position.clone());
     raiz.userData.palmas=brazos.map(b=>articulacion(b.bajo,'Palma',...palma.toArray()));
-    return ({tiempo,suelo,huellas,objetivos,cerrar,flexion,inclina,vaiven,mirada})=>{
+    return ({tiempo,suelo,huellas,objetivos,cerrar,flexion,inclina,vaiven,mirada,desdeCarro=false,contrapeso=0})=>{
         // Las huellas proceden del recorrido de porte. Se mantienen independientes
         // de la interpolación del cuerpo para que el pie de apoyo no gire con él.
         let altura=.858-flexion;
-        const avance=-.052*Math.max(0,inclina-.12);
+        // Al agacharse hacia el carro, retener la cadera mientras se
+        // inclina el torso. La saya deja libre la rueda y las manos
+        // mantienen la distancia al saco sin recolocar los zapatos.
+        const avance=contrapeso-.052*Math.max(0,inclina-.12);
         for(let i=0;i<2;i++) {
             const pierna=piernas[i], pie=pierna.pie,[x,z,alzada,angulo]=huellas[i];
-            soporte(raiz,pie,tiempo,0,suelo,x,z,alzada,angulo);
+            // El plan del porte ya decide dónde despega y aterriza cada pie.
+            // El enlace de la marcha libre alteraría esa huella al cambiar de cadencia.
+            soporte(raiz,pie,tiempo,0,suelo,x,z,alzada,angulo,1,1,undefined,true);
             pie.userData.plantado=alzada<1e-6;
             const esp=pie.position;
             altura=min(altura,esp.y+.087+Math.sqrt(max(.05,(2*fémur-.002)**2-(esp.z-avance)**2-(esp.x-pierna.s*.096)**2)));
@@ -1228,7 +1245,8 @@ function aparejoPorte(raiz,torso,cabeza,brazos,piernas,falda) {
         let extra=0;
         for(let i=0;i<2;i++) {
             torso.worldToLocal(metas[i].copy(objetivos[i]));
-            u.copy(metas[i]).sub(brazos[i].superior.position);
+            brazos[i].superior.position.copy(origen[i]);
+            u.copy(metas[i]).sub(origen[i]);
             extra=max(extra,u.length()-alcance+.009);
         }
         if(extra>0){
@@ -1241,13 +1259,37 @@ function aparejoPorte(raiz,torso,cabeza,brazos,piernas,falda) {
             const {superior,bajo,s}=brazos[i];
             const meta=metas[i],hombro=superior.position;
             u.set(s*.258,-.169,-.116).lerp(meta,cerrar);
-            u.x+=s*.096*sin(PI*cerrar);
+            // Al recoger desde el carro las manos pasan sobre la llanta antes
+            // de cerrar sobre la tela. La elevación sigue la vertical del mundo.
+            const arco=sin(PI*cerrar);
+            u.x+=s*(desdeCarro?.043:.096)*arco;
+            if(desdeCarro){
+                u.y+=.231*arco*cos(inclina);
+                u.z+=.231*arco*sin(inclina);
+            }
             direccion.subVectors(u,hombro);
+            // La clavícula acompaña la presa alta solo si ya se agotó el
+            // avance de cintura. Se conserva la longitud de los dos segmentos.
+            const falta=min(.052,max(0,direccion.length()-alcance+.003))*cerrar;
+            if(falta>0){
+                hombro.addScaledVector(direccion,falta/direccion.length());
+                direccion.subVectors(u,hombro);
+            }
             const d=max(.025,min(alcance,direccion.length()));
             direccion.normalize();
             const ancho=(humero*humero-mano*mano+d*d)/(2*d);
             const radio=Math.sqrt(max(0,humero*humero-ancho*ancho));
             codo.set(.76*s,-.94,.76);
+            // Giro continuo en el plano normal a hombro-palma. Al pasar sobre
+            // la llanta se eleva el codo sin cambiar el largo de las mangas.
+            if(desdeCarro&&inclina>0.09){
+                const lateral=v.set(s,0,0).addScaledVector(direccion,-s*direccion.x).normalize();
+                const arriba=u.set(0,-direccion.z,direccion.y).normalize();
+                const a=atan2(codo.dot(arriba),codo.dot(lateral));
+                const giro=sat((inclina-0.09)/0.721);
+                const angulo=mix(a,1.535,giro+giro*(1-giro)*(0.65-1.7*giro));
+                codo.copy(lateral).multiplyScalar(cos(angulo)).addScaledVector(arriba,sin(angulo));
+            }
             codo.addScaledVector(direccion,-codo.dot(direccion)).normalize().multiplyScalar(radio);
             codo.addScaledVector(direccion,ancho);
             superior.quaternion.setFromUnitVectors(abajo,v.copy(codo).normalize());
@@ -1274,22 +1316,26 @@ function parpado(cabeza,id) {
     };
 }
 
-export function persona(nombre='vecino') {
-    const id=idDe(nombre), f=reparto[id]||reparto.vecino;
+export function persona(nombre='vecino',traje) {
+    const id=idDe(nombre), f=traje||reparto[id]||reparto.vecino;
     const p=grupo(null,nombre), m=grupo(p,'Escala de cuerpo');
     const alto=f[0], ancho=f[1];
     m.scale.set(ancho,alto,alto);
     const t=troncoDe(m,id,f), h=cabeza(t,id,f), br=brazos(t,id,f), ps=piernas(m,id,f), falda=sayaDe(m,id,f);
-    const relojPaso=reloj(), inicio=id.charCodeAt(0)*1.3;
+    const relojPaso=reloj(), inicio=id.charCodeAt(0)*1.3+(f.oficio?.indice??0)*3.35;
     p.userData.agarre=articulacion(br[0].bajo,'Agarre del ramal',-.008,-.293,-.044);
     const padre=p;
     let tiempoPrevio, rumboPrevio, alturaPrevia=0, factorGiro=0, impulso=0, anterior=0;
     p.userData.apoyos=ps.map(o=>o.pie);
     if(id==='elvira')p.userData.porte=aparejoPorte(p,t,h,br,ps,falda);
-    acabado(p,id);
-    const mirar=parpado(h,id);
-    const animar=(tiempo,v=0,carga=0,ramal=false,suelo=plano)=>{
-        mirar(tiempo);
+    acabado(p,id,f);
+    const mirar=parpado(h,id), espera=f.oficio?poseFila(t,h,br,f.oficio):null;
+    const marcha=espera?null:locomocion(p,id,t,h,br,ps,falda,alto,ancho,soporte,separarBotas,bordesSuela);
+    let sueloFila,recogerPaso=false;
+    const animar=(tiempo,v=0,carga=0,ramal=false,suelo=plano,huellas)=>{
+        if(espera)sueloFila=suelo;
+        mirar(tiempo+(f.oficio?.indice??0)*1.72);
+        if(marcha&&suelo!==plano)return marcha(tiempo,v,ramal,suelo,inicio);
         const transcurrido=tiempo-tiempoPrevio, continua=transcurrido>0&&transcurrido<.19;
         // La resolución de contacto contra un muro puede mover la raíz varios
         // centímetros en un solo fotograma. No convertir ese ajuste en carrera.
@@ -1321,8 +1367,8 @@ export function persona(nombre='vecino') {
         const objetivos=ps.map(p=>{
             const fasePie=(fase+(p.s>0?.5:0))%1;
             const [avanza,up]=pisada(fasePie,largo,apoyo,.12+.17*correr);
-            const z=avanza*ir+.033*p.s*(1-ir)-.136*pendiente*ir;
-            return {p,d:p.pie.userData,x:p.s*.096*ancho,z:z*alto,vuelo:up*ir,yaw:-.077*p.s};
+            const z=avanza*ir+(f.oficio?.apoyo??.033)*p.s*(1-ir)-.136*pendiente*ir;
+            return {p,d:p.pie.userData,x:p.s*.096*ancho,z:z*alto,vuelo:up*ir,yaw:(f.oficio?.giroPie??-.077)*p.s};
         });
         if(coordinado)ordenarApoyos(padre,tiempo,vel,objetivos);
         if(coordinado&&factorGiro>.11){
@@ -1332,7 +1378,20 @@ export function persona(nombre='vecino') {
             y-=min(.149,.192*peralte+.026*inclinacion+.014)*sat((factorGiro-.11)/.66)*ir;
         }
         let alcancePiernas=Infinity;
-        for(const q of objetivos)soporte(padre,q.p.pie,tiempo,vel,suelo,q.x,q.z,q.vuelo,q.yaw,ancho,alto,coordinado?q:undefined);
+        // Beltrán deja sitio al saco. La raíz y las huellas de ambos pies
+        // vienen del porte, en metros locales antes de escalar el vestuario.
+        // Recalcular también al acabar, aunque siga detenido el reloj del mundo.
+        const manual=!!huellas||recogerPaso;
+        recogerPaso=!!huellas;
+        for(let i=0;i<2;i++){
+            const q=objetivos[i];
+            if(huellas){
+                const [dx,dz,alza]=huellas[i];
+                q.x+=dx;q.z+=dz;q.vuelo=alza/alto;
+            }
+            soporte(padre,q.p.pie,tiempo,vel,suelo,q.x,q.z,q.vuelo,q.yaw,ancho,alto,coordinado?q:undefined,manual);
+            if(huellas)q.d.plantado=q.d.vuelo===0;
+        }
         if(coordinado&&factorGiro>.09)separarBotas(padre,objetivos,tiempo,vel,suelo);
         for(const q of objetivos) {
             const {p}=q,x=p.s*.096;
@@ -1346,7 +1405,7 @@ export function persona(nombre='vecino') {
         }
         // El límite anatómico se respeta al bajar. Al volver a extender la
         // rodilla, la cadera recupera altura de forma progresiva.
-        if(continua&&suelo!==plano&&abs(y-alturaPrevia)<.39) {
+        if(!espera&&continua&&suelo!==plano&&abs(y-alturaPrevia)<.39) {
             const delta=y-alturaPrevia;
             if(delta>0) {
                 const limite=(.89+.65*correr)*transcurrido;
@@ -1369,8 +1428,13 @@ export function persona(nombre='vecino') {
             superior.rotation.x=toma?-.28:baston?.09:-.185-.115*correr-s*balanceo*impulso*(.39+.195*correr)+.025*respira;
             bajo.rotation.x=toma?.53:baston?.43:.363+.57*correr+.045*respira;
         }
+        if(espera)espera(tiempo);
         p.userData.ciclo=fase;
     };
+    // Llamar después de situar y animate. Orden izquierda, derecha. Reaprovechar
+    // el gesto y el tiempo mantiene la bolsa en la palma y los dos pies sobre
+    // el perfil real de calle. La siguiente pose ordinaria anula el desvío.
+    if(f.oficio?.indice===0)p.userData.pasoLateral=huellas=>animar(tiempoPrevio,0,0,false,sueloFila,huellas);
     // El motor simula a 60 Hz. Entre dos dibujos distantes reconstruir
     // las poses intermedias sobre el mismo suelo para no saltarse el apoyo
     // breve de una media vuelta. La raíz final conserva la posición del motor.
@@ -1549,12 +1613,49 @@ function arranqueCasco(raiz,pie,t,vel,suelo,x,z,destino,alza,fase) {
     }else if(dt!==0)d.recoger=null;
     soporte(raiz,pie,t,vel,suelo,x,destino,alza,angulo);
 }
+// La raíz ya se desplazó la fracción u del recorrido total x,z en ejes
+// locales. La posición de cada casco depende de esa misma fracción, también
+// al rebobinar o si el reloj de la partida no avanza durante el porte.
+function abrirCostado({x,z,u},cuerpo,cabeza){
+    const distancia=hypot(x,z);
+    if(distancia<1e-8)return null;
+    const trancos=max(1,Math.ceil(distancia/.42-1e-8));
+    const progreso=trancos*sat(u),fase=progreso-Math.floor(progreso);
+    // Los recorridos sobre un solo eje pueden dejar un residuo al convertir
+    // desde las coordenadas del mundo. No debe decidir qué pata sale primero.
+    const lado=x< -1e-8?-1:1,empuje=z>1e-8?-1:1;
+    const amplitud=sat(distancia/(.29*trancos));
+    const oscilacion=sin(TAU*fase),balance=oscilacion*amplitud;
+    cuerpo.position.y-=.012*balance*oscilacion;
+    cuerpo.rotation.x+=.012*empuje*balance;
+    cuerpo.rotation.z+=.018*lado*balance;
+    cabeza.rotation.x+=.025*balance*oscilacion;
+    cabeza.rotation.y-=.035*lado*balance;
+    const flexion=amplitud*fundir(sat(2*min(progreso,trancos-progreso)));
+    return {x,z,lado,empuje,trancos,fase,amplitud,flexion};
+}
+function cascoCostado(p,q,t,suelo,paso){
+    // Abre el costado, sigue la diagonal intermedia y se recoge la última
+    // extremidad. Queda siempre un apoyo por costado y por eje.
+    const {x,z,s,pie,delante}=q;
+    const primera=delante===(paso.empuje>0);
+    const inicio=s===paso.lado?(primera?0:.33):(primera?.34:.67);
+    let vuelo=sat((paso.fase-inicio)/.33);
+    const alza=.06*paso.amplitud*sin(PI*vuelo)**2;
+    if(alza<1e-6)vuelo=vuelo<.5?0:1;
+    const f=fundir(vuelo);
+    const avance=(f+.35*f*(1-f)*(1-2*f)-paso.fase)/paso.trancos;
+    const d=pie.userData;
+    d.enlace=d.recoger=d.parada=q.pasoGiro=null;
+    soporte(p,pie,t,0,suelo,x+paso.x*avance,z+paso.z*avance,alza,0,1,1,undefined,true);
+    d.plantado=d.vuelo===0;
+}
 function caminarBestia(p,cuerpo,cabeza,orejas,cola,patas,sacos,oveja) {
     const relojPaso=reloj();
     const offset=cabeza.position.y;
     let ultimoTrote=0,instante;
     p.userData.apoyos=patas.map(o=>o.pie);
-    p.userData.animate=(t,v=0,carga=0,ramal=false,suelo=plano,ubicacion,pesos)=>{
+    p.userData.animate=(t,v=0,carga=0,ramal=false,suelo=plano,ubicacion,pesos,paso)=>{
         const vel=abs(v), ir=sat(vel/.68), trote=sat((vel-1.9)/1.44);
         const peso=oveja?0:pesos?(pesos[0]+pesos[1])*.5:sat(carga*.5);
         const largo=(oveja?.93:1.6)+trote*(oveja?.21:.7);
@@ -1576,7 +1677,8 @@ function caminarBestia(p,cuerpo,cabeza,orejas,cola,patas,sacos,oveja) {
             orejas[i].rotation.z=-s*((oveja?1.32:.29)+.074*ir*b+.32*sat(sin(t*2.11+s*3.72)*4-3.1));
             orejas[i].rotation.x=-.13+.084*cos(t*2.02+s);
         }
-        const enSuelo=!oveja&&suelo!==plano,guiada=enSuelo&&!pesos;
+        const costado=!oveja&&paso&&abrirCostado(paso,cuerpo,cabeza);
+        const enSuelo=!oveja&&suelo!==plano,guiada=enSuelo&&!pesos&&!costado;
         const girando=guiada&&giroDeCascos(p,patas,t,vel,suelo);
         // El reloj sigue a la raíz. Amortiguar solo la entrada en la cadencia
         // rápida de las patas cuando Elvira vuelve a tomar el ramal.
@@ -1593,7 +1695,8 @@ function caminarBestia(p,cuerpo,cabeza,orejas,cola,patas,sacos,oveja) {
             const signo=delante?-1:1;
             const viaje=guiada?signo*up*((delante?1.04:1.49)-.83*signo*dz):0;
             const posZ=z+(dz+viaje)*ir;
-            if(guiada){
+            if(costado)cascoCostado(p,q,t,suelo,costado);
+            else if(guiada){
                 if(!girando||!q.enGiro)arranqueCasco(p,pie,t,vel,suelo,x,z,posZ,up*ir,fasePie);
             }else soporte(p,pie,t,vel,suelo,x,posZ,up*ir,0);
             const hPie=oveja?.059:.104;
@@ -1604,7 +1707,15 @@ function caminarBestia(p,cuerpo,cabeza,orejas,cola,patas,sacos,oveja) {
             const u=carpo?sat((pie.userData.vuelo||0)/.119):0;
             const referencia=oveja?.464:carpo?.968+.033*peso-.038*u:.891;
             const reserva=carpo?.0048+.056*u*u:enSuelo?.020:0;
-            const anclaje=min(yMax-reserva,referencia+cuerpo.position.y-z*sin(cuerpo.rotation.x));
+            const altura=referencia+cuerpo.position.y-z*sin(cuerpo.rotation.x);
+            let anclaje=min(yMax-reserva,altura);
+            if(costado){
+                // Al abrir las patas, ceder bajo el peso sin bloquear la
+                // rodilla. Suavizar el paso de un límite de extensión al otro.
+                const limite=yMax-reserva-.025*costado.flexion;
+                const ajuste=max(0,.095-abs(altura-limite));
+                anclaje=min(limite,altura)-ajuste*ajuste*costado.flexion/(4*.095);
+            }
             articulada(q,x,anclaje,z,l,hPie,!delante);
         }
         for(let i=0;i<sacos.length;i++) sacos[i].visible=ubicacion?ubicacion['S'+(i+1)]==='mula':i<carga;
@@ -1701,10 +1812,12 @@ export function mula() {
     }
     b.caja(0,1.381,.074,.606,.077,.423,0xc0a270,0,.048);
     const cuerpo=b.unir(p,'Lomo, cinchas, aparejo y esquila');
-    const sacos=[saco(cuerpo,1,-.377,1.006,.036),saco(cuerpo,2,.377,1.006,.036)];
+    // Colgar cada saco en el exterior del aparejo. La presión lateral
+    // redistribuye su volumen hacia arriba y a lo largo del flanco.
+    const sacos=[saco(cuerpo,1,-.447,1.006,-.057),saco(cuerpo,2,.447,1.006,-.057)];
     for(const [i,o] of sacos.entries()){
         o.rotation.set(.041,i?-PI/2:PI/2,i?-.13:.13);
-        o.scale.set(.91,.935,.91);
+        o.scale.set(1.5,1.229,.42);
     }
     b=new Lote();
     b.bola(0,.017,-.068,.15,.187,.219,pelo,-.34,0,0,12);
@@ -1809,7 +1922,10 @@ function carro(p,esCorral) {
     b.barra([0,.414,-.611],[0,.414,.611],.043,hierro);
     b.caja(0,1.581,0,1.437,.049,.048,roble);
     b.unir(p,'Carro y pértigas');
-    const sacos=[saco(p,1,-.28,.679,0),saco(p,2,.28,.679,0)];
+    // En el corral se descarga por el costado sur. Se conserva la cara
+    // superior del tablero y el carro de paso mantiene su reparto original.
+    const ancho=esCorral?.257:.28, fondo=esCorral?-.26:0;
+    const sacos=[saco(p,1,-ancho,.679,fondo),saco(p,2,ancho,.679,fondo)];
     b=new Lote();
     for(const s of [-1,1]) {
         for(let i=0;i<13;i++) {
@@ -1829,8 +1945,14 @@ function carro(p,esCorral) {
     }
     const lona=b.unir(p,'Lona móvil');
     p.userData.animate=(t,v,n=2,abierta=false,ubicacion)=>{
-        lona.scale.x=abierta?.17:1;
-        lona.position.x=abierta?.607:0;
+        if(esCorral&&abierta){
+            // Recogida sobre la pértiga posterior, libre de ambos sacos.
+            lona.scale.set(.843,.16,.108);
+            lona.position.set(0,1.17,.478);
+        }else{
+            lona.scale.set(abierta?.17:1,1,1);
+            lona.position.set(abierta?.607:0,0,0);
+        }
         sacos.forEach((s,i)=>s.visible=ubicacion&&esCorral?ubicacion['S'+(i+1)]==='corral':i<n);
     };
 }
@@ -1862,12 +1984,14 @@ function tablilla(b,x,y,z,n) {
 }
 function puesto(p) {
     let b=new Lote();
-    mesa(b,0,.877,0,1.80,.908);
+    // Los dos pies del toldo se fijan al dorso del tablero. Los extremos
+    // quedan despejados para que se pueda trabajar desde ambos costados.
+    mesa(b,0,.877,0,1.64,.908);
     for(const s of [-1,1]) {
-        b.caja(.831*s,1.058,.416,.079,2.116,.079,nogal);
-        b.caja(.833*s,1.652,.092,.057,.96,.058,roble,-.727);
-        b.caja(.833*s,2.024,.036,.058,.066,.949,roble,-.152);
-        b.caja(.833*s,.212,0,.095,.073,.907,nogal);
+        b.caja(0.3*s,1.058,.451,.079,2.116,.079,nogal);
+        b.caja(0.3*s,1.652,.136,.057,.96,.058,roble,-.727);
+        b.caja(0.3*s,2.024,.036,.058,.066,.949,roble,-.152);
+        b.caja(0.3*s,.212,0,.095,.073,.907,nogal);
     }
     b.caja(0,1.954,-.478,1.876,.052,.061,nogal);
     b.caja(0,2.107,.419,1.862,.082,.068,nogal);
@@ -1878,10 +2002,10 @@ function puesto(p) {
         b.bola(x,1.884,-.5,.084,.057,.023,tela);
         b.caja(x,1.9,-.523,.169,.012,.007,metal);
     }
-    b.caja(0,.895,0,1.705,.034,.886,crudo);
-    b.caja(0,.686,-.461,1.701,.435,.032,crudo);
+    b.caja(0,.895,0,1.61,.034,.886,crudo);
+    b.caja(0,.686,-.461,1.603,.435,.032,crudo);
     for(const s of [-1,1]) b.caja(.616*s,.684,-.481,.071,.438,.019,0x86412e);
-    b.caja(0,.495,-.482,1.71,.016,.019,0x86412e);
+    b.caja(0,.495,-.482,1.616,.016,.019,0x86412e);
     for(const s of [-1,1]) b.barra([.19*s,.895,-.465],[.19*s,.797,-.519],.006,nogal);
     tablilla(b,0,.774,-.501,8);
     b.unir(p,'Puesto de Inés · ocho muescas');
@@ -1889,7 +2013,7 @@ function puesto(p) {
     for(let i=0;i<14;i++){
         b=new Lote();
         const fila=Math.floor(i/5), columna=[2,1,3,0,4][i%5];
-        pan(b,(columna-2)*.318+(fila===2?.138:0),.926,(fila-1)*.262,i);
+        pan(b,(columna-2)*.318+(fila===2?.138:0),.927,fila===0?-0.308:(fila-1)*.262,i);
         panes.push(b.unir(p,'Hogaza '+(i+1)));
     }
     // Los dos extremos quedan disponibles para entregar los sacos de la jornada.
@@ -2167,4 +2291,235 @@ export function objeto(nombre) {
     }
     p.userData.animate(0,0);
     return p;
+}
+
+// Siete vecinos ficticios para la fila ante Inés. El orden es estable entre
+// jornadas. Al variar la consecuencia de la misión solo cambia cuántos llegan.
+// La ropa usa los mismos cortes y la misma oclusión de los dos caminantes.
+const espera=[
+    // Talla, anchura, saya, manto, vivo, cabello, piel y tocado.
+    {paño:[.982,.939,0x745335,0x903e2b,0xd7a25d,0x4e2d1d,0xbd7955,'gorro'],
+        gesto:'bolsa',apoyo:.024,giroPie:-.17,bajo:.345,direccion:.19,mirada:-.12,menton:.075,vuelo:.279,punta:.156,barba:.071},
+    {paño:[.953,1.031,0x526454,0x395150,0xc6a572,0x675340,0xc78661,'velo'],
+        gesto:'cesta',frente:0xd8b88b,orla:true,apoyo:-.039,giroPie:-.13,bajo:.671,direccion:.78,mirada:-.39,menton:.14,vuelo:.217,velo:0xa4b4ae,caida:.188,punta:.159},
+    {paño:[1.024,.965,0x5f3945,0xc07c37,0xf3c980,0x312225,0xab6a4e,'cofia'],
+        gesto:'paño',orla:true,apoyo:.022,giroPie:-.057,bajo:.727,direccion:-.39,mirada:.27,menton:.05,vuelo:.315,velo:0x9b492d,caida:.079,punta:.155},
+    {paño:[1.068,1.01,0x4c595c,0x604238,0xc09b71,0x998568,0xca895d,'capirote'],
+        gesto:'brazos',orla:true,apoyo:.078,giroPie:-.198,bajo:.381,direccion:.42,mirada:.09,menton:-.016,vuelo:.318,punta:.191,barba:.126},
+    {paño:[.94,.989,0x82412e,0x61653c,0xdaa351,0x382423,0xb67d55,'gorro'],
+        gesto:'cinto',orla:true,apoyo:-.066,giroPie:-.106,bajo:.309,direccion:-.51,mirada:.46,menton:.103,vuelo:.296,punta:.206,barba:.078},
+    {paño:[.984,.989,0x354958,0x743642,0xd29352,0x7f6448,0xc78761,'velo'],
+        gesto:'cesto',frente:0x68664d,apoyo:-.019,giroPie:-.07,bajo:.702,direccion:1.014,mirada:-.52,menton:.038,vuelo:.272,velo:0xe4d2ae,caida:.217,punta:.178},
+    {paño:[1.023,.921,0x6a5b43,0x424437,0xab8662,0x63554a,0xb8815c,'capirote'],
+        gesto:'espalda',apoyo:.075,giroPie:-.072,bajo:.418,direccion:-.17,mirada:.17,menton:.203,vuelo:.246,punta:.156,barba:.104}
+];
+
+export function rumboFila(i,pt,siguiente){
+    return atan2(siguiente[0]-pt[0],siguiente[1]-pt[1])+espera[i].direccion;
+}
+
+// Una sola pieza con el borde de la cesta, el fondo y las varas. Las manos
+// siguen las dos asas. Las cestas quedan vacías en todas las ramas del relato.
+function cestaDeFila(b,cerrada){
+    const n=20;
+    const fila=(k,y,rx,rz,c)=>{
+        const ini=b.xyz.length/3;
+        for(let i=0;i<n;i++){
+            const a=i*TAU/n, d=((i+k)%2?1:-1),m=1+d*.014;
+            b.punto(rx*sin(a)*m,y,rz*cos(a)*m,c,1+.112*d+.15*cos(a*3));
+        }
+        if(ini)b.cosido(ini-n,n);
+    };
+    fila(0,-.141,.105,.068,0x865738);
+    for(let i=0;i<=6;i++){
+        const t=i/6;
+        fila(i,-.137+.112*t,.111+.034*t,.074+.033*t,i%2?0xac7442:0xbd9159);
+    }
+    fila(1,-.022,.152,.113,0x815336);fila(0,-.009,.15,.113,0xce995b);
+    fila(1,-.006,.137,.098,0xe3ba74);fila(0,-.023,.135,.097,0x8c5d36);
+    fila(1,-.12,.101,.064,0x66402d);fila(0,-.12,.001,.001,0x6a422c);
+    b.tapas(0,b.xyz.length/3-n,n);
+    const trenza=(a,b2)=>b.barra(a,b2,.0058,0x93643a,5,.0066);
+    if(cerrada){
+        const asa=t=>[.145*cos(t),-.019+.126*sin(t),0];
+        for(let j=0;j<10;j++)trenza(asa(PI*j/10),asa(PI*(j+1)/10));
+    }else{
+        for(const s of [-1,1]){
+            const asa=t=>[s*(.137+.019*sin(t)),-.018+.054*sin(t),.045*cos(t)];
+            for(let j=0;j<5;j++)trenza(asa(PI*j/5),asa(PI*(j+1)/5));
+        }
+    }
+}
+
+function bultoDeFila(t,gesto){
+    const b=new Lote();
+    if(gesto==='cesta'||gesto==='cesto'){
+        cestaDeFila(b,gesto==='cesto');
+    }else if(gesto==='paño'){
+        // Pliegues de lienzo crudo atados con una tira de lana.
+        for(let j=0;j<3;j++)b.bola(0,.025*(j-1),.006*sin(j),.136,.023,.076,0xbda883+j*0x0a0804,0,.02,j*.023);
+        for(const x of [-.066,.064]){
+            b.caja(x,.044,0,.017,.01,.105,0x894938);
+            b.caja(x,.036,-.055,.017,.03,.012,0x824431,.45);
+            b.caja(x,0,-.067,.017,.055,.009,0x7d402c);
+            b.caja(x,-.036,-.055,.017,.03,.012,0x824431,-.45);
+            b.caja(x,-.044,0,.017,.01,.105,0x894938);
+        }
+    }else if(gesto==='bolsa'){
+        b.perfil([[-.117,.019,.019],[-.102,.04,.038],[-.067,.046,.041],[-.033,.018,.016],[-.017,.023,.022]],0x79452a,10,.057);
+        b.perfil([[-.043,.032,.026],[-.037,.027,.022]],albero,10);
+        b.barra([-.021,-.042,0],[.027,.009,0],.003,0xb28a56,4);
+        b.barra([.021,-.042,0],[.027,.009,0],.003,0x986434,4);
+    }else return null;
+    const o=b.unir(t,'Puesto · '+gesto);
+    if(gesto==='cesta'||gesto==='cesto')o.scale.setScalar(.89);
+    muestras.delete(o.geometry);
+    return o;
+}
+
+// La misma longitud hombro-codo y codo-palma que al cargar un saco.
+// La articulación inferior conserva su orientación local al girar la manga.
+function poseFila(t,h,br,perfil) {
+    const {gesto,mirada,menton,indice}=perfil;
+    const bulto=bultoDeFila(t,gesto);
+    const u=v3(),v=v3(),e=v3(),q=new T.Quaternion();
+    const abajo=v3(0,-1),palma=v3(0,-.287,-.008),a=.285,b=palma.length();
+    palma.normalize();
+    function brazo(i,x,y,z,ancho=.44,fondo=.47){
+        const {superior,bajo,s}=br[i];
+        u.set(x,y,z).sub(superior.position);
+        const d=max(.025,min(a+b-.0001,u.length()));
+        u.normalize();
+        const avance=(a*a-b*b+d*d)/(2*d);
+        const radio=Math.sqrt(max(0,a*a-avance*avance));
+        e.set(s*ancho,-1,fondo);
+        e.addScaledVector(u,-e.dot(u)).normalize().multiplyScalar(radio).addScaledVector(u,avance);
+        superior.quaternion.setFromUnitVectors(abajo,v.copy(e).normalize());
+        v.copy(u).multiplyScalar(d).sub(e).normalize();
+        bajo.quaternion.copy(superior.quaternion).invert().multiply(q.setFromUnitVectors(palma,v));
+    }
+    let ajustado=false;
+    return tiempo=>{
+        const semilla=indice*5.7736+.34;
+        const respira=sin(tiempo*(1.77+.08*indice)+semilla);
+        const cambia=cos(tiempo*(.63+.03*indice)-semilla);
+        const ciclo=(tiempo+2.47*indice)%(9.32+indice*.57);
+        const mira=sat(min((ciclo-1.3)/.67,(4.4-ciclo)/.65));
+        const giro=mira*mira*(3-2*mira);
+        // Pequeños cambios de atención. Los dos pies siguen en el terreno.
+        const consulta=indice%2?.61:-.52;
+        const peso=sin(.57*tiempo+semilla);
+        t.rotation.set(-.052+.011*respira-(indice===6?.115:0),-.23*mirada-.091*consulta*giro,.02*peso);
+        t.position.x=.009*peso;
+        h.rotation.set(-menton+.023*respira+.063*giro,-.77*mirada-.55*consulta*giro+.043*cambia,.029*peso);
+        const y=.005*respira,z=.006*cambia;
+        if(gesto==='cesta'){
+            bulto.position.set(0,.093+y,-.255+z);
+            brazo(0,-.136,.114+y,-.255+z);brazo(1,.136,.114+y,-.255+z);
+        }else if(gesto==='cesto'){
+            bulto.position.set(.055,-.018+y,-.258+z);
+            brazo(0,-.252,-.169+y,-.097+z,.26);
+            brazo(1,.055,.079+y,-.258+z);
+        }else if(gesto==='paño'){
+            bulto.position.set(-.013,.132+y,-.227+z);
+            brazo(0,-.107,.072+y,-.246+z);brazo(1,.065,.189+y,-.257+z);
+        }else if(gesto==='bolsa'){
+            const alza=.035*giro;
+            bulto.position.set(-.081,.143+y+alza,-.25+z);
+            brazo(0,-.081,.143+y+alza,-.25+z);
+            brazo(1,.157,.05+y,-.168,.31,.63);
+        }else if(gesto==='brazos'){
+            brazo(0,.047,.219+y,-.227+z,.57,-.27);
+            brazo(1,-.031,.084+y,-.219+z,.67,-.27);
+        }else if(gesto==='cinto'){
+            brazo(0,-.16,.086+y,-.165,.34,.65);
+            brazo(1,.231,-.182+y,-.087,.27);
+        }else{
+            brazo(0,.025,-.044+y,.229,.76,-.16);brazo(1,-.023,.102+y,.213,.79,-.04);
+        }
+        if(!ajustado){envolverFila(t,br,perfil.indice);ajustado=true;}
+    };
+}
+
+export function personaFila(indice){
+    const oficio={...espera[indice],indice};
+    const nombre=oficio.paño[7]==='velo'||oficio.paño[7]==='cofia'?'vecina':'vecino';
+    const f=oficio.paño.slice();
+    f.oficio=oficio;
+    const p=persona(nombre,f);
+    p.name='Fila de Inés · '+(indice+1);
+    return p;
+}
+// Ajustar una vez el paño a los dos brazos según el gesto de espera.
+// Se usan planos de apoyo en cada sección. Las mangas no abren un agujero
+// al cruzar los antebrazos y se mantiene el número de vértices original.
+function envolverFila(t,br,indice){
+    const g=t.geometry,{position:p,hilo}=g.attributes;
+    const puntos=[];
+    for(let k=0;k<p.count;k++)if(hilo.getW(k)%32===3)puntos.push(k);
+    const extremos=br.map(({superior:a,bajo:b})=>{
+        const e=b.position.clone().applyQuaternion(a.quaternion).add(a.position);
+        return [a.position,e];
+    });
+    const original=g.attributes.normal.array.slice();
+    const n=26;
+    // En el mismo corte de lana, una orilla algo más larga en un hombro,
+    // una punta hacia el pecho o una caída más recta rompen la simetría.
+    const cruce=[0,-.047,.047,-.012,-.033,.038,.021][indice];
+    const pico=[.043,.014,.011,.014,.014,.063,.063][indice];
+    for(let u=0;u<puntos.length;u+=n){
+        const altura=p.getY(puntos[u]);
+        const y=u<4*n ? altura-max(abs(cruce),pico)*.71 : altura;
+        if(y>.413)continue;
+        const apoyo=extremos.map(([a,b])=>{
+            const subida=max(.012,a.y-b.y);
+            const f=sat((a.y-y)/subida);
+            const lado=mix(a.x,b.x,f),largo=mix(a.z,b.z,f);
+            const r=.074+.013*f;
+            return {lado,largo,r,dx:(b.x-a.x)/subida,dz:(b.z-a.z)/subida};
+        });
+        const brazo=sat((.43-altura)/.12);
+        const filas=puntos.slice(u,u+n);
+        // Una envolvente convexa retiene los pliegues del bajo. La amplitud
+        // de la manga se ajusta a su inclinación, también en el perfil.
+        const guias=[];
+        for(let j=0;j<n*2;j++){
+            const a=j*PI/n,x=sin(a),z=cos(a);
+            let tela=0;
+            for(let i=0;i<n;i++){
+                const k=filas[i],escala=i%2?1.036:1-.7*.036;
+                tela=max(tela,(x*p.getX(k)+z*p.getZ(k))/escala);
+            }
+            let borde=tela;
+            for(const c of apoyo){
+                const alcance=c.r*hypot(1,x*c.dx+z*c.dz);
+                borde=max(borde,c.lado*x+c.largo*z+alcance+.009);
+            }
+            guias.push([x,z,mix(tela,borde,brazo)]);
+        }
+        for(const [i,k]of filas.entries()){
+            const x=p.getX(k),z=p.getZ(k),escala=i%2?1.036:1-.7*.036;
+            let limite=1.66;
+            for(const [a,b,d]of guias){
+                const l=x*a+z*b;
+                if(l>1e-7)limite=min(limite,d*escala/l);
+            }
+            if(u<4*n){
+                const a=i*TAU/n;
+                const alturaBajo=altura+cruce*sin(a)-pico*max(0,1-abs(a-PI));
+                p.setY(k,alturaBajo);
+            }
+            if(limite>1.0001){
+                p.setX(k,x*limite);p.setZ(k,z*limite);
+                hilo.setX(k,x*limite);hilo.setZ(k,z*limite);
+            }
+        }
+    }
+    g.computeVertexNormals();
+    const nn=g.attributes.normal;
+    for(const k of puntos){
+        const i=k*3;
+        original[i]=nn.getX(k);original[i+1]=nn.getY(k);original[i+2]=nn.getZ(k);
+    }
+    nn.array.set(original);
 }

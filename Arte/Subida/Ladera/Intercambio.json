@@ -1,0 +1,53 @@
+{
+  "blender": "4.3.2",
+  "blend_sha256": "55cc223a71f8dc4988c6bd90b1968cee60f9e094d07d1047d635fb6c95972740",
+  "ue_sha256": "7d70b1db9ba34244b79a54a5b42483b7ed4a1a91697a1a8866330d85a835f074",
+  "fuentes": {
+    "ramaje.js": "bc6309c3e30e8d83e3e290b57c6db9f2729926f12083ccd4ed26971d8eff3020",
+    "Ramaje.json": "c6bcb3f5307e03c63dae8e3c3545a2487bf84fb575d7f7f2703dc8d8b5025cc4"
+  },
+  "blend": {
+    "Madera": {
+      "vertices": 9064,
+      "triangulos": 13844,
+      "delta_max_xyz_m": 3.81e-06,
+      "sombra": true
+    },
+    "Follaje": {
+      "vertices": 17244,
+      "triangulos": 15328,
+      "delta_max_xyz_m": 3.81e-06,
+      "sombra": true
+    },
+    "Relleno": {
+      "vertices": 34416,
+      "triangulos": 30592,
+      "delta_max_xyz_m": 3.81e-06,
+      "sombra": false
+    }
+  },
+  "texeles_alfa_diferentes": 0,
+  "ue": {
+    "Ramaje Margen · Madera": {
+      "vertices": 9064,
+      "triangulos": 13844,
+      "area_min_m2": 7.6854e-05,
+      "delta_max_xyz_m": 0.0,
+      "doble_cara": false
+    },
+    "Ramaje Margen · Follaje": {
+      "vertices": 107296,
+      "triangulos": 53648,
+      "area_min_m2": 0.000216084,
+      "delta_max_xyz_m": 0.0,
+      "doble_cara": true
+    },
+    "Ramaje Margen · Relleno": {
+      "vertices": 214144,
+      "triangulos": 107072,
+      "area_min_m2": 0.000215849,
+      "delta_max_xyz_m": 0.0,
+      "doble_cara": true
+    }
+  }
+}

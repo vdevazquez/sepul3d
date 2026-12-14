@@ -1,0 +1,217 @@
+{
+  "sha256_e": "cb25a4748c4d515612a0b9087d51355eefce499c6d62cd7104c7d6cb04024e23",
+  "sha256_glb": "5cf27668b41fc224254f3142b5daa06c07104caed0149a251de5e1538761f60d",
+  "metodo": "Igualdad por triángulos con posición, normal, color y UV y la misma orientación. Las altas y bajas se comprueban en coordenadas locales del paño y de la esfera.",
+  "materiales": {
+    "Piedra": {
+      "antes": 20056,
+      "ahora": 21908,
+      "retirados": 0,
+      "nuevos": 1852
+    },
+    "Madera": {
+      "antes": 8252,
+      "ahora": 8252,
+      "retirados": 0,
+      "nuevos": 0
+    },
+    "Cristal": {
+      "antes": 168,
+      "ahora": 168,
+      "retirados": 0,
+      "nuevos": 0
+    },
+    "Metal": {
+      "antes": 6308,
+      "ahora": 6948,
+      "retirados": 36,
+      "nuevos": 676
+    },
+    "Teja": {
+      "antes": 4988,
+      "ahora": 4988,
+      "retirados": 0,
+      "nuevos": 0
+    },
+    "Vegetación": {
+      "antes": 576,
+      "ahora": 576,
+      "retirados": 0,
+      "nuevos": 0
+    },
+    "Esmalte": {
+      "antes": 188,
+      "ahora": 188,
+      "retirados": 0,
+      "nuevos": 0
+    },
+    "Mampostería": {
+      "antes": 19328,
+      "ahora": 19328,
+      "retirados": 0,
+      "nuevos": 0
+    },
+    "Mampostería clara": {
+      "antes": 12,
+      "ahora": 12,
+      "retirados": 0,
+      "nuevos": 0
+    }
+  },
+  "diferencias": {
+    "eliminados": {
+      "cuatro": 36,
+      "uno": 0,
+      "inscripcion": 0,
+      "calle": 0
+    },
+    "altas": {
+      "cuatro": 72,
+      "uno": 64,
+      "inscripcion": 1788,
+      "calle": 604
+    }
+  },
+  "placa": {
+    "centro_XYZ_plan_m": [
+      48.825285,
+      -16.586007,
+      82.124
+    ],
+    "eje": [
+      0.336081,
+      0.941833
+    ],
+    "vertices_trazo": 66,
+    "vertices_fondo": 24,
+    "salida_trazo_mm": 5.003,
+    "ancho_fondo_m": 0.159,
+    "alto_fondo_m": 0.159,
+    "desv_centro_vs_caja_fondo_mm": [
+      0.001271,
+      -0.00177,
+      0.000549
+    ],
+    "archivo": "Geometria/Castillo/Portal1/Casa_del_Regidor.glb",
+    "sha256": "5cf27668b41fc224254f3142b5daa06c07104caed0149a251de5e1538761f60d"
+  },
+  "calidad_altas": {
+    "area_minima_m2": 5.67108533782634e-08,
+    "coseno_min_normal": 0.9995760828455452
+  },
+  "cortes_IIII_en_m": {
+    "0.36": [
+      [
+        -0.046962,
+        -0.032964
+      ],
+      [
+        -0.020323,
+        -0.006319
+      ],
+      [
+        0.00632,
+        0.020318
+      ],
+      [
+        0.032963,
+        0.046963
+      ]
+    ],
+    "0.38": [
+      [
+        -0.048291,
+        -0.034292
+      ],
+      [
+        -0.020765,
+        -0.006762
+      ],
+      [
+        0.006763,
+        0.020761
+      ],
+      [
+        0.034291,
+        0.048292
+      ]
+    ],
+    "0.4": [
+      [
+        -0.04962,
+        -0.035621
+      ],
+      [
+        -0.021208,
+        -0.007205
+      ],
+      [
+        0.007206,
+        0.021204
+      ],
+      [
+        0.035619,
+        0.049621
+      ]
+    ],
+    "0.42": [
+      [
+        -0.050949,
+        -0.03695
+      ],
+      [
+        -0.02165,
+        -0.007648
+      ],
+      [
+        0.007649,
+        0.021647
+      ],
+      [
+        0.036947,
+        0.05095
+      ]
+    ],
+    "0.44": [
+      [
+        -0.052278,
+        -0.038279
+      ],
+      [
+        -0.022092,
+        -0.008091
+      ],
+      [
+        0.008091,
+        0.02209
+      ],
+      [
+        0.038275,
+        0.052278
+      ]
+    ],
+    "0.46": [
+      [
+        -0.053607,
+        -0.039608
+      ],
+      [
+        -0.022534,
+        -0.008533
+      ],
+      [
+        0.008534,
+        0.022533
+      ],
+      [
+        0.039603,
+        0.053607
+      ]
+    ]
+  },
+  "controles_identicos_sin_firma": [
+    "perfil",
+    "uv",
+    "secciones"
+  ]
+}

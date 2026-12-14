@@ -1,0 +1,11 @@
+{
+  "archivo": "Terreno.bin",
+  "bytes": 2865618,
+  "zstd": 1162859,
+  "sha256": "b40fce3df1b741de1dfe104a574563e749b6aff5c4253822f42ec1ff8c460387",
+  "sha256_original": "5b617997f064e8e33122382d1c30830b571e0abb7baa83f2e6dfe06010024bcb",
+  "cotas_npy": "717ec5a8a3ce1604a7dc26d671ef381862e0d416baab75e31d67b9faa200cc58",
+  "lado": 1197,
+  "paso_m": 1.25,
+  "sha256_cm": "ba84a18bc05bdadc48bcf16efc38fe2543bb2d23d1a4107cb0e0dd61d7f9ac03"
+}

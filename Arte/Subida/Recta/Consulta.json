@@ -1,0 +1,36 @@
+{
+ "metodo": "Se contrasta el cálculo local de pisada con la transformación directa del juego a XY y la cota escalar de la misma hipótesis, a 16 rumbos sobre una malla de estaciones interiores y exteriores. Se comprueba la recuperación de la función original fuera del paño. No valida la geometría real.",
+ "fuentes": {
+  "api": "60542926f98190ca7e228fecb910c99dfe29b85decd10163edb76e67bed2cf8b",
+  "compas": "a7252b9bd563b79c633e78576d5066a759eaa7186459921d4bca8df17872509f",
+  "perfil": "46f2838089bcd15a2cb642829777370f9fdf1be3caf7b2866ea70734b71fe277",
+  "taller": "2e7e56eb4652bc5440fde1c38dbfc892f3d6a58ff9ab5a3e750491f31c999402",
+  "eje": "1b3c2434e39085aa6349a651e25425207bd0dc4f1e081ad9228e372737cd0476"
+ },
+ "modulos": [
+  {
+   "n": 9,
+   "estaciones": 1716,
+   "consultas": 329472,
+   "fuera": 104307,
+   "vuelta_m": 1.4210854715202004e-14,
+   "error_m": 9.947598300641403e-14
+  },
+  {
+   "n": 10,
+   "estaciones": 1716,
+   "consultas": 329472,
+   "fuera": 104307,
+   "vuelta_m": 1.4210854715202004e-14,
+   "error_m": 9.947598300641403e-14
+  },
+  {
+   "n": 11,
+   "estaciones": 1716,
+   "consultas": 329472,
+   "fuera": 104307,
+   "vuelta_m": 1.4210854715202004e-14,
+   "error_m": 9.947598300641403e-14
+  }
+ ]
+}

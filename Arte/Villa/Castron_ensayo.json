@@ -1,0 +1,33 @@
+{
+  "sustituye_visual": [
+    434,
+    435,
+    436,
+    437
+  ],
+  "sobre_parte": [],
+  "origen": [
+    437250,
+    4572050,
+    900
+  ],
+  "vano": 36,
+  "estado": "Estudio de los números 1, 2, 3 y 4 del Castrón en los bloques enfrentados según Direcciones INSPIRE 40227.",
+  "limites": "Las fotos del Catastro no tienen fecha de captura corroborada. Las líneas de cada bloque se ajustan por separado. Los anchos se miden por pareja de ventanas. Las posiciones ocultas en las últimas crujías por los árboles y las de la planta recortada por la foto se han completado por repetición del módulo visible. No se asignan huecos a los traseros sin imagen. Huecos, acometidas, colores y herrajes son aproximaciones sin comprobación sobre el terreno.",
+  "referencia": "DGC Edificios y Direcciones 40227, plaza del Castrón números 1 a 4. Dos imágenes exteriores sin copia. Huella catastral y cubiertas ajustadas al LiDAR PNOA de 2025. Alzados aproximados sin contraste de campo.",
+  "control": "Castron/Casas.json",
+  "aproximados": [
+    "F0434-00-006",
+    "F0435-00-001",
+    "F0436-00-000",
+    "F0437-00-006",
+    "F0434-00-005",
+    "F0436-00-001"
+  ],
+  "otros": "Los dos últimos tramos son los testeros meridionales. Las posiciones de los remates sobre cubierta son indicativas según los ecos altos del vuelo de 2025. No se reconstruyen conductos o antenas sin observación.",
+  "malla": {
+    "triangulos": 67888,
+    "primitivas": 11,
+    "bytes": 6272328
+  }
+}

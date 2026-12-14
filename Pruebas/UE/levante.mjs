@@ -12,7 +12,7 @@ import { PLANO, adaptarPlano } from '../../PrototipoWeb/continuidad.js'
 const base=new URL('../../Arte/Subida/Frentes/Bordes/Pavimento/AccesoEste/',import.meta.url)
 const carpeta=mkdtempSync(join(tmpdir(),'sepulveda-levante-'))
 const registros=[],grupos=Array(10).fill(0)
-assert.equal(PLANO,8)
+assert.equal(PLANO,10)
 try{
  for(const prueba of ['reanudacion','mixtas']){
   const funciones=fileURLToPath(new URL(prueba+'.mjs',base))

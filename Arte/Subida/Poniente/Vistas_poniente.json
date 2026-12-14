@@ -1,0 +1,49 @@
+{
+ "blend": "db4e051afb3f6c8dde9639ff9486ea906f78e0d4275e8562330cfb1b49ed43dd",
+ "vistas": {
+  "Poniente_Frontal_O_A.png": {
+   "sha256": "19923dbd57bc6113cc655405bab601a3cfaab415f977a2539b334bcb8efa1eed",
+   "muestras": 5,
+   "camara": "Frontal_O",
+   "capas": [
+    "07 · A · reja en el plano óptico",
+    "08 · A · bandas parciales por contrastar"
+   ]
+  },
+  "Poniente_Frontal_O_anterior.png": {
+   "sha256": "8eee1679dcf4e4a9809d619fc934738e2d2c24ee8c0ee2ece4498d0c2ec1ead3",
+   "muestras": 5,
+   "camara": "Frontal_O",
+   "capas": [
+    "06 · Metal anterior hasta la bóveda · desactivado"
+   ]
+  },
+  "Poniente_17_A.png": {
+   "sha256": "b92c8cfddd6b64343d50f188738eab826f1442ab3c83f4085e7a396e6976c2ab",
+   "muestras": 5,
+   "camara": "17",
+   "capas": [
+    "07 · A · reja en el plano óptico",
+    "08 · A · bandas parciales por contrastar"
+   ]
+  },
+  "Poniente_19_A.png": {
+   "sha256": "ade0546522c48abb1bad234a6cb9d309e690c14f10a1f9fc3741ba39cab77e56",
+   "muestras": 5,
+   "camara": "19",
+   "capas": [
+    "07 · A · reja en el plano óptico",
+    "08 · A · bandas parciales por contrastar"
+   ]
+  },
+  "Poniente_17_B.png": {
+   "sha256": "5b589fef642e3b46d1543efd64a960f7c443ed899d822324d8a941c5f2234410",
+   "muestras": 5,
+   "camara": "17",
+   "capas": [
+    "07 · B · reja referida al muro de la maqueta",
+    "08 · B · bandas parciales por contrastar"
+   ]
+  }
+ }
+}

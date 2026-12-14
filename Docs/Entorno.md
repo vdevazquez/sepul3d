@@ -17,7 +17,7 @@ Se inspeccionó el paquete original los días 13 y 14 de diciembre de 2026. La c
 
 ## Reunión de los archivos
 
-En Linux se instaló temporalmente PowerShell 7.4.19 y se ejecutó el código de los dos archivos Reunir.cmd desde carpetas de prueba con espacios y acentos. Se rechazaron una parte dañada y un ZIP modificado. La segunda ejecución en un proyecto abierto conservó los cambios locales. Quedan por probar el doble clic en Windows y el intérprete cmd.exe. [Registro de la prueba](../Pruebas/Ensamblaje.json).
+En Linux se instaló temporalmente PowerShell 7.4.19 y se ejecutó el código de ambos Reunir.cmd y de Montar_Villa.cmd desde carpetas de prueba con espacios y acentos. Se rechazaron una parte dañada y un ZIP modificado. También se ensayó la sustitución de una ortofoto del montaje territorial. La segunda ejecución en un proyecto abierto conservó los cambios locales. Quedan por probar el doble clic en Windows y el intérprete cmd.exe. [Registro de la prueba](../Pruebas/Ensamblaje.json).
 
 Las pruebas de juego se realizaron con el contenido descomprimido en memoria en el origen de bucle local de Chromium. No se pudo evaluar el origen file en este navegador administrado. Los navegadores de otros equipos pueden separar los guardados por origen. El menú H permite transferir una partida mediante JSON.
 

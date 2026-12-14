@@ -1,0 +1,33 @@
+{
+  "directorio": "Torreones",
+  "nombre": "Mampostería · Castillo",
+  "semilla": 539009,
+  "repetir": true,
+  "ancho_m": 4,
+  "fondo_m": 4,
+  "cota_inferior_m": 76,
+  "tamano_px": [
+    1024,
+    1024
+  ],
+  "coeficiente_color_sRGB": "f4dfc1",
+  "relieve_m": 0.083,
+  "sigma_altura_mm": 4.1015625,
+  "UV": "El desarrollo métrico de G se conserva al dividir las coordenadas UV de glTF por cuatro. V de glTF en las caras verticales equivale a (80−Z)/4. La única costura longitudinal por cuerpo queda en el dorso.",
+  "color": "RGB8 lineal. Multiplicar por COLOR_0, que ya incorpora coeficiente_color_sRGB convertido a lineal. Altura L8 para iluminación, sin desplazar geometría ni cambiar colisión.",
+  "fuente": "Estudio procedural propio. Contraste con dos originales de Jl FilpoC del 18/02/2025, CC BY-SA 4.0. No se transfieren píxeles. La lectura de juntas es parcial y el relieve es una hipótesis.",
+  "sha256": {
+    "Color.png": "c231823b0f1ed6a86611cee8499fa4938c943efddf282f96b8b5968e6ebd78fa",
+    "Altura.png": "e0848a032b10335c8f5c8618295f013f120f01fbc03d71fc35fef71e9b96e229"
+  },
+  "texeles_desde_arriba": {
+    "Color_RGB8": "342342f25c9c685fe5cca6c5ac3ce5aa89a76b8f5aeec1e4ee9e870937e35f22",
+    "Altura_L8": "6f18b182d7385466d8d2989a8c9ec2c21d5cdb9c0301019f82250999fe8be71c"
+  },
+  "entradas": {
+    "mapas.mjs": "4a66a7c8ab2df2037d886887abe2170a883dc4309e164bf47c4783b2773803d2",
+    "fabrica.js": "a322707a1705ceccc30b51f39c3c68f9b57deb28883950c00199322d8619e4e4",
+    "Hiladas.json": "41eabd951d0dcbc71c4a63ae3c5a0a24792177d78c751008dbfa8532c0f6cec7",
+    "Observacion.json": "c138121bc643716035e56944125618986475bc3a1c1a6ebcd577bf8dfaf0f3fc"
+  }
+}

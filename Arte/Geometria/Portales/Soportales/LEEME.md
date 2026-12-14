@@ -31,6 +31,8 @@ La [lectura del quiosco y las gradas](../../../Referencias/Quiosco/LEEME.md) rec
 
 El [ensayo visual](Visibilidad.json) midió las intersecciones de cada boca con las vistas del recorrido y con giros hacia los soportales a 960 × 540. El 5-1 ocupa hasta 577 píxeles en I25. El 6-2 apenas aparece desde Banco_norte. El 7 queda fuera de las muestras útiles de esta ruta. Los números 18 y 19 se aprecian mejor al girarse hacia el sur. El comparador permite elegir cada hueco y leer la mejor vista de cada familia. Los valores están ligados a las poses muestreadas.
 
+La [vista C114](../../Capturas/Piloto_C114.png) se toma desde el soportal del 18. El [apoyo junto al fondo](../../../Referencias/Sur18/Pie0762.json) es una hipótesis sobre una franja sin ecos de suelo cercanos al umbral. El control de [interpolación en las 528 caras](Umbral18.json) compara 2.112 puntos interiores. La discrepancia máxima entre el cálculo a partir de las caras y la consulta desde el guion de gálibos es menor de una millonésima de metro. Para el ojo de Blender y el cálculo de terreno la diferencia es de 0,003 mm. Se mide la coincidencia entre implementaciones. La pendiente real hacia el umbral necesita comprobación independiente.
+
 ## Cruce, salida y reapertura de partidas
 
 [Pasos19.json](Pasos19.json) registra 96 intentos previstos. Ocho se omiten por arrancar dentro del recinto cerrado. De los 88 ejecutados, 80 llegan al otro lado y ocho se detienen en el 7. Las 4 696 actualizaciones usan el movimiento y cámara de Three.js a paso fijo de 60 Hz. Una comprobación geométrica independiente en [Marcha.json](Marcha.json) solicita el tramo entero de una vez. En el 6-1 subdividirlo en avances de 9 cm produce rechazo por la pendiente puntual, del orden del 116 %. En marcha y carrera a 60 Hz el salto vertical por cuadro queda en 7,4 cm o menos en los cruces válidos. Es un indicio de interpolación dudosa.
@@ -39,11 +41,11 @@ En España 19, la geometría de madera y rejería sobresale hasta 31,8 cm del fo
 
 El [par de vistas de cada salida](Encuadres.json) mantiene mallas y luz. En el cuadro 29 del paso 19-2, la intersección axial pasó de 1,857 cm a 4,12 m. La malla a menos de 5,2 cm del objetivo puede no dibujarse por el recorte de cámara. La comprobación de intersecciones incluye ese intervalo.
 
-Al añadir las diez colisiones se clasificaron [1 188 posiciones de muestra](Guardados_8.json) que requerían corrección. La prueba inicial de [425 parejas en los límites](Extremos_anterior.json) encontró 130 solapes y 47 excesos de longitud de ramal. El [rescate localizado](../../../../PrototipoWeb/recuperarSoportal.js) ajusta Elvira, la mula o la orientación de la testera al migrar partidas anteriores. Se mantienen la versión de referencia, el inventario y el estado de la misión.
+Al añadir las diez colisiones se clasificaron [1 188 posiciones de muestra](Guardados_10.json) que requerían corrección. La prueba inicial de [425 parejas en los límites](Extremos_anterior.json) encontró 130 solapes y 47 excesos de longitud de ramal. El [rescate localizado](../../../../PrototipoWeb/recuperarSoportal.js) ajusta Elvira, la mula o la orientación de la testera al migrar partidas anteriores. Se mantienen la versión de referencia, el inventario y el estado de la misión.
 
-Se probaron [4 923 parejas con ramal](Extremos_8.json), [4 923 sin atar](Sueltos_8.json) y [3 612 con el hocico a un milímetro del límite de contacto](Testera_8.json). Cada caso prepara un estado válido en el plano anterior, lo migra, crea el mundo, vuelve a guardar y recarga. Ningún cuerpo quedó solapado, se mantuvieron estado de misión y distancias válidas, y la siguiente apertura devolvió la misma posición. Corrección máxima observada de 35 cm por personaje. La validación corresponde a estas muestras.
+Se probaron [4 923 parejas con ramal](Extremos_10.json), [4 923 sin atar](Sueltos_10.json) y [3 612 con el hocico a un milímetro del límite de contacto](Testera_10.json). Cada caso prepara un estado válido en el plano anterior, lo migra, crea el mundo, vuelve a guardar y recarga. Ningún cuerpo quedó solapado, se mantuvieron estado de misión y distancias válidas, y la siguiente apertura devolvió la misma posición. La corrección máxima observada es de 35 cm por personaje en las dos primeras series y 46,10 cm en la tercera. La validación corresponde a estas muestras.
 
-El último control parte de guardados del plano 6, anteriores al cierre del fondo, y los abre directamente en el plano 8, que incluye el acceso de Levante. Se conservan las cuatro pruebas del plano 7. En ambos conjuntos coinciden el recuento, los desplazamientos máximos y las incidencias en el 19.
+El último control parte de guardados del plano 6, anteriores al cierre del fondo, y los abre directamente en el plano 10. Se conservan los ensayos de los planos 7, 8 y 9. Ninguna de las 13 458 parejas en las tres series de borde del plano 10 presenta incidencias de reapertura, pérdida de misión o solape final. La tercera serie fuerza el hocico al límite de contacto y requiere la mayor corrección.
 
 ## Reproducción
 
@@ -60,6 +62,7 @@ python3 Portales/Soportales/pasos.py --fondo
 python3 Portales/Soportales/pasos.py --larga
 python3 Portales/Soportales/pasos.py --larga --fondo
 python3 Portales/Soportales/vistas.py
+python3 Portales/Soportales/umbral18.py
 node Portales/Soportales/guardados.mjs --amplia
 node Portales/Soportales/bordes.mjs --amplia
 node Portales/Soportales/bordes.mjs --amplia --testera

@@ -29,8 +29,9 @@ static Datos Archivo(const char* Ruta)
 struct Superficie
 {
     std::vector<P> Vertices;
-    std::vector<Entero> Indices;
+    std::vector<Entero> Indices,Numero;
     Id Pieza=0;
+    double AjusteComparacion=0.;
     void Anadir(Entero A,Entero B,Entero C)
     {
         Indices.push_back(A);
@@ -79,10 +80,17 @@ struct Territorio
         // Los códigos temporales 10000–39999 son caras BOR1. Se reagruparán
         // por ajuste, sin alterar la geometría ni los rótulos del juego.
         assert(B.Tri<=30000);
+        const auto Cortes=Archivo("Content/Datos/Recorte.spl");
+        SepGeo::Recorte Limites;
+        Datos Separar(SepGeo::CarasLab);
+        assert(SepGeo::LeerRecorte(Cortes.data(),Cortes.size(),Separar.data(),Separar.size(),Limites));
+        assert(Limites.Escalones.Compatible(B));
         auto& Muro=Compartida.emplace_back();
         Muro.Pieza=2;
         for (Entero I=0;I<B.Tri;++I)
         {
+            if (Limites.Escalones.Sustituye(I)) continue;
+            Muro.Numero.push_back(I);
             const Entero N=Entero(Muro.Vertices.size());
             for (int J=0;J<3;++J) Muro.Vertices.push_back(B.Vertice(B.Indice(I,J)));
             Muro.Anadir(N,N+1,N+2);
@@ -90,10 +98,6 @@ struct Territorio
         auto& Suelo=Compartida.emplace_back();
         Suelo.Pieza=1;
         const auto Nube=Archivo("Content/Datos/Suelo2025.spl");
-        const auto Cortes=Archivo("Content/Datos/Recorte.spl");
-        SepGeo::Recorte Limites;
-        Datos Separar(SepGeo::CarasLab);
-        assert(SepGeo::LeerRecorte(Cortes.data(),Cortes.size(),Separar.data(),Separar.size(),Limites));
         auto& Retenida=Base.emplace_back();
         Retenida.Pieza=1;
         assert(SepGeo::Interpolar(Nube.data(),Nube.size(),[&](P V){Suelo.Vertices.push_back(V);},
@@ -109,6 +113,33 @@ struct Territorio
                 else Suelo.Anadir(I,J,K);
             },Huecos.data()));
         assert(Retenida.Vertices.size()==3*std::size_t(Limites.Originales));
+        // Solo el perfil de marcha se usa en Ojo(). En la segunda vista se
+        // compara el mismo emplazamiento con el acabado de cinco tabicas.
+        {
+            auto& Continuo=Base.emplace_back();
+            Continuo.Pieza=2;
+            const auto& R=Limites.Escalones;
+            for (Entero I=R.Desde;I<R.Desde+R.Cantidad;++I)
+            {
+                Continuo.Numero.push_back(I);
+                const Entero N=Entero(Continuo.Vertices.size());
+                for (int J=0;J<3;++J) Continuo.Vertices.push_back(B.Vertice(B.Indice(I,J)));
+                Continuo.Anadir(N,N+1,N+2);
+            }
+            const auto& V=R.Malla;
+            for (Entero Tipo=0;Tipo<2;++Tipo)
+            {
+                auto& Ladera=Detalle.emplace_back();
+                Ladera.Pieza=Id(2090+Tipo);
+                for (Entero I=0;I<V.Tri;++I)
+                {
+                    if (V.Indice(I,3)!=Tipo) continue;
+                    const Entero N=Entero(Ladera.Vertices.size());
+                    for (int J=0;J<3;++J) Ladera.Vertices.push_back(V.Vertice(V.Indice(I,J)));
+                    Ladera.Anadir(N,N+1,N+2);
+                }
+            }
+        }
         auto& Exterior=Detalle.emplace_back();
         Exterior.Pieza=1;
         for (int I=0;I<Limites.Exteriores;++I) for (int J=0;J<3;++J)
@@ -157,16 +188,20 @@ struct Territorio
                 return;
             }
             auto& Capas=M.Parte==2005 ? Vehiculos :
-                        ((M.Parte==2004 || M.Parte==2009) ? Vegetacion : Detalle);
+                        ((M.Parte==2004 || M.Parte==2009 || M.Parte==2010) ? Vegetacion : Detalle);
             auto& S=Capas.emplace_back();
             if (M.Parte==2003)
             {
                 assert(Firme<4096);
                 S.Pieza=Id(40000+Firme++);
+                // Solo en el contraste con Blender. La representación nativa
+                // conserva la lámina de .5 mm en el canal y 10 mm en el resto.
+                S.AjusteComparacion=M.Canal()?.35:-.6;
             }
-            // Las dos familias de piedra tienen color y normal propios.
-            // Las bandas temporales 30000 y 35000 preservan la parte fuente.
-            else S.Pieza=Id((M.Enrasada()?30000:M.Caliza() || M.Muro()?35000:5000)+M.Parte);
+            // Las bandas temporales permiten distinguir los acabados conservando la parte.
+            // La sillería del Regidor y los torreones pertenecen a la misma 0540.
+            else S.Pieza=Id((M.Regidor()?45000:M.Torreones()?46000:M.Enrasada()?30000:
+                            M.Caliza() || M.Muro()?35000:5000)+M.Parte);
             S.Vertices.reserve(M.N);
             S.Indices.reserve(3*M.Tri);
             for (Entero I=0;I<M.N;++I) S.Vertices.push_back(M.Vertice(I).P);
@@ -179,6 +214,7 @@ struct Territorio
         Compartida[0].BuscarCota(Pie);
         Compartida[1].BuscarCota(Pie);
         Base[0].BuscarCota(Pie);
+        Base[1].BuscarCota(Pie);
         assert(Pie.Z>3500. && Pie.Z<15000.);
         Pie.Z+=165.;
         return Pie;

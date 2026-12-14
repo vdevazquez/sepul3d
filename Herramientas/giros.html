@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>El giro de Elvira · Sepúlveda</title>
+<style>
+*{box-sizing:border-box}
+:root{--claro:#fff4db;--oro:#f5c376;--lino:#deccb0;--fondo:#101e1c;--osc:#091714;--verde:#77daca;--trazo:#3c4f48;--piedra:#afc0b5}
+body{margin:0 auto;width:min(1440px,96%);background:var(--fondo);color:var(--claro);font:15px/1.48 system-ui,sans-serif}
+header,footer,.barra,.lecturas,.titulo{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{margin:18px 0 16px}
+h1,h2,p{margin:0}
+h1,h2{font:400 2.45em/1.06 Georgia,serif}
+h2{font-size:1.55em}
+.titulo{justify-content:start;gap:18px}
+.convento{color:var(--oro);letter-spacing:.13em;font-weight:650;font-size:.75em}
+.oro{color:var(--oro)}
+.verde{color:var(--verde)}
+.num,output{font-variant-numeric:tabular-nums}
+.num{font-family:ui-monospace,monospace}
+#tiempo{font-size:1.22em}
+#teclas{min-width:125px;text-align:right;font-size:1em}
+#teclas span{background:var(--oro);color:var(--osc);padding:3px 8px;display:inline-block;font-size:.92em;font-weight:700}
+main{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(290px,1fr);align-items:start;gap:clamp(16px,2.1vw,36px)}
+video{width:100%;display:block;cursor:pointer;background:#0a1714;aspect-ratio:1248/840;outline-offset:3px}
+#puesto{background:var(--osc);position:relative}
+#pantalla{position:absolute;inset:auto 0 0;background:#111c19e0;color:var(--claro);padding:1em}
+#regla{position:relative;border-block:1px solid var(--trazo);margin-top:8px}
+#velocidad{width:100%;height:64px;display:block}
+input[type=range]{width:100%;margin:0;height:100%;position:absolute;inset:0;cursor:col-resize;opacity:.001}
+#regla:focus-within,:focus-visible{outline:2px solid var(--verde);outline-offset:2px}
+button,select{background:#1e332e;color:var(--claro);font:600 .94em system-ui,sans-serif;padding:9px 13px;border:1px solid transparent;border-radius:4px;min-height:40px;cursor:pointer}
+button:hover,select:hover{border-color:var(--oro)}
+button[aria-pressed=true]{border-color:var(--oro);color:var(--oro)}
+#repro{min-width:105px;background:var(--oro);color:var(--osc)}
+#repro:hover{background:#ffe3ac}
+.controles{display:flex;gap:6px;align-items:center}
+.controles button:not(#repro){font-size:1.2em;line-height:1;padding:7px 12px}
+.barra{margin-top:11px;gap:8px}
+#saltos{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}
+#saltos button{font-size:.875em;flex-grow:1;background:transparent;border-color:var(--trazo);padding:7px 8px}
+#saltos button:hover,#saltos button[aria-pressed=true]{border-color:var(--oro);color:var(--oro)}
+aside{padding-top:6px;display:grid;gap:14px}
+.lecturas{border-block:1px solid var(--trazo);padding:14px 0;align-items:flex-start}
+.lecturas div{flex:1}
+.lecturas div+div{border-left:1px solid var(--trazo);padding-left:16px}
+.lecturas strong{display:block;font:normal clamp(1.33em,2.45vw,2.2em) Georgia,serif;font-variant-numeric:tabular-nums}
+small,footer,summary{font-size:.843em;color:var(--piedra)}
+.tag{font-weight:700;font-size:.83em;letter-spacing:.02em}
+#mapa{display:block;width:min(100%,395px,37vh);aspect-ratio:1;margin:auto;background:var(--osc);border:1px solid var(--trazo)}
+#pie{text-align:center}
+.lectura{border-left:2px solid var(--oro);padding:0 12px;color:#eddfc6;font-size:.95em}
+footer{padding:16px 0 22px;margin-top:18px;border-top:1px solid var(--trazo);flex-wrap:wrap}
+summary{cursor:pointer;color:var(--lino);font-size:1.03em}
+details p{max-width:85ch;padding-top:7px}
+a{color:var(--verde)}
+@media(max-width:980px){
+ body{font-size:14px}main{grid-template-columns:minmax(0,1.9fr) minmax(236px,1fr)}.lecturas{padding:9px 0}aside{gap:9px}
+ .controles{gap:4px}button,select{padding:8px}#repro{min-width:80px}#cuadro{font-size:.83em}
+}
+@media(max-width:775px){
+ body{width:min(96%,630px)}header{margin:15px 3px}h1{font-size:1.9em}.titulo svg{display:none}
+ main{display:block}aside{margin-top:18px;border-top:1px solid var(--trazo);padding:14px 4px 0}
+ .convento{font-size:.67em}#teclas{min-width:0}#teclas span{padding:2px 6px}
+ .lecturas strong{font-size:1.9em}#cuadro{display:none}#mapa{width:min(100%,320px)}#velocidad{height:52px}
+}
+@media(max-width:445px){
+ #teclas{display:none}#tiempo{font-size:1em}.controles{gap:4px}#repro{min-width:83px}
+ #saltos button{font-size:.86em;flex-basis:28%}
+ .controles button:not(#repro){padding:7px 9px}#max{display:none}
+}
+</style>
+<header>
+ <div class="titulo">
+  <svg width="48" height="55" viewBox="0 0 48 55" stroke="currentColor" fill="none" stroke-width="1.7" class="oro" aria-hidden="true">
+   <path d="M24 2 45 14V40L24 53 3 40V14Z M9 35V20l4 2v-8l5-3v12l6 3 6-3V11l5 3v8l4-2v15 M24 26v14 M12 35l12 8 12-8"/>
+  </svg>
+  <div><p class="convento">SEPÚLVEDA · EL PESO DEL AGUA</p><h1>El giro de Elvira</h1></div>
+ </div>
+ <div id="teclas"></div>
+ <output class="num" id="tiempo" aria-live="off">0,03 s</output>
+</header>
+<main>
+ <section aria-label="Dos partidas en la Plaza del Trigo">
+  <div id="puesto">
+   <video id="video" playsinline muted preload="auto" aria-label="Dos partidas sincronizadas con teclado. A la derecha, Compás."></video>
+   <div id="pantalla" hidden>Este navegador no puede leer la película H.264. <a id="archivo" download="Sepulveda_Dos_partidas.mp4">Guarda el vídeo</a> para verlo en tu reproductor.</div>
+  </div>
+  <div id="regla">
+   <canvas id="velocidad" aria-label="Velocidad de ambas partidas de cero a 4,2 metros por segundo"></canvas>
+   <input type="range" min="0" max="411" step="1" value="0" aria-label="Elegir fotograma" id="selector">
+  </div>
+  <div class="barra">
+   <div class="controles">
+    <button id="repro">Reproducir</button>
+    <button id="prev" title="Imagen anterior" aria-label="Imagen anterior">‹</button>
+    <button id="next" title="Imagen siguiente" aria-label="Imagen siguiente">›</button>
+    <select id="ritmo" aria-label="Velocidad de reproducción"><option value=".25">¼ ×</option><option value=".5">½ ×</option><option value="1" selected>1 ×</option></select>
+   </div>
+   <output class="num" id="cuadro" aria-live="off"></output>
+   <button id="max" title="Ampliar la grabación">Ampliar</button>
+  </div>
+  <div id="saltos" aria-label="Momentos del recorrido"></div>
+ </section>
+ <aside>
+  <div class="barra"><h2>Plaza del Trigo</h2><small>WASD</small></div>
+  <div class="lecturas">
+   <div class="oro"><span class="tag">A · Plano 10</span><strong id="va"></strong><small>m/s · <output id="aa"></output></small></div>
+   <div class="verde"><span class="tag">B · Compás</span><strong id="vb"></strong><small>m/s · <output id="ab"></output></small></div>
+  </div>
+  <canvas width="840" height="840" id="mapa" aria-label="Posición y orientación de Elvira en las dos partidas. Norte arriba."></canvas>
+  <small id="pie">Distancia entre posiciones · <output class="num" id="dif"></output></small>
+  <p class="lectura" id="pista"></p>
+ </aside>
+</main>
+<footer>
+ <div>Espacio para reproducir · ← y → para avanzar de imagen en imagen · Mayús para saltar medio segundo</div>
+ <details><summary>Cómo leer el plano y el tiempo</summary>
+  <p>Dos versiones de Jugar.html recibieron las mismas teclas desde la misma posición. Cada imagen corresponde a dos pasos de simulación. El reloj marca el tiempo transcurrido al final del segundo paso. Grabación de Chromium a 30 imágenes por segundo, sin sonido. La velocidad de reproducción es independiente del rendimiento de cada partida. <a id="bajar" download="Sepulveda_Dos_partidas.mp4">Descargar MP4</a></p>
+  <p>La curva representa la rapidez. La flecha indica el rumbo del cuerpo desde el norte en sentido horario. La retícula tiene un metro de paso y el plano abarca 14 m. La silueta A va en ocre y a trazos. La B, en turquesa y continua. El origen de los datos locales es E 437250, N 4572050 en ETRS89 / UTM 30N. Huellas de la Dirección General del Catastro, municipio 40227, 21 de agosto de 2026. Elaboración propia sin carácter oficial.</p>
+ </details>
+</footer>
+<script>
+'use strict';
+const datos=/*DATOS*/, [a,b]=datos.muestras, n=a.length, colores=['#f5c376','#77daca'];
+const $=s=>document.getElementById(s),video=$('video'),paso=$('selector'),mapa=$('mapa');
+const m=mapa.getContext('2d'),g=$('velocidad').getContext('2d'),ancho=mapa.width,unidad=ancho/datos.lado;
+const dec=(x,k=2)=>x.toFixed(k).replace('.',','),limite=i=>Math.max(0,Math.min(n-1,i));
+const xy=p=>[(p[0]-datos.centro[0])*unidad+ancho/2,ancho/2-(p[1]-datos.centro[1])*unidad];
+const ang=u=>Math.round((u*180/Math.PI+3600)%360)%360+'°';
+const cortes=[
+ [0,'Arranque','Fíjate en el instante en que Elvira carga el peso en la pierna antes de dar el primer paso.'],
+ [116,'Diagonal','Al pasar de W a W y A a la vez, observa cómo giran el pecho y los pies.'],
+ [190,'A → D','Elvira invierte el sentido. Avanza con las flechas y compara cuánto tarda en orientar la cadera.'],
+ [280,'Paso atrás','S cambia la dirección del recorrido. Sigue la orientación de la flecha y el pie que sostiene el peso.'],
+ [396,'Carrera','Con Mayús, mira la flexión del codo y el balanceo del brazo opuesto al pie que avanza.'],
+ [648,'Frenada','Al soltar las teclas, fíjate en el último apoyo y en cuánto tardan los brazos en volver al costado.'],
+ [696,'Último giro','Elvira vuelve a caminar. Las mismas pulsaciones han dejado a cada figura en una posición distinta.']
+].map(([t,nombre,texto])=>[t/2,nombre,texto]);
+let indice=0,actual=-1;
+for(const [i,nombre]of cortes){
+ const boton=document.createElement('button');boton.textContent=nombre;
+ boton.addEventListener('click',()=>ir(i));$('saltos').append(boton);
+}
+const fondo=document.createElement('canvas'),s=fondo.getContext('2d');fondo.width=fondo.height=ancho;
+function cartografia(){
+ s.fillStyle='#0c1917';s.fillRect(0,0,ancho,ancho);
+ s.strokeStyle='#263a34';s.lineWidth=1.5;
+ for(let k=1;k<datos.lado;k++){
+  s.beginPath();s.moveTo(k*unidad,0);s.lineTo(k*unidad,ancho);s.moveTo(0,k*unidad);s.lineTo(ancho,k*unidad);s.stroke();
+ }
+ for(const parte of datos.plano){
+  s.beginPath();
+  for(const anillo of parte){
+   anillo.forEach((v,i)=>i?s.lineTo(...xy(v)):s.moveTo(...xy(v)));s.closePath();
+  }
+  s.fillStyle='#283930';s.fill('evenodd');s.lineWidth=2;s.strokeStyle='#726952';s.stroke();
+ }
+ s.font='600 33px system-ui';s.textAlign='center';s.strokeStyle=s.fillStyle='#d5d9c8';s.lineWidth=4;
+ s.fillText('N',ancho-58,48);s.beginPath();s.moveTo(ancho-58,60);s.lineTo(ancho-42,114);s.lineTo(ancho-58,103);s.lineTo(ancho-74,114);s.closePath();s.fill();
+ s.beginPath();s.moveTo(43,ancho-50);s.lineTo(43,ancho-35);s.lineTo(43+2*unidad,ancho-35);s.lineTo(43+2*unidad,ancho-50);s.stroke();s.fillText('2 m',43+unidad,ancho-62);
+ for(const [k,filas]of [a,b].entries()){
+  s.beginPath();filas.forEach((p,i)=>i?s.lineTo(...xy(p)):s.moveTo(...xy(p)));
+  s.lineWidth=4;s.strokeStyle=colores[k]+'55';s.setLineDash(k?[]:[11,7]);s.stroke();
+ }
+}
+function situar(i){
+ m.drawImage(fondo,0,0);
+ for(const [k,filas]of [a,b].entries()){
+  const p=filas[i];m.save();m.strokeStyle=colores[k];m.lineWidth=k?6:8;m.lineJoin='round';
+  m.beginPath();for(let j=0;j<=i;j++)j?m.lineTo(...xy(filas[j])):m.moveTo(...xy(filas[j]));
+  m.setLineDash(k?[]:[14,8]);m.stroke();m.setLineDash([]);
+  m.translate(...xy(p));m.rotate(p[2]);m.fillStyle=colores[k];m.strokeStyle='#0c1917';m.lineWidth=3;
+  const r=k?22:34;m.beginPath();m.moveTo(0,-1.23*r);m.lineTo(.65*r,.8*r);m.lineTo(0,.52*r);m.lineTo(-.65*r,.8*r);m.closePath();m.fill();m.stroke();m.restore();
+ }
+}
+function grafico(){
+ const w=g.canvas.width,h=g.canvas.height,x=i=>5+(w-10)*i/(n-1),y=v=>h-8-(h-16)*v/4.2;
+ g.clearRect(0,0,w,h);g.lineWidth=2;g.strokeStyle='#344940';
+ for(const [f] of cortes){g.beginPath();g.moveTo(x(f),0);g.lineTo(x(f),h);g.stroke()}
+ for(const [k,filas]of [a,b].entries()){
+  g.strokeStyle=colores[k];g.lineWidth=k?3:5;g.setLineDash(k?[]:[13,8]);g.beginPath();
+  filas.forEach((p,i)=>i?g.lineTo(x(i),y(p[3])):g.moveTo(x(i),y(p[3])));g.stroke();
+ }
+ g.setLineDash([]);g.fillStyle='#fff4db';g.fillRect(x(indice)-2,0,4,h);g.beginPath();g.arc(x(indice),y(b[indice][3]),7,0,Math.PI*2);g.fill();
+}
+function mostrar(i){
+ indice=limite(i);paso.value=indice;
+ $('cuadro').textContent=(indice+1)+' / '+n;
+ $('tiempo').textContent=dec((indice+1)/30)+' s';paso.setAttribute('aria-valuetext',$('tiempo').textContent);
+ const aa=a[indice],bb=b[indice];$('va').textContent=dec(aa[3]);$('vb').textContent=dec(bb[3]);$('aa').textContent=ang(aa[2]);$('ab').textContent=ang(bb[2]);
+ $('dif').textContent=dec(Math.hypot(aa[0]-bb[0],aa[1]-bb[1]))+' m';
+ const entrada=datos.entradas[indice].toUpperCase().replace('+',' Mayús');
+ $('teclas').replaceChildren();if(!entrada)$('teclas').textContent='Sin teclas';
+ else for(const tecla of entrada.split(' ')[0].split('').concat(entrada.includes('Mayús')?['Mayús']:[])){
+  const s=document.createElement('span');s.textContent=tecla;$('teclas').append(s,document.createTextNode(' '));
+ }
+ const j=cortes.reduce((ultimo,c,k)=>c[0]<=indice?k:ultimo,0);
+ if(j!==actual){
+  $('pista').textContent=cortes[j][2];[...$('saltos').children].forEach((bot,k)=>bot.setAttribute('aria-pressed',String(j===k)));actual=j;
+ }
+ situar(indice);grafico();
+}
+function ir(i){video.pause();mostrar(i);video.currentTime=(indice+.24)/30}
+function alternar(){
+ if(!video.paused){video.pause();return}
+ if(video.ended||indice===n-1)ir(0);
+ video.play().catch(()=>{$('pantalla').hidden=false});
+}
+function pintar(){
+ if(!video.paused&&!video.ended){const f=limite(Math.floor(30*video.currentTime));if(f!==indice)mostrar(f)}
+ requestAnimationFrame(pintar);
+}
+function redimensionar(){g.canvas.width=Math.round(g.canvas.clientWidth*2);g.canvas.height=Math.round(g.canvas.clientHeight*2);grafico()}
+paso.oninput=()=>ir(+paso.value);
+$('prev').onclick=()=>ir(indice-1);$('next').onclick=()=>ir(indice+1);$('repro').onclick=video.onclick=alternar;
+$('ritmo').onchange=()=>{video.playbackRate=+$('ritmo').value};
+video.onplay=()=>{$('repro').textContent='Pausa'};
+video.onpause=()=>{$('repro').textContent=video.ended?'Repetir':'Reproducir'};
+video.onended=()=>{mostrar(n-1);$('repro').textContent='Repetir'};
+video.onerror=()=>{$('pantalla').hidden=false};
+$('max').onclick=()=>{
+ if(video.requestFullscreen)video.requestFullscreen().catch(()=>{video.controls=true});
+ else if(video.webkitEnterFullscreen)video.webkitEnterFullscreen();
+ else video.controls=true;
+};
+window.addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.altKey||e.metaKey||e.target.tagName==='SELECT')return;
+ if(e.code==='Space'){e.preventDefault();alternar()}
+ else if(['ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault();ir(indice+(e.key==='ArrowRight'?1:-1)*(e.shiftKey?15:1))}
+});
+window.addEventListener('resize',redimensionar);
+const pelicula=URL.createObjectURL(new Blob([Uint8Array.from(atob('/*PELICULA*/'),c=>c.charCodeAt(0))],{type:'video/mp4'}));
+video.src=$('bajar').href=$('archivo').href=pelicula;
+cartografia();redimensionar();mostrar(0);pintar();
+</script>
+</html>

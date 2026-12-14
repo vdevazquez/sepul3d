@@ -1,0 +1,93 @@
+{
+ "fuentes": {
+  "motor.js": "554cd66f722f4fb4055112c811ab0cfab02aa1df1fa25406d4c63a660ac36e0e",
+  "geo.js": "0d6d709cbe59a19d85d6e560da3e775c926af5db445c1a7e95c2a2f82224a823",
+  "control.json": "7d200b88ce5fa1c72390d9550c545dae02c72cff913a44ab89eb73c00afd906c",
+  "viraje.js": "77ed2673ba98c2ef69312dc0ccd437e50752e28dbce293be281724dc3cb1e405",
+  "distancia.js": "f79f56db54ae716003ffe19fcde5892cb65afa1a180f62879869b7a123c9ce04",
+  "entrada": "dfe22eae138798de6c4776329d9cec9590fa03ad6bdf9a0c8c549af0e3aa6e1d",
+  "ramales": "b2ff754c0c7ef4e87da698f36f838e2b4447f7086b4e343b79d9f0ce6ff0310d",
+  "figuras.js": "37175cbb2305e87bc0605f1a12e439873a8ce79a088b0fe7f3c8fa2791d983bb",
+  "locomocion.js": "7c127245d5d60b42dd32dcb45205a89b7b4823778974304e93cbd57e9f8d1327",
+  "pisadas.js": "f5e26a14c642e8c344596d0b53e350a2a5705f8b9da29c59a016fd21a5b04d28",
+  "ramal.js": "c25d1113438bee3c7fbecd6883411a2cf140482b628645dab9cbb665c0c1520c",
+  "actuacion.js": "212853cc039ca8e9cc21780e3cf1fecd936b0b4973bef1acae04c76e2462a932",
+  "vestuario.js": "9e0822a35e802ad3d7ae33bc58609d64e46d90a08f73dc34289b5f4e7a204ce6",
+  "sonido.js": "db03f0494dae5e76b7e3df0f06f2c834d33b5146be8fae6000f73b5d1ebff670"
+ },
+ "registro": "1f37ae2f951606dae52f4efb6d88acc0879c499018e034948b8ca89c8d904678",
+ "pasos": 701,
+ "marcas": [
+  {
+   "accion": "tomar",
+   "paso": 169
+  },
+  {
+   "accion": "soltar",
+   "paso": 664
+  }
+ ],
+ "duracion_s": 11.68333,
+ "ligados": 495,
+ "elvira_m": 10.28323,
+ "mula_m": 4.15858,
+ "separacion_m": [
+  1.35894,
+  2.22557
+ ],
+ "giro_mula_grados": {
+  "desde": 170,
+  "hasta": 226,
+  "grados": 125.22394
+ },
+ "cambio_mayor_grados": 2.76968,
+ "salto_camara": [
+  173,
+  0.252
+ ],
+ "contactos_camara": 0,
+ "llamadas_a_pisada": {
+  "elvira": 31,
+  "mula": 44
+ },
+ "toma_Hz": 60,
+ "pantalla": [
+  414,
+  872
+ ],
+ "fotos": 495,
+ "extremo_flotando": [],
+ "sin_linea": [],
+ "sin_interprete": 6,
+ "sin_ramal": [
+  191,
+  192,
+  193,
+  194,
+  195,
+  196,
+  197,
+  227,
+  228,
+  229,
+  230,
+  231,
+  232,
+  233,
+  234,
+  235,
+  236,
+  237,
+  238,
+  299,
+  300
+ ],
+ "visibles": 0,
+ "proyeccion_414x872_px": [
+  0,
+  134,
+  524
+ ],
+ "distancia_a_mano_mm": 0,
+ "distancia_a_anilla_mm": 0
+}

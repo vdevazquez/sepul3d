@@ -47,7 +47,7 @@ strong{font-weight:600}b{font-weight:600}
 #position{background:#eff2ed;padding:12px;border-radius:3px}
 #position .em{color:var(--aqua)}
 #pos{font-family:ui-monospace,monospace;font-size:13px;margin:6px 0}
-#select,#portal{background:var(--paper);padding:9px;border:1px solid var(--line);width:100%;border-radius:3px;margin-top:9px}
+#select,#portal,#gallery{background:var(--paper);padding:9px;border:1px solid var(--line);width:100%;border-radius:3px;margin-top:9px}
 #card{font-size:13px}
 #detalle{padding:10px 12px 11px;background:#edf1e9;border-radius:4px}#detalle[hidden]{display:none}#detalle #situar{font-size:12px}#detalle p{font-size:12px}
 #detalle #portal{font-size:13px}
@@ -73,7 +73,7 @@ strong{font-weight:600}b{font-weight:600}
 #details{padding:22px;display:grid;align-content:center;gap:14px;font-size:13px;line-height:1.55}
 #details p{color:var(--muted)}
 #details .em{color:#96512d}
-#details label{display:flex;gap:7px;align-items:center}
+#details label:not([hidden]){display:flex;gap:7px;align-items:center}
 #details #camset{display:flex;gap:8px;flex-wrap:wrap}
 #datasheet{background:#eff2ed;padding:10px 12px;border-radius:3px;white-space:pre-line;font-size:12px}
 #exit{justify-self:end}
@@ -110,6 +110,8 @@ a{color:inherit}
 <section><div class="row"><h3>Frentes</h3><button class="underline" id="target">Enfocar</button></div>
 <select id="select" aria-label="Frente o parte catastral para consultar"></select>
 <div id="views"></div><div id="card"></div></section>
+<section><div class="row"><label for="gallery" class="em">Capturas de Blender</label><button class="underline" id="openGallery">Abrir</button></div>
+<select id="gallery"></select></section>
 <section><div class="em">Sobre el inventario</div><p id="audit"></p><p>Pulsa una arista para consultar su ficha. Desplaza el marcador inferior para ver la cota. El mapa se puede arrastrar y ampliar.</p><button id="foco5">Trigo 5 · cubierta</button> <button id="puerta">Azogue · paso</button> <button id="cruce">Cruce · clase 2 en cubierta</button></section>
 </aside></main>
 <dialog id="preview" aria-labelledby="pictureTitle">
@@ -118,7 +120,7 @@ a{color:inherit}
   <div class="em" id="partLabel"></div><h3 id="pictureTitle"></h3>
   <div id="camset"></div><div id="datasheet"></div>
   <label><input id="mark" type="checkbox" checked> Señalar el tramo</label>
-  <p id="probes"></p><p>El recuadro abarca las muestras visibles del plano de referencia. Puede haber relieves, huecos y voladizos. La captura es de Blender.</p>
+  <p id="probes"></p><p id="explain">El recuadro abarca las muestras visibles del plano de referencia. Puede haber relieves, huecos y voladizos. La captura es de Blender.</p>
   <div id="external"><a id="raw" target="_blank" rel="noopener">Ver PNG</a><a href="../../Docs/Fuentes.md">Fuentes y licencias</a><a href="Restitucion.html" id="check48">Comparar con la foto del Azogue</a></div>
   <button id="exit" autofocus>Cerrar</button>
  </div>
@@ -135,6 +137,8 @@ const cfg={
  Museo:['Museo','Santos Justo y Pastor','Extensión de control desde el final de la ruta blanca. La posición del hito de área difiere del frente candidato de la iglesia.','F0586-00-000']}
 let id='Inicio',trace=[],profile,route,selected,focus,cursor=0,cx,cy,scale=4,map,plot,mw,mh,pw,ph
 let currentCamera=0
+let galleryActive=false
+const catalog=Object.keys(data.camaras).sort((a,b)=>parseInt(a.slice(1))-parseInt(b.slice(1)))
 const f=(v,d=2)=>Number(v).toLocaleString('es-ES',{minimumFractionDigits:d,maximumFractionDigits:d,useGrouping:false})
 const pos=(x,y)=>[(x-cx)*scale+mw/2,(cy-y)*scale+mh/2]
 function canvas(el){const w=el.clientWidth,h=el.clientHeight,d=Math.min(devicePixelRatio,2);el.width=w*d;el.height=h*d;const c=el.getContext('2d');c.scale(d,d);return [c,w,h]}
@@ -198,16 +202,29 @@ function select(front){
   $('card').append(info)
  }
 }
-function preview(i){
- const k=selected[0],choices=data.vistas[k],modal=$('preview')
- currentCamera=(i+choices.length)%choices.length
- const [code,n,total,d,u,v,right,bottom]=choices[currentCamera]
+function preview(i,free=false){
+ const k=selected?.[0],choices=free?catalog:data.vistas[k],modal=$('preview')
+ galleryActive=free
+ const ordinal=(i+choices.length)%choices.length
+ if(!free)currentCamera=ordinal
+ const [code,n,total,d,u,v,right,bottom]=free?[choices[ordinal]]:choices[ordinal]
  const [label,x,y,z,focal,h]=data.camaras[code]
  $('pictureTitle').textContent=label
- $('partLabel').textContent='Ensayo · '+k
- $('check48').hidden=!k.startsWith('F0591')
- $('camset').replaceChildren()
- for(const [j,entry]of choices.entries()){
+ $('partLabel').textContent=free?'Vista '+(ordinal+1)+' de '+choices.length:'Ensayo · '+k
+ $('mark').parentNode.hidden=free
+ $('explain').hidden=free
+ $('area').hidden=free||!$('mark').checked
+ $('check48').hidden=free?code!=='C48':!k.startsWith('F0591')
+ const nav=$('camset'),anterior=[...nav.children].indexOf(document.activeElement)
+ nav.replaceChildren()
+ if(free){
+  $('gallery').value=code
+  for(const [d,label] of [[-1,'← Anterior'],[1,'Siguiente →']]){
+   const b=document.createElement('button')
+   b.textContent=label;b.onclick=()=>preview(ordinal+d,true)
+   $('camset').append(b)
+  }
+ }else for(const [j,entry]of choices.entries()){
   const b=document.createElement('button')
   b.textContent=entry[0];b.title=data.camaras[entry[0]][0];b.onclick=()=>preview(j)
   b.setAttribute('aria-current',String(j===currentCamera))
@@ -215,7 +232,7 @@ function preview(i){
   $('camset').append(b)
  }
  $('datasheet').textContent='E '+f(437250+x)+'   N '+f(4572050+y)+'\nAltitud '+f(900+z)+' m · ojo a '+f(h)+' m\nFocal '+f(focal,1)+' mm · sensor de 36 mm'
- $('probes').textContent=n+' de '+total+' puntos de ensayo en la vista. Distancia en planta al centro del tramo de '+f(d)+' m.'
+ $('probes').textContent=free?'Escena provisional de Blender. Las flechas cambian de cámara. Pulsa Esc para volver al atlas.':n+' de '+total+' puntos de ensayo en la vista. Distancia en planta al centro del tramo de '+f(d)+' m.'
  const url='Capturas/Piloto_'+code+'.png'
  $('raw').href=url
  modal.classList.toggle('portrait',code==='C48')
@@ -225,11 +242,15 @@ function preview(i){
  $('shot').onerror=()=>{$('frame').hidden=true;$('missing').hidden=false}
  $('shot').src=url
  const box=$('area')
+ if(!free){
  box.style.left=100*(u-.016)+'%'
  box.style.top=100*(v-.018)+'%'
  box.style.width=100*(right-u+.032)+'%'
  box.style.height=100*(bottom-v+.036)+'%'
+ }
  if(!modal.open)modal.showModal()
+ // Si el cambio sustituye el botón que tenía el foco, conservar las flechas en el diálogo.
+ if(anterior>=0)nav.children[free?anterior:ordinal]?.focus({preventScroll:true})
  modal.scrollTop=0
  mapView()
 }
@@ -237,7 +258,9 @@ $('mark').onchange=()=>{$('area').hidden=!$('mark').checked}
 $('exit').onclick=()=>$('preview').close()
 $('preview').onkeydown=e=>{
  if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
-  e.preventDefault();preview(currentCamera+(e.key==='ArrowRight'?1:-1))
+  e.preventDefault()
+  const step=e.key==='ArrowRight'?1:-1
+  preview((galleryActive?$('gallery').selectedIndex:currentCamera)+step,galleryActive)
  }
 }
 function setRoute(k){
@@ -580,6 +603,9 @@ for(let key of Object.keys(cfg)){
  const b=document.createElement('button');b.textContent=cfg[key][0];b.onclick=()=>setRoute(key);b.dataset.key=key;$('routes').appendChild(b)
 }
 data.segments.sort((a,b)=>a[4].localeCompare(b[4])||a[0].localeCompare(b[0]))
+for(const k of catalog)$('gallery').add(new Option(data.camaras[k][0],k))
+$('gallery').value='C100'
+$('openGallery').onclick=()=>preview($('gallery').selectedIndex,true)
 for(let row of data.segments)$('select').add(new Option(row[0]+'  ·  '+row[2],row[0]))
 $('select').onchange=e=>{select(data.segments.find(r=>r[0]===e.target.value));$('target').click()}
 for(const [i,q] of data.portales.entries())$('portal').add(new Option(q.via+' '+q.numero,i))

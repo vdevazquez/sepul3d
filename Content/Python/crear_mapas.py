@@ -164,7 +164,7 @@ def tejido():
         raise RuntimeError('No se pudo guardar el material de tejidos')
 
 def textura_local(nombre,compresion,srgb,repetir=True):
-    """Importa una sola vez. T01 y Barbacana conservan los bordes de sus atlas rectangulares."""
+    """Importa una sola vez. Los atlas sin repetición conservan la muestra del borde."""
     carpeta='/Game/Materiales'
     ruta=carpeta+'/'+nombre
     if biblioteca.does_asset_exist(ruta):
@@ -215,17 +215,19 @@ def coordenada_precisa(m,nombre,base,relieve,x):
 def pavimento(sector):
     """Cada paño tiene su propia normal, derivada con el módulo métrico de su aparejo."""
     carpeta='/Game/Materiales'
-    atlas=sector in ('T01','ES01')
-    nombres={'BA01':'M_Calzada','LF02':'M_Tono_LF02','ES01':'M_Canal_ES01','T01':'M_Losas_T01'}
+    atlas=sector in ('T01','T02','ES01')
+    nombres={'BA01':'M_Calzada','LF02':'M_Tono_LF02','ES01':'M_Canal_ES01','T01':'M_Losas_T01',
+             'T02':'M_Losas_T02','Hiladas':'M_Adoquin_BA01'}
     nombre=nombres.get(sector,'M_Adoquin_'+sector)
     if biblioteca.does_asset_exist(carpeta+'/'+nombre):
         return
-    c='T_Canal' if sector=='ES01' else 'T_Trigo' if atlas else 'T_Adoquin'
+    c={'T01':'T_Trigo','T02':'T_Carcel','ES01':'T_Canal'}.get(sector,'T_Adoquin')
     n=c+'_N' if atlas else 'T_Adoquin_'+sector+'_N'
     if sector in ('Losa','Azogue','Plaza'):
         c,n='T_'+sector,'T_'+sector+'_N'
     if sector=='LF02':c,n='T_Tono','T_Tono_N'
     if sector=='BA01':c,n='T_Calzada','T_Calzada_N'
+    if sector=='Hiladas':c,n='T_Barbacana','T_Barbacana_N'
     color=textura_local(c,unreal.TextureCompressionSettings.TC_DEFAULT,True,not atlas)
     normal=textura_local(n,unreal.TextureCompressionSettings.TC_NORMALMAP,False,not atlas)
     m,nuevo=crear(nombre,carpeta,unreal.Material,unreal.MaterialFactoryNew())
@@ -243,7 +245,7 @@ def pavimento(sector):
     conexiones=((base,'RGB',unreal.MaterialProperty.MP_BASE_COLOR),
                 (base,'A',unreal.MaterialProperty.MP_ROUGHNESS),
                 (relieve,'RGB',unreal.MaterialProperty.MP_NORMAL))
-    if sector in ('LF02','BA01'):
+    if sector in ('LF02','BA01','Hiladas'):
         # Mezcla opaca sobre la misma rasante que emplea ACalle::Tinte.
         # El alfa de vértice suaviza también el relieve y la rugosidad.
         def nodo_mezcla(clase,x,y):
@@ -284,7 +286,7 @@ def caliza(tipo='Caliza'):
     nombre='M_'+tipo
     if biblioteca.does_asset_exist(carpeta+'/'+nombre):
         return
-    repetir=True
+    repetir=tipo!='Regidor'
     jardin=tipo=='Jardin'
     compresion=unreal.TextureCompressionSettings.TC_DEFAULT if jardin else unreal.TextureCompressionSettings.TC_MASKS
     texturas=[textura_local('T_'+tipo,compresion,jardin,repetir),
@@ -382,12 +384,12 @@ def preparar_mapas(clase_modo):
 
 preparar_material(True)
 preparar_material(False)
-for tipo_piedra in ('Caliza','Enrasada','Muro','Jardin'):
+for tipo_piedra in ('Caliza','Enrasada','Muro','Jardin','Regidor','Torreones'):
     try:
         caliza(tipo_piedra)
     except Exception as error:
         unreal.log_warning('Piedra '+tipo_piedra+' sin preparar. Se conserva el color de vértice. '+str(error))
-for sector_plaza in ('P01','P05','T01','ES01','Losa','Azogue','Plaza','LF02','BA01'):
+for sector_plaza in ('P01','P05','T01','T02','ES01','Losa','Azogue','Plaza','LF02','BA01','Hiladas'):
     try:
         pavimento(sector_plaza)
     except Exception as error:

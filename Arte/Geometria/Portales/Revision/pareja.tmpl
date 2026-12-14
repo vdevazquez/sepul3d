@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITULO__ · Sepúlveda</title>
+<style>
+:root{color-scheme:dark;--fondo:#171b1e;--arcilla:#f0c68d;--gris:#b9c7c9;--borde:#49545a;--blanco:#f7f2e8}
+*{box-sizing:border-box}body{margin:auto;padding:1rem clamp(.7rem,3vw,2.25rem);max-width:1510px;font:16px/1.46 system-ui,sans-serif;background:var(--fondo);color:var(--blanco)}
+a{color:var(--arcilla);text-decoration-thickness:.07em;text-underline-offset:.19em}header,nav,#mandos,footer{display:flex;gap:.55rem;align-items:center;flex-wrap:wrap}header{justify-content:space-between;padding:.4rem 0 .55rem;border-bottom:1px solid var(--borde);font-size:.88rem}
+small{color:var(--arcilla);text-transform:uppercase;letter-spacing:.15em;font-size:.76rem}h1{font:clamp(1.65rem,4.2vw,2.8rem)/1.12 Georgia,serif;margin:.85rem 0 .38rem}#intro{margin:.24rem 0 .75rem;max-width:94ch;color:var(--gris)}nav{margin:.42rem 0}
+button{background:transparent;color:var(--blanco);border:1px solid var(--borde);border-radius:5px;font:inherit;padding:.35rem .8rem;cursor:pointer}button[aria-pressed=true]{background:var(--arcilla);color:#171b1e;border-color:var(--arcilla)}button:hover,button:focus-visible,a:focus-visible{outline:2px solid #f7f2e8;outline-offset:2px}
+#mandos{border-top:1px solid var(--borde);padding:.5rem 0;margin-top:.65rem}input[type=range]{accent-color:var(--arcilla);min-width:110px;max-width:17rem;width:35vw}input:disabled{opacity:.4}input[type=checkbox]{accent-color:var(--arcilla)}label{font-size:.93rem}details{max-width:90ch;margin:1.1rem auto 0;color:var(--gris)}summary{cursor:pointer;color:var(--blanco)}#teclas{display:flex;gap:.22rem}#teclas button{padding:.32rem .62rem;font-size:.86rem}#teclas[hidden]{display:none}#foto{display:flex;justify-content:center;margin:.14rem auto;position:relative;max-width:100%}#lienzo{display:grid;grid-template-areas:"m";position:relative;background:#101316;isolation:isolate;max-width:100%;touch-action:pan-y}figure{margin:0;position:relative;min-width:0;grid-area:m}
+figcaption{position:absolute;bottom:.15rem;left:.15rem;color:white;background:#152027db;padding:.21rem .5rem;border-radius:3px;font-size:.87rem;max-width:calc(100% - .3rem);pointer-events:none}#der figcaption{left:auto;right:.15rem}#lienzo img{display:block;width:100%;height:100%;object-fit:contain;user-select:none;pointer-events:none}
+#izq{z-index:2;clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+#lienzo::after{content:'';position:absolute;z-index:4;left:var(--p);top:0;bottom:0;width:1px;background:var(--arcilla);box-shadow:1px 0 #06171c;pointer-events:none}
+#lienzo.doble{grid-template-areas:"m n";grid-template-columns:1fr 1fr;gap:4px}#lienzo.doble #der{grid-area:n}#lienzo.doble #izq{clip-path:none}#lienzo.doble::after{display:none}#comentario{margin:.6rem auto 0;max-width:100ch;color:var(--gris)}#dato{color:var(--arcilla);font-variant-numeric:tabular-nums;text-align:center;font-size:.94rem;margin:.5rem 0}footer{font-size:.88rem;color:var(--gris);justify-content:space-between;margin-top:1.1rem;padding:.55rem 0;border-top:1px solid var(--borde)}footer span{max-width:98ch}
+@media(max-width:640px){body{font-size:14px;padding-top:.45rem}header{font-size:.77rem}h1{margin-top:.45rem}#mandos{margin-top:.3rem;row-gap:.3rem}button{padding:.33rem .5rem}figcaption{font-size:.76rem}#mandos{column-gap:.42rem}#lienzo.doble{grid-template-areas:"m" "n";grid-template-columns:1fr;grid-template-rows:1fr 1fr}small{letter-spacing:.085em}#intro{line-height:1.37}}
+</style></head>
+<body>
+<header><small>Sepúlveda · Archivo de fachadas</small><a href="LEEME.md">Método y fuentes</a></header>
+<main><h1>__TITULO__</h1><p id="intro">__INTRO__</p>
+<nav id="anio" aria-label="Año de la posición"></nav>
+<nav id="vistas" aria-label="Encuadre"></nav>
+<div id="mandos"><label for="corte">Antes y después</label><input id="corte" type="range" min="0" max="100" value="50" aria-label="División entre vistas"><div id="teclas" role="group" aria-label="Mostrar vistas por separado"><button type="button" aria-label="Primera imagen" title="Mostrar solo la primera imagen">A</button><button type="button" aria-label="Mitad y mitad" title="Comparar por el centro">A / B</button><button type="button" aria-label="Segunda imagen" title="Mostrar solo la segunda imagen">B</button></div><label><input id="ambas" type="checkbox"> Ver las dos completas</label></div>
+<div id="foto"><div id="lienzo" style="--p:50%">
+<figure id="der"><img alt=""><figcaption></figcaption></figure>
+<figure id="izq"><img alt=""><figcaption></figcaption></figure>
+</div></div>
+<section aria-live="polite"><p id="dato"></p><p id="comentario"></p></section>
+</main>
+<footer><span id="credito"></span><a href="__RUTA__">Abrir resultados</a></footer>
+<script>
+const grupos=__PARES__;
+const e=id=>document.getElementById(id),c=e('corte'),m=e('lienzo'),d=e('ambas');
+let g=0,k=0;
+function botones(campo,etiquetas,activo,accion){
+ const dest=e(campo);dest.replaceChildren();
+ etiquetas.forEach((texto,i)=>{const b=document.createElement('button');b.type='button';b.textContent=texto;b.setAttribute('aria-pressed',String(activo===i));b.onclick=()=>{accion(i);dest.children[i].focus({preventScroll:true})};dest.appendChild(b)});
+}
+function ancho(){
+ const fil=grupos[g].pares[k], ap=fil.w/fil.h, col=d.checked&&innerWidth>640;
+ m.classList.toggle('doble',d.checked);
+ const top=e('foto').getBoundingClientRect().top+scrollY;
+ const disponible=Math.max(330,innerHeight-top-21);
+ const ancho=Math.max(260,Math.floor(Math.min(disponible,innerHeight*.8)*ap));
+ m.style.width=Math.min(e('foto').clientWidth,col?2*ancho+4:ancho)+'px';
+ c.disabled=d.checked;e('teclas').hidden=d.checked;
+}
+function ver(){
+ const gp=grupos[g],fila=gp.pares[k];
+ if(grupos.length>1)botones('anio',grupos.map(v=>v.nombre),g,i=>{const slug=gp.pares[k].modo;g=i;k=Math.max(0,grupos[g].pares.findIndex(v=>v.modo===slug));ver()});
+ botones('vistas',gp.pares.map(v=>v.etiqueta),k,i=>{k=i;ver()});
+ for(const lado of ['izq','der']){
+  const img=e(lado).querySelector('img'),fig=e(lado).querySelector('figcaption'),ref=fila[lado];
+  img.src=ref[0];img.alt=ref[1]+' · '+fila.etiqueta;img.width=fila.w;img.height=fila.h;fig.textContent=(lado==='izq'?'A · ':'B · ')+ref[1];
+ }
+ e('dato').textContent=fila.dato;e('comentario').textContent=fila.comentario;e('credito').innerHTML=gp.credito;
+ ancho()
+}
+function mover(x){const r=m.getBoundingClientRect();c.value=Math.round((x-r.left)*100/r.width);c.oninput()}
+c.oninput=()=>{
+ m.style.setProperty('--p',c.value+'%');
+ c.setAttribute('aria-valuetext','A '+c.value+' por ciento, B '+(100-c.value)+' por ciento');
+ Array.from(e('teclas').children).forEach((el,i)=>el.setAttribute('aria-pressed',String(+c.value===100-i*50)));
+};
+Array.from(e('teclas').children).forEach((el,i)=>el.onclick=()=>{c.value=100-i*50;c.oninput()});
+c.oninput();
+m.onpointerdown=q=>{if(d.checked||!q.isPrimary)return;m.setPointerCapture(q.pointerId);mover(q.clientX)};
+m.onpointermove=q=>{if(!d.checked&&m.hasPointerCapture(q.pointerId))mover(q.clientX)};
+d.onchange=ancho;addEventListener('resize',ancho);ver();
+</script></body></html>

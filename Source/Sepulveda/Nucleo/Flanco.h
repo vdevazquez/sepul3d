@@ -15,7 +15,7 @@ namespace SepGeo
         {
             Posicion A{},B{};
             int Modo=0; // -1 referencia, 0 común, 1 laboratorio
-            double Inferior=-1.e7;
+            double Inferior=-1.e7,Superior=1.e7;
         };
         struct Limite
         {
@@ -52,13 +52,13 @@ namespace SepGeo
         void Enser(const HuellaMueble& H)
         {
             for (int I=0;I<H.Cantidad;++I)
-                Incluir({H.Vertices[I],H.Vertices[(I+1)%H.Cantidad],1,H.Z0});
+                Incluir({H.Vertices[I],H.Vertices[(I+1)%H.Cantidad],1,H.Z0,H.Z1});
         }
 
         // Punto más cercano entre dos segmentos. Los extremos solos perderían
         // el cruce de dos aristas en la esquina de un edificio.
         template<typename F>
-        Limite Tramo(EjeAnimal V,double Extra,bool Laboratorio,F Altura) const
+        Limite Tramo(EjeAnimal V,double Extra,bool Laboratorio,F Altura,double Vista=-1.e7) const
         {
             const auto A=V.Proximal,B=V.Distal;
             const int Indice=1000*Celda(.5*(A.X+B.X))+Celda(.5*(A.Y+B.Y));
@@ -80,7 +80,8 @@ namespace SepGeo
                     std::min(T.A.Y,T.B.Y)>Y1 || std::max(T.A.Y,T.B.Y)<Y0) continue;
                 if (T.Inferior>-1.e6)
                 {
-                    if (Techo< -1.e6) Techo=std::max(Altura(A),Altura(B))+184.;
+                    if (Vista> -1.e6 && Vista>T.Superior+13.) continue;
+                    if (Techo< -1.e6) Techo=Vista> -1.e6?Vista+19.:std::max(Altura(A),Altura(B))+184.;
                     if (Techo<T.Inferior) continue;
                 }
                 const double X=T.B.X-T.A.X,Y=T.B.Y-T.A.Y;

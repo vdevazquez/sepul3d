@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sepúlveda · El Salvador · Estudio de la escalera alta</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--hueso:#faf5e8;--arena:#e7cca2;--cobre:#e89b61;--piedra:#afc2bd;--sombra:#142322;--borde:#425953;font:15px/1.45 system-ui,sans-serif}
+body{margin:0;color:var(--hueso);background:var(--sombra)}
+h1,h2,p{margin:0}
+header,footer,.fila,.avance,#botones{display:flex;align-items:center;gap:14px}
+header,footer{justify-content:space-between}
+header{margin-bottom:15px}
+.marca{display:flex;align-items:center;gap:17px}
+.marca svg{color:var(--cobre)}
+main{max-width:1760px;margin:auto;padding:21px clamp(12px,3vw,54px) 12px}
+h1{font:400 clamp(22px,2.4vw,36px)/1.15 Georgia,serif;letter-spacing:-.02em}
+sub,.marca strong,.ficha{font:600 .72rem/1.7 system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--arena)}
+.marca strong{font-size:.77rem}
+button,select{font:inherit;color:inherit;cursor:pointer;background:#233835;border:1px solid var(--borde);border-radius:4px;padding:8px 13px;white-space:nowrap;line-height:1.32}
+button:hover,select:hover{border-color:var(--arena)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--cobre);outline-offset:3px}
+button[aria-pressed=true]{background:var(--arena);color:#1d302d;border-color:var(--arena);font-weight:650}
+#panel{display:grid;grid-template-columns:minmax(0,1fr) clamp(254px,22vw,348px);gap:clamp(16px,2.2vw,34px);align-items:start}
+#plano{position:relative;background:#0d1919;min-height:274px;height:clamp(400px,calc(100dvh - 220px),950px);display:flex;align-items:center;justify-content:center;overflow:hidden}
+#view{display:block;max-height:100%;max-width:100%}
+#tapa{position:absolute;background:linear-gradient(180deg,#203632,#101e1c);inset:0;display:grid;align-content:center;justify-content:center;text-align:center;padding:24px}
+#estado{font:400 1.6rem/1.35 Georgia,serif;margin:8px auto;max-width:32rem}
+#tituloVista{position:absolute;left:15px;bottom:15px;background:#102121dc;border-left:3px solid var(--cobre);font-size:.8rem;padding:6px 11px;letter-spacing:.035em}
+#panelVista{display:flex;flex-direction:column;gap:12px}
+.fija{color:var(--piedra);font-size:.9rem}
+.datos{border-top:1px solid var(--borde);padding-top:12px}
+#medidas{display:grid;grid-template-columns:repeat(2,1fr);margin:7px 0;gap:12px}
+#medidas div{padding:9px 10px 12px;background:#1f3430;border-top:2px solid #759b8b}
+#medidas p{font:400 clamp(20px,1.8vw,26px)/1.25 Georgia,serif;font-variant-numeric:tabular-nums;color:#f8efdc}
+#medidas small{font-size:.8rem;color:var(--piedra)}
+input{accent-color:var(--cobre)}
+input[type=checkbox]{width:17px;height:17px;margin:0 10px 0 0}
+input[type=range]{width:100%;margin:0}
+#capas label,.ajustes label{display:flex;align-items:center;min-height:28px;cursor:pointer;font-size:.92rem}
+.ajustes{display:flex;gap:5px 16px;flex-wrap:wrap}
+#botones{display:grid;grid-template-columns:auto 1fr 1fr 1fr;gap:5px}
+#botones button{padding:9px 10px}
+#avance{border-top:1px solid var(--borde);padding-top:8px;margin-top:8px}
+#controles{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.avance{flex:1;min-width:175px}
+#impulso{min-width:102px}
+#altura{color:var(--arena);font:500 .9rem/1.3 system-ui,sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+#elegir{width:100%;margin-top:5px}
+#envolver{width:100%;text-align:left;color:var(--arena);background:transparent}
+#enlace{position:relative;font-size:.83rem;color:var(--piedra);margin-top:6px}
+#resumen{font-size:.9rem}
+#ayuda{font-size:.85rem}
+#visor:fullscreen{background:#0d1919;display:grid;grid-template-rows:minmax(0,1fr) auto;padding-bottom:8px}
+#visor:fullscreen #plano{height:100%;min-height:0}
+#visor:fullscreen #avance{margin:12px 20px 4px}
+footer{flex-wrap:wrap;margin-top:12px;padding-top:10px;border-top:1px solid var(--borde);font-size:.80rem;color:var(--piedra)}
+footer button{padding:5px 10px}
+dialog{max-width:min(42rem,92vw);max-height:85dvh;border:1px solid var(--borde);padding:24px;background:#1b302c;color:var(--hueso)}
+dialog::backdrop{background:#091210bb}
+dialog p,dialog ul{font-size:.92rem;margin:14px 0}
+h2{font:400 1.62rem/1.25 Georgia,serif}
+a{color:var(--arena)}
+pre{white-space:pre-wrap;font-size:.8rem;color:var(--piedra)}
+[hidden]{display:none!important}
+@media(max-width:860px){
+ #panel{grid-template-columns:1fr}
+ #plano{height:min(61dvh,59vw);min-height:205px}
+ #panelVista{display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:12px}
+ header{margin-bottom:10px}
+ .marca svg{display:none}
+ .ajustes{gap:4px}
+ #medidas{gap:5px}
+ #enlace{font-size:.77rem}
+}
+@media(max-width:560px){
+ :root{font-size:14px}
+ #panelVista{display:flex}
+ #panelVista>*{width:100%}
+ header{align-items:flex-end}
+ .marca strong{font-size:.65rem}
+ button,select{padding:8px}
+ #ayuda{white-space:normal;max-width:86px}
+ #controles{gap:7px}
+ #impulso{min-width:88px}
+ #tituloVista{bottom:8px;left:8px}
+ #avance .avance{flex-basis:100%}
+}
+</style>
+<main>
+<header>
+ <div class="marca">
+  <svg width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M2 41h9v-7h9v-7h9v-7h9v-7h8M2 47l44-34M8 28V12l12-5v12M14 22V10M32 13V4l8 3v3"/></svg>
+  <div><strong>Sepúlveda &nbsp; / &nbsp; Subida El Salvador</strong><h1>La escalera del atrio</h1></div>
+ </div>
+ <button id="ayuda">Guía y fuentes</button>
+</header>
+<section id="panel" aria-label="Comparador tridimensional">
+ <div id="visor">
+  <div id="plano">
+   <canvas id="view" aria-label="Modelo tridimensional de El Salvador"></canvas>
+   <div id="tituloVista"></div>
+   <div id="tapa" role="status"><div class="ficha">EL SALVADOR · ESTUDIO EN THREE.JS</div><div id="estado">Preparando el relieve y la iglesia…</div><div id="detalle" class="fija">Los modelos están dentro del archivo.</div></div>
+  </div>
+  <div id="avance">
+   <div id="controles">
+    <button id="impulso">Ver pasos</button>
+    <button id="cambiar">Bajar</button>
+    <div class="avance">
+     <input type="range" id="paso" aria-label="Posición en la escalera" min="0" max="1000" value="500">
+     <output id="altura">Eje 89,66 m</output>
+    </div>
+    <button id="grande" aria-label="Pantalla completa" title="Pantalla completa">⛶</button>
+   </div>
+   <div id="enlace">Desliza para ver el apoyo de Elvira en la zona central. Con la barra espaciadora se inicia o pausa la marcha.</div>
+  </div>
+ </div>
+ <section id="panelVista" aria-label="Controles del estudio">
+  <div>
+   <label class="ficha" for="elegir">Posición de la cámara</label>
+   <select id="elegir">
+    <option value="R01">Al pie del tramo recto</option>
+    <option value="C106">Subida desde el murete</option>
+    <option value="R02">Junto al pretil izquierdo</option>
+    <option value="R03">Atrio y coronación</option>
+    <option value="R04">Costado del jardín</option>
+    <option value="K30">Óptica de 2002 · Pelayo2</option>
+    <option value="K04">Óptica de 2010 · Wamba Wambez</option>
+    <option value="P1">Apoyos · perfil de Elvira</option>
+    <option value="P2">Apoyos · vista posterior</option>
+   </select>
+   <p class="fija" id="vistaNota"></p>
+  </div>
+  <div>
+   <p class="ficha" id="etiquetaSerie">Número de módulos en prueba</p>
+   <div id="botones" role="group" aria-labelledby="etiquetaSerie">
+    <button data-n="0">Base</button><button data-n="9">9</button><button data-n="10" aria-pressed="true">10</button><button data-n="11">11</button>
+   </div>
+   <div id="medidas">
+    <div><small>Huella</small><p id="huella"></p></div>
+    <div><small>Contrahuella</small><p id="tabica"></p></div>
+   </div>
+   <p id="resumen"></p>
+  </div>
+  <div class="datos" id="capas">
+   <span class="ficha">Elementos en estudio</span>
+   <label><input id="pretil" type="checkbox" checked>Pretil derecho parcial</label>
+   <label><input id="muro" type="checkbox" checked>Terraza y suelo del jardín</label>
+   <label><input id="pico" type="checkbox" checked>Remate posible</label>
+   <div class="ajustes">
+    <label><input id="arboles" type="checkbox" checked>Arbolado</label>
+    <label><input id="sombras" type="checkbox" checked>Sombras</label>
+   </div>
+  </div>
+  <div class="datos">
+   <span class="ficha">Recuento sin verificar</span>
+   <p class="fija">Dos vuelos permiten medir la pendiente. Las fotos dejan dudas en el primer canto y el último. Las tres soluciones usan el mismo desnivel de 2,00 m.</p>
+  </div>
+ </section>
+</section>
+<footer>
+ <span>Estudio separado del juego &nbsp;·&nbsp; ETRS89 / UTM 30N &nbsp;·&nbsp; PNOA, ITACyL, D. G. del Catastro y © <a target="_blank" rel="noopener" href="https://www.openstreetmap.org/copyright">colaboradores de OpenStreetMap</a></span>
+ <button id="reset">Restablecer vista</button>
+</footer>
+</main>
+<dialog id="guia">
+ <header><h2>Cómo leer el ensayo</h2><form method="dialog"><button>Cerrar</button></form></header>
+ <p>La cota de la cámara al pie del tramo recto se sitúa a 1,65 m del suelo del prototipo. Las vistas del atrio y el jardín son puestos técnicos. La toma desde el jardín se eleva 4,25 m para ver el paño entre las copas. Una vista no acredita que el punto sea accesible.</p>
+ <ul>
+  <li><b>Base</b> recupera la superficie continua del juego de referencia. Los botones <b>9, 10, 11</b> muestran distintas divisiones métricas. Con <b>B</b> alternas la base y el último ensayo. Las teclas <b>1, 2, 3</b> eligen una hipótesis.</li>
+  <li><b>Ver pasos</b> muestra la marcha longitudinal a 0,76 m/s. La posición del control indica distancia horizontal sobre el eje desde el Teatro. Puedes arrastrarlo, usar las flechas o pulsar <b>Espacio</b>. Para estudiar el pie que desciende, elige <b>Bajar</b>.</li>
+  <li>El ensayo de apoyo se limita al tramo central, sin giros ni cambios de carga. El avance se ralentiza si el equipo no alcanza la cadencia. El resultado depende del número de gradas que selecciones.</li>
+  <li>El pretil derecho se detiene en los últimos puntos disponibles. La línea de la terraza se interpreta a partir de los dos vuelos. El remate redondo tiene un único retorno compatible. El arbolado es una aproximación. La textura y el despiece son interpretaciones.</li>
+  <li>Las vistas de 2002 y 2010 reproducen la perspectiva estimada sin distorsión radial. Los cálculos de medida sí incluyen esa corrección. La cámara, la vegetación y el escenario actual difieren de las fotos.</li>
+ </ul>
+ <p>El estudio funciona en el dispositivo y no modifica las partidas ni el proyecto. El archivo requiere WebGL 2.</p>
+ <h2>Fuentes</h2>
+ <p>Perspectivas obtenidas de las fotografías de Wikimedia Commons &nbsp;·&nbsp; <!--FOTOGRAFIAS--> &nbsp;·&nbsp; <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>. Las medidas y observaciones derivadas se comparten bajo <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. El visor no contiene las fotografías.</p>
+ <p>Obra derivada de PNOA MA 2023, MDT05, LiDAR-PNOA-cob3 2022–2025 y LiDAR-PNOA-cob2 2017, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, scne.es. © Junta de Castilla y León / ITACyL. Cartografía disponible gratuitamente en www.jcyl.es. Dirección General del Catastro, INSPIRE 40227, producto derivado sin carácter oficial. © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">colaboradores de OpenStreetMap</a> · ODbL 1.0. El recorte de datos de calle acompaña al juego.</p>
+ <details><summary>Licencias de Three.js y fzstd</summary><pre><!--LICENCIAS--></pre></details>
+</dialog>
+<script>
+window.fallo=function(e){
+ const s=document.getElementById('tapa');s.hidden=false
+ document.getElementById('estado').textContent='No se pudo mostrar el estudio'
+ document.getElementById('detalle').textContent=String(e).slice(0,250)
+ window.errorVisor=String(e)
+}
+window.addEventListener('error',e=>fallo(e.message))
+window.addEventListener('unhandledrejection',e=>fallo(e.reason))
+</script>
+<script>/*VISOR*/</script>
+</html>
+

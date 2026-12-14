@@ -9,7 +9,7 @@ datos=root/'Content'/'Datos'
 def leer(p): return json.loads(p.read_text(encoding="utf-8"))
 def claves(texto,grupo):
     return re.findall('"([A-Za-z0-9]+)"',texto.split(grupo+'[] = {')[1].split('};')[0])
-for f in ['mision.json','lugares.json','control.json','cotasVuelo.json']:
+for f in ['mision.json','voces.json','lugares.json','control.json','cotasVuelo.json']:
     assert leer(datos/f)==leer(root/'PrototipoWeb'/f),f
 vuelo=leer(datos/'objetos_pnoa.json')
 assert vuelo==leer(root/'Arte'/'Geometria'/'objetos_pnoa.json')
@@ -71,7 +71,7 @@ print('16 OK  Sintaxis Python de conversores, pruebas y generación de mapas. AP
 fuente='\n'.join(f.read_text(encoding="utf-8") for f in (root/'Source'/'Sepulveda').glob('*.cpp'))
 archivos=set(re.findall(r'(?:RutaDatos|LeerJSON)\(TEXT\("([A-Za-z0-9_]+\.(?:json|spl))"\)',fuente))
 assert archivos and all((datos/f).is_file() and (datos/f).stat().st_size>0 for f in archivos)
-assert archivos==set('Maqueta.spl Borde.spl Fauna.spl Hilos.spl Camaras.spl Recorte.spl Suelo2025.spl Puntos.spl Ensayos.spl Figuras.spl Movimientos.spl Sustituidas.json firmes.json objetos_pnoa.json cotasVuelo.json mobiliario_museo.json mobiliario_trigo.json mobiliario_lotes.json mision.json control.json lugares.json EjesOSM.json PasoAzogue.json'.split()),archivos
+assert archivos==set('Maqueta.spl Borde.spl Fauna.spl Hilos.spl Camaras.spl Recorte.spl Suelo2025.spl Puntos.spl Ensayos.spl Figuras.spl Movimientos.spl Sustituidas.json firmes.json objetos_pnoa.json cotasVuelo.json mobiliario_museo.json mobiliario_trigo.json mobiliario_lotes.json mision.json voces.json control.json lugares.json EjesOSM.json PasoAzogue.json'.split()),archivos
 assert not any(f in fuente for f in ['PrototipoWeb','Arte/Geometria','BaseOriginal','FPlatformProcess::CreateProc',
                                      'FPlatformProcess::LaunchURL','WebBrowser'])
 img=set(re.findall(r'"(Ms158_[0-9]{2}[vr]\.jpg)"',(root/'Source/Sepulveda/Nucleo/Pasajes.inl').read_text(encoding="utf-8")))

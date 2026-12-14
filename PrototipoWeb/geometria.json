@@ -8,10 +8,10 @@
   },
   {
     "archivo": "Alfonso_ensayo.glb",
-    "original": 3471716,
-    "comprimido": 241553,
+    "original": 3745752,
+    "comprimido": 249677,
     "algoritmo": "Zstandard 17",
-    "sha256": "233ce3c5d7a56c432ddc18c6283cf012eb6f87b93300fdc2609feaba6927b047"
+    "sha256": "dfb48e5dcaae46e859780b20003c5aeb79664282cc8e1627adb4df9515c5104a"
   },
   {
     "archivo": "Azogue_ensayo.glb",
@@ -50,10 +50,17 @@
   },
   {
     "archivo": "Castillo_ensayo.glb",
-    "original": 5838176,
-    "comprimido": 599961,
+    "original": 6647228,
+    "comprimido": 725237,
     "algoritmo": "Zstandard 17",
-    "sha256": "9c926dcf2110e9f785a242827404c812ed8234838b48b14817bbc726d9a1f93a"
+    "sha256": "7644ced57e8a5a1f8d5e7c877b3fc03379b26c2bc6f477c97d87454350d8069a"
+  },
+  {
+    "archivo": "Castron_ensayo.glb",
+    "original": 6272328,
+    "comprimido": 290497,
+    "algoritmo": "Zstandard 17",
+    "sha256": "532677c23874bac73cb1231b3c77c4255db7a19f4039ac2b6104a183a5adcf7c"
   },
   {
     "archivo": "Cierre_ensayo.glb",
@@ -75,6 +82,20 @@
     "comprimido": 186135,
     "algoritmo": "Zstandard 17",
     "sha256": "2e40b3be7f7e3bd2f8699406fd7a489e4d5dc24319ff62805598cacab131d58a"
+  },
+  {
+    "archivo": "Cubierta571_ensayo.glb",
+    "original": 538464,
+    "comprimido": 47714,
+    "algoritmo": "Zstandard 17",
+    "sha256": "d31bfbf753ee64a283d947f49bcf4c60d104c65e7a4afff75f6c88f8ff6b39df"
+  },
+  {
+    "archivo": "Curva_ensayo.glb",
+    "original": 28756,
+    "comprimido": 8297,
+    "algoritmo": "Zstandard 17",
+    "sha256": "3abf62f6dcdd7fe06c66753fe55927ccc531150429437fd71b0290a0ba87aeec"
   },
   {
     "archivo": "Encuentro_ensayo.glb",
@@ -119,11 +140,25 @@
     "sha256": "2b19f1bd1fd6d54d53f855212ec708b26444066a32ce2141aff99c22ae2222af"
   },
   {
+    "archivo": "Fernan12_ensayo.glb",
+    "original": 219036,
+    "comprimido": 12635,
+    "algoritmo": "Zstandard 17",
+    "sha256": "bcded17e02d349bad35fc175fe992d5182cd445c5b35a81361618eedb1c0661a"
+  },
+  {
     "archivo": "Fernan5_ensayo.glb",
     "original": 1432724,
     "comprimido": 76643,
     "algoritmo": "Zstandard 17",
     "sha256": "47150d15a491e24044ec487e709bc609a6c7388228670b956930d0f09a1e79f8"
+  },
+  {
+    "archivo": "Figon_ensayo.glb",
+    "original": 2364640,
+    "comprimido": 94073,
+    "algoritmo": "Zstandard 17",
+    "sha256": "a2a5847cee5d869278e716e62520162b771857eb441790402f812c4cf7cb2527"
   },
   {
     "archivo": "Fondo_ensayo.glb",
@@ -152,6 +187,13 @@
     "comprimido": 2566,
     "algoritmo": "Zstandard 17",
     "sha256": "a77fa5a8f120a11e8b416a9819ddecd090cd87a5b83b26afdf3b4449f2b2fc93"
+  },
+  {
+    "archivo": "Margen_ensayo.glb",
+    "original": 1121424,
+    "comprimido": 107333,
+    "algoritmo": "Zstandard 17",
+    "sha256": "dbd8ad3c9767a36fd407bad5d905019dde36e8e0fd06c2999adb1b3dfd3c631b"
   },
   {
     "archivo": "Merlones_ensayo.glb",
@@ -189,6 +231,20 @@
     "sha256": "62a90c3678ba972ec228f2ab9a0b77b3c638144f2782301729d348f47b8115a1"
   },
   {
+    "archivo": "Peana_ensayo.glb",
+    "original": 7888,
+    "comprimido": 2319,
+    "algoritmo": "Zstandard 17",
+    "sha256": "2925e84be503866e84ee75cf48868ec6df778b960ee16230d0969749d48e1d3f"
+  },
+  {
+    "archivo": "Pena_ensayo.glb",
+    "original": 9155564,
+    "comprimido": 538337,
+    "algoritmo": "Zstandard 17",
+    "sha256": "d8500456b908a912d5cc98fe51e5328925074780f6b83453ef44036727cb1c73"
+  },
+  {
     "archivo": "Plaza821_ensayo.glb",
     "original": 1127400,
     "comprimido": 36794,
@@ -217,11 +273,11 @@
     "sha256": "8c235f71762423005c1bc57428ac8ea60327e6ab6d0863f1e2c837cb8d9d7d9d"
   },
   {
-    "archivo": "Salvador_ensayo.glb",
-    "original": 4718212,
-    "comprimido": 225258,
+    "archivo": "Salvador_H06.glb",
+    "original": 4735400,
+    "comprimido": 227846,
     "algoritmo": "Zstandard 17",
-    "sha256": "59187d3a4c4b2b86ecc898c200239bd4c0508b2b70f95e7dceff0efc220e8956"
+    "sha256": "f7164e4d8feafc591db31a59864ca51ed4f3ba1f41d374cbefeb887ac8a82fd1"
   },
   {
     "archivo": "Santos_ensayo.glb",
@@ -274,10 +330,10 @@
   },
   {
     "archivo": "Sur18_ensayo.glb",
-    "original": 3205272,
-    "comprimido": 38287,
+    "original": 3583048,
+    "comprimido": 50315,
     "algoritmo": "Zstandard 17",
-    "sha256": "e8eb34f7f6faf7a6556363ce4f63070683b4a3b3e409d9a55be888ec29008740"
+    "sha256": "62ed73b4a4ec8ab2b92cb4ab45cdc73abe93921b3a2406926be78861d607905b"
   },
   {
     "archivo": "Sur19_ensayo.glb",

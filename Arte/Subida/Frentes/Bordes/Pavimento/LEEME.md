@@ -41,7 +41,7 @@ La [foto de Pelayo2 del 21/8/2002](https://commons.wikimedia.org/wiki/File:SepIg
 
 El paño entre bordes mide 2,735–2,905 m. Los 65 cm a la derecha y los 76 cm a la izquierda añadidos a ese ancho son soporte provisional de acabado. La canaleta de 35,5 cm y las piezas de 14,5 cm representan el orden de magnitud visible. Las dimensiones exactas de juntas, piedras y piezas quedan pendientes. Se conserva la vegetación junto al primer corte sin inventar el lateral que tapa. [Control de la máscara](Control_mascara.json) indica qué franjas tienen observaciones. El último 1,70 m de la banda transita de manera gradual sobre el soporte interior. No se prolonga la línea más allá de su alcance.
 
-La copia [Firme_estudio.json](Firme_estudio.json) coincide byte por byte con [el archivo de producción](../../../firme.json). [Firme_anterior.json](Firme_anterior.json) conserva el contorno previo. [canaleta.js](canaleta.js) implementa el acabado actual. La versión inicial de comparación queda en [canaleta_inicial.js](canaleta_inicial.js).
+[Firme_estudio.json](Firme_estudio.json) conserva el perímetro previo al plano 10. En la [máscara activa](../../../firme.json) el acabado de la rampa alcanza el eje del nuevo [murete del margen derecho](../../../Ladera/LEEME.md). Las dos versiones conservan la misma rasante. [Firme_anterior.json](Firme_anterior.json) conserva el contorno previo. [canaleta.js](canaleta.js) implementa el acabado actual. La versión inicial de comparación queda en [canaleta_inicial.js](canaleta_inicial.js).
 
 | Control de la geometría de acabado en Three.js | Resultado |
 |---|---:|
@@ -56,7 +56,7 @@ La copia [Firme_estudio.json](Firme_estudio.json) coincide byte por byte con [el
 
 Los errores anteriores son de cálculo sobre el soporte del juego. No miden la precisión de las referencias geográficas. La clasificación del material sí puede variar fuera del eje en el contorno nuevo. [Control completo de la malla](Control_motor.json).
 
-El intercambio con Blender y Unreal incluye [RGB.png](RGB.png) en sRGB y [Altura.png](Altura.png) lineal. Los dos mapas tienen 4096 × 1024 px y paso de 23 × 16 mm, con proyección a 294°. [Texturas.json](Texturas.json) contiene ambas convenciones UV, firma de cada imagen y origen. El relieve de 18 mm alimenta únicamente la normal o el sombreado. No debe introducirse como desplazamiento de la rasante. Se verificaron los datos decodificados en 175 muestras y los hashes. La prueba de Blender registró un error máximo de proyección de 0,000125 píxeles sobre 14.094 esquinas UV. El lector de Unreal confirmó la lectura de los PNG. No se ha ejecutado el juego final de Unreal como parte de esta prueba.
+El intercambio con Blender y Unreal incluye [RGB.png](RGB.png) en sRGB y [Altura.png](Altura.png) lineal. Los dos mapas tienen 4096 × 1024 px y paso de 23 × 16 mm, con proyección a 294°. [Texturas.json](Texturas.json) contiene ambas convenciones UV, firma de cada imagen y origen. El relieve de 18 mm alimenta únicamente la normal o el sombreado. No debe introducirse como desplazamiento de la rasante. En el plano 10 se regeneraron el color y el relieve y se verificaron los datos decodificados y las dos proyecciones en 210 puntos. La comprobación anterior abarcó 175 puntos. La prueba de Blender anterior registró un error máximo de proyección de 0,000125 píxeles sobre 14.094 esquinas UV. El lector de Unreal confirmó la lectura de los PNG anteriores. No se ha ejecutado el juego final de Unreal como parte de esta prueba.
 
 ## La lengua gris al lado del ábside
 

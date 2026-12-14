@@ -1,0 +1,23 @@
+{
+ "archivo": "Elvira_en_El_Salvador.zip",
+ "sha256": "033b289d6e48f5335d2d680942ea3d28d1c96806bcf12bd8f8735ecb0d014126",
+ "bytes": 1535213,
+ "ficheros": {
+  "LEEME.txt": {
+   "sha256": "9ebd8178ff97f689e33e5be835c9209cd85188a1e1115ec32d95fbd66e18a143",
+   "bytes": 1618
+  },
+  "Elvira_en_El_Salvador.html": {
+   "sha256": "8ed52916f4fbee8c7bfc9d1b79b4a41943f1b7c51f88b85556e7e63ce3cb1abe",
+   "bytes": 4330695
+  },
+  "Capturas/Perfil_subida.png": {
+   "sha256": "131c6f752f2e245970d210970f206855fc8b5ff7222351f484dca1a06faa4f48",
+   "bytes": 172352
+  },
+  "Capturas/Botas_bajada.png": {
+   "sha256": "7440abcba623816ffa8b5d60081c1739e7d727f9ce531a15c7bfeca4f3d17d95",
+   "bytes": 248753
+  }
+ }
+}

@@ -40,10 +40,10 @@ def analizar_borde():
     assert set(reales.values())=={1,2}
     assert math.isclose(area,len(celdas)*.25,abs_tol=1e-5)
     assert len({tuple(sorted(t[:3])) for t in tri})==len(tri)
-    # Once componentes con Los Fueros y los dos sectores del acceso este. 0583 y 0584 comparten únicamente la esquina
+    # Catorce componentes con España 18, el Vado, Fernán González 12 y los dos sectores del acceso este. 0583 y 0584 comparten únicamente la esquina
     # (4, 64.5, 76.26). El pretil, desembarco y perfil lateral están unidos.
-    assert len(v)-len(reales)+len(tri)==11 and len(exteriores)==982
-    assert n==2073 and nv==3928 and nt==6852 and partes=={0:6211,1:599,2:42}
+    assert len(v)-len(reales)+len(tri)==14 and len(exteriores)==1166
+    assert n==2533 and nv==5267 and nt==9340 and partes=={0:8608,1:690,2:42}
     contorno=[(a[:2],b[:2]) for a,b in exteriores]
     return dict(celdas=n,caras=nt,vertices=nv,aristas_coincidentes=len(exteriores),
                 area_horizontal_m2=area,caras_relieve_total=744200-2*n+nt),contorno

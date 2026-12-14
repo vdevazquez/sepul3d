@@ -7,7 +7,7 @@ static void Activacion(const SepGeo::Muestreo& M)
 {
     std::ifstream G("Pruebas/UE/prismas.txt");
     int N=0;
-    assert(G>>N && N>=393);
+    assert(G>>N && N>=460);
     std::vector<SepGeo::HuellaMueble> Objetos;
     for(int I=0;I<N;++I)
     {

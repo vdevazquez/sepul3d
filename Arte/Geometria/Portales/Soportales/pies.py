@@ -31,13 +31,39 @@ edificios={i:sh.Polygon(a[0],a[1:]).buffer(0) for i,(_,a,*resto) in enumerate(le
 pilares=[]
 componentes={}
 trias={}
+# La misma corrección local bajo el frente de España 18 que en Blender y Three.
+# Se conserva la rejilla sin cambios fuera del perímetro y bajo los apoyos.
+archivo_18=D/'Sur18/Pie0762.json'
+programas['Sur18/Pie0762.json']=sha(archivo_18)
+pie_18=leer(archivo_18)
+celdas_18=np.array(pie_18['celdas'])@[611,1]
+tri_18=np.array(pie_18['vertices'])[np.array(pie_18['triangulos'])[:,:3]]
+cajas_18=sh.STRtree(sh.box(*tri_18[:,:,:2].min(axis=1).T,*tri_18[:,:,:2].max(axis=1).T))
 def suelo(q):
     x,y=q[...,0],q[...,1]
     j,i=(152.5+x)*2,(152.5-y)*2
     b,a=j.astype(int),i.astype(int)
     v,u=j-b,i-a
-    return np.where(u+v<=1,rejilla[a,b]*(1-u-v)+rejilla[a+1,b]*u+rejilla[a,b+1]*v,
+    base=np.where(u+v<=1,rejilla[a,b]*(1-u-v)+rejilla[a+1,b]*u+rejilla[a,b+1]*v,
                     rejilla[a+1,b+1]*(u+v-1)+rejilla[a+1,b]*(1-v)+rejilla[a,b+1]*(1-u))
+    id18=np.flatnonzero(np.isin(a*611+b,celdas_18))
+    if len(id18):
+        xy=np.column_stack([x.ravel()[id18],y.ravel()[id18]])
+        idx,caras=cajas_18.query(sh.points(xy))
+        v0,v1,v2=tri_18[caras].transpose(1,0,2)
+        d1,d2=v1-v0,v2-v0
+        det=d1[:,0]*d2[:,1]-d1[:,1]*d2[:,0]
+        assert np.all(det>0.)
+        e,n=(xy[idx]-v0[:,:2]).T
+        a1=(e*d2[:,1]-n*d2[:,0])/det
+        a2=(n*d1[:,0]-e*d1[:,1])/det
+        validos=(a1>-.000001)&(a2>-.000001)&(a1+a2<1.000001)
+        i=idx[validos]
+        z=(v0[:,2]+d1[:,2]*a1+d2[:,2]*a2)[validos]
+        assert len(np.unique(i))==len(id18)
+        base.ravel()[id18[i]]=z
+        assert np.max(np.abs(base.ravel()[id18[i]]-z))<.00001
+    return base
 def grupos(X,F):
     # Se unen vértices que glTF duplica por los cambios de normal o color.
     xyz,inv=np.unique(X.round(5),axis=0,return_inverse=True)

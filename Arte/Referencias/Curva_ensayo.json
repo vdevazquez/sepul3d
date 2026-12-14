@@ -1,0 +1,19 @@
+{
+  "origen": "ETRS89 UTM 30N. Coordenadas relativas a E 437250, N 4572050 y H 900 m. Blender XYZ en metros, glTF (x,z,−y).",
+  "referencia": "Alfonso VI. Posición y cota en LiDAR de 2025, contraste con agosto y septiembre de 2018, PNOA, ficha 572 del PECH. Sin fotografías ni textura fotográfica.",
+  "sustituye_visual": [],
+  "sobre_parte": [],
+  "tramos": [],
+  "mobiliario": "mobiliario_curva.json",
+  "colision": "Catorce cuadriláteros sin hueco a lo largo del pretil. Prisma con cota máxima por tramo. Los vértices Zcorona conservan las cotas de los extremos.",
+  "limites": "Cara superior, sección, tono y textura provisionales. La cota inferior se entierra. Sin nuevos peldaños, barandilla, cierres temporales, vegetación ni accesos.",
+  "longitud_m": 11.910163,
+  "espesor_m": 0.65,
+  "sha256_prismas": "36fcd45efaa5ce2dacdd96e66c7bd3e1b6638c2fea6d0e05e109ea02a8f1f017",
+  "malla": {
+    "triangulos": 296,
+    "primitivas": 1,
+    "bytes": 28756
+  },
+  "sha256": "3abf62f6dcdd7fe06c66753fe55927ccc531150429437fd71b0290a0ba87aeec"
+}

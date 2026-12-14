@@ -1,0 +1,277 @@
+{
+  "metodo": "Separación izquierda menos derecha proyectada sobre el avance. Amplitud entre P1 y P99. Ángulos P5, P50 y P95 en grados. El adelanto positivo indica que el brazo anticipa el movimiento del tobillo opuesto. Variación de la flexión en segunda diferencia a 60 Hz.",
+  "tomas": {
+    "1.4": {
+      "hz": 60,
+      "n": 350,
+      "velocidad": 1.4,
+      "amplitud_mm": {
+        "tobillos": 1255.09,
+        "munecas": 934.8,
+        "codos": 476.5,
+        "hombros": 115.11,
+        "caderas": 37.54
+      },
+      "fases": {
+        "munecas": {
+          "correlacion": -0.9984,
+          "adelanto_ms": 0.0,
+          "limite": false
+        },
+        "codos": {
+          "correlacion": -0.9985,
+          "adelanto_ms": 0.0,
+          "limite": false
+        },
+        "hombros": {
+          "correlacion": -0.9984,
+          "adelanto_ms": 0.0,
+          "limite": false
+        }
+      },
+      "correlacionPelvis": 0.9984,
+      "codo": [
+        11.27,
+        21.61,
+        31.73
+      ],
+      "brazo": [
+        -28.3,
+        -9.88,
+        8.93
+      ],
+      "abduccion": [
+        7.96,
+        10.27,
+        11.7
+      ],
+      "rodilla": [
+        10.453,
+        26.103,
+        62.18
+      ],
+      "cambioDeFlexionPorPaso_p95_max": [
+        3.48,
+        7.166
+      ]
+    },
+    "1.65": {
+      "hz": 60,
+      "n": 350,
+      "velocidad": 1.65,
+      "amplitud_mm": {
+        "tobillos": 1320.61,
+        "munecas": 935.11,
+        "codos": 476.25,
+        "hombros": 115.06,
+        "caderas": 37.52
+      },
+      "fases": {
+        "munecas": {
+          "correlacion": -0.9978,
+          "adelanto_ms": 0.0,
+          "limite": false
+        },
+        "codos": {
+          "correlacion": -0.9981,
+          "adelanto_ms": 0.0,
+          "limite": false
+        },
+        "hombros": {
+          "correlacion": -0.9986,
+          "adelanto_ms": 0.0,
+          "limite": false
+        }
+      },
+      "correlacionPelvis": 0.9986,
+      "codo": [
+        11.2,
+        21.55,
+        31.77
+      ],
+      "brazo": [
+        -28.32,
+        -9.92,
+        8.95
+      ],
+      "abduccion": [
+        8.04,
+        10.26,
+        11.64
+      ],
+      "rodilla": [
+        9.675,
+        24.937,
+        60.687
+      ],
+      "cambioDeFlexionPorPaso_p95_max": [
+        2.497,
+        7.137
+      ]
+    },
+    "2.5": {
+      "hz": 60,
+      "n": 350,
+      "velocidad": 2.5,
+      "amplitud_mm": {
+        "tobillos": 1099.29,
+        "munecas": 906.7,
+        "codos": 553.68,
+        "hombros": 151.31,
+        "caderas": 41.64
+      },
+      "fases": {
+        "munecas": {
+          "correlacion": -0.9288,
+          "adelanto_ms": -33.333,
+          "limite": false
+        },
+        "codos": {
+          "correlacion": -0.9258,
+          "adelanto_ms": -50.0,
+          "limite": false
+        },
+        "hombros": {
+          "correlacion": -0.909,
+          "adelanto_ms": -50.0,
+          "limite": false
+        }
+      },
+      "correlacionPelvis": 0.8934,
+      "codo": [
+        71.64,
+        81.34,
+        91.08
+      ],
+      "brazo": [
+        -56.6,
+        -32.99,
+        -8.08
+      ],
+      "abduccion": [
+        12.69,
+        15.24,
+        16.95
+      ],
+      "rodilla": [
+        23.231,
+        47.909,
+        103.186
+      ],
+      "cambioDeFlexionPorPaso_p95_max": [
+        3.735,
+        5.752
+      ]
+    },
+    "3.5": {
+      "hz": 60,
+      "n": 350,
+      "velocidad": 3.5,
+      "amplitud_mm": {
+        "tobillos": 1299.26,
+        "munecas": 904.81,
+        "codos": 569.77,
+        "hombros": 159.37,
+        "caderas": 42.12
+      },
+      "fases": {
+        "munecas": {
+          "correlacion": -0.9217,
+          "adelanto_ms": -50.0,
+          "limite": false
+        },
+        "codos": {
+          "correlacion": -0.9177,
+          "adelanto_ms": -50.0,
+          "limite": false
+        },
+        "hombros": {
+          "correlacion": -0.8986,
+          "adelanto_ms": -50.0,
+          "limite": false
+        }
+      },
+      "correlacionPelvis": 0.8775,
+      "codo": [
+        78.45,
+        88.65,
+        98.58
+      ],
+      "brazo": [
+        -60.87,
+        -36.09,
+        -9.33
+      ],
+      "abduccion": [
+        12.79,
+        16.14,
+        18.73
+      ],
+      "rodilla": [
+        26.443,
+        49.84,
+        113.453
+      ],
+      "cambioDeFlexionPorPaso_p95_max": [
+        4.272,
+        8.334
+      ]
+    },
+    "4.2": {
+      "hz": 60,
+      "n": 350,
+      "velocidad": 4.2,
+      "amplitud_mm": {
+        "tobillos": 1459.98,
+        "munecas": 906.31,
+        "codos": 571.83,
+        "hombros": 160.21,
+        "caderas": 42.15
+      },
+      "fases": {
+        "munecas": {
+          "correlacion": -0.9156,
+          "adelanto_ms": -50.0,
+          "limite": false
+        },
+        "codos": {
+          "correlacion": -0.911,
+          "adelanto_ms": -50.0,
+          "limite": false
+        },
+        "hombros": {
+          "correlacion": -0.8892,
+          "adelanto_ms": -50.0,
+          "limite": false
+        }
+      },
+      "correlacionPelvis": 0.8583,
+      "codo": [
+        78.38,
+        88.49,
+        98.68
+      ],
+      "brazo": [
+        -61.05,
+        -35.49,
+        -9.1
+      ],
+      "abduccion": [
+        12.76,
+        16.04,
+        18.76
+      ],
+      "rodilla": [
+        18.406,
+        48.675,
+        115.637
+      ],
+      "cambioDeFlexionPorPaso_p95_max": [
+        4.979,
+        7.886
+      ]
+    }
+  },
+  "fuente": "SEPÚLVEDA · Marcha recta sin gestos de conversación",
+  "sha256_locomocion": "7c127245d5d60b42dd32dcb45205a89b7b4823778974304e93cbd57e9f8d1327"
+}

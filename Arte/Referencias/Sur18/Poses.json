@@ -1,0 +1,1625 @@
+{
+ "sistema": "Sumar [437250,4572050,900] m para EPSG 25830. Ejes locales Este, Norte, arriba. Ángulos en radianes desde el norte hacia el este. Cámara en orientación [yaw,pitch] con inclinación positiva hacia abajo. Frecuencia 60 Hz. Ensayo de galería con el ramal de cargarS1.",
+ "poses": [
+  {
+   "eje": "Ramal",
+   "vuelta": false,
+   "registro": 170,
+   "cuadro": 1,
+   "segundos": 0.016667,
+   "primera": false,
+   "elvira": [
+    84.584943,
+    -48.405311,
+    78.229612
+   ],
+   "rumbo": -1.11968,
+   "mula": [
+    86.532817,
+    -49.348926,
+    78.264055
+   ],
+   "rumbo_mula": -1.11968,
+   "lente": [
+    87.819115,
+    -49.968965,
+    80.434844
+   ],
+   "orientacion": [
+    -1.120205,
+    0.197803
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": false,
+   "registro": 170,
+   "cuadro": 25,
+   "segundos": 0.416667,
+   "primera": false,
+   "elvira": [
+    84.213852,
+    -48.225542,
+    78.232426
+   ],
+   "rumbo": -1.11968,
+   "mula": [
+    86.154174,
+    -49.165498,
+    78.221131
+   ],
+   "rumbo_mula": -1.11968,
+   "lente": [
+    86.761067,
+    -49.30109,
+    80.531813
+   ],
+   "orientacion": [
+    -1.155306,
+    0.32817
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": false,
+   "registro": 170,
+   "cuadro": 49,
+   "segundos": 0.816667,
+   "primera": false,
+   "elvira": [
+    83.619878,
+    -47.937801,
+    78.236185
+   ],
+   "rumbo": -1.11968,
+   "mula": [
+    85.624998,
+    -48.909148,
+    78.222268
+   ],
+   "rumbo_mula": -1.11968,
+   "lente": [
+    85.559103,
+    -48.747062,
+    80.345797
+   ],
+   "orientacion": [
+    -1.157375,
+    0.444795
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": false,
+   "registro": 170,
+   "cuadro": 73,
+   "segundos": 1.216667,
+   "primera": false,
+   "elvira": [
+    83.025904,
+    -47.65006,
+    78.23693
+   ],
+   "rumbo": -1.11968,
+   "mula": [
+    85.043396,
+    -48.627401,
+    78.25062
+   ],
+   "rumbo_mula": -1.11968,
+   "lente": [
+    85.670705,
+    -48.731629,
+    80.578795
+   ],
+   "orientacion": [
+    -1.161905,
+    0.362204
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": false,
+   "registro": 170,
+   "cuadro": 97,
+   "segundos": 1.616667,
+   "primera": false,
+   "elvira": [
+    82.43193,
+    -47.36232,
+    78.254697
+   ],
+   "rumbo": -1.11968,
+   "mula": [
+    84.451784,
+    -48.340804,
+    78.235852
+   ],
+   "rumbo_mula": -1.11968,
+   "lente": [
+    84.857232,
+    -48.136094,
+    80.418022
+   ],
+   "orientacion": [
+    -1.214611,
+    0.356871
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": false,
+   "registro": 170,
+   "cuadro": 121,
+   "segundos": 2.016667,
+   "primera": false,
+   "elvira": [
+    81.837956,
+    -47.074579,
+    78.280155
+   ],
+   "rumbo": -1.11968,
+   "mula": [
+    83.858261,
+    -48.053282,
+    78.244042
+   ],
+   "rumbo_mula": -1.11968,
+   "lente": [
+    84.492402,
+    -47.999918,
+    80.520125
+   ],
+   "orientacion": [
+    -1.196693,
+    0.330528
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": false,
+   "registro": 170,
+   "cuadro": 145,
+   "segundos": 2.416667,
+   "primera": false,
+   "elvira": [
+    81.243982,
+    -46.786838,
+    78.309006
+   ],
+   "rumbo": -1.11968,
+   "mula": [
+    83.264373,
+    -47.765583,
+    78.227696
+   ],
+   "rumbo_mula": -1.11968,
+   "lente": [
+    84.331564,
+    -47.955505,
+    80.700009
+   ],
+   "orientacion": [
+    -1.178993,
+    0.274638
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": false,
+   "registro": 170,
+   "cuadro": 169,
+   "segundos": 2.816667,
+   "primera": false,
+   "elvira": [
+    80.650008,
+    -46.499097,
+    78.33698
+   ],
+   "rumbo": -1.11968,
+   "mula": [
+    82.670416,
+    -47.47785,
+    78.24028
+   ],
+   "rumbo_mula": -1.11968,
+   "lente": [
+    83.914905,
+    -47.800667,
+    80.793805
+   ],
+   "orientacion": [
+    -1.167837,
+    0.269363
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": false,
+   "registro": 170,
+   "cuadro": 193,
+   "segundos": 3.216667,
+   "primera": false,
+   "elvira": [
+    80.056034,
+    -46.211356,
+    78.358185
+   ],
+   "rumbo": -1.11968,
+   "mula": [
+    82.076445,
+    -47.190111,
+    78.274723
+   ],
+   "rumbo_mula": -1.11968,
+   "lente": [
+    81.907109,
+    -46.972005,
+    80.350277
+   ],
+   "orientacion": [
+    -1.16029,
+    0.400224
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": false,
+   "registro": 171,
+   "cuadro": 1,
+   "segundos": 0.016667,
+   "primera": true,
+   "elvira": [
+    84.584943,
+    -48.405311,
+    78.229612
+   ],
+   "rumbo": -1.11968,
+   "mula": [
+    86.532817,
+    -49.348926,
+    78.264055
+   ],
+   "rumbo_mula": -1.11968,
+   "lente": [
+    84.584943,
+    -48.405311,
+    79.879612
+   ],
+   "orientacion": [
+    -1.11968,
+    -0.005
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": false,
+   "registro": 171,
+   "cuadro": 25,
+   "segundos": 0.416667,
+   "primera": true,
+   "elvira": [
+    84.213852,
+    -48.225542,
+    78.232426
+   ],
+   "rumbo": -1.11968,
+   "mula": [
+    86.154174,
+    -49.165498,
+    78.221131
+   ],
+   "rumbo_mula": -1.11968,
+   "lente": [
+    84.213852,
+    -48.225542,
+    79.882426
+   ],
+   "orientacion": [
+    -1.11968,
+    -0.005
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": false,
+   "registro": 171,
+   "cuadro": 49,
+   "segundos": 0.816667,
+   "primera": true,
+   "elvira": [
+    83.619878,
+    -47.937801,
+    78.236185
+   ],
+   "rumbo": -1.11968,
+   "mula": [
+    85.624998,
+    -48.909148,
+    78.222268
+   ],
+   "rumbo_mula": -1.11968,
+   "lente": [
+    83.619878,
+    -47.937801,
+    79.886185
+   ],
+   "orientacion": [
+    -1.11968,
+    -0.005
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": false,
+   "registro": 171,
+   "cuadro": 73,
+   "segundos": 1.216667,
+   "primera": true,
+   "elvira": [
+    83.025904,
+    -47.65006,
+    78.23693
+   ],
+   "rumbo": -1.11968,
+   "mula": [
+    85.043396,
+    -48.627401,
+    78.25062
+   ],
+   "rumbo_mula": -1.11968,
+   "lente": [
+    83.025904,
+    -47.65006,
+    79.88693
+   ],
+   "orientacion": [
+    -1.11968,
+    -0.005
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": false,
+   "registro": 171,
+   "cuadro": 97,
+   "segundos": 1.616667,
+   "primera": true,
+   "elvira": [
+    82.43193,
+    -47.36232,
+    78.254697
+   ],
+   "rumbo": -1.11968,
+   "mula": [
+    84.451784,
+    -48.340804,
+    78.235852
+   ],
+   "rumbo_mula": -1.11968,
+   "lente": [
+    82.43193,
+    -47.36232,
+    79.904697
+   ],
+   "orientacion": [
+    -1.11968,
+    -0.005
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": false,
+   "registro": 171,
+   "cuadro": 121,
+   "segundos": 2.016667,
+   "primera": true,
+   "elvira": [
+    81.837956,
+    -47.074579,
+    78.280155
+   ],
+   "rumbo": -1.11968,
+   "mula": [
+    83.858261,
+    -48.053282,
+    78.244042
+   ],
+   "rumbo_mula": -1.11968,
+   "lente": [
+    81.837956,
+    -47.074579,
+    79.930155
+   ],
+   "orientacion": [
+    -1.11968,
+    -0.005
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": false,
+   "registro": 171,
+   "cuadro": 145,
+   "segundos": 2.416667,
+   "primera": true,
+   "elvira": [
+    81.243982,
+    -46.786838,
+    78.309006
+   ],
+   "rumbo": -1.11968,
+   "mula": [
+    83.264373,
+    -47.765583,
+    78.227696
+   ],
+   "rumbo_mula": -1.11968,
+   "lente": [
+    81.243982,
+    -46.786838,
+    79.959006
+   ],
+   "orientacion": [
+    -1.11968,
+    -0.005
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": false,
+   "registro": 171,
+   "cuadro": 169,
+   "segundos": 2.816667,
+   "primera": true,
+   "elvira": [
+    80.650008,
+    -46.499097,
+    78.33698
+   ],
+   "rumbo": -1.11968,
+   "mula": [
+    82.670416,
+    -47.47785,
+    78.24028
+   ],
+   "rumbo_mula": -1.11968,
+   "lente": [
+    80.650008,
+    -46.499097,
+    79.98698
+   ],
+   "orientacion": [
+    -1.11968,
+    -0.005
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": false,
+   "registro": 171,
+   "cuadro": 193,
+   "segundos": 3.216667,
+   "primera": true,
+   "elvira": [
+    80.056034,
+    -46.211356,
+    78.358185
+   ],
+   "rumbo": -1.11968,
+   "mula": [
+    82.076445,
+    -47.190111,
+    78.274723
+   ],
+   "rumbo_mula": -1.11968,
+   "lente": [
+    80.056034,
+    -46.211356,
+    80.008185
+   ],
+   "orientacion": [
+    -1.11968,
+    -0.005
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": true,
+   "registro": 176,
+   "cuadro": 1,
+   "segundos": 0.016667,
+   "primera": false,
+   "elvira": [
+    79.510775,
+    -45.947215,
+    78.383803
+   ],
+   "rumbo": 2.021913,
+   "mula": [
+    77.562901,
+    -45.0036,
+    78.528954
+   ],
+   "rumbo_mula": 2.021913,
+   "lente": [
+    77.870204,
+    -45.152468,
+    80.185636
+   ],
+   "orientacion": [
+    2.021913,
+    0.380973
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": true,
+   "registro": 176,
+   "cuadro": 25,
+   "segundos": 0.416667,
+   "primera": false,
+   "elvira": [
+    79.881866,
+    -46.126984,
+    78.367338
+   ],
+   "rumbo": 2.021913,
+   "mula": [
+    77.941545,
+    -45.187028,
+    78.452562
+   ],
+   "rumbo_mula": 2.021913,
+   "lente": [
+    78.348609,
+    -45.404308,
+    80.336628
+   ],
+   "orientacion": [
+    2.014663,
+    0.487619
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": true,
+   "registro": 176,
+   "cuadro": 49,
+   "segundos": 0.816667,
+   "primera": false,
+   "elvira": [
+    80.47584,
+    -46.414725,
+    78.34048
+   ],
+   "rumbo": 2.021913,
+   "mula": [
+    78.47072,
+    -45.443378,
+    78.462618
+   ],
+   "rumbo_mula": 2.021913,
+   "lente": [
+    78.144058,
+    -45.339582,
+    80.647106
+   ],
+   "orientacion": [
+    2.009097,
+    0.408664
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": true,
+   "registro": 176,
+   "cuadro": 73,
+   "segundos": 1.216667,
+   "primera": false,
+   "elvira": [
+    81.069815,
+    -46.702466,
+    78.32176
+   ],
+   "rumbo": 2.021913,
+   "mula": [
+    79.052322,
+    -45.725125,
+    78.379323
+   ],
+   "rumbo_mula": 2.021913,
+   "lente": [
+    78.43892,
+    -45.525555,
+    80.739093
+   ],
+   "orientacion": [
+    2.001608,
+    0.358234
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": true,
+   "registro": 176,
+   "cuadro": 97,
+   "segundos": 1.616667,
+   "primera": false,
+   "elvira": [
+    81.663789,
+    -46.990206,
+    78.283327
+   ],
+   "rumbo": 2.021913,
+   "mula": [
+    79.643934,
+    -46.011722,
+    78.376579
+   ],
+   "rumbo_mula": 2.021913,
+   "lente": [
+    78.683166,
+    -45.70246,
+    80.852224
+   ],
+   "orientacion": [
+    1.993059,
+    0.325383
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": true,
+   "registro": 176,
+   "cuadro": 121,
+   "segundos": 2.016667,
+   "primera": false,
+   "elvira": [
+    82.257763,
+    -47.277947,
+    78.260297
+   ],
+   "rumbo": 2.021913,
+   "mula": [
+    80.237457,
+    -46.299244,
+    78.345252
+   ],
+   "rumbo_mula": 2.021913,
+   "lente": [
+    78.902262,
+    -45.877462,
+    80.987603
+   ],
+   "orientacion": [
+    1.98419,
+    0.325956
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": true,
+   "registro": 176,
+   "cuadro": 145,
+   "segundos": 2.416667,
+   "primera": false,
+   "elvira": [
+    82.851737,
+    -47.565688,
+    78.237358
+   ],
+   "rumbo": 2.021913,
+   "mula": [
+    80.831345,
+    -46.586943,
+    78.329895
+   ],
+   "rumbo_mula": 2.021913,
+   "lente": [
+    79.571831,
+    -46.295277,
+    80.847368
+   ],
+   "orientacion": [
+    1.96735,
+    0.315483
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": true,
+   "registro": 176,
+   "cuadro": 169,
+   "segundos": 2.816667,
+   "primera": false,
+   "elvira": [
+    83.445711,
+    -47.853429,
+    78.237284
+   ],
+   "rumbo": 2.021913,
+   "mula": [
+    81.425303,
+    -46.874676,
+    78.292385
+   ],
+   "rumbo_mula": 2.021913,
+   "lente": [
+    81.239491,
+    -47.04119,
+    80.323477
+   ],
+   "orientacion": [
+    1.957135,
+    0.361274
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": true,
+   "registro": 176,
+   "cuadro": 193,
+   "segundos": 3.216667,
+   "primera": false,
+   "elvira": [
+    84.039685,
+    -48.14117,
+    78.242764
+   ],
+   "rumbo": 2.021913,
+   "mula": [
+    82.019274,
+    -47.162415,
+    78.276247
+   ],
+   "rumbo_mula": 2.021913,
+   "lente": [
+    81.869849,
+    -47.353686,
+    80.300942
+   ],
+   "orientacion": [
+    1.954198,
+    0.379336
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": true,
+   "registro": 177,
+   "cuadro": 1,
+   "segundos": 0.016667,
+   "primera": true,
+   "elvira": [
+    79.510775,
+    -45.947215,
+    78.383803
+   ],
+   "rumbo": 2.021913,
+   "mula": [
+    77.562901,
+    -45.0036,
+    78.528954
+   ],
+   "rumbo_mula": 2.021913,
+   "lente": [
+    79.510775,
+    -45.947215,
+    80.033803
+   ],
+   "orientacion": [
+    2.021913,
+    -0.005
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": true,
+   "registro": 177,
+   "cuadro": 25,
+   "segundos": 0.416667,
+   "primera": true,
+   "elvira": [
+    79.881866,
+    -46.126984,
+    78.367338
+   ],
+   "rumbo": 2.021913,
+   "mula": [
+    77.941545,
+    -45.187028,
+    78.452562
+   ],
+   "rumbo_mula": 2.021913,
+   "lente": [
+    79.881866,
+    -46.126984,
+    80.017338
+   ],
+   "orientacion": [
+    2.021913,
+    -0.005
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": true,
+   "registro": 177,
+   "cuadro": 49,
+   "segundos": 0.816667,
+   "primera": true,
+   "elvira": [
+    80.47584,
+    -46.414725,
+    78.34048
+   ],
+   "rumbo": 2.021913,
+   "mula": [
+    78.47072,
+    -45.443378,
+    78.462618
+   ],
+   "rumbo_mula": 2.021913,
+   "lente": [
+    80.47584,
+    -46.414725,
+    79.99048
+   ],
+   "orientacion": [
+    2.021913,
+    -0.005
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": true,
+   "registro": 177,
+   "cuadro": 73,
+   "segundos": 1.216667,
+   "primera": true,
+   "elvira": [
+    81.069815,
+    -46.702466,
+    78.32176
+   ],
+   "rumbo": 2.021913,
+   "mula": [
+    79.052322,
+    -45.725125,
+    78.379323
+   ],
+   "rumbo_mula": 2.021913,
+   "lente": [
+    81.069815,
+    -46.702466,
+    79.97176
+   ],
+   "orientacion": [
+    2.021913,
+    -0.005
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": true,
+   "registro": 177,
+   "cuadro": 97,
+   "segundos": 1.616667,
+   "primera": true,
+   "elvira": [
+    81.663789,
+    -46.990206,
+    78.283327
+   ],
+   "rumbo": 2.021913,
+   "mula": [
+    79.643934,
+    -46.011722,
+    78.376579
+   ],
+   "rumbo_mula": 2.021913,
+   "lente": [
+    81.663789,
+    -46.990206,
+    79.933327
+   ],
+   "orientacion": [
+    2.021913,
+    -0.005
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": true,
+   "registro": 177,
+   "cuadro": 121,
+   "segundos": 2.016667,
+   "primera": true,
+   "elvira": [
+    82.257763,
+    -47.277947,
+    78.260297
+   ],
+   "rumbo": 2.021913,
+   "mula": [
+    80.237457,
+    -46.299244,
+    78.345252
+   ],
+   "rumbo_mula": 2.021913,
+   "lente": [
+    82.257763,
+    -47.277947,
+    79.910297
+   ],
+   "orientacion": [
+    2.021913,
+    -0.005
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": true,
+   "registro": 177,
+   "cuadro": 145,
+   "segundos": 2.416667,
+   "primera": true,
+   "elvira": [
+    82.851737,
+    -47.565688,
+    78.237358
+   ],
+   "rumbo": 2.021913,
+   "mula": [
+    80.831345,
+    -46.586943,
+    78.329895
+   ],
+   "rumbo_mula": 2.021913,
+   "lente": [
+    82.851737,
+    -47.565688,
+    79.887358
+   ],
+   "orientacion": [
+    2.021913,
+    -0.005
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": true,
+   "registro": 177,
+   "cuadro": 169,
+   "segundos": 2.816667,
+   "primera": true,
+   "elvira": [
+    83.445711,
+    -47.853429,
+    78.237284
+   ],
+   "rumbo": 2.021913,
+   "mula": [
+    81.425303,
+    -46.874676,
+    78.292385
+   ],
+   "rumbo_mula": 2.021913,
+   "lente": [
+    83.445711,
+    -47.853429,
+    79.887284
+   ],
+   "orientacion": [
+    2.021913,
+    -0.005
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Ramal",
+   "vuelta": true,
+   "registro": 177,
+   "cuadro": 193,
+   "segundos": 3.216667,
+   "primera": true,
+   "elvira": [
+    84.039685,
+    -48.14117,
+    78.242764
+   ],
+   "rumbo": 2.021913,
+   "mula": [
+    82.019274,
+    -47.162415,
+    78.276247
+   ],
+   "rumbo_mula": 2.021913,
+   "lente": [
+    84.039685,
+    -48.14117,
+    79.892764
+   ],
+   "orientacion": [
+    2.021913,
+    -0.005
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Entrada",
+   "vuelta": false,
+   "registro": 182,
+   "cuadro": 1,
+   "segundos": 0.016667,
+   "primera": false,
+   "elvira": [
+    82.86928,
+    -43.875019,
+    78.262951
+   ],
+   "rumbo": -2.690476,
+   "mula": [
+    83.812894,
+    -41.927145,
+    78.795996
+   ],
+   "rumbo_mula": -2.690476,
+   "lente": [
+    84.270823,
+    -40.976144,
+    80.388785
+   ],
+   "orientacion": [
+    -2.691002,
+    0.216275
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Entrada",
+   "vuelta": false,
+   "registro": 182,
+   "cuadro": 25,
+   "segundos": 0.416667,
+   "primera": false,
+   "elvira": [
+    82.689511,
+    -44.24611,
+    78.21515
+   ],
+   "rumbo": -2.690476,
+   "mula": [
+    83.629467,
+    -42.305789,
+    78.752011
+   ],
+   "rumbo_mula": -2.690476,
+   "lente": [
+    83.983056,
+    -40.647785,
+    80.921817
+   ],
+   "orientacion": [
+    -2.773035,
+    0.287541
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Entrada",
+   "vuelta": false,
+   "registro": 182,
+   "cuadro": 49,
+   "segundos": 0.816667,
+   "primera": false,
+   "elvira": [
+    82.40177,
+    -44.840084,
+    78.204255
+   ],
+   "rumbo": -2.690476,
+   "mula": [
+    83.373117,
+    -42.834964,
+    78.612864
+   ],
+   "rumbo_mula": -2.690476,
+   "lente": [
+    83.431406,
+    -40.686465,
+    81.214251
+   ],
+   "orientacion": [
+    -2.854226,
+    0.313671
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Entrada",
+   "vuelta": false,
+   "registro": 182,
+   "cuadro": 73,
+   "segundos": 1.216667,
+   "primera": false,
+   "elvira": [
+    82.114029,
+    -45.434058,
+    78.237278
+   ],
+   "rumbo": -2.690476,
+   "mula": [
+    83.091369,
+    -43.416566,
+    78.405746
+   ],
+   "rumbo_mula": -2.690476,
+   "lente": [
+    82.895065,
+    -41.026936,
+    81.271974
+   ],
+   "orientacion": [
+    -2.890191,
+    0.324217
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Entrada",
+   "vuelta": false,
+   "registro": 182,
+   "cuadro": 97,
+   "segundos": 1.616667,
+   "primera": false,
+   "elvira": [
+    81.826288,
+    -46.028033,
+    78.270983
+   ],
+   "rumbo": -2.690476,
+   "mula": [
+    82.804773,
+    -44.008178,
+    78.224964
+   ],
+   "rumbo_mula": -2.690476,
+   "lente": [
+    82.483215,
+    -41.543919,
+    81.347301
+   ],
+   "orientacion": [
+    -2.903678,
+    0.341415
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Entrada",
+   "vuelta": false,
+   "registro": 182,
+   "cuadro": 121,
+   "segundos": 2.016667,
+   "primera": false,
+   "elvira": [
+    81.538548,
+    -46.622007,
+    78.294476
+   ],
+   "rumbo": -2.690476,
+   "mula": [
+    82.517251,
+    -44.601701,
+    78.204897
+   ],
+   "rumbo_mula": -2.690476,
+   "lente": [
+    82.148185,
+    -42.125814,
+    81.433828
+   ],
+   "orientacion": [
+    -2.909748,
+    0.357276
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Entrada",
+   "vuelta": false,
+   "registro": 183,
+   "cuadro": 1,
+   "segundos": 0.016667,
+   "primera": true,
+   "elvira": [
+    82.86928,
+    -43.875019,
+    78.262951
+   ],
+   "rumbo": -2.690476,
+   "mula": [
+    83.812894,
+    -41.927145,
+    78.795996
+   ],
+   "rumbo_mula": -2.690476,
+   "lente": [
+    82.86928,
+    -43.875019,
+    79.912951
+   ],
+   "orientacion": [
+    -2.690476,
+    -0.005
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Entrada",
+   "vuelta": false,
+   "registro": 183,
+   "cuadro": 25,
+   "segundos": 0.416667,
+   "primera": true,
+   "elvira": [
+    82.689511,
+    -44.24611,
+    78.21515
+   ],
+   "rumbo": -2.690476,
+   "mula": [
+    83.629467,
+    -42.305789,
+    78.752011
+   ],
+   "rumbo_mula": -2.690476,
+   "lente": [
+    82.689511,
+    -44.24611,
+    79.86515
+   ],
+   "orientacion": [
+    -2.690476,
+    -0.005
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Entrada",
+   "vuelta": false,
+   "registro": 183,
+   "cuadro": 49,
+   "segundos": 0.816667,
+   "primera": true,
+   "elvira": [
+    82.40177,
+    -44.840084,
+    78.204255
+   ],
+   "rumbo": -2.690476,
+   "mula": [
+    83.373117,
+    -42.834964,
+    78.612864
+   ],
+   "rumbo_mula": -2.690476,
+   "lente": [
+    82.40177,
+    -44.840084,
+    79.854255
+   ],
+   "orientacion": [
+    -2.690476,
+    -0.005
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Entrada",
+   "vuelta": false,
+   "registro": 183,
+   "cuadro": 73,
+   "segundos": 1.216667,
+   "primera": true,
+   "elvira": [
+    82.114029,
+    -45.434058,
+    78.237278
+   ],
+   "rumbo": -2.690476,
+   "mula": [
+    83.091369,
+    -43.416566,
+    78.405746
+   ],
+   "rumbo_mula": -2.690476,
+   "lente": [
+    82.114029,
+    -45.434058,
+    79.887278
+   ],
+   "orientacion": [
+    -2.690476,
+    -0.005
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Entrada",
+   "vuelta": false,
+   "registro": 183,
+   "cuadro": 97,
+   "segundos": 1.616667,
+   "primera": true,
+   "elvira": [
+    81.826288,
+    -46.028033,
+    78.270983
+   ],
+   "rumbo": -2.690476,
+   "mula": [
+    82.804773,
+    -44.008178,
+    78.224964
+   ],
+   "rumbo_mula": -2.690476,
+   "lente": [
+    81.826288,
+    -46.028033,
+    79.920983
+   ],
+   "orientacion": [
+    -2.690476,
+    -0.005
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Entrada",
+   "vuelta": false,
+   "registro": 183,
+   "cuadro": 121,
+   "segundos": 2.016667,
+   "primera": true,
+   "elvira": [
+    81.538548,
+    -46.622007,
+    78.294476
+   ],
+   "rumbo": -2.690476,
+   "mula": [
+    82.517251,
+    -44.601701,
+    78.204897
+   ],
+   "rumbo_mula": -2.690476,
+   "lente": [
+    81.538548,
+    -46.622007,
+    79.944476
+   ],
+   "orientacion": [
+    -2.690476,
+    -0.005
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Salida",
+   "vuelta": false,
+   "registro": 188,
+   "cuadro": 1,
+   "segundos": 0.016667,
+   "primera": false,
+   "elvira": [
+    82.586679,
+    -44.458382,
+    78.207296
+   ],
+   "rumbo": 0.451117,
+   "mula": [
+    81.643065,
+    -46.406256,
+    78.291514
+   ],
+   "rumbo_mula": 0.451117,
+   "lente": [
+    81.084959,
+    -47.558336,
+    80.353041
+   ],
+   "orientacion": [
+    0.451117,
+    0.190749
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Salida",
+   "vuelta": false,
+   "registro": 188,
+   "cuadro": 25,
+   "segundos": 0.416667,
+   "primera": false,
+   "elvira": [
+    82.766448,
+    -44.087291,
+    78.221701
+   ],
+   "rumbo": 0.451117,
+   "mula": [
+    81.826492,
+    -46.027612,
+    78.270963
+   ],
+   "rumbo_mula": 0.451117,
+   "lente": [
+    81.040124,
+    -47.536456,
+    80.515312
+   ],
+   "orientacion": [
+    0.451117,
+    0.192829
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Salida",
+   "vuelta": false,
+   "registro": 188,
+   "cuadro": 49,
+   "segundos": 0.816667,
+   "primera": false,
+   "elvira": [
+    83.054189,
+    -43.493317,
+    78.376438
+   ],
+   "rumbo": 0.451117,
+   "mula": [
+    82.082842,
+    -45.498437,
+    78.241685
+   ],
+   "rumbo_mula": 0.451117,
+   "lente": [
+    81.052744,
+    -47.325665,
+    80.865185
+   ],
+   "orientacion": [
+    0.451117,
+    0.224233
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Salida",
+   "vuelta": false,
+   "registro": 189,
+   "cuadro": 1,
+   "segundos": 0.016667,
+   "primera": true,
+   "elvira": [
+    82.586679,
+    -44.458382,
+    78.207296
+   ],
+   "rumbo": 0.451117,
+   "mula": [
+    81.643065,
+    -46.406256,
+    78.291514
+   ],
+   "rumbo_mula": 0.451117,
+   "lente": [
+    82.586679,
+    -44.458382,
+    79.857296
+   ],
+   "orientacion": [
+    0.451117,
+    -0.005
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Salida",
+   "vuelta": false,
+   "registro": 189,
+   "cuadro": 25,
+   "segundos": 0.416667,
+   "primera": true,
+   "elvira": [
+    82.766448,
+    -44.087291,
+    78.221701
+   ],
+   "rumbo": 0.451117,
+   "mula": [
+    81.826492,
+    -46.027612,
+    78.270963
+   ],
+   "rumbo_mula": 0.451117,
+   "lente": [
+    82.766448,
+    -44.087291,
+    79.871701
+   ],
+   "orientacion": [
+    0.451117,
+    -0.005
+   ],
+   "carga": 0
+  },
+  {
+   "eje": "Salida",
+   "vuelta": false,
+   "registro": 189,
+   "cuadro": 49,
+   "segundos": 0.816667,
+   "primera": true,
+   "elvira": [
+    83.054189,
+    -43.493317,
+    78.376438
+   ],
+   "rumbo": 0.451117,
+   "mula": [
+    82.082842,
+    -45.498437,
+    78.241685
+   ],
+   "rumbo_mula": 0.451117,
+   "lente": [
+    83.054189,
+    -43.493317,
+    80.026438
+   ],
+   "orientacion": [
+    0.451117,
+    -0.005
+   ],
+   "carga": 0
+  }
+ ]
+}

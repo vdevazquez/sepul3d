@@ -3,6 +3,7 @@ param(
     [switch] $Empaquetar,
     [switch] $OmitirEditor,
     [switch] $Pruebas,
+    [int] $SeriePruebas = 0,
     [switch] $VerificarDatos
 )
 $ErrorActionPreference = 'Stop'
@@ -18,7 +19,7 @@ $Esperados = [ordered]@{
 # Las once cabeceras incluyen piezas opcionales y controles de laboratorio.
 # La apertura ordinaria solo se detiene si falta algo que usa ACalle al arrancar.
 $Necesarios = @('Maqueta','Borde','Suelo2025','Recorte','Ensayos','Figuras','Movimientos')
-$Tablas = @('Sustituidas','mision','lugares','control','EjesOSM','PasoAzogue','firmes',
+$Tablas = @('Sustituidas','mision','voces','lugares','control','EjesOSM','PasoAzogue','firmes',
             'objetos_pnoa','cotasVuelo','mobiliario_museo','mobiliario_trigo','mobiliario_lotes')
 $Problemas = @()
 $SinBase = $false
@@ -103,7 +104,7 @@ if ($Problemas.Count -gt 0) {
     if ($VerificarDatos -or $SinBase) { throw $Aviso }
     Write-Warning $Aviso
 } else {
-    Write-Output 'Once cabeceras SPL, doce tablas y tres folios verificados. Veintiseis sumas SHA-256 cotejadas.'
+    Write-Output "$($Esperados.Count) cabeceras SPL, $($Tablas.Count) tablas y tres folios verificados. $($Esperados.Count + $Tablas.Count + 3) sumas SHA-256 cotejadas."
 }
 if ($VerificarDatos) { return }
 
@@ -129,15 +130,17 @@ if (-not $OmitirEditor) {
 }
 if ($Pruebas) {
     $Sello = Get-Date -Format 'yyyyMMdd-HHmmss-fff'
+    if ($SeriePruebas -gt 0) { $Sello = [string]$SeriePruebas }
     $Informes = Join-Path $Raiz "Saved\InformesUE\$Sello"
+    if (Test-Path -LiteralPath $Informes) { throw "Ya existe un informe en $Informes" }
     & $Editor $Proyecto '-ExecCmds=Automation RunTests Sepulveda' '-TestExit=Automation Test Queue Empty' "-ReportExportPath=$Informes" -unattended -nop4 -NullRHI -NoSound -stdout
     if ($LASTEXITCODE -ne 0) { throw 'Fallaron las pruebas automatizadas UE' }
     $Indice = Join-Path $Informes 'index.json'
     if (-not (Test-Path -LiteralPath $Indice)) { throw 'No se ha exportado el informe de pruebas UE' }
     $Informe = Get-Content -LiteralPath $Indice -Raw -Encoding UTF8 | ConvertFrom-Json
     $Exitos = [int]$Informe.succeeded + [int]$Informe.succeededWithWarnings
-    if ([int]$Informe.failed -gt 0 -or $Exitos -lt 7) {
-        throw "Se esperaban al menos siete pruebas superadas y ninguna fallida. Comprueba $Indice"
+    if ([int]$Informe.failed -gt 0 -or $Exitos -lt 8) {
+        throw "Se esperaban al menos ocho pruebas superadas y ninguna fallida. Comprueba $Indice"
     }
     Write-Output "Pruebas superadas $Exitos. Informe $Indice"
 }

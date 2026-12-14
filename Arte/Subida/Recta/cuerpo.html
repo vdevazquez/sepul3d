@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#132d30">
+<title>Elvira en El Salvador · SEPÚLVEDA</title>
+<style>
+*{box-sizing:border-box}
+:root{--claro:#f9f4e8;--laton:#e7ad68;--tinta:#132d30;--suave:#a4bfbc;--linea:#436161;--tipo:system-ui,-apple-system,Arial,sans-serif}
+html{background:var(--tinta);color:var(--claro);font-family:var(--tipo);font-size:15px;overflow-x:hidden}
+body{margin:0}
+main{width:min(1660px,100%);height:100svh;min-height:610px;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:14px;padding:20px 24px 18px;margin:auto}
+header,footer,.fila,.leyenda,.pieVista,.barra,.lectura,.opciones,.grupo{display:flex;align-items:center}
+header,.fila,.pieVista,.barra{justify-content:space-between}
+header{gap:20px}
+.kicker,.letra,.tag,small,.tecla{font-size:.69rem;font-weight:650;letter-spacing:.15em;text-transform:uppercase}
+.kicker,.numero{color:var(--laton)}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;font-weight:400}
+h1{font-size:clamp(26px,2.4vw,40px);line-height:1.04;margin-top:5px}
+h2{font-size:clamp(22px,1.9vw,31px);color:var(--tinta);line-height:1.2}
+h3{font-size:30px}
+.leyenda{gap:16px;text-align:right}
+.leyenda span{font-size:.86rem;color:var(--suave);line-height:1.5}
+.leyenda strong{color:var(--claro);font-weight:550}
+button{color:var(--claro);font:500 .84rem var(--tipo);border:1px solid var(--linea);border-radius:5px;padding:8px 13px;background:transparent;cursor:pointer;white-space:nowrap;min-height:36px}
+button:hover{background:#345456}
+button[aria-pressed=true]{color:var(--tinta);background:#d5e0d9;border-color:#d5e0d9}
+button:focus-visible,input:focus-visible{outline:2px solid #ffc173;outline-offset:3px}
+button:disabled{opacity:.55}
+.grupo{gap:0}
+.grupo button{border-radius:0}
+.grupo button:first-child{border-radius:5px 0 0 5px}
+.grupo button:last-child{border-radius:0 5px 5px 0}
+.grupo button+button{margin-left:-1px}
+.pantalla{position:relative;min-height:0;isolation:isolate;overflow:hidden;border-radius:8px;background:#d9d3c4}
+#lienzo{position:absolute;inset:0;width:100%;height:100%;display:block}
+#par{position:absolute;inset:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));pointer-events:none}
+article{position:relative;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;padding:0;min-height:0;min-width:0}
+article+article{border-left:3px solid var(--tinta)}
+.cab{padding:18px 22px 30px;background:linear-gradient(to bottom,#f7f5ebc9,#f7f5eb44 56%,transparent)}
+.tag{position:relative;color:#355451;margin-bottom:4px;display:block;font-weight:700}
+.dos .tag{color:#7b4220}
+.pieVista{padding:12px 22px 11px;background:rgba(21,45,46,.92);gap:10px;font-size:.81rem;font-variant-numeric:tabular-nums}
+.pieVista strong{font-weight:600}
+.pieVista span{color:#dfddd0}
+.escala{position:absolute;bottom:62px;left:22px;text-align:center;padding:0 0 4px;color:#fff4db;font-size:.72rem;font-weight:600;text-shadow:0 1px 3px #20281e;border-bottom:2px solid;width:84px;display:block}
+.escala:before,.escala:after{content:'';position:absolute;bottom:0;height:6px;border-left:2px solid}
+.escala:before{left:0}.escala:after{right:0}
+#estado{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:18px;background:#f3f0e5e8;color:var(--tinta);font:normal 24px Georgia,serif;z-index:4}
+#estado[hidden]{display:none}
+footer{flex-direction:column;align-items:stretch;gap:12px}
+.fila{gap:18px}
+#reproducir{min-width:118px;color:var(--tinta);background:var(--laton);border-color:var(--laton);font-weight:650}
+#reproducir:hover{background:#f2c487}
+#reproducir span{font-size:12px;margin-right:8px}
+#linea{min-width:0;flex:1;position:relative;height:39px}
+#linea svg{position:absolute;width:100%;height:25px;top:-3px;left:0;color:#91aaa4}
+input[type=range]{accent-color:var(--laton);margin:0;width:100%;height:27px;position:absolute;bottom:-3px;cursor:pointer}
+.lectura{gap:22px;align-items:start;min-width:240px;justify-content:space-between}
+.lectura small{font-size:.61rem;letter-spacing:.11em;color:var(--suave);display:block;margin-bottom:3px}
+.lectura b{font-size:.92rem;font-weight:600;font-variant-numeric:tabular-nums}
+.barra{gap:14px}
+.opciones{gap:12px;flex-wrap:wrap}
+.hint{font-size:.74rem;line-height:1.42;text-align:right;color:var(--suave)}
+.hint span{color:var(--claro)}
+dialog{background:var(--claro);color:var(--tinta);max-width:620px;width:95%;max-height:90svh;line-height:1.55;border:none;border-radius:8px;padding:26px}
+dialog p{margin:12px 0;font-size:.94rem}
+dialog a{color:var(--tinta)}dialog button{background:var(--tinta)}
+dialog::backdrop{background:#13262e99}
+details{margin:12px 0}summary{cursor:pointer}pre{white-space:pre-wrap;font-size:.74rem}
+@media(max-width:1020px){
+ main{padding:14px 14px;gap:10px}
+ .hint{display:none}.opciones{width:100%;justify-content:space-between;gap:8px}
+ button{padding:7px 10px}
+ .cab{padding:15px 16px 21px}.pieVista{padding:10px 15px}
+}
+@media(max-width:760px){
+ html{font-size:14px}.leyenda span{display:none}
+ .lectura{min-width:135px;gap:12px}.lectura>div:last-child{display:none}
+ .opciones{justify-content:start}button{padding:7px 9px}
+ .pieVista{font-size:.78rem}.cab{padding:12px}
+}
+@media(max-width:660px){
+ main{min-height:745px;gap:9px;padding:12px 10px}
+ #par{grid-template-columns:1fr;grid-template-rows:repeat(2,minmax(0,1fr))}
+ article+article{border-left:0;border-top:3px solid var(--tinta)}
+ .kicker{font-size:.62rem}.leyenda{gap:0}
+ .cab{padding:10px 12px}.tag{font-size:.60rem;margin-bottom:3px}h2{font-size:20px;max-width:125px}
+ .pieVista{padding:7px 12px}.escala{bottom:38px;left:13px;font-size:.64rem}
+ .fila{gap:10px}#reproducir{min-width:93px;padding:6px}
+ .lectura{min-width:56px}.lectura>div:first-child{display:none}
+ .opciones{display:grid;grid-template-columns:repeat(2,1fr);gap:7px}
+ .grupo{display:flex}.grupo button{flex:1;padding:6px 5px}
+ footer{gap:7px}
+}
+@media(max-width:360px){h1{font-size:23px}.grupo button{font-size:.78rem;padding:6px 4px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div><div class="kicker">Sepúlveda · El peso del agua</div><h1>Elvira en El Salvador</h1></div>
+<div class="leyenda"><span><strong>La misma cuesta, dos apoyos</strong><br>Tramo final · Sección a escala 1:1</span><button id="criterio" type="button">Cómo leerlo</button></div>
+</header>
+<section class="pantalla" id="pantalla" aria-label="Comparador de marcha">
+<canvas id="lienzo" aria-label="Elvira sobre la rasante continua y sobre diez módulos provisionales">Activa WebGL 2 para ver las dos vistas.</canvas>
+<div id="par">
+<article><div class="cab"><span class="tag">01 · Terreno del juego</span><h2>Rasante continua</h2></div><i class="escala">50 cm</i><div class="pieVista"><strong id="contacto0">Cargando</strong><span id="rodilla0"></span></div></article>
+<article class="dos"><div class="cab"><span class="tag">02 · Ensayo provisional</span><h2>Diez gradas</h2></div><i class="escala">50 cm</i><div class="pieVista"><strong id="contacto1">Cargando</strong><span id="rodilla1"></span></div></article>
+</div>
+<div role="status" id="estado">Preparando el recorrido…</div>
+</section>
+<footer>
+<div class="fila">
+<button type="button" id="reproducir"><span>▶</span>Reproducir</button>
+<div id="linea"><svg viewBox="0 0 400 30" preserveAspectRatio="none" aria-hidden="true"><path id="perfil" fill="none" stroke="currentColor" stroke-width="1.5" vector-effect="non-scaling-stroke"/><path id="perfilN" fill="none" stroke="#e7ad68" stroke-width="1.3" vector-effect="non-scaling-stroke"/></svg><input type="range" min="0" max="1" step="1" value="0" id="tiempo" aria-label="Pasos a sesenta muestras por segundo"></div>
+<div class="lectura"><div><small>Tiempo</small><b id="reloj"></b></div><div><small>Desde el teatro</small><b id="posicion"></b></div><div><small>Avance</small><b id="avance"></b></div></div>
+</div>
+<div class="barra">
+<div class="opciones">
+<div class="grupo"><button data-dir="1" aria-pressed="true">Subir</button><button data-dir="-1" aria-pressed="false">Bajar</button></div>
+<div class="grupo"><button data-ritmo="andar" aria-pressed="true">Normal</button><button data-ritmo="correr" aria-pressed="false">Rápido</button></div>
+<div class="grupo"><button data-vista="perfil" aria-pressed="true">Perfil</button><button data-vista="volumen" aria-pressed="false">3D</button><button data-vista="botas" aria-pressed="false">Botas</button></div>
+<div class="grupo"><button data-factor="1" aria-pressed="true">×1</button><button data-factor=".5" aria-pressed="false">×½</button><button data-factor=".25" aria-pressed="false">×¼</button></div>
+</div>
+<p class="hint"><span>Espacio</span> pausa · <span>← →</span> un cuadro<br><span>Inicio / Fin</span> extremos de la prueba</p>
+</div>
+</footer>
+</main>
+<dialog id="ayuda">
+<h3>Cómo leer el paso</h3>
+<p>Las dos animaciones están en prueba. Las figuras comparten posición, altura de referencia, tiempo y velocidad de avance. Cambia la forma de apoyar las botas y flexionar las piernas. El plano de perfil conserva la misma escala en los dos lados. La barra de 50 cm se refiere al plano de la cámara.</p>
+<p>La primera vista usa el suelo continuo de la partida. La segunda ensaya diez módulos sobre los <b>2,92 m de avance y 2,00 m de desnivel</b> medidos al pie de la iglesia. Las fotografías y las dos campañas de LiDAR permiten contrastar esta opción. Falta contar las gradas in situ. El aparente grosor de la sección solo facilita la lectura.</p>
+<p>El modo normal limita el avance en este tramo a 0,35 m/s. El rápido prueba 0,65 m/s. Ambos mantienen 60 muestras de simulación por segundo. El mando ×½ o ×¼ cambia la reproducción. El indicador de apoyo sigue la descarga de la suela y la cifra angular corresponde a la rodilla más flexionada.</p>
+<p>Arrastra la barra para inspeccionar una postura. Las teclas izquierda y derecha cambian una muestra. Con Mayús avanzan diez. Inicio y Fin llevan a los extremos. La pantalla muestra un corte local del pavimento y dos encuentros de prueba con la rasante. No se carga ni se escribe ninguna partida.</p>
+<p>SEPÚLVEDA — EL PESO DEL AGUA · Prototipo de estudio. ETRS89 / UTM 30N. Datos LiDAR y terreno de IGN y CNIG, PNOA. Ejes de OpenStreetMap y colaboradores, ODbL. Consulta de movimiento en CMU Graphics Lab Motion Capture Database, con apoyo NSF EIA-0196217. Geometría provisional de Elvira y modelos de Blender en metros.</p>
+<details><summary>Créditos técnicos y licencia de Three.js</summary><pre><!--LICENCIAS--></pre></details>
+<form method="dialog"><button>Cerrar</button></form>
+</dialog>
+<script>/*CUERPO*/</script>
+</body></html>

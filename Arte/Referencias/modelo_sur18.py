@@ -3,6 +3,21 @@ from pathlib import Path
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from taller_plaza import *
+# Por defecto se genera el frente occidental con la carpintería. Para el cotejo, cada versión se
+# exporta a un directorio aparte. La versión anterior queda siempre fuera de la raíz activa.
+estudio='--estado-anterior18' not in sys.argv
+unica='--tijeras-simples18' in sys.argv
+if unica and (not estudio or '--estudio-local18' not in sys.argv):
+    raise ValueError('Para el contraste de tijeras indica --estudio-local18 y una ruta de salida separada')
+if estudio:
+    from Sur18.panel import local,apoyar
+opcion='--estudio-local18' if estudio else '--estado-anterior18'
+if opcion in sys.argv:
+    aqui=Path(sys.argv[sys.argv.index(opcion)+1]).resolve()
+    if aqui==Path(__file__).resolve().parent or os.getenv('RENDER'):
+        raise ValueError('Para el cotejo del 18 utiliza otra carpeta y las vistas de Sur18')
+    aqui.mkdir(exist_ok=True,parents=True)
+    taller.root=aqui
 s,M,camaras=preparar('Portada con esgrafiado y pórtico','Sur18_ensayo',(82,-48,79),
     'DGC 40227, 0761 y 0762. PNOA LiDAR 13/09/2025. Franja de esgrafiado junto a España 19 en Luis Rogelio HM, Sepulveda - 037, 30/08/2009, CC BY-SA 4.0. Contraste institucional sin fecha comprobada.',
     (82,-48),[('Desde el cruce',(85.766,-34.367),(83.516,-46.311,82.88),23.771),
@@ -17,8 +32,13 @@ U=Frente(M,F.a-d*F.n,F.a+F.t*W-F.n*d)
 U.box(.005,W-.016,-.089,d+.013,81.409,87.866,tierra)
 U.box(.007,W-.009,-.105,d+.021,81.368,81.661,madera,'Madera')
 U.box(.001,W-.013,-.091,.007,81.723,87.543,col('a18578'))
-F.box(.011,W-.013,-.086,.008,77.118,81.406,col('a98f78'))
-# La parte baja está oculta en la vista parcial. Se conserva el muro sin inventar sus vanos.
+if estudio:
+    # La esquina opuesta del 17 se ve desde el vano occidental según el reflejo en el cristal.
+    local(F,unica)
+    apoyar(s)
+    M.reference+=' Bajo occidental provisional según la foto publicada el 17/06/2026 en El Pregonero, artículo 11045. Cotejo en Sur18.'
+else:
+    F.box(.011,W-.013,-.086,.008,77.118,81.406,col('a98f78'))
 # La cubierta avanza hasta los retornos de alero. Los planos quedan referidos al origen local (50,−31).
 base=[]
 for x,y in [(0,-3.117),(W,-3.117),(W,.099),(0,.099)]:
@@ -83,4 +103,4 @@ for x in [.479,4.528]:
 terminar(s,M,camaras,{'sustituye_visual':[762],'sobre_parte':[761],'requiere':'Casco_2025.glb',
     'mobiliario':'mobiliario_sur18.json','colision':'Huella DGC, dos soportes y apoyo contiguo en el portal 19. Sin acceso interior.',
     'lados_m':[round(F.W,3)],'planos_z_local_en_50_menos31':plano,
-    'limites':'Lectura exterior parcial, sin vanos de la planta baja por oclusión. Esgrafiado de interpretación propia. Confirmar fecha y forma exacta del revestimiento, número y posición de los pilares, aleros, fondo de galería y encuentros con 19.'})
+    'limites':('Ensayo del bajo hacia España 19. Posición y dimensiones estimadas. Consultar Sur18/Cotejo.json y Sur18/Cotas.json. Otros vanos inferiores pendientes. ' if estudio else 'Lectura exterior parcial, sin vanos de la planta baja por oclusión. ')+'Esgrafiado de interpretación propia. Confirmar fecha y forma exacta del revestimiento, número y posición de los pilares, aleros, fondo de galería y encuentros con 19.'})

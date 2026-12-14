@@ -1,0 +1,623 @@
+{
+ "criterio": "Maniobras del controlador y las figuras a 60 Hz. Distancias en planta al contorno menos los radios de control. Peana corresponde al contorno de juego. PeanaMaxima y ReservaAlta son envolventes adicionales de contraste. Se conserva la huella de cada traza.",
+ "origen": {
+  "PrismasPeana.json": "285f63fdf5ad67bcb440834321acd127fab678155e52ea52dd426310de5a1e61",
+  "Prismas.json": "36fcd45efaa5ce2dacdd96e66c7bd3e1b6638c2fea6d0e05e109ea02a8f1f017",
+  "Ocupacion.json": "d250434dd3e267a49e96ad78b94dbd173164aeb2c417b64fde48d012443b7be2",
+  "../../../Pruebas/Porte/mesa.mjs": "a327beca91db5d212623baaf00986d3587789e2da792fc534dbd0530233f9f34",
+  "../../../PrototipoWeb/motor.js": "a19d6ad20a5d296d14d4d66f06c23c7c39a9440e4c6e1738e8ea0652b8f61dad",
+  "../../../PrototipoWeb/porte.js": "9509bcc86282e8262682aa10fe5120ef26fae87ea0c8f11aca18f741f5a9b48c",
+  "../../../PrototipoWeb/geo.js": "0d6d709cbe59a19d85d6e560da3e775c926af5db445c1a7e95c2a2f82224a823",
+  "../../../PrototipoWeb/figuras.js": "90b9713d74f052fa1296588db870e60988bb9e0b4023af60a1ad408b08f76026"
+ },
+ "experimentos": [
+  {
+   "caso": "cargarS1",
+   "suave": false,
+   "estado": "2157ba824946035db24621a5cf6202ac03a27e1ce1c61ce8c60e69abd8511b4c",
+   "duracion": 7.14264,
+   "lecturas": 430,
+   "sha_traza": "9a66ec6b1e22e050cf1e94529f7c4436c86d6ec8d17ffb5ec693578e760ad9e2",
+   "Curva": {
+    "pie": {
+     "radio": 0.275,
+     "holgura_m": 10.54772,
+     "t": 0
+    },
+    "saco": {
+     "radio": 0.36,
+     "holgura_m": 10.37479,
+     "t": 0
+    },
+    "ojo": {
+     "radio": 0.19,
+     "holgura_m": 11.06891,
+     "t": 6.33333
+    }
+   },
+   "Peana": {
+    "pie": {
+     "radio": 0.275,
+     "holgura_m": 2.29468,
+     "t": 0
+    },
+    "saco": {
+     "radio": 0.36,
+     "holgura_m": 1.41893,
+     "t": 0
+    },
+    "ojo": {
+     "radio": 0.19,
+     "holgura_m": 4.24613,
+     "t": 0
+    }
+   },
+   "PeanaMaxima": {
+    "pie": {
+     "radio": 0.275,
+     "holgura_m": 2.21219,
+     "t": 0
+    },
+    "saco": {
+     "radio": 0.36,
+     "holgura_m": 1.34469,
+     "t": 0
+    },
+    "ojo": {
+     "radio": 0.19,
+     "holgura_m": 4.17156,
+     "t": 0
+    }
+   },
+   "ReservaAlta": {
+    "pie": {
+     "radio": 0.275,
+     "holgura_m": 2.59089,
+     "t": 0
+    },
+    "saco": {
+     "radio": 0.36,
+     "holgura_m": 1.67847,
+     "t": 0
+    },
+    "ojo": {
+     "radio": 0.19,
+     "holgura_m": 4.46544,
+     "t": 0
+    }
+   }
+  },
+  {
+   "caso": "cargarS1",
+   "suave": true,
+   "estado": "2157ba824946035db24621a5cf6202ac03a27e1ce1c61ce8c60e69abd8511b4c",
+   "duracion": 7.14264,
+   "lecturas": 430,
+   "sha_traza": "a524021b60d0a8527c987cf2951c81a9516d47195cbbce99a50c9223cb778b43",
+   "Curva": {
+    "pie": {
+     "radio": 0.275,
+     "holgura_m": 10.54772,
+     "t": 0
+    },
+    "saco": {
+     "radio": 0.36,
+     "holgura_m": 10.37479,
+     "t": 0
+    },
+    "ojo": {
+     "radio": 0.19,
+     "holgura_m": 12.35492,
+     "t": 0
+    }
+   },
+   "Peana": {
+    "pie": {
+     "radio": 0.275,
+     "holgura_m": 2.29468,
+     "t": 0
+    },
+    "saco": {
+     "radio": 0.36,
+     "holgura_m": 1.41893,
+     "t": 0
+    },
+    "ojo": {
+     "radio": 0.19,
+     "holgura_m": 4.31494,
+     "t": 0
+    }
+   },
+   "PeanaMaxima": {
+    "pie": {
+     "radio": 0.275,
+     "holgura_m": 2.21219,
+     "t": 0
+    },
+    "saco": {
+     "radio": 0.36,
+     "holgura_m": 1.34469,
+     "t": 0
+    },
+    "ojo": {
+     "radio": 0.19,
+     "holgura_m": 4.2407,
+     "t": 0
+    }
+   },
+   "ReservaAlta": {
+    "pie": {
+     "radio": 0.275,
+     "holgura_m": 2.59089,
+     "t": 0
+    },
+    "saco": {
+     "radio": 0.36,
+     "holgura_m": 1.67847,
+     "t": 0
+    },
+    "ojo": {
+     "radio": 0.19,
+     "holgura_m": 4.53854,
+     "t": 0
+    }
+   }
+  },
+  {
+   "caso": "cargarS2",
+   "suave": false,
+   "estado": "61146b621299fba10ae20fdd48650e472d71ff054bdc11d2563d7f4b8c132f7e",
+   "duracion": 5.39261,
+   "lecturas": 325,
+   "sha_traza": "7a536e05a08a3edbd72653fa8191f5e6ec7c7c258c624c80382de2fe991032b5",
+   "Curva": {
+    "pie": {
+     "radio": 0.275,
+     "holgura_m": 10.32791,
+     "t": 3.45
+    },
+    "saco": {
+     "radio": 0.36,
+     "holgura_m": 10.1404,
+     "t": 3.43333
+    },
+    "ojo": {
+     "radio": 0.19,
+     "holgura_m": 8.19492,
+     "t": 3.46667
+    }
+   },
+   "Peana": {
+    "pie": {
+     "radio": 0.275,
+     "holgura_m": 2.49356,
+     "t": 0
+    },
+    "saco": {
+     "radio": 0.36,
+     "holgura_m": 1.6495,
+     "t": 0
+    },
+    "ojo": {
+     "radio": 0.19,
+     "holgura_m": 3.50525,
+     "t": 0
+    }
+   },
+   "PeanaMaxima": {
+    "pie": {
+     "radio": 0.275,
+     "holgura_m": 2.41932,
+     "t": 0
+    },
+    "saco": {
+     "radio": 0.36,
+     "holgura_m": 1.57487,
+     "t": 0
+    },
+    "ojo": {
+     "radio": 0.19,
+     "holgura_m": 3.40789,
+     "t": 0
+    }
+   },
+   "ReservaAlta": {
+    "pie": {
+     "radio": 0.275,
+     "holgura_m": 2.73364,
+     "t": 0
+    },
+    "saco": {
+     "radio": 0.36,
+     "holgura_m": 1.86866,
+     "t": 0
+    },
+    "ojo": {
+     "radio": 0.19,
+     "holgura_m": 3.88427,
+     "t": 0
+    }
+   }
+  },
+  {
+   "caso": "cargarS2",
+   "suave": true,
+   "estado": "61146b621299fba10ae20fdd48650e472d71ff054bdc11d2563d7f4b8c132f7e",
+   "duracion": 5.39261,
+   "lecturas": 325,
+   "sha_traza": "71de5dfdd68b9d507fd60fda8885446a0cdb183a753bce1d8dd32a1b5897149a",
+   "Curva": {
+    "pie": {
+     "radio": 0.275,
+     "holgura_m": 10.32791,
+     "t": 3.45
+    },
+    "saco": {
+     "radio": 0.36,
+     "holgura_m": 10.1404,
+     "t": 3.43333
+    },
+    "ojo": {
+     "radio": 0.19,
+     "holgura_m": 8.68533,
+     "t": 3.45
+    }
+   },
+   "Peana": {
+    "pie": {
+     "radio": 0.275,
+     "holgura_m": 2.49356,
+     "t": 0
+    },
+    "saco": {
+     "radio": 0.36,
+     "holgura_m": 1.6495,
+     "t": 0
+    },
+    "ojo": {
+     "radio": 0.19,
+     "holgura_m": 2.83668,
+     "t": 0
+    }
+   },
+   "PeanaMaxima": {
+    "pie": {
+     "radio": 0.275,
+     "holgura_m": 2.41932,
+     "t": 0
+    },
+    "saco": {
+     "radio": 0.36,
+     "holgura_m": 1.57487,
+     "t": 0
+    },
+    "ojo": {
+     "radio": 0.19,
+     "holgura_m": 2.73853,
+     "t": 0
+    }
+   },
+   "ReservaAlta": {
+    "pie": {
+     "radio": 0.275,
+     "holgura_m": 2.73364,
+     "t": 0
+    },
+    "saco": {
+     "radio": 0.36,
+     "holgura_m": 1.86866,
+     "t": 0
+    },
+    "ojo": {
+     "radio": 0.19,
+     "holgura_m": 3.22905,
+     "t": 0
+    }
+   }
+  },
+  {
+   "caso": "descargarS1",
+   "suave": false,
+   "estado": "ae62db8d5520773f95dd089f9bd0c979dd4b5725e42e66b8f9fb19f0f7eab458",
+   "duracion": 8.3262,
+   "lecturas": 501,
+   "sha_traza": "459f24cc43c7e1713cbf4d82357311f81f1b192ad75cbd0cd8dd32bef9593f8e",
+   "Curva": {
+    "pie": {
+     "radio": 0.275,
+     "holgura_m": 107.34863,
+     "t": 6.4
+    },
+    "saco": {
+     "radio": 0.36,
+     "holgura_m": 106.98357,
+     "t": 6.4
+    },
+    "ojo": {
+     "radio": 0.19,
+     "holgura_m": 108.03093,
+     "t": 6.06667
+    }
+   },
+   "Peana": {
+    "pie": {
+     "radio": 0.275,
+     "holgura_m": 111.67444,
+     "t": 6.4
+    },
+    "saco": {
+     "radio": 0.36,
+     "holgura_m": 111.26238,
+     "t": 6.4
+    },
+    "ojo": {
+     "radio": 0.19,
+     "holgura_m": 112.82443,
+     "t": 6.1
+    }
+   },
+   "PeanaMaxima": {
+    "pie": {
+     "radio": 0.275,
+     "holgura_m": 111.57647,
+     "t": 6.4
+    },
+    "saco": {
+     "radio": 0.36,
+     "holgura_m": 111.16442,
+     "t": 6.4
+    },
+    "ojo": {
+     "radio": 0.19,
+     "holgura_m": 112.7263,
+     "t": 6.1
+    }
+   },
+   "ReservaAlta": {
+    "pie": {
+     "radio": 0.275,
+     "holgura_m": 112.05829,
+     "t": 6.4
+    },
+    "saco": {
+     "radio": 0.36,
+     "holgura_m": 111.64599,
+     "t": 6.4
+    },
+    "ojo": {
+     "radio": 0.19,
+     "holgura_m": 113.21086,
+     "t": 6.1
+    }
+   }
+  },
+  {
+   "caso": "descargarS1",
+   "suave": true,
+   "estado": "ae62db8d5520773f95dd089f9bd0c979dd4b5725e42e66b8f9fb19f0f7eab458",
+   "duracion": 8.3262,
+   "lecturas": 501,
+   "sha_traza": "6ec228507303e865f3f840e0d2004775eae4381b3a09a4e886d9d6884ad0843e",
+   "Curva": {
+    "pie": {
+     "radio": 0.275,
+     "holgura_m": 107.34863,
+     "t": 6.4
+    },
+    "saco": {
+     "radio": 0.36,
+     "holgura_m": 106.98357,
+     "t": 6.4
+    },
+    "ojo": {
+     "radio": 0.19,
+     "holgura_m": 106.03294,
+     "t": 6.4
+    }
+   },
+   "Peana": {
+    "pie": {
+     "radio": 0.275,
+     "holgura_m": 111.67444,
+     "t": 6.4
+    },
+    "saco": {
+     "radio": 0.36,
+     "holgura_m": 111.26238,
+     "t": 6.4
+    },
+    "ojo": {
+     "radio": 0.19,
+     "holgura_m": 110.74691,
+     "t": 6.4
+    }
+   },
+   "PeanaMaxima": {
+    "pie": {
+     "radio": 0.275,
+     "holgura_m": 111.57647,
+     "t": 6.4
+    },
+    "saco": {
+     "radio": 0.36,
+     "holgura_m": 111.16442,
+     "t": 6.4
+    },
+    "ojo": {
+     "radio": 0.19,
+     "holgura_m": 110.64879,
+     "t": 6.4
+    }
+   },
+   "ReservaAlta": {
+    "pie": {
+     "radio": 0.275,
+     "holgura_m": 112.05829,
+     "t": 6.4
+    },
+    "saco": {
+     "radio": 0.36,
+     "holgura_m": 111.64599,
+     "t": 6.4
+    },
+    "ojo": {
+     "radio": 0.19,
+     "holgura_m": 111.13312,
+     "t": 6.4
+    }
+   }
+  },
+  {
+   "caso": "descargarS2",
+   "suave": false,
+   "estado": "aab945aa467f68b1fa43746de67937460560611fa220120a9ea5235570ed1af3",
+   "duracion": 7.56765,
+   "lecturas": 456,
+   "sha_traza": "844d5fa93063737248bc0edf37969ccf5344c1a24c2d47af37836905f2f77cc7",
+   "Curva": {
+    "pie": {
+     "radio": 0.275,
+     "holgura_m": 107.46419,
+     "t": 5.65
+    },
+    "saco": {
+     "radio": 0.36,
+     "holgura_m": 107.11812,
+     "t": 5.66667
+    },
+    "ojo": {
+     "radio": 0.19,
+     "holgura_m": 107.50732,
+     "t": 4.46667
+    }
+   },
+   "Peana": {
+    "pie": {
+     "radio": 0.275,
+     "holgura_m": 111.34321,
+     "t": 5.65
+    },
+    "saco": {
+     "radio": 0.36,
+     "holgura_m": 111.05772,
+     "t": 5.66667
+    },
+    "ojo": {
+     "radio": 0.19,
+     "holgura_m": 110.85027,
+     "t": 4.7
+    }
+   },
+   "PeanaMaxima": {
+    "pie": {
+     "radio": 0.275,
+     "holgura_m": 111.24543,
+     "t": 5.65
+    },
+    "saco": {
+     "radio": 0.36,
+     "holgura_m": 110.9599,
+     "t": 5.66667
+    },
+    "ojo": {
+     "radio": 0.19,
+     "holgura_m": 110.75278,
+     "t": 4.7
+    }
+   },
+   "ReservaAlta": {
+    "pie": {
+     "radio": 0.275,
+     "holgura_m": 111.72434,
+     "t": 5.65
+    },
+    "saco": {
+     "radio": 0.36,
+     "holgura_m": 111.43925,
+     "t": 5.66667
+    },
+    "ojo": {
+     "radio": 0.19,
+     "holgura_m": 111.22789,
+     "t": 4.7
+    }
+   }
+  },
+  {
+   "caso": "descargarS2",
+   "suave": true,
+   "estado": "aab945aa467f68b1fa43746de67937460560611fa220120a9ea5235570ed1af3",
+   "duracion": 7.56765,
+   "lecturas": 456,
+   "sha_traza": "85331405253631364af2be42b361d4e929d8d40a6177772c187e32419cd3b8f1",
+   "Curva": {
+    "pie": {
+     "radio": 0.275,
+     "holgura_m": 107.46419,
+     "t": 5.65
+    },
+    "saco": {
+     "radio": 0.36,
+     "holgura_m": 107.11812,
+     "t": 5.66667
+    },
+    "ojo": {
+     "radio": 0.19,
+     "holgura_m": 106.36712,
+     "t": 5.65
+    }
+   },
+   "Peana": {
+    "pie": {
+     "radio": 0.275,
+     "holgura_m": 111.34321,
+     "t": 5.65
+    },
+    "saco": {
+     "radio": 0.36,
+     "holgura_m": 111.05772,
+     "t": 5.66667
+    },
+    "ojo": {
+     "radio": 0.19,
+     "holgura_m": 109.88213,
+     "t": 5.65
+    }
+   },
+   "PeanaMaxima": {
+    "pie": {
+     "radio": 0.275,
+     "holgura_m": 111.24543,
+     "t": 5.65
+    },
+    "saco": {
+     "radio": 0.36,
+     "holgura_m": 110.9599,
+     "t": 5.66667
+    },
+    "ojo": {
+     "radio": 0.19,
+     "holgura_m": 109.78453,
+     "t": 5.65
+    }
+   },
+   "ReservaAlta": {
+    "pie": {
+     "radio": 0.275,
+     "holgura_m": 111.72434,
+     "t": 5.65
+    },
+    "saco": {
+     "radio": 0.36,
+     "holgura_m": 111.43925,
+     "t": 5.66667
+    },
+    "ojo": {
+     "radio": 0.19,
+     "holgura_m": 110.26109,
+     "t": 5.65
+    }
+   }
+  }
+ ]
+}

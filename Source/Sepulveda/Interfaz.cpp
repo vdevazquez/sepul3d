@@ -80,6 +80,20 @@ void AInterfaz::DrawHUD()
         Escribir(P->Aviso,32*U,30*U,W-64*U,Alerta,1.3f);
         return;
     }
+    if (P->Traslado().Activa())
+    {
+        const auto& T=P->Traslado();
+        const int32 Numero=SepPorte::Indice(T.Accion)+1;
+        const FString Frase=FString::Printf(TEXT("%s el saco %d     ·     {Salir} o B  Cancelar"),
+            SepPorte::Cargar(T.Accion)?TEXT("Cargando"):TEXT("Entregando"),Numero);
+        const float Largo=FMath::Min(W-36*U,644*U*FactorTexto);
+        const float Alto=Escribir(Frase,0,0,Largo-42*U,Marfil,1.f,false)+26*U;
+        const float X=(W-Largo)*.5f,Y=H-Alto-26*U;
+        Marco(X,Y,Largo,Alto);
+        Escribir(Frase,X+21*U,Y+12*U,Largo-42*U,Marfil,1.f);
+        DrawRect(Oro,X,Y+Alto-3*U,Largo*float(T.Tiempo/T.Duracion),3*U);
+        return;
+    }
     if (P->bVistas)
     {
         if (!P->bSerieVistas)
@@ -140,8 +154,8 @@ void AInterfaz::DrawHUD()
                   TEXT("MDT05 · cota interpolada     /     {Ojos}  Vista a 1,65 m     /     {Guias}  Guías")),
                  X+14*U,Y+120*U,590*U,Gris,.93f);
     }
-    if (P->Dialogo!=Sep::Sitio::Total) { Dialogar(*P,*C); return; }
-    if (P->Foco!=Sep::Sitio::Total)
+    if (P->Dialogo!=Sep::Sitio::Total || P->DialogoFila>=0) { Dialogar(*P,*C); return; }
+    if (P->Foco!=Sep::Sitio::Total || P->FocoFila>=0)
     {
         const float Ancho=485*U;
         Marco((W-Ancho)/2,H-152*U,Ancho,47*U);
@@ -149,7 +163,8 @@ void AInterfaz::DrawHUD()
         FVector Origen;
         FRotator Mirada;
         PlayerOwner->GetPlayerViewPoint(Origen,Mirada);
-        const FString Asunto=C->NombreVisible(Origen,P->Foco,P) ? C->Nombre(P->Foco) : TEXT("Interacción cercana");
+        const FString Asunto=!C->NombreVisible(Origen,P->Foco,P,P->FocoFila) ? FString(TEXT("Interacción cercana")) :
+            P->FocoFila>=0 ? C->ClienteEn(P->FocoFila).Nombre+TEXT(" · Fila del pan") : C->Nombre(P->Foco);
         Escribir(TEXT("{Interactuar}   /   ")+Asunto+Extra,(W-Ancho)/2+18*U,H-138*U,Ancho-35*U,Marfil,1.1f);
     }
     if (P->Duracion>0 && !P->Aviso.IsEmpty())
@@ -172,10 +187,15 @@ void AInterfaz::DrawHUD()
 void AInterfaz::Dialogar(const AElvira& P,const ACalle& C)
 {
     const float Ancho=FMath::Min(980*U,W-74*U), X=(W-Ancho)*.5f, Area=Ancho-55*U;
-    const FString T=P.Respuesta.IsEmpty()?C.Texto(P.Caso(),P.Dialogo):P.Respuesta;
-    const int32 Num=P.Opciones.Num();
-    const FString Tarea=C.Tarea(P.Caso(),P.Dialogo);
-    const FString Nombre=C.Nombre(P.Dialogo);
+    const bool bEnFila=P.DialogoFila>=0;
+    const bool bPregunta=bEnFila && P.Respuesta.IsEmpty();
+    const FString T=!P.Respuesta.IsEmpty() ? P.Respuesta :
+        bEnFila ? C.ReplicaEn(P.LineaFila).Saludo : C.Texto(P.Caso(),P.Dialogo);
+    const int32 Num=bPregunta ? 1 : P.Opciones.Num();
+    const FString Tarea=bEnFila ? FString::Printf(TEXT("Plaza del Trigo · Fila del pan · %s%s"),
+        *C.ClienteEn(P.DialogoFila).Rasgo,bPregunta ? TEXT("") : TEXT(" · Anotado en el diario")) : C.Tarea(P.Caso(),P.Dialogo);
+    const FString Nombre=bEnFila ? C.ClienteEn(P.DialogoFila).Nombre+TEXT(" · ")+
+        C.ClienteEn(P.DialogoFila).Oficio : C.Nombre(P.Dialogo);
     const float K=FactorTexto;
     const auto Medir=[&](const FString& S,float Tam,float Espacio)
     {
@@ -187,14 +207,18 @@ void AInterfaz::Dialogar(const AElvira& P,const ACalle& C)
     const FString Confirmar=P.PuedeGuardar() ? TEXT("Se guardará la decisión.") : TEXT("Prueba sin guardar.");
     const FString Teclas=P.bConfirmacion ? Confirmar+TEXT("    {Interactuar}  Confirmar     {Salir}  Cancelar") :
         (Num?TEXT("{Anterior} {Siguiente}  Elegir     {Interactuar}  Aceptar     {Salir}  Volver     {Texto}  Texto"):TEXT("{Salir}  Volver"));
-    const FString Control=Num ? FString::Printf(TEXT("%d / %d      %s"),P.Indice+1,Num,*Teclas) : Teclas;
+    const FString Control=bEnFila ?
+        FString::Printf(TEXT("%s%s{Salir}  Volver     {Texto}  Texto"),
+            bPregunta ? TEXT("{Interactuar}  Preguntar     ") : TEXT(""),
+            P.VecinosCerca>1 ? TEXT("{Cambiar}  Cambiar     ") : TEXT("")) :
+        Num ? FString::Printf(TEXT("%d / %d      %s"),P.Indice+1,Num,*Teclas) : Teclas;
     const float Fijo=68*U+AlturaTitulo+AlturaTarea+Lineas+Medir(Control,K,Area);
     float Alto=Fijo;
     TArray<float> Filas;
     TArray<FString> Rotulos;
-    for (const auto Id:P.Opciones)
+    for (int32 I=0;I<Num;++I)
     {
-        const auto R=P.TituloAccion(Id);
+        const auto R=bPregunta ? C.ReplicaEn(P.LineaFila).Pregunta : P.TituloAccion(P.Opciones[I]);
         const float Fila=FMath::Max(38*U,Medir(R,1.06f*K,Area-27*U)+15*U);
         Filas.Add(Fila);
         Rotulos.Add(R);
@@ -236,6 +260,7 @@ void AInterfaz::Cuaderno(AElvira& P)
 {
     using Hito=Sep::Hecho;
     const auto& E=P.Caso();
+    const auto Entorno=P.ContextoDiario();
     TArray<FString> V,D,F;
     if (E.Hay(Hito::Ocho)) ((E.Leidos&Sep::Bit(Hito::Ocho))?V:D).Add(TEXT("Salieron ocho del horno."));
     if (E.Hay(Hito::Seis)) ((E.Leidos&Sep::Bit(Hito::Seis))?V:D).Add(TEXT("Seis llegaron al molino."));
@@ -264,11 +289,20 @@ void AInterfaz::Cuaderno(AElvira& P)
     }
     if (E.Liberados())
     {
-        if (E.Cantidad(Sep::Ubicacion::Corral)) F.Add(TEXT("Cargar en el corral junto al Azogue."));
-        if (E.Cantidad(Sep::Ubicacion::Mula)) F.Add(TEXT("Entregar la carga en el Trigo."));
-        if (E.Cantidad(Sep::Ubicacion::Horno)<2) F.Add(TEXT("{Descanso} permite recuperar la mula y pedir ayuda."));
+        const int Pendientes=E.Cantidad(Sep::Ubicacion::Corral);
+        if (Pendientes==2) F.Add(TEXT("Cargar los sacos en el corral del Azogue."));
+        if (Pendientes==1) F.Add(E.Sacos[0]==Sep::Ubicacion::Corral ?
+            TEXT("Cargar el saco de la izquierda en el corral del Azogue.") :
+            TEXT("Cargar el saco de la derecha en el corral del Azogue."));
+        if (E.Cantidad(Sep::Ubicacion::Mula))
+            F.Add(!Entorno.EnPuesto ? TEXT("Llevar la mula al puesto del Trigo y entregar la carga.") :
+                  Entorno.MulaCerca ? TEXT("Entregar la carga aquí, en el puesto de Inés.") :
+                                      TEXT("Acercar la mula al puesto para entregar la carga."));
+        if (E.Cantidad(Sep::Ubicacion::Horno)<2) F.Add(E.Ayudante ?
+            TEXT("{Descanso} permite recuperar la mula.") : TEXT("{Descanso} permite recuperar la mula o pedir ayuda."));
         D.Add(TEXT("Le debo un porte a Sol."));
     }
+    const bool bEscuchado=P.RecuerdosFila(D);
     if (!E.Abierta())
     {
         if (!E.TrabajoMartin())
@@ -296,9 +330,12 @@ void AInterfaz::Cuaderno(AElvira& P)
             else V.Add(TEXT("La cola ha crecido. Inés ha retirado el adelanto."));
             if (!E.Liberados()) F.Add(TEXT("Aún puedo hablar con Martín para reparar el daño."));
         }
-        F.Add(TEXT("Recorrer la plaza y escuchar a los vecinos."));
+        if (!E.HornoAbierto() && (!bEscuchado || (!E.TrabajoMartin() && !E.Hay(Hito::Trabajo))))
+            F.Add(FString::Printf(TEXT("El puesto de Inés abre a las %s."),*Hora(E.AbreHorno())));
+        else if (!bEscuchado) F.Add(Entorno.EnTrigo ? TEXT("Escuchar a los vecinos del Trigo.") :
+                                    TEXT("Volver a la Plaza del Trigo y escuchar a los vecinos."));
     }
-using AvisoDiario=SepLectura::Aviso;
+    using AvisoDiario=SepLectura::Aviso;
     const TCHAR* Compromiso=TEXT("Le faltan dos sacos a Inés. Tengo que averiguar qué ocurrió.");
     switch (SepLectura::Compromiso(E))
     {

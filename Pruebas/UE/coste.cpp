@@ -158,7 +158,7 @@ int main()
         }
         return Suma;
     });
-    Control+=Medir("Interpolación de cinco ciclos y transformación de posiciones y normales",900,[&](int I){
+    Control+=Medir("Interpolación de cinco marchas y siete esperas con transformación de posiciones y normales",900,[&](int I){
         double Suma=0.;
         for (const auto& C : Ciclos)
         {

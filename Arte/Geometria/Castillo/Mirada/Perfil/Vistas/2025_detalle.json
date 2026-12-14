@@ -1,0 +1,88 @@
+{
+ "archivo": "2025_detalle.png",
+ "sha256": "ef3d0d46b9a1a77e31c47671285efbb39ba3ddaed84a7e9fc67bcbd4d125b0ed",
+ "dimensiones": [
+  568,
+  704
+ ],
+ "control_camara_modo": "detalle",
+ "focal_mm": 212.81878662109375,
+ "factor": 2.4626105039458777,
+ "origen_recorte_uv": [
+  416.62149999999997,
+  104.28025
+ ],
+ "error_maximo_px": 0.0005044775739807022,
+ "marcas": {
+  "punta_cruz": {
+   "ref_m": [
+    43.00667190551758,
+    -17.851062774658203,
+    103.77100372314453
+   ],
+   "primera_pieza": null,
+   "diferencia_m": null,
+   "error_px": 0.00040452308823469093
+  },
+  "centro_cruz": {
+   "ref_m": [
+    43.00666809082031,
+    -17.851062774658203,
+    103.33499908447266
+   ],
+   "primera_pieza": "Ensayo · Castillo_ensayo · Metal",
+   "diferencia_m": -0.07388409138215479,
+   "error_px": 0.0003784137481828199
+  },
+  "arco": {
+   "ref_m": [
+    43.29850769042969,
+    -18.02550506591797,
+    100.77899932861328
+   ],
+   "primera_pieza": "Ensayo · Castillo_ensayo · Piedra",
+   "diferencia_m": -0.11183434227407929,
+   "error_px": 0.00035747987557955196
+  },
+  "perfil_izquierdo": {
+   "ref_m": [
+    42.807228088378906,
+    -18.886390686035156,
+    101.8030014038086
+   ],
+   "primera_pieza": null,
+   "diferencia_m": null,
+   "error_px": 0.0004040089524326979
+  },
+  "campana_alta": {
+   "ref_m": [
+    43.00667190551758,
+    -17.851062774658203,
+    99.40499877929688
+   ],
+   "primera_pieza": "Ensayo · Castillo_ensayo · Metal",
+   "diferencia_m": -0.22460510617474228,
+   "error_px": 0.000463051071666978
+  },
+  "campana_baja": {
+   "ref_m": [
+    43.00667190551758,
+    -17.851062774658203,
+    98.13600158691406
+   ],
+   "primera_pieza": "Ensayo · Castillo_ensayo · Metal",
+   "diferencia_m": 0.39115588617922015,
+   "error_px": 0.000384323114125465
+  },
+  "reloj": {
+   "ref_m": [
+    49.18408203125,
+    -15.443643569946289,
+    88.85299682617188
+   ],
+   "primera_pieza": "Ensayo · Castillo_ensayo · Metal",
+   "diferencia_m": -0.06897019513242597,
+   "error_px": 0.0005044775739807022
+  }
+ }
+}

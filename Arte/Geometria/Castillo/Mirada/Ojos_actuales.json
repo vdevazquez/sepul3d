@@ -1,0 +1,49 @@
+{
+ "escena": "03 · Ensayo arquitectónico · piloto",
+ "control": {
+  "Castillo/control_camaras.json": "8cbf8ba7f32d5649f9c6b43c5bc6d12d9e9a60a186d388fcf036339f139e96d2",
+  "control_terreno.json": "ab7670e1bb855bf68cd8f7bd49f0eea4d18f6927ec8c5f5e9702a5bb3184979a",
+  "Castillo_ensayo.glb": "7644ced57e8a5a1f8d5e7c877b3fc03379b26c2bc6f477c97d87454350d8069a",
+  "control_glb.json": "27fa6ff1c41cc3de3f0101ce5a3f0c231d94eb597bf959576e1c04713fc5c00d",
+  "Castillo/Mirada/Anterior/Ojos_G.json": "f69274cdeb06d7a76db1b5095f63c9c8bfbe2b5c48ad3380c19df122ef48bf11",
+  "Castillo/Mirada/Anterior/Terreno_G.json": "952dbdaaeae4f07b86a526d3f8a58fec2e749e5ce281028d4bc62e7e3066b257"
+ },
+ "origen_etrs89_utm30_y_cota_m": [
+  437250,
+  4572050,
+  900
+ ],
+ "ojos": {
+  "2016": {
+   "x": 73.726662595,
+   "y": -25.825662841,
+   "z_suelo_m": 79.39453125,
+   "z_ojo_m": 81.04453125,
+   "delta_altura_m": 0.568096170000004,
+   "altura_ajuste_foto_m": 1.0819038300000017,
+   "apoyo_visible": "Apariencia · P01 · adoquin_plaza",
+   "delta_dibujo_m": 0.003997802734375
+  },
+  "2018": {
+   "x": 73.453635096,
+   "y": -19.698022111,
+   "z_suelo_m": 79.36698913574219,
+   "z_ojo_m": 81.0169891357422,
+   "delta_altura_m": 0.44287892274219587,
+   "altura_ajuste_foto_m": 1.2071210772578098,
+   "apoyo_visible": "Apariencia · P01 · adoquin_plaza",
+   "delta_dibujo_m": 0.00400543212890625
+  },
+  "2025": {
+   "x": 77.008644227,
+   "y": -17.507923588,
+   "z_suelo_m": 79.33000183105469,
+   "z_ojo_m": 80.9800018310547,
+   "delta_altura_m": 0.011180605054690318,
+   "altura_ajuste_foto_m": 1.6388193949453154,
+   "apoyo_visible": "Apariencia · P02 · losa_clara",
+   "delta_dibujo_m": 0.003997802734375
+  }
+ },
+ "nota": "La altura del ojo usa suelo físico de 03, independiente de la lámina gráfica del firme. El valor Z se expresa en metros sobre 900."
+}

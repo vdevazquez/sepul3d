@@ -97,7 +97,7 @@
   "perfil": "Castillo/control_niveles.json",
   "retranqueo": "Castillo/control_retranqueo.json",
   "resalte": "El resalte de la esquina sigue los dos retornos próximos a u=12,257 y u=12,354. Se ensaya un vuelo progresivo de hasta 0,267 m desde Z local 94,06 m, sin trasladar el apoyo catastral. Cota de campo pendiente.",
-  "material": "Mampostería · Castillo_ensayo, UV en metros. Las superficies curvas se desarrollan en longitud de arco con una costura posterior. V de Blender igual a Z local − 79 m, V glTF igual a 1 − V de Blender.",
+  "material": "Mampostería · Castillo con período de 4 m. U longitudinal con una costura posterior y V de glTF igual a (80 − Z local)/4. Sillería · Regidor sobre un atlas de 9,9381 × 10,53 m sin repetición. Ver ambas fichas Mapas.json en Castillo/Materiales.",
   "cubiertas": {
     "ajuste": [
       87.93585,
@@ -217,7 +217,7 @@
     }
   },
   "control": "Coronación sobre banda exterior de cada torre y galerías con restricción de cubierta LiDAR 2025. El P98 interior se conserva como control. Sin cota de campo.",
-  "estado": "Ensayo de exterior. Conservar con Encuentro_ensayo y la otra pieza de la Cárcel. Lecturas de 2016, 2018, 2025 y gnomon documentado en 2026. No modifica la circulación. Oculta solo 0540 en la capa del montaje. Se conserva el apoyo catastral de las otras partes.",
+  "estado": "Ensayo de exterior. Conservar con Encuentro_ensayo y la otra pieza de la Cárcel. Lecturas de 2016, 2018, 2025 y gnomon documentado en 2026. No modifica la circulación. Oculta solo 0540 en la capa del montaje. Se conserva el apoyo catastral de las otras partes. La coronación se ensaya con la lectura de dos campanas y una envolvente de nido. Numeral IIII y señales de la puerta según tomas de febrero de 2025. Cuarterones y juntas de piedra aproximados con dos vistas de 2025 y contraste de 2016. Acabados de los paños de la Plaza de España pendientes de comprobación en campo.",
   "frente_29": {
     "extremos_cable_ensayo": [
       {
@@ -406,9 +406,9 @@
   "material_29": "Mampostería clara · Castillo_ensayo en 0542/29. U en metros a partir del desarrollo de /30, V en Blender igual a Z menos 80 m. El resto del Castillo conserva la caliza original.",
   "retirados": "La cubierta de 0542 de Encuentro_ensayo sustituye 49 remates exteriores de /29. Se conserva el canalón.",
   "malla": {
-    "triangulos": 56732,
-    "primitivas": 9,
-    "bytes": 5838176
+    "triangulos": 64676,
+    "primitivas": 10,
+    "bytes": 6647228
   },
   "sha256_origen": {
     "modelo_castillo.py": "79d3cc88ad125a004d95fb49fdc90148a909d756e3d39d54184b28bbc47128db",
@@ -416,7 +416,7 @@
     "Castillo_ensayo.glb": "babda45314f93c771defc7a48fb05ee3aa5e94b189faacbe01359e9e43a4ed8a",
     "Castillo_ensayo.json": "912de1a2f3fed5388a060db522629e591de5b1dc8ed1424deb5bae27cf631ef7"
   },
-  "sha256_variante": "9c926dcf2110e9f785a242827404c812ed8234838b48b14817bbc726d9a1f93a",
+  "sha256_variante": "7644ced57e8a5a1f8d5e7c877b3fc03379b26c2bc6f477c97d87454350d8069a",
   "remate": {
     "id": "F0542-00-029",
     "fuente": "Ajuste de cubierta de 2025 en la esquina de la antigua cárcel. Ver créditos del vuelo y del lote de origen.",
@@ -446,8 +446,8 @@
       -0.22036
     ]
   },
-  "sha256_glb": "9c926dcf2110e9f785a242827404c812ed8234838b48b14817bbc726d9a1f93a",
-  "version": "G",
+  "sha256_glb": "7644ced57e8a5a1f8d5e7c877b3fc03379b26c2bc6f477c97d87454350d8069a",
+  "version": "Espadaña E, materiales de la Plaza de España y puerta del Regidor con cuarterones",
   "comprobacion": "Planeamiento/Control_enrasada.json",
   "origen_control": "Planeamiento/Control/Castillo.glb",
   "control_frente_29": "Planeamiento/Verificacion_29G.json",
@@ -460,5 +460,212 @@
     "codificacion": "RGB8 lineal. UV glTF / 3. Multiplicar color por COLOR_0 y 1,12. Altura de sombreado. Alzado de estudio con la junta rebajada.",
     "color": "172fda3b7234802562a2568fe8313caafe2fee8d7bc69b21c9ec4beb054fa795",
     "altura": "85bd0f8f6af07be1921d5fa33cdc38d8f22112d22e4f190a82923303692613a8"
+  },
+  "variante": "Reloj_E",
+  "sha256_control": "9c926dcf2110e9f785a242827404c812ed8234838b48b14817bbc726d9a1f93a",
+  "cambio": {
+    "Piedra": {
+      "anterior": 11912,
+      "retirados": 288,
+      "nuevos": 800,
+      "actual": 12424
+    },
+    "Metal": {
+      "anterior": 3278,
+      "retirados": 328,
+      "nuevos": 920,
+      "actual": 3870
+    },
+    "Madera": {
+      "anterior": 4552,
+      "retirados": 684,
+      "nuevos": 1774,
+      "actual": 5642
+    }
+  },
+  "espadana": "Perspectivas de Plaza de España de 2016, 2018 y 2025. Lectura provisional en Castillo/Mirada. Cotas y herrajes sujetos a comprobación. Ver licencias del Castillo.",
+  "sha256_remate_E": "cb25a4748c4d515612a0b9087d51355eefce499c6d62cd7104c7d6cb04024e23",
+  "detalle_portada": "Castillo/Portal1/Casa_del_Regidor.json",
+  "placa": {
+    "numero": 1,
+    "u_m": 4.314,
+    "z_m": 82.124,
+    "d_m": 0.027,
+    "ancho_m": 0.159,
+    "alto_m": 0.159,
+    "centro_xyz_m": [
+      48.825283,
+      -16.586006,
+      82.124
+    ],
+    "eje_xy": [
+      0.336081,
+      0.941833
+    ],
+    "normal_xy": [
+      0.941833,
+      -0.336081
+    ],
+    "distancia_xy_DGC_m": 2.782623,
+    "direccion_dgc": "PZ ESPAÑA 1",
+    "direccion_xy_m": [
+      51.3425,
+      -15.4
+    ],
+    "arista": "F0540-00-010"
+  },
+  "contraste_portada": "Castillo/Portal1/Contraste.json",
+  "inscripciones": [
+    {
+      "rotulo": "Sepúlveda",
+      "paño": "F0540-00-010",
+      "centro_u_z_m": [
+        3.9701475409836067,
+        81.0350396039604
+      ],
+      "ancho_alto_m": [
+        0.33442622950819667,
+        0.06764356435643565
+      ],
+      "fondo_y_frente_m": [
+        0.032,
+        0.035500000000000004
+      ],
+      "vertices": 322
+    },
+    {
+      "rotulo": "Villa del",
+      "paño": "F0540-00-010",
+      "centro_u_z_m": [
+        3.9111311475409836,
+        80.96256435643564
+      ],
+      "ancho_alto_m": [
+        0.2262295081967213,
+        0.04348514851485148
+      ],
+      "fondo_y_frente_m": [
+        0.032,
+        0.035500000000000004
+      ],
+      "vertices": 204
+    },
+    {
+      "rotulo": "CORDERO",
+      "paño": "F0540-00-010",
+      "centro_u_z_m": [
+        3.971622950819672,
+        80.90458415841584
+      ],
+      "ancho_alto_m": [
+        0.33934426229508197,
+        0.053148514851485154
+      ],
+      "fondo_y_frente_m": [
+        0.032,
+        0.035500000000000004
+      ],
+      "vertices": 248
+    },
+    {
+      "rotulo": "ASADO",
+      "paño": "F0540-00-010",
+      "centro_u_z_m": [
+        3.9308032786885247,
+        80.8369405940594
+      ],
+      "ancho_alto_m": [
+        0.25573770491803277,
+        0.04831683168316832
+      ],
+      "fondo_y_frente_m": [
+        0.032,
+        0.035500000000000004
+      ],
+      "vertices": 148
+    },
+    {
+      "rotulo": "PLAZA",
+      "paño": "F0542-00-029",
+      "centro_u_z_m": [
+        10.678022222222221,
+        82.23219213483146
+      ],
+      "ancho_alto_m": [
+        0.08529866666666668,
+        0.033556179775280894
+      ],
+      "fondo_y_frente_m": [
+        0.14700000000000002,
+        0.15050000000000002
+      ],
+      "vertices": 104
+    },
+    {
+      "rotulo": "DEL",
+      "paño": "F0542-00-029",
+      "centro_u_z_m": [
+        10.676551555555555,
+        82.18389157303372
+      ],
+      "ancho_alto_m": [
+        0.05539511111111112,
+        0.02542134831460674
+      ],
+      "fondo_y_frente_m": [
+        0.14700000000000002,
+        0.15050000000000002
+      ],
+      "vertices": 64
+    },
+    {
+      "rotulo": "TRIGO",
+      "paño": "F0542-00-029",
+      "centro_u_z_m": [
+        10.62654888888889,
+        82.11016966292135
+      ],
+      "ancho_alto_m": [
+        0.1715777777777778,
+        0.06253651685393258
+      ],
+      "fondo_y_frente_m": [
+        0.14700000000000002,
+        0.15050000000000002
+      ],
+      "vertices": 148
+    }
+  ],
+  "cuatro": {
+    "inscripcion": "IIII",
+    "anterior": "IV",
+    "centro_u_z_m": [
+      5.5105,
+      88.853
+    ],
+    "radio_m": 0.5905,
+    "orientacion_grados_desde_vertical": 120,
+    "espaciado_interiores_m": 0.0258,
+    "espaciado_exteriores_m": 0.032,
+    "anchura_m": 0.014,
+    "rango_radial_m": [
+      0.339,
+      0.483
+    ],
+    "salida_m": -0.0154
+  },
+  "sha256_portal": "5cf27668b41fc224254f3142b5daa06c07104caed0149a251de5e1538761f60d",
+  "acabado_regidor": "Castillo/Materiales/Fabrica.json",
+  "contraste_acabado": "Castillo/Materiales/Contraste.json",
+  "sha256_fabrica": "63aada4352e4eb44cfc180a0fb6f0a6a2592b0f558d3d4c419ba13cfea37a9a6",
+  "carpinteria": "Castillo/Carpinteria/Portada.json",
+  "contraste_carpinteria": "Castillo/Carpinteria/Malla.json",
+  "tendidos_opcionales": false,
+  "coronacion": {
+    "antecedente": "Castillo/Mirada/Anterior/Castillo_G.glb",
+    "contraste": "Castillo/Mirada/Corona/Contraste.json",
+    "eco": "Castillo/Mirada/Corona/Vuelo.json",
+    "apoyo": "Castillo/Mirada/Corona/Apoyo_Reloj_E.json",
+    "limites": "Fecha de permanencia del nido, herrajes, alturas y fondo del remate pendientes de medida independiente."
   }
 }

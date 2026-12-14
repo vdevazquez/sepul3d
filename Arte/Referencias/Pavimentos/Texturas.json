@@ -1,0 +1,28 @@
+{
+  "w": 2048,
+  "h": 1024,
+  "ancho_m": 24,
+  "fondo_m": 12,
+  "altura_m": 0.009,
+  "uv_blender_desde_abajo": [
+    [
+      0.03070946595301519,
+      0.02816096255442473,
+      0.8306456407137063
+    ],
+    [
+      -0.05632192510884946,
+      0.06141893190603038,
+      4.116815557106701
+    ]
+  ],
+  "lectura": "T02 · Una sola isla UV para el contorno de la Cárcel. Color RGB8 sRGB. Altura y rugosidad de gris lineal. Multiplicar la matriz de Blender por (E,N,1) local. En glTF y UE usar v=1−v_Blender. Extender los bordes, sin repetición. Relieve visual sin desplazamiento físico.",
+  "semilla": 5422016,
+  "color": "e47076ccb65ad18162c7881f10304b307c1100c67f293e3ee5c02ef4464b9fad",
+  "altura": "f4568d5409712d84caeb022a10cc847b9496da50fff38de71bdddc25f5c1f390",
+  "rugosidad": "a990085df1c68f7309f030f77b5c8f1b3fbf7f6f382218d85c470152a71c8034",
+  "web_rgba8": {
+    "color": "97ae3b8d41dd92270b299fbec4524b5c304e1b475f3c4381ca7440b530216a7e",
+    "relieve": "0dd82e8a26e4a2ba56be009dd7e680641cf7c381f5e7bdf6e0ab400b64d1b87e"
+  }
+}

@@ -348,7 +348,7 @@ static void Ensayos()
     std::ifstream F("Content/Datos/Ensayos.spl",std::ios::binary);
     assert(F);
     std::vector<std::uint8_t> B(std::istreambuf_iterator<char>(F),{});
-    std::size_t Secciones=0,Vertices=0,Caras=0,Firmes=0,Copas=0,Coches=0,Norte=0,Ramaje=0,CarasRamaje=0;
+    std::size_t Secciones=0,Vertices=0,Caras=0,Firmes=0,Copas=0,Coches=0,Norte=0,Ramaje=0,CarasRamaje=0,Frondas=0,CarasMargen=0;
     std::size_t Caliza=0,Planos=0,Invertidos=0,Enrasada=0;
     ControlPlaza Plaza;
     double ErrorPiedra=0.,ErrorDirecto=0.;
@@ -391,6 +391,7 @@ static void Ensayos()
         if (M.Parte==2004) ++Copas;
         if (M.Parte==2005) ++Coches;
         if (M.Parte==2009) { ++Ramaje; CarasRamaje+=M.Tri; }
+        if (M.Parte==2010) { ++Frondas; CarasMargen+=M.Tri; }
         Vertices+=M.N;
         Caras+=M.Tri;
         for (std::uint32_t I=0; I<M.N; ++I)
@@ -403,6 +404,7 @@ static void Ensayos()
             if (M.Parte==2005) assert(P.X>-4100 && P.X<-3200 && P.Y>7400 && P.Y<8400);
             if (M.Parte==394) assert(P.X>2000 && P.X<9000 && P.Y>-12500 && P.Y<-5000 && P.Z>9000 && P.Z<15000);
             if (M.Parte==551) assert(P.X>-6500 && P.X<-3900 && P.Y>2600 && P.Y<4900 && P.Z>6400 && P.Z<9500);
+            if (M.Parte==2010) assert(P.X>2380 && P.X<4690 && P.Y> -6130 && P.Y< -3780 && P.Z>10260 && P.Z<11490);
             if (M.Parte==2009) assert(P.X>2100 && P.X<2900 && P.Y>-3600 && P.Y< -1400 && P.Z>9700 && P.Z<10600);
             if (M.Parte==2008) assert(P.X>-1300 && P.X<-900 && P.Y>7100 && P.Y<7900 && P.Z>7600 && P.Z<9300);
             if (M.Parte==2007) assert(P.X>-4100 && P.X<-1900 && P.Y>1200 && P.Y<3800 && P.Z>7000 && P.Z<10100);
@@ -414,19 +416,19 @@ static void Ensayos()
     assert(SepGeo::LeerEnsayo(B.data(),B.size(),Comprobar));
     Plaza.Resumen();
     assert(Norte==6 && Firmes>=9 && Copas==12 && Coches==3);
-    assert(Ramaje==3 && CarasRamaje==51792);
-    for (unsigned Id:{591u,2003u,2004u,2005u,2009u})
+    assert(Ramaje==3 && CarasRamaje==51792 && Frondas==3 && CarasMargen==174564);
+    for (unsigned Id:{591u,2003u,2004u,2005u,2009u,2010u})
     {
         assert(SepVista::ProtegeFachada(Id)==(Id==591));
         for (int Vuelo=0;Vuelo<=2;++Vuelo) for (bool Orto:{false,true})
         {
             const bool Mostrar=Id==591 || (Id==2003 && !Orto) || (Id==2005 && Vuelo==2) ||
-                               ((Id==2004 || Id==2009) && Vuelo!=0);
+                               ((Id==2004 || Id==2009 || Id==2010) && Vuelo!=0);
             assert(SepVista::MostrarGrupo(Id,Orto,Vuelo)==Mostrar);
         }
     }
-    std::cout<<"82 OK  Ramaje de la Subida · "<<CarasRamaje<<" triángulos, tres grupos sin colisión. "
-             <<"30 combinaciones de capa y ortofoto.\n";
+    std::cout<<"82 OK  Ramaje de la Subida · "<<CarasRamaje<<" y "<<CarasMargen<<" triángulos, seis grupos sin colisión. "
+             <<"36 combinaciones de capa y ortofoto.\n";
     assert(Caliza>Enrasada && Enrasada>=120 && Planos<Caliza);
     assert(ErrorPiedra<=.009 && ErrorPiedra<ErrorDirecto);
     std::cout<<"78 OK  UV de piedra · la conversión simulada a FP16 sobre todos los vértices tiene máximos de "
@@ -471,7 +473,7 @@ static void Animaciones()
         Modelos.push_back(M);
         Total+=M.Tri;
     };
-    assert(SepGeo::LeerEnsayo(B.data(),B.size(),Modelo,true) && Modelos.size()==25);
+    assert(SepGeo::LeerEnsayo(B.data(),B.size(),Modelo,true) && Modelos.size()==32);
     std::cout<<"10 OK  FIG1 "<<Modelos.size()<<" figuras y objetos, "<<Total<<" triángulos. Frente local +X.\n";
     std::ifstream Muestras("Content/Datos/Hilos.spl",std::ios::binary);
     std::vector<std::uint8_t> Hilos(std::istreambuf_iterator<char>(Muestras),{});
@@ -498,13 +500,14 @@ static void Animaciones()
         }
         return true;
     }));
-    assert(Nombres==16 && Coordenadas==46190 && Fronteras==96);
+    assert(Nombres==23 && Coordenadas==71329 && Fronteras==96);
     assert(!SepTejido::LeerHilos(Hilos.data(),Hilos.size()-1,[](const SepTejido::Pieza&){return true;}));
     std::cout<<"32 OK  HIL1 · "<<Coordenadas<<" muestras textiles, "<<Nombres<<" figuras, "<<Fronteras<<" caras de transición.\n";
     const auto Ciclo=[&](const SepGeo::Ciclo& C)
     {
         const auto& M=Modelos[C.Modelo];
         assert(C.N==M.N);
+        if (C.EnEspera()) return; // La batería de la cola recorre los 120 cuadros de cada ciclo.
         const bool Mula=C.Modelo==7;
         if (Mula) assert(C.Partes==18 && C.Inicio(17)==4479 && C.Cantidad(17)==118);
         double Alto=0.,Error=0.,MinZ=1e9,MaxZ=-1e9,Deslizamiento=0.;
@@ -689,7 +692,7 @@ static void Relieve()
         if (Mat==0) assert(Z>0);
     }
     std::cout<<"   BOR1 · "<<Parche.Celdas<<" celdas retiradas y "<<Parche.Tri<<" triángulos añadidos ("<<Grupos[0]<<"/"<<Grupos[1]<<"/"<<Grupos[2]<<"). "
-             <<(Rejilla+Parche.Tri)<<" caras del ensayo con Barbacana, Los Fueros, pies de 0583, 0584, 0591, 0530, 0551 y 0817, desembarco, lateral y pretil de El Salvador.\n";
+             <<(Rejilla+Parche.Tri)<<" caras del ensayo con Barbacana, Los Fueros, pies de 0583, 0584, 0591, 0530, 0551, 0817, 0571 y 0556, desembarco, lateral y pretil de El Salvador.\n";
     // Control independiente de la altura de juntas y piezas sobre sus triángulos de suelo.
     std::ifstream G("Content/Datos/Ensayos.spl",std::ios::binary);
     std::vector<std::uint8_t> Bfirmes(std::istreambuf_iterator<char>(G),{});
@@ -697,16 +700,33 @@ static void Relieve()
     SueloFisico.Cargar(B,Borde);
     double Desajuste=0.;
     std::size_t Muestras=0;
+    SepTabicas::Contacto Superficie;
+    assert(Recorte.Escalones.Compatible(Parche));
+    assert(Superficie.Preparar(Recorte.Escalones));
+    std::size_t Huellas=0;
+    bool Canal=false;
     const auto Comprobar=[&](double X,double Y,double Z)
     {
         const double Hlocal=SueloFisico.Leer({X,Y,0.}).Altura;
         const double Offset=Z-Hlocal;
-        Desajuste=std::max(Desajuste,std::min(std::abs(Offset-.4),std::abs(Offset-1.)));
+        double Error=std::min(std::abs(Offset-.4),std::abs(Offset-1.));
+        if (Canal)
+        {
+            // Los dos bordes de la discontinuidad comparten XY. El acabado
+            // puede tocar cualquiera de los dos. Las botas solo toman el alto.
+            double Menor=1.e20;
+            const bool EnTabica=Superficie.PorPunto({X,Y,0.},1.e-7,[&](double Altitud)
+                {Menor=std::min(Menor,std::abs(Z-Altitud-.05));},.0006);
+            if (EnTabica) ++Huellas;
+            Error=EnTabica?Menor:std::abs(Offset-.05);
+        }
+        Desajuste=std::max(Desajuste,Error);
         ++Muestras;
     };
     assert(SepGeo::LeerEnsayo(Bfirmes.data(),Bfirmes.size(),[&](const SepGeo::Visual& M)
     {
         if (M.Parte!=2003) return;
+        Canal=M.Canal();
         for (std::uint32_t I=0; I<M.N; ++I)
         {
             const auto P=M.Vertice(I).P;
@@ -718,8 +738,9 @@ static void Relieve()
             Comprobar((P.X+Q.X+R.X)/3,(P.Y+Q.Y+R.Y)/3,(P.Z+Q.Z+R.Z)/3);
         }
     }));
-    assert(Muestras>100000 && Desajuste<.01);
-    std::cout<<"   Firmes · "<<Muestras<<" vértices y centros, diferencia máxima respecto al margen gráfico de 4 o 10 mm: "
+    std::cout<<"   TAB1 · "<<Huellas<<" apoyos de ES01 y desajuste global "<<Desajuste<<" cm.\n";
+    assert(Muestras>100000 && Desajuste<.01 && Huellas>1000);
+    std::cout<<"   Firmes · "<<Muestras<<" vértices y centros, diferencia máxima respecto al margen gráfico de 0,5, 4 o 10 mm de "
              <<Desajuste*10<<" mm. Sin alterar la colisión.\n";
     std::cout<<"11 OK  LDR1 "<<V.size()<<" vértices, "<<Caras<<" triángulos. Paso 50 cm, caras hacia arriba, parche original 62 × 62 vértices.\n";
 }
@@ -1461,6 +1482,37 @@ int main(int argc, char** argv)
         double Lado=0;
         for (int I=0; I<Hz; ++I) Lado=SepVista::Amortiguar(Lado,144.,1./Hz,10.);
         assert(std::abs(Lado-144.*(1.-std::exp(-10)))<1.e-6);
+    }
+    {
+        int Ensayos=0;
+        for (int Hz:{24,30,60,90,120,144,240})
+        {
+            const double Dt=1./Hz;
+            double MargenLateral=0.,Vel=0.;
+            for(int I=0;I<2*Hz;++I)
+            {
+                const double Antes=Vel;
+                const double L=SepVista::Retomar(MargenLateral,144.,Dt,Vel,true);
+                assert(Vel<=220. && Vel-Antes<=1000.*Dt+1.e-8 && std::abs(L-MargenLateral-Vel*Dt)<1.e-8);
+                assert(L>=MargenLateral && L<=144.);
+                MargenLateral=L;
+            }
+            assert(MargenLateral>143.99);
+            const double SinFreno=SepVista::Amortiguar(MargenLateral,0.,Dt,10.);
+            assert(SepVista::Retomar(MargenLateral,0.,Dt,Vel,true)==SinFreno && Vel==0.);
+            assert(SepVista::Retomar(0.,144.,Dt,Vel,false)==SepVista::Amortiguar(0.,144.,Dt,10.));
+            assert(SepVista::Retomar(0.,144.,0.,Vel,true)==0.);
+            assert(SepVista::Retomar(-50.,144.,Dt,Vel,true)==SepVista::Amortiguar(-50.,144.,Dt,10.));
+            assert(SepVista::FueraDelVano({}) && !SepVista::FueraDelVano({.1,0.,0.,0}));
+            for (int Q=44;Q<=143;++Q)
+            {
+                const auto Esquina=[&](double L){return L<=Q ? 1.:.45;};
+                const double Fino=SepVista::Hombro(1.,false,Esquina,true);
+                assert(Fino<=Q && Q-Fino<=1.800000001 && Fino>=SepVista::Hombro(1.,false,Esquina));
+                ++Ensayos;
+            }
+        }
+        std::cout<<"132 OK  Hombro · "<<Ensayos<<" márgenes de esquina, salida limitada a 220 cm/s y 1.000 cm/s², de 24 a 240 Hz.\n";
     }
     assert(SepVista::Oculta(false,78.) && SepVista::Oculta(true,104.) && !SepVista::Oculta(true,106.));
     for (bool Reducir:{false,true})

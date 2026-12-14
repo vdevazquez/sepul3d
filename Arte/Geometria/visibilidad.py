@@ -26,12 +26,16 @@ def load(name):
         return {r['id']:r for r in csv.DictReader(f,delimiter=';')}
 fronts=load('Frentes.csv');shots=load('Tomas.csv')
 cameras={};optics={};tests=[]
-for o in sorted(s.objects,key=lambda t:t.name):
-    if o.type!='CAMERA' or o.data.type!='PERSP' or o.name[:1]!='C' or not o.name[1:3].isdigit():continue
+def indice(o):
+    code=o.name.partition(' · ')[0]
+    return int(code[1:]) if code.startswith('C') and code[1:].isdigit() else -1
+for o in sorted((o for o in s.objects if o.type=='CAMERA' and o.data.type=='PERSP' and indice(o)>0),key=indice):
+    code=o.name.partition(' · ')[0]
+    assert code not in cameras
     res=tuple(map(int,o.get('formato','1440 × 900').split(' × ')))
     lens=o.calc_matrix_camera(deps,x=res[0],y=res[1],scale_x=1,scale_y=1)
     projection=lens@o.matrix_world.inverted()
-    cameras[o.name[:3]]=(o,projection,res[0]/res[1])
+    cameras[code]=(o,projection,res[0]/res[1])
     basis=o.matrix_world.to_quaternion()
     front=basis@Vector((0,0,-1));up=basis@Vector((0,1,0));right=basis@Vector((1,0,0))
     ok,p,_,_=land.ray_cast(Vector((o.location.x,o.location.y,180)),Vector((0,0,-1)),distance=220)
@@ -65,7 +69,7 @@ for o in sorted(s.objects,key=lambda t:t.name):
         x,y,z,w=projection@Vector((*target,1.))
         tests.append(math.dist(((1+x/w)*res[0]*.5,(1-y/w)*res[1]*.5),
                                (principal[0]+a*focal/d,principal[1]-b*focal/d)))
-    optics[o.name[:3]]={'nombre':o.name,'xyz':list(o.location),'frente':list(front),'arriba':list(up),
+    optics[code]={'nombre':o.name,'xyz':list(o.location),'frente':list(front),'arriba':list(up),
             'altura_m':o.location.z-p.z,'focal_mm':o.data.lens,'ancho_px':res[0],'alto_px':res[1],
             'focal_px':focal,'centro_px':principal,'ndc_filas':[list(row)for row in projection]}
 assert max(tests)<.06,max(tests)
@@ -91,6 +95,13 @@ for key,site in shots.items():
         q=A.lerp(B,.08+a*.21)+normal*.077
         ok,hit,_,_=land.ray_cast(Vector((*q,210)),Vector((0,0,-1)),distance=300)
         assert ok
+        if key=='F0586-00-041':
+            # Además del pie, se controla el cuerpo alto que contiene el par de vanos.
+            points.extend(Vector((*q,z))for z in [87.6,91.4,95.3,96.6])
+        if key=='F0556-00-004':
+            # Alturas interiores al paño alto y exteriores al tejado vecino 0554.
+            points.extend(Vector((*q,z))for z in [79.7,81.4,83.5])
+            continue
         if key=='F0537-00-002':
             # Banda alta observada por encima de la cubierta de 0533.
             # Las estaciones son cotas locales de prueba dentro de ese paño.
@@ -101,6 +112,12 @@ for key,site in shots.items():
             # 2,38 m según la hipótesis de Soportales_sin_suelo_observado.json.
             offset=2.38 if key in ['F0832-00-004','F0831-00-003'] else 0
             points.append(Vector((*(q+normal*offset),hit.z+1.47+level*2.88)))
+    # En el retorno de Trigo se comprueba por separado la franja del nombre a
+    # su altura. Las otras lecturas de esta misma arista conservan su retícula.
+    rotulo=[]
+    if key=='F0542-00-029':
+        eje=(A-B).normalized()
+        rotulo=[Vector((*(B+eje*u+normal*.148),z)) for u in (10.55,10.629,10.708) for z in (81.975,82.0934,82.206)]
     candidates=[]
     for name,(cam,projection,aspect)in cameras.items():
         vec=cam.location.xy-lens
@@ -108,7 +125,8 @@ for key,site in shots.items():
         angle=normal.dot(vec.normalized())
         if angle<.23:continue
         visible=[]
-        for pt in points:
+        muestras=rotulo if rotulo and name=='C109' else points
+        for pt in muestras:
             uv=project(projection,pt)
             if uv is None:continue
             u,v=uv
@@ -129,14 +147,21 @@ for key,site in shots.items():
         bounds=[min(U),min(V),max(U),max(V)]
         cx,cy=sum(U)/len(U),sum(V)/len(V)
         focus=max(.24,1.-1.16*math.hypot(cx-.5,cy-.5))
-        frac=len(visible)/len(points)
+        frac=len(visible)/len(muestras)
         width=(max(U)-min(U))*aspect
         score=frac**.9*angle**.63*focus*(.031+min(.9,width))**.45
         if name=='C76' and key=='F0551-00-001':score+=.4
         if name=='C48' and key in ['F0591-00-004','F0590-00-001','F0583-00-004']:score+=.4
-        candidates.append([score,name,len(visible),len(points),angle,vec.length,bounds])
+        candidates.append([score,name,len(visible),len(muestras),angle,vec.length,bounds])
     candidates.sort(reverse=True)
-    for k,item in enumerate(candidates[:3]):
+    # Junto a los tres encuadres con mayor cobertura se conserva el encuadre
+    # de la identificación urbana cuando supera la misma criba de visibilidad.
+    asociadas={'F0540-00-010':'C108','F0542-00-029':'C109'}
+    planos=[it for it in candidates if it[1]!=asociadas.get(key)][:3]
+    planos.extend(it for it in candidates if it[1]==asociadas.get(key))
+    if key in asociadas:
+        print('PLACA',key,[(it[1],it[2]) for it in planos])
+    for k,item in enumerate(planos):
         score,name,visible,total,angle,d,bounds=item
         results.append([key,record['estado'],k+1,name,visible,total,round(visible/total,4),round(angle,4),round(d,3),*[round(q,4)for q in bounds],round(score,5)])
 with (root/'Visibilidad.csv').open('w',encoding='utf-8-sig',newline='')as f:
@@ -148,6 +173,6 @@ studies=set(k for k in shots if fronts[k]['estado']=='aproximado')
 report={'camaras_perspectiva':len(cameras),'controles_opticos':len(tests),'error_traslado_max_px':round(max(tests),6),
     'tramos_ensayados':len(shots),'con_dos_o_mas_puntos_en_vista':len(tested),
     'aproximados_con_vista':len(tested&studies),'aproximados_sin_vista':sorted(studies-tested),
-    'criterio':'Mínimo de dos puntos del plano de referencia en el encuadre útil y visibles sin obstáculo cercano anterior. Cinco estaciones por altura y hasta cinco alturas teóricas. En la banda alta de F0537-00-002 se usan cotas de 87,2, 89,2 y 90,95 m. Se tolera un relieve de 51 cm delante del plano. El vuelo o la esquina que se ve puede ocultar un vano. No verifica el estado real ni la visibilidad íntegra.'}
+    'criterio':'Mínimo de dos puntos del plano de referencia en el encuadre útil y visibles sin obstáculo cercano anterior. Cinco estaciones por altura y hasta cinco alturas teóricas. En F0556-00-004 se usan 79,7, 81,4 y 83,5 m sobre el origen local. En la banda alta de F0537-00-002 se usan cotas de 87,2, 89,2 y 90,95 m. En la cuarta vista de F0542-00-029, C109, se comprueba una cuadrícula de 3 × 3 sobre el nombre de calle. En C108 se conserva la retícula general. Se tolera un relieve de 51 cm delante del plano. El vuelo o la esquina que se ve puede ocultar un vano. No verifica el estado real ni la visibilidad íntegra.'}
 print(report)
 (root/'control_visibilidad.json').write_text(json.dumps(report,indent=2,ensure_ascii=False),encoding='utf-8')

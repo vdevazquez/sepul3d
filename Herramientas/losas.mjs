@@ -1,3 +1,5 @@
+import {superficieBarbacana,semillaBA} from '../PrototipoWeb/barbacana.js'
+import banda from '../Arte/Calzada/Adoquin/Hiladas.json' with {type:'json'}
 import {superficieLosa} from '../PrototipoWeb/losas.js'
 import {superficiePlaza} from '../PrototipoWeb/adoquin.js'
 import {composicion,semilla,periodo} from '../PrototipoWeb/mezcla.js'
@@ -8,8 +10,10 @@ import {createHash} from 'node:crypto'
 const plaza=process.argv.includes('--plaza')
 const lf=process.argv.includes('--los-fueros')
 const asfalto=process.argv.includes('--calzada')
-const dir=asfalto?'../Arte/Calzada/':lf?'../Arte/Precision/Fueros/Tono/':plaza?'../Arte/Plaza/':'../Arte/Trigo/Firme/'
-const {w,h,color,relieve,escala}=asfalto?composicion('calzada'):lf?composicion():plaza?superficiePlaza():superficieLosa()
+const piezas=process.argv.includes('--barbacana')
+if([asfalto,plaza,lf,piezas].filter(Boolean).length>1)throw Error('Indica solo una opción de pavimento por llamada.')
+const dir=piezas?'../Arte/Calzada/Adoquin/':asfalto?'../Arte/Calzada/':lf?'../Arte/Precision/Fueros/Tono/':plaza?'../Arte/Plaza/':'../Arte/Trigo/Firme/'
+const {w,h,color,relieve,escala}=piezas?superficieBarbacana():asfalto?composicion('calzada'):lf?composicion():plaza?superficiePlaza():superficieLosa()
 function u32(z){const b=Buffer.alloc(4);b.writeUInt32BE(z);return b}
 function chunk(type,bytes){
  const body=Buffer.concat([Buffer.from(type),bytes])
@@ -40,5 +44,7 @@ if(lf)Object.assign(ficha,{semilla,ancho_m:periodo,fondo_m:periodo,altura_m:esca
  lectura:'LF02 · Color RGB8 sRGB. Altura y rugosidad de gris lineal. Repetir [x/1,82, y/1,82] en UV Blender. Fila 0 arriba. En UE V=1−y/1,82. El paño de suelo continúa por debajo. Mezclar con el terreno con la función de distancia cúbica suave respecto de LF02.borde_difuso, 0 a 0,55 m. Se omiten juntas y bordillos sin constatación. Tono visual estimado.'})
 if(asfalto)Object.assign(ficha,{semilla,ancho_m:periodo,fondo_m:periodo,altura_m:escala,
  lectura:'BA01 · Color RGB8 sRGB. Altura y rugosidad de gris lineal. En Blender repetir x/1,82 e y/1,82. Fila 0 arriba. En UE V=1−y/1,82. Mezcla suave con el terreno entre 0 y 0,58 m del contorno BA01.borde_difuso. Sin juntas ni marcas inferidas. Grano y tono estimados.'})
+if(piezas)Object.assign(ficha,banda,{semilla:semillaBA,ancho_m:banda.periodo,fondo_m:banda.periodo,altura_m:escala,repetir:true,
+ lectura:'BA01 · Color RGB8 sRGB, altura y rugosidad de gris lineal. Con d hacia la izquierda y s sobre el eje suavizado, UV Blender [(s+origen_uv[0])/periodo, (−d+origen_uv[1])/periodo]. En UE invertir V. Repetir ambos. Misma transición de BA01 con el terreno en el borde de 0,58 m. Tamaño y color de estudio.'})
 writeFileSync(new URL(dir+'Texturas.json',import.meta.url),JSON.stringify(ficha,null,2)+'\n')
 console.log(ficha)

@@ -1,0 +1,116 @@
+{
+  "sha256": {
+    "Opticas.json": "5c8f186df3978d35f1d1f9d23e0d5d39526d7c7474853f95c88c3b2b625bcbd3",
+    "control_glb.json": "27fa6ff1c41cc3de3f0101ce5a3f0c231d94eb597bf959576e1c04713fc5c00d",
+    "control_terreno.json": "ab7670e1bb855bf68cd8f7bd49f0eea4d18f6927ec8c5f5e9702a5bb3184979a",
+    "control_ramaje.json": "84bd630b125e80584d7e2ec40805cec7b46880f0d49e352ade4972133563f697",
+    "control_ramaje_margen.json": "1244b2a53d9df60d4b1e54eb9b43a898543a15ad465d00537f9001e5c0271651",
+    "Portales/Revision/Control.json": "ef29e4487ee6f9dc92949c33e77fc096b72a22f58a9f7ab9800fdf17183645f9"
+  },
+  "criterio": "Primer impacto de malla de Blender, sin evaluar salida alfa. Se ocultan temporalmente Follaje y Relleno de ambas copas y se conserva la madera. Se repite el rayo sobre la escena y se restauran los estados. Las distancias son geométricas.",
+  "camaras": {
+    "C105": {
+      "completo": {
+        "objeto": "Apariencia · ES01 · empedrado_irregular",
+        "indice": 4003,
+        "impacto_m": [
+          -53.318321228027344,
+          36.7823600769043,
+          104.82827758789062
+        ],
+        "distancia_m": 7.677267071523564
+      },
+      "sin_hojas": {
+        "objeto": "Apariencia · ES01 · empedrado_irregular",
+        "indice": 4003,
+        "impacto_m": [
+          -53.318321228027344,
+          36.7823600769043,
+          104.82827758789062
+        ],
+        "distancia_m": 7.677267071523564
+      }
+    },
+    "C106": {
+      "completo": {
+        "objeto": "Apariencia · ES01 · empedrado_irregular",
+        "indice": 3690,
+        "impacto_m": [
+          -57.49562072753906,
+          38.69269943237305,
+          106.59429168701172
+        ],
+        "distancia_m": 8.738346118370751
+      },
+      "sin_hojas": {
+        "objeto": "Apariencia · ES01 · empedrado_irregular",
+        "indice": 3690,
+        "impacto_m": [
+          -57.49562072753906,
+          38.69269943237305,
+          106.59429168701172
+        ],
+        "distancia_m": 8.738346118370751
+      }
+    },
+    "C107": {
+      "completo": {
+        "objeto": "Ramaje · Follaje",
+        "indice": 722,
+        "impacto_m": [
+          -31.759225845336914,
+          26.923084259033203,
+          102.11384582519531
+        ],
+        "distancia_m": 21.991364019503052,
+        "vertices_xyz_m": [
+          [
+            -31.77161407470703,
+            27.10696029663086,
+            102.15499877929688
+          ],
+          [
+            -31.93596839904785,
+            27.082197189331055,
+            102.00062561035156
+          ],
+          [
+            -31.713958740234375,
+            26.847803115844727,
+            102.1330337524414
+          ]
+        ],
+        "uv_blender": [
+          [
+            0.5,
+            1.0
+          ],
+          [
+            0.5,
+            0.5
+          ],
+          [
+            1.0,
+            1.0
+          ]
+        ]
+      },
+      "sin_hojas": {
+        "objeto": "Ensayo · Eulogio_ensayo · Piedra",
+        "indice": 4257,
+        "impacto_m": [
+          -21.973731994628906,
+          22.448040008544922,
+          100.15582275390625
+        ],
+        "distancia_m": 32.92826305489708
+      }
+    }
+  },
+  "omitidas": [
+    "Ramaje · Follaje",
+    "Ramaje · Relleno",
+    "Ramaje Margen · Follaje",
+    "Ramaje Margen · Relleno"
+  ]
+}

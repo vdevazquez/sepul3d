@@ -1,0 +1,483 @@
+{
+ "version": "v24.22.3",
+ "huellas": {
+  "Visible.json": "279fbe488d0214aeef5b6b7fdebd7abe597aadd03e78cdeb46bf1689ae3349c1",
+  "Perfil_2.json": "567e74d713e916ee645775e0206f2b08818eaf2b73ae28ecc2cf3a914f381d1a",
+  "control.json": "e71b01b925a689911ecfa1f44c44decba7fdbde695955098fa9b475a4146bcf2",
+  "motor.js": "81dcde1853d8bca1382733349679b33ce2c510bddf58f06127721777466fd631",
+  "geo.js": "2c1817d92007d7286f561330ca397216ddf9edf32c2233493093fc1403fa6221",
+  "borde.js": "868943a0ca0d13bf9cedbfa9b88188e41101b8c6402b9d13215663b41c800278",
+  "contornos.json": "6c522e2112138d436483f86b7ae8518918e91398a974320db9cf18cf070f85a6",
+  "tramado.js": "cf35ab9c44d4abd905023bbb8ec2307bf3e9f39fa981175ed1d9a0959946f883",
+  "firme.js": "0ecbc6c3e245e01fb9c7bf1bd07085bf93a48e4562e1478207536c634190d0b7"
+ },
+ "pruebas": {
+  "primera": {
+   "control": {
+    "grupos": {
+     "Subida": {
+      "n": 4,
+      "pasos": 17848,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0164127,
+      "max_delta2_z": 0.0156438,
+      "max_camara_m": 0.0279849,
+      "p95_rms_delta2_z": 0.0005086
+     },
+     "portico": {
+      "n": 4,
+      "pasos": 5418,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0033149,
+      "max_delta2_z": 0.0023218,
+      "max_camara_m": 0.0276991,
+      "p95_rms_delta2_z": 0.0001861
+     },
+     "lateral": {
+      "n": 4,
+      "pasos": 2276,
+      "sin_acabar": 2,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0785931,
+      "max_delta2_z": 0.0701432,
+      "max_camara_m": 0.0808964,
+      "p95_rms_delta2_z": 0.0039265
+     },
+     "paralela": {
+      "n": 128,
+      "pasos": 56088,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0209321,
+      "max_delta2_z": 0.0074934,
+      "max_camara_m": 0.0728736,
+      "p95_rms_delta2_z": 0.0010851
+     },
+     "cruce": {
+      "n": 120,
+      "pasos": 14342,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0113232,
+      "max_delta2_z": 0.0069262,
+      "max_camara_m": 0.0679804,
+      "p95_rms_delta2_z": 0.0010357
+     }
+    },
+    "total": {
+     "n": 260,
+     "pasos": 95972,
+     "sin_acabar": 2,
+     "contactos": 0,
+     "camara_baja": 0,
+     "inversiones": 0,
+     "max_dz": 0.0785931,
+     "max_delta2_z": 0.0701432,
+     "max_camara_m": 0.0808964,
+     "p95_rms_delta2_z": 0.0010498
+    },
+    "controles": {
+     "consultas": 75625,
+     "centros": 898,
+     "error_centros_m": 1.4210854715202004e-14,
+     "alturaMin": 102.94840209960938,
+     "alturaMax": 105.52999877929688
+    },
+    "rendimiento": {
+     "total_ms": 59370.34564,
+     "mediana_ms_paso_manual": 0.1911453,
+     "p95_ms_paso_manual": 1.531686
+    }
+   },
+   "ensayo": {
+    "grupos": {
+     "Subida": {
+      "n": 4,
+      "pasos": 17848,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0164127,
+      "max_delta2_z": 0.0156438,
+      "max_camara_m": 0.0279849,
+      "p95_rms_delta2_z": 0.0005086
+     },
+     "portico": {
+      "n": 4,
+      "pasos": 5418,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0033149,
+      "max_delta2_z": 0.0023218,
+      "max_camara_m": 0.0276991,
+      "p95_rms_delta2_z": 0.0001861
+     },
+     "lateral": {
+      "n": 4,
+      "pasos": 2276,
+      "sin_acabar": 2,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0785931,
+      "max_delta2_z": 0.0701432,
+      "max_camara_m": 0.0808964,
+      "p95_rms_delta2_z": 0.0039265
+     },
+     "paralela": {
+      "n": 128,
+      "pasos": 56088,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0209321,
+      "max_delta2_z": 0.0074934,
+      "max_camara_m": 0.0728736,
+      "p95_rms_delta2_z": 0.0010851
+     },
+     "cruce": {
+      "n": 120,
+      "pasos": 14342,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0113232,
+      "max_delta2_z": 0.0069262,
+      "max_camara_m": 0.0679804,
+      "p95_rms_delta2_z": 0.0010357
+     }
+    },
+    "total": {
+     "n": 260,
+     "pasos": 95972,
+     "sin_acabar": 2,
+     "contactos": 0,
+     "camara_baja": 0,
+     "inversiones": 0,
+     "max_dz": 0.0785931,
+     "max_delta2_z": 0.0701432,
+     "max_camara_m": 0.0808964,
+     "p95_rms_delta2_z": 0.0010498
+    },
+    "controles": {
+     "consultas": 75625,
+     "centros": 898,
+     "error_centros_m": 1.4210854715202004e-14,
+     "alturaMin": 102.94840209960938,
+     "alturaMax": 105.52999877929688
+    },
+    "rendimiento": {
+     "total_ms": 20671.868225,
+     "mediana_ms_paso_manual": 0.079925,
+     "p95_ms_paso_manual": 0.4703871
+    }
+   },
+   "iguales": 260
+  },
+  "tercera": {
+   "control": {
+    "grupos": {
+     "Subida": {
+      "n": 4,
+      "pasos": 17848,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0164127,
+      "max_delta2_z": 0.0156438,
+      "max_camara_m": 0.0858608,
+      "p95_rms_delta2_z": 0.0005086
+     },
+     "portico": {
+      "n": 4,
+      "pasos": 5418,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0033149,
+      "max_delta2_z": 0.0023218,
+      "max_camara_m": 0.0470724,
+      "p95_rms_delta2_z": 0.0001861
+     },
+     "lateral": {
+      "n": 4,
+      "pasos": 2276,
+      "sin_acabar": 2,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0785931,
+      "max_delta2_z": 0.0701432,
+      "max_camara_m": 0.0927382,
+      "p95_rms_delta2_z": 0.0039265
+     },
+     "paralela": {
+      "n": 128,
+      "pasos": 56088,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0209321,
+      "max_delta2_z": 0.0074934,
+      "max_camara_m": 0.1246012,
+      "p95_rms_delta2_z": 0.0010851
+     },
+     "cruce": {
+      "n": 120,
+      "pasos": 14342,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0113232,
+      "max_delta2_z": 0.0069262,
+      "max_camara_m": 0.0668652,
+      "p95_rms_delta2_z": 0.0010357
+     }
+    },
+    "total": {
+     "n": 260,
+     "pasos": 95972,
+     "sin_acabar": 2,
+     "contactos": 0,
+     "camara_baja": 0,
+     "inversiones": 0,
+     "max_dz": 0.0785931,
+     "max_delta2_z": 0.0701432,
+     "max_camara_m": 0.1246012,
+     "p95_rms_delta2_z": 0.0010498
+    },
+    "controles": {
+     "consultas": 75625,
+     "centros": 898,
+     "error_centros_m": 1.4210854715202004e-14,
+     "alturaMin": 102.94840209960938,
+     "alturaMax": 105.52999877929688
+    },
+    "rendimiento": {
+     "total_ms": 28396.899406,
+     "mediana_ms_paso_manual": 0.1258932,
+     "p95_ms_paso_manual": 0.3632637
+    }
+   },
+   "ensayo": {
+    "grupos": {
+     "Subida": {
+      "n": 4,
+      "pasos": 17848,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0164127,
+      "max_delta2_z": 0.0156438,
+      "max_camara_m": 0.0858608,
+      "p95_rms_delta2_z": 0.0005086
+     },
+     "portico": {
+      "n": 4,
+      "pasos": 5418,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0033149,
+      "max_delta2_z": 0.0023218,
+      "max_camara_m": 0.0470724,
+      "p95_rms_delta2_z": 0.0001861
+     },
+     "lateral": {
+      "n": 4,
+      "pasos": 2276,
+      "sin_acabar": 2,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0785931,
+      "max_delta2_z": 0.0701432,
+      "max_camara_m": 0.0927382,
+      "p95_rms_delta2_z": 0.0039265
+     },
+     "paralela": {
+      "n": 128,
+      "pasos": 56088,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0209321,
+      "max_delta2_z": 0.0074934,
+      "max_camara_m": 0.1246012,
+      "p95_rms_delta2_z": 0.0010851
+     },
+     "cruce": {
+      "n": 120,
+      "pasos": 14342,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0113232,
+      "max_delta2_z": 0.0069262,
+      "max_camara_m": 0.0668652,
+      "p95_rms_delta2_z": 0.0010357
+     }
+    },
+    "total": {
+     "n": 260,
+     "pasos": 95972,
+     "sin_acabar": 2,
+     "contactos": 0,
+     "camara_baja": 0,
+     "inversiones": 0,
+     "max_dz": 0.0785931,
+     "max_delta2_z": 0.0701432,
+     "max_camara_m": 0.1246012,
+     "p95_rms_delta2_z": 0.0010498
+    },
+    "controles": {
+     "consultas": 75625,
+     "centros": 898,
+     "error_centros_m": 1.4210854715202004e-14,
+     "alturaMin": 102.94840209960938,
+     "alturaMax": 105.52999877929688
+    },
+    "rendimiento": {
+     "total_ms": 18855.049319,
+     "mediana_ms_paso_manual": 0.0779512,
+     "p95_ms_paso_manual": 0.2629211
+    }
+   },
+   "iguales": 260
+  },
+  "velocidad": {
+   "control": {
+    "grupos": {
+     "carrera": {
+      "n": 64,
+      "pasos": 19082,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0241386,
+      "max_delta2_z": 0.0078248,
+      "max_camara_m": 0.0743643,
+      "rms_delta2_z_max": 0.0013072
+     },
+     "pie": {
+      "n": 16,
+      "pasos": 6024,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0148246,
+      "max_delta2_z": 0.0054078,
+      "max_camara_m": 0.03543,
+      "rms_delta2_z_max": 0.0007963
+     },
+     "cruce": {
+      "n": 20,
+      "pasos": 2040,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0099084,
+      "max_delta2_z": 0.0059501,
+      "max_camara_m": 0.0679804,
+      "rms_delta2_z_max": 0.0008218
+     }
+    },
+    "total": {
+     "n": 100,
+     "pasos": 27146,
+     "sin_acabar": 0,
+     "contactos": 0,
+     "camara_baja": 0,
+     "inversiones": 0,
+     "max_dz": 0.0241386,
+     "max_delta2_z": 0.0078248,
+     "max_camara_m": 0.0743643,
+     "rms_delta2_z_max": 0.0013072
+    }
+   },
+   "ensayo": {
+    "grupos": {
+     "carrera": {
+      "n": 64,
+      "pasos": 19082,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0241386,
+      "max_delta2_z": 0.0078248,
+      "max_camara_m": 0.0743643,
+      "rms_delta2_z_max": 0.0013072
+     },
+     "pie": {
+      "n": 16,
+      "pasos": 6024,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0148246,
+      "max_delta2_z": 0.0054078,
+      "max_camara_m": 0.03543,
+      "rms_delta2_z_max": 0.0007963
+     },
+     "cruce": {
+      "n": 20,
+      "pasos": 2040,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0099084,
+      "max_delta2_z": 0.0059501,
+      "max_camara_m": 0.0679804,
+      "rms_delta2_z_max": 0.0008218
+     }
+    },
+    "total": {
+     "n": 100,
+     "pasos": 27146,
+     "sin_acabar": 0,
+     "contactos": 0,
+     "camara_baja": 0,
+     "inversiones": 0,
+     "max_dz": 0.0241386,
+     "max_delta2_z": 0.0078248,
+     "max_camara_m": 0.0743643,
+     "rms_delta2_z_max": 0.0013072
+    }
+   },
+   "iguales": 100
+  }
+ },
+ "sha256_detalle": "4b4a06010c0a65076c97a7ca48397176fe7875364cb10a1a180cc926e0462983",
+ "metodo": "Se ejecutan marcha_perfil.mjs en primera y tercera persona y marcha_foco.mjs. Un segundo proceso modifica exclusivamente las caras utilizadas por los módulos de presentación, tras calcular el índice de altura. Comparación exacta de cada registro de marcha con el original de la sesión. Sin cambios en archivos del juego."
+}

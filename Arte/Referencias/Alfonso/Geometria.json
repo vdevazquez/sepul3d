@@ -1,0 +1,51 @@
+{
+ "nota": "Silueta en la vista de 85 s sin oclusión de otras piezas. Separación en XY entre el canto exterior de cada losa y el polígono 0554 de BU. El vuelo de teja del vecino no figura en esa huella.",
+ "actual": {
+  "sha256_glb": "2229f94e457059c14ae843f6271d016c0ef5ebadb8df184b0a8bbdc125f0ef82",
+  "triangulos": {
+   "Mampostería clara": 48,
+   "Teja": 48,
+   "Piedra": 480,
+   "Madera": 648,
+   "Metal": 1548
+  },
+  "bytes": 276588,
+  "vuelos": [
+   {
+    "z_m": 78.487,
+    "u_canto": [
+     0.962933,
+     7.081509
+    ],
+    "v_max_m": 0.673999,
+    "separacion_minima_0554_xy_m": 0.185,
+    "minimo_m_bajo_canto": 2.900881
+   },
+   {
+    "z_m": 81.536,
+    "u_canto": [
+     1.24592,
+     3.640759
+    ],
+    "v_max_m": 0.650997,
+    "separacion_minima_0554_xy_m": 3.625694,
+    "minimo_m_bajo_canto": 6.174411
+   },
+   {
+    "z_m": 81.536,
+    "u_canto": [
+     4.772676,
+     7.150515
+    ],
+    "v_max_m": 0.659998,
+    "separacion_minima_0554_xy_m": 0.11622,
+    "minimo_m_bajo_canto": 5.943188
+   }
+  ],
+  "saliente_menor_de_z77_5_m": 0.16285,
+  "pantalla_aislada": {
+   "pixeles_equivalentes": 17279.4,
+   "factor": 5
+  }
+ }
+}

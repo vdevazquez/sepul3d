@@ -1,3 +1,6 @@
+import {pasoRetranqueado,peldaño} from './parches.js'
+import {cortes} from './niveles.js'
+import {alturaVilla} from './region.js'
 import contornos from './contornos.json' with {type:'json'}
 import recinto from '../Arte/Subida/Frentes/Bordes/Recinto.json' with {type:'json'}
 import bancos from '../Arte/Referencias/mobiliario_trigo.json' with {type:'json'}
@@ -6,6 +9,7 @@ import roturas from '../Arte/Precision/Barbacana/roturas.json' with {type:'json'
 import nuevaCota from '../Arte/Nube/suelo2025.json' with {type:'json'}
 import {usarNube,bordeZ} from './borde.js'
 export {usarNube}
+export const extendida=usarNube&&!(typeof location!=='undefined'&&new URLSearchParams(location.search).has('entorno05'))
 import extra from '../Arte/Referencias/mobiliario_museo.json' with {type:'json'}
 import dem from '../BaseOriginal/Base_Sepulveda/MDT05.json' with {type:'json'}
 import roads from '../BaseOriginal/Base_Sepulveda/Calles_OSM.json' with {type:'json'}
@@ -20,7 +24,7 @@ export {parts,heights,feet,gate,roads,places,dem}
 export const clamp=(a,b,c)=>Math.min(c,Math.max(a,b)), dist=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]), lerp=(a,b,f)=>[a[0]+(b[0]-a[0])*f,a[1]+(b[1]-a[1])*f]
 export function height(p) {
  const [x,y]=p
- if(!usarNube||x< -152.5||x>152.5||y< -152.5||y>152.5)return original(p)
+ if(!usarNube||x< -152.5||x>152.5||y< -152.5||y>152.5)return extendida?alturaVilla(x,y):original(p)
  const patch=bordeZ(x,y)
  if(patch!==undefined)return patch
  return cuadricula([x,y])
@@ -93,7 +97,8 @@ export function closest([x,y],a,b){
 const cells=new Map(),cell=([x,y])=>Math.floor(x/8)*1000+Math.floor(y/8)
 function add(poly,id,mode=0,top=Infinity,bottom=-Infinity){
  for(let i=0;i<poly.length;i++){
-   const a=poly[i],b=poly[(i+1)%poly.length],edge={a,b,id,mode,top,bottom}
+   const a=poly[i],b=poly[(i+1)%poly.length],edge={a,b,id,mode,top,bottom,
+     x0:Math.min(a[0],b[0]),x1:Math.max(a[0],b[0]),y0:Math.min(a[1],b[1]),y1:Math.max(a[1],b[1])}
   if(!dist(a,b))continue
   for(let x=Math.floor((Math.min(a[0],b[0])-2)/8);x<=Math.floor((Math.max(a[0],b[0])+2)/8);x++)
    for(let y=Math.floor((Math.min(a[1],b[1])-2)/8);y<=Math.floor((Math.max(a[1],b[1])+2)/8);y++){
@@ -103,7 +108,9 @@ function add(poly,id,mode=0,top=Infinity,bottom=-Infinity){
    }
  }
 }
-parts.forEach(([,rings],i)=>rings.forEach(poly=>add(poly,i,i===591?-1:0)))
+// El retranqueo de la puerta cambia únicamente el contacto a la altura de los pies.
+// Se conservan la huella DGC, el contorno en el mapa y las cubiertas originales.
+parts.forEach(([,rings],i)=>rings.forEach((poly,j)=>add(extendida&&i===pasoRetranqueado.id&&j===0?pasoRetranqueado.limite:poly,i,i===591?-1:0)))
 extra.forEach(poly=>add(poly,586,1))
 bancos.forEach(({puntos,alto})=>add(puntos,551,1,height(puntos[0])+alto))
 contornos.forEach(({puntos,alto,id,Zsuperior,Zinferior})=>add(puntos,id,1,Zsuperior??height(puntos[0])+alto,Zinferior))
@@ -135,6 +142,7 @@ export const invadido=(p,r)=>enCierre(p,r)||apoyos.some(a=>p[0]>=a.x0-r&&p[0]<=a
  &&(a.Zinferior==null||height(p)+1.84>=a.Zinferior)&&roza(p,a.puntos,r))
 // Evita que la cápsula atraviese o escale la cara casi vertical.
 // Restricción bidireccional del talud, sin cerrar el eje de la calzada.
+if(extendida)for(const par of cortes)add(par,'SanBartolome')
 if(usarNube){
  const lines=roturas.secciones.filter(p=>p.integrar).map(p=>p.pie)
  for(let i=1;i<lines.length;i++)add([lines[i-1].slice(0,2),lines[i].slice(0,2)],'frente')
@@ -142,11 +150,15 @@ if(usarNube){
 export const stairs=roads.filter(a=>a[1]==='steps').map(a=>path(a[2]))
 export const onStairs=p=>stairs.some(line=>line.near(p).d<1.12)
 export function wall(p,radio=.3,lab=false,z=-Infinity){
- let best=radio,hit=null
+ let best=radio,hit=null,cota
  for(const e of cells.get(cell(p))||[]){
+   // Una celda llega a reunir decenas de secciones cortas de un mismo murete.
+   // Descartar por caja sin reordenar empates ni tocar sus extremos o alturas.
+   const margen=best+1e-8
+   if(e.x0>p[0]+margen||e.x1<p[0]-margen||e.y0>p[1]+margen||e.y1<p[1]-margen)continue
    if(z>e.top+.13)continue
    if(e.mode&&(lab?e.mode<0:e.mode>0))continue
-   if(e.bottom!==-Infinity&&(z===-Infinity?height(p)+1.84:z+.19)<e.bottom)continue
+   if(e.bottom!==-Infinity&&(z===-Infinity?(cota??=height(p)+1.84):z+.19)<e.bottom)continue
    const c=closest(p,e.a,e.b),d=dist(c,p)
    if(d<best){best=d;hit={d,c,id:e.id}}
  }
@@ -235,16 +247,33 @@ export function move(a,b,r,lab,obstacles=[],animal=false){
     if(!h||h.d<1e-8)break
     c=lerp(h.c,c,(reach+.0001)/h.d)
    }
-   if(Math.max(...c.map(Math.abs))>746||Math.abs(height(p)-height(c))>Math.max(.09,dist(p,c)*1.15)||wall(c,r-.0005,lab)||dist(p,c)>.18||animal&&onStairs(c)||obstacles.some(item=>nearObstacle(c,item,r-.0005)))break
+   const largo=dist(p,c)
+   if(Math.max(...c.map(Math.abs))>746||largo>.18)break
+   const dz=Math.abs(height(p)-height(c))
+   if(dz>Math.max(.09,largo*1.15)&&!(extendida&&lab&&!animal&&peldaño(p,c,dz)))break
+   if(wall(c,r-.0005,lab)||animal&&onStairs(c)||obstacles.some(item=>nearObstacle(c,item,r-.0005)))break
    p=c
  }
  return p
 }
-export function cameraRay(p,eye,target,endY,lab,obstacles=[]){
+export function cameraRay(p,eye,target,endY,lab,obstacles=[],afinar=false){
  const n=Math.ceil(dist(p,target)/.07)
- for(let i=1;i<=n;i++){
-  const t=i/n,c=lerp(p,target,t),y=eye+(endY-eye)*t
-  if(wall(c,.19,lab,y)||y<height(c)+.2||lab&&y>techoPaso-.14&&bajoArco(c)||obstacles.some(item=>nearObstacle(c,item,.13)&&y<height(item[0])+item[2]+.12))return Math.max(.02,(i-1)/n)
+ const choca=t=>{
+  const c=lerp(p,target,t),y=eye+(endY-eye)*t
+  return wall(c,.19,lab,y)||y<height(c)+.2||lab&&y>techoPaso-.14&&bajoArco(c)||obstacles.some(item=>nearObstacle(c,item,.13)&&y<height(item[0])+item[2]+.12)
+ }
+ for(let i=1;i<=n;i++)if(choca(i/n)){
+  let tope=i/n,libre=(i-1)/n
+  if(afinar){
+   for(let j=0;j<5;j++){
+    const m=.5*(tope+libre)
+    if(choca(m))tope=m
+    else libre=m
+   }
+   // Guardar medio paso de seguridad sin los saltos de 7 cm del barrido.
+   libre-=.5/n
+  }
+  return Math.max(.02,libre)
  }
  return 1
 }

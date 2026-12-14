@@ -8,6 +8,15 @@
     "colores_vertice": true,
     "unidades_m": 1
   },
+  "Curva": {
+    "triangulos": 296,
+    "materiales": 1,
+    "camaras": 4,
+    "mallas_cerradas": true,
+    "uv": true,
+    "colores_vertice": true,
+    "unidades_m": 1
+  },
   "Encuentro": {
     "triangulos": 21866,
     "materiales": 6,
@@ -44,6 +53,33 @@
     "colores_vertice": true,
     "unidades_m": 1
   },
+  "Fernan12": {
+    "triangulos": 2428,
+    "materiales": 6,
+    "camaras": 5,
+    "mallas_cerradas": true,
+    "uv": true,
+    "colores_vertice": true,
+    "unidades_m": 1
+  },
+  "Fondo": {
+    "triangulos": 1280,
+    "materiales": 2,
+    "camaras": 1,
+    "mallas_cerradas": true,
+    "uv": true,
+    "colores_vertice": true,
+    "unidades_m": 1
+  },
+  "Ladera": {
+    "triangulos": 27716,
+    "materiales": 6,
+    "camaras": 1,
+    "mallas_cerradas": true,
+    "uv": true,
+    "colores_vertice": true,
+    "unidades_m": 1
+  },
   "Moviles": {
     "triangulos": 7052,
     "materiales": 3,
@@ -57,6 +93,15 @@
     "triangulos": 26932,
     "materiales": 7,
     "camaras": 3,
+    "mallas_cerradas": true,
+    "uv": true,
+    "colores_vertice": true,
+    "unidades_m": 1
+  },
+  "Peana": {
+    "triangulos": 60,
+    "materiales": 1,
+    "camaras": 4,
     "mallas_cerradas": true,
     "uv": true,
     "colores_vertice": true,
@@ -135,7 +180,7 @@
     "unidades_m": 1
   },
   "Sur18": {
-    "triangulos": 34272,
+    "triangulos": 38388,
     "materiales": 5,
     "camaras": 3,
     "mallas_cerradas": true,
@@ -162,7 +207,7 @@
     "unidades_m": 1
   },
   "Trigo": {
-    "triangulos": 38624,
+    "triangulos": 38984,
     "materiales": 7,
     "camaras": 3,
     "mallas_cerradas": true,

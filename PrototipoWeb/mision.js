@@ -1,6 +1,7 @@
 // Los dos sacos. Reglas sin DOM, posiciones, relojes del sistema ni referencias a actores.
 // Cada acción se vuelve a ofrecer y se valida contra el estado actual al aplicarla.
 import datos from './mision.json' with {type:'json'};
+import {deFila,turnoPan,oyente,recuerdosFila,filaValida} from './cola.js';
 
 const {personas, acciones} = datos;
 const vecinos = Object.keys(personas);
@@ -29,9 +30,8 @@ const cambios = {
 // Solo la fecha registrada al descargar el último saco permite avanzar la hornada.
 // Las copias anteriores sin fecha conservan el estado conocido del puesto.
 function fasePuesto(s) {
-  if (s.reparacionTardia && s.diaDevolucionTardia!=null && s.dia>s.diaDevolucionTardia)
-    return 'recuperacion';
-  return s.resolucion;
+  const turno=turnoPan(s);
+  return turno==='demora'?'abierta':turno;
 }
 function turno(s,id) {
   const p = personas[id];
@@ -97,7 +97,7 @@ export function validar(s){
       (f.MarcaCorral && !s.permiso && !s.intrusion) ||
       (!s.intrusion && (s.testigos.length || Object.keys(s.recuerdos).length)) ||
       (sinResolver(s) && (entregados===2 || s.trabajo!==null)) ||
-      s.historial.length!==s.revision) return false;
+      s.historial.length!==s.revision || !filaValida(s)) return false;
   if (s.hechos.Testigo && s.ovejas.length!==3) return false;
   if (s.resolucion==='publica' && (!atribucion(s) || entregados!==2 || s.pacto)) return false;
   if (s.resolucion==='privada' && (!s.pacto || entregados!==2)) return false;
@@ -143,7 +143,7 @@ export function contacto(s,a,b){
 
 export function mundo(s){
   // El paso de una noche aplaza la decisión sin firmar ni cancelar nada.
-  const demora=libres(s) && s.dia>1;
+  const demora=turnoPan(s)==='demora';
   const [inicio,fin,pan,cola,oferta]=demora ?
     [360,1140,4,4,'Inés espera todavía el trigo para poder fiarte'] : cambios[fasePuesto(s)];
   const abierto=presente(s,'ines'), activos=vecinos.filter(id=>presente(s,id));
@@ -183,11 +183,11 @@ function saludo(s,id) {
     else if (id==='domingo') t='Los seis primeros están molidos. Para la carga que venga ahora hará falta otra jornada.';
   }
   if (sinResolver(s)){
-    if (id==='martin' && f.Confesion) t=s.pacto?'Te debo el jornal. Lleva los dos al puesto del Trigo, hermana.':'¿Has hablado con Sol? Si aún quiere su viaje, quizá acepte tu palabra.';
+    if (id==='martin' && f.Confesion) t=s.pacto?'Te debo el jornal, hermana. No descanses hasta que vuelva el trigo a manos de Inés.':'¿Has hablado con Sol? Si aún quiere su viaje, quizá acepte tu palabra.';
     if (id==='domingo' && f.AroAusente && !f.ReconoceFalta) t='Has visto lo del aro, entonces. Pregúntame por qué calló la rueda.';
     if (id==='sancha' && s.ovejas.length) t=f.Testigo?'Si Lope llama, iré. No me pidas que lo diga en cada esquina.':
       s.ovejas.length===3?'Están las tres. Ahora sí puedo decirte qué vi junto al corral.':'De las tres ya tengo '+s.ovejas.length+'. Las demás han de estar un poco más arriba.';
-    if (id==='sol' && s.pacto) t='Está firmado. Lleva los dos sacos al Trigo. El viaje lo harás tú.';
+    if (id==='sol' && s.pacto) t='Mi parte está hecha. El trigo para Inés y el viaje para mí. Me diste tu palabra.';
     if (id==='lope' && f.AcusacionFallida) t='Trae las marcas de salida y llegada, la señal de los sacos y una declaración. Aún te escucho.';
   }
   const memoria=s.recuerdos[id];
@@ -251,6 +251,12 @@ function resolver(s,tipo) {
 
 // Las opciones constituyen también la lista blanca de transiciones.
 // No se serializan callbacks ni se evalúan comandos recibidos del cliente.
+// La indicación del cuaderno y la acción deben cubrir la misma distancia.
+// El mozo solo ayuda en los últimos seis metros si el paso está libre.
+function puedeDescargar(s,ctx) {
+  return ctx.mulaCerca || (s.auxilio && ctx.pasoMula===true && Number.isFinite(ctx.distanciaMula)
+          && ctx.distanciaMula>=0 && ctx.distanciaMula<=6);
+}
 function menu(s,id,ctx){
   const f=s.hechos, npc=vecinos.includes(id), activo=npc && presente(s,id);
   const nombre=npc ? (id==='ines'&&!activo?'Puesto de Inés':personas[id].nombre+' · '+personas[id].oficio) : nombres[id];
@@ -283,11 +289,7 @@ function menu(s,id,ctx){
   const transporte=(cargar)=>{
     if (!(s.pacto || s.reparacionTardia) || en(s,'horno').length===2) return;
     const posibles=en(s,cargar?'corral':'mula');
-    // El mozo solo cubre la distancia final si el paso está libre.
-    // El motor mide desde la mula hasta el punto de carga o descarga.
-    const asistida=s.auxilio && ctx.pasoMula===true && Number.isFinite(ctx.distanciaMula)
-                    && ctx.distanciaMula>=0 && ctx.distanciaMula<=6;
-    if (posibles.length && !(ctx.mulaCerca || asistida)) {
+    if (posibles.length && !puedeDescargar(s,ctx)) {
       texto+=' Acerca la mula para '+(cargar?'cargar.':'entregar.');
       recuperar();
       return;
@@ -331,7 +333,12 @@ function menu(s,id,ctx){
     return {nombre,texto,opciones,efectos};
   }
 
-  if (id==='descanso'){
+  if (deFila(id)){
+    const v=oyente(s,id,presente(s,'ines'));
+    if (!v) return {nombre:'El Trigo',texto:'Ya no hay nadie en ese lugar de la fila.',opciones,efectos};
+    if (!v.anotada) ofrecer('escuchar',()=>({texto:v.respuesta}),v.pregunta);
+    return {nombre:v.nombre+' · '+v.oficio,texto:v.anotada?v.respuesta:v.saludo,opciones,efectos};
+  } else if (id==='descanso'){
     texto='Día '+s.dia+' · '+marcaTiempo(s.minuto)+'. '+(sinResolver(s)?'Puedes descansar sin tomar una decisión.':'El pueblo guarda memoria de tu decisión.');
     if (s.minuto<1260) ofrecer('noche',()=>reposar(s,1260));
     ofrecer('amanecer',()=>{reposar(s,540);return {amanecer:true}},
@@ -426,16 +433,19 @@ export function actuar(s,id,accion,ctx={}) {
     if (!borrador.visitaNocturna.some(v=>v.dia===dia && v.lugar===sitio))
       borrador.visitaNocturna.push({dia,lugar:sitio});
   }
-  borrador.historial.push({dia:s.dia,minuto:s.minuto,id,accion});
+  const asiento={dia:s.dia,minuto:s.minuto,id,accion};
+  if (accion==='escuchar') asiento.hornada=turnoPan(s);
+  borrador.historial.push(asiento);
   borrador.revision++;
   if (!validar(borrador)) return {ok:false,texto:'No se pudo completar la acción. La carga sigue en su lugar.'};
   Object.assign(s,borrador);
-  const respuesta=accion==='amanecer' && !sinResolver(s)?'Ha amanecido. El pueblo recuerda tu decisión.':acciones[accion].respuesta;
+  const respuesta=extra.texto ?? (accion==='amanecer' && !sinResolver(s)?'Ha amanecido. El pueblo recuerda tu decisión.':acciones[accion].respuesta);
   return {ok:true,texto:respuesta,...extra};
 }
 
-export function diario(s) {
+export function diario(s,ctx={}) {
   const f=s.hechos,visto=[],dicho=[],falta=[];
+  const {voces,escuchado}=recuerdosFila(s);
   const apuntar=(clave,texto)=>{
     if (!f[clave]) return;
     const quien=s.leidasPor[clave];
@@ -483,17 +493,23 @@ export function diario(s) {
     }
     if (s.deuda.elvira){
       visto.push(contar(s));
-      if (en(s,'corral').length) falta.push('Cargar los sacos en el corral del Azogue.');
-      if (en(s,'mula').length) falta.push('Llevar la mula al puesto del Trigo y entregar la carga.');
-      if (en(s,'horno').length<2) falta.push('En Descanso puedo recuperar la mula o pedir ayuda.');
+      const pendientes=en(s,'corral');
+      if (pendientes.length===2) falta.push('Cargar los sacos en el corral del Azogue.');
+      if (pendientes.length===1) falta.push('Cargar el saco de la '+(pendientes[0]==='S1'?'izquierda':'derecha')+' en el corral del Azogue.');
+      if (en(s,'mula').length) falta.push(!ctx.enPuesto?'Llevar la mula al puesto del Trigo y entregar la carga.':
+        puedeDescargar(s,ctx)?'Entregar la carga aquí, en el puesto de Inés.':'Acercar la mula al puesto para entregar la carga.');
+      if (en(s,'horno').length<2) falta.push(s.auxilio?'En Descanso puedo recuperar la mula.':'En Descanso puedo recuperar la mula o pedir ayuda.');
       dicho.push('Debo a Sol un viaje.');
     }
     if (!sinResolver(s)){
       if (s.trabajo) visto.push(s.trabajo+'.');
       else if (s.resolucion==='privada') falta.push('Confirmar el viaje con Sol.');
       else if (s.resolucion==='publica') falta.push('Ver a Inés para tomar el porte.');
-      falta.push('Volver a la plaza y escuchar a los vecinos.');
+      const {abierto,inicio}=mundo(s);
+      if (!abierto && (!escuchado || (s.resolucion==='publica'&&!s.trabajo))) falta.push('El puesto de Inés abre a las '+marcaTiempo(inicio)+'.');
+      else if (!escuchado) falta.push(ctx.enTrigo||ctx.enPuesto?'Escuchar a los vecinos del Trigo.':'Volver a la Plaza del Trigo y escuchar a los vecinos.');
     }
   }
+  dicho.push(...voces);
   return {visto,dicho,falta};
 }

@@ -1,0 +1,88 @@
+{
+ "archivo": "2016_detalle.png",
+ "sha256": "3ca0d7ac370a582b1c609bfc502c66016ae6572f284ad42b47b83afba4527968",
+ "dimensiones": [
+  568,
+  704
+ ],
+ "control_camara_modo": "detalle",
+ "focal_mm": 241.28538513183594,
+ "factor": 5.632480638347807,
+ "origen_recorte_uv": [
+  408.2695,
+  158.42815
+ ],
+ "error_maximo_px": 0.0003471740172325564,
+ "marcas": {
+  "punta_cruz": {
+   "ref_m": [
+    43.00667190551758,
+    -17.851062774658203,
+    103.77100372314453
+   ],
+   "primera_pieza": "Ensayo · Castillo_ensayo · Metal",
+   "diferencia_m": -0.03671081612213811,
+   "error_px": 0.0002086990613630343
+  },
+  "centro_cruz": {
+   "ref_m": [
+    43.00666809082031,
+    -17.851062774658203,
+    103.33499908447266
+   ],
+   "primera_pieza": "Ensayo · Castillo_ensayo · Metal",
+   "diferencia_m": -0.0364846940235779,
+   "error_px": 0.00033887359734790243
+  },
+  "arco": {
+   "ref_m": [
+    43.29850769042969,
+    -18.02550506591797,
+    100.77899932861328
+   ],
+   "primera_pieza": "Ensayo · Castillo_ensayo · Piedra",
+   "diferencia_m": 0.0,
+   "error_px": 0.00029255929305344817
+  },
+  "perfil_izquierdo": {
+   "ref_m": [
+    42.807228088378906,
+    -18.886390686035156,
+    101.8030014038086
+   ],
+   "primera_pieza": "Ensayo · Castillo_ensayo · Piedra",
+   "diferencia_m": 0.0,
+   "error_px": 0.00026983320420871854
+  },
+  "campana_alta": {
+   "ref_m": [
+    43.00667190551758,
+    -17.851062774658203,
+    99.40499877929688
+   ],
+   "primera_pieza": "Ensayo · Castillo_ensayo · Metal",
+   "diferencia_m": -0.062359577477437256,
+   "error_px": 0.0003471740172325564
+  },
+  "campana_baja": {
+   "ref_m": [
+    43.00667190551758,
+    -17.851062774658203,
+    98.13600158691406
+   ],
+   "primera_pieza": "Ensayo · Castillo_ensayo · Piedra",
+   "diferencia_m": -0.48402214395417786,
+   "error_px": 0.000266225191595091
+  },
+  "reloj": {
+   "ref_m": [
+    49.18408203125,
+    -15.443643569946289,
+    88.85299682617188
+   ],
+   "primera_pieza": "Ensayo · Castillo_ensayo · Metal",
+   "diferencia_m": -0.06679640143459409,
+   "error_px": 0.0002932113826732877
+  }
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "metodo": "Se enfrentan dos ejecuciones con los mismos mandos y la misma geometría. Solo se admite que cambie el ángulo vertical de la cámara. Se exige igualdad de las trazas de posición de pie, lente, rumbo, visibilidad, longitud del brazo y tiempos, y de las mediciones del mapa. Las coordenadas de las trazas están redondeadas a siete decimales.",
+ "limites": "La amortiguación puede retrasar la llegada al ángulo objetivo durante el cambio de sentido. Los incrementos inducidos restan del ángulo de la lente la consigna del usuario.",
+ "sin_amortiguacion_interior": {
+  "motor_sha256": "cca5b044299779cfbac848bd13fae0fcebc5eb87c66c84f3cb7a19189351f30e",
+  "excesos_5_grados": 69,
+  "maxima_inclinacion_inducida_en_grados": {
+   "total": 11.59872,
+   "normal30": 11.59872,
+   "normal60": 7.91864,
+   "normal120": 8.99215,
+   "suave": 8.27612,
+   "extremos": 8.61155
+  },
+  "recuento_tocado": 20706,
+  "centro_16x9": 20706,
+  "centro_9x16": 20706,
+  "caja_completa_16x9": 20645,
+  "z_minima_visible_m": 0.093997
+ },
+ "con_amortiguacion_interior": {
+  "motor_sha256": "3f02a7f61faee402b18f3de22c7aeb92e964f523c72550b3ae0422cdf9c406fd",
+  "excesos_5_grados": 0,
+  "maxima_inclinacion_inducida_en_grados": {
+   "total": 2.21544,
+   "normal30": 2.21544,
+   "normal60": 1.10772,
+   "normal120": 1.10772,
+   "suave": 0.77827,
+   "extremos": 1.10772
+  },
+  "recuento_tocado": 20706,
+  "centro_16x9": 20706,
+  "centro_9x16": 20706,
+  "caja_completa_16x9": 20673,
+  "z_minima_visible_m": 0.092978
+ },
+ "coincidencias": {
+  "Marcha": {
+   "pasadas": 130,
+   "lecturas": 23796,
+   "diferencia_inclinacion_grados_p50_p95_p99_max": [
+    0.41193,
+    5.65073,
+    11.17024,
+    18.32756
+   ],
+   "mismos_pies": "a2eb62bf99173f9fe65286b97715ba2d372653cee01b578e4b08abc1f0961595",
+   "mismos_controles_y_brazo": "12904764c5c968010085d3bebd9abf890924cbeff33791a527829dd84188f3da"
+  },
+  "Cruce": {
+   "pasadas": 144,
+   "lecturas": 7200,
+   "diferencia_inclinacion_grados_p50_p95_p99_max": [
+    0.0,
+    0.18398,
+    0.50458,
+    1.25436
+   ],
+   "mismos_pies": "c2262b90ce55e141b044675663ebbc2430b57fb17e4602be3839380d86a8f329",
+   "mismos_controles_y_brazo": "1667620a9484dec77290b76067162478a2f18ca28a25e9bcac1cd6d5f8be6a3b"
+  },
+  "Extremo": {
+   "pasadas": 432,
+   "lecturas": 10800,
+   "diferencia_inclinacion_grados_p50_p95_p99_max": [
+    0.0,
+    0.17886,
+    0.48999,
+    1.26507
+   ],
+   "mismos_pies": "0b6255627f69e799f5d698a028172d51fecba8acbf68566e518823320a657e2a",
+   "mismos_controles_y_brazo": "434f1288a5cd207ba323c59a18bb6c5568540b55aef91d32b73bb52f7819f1d8"
+  }
+ }
+}

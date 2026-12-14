@@ -9,7 +9,7 @@ namespace SepCaliza
     using P=SepGeo::Posicion;
     // La mayor parte de los paños admite múltiplos de 1/128 en FP16. El muro
     // de Los Fueros llega a 26 periodos, donde hace falta el paso 1/64.
-    // En los atlas T01 y ES01, [0,1] admite 1/2048.
+    // En T01, T02, ES01 y Regidor, [0,1] admite 1/2048.
     // Mantiene UV0 para inspección. El material suma UV1 y UV2 antes del
     // muestreo, sin tomar la parte fraccionaria en las costuras de la tesela.
     struct EjePlaza
@@ -38,7 +38,7 @@ namespace SepCaliza
     template<typename F>
     inline bool Tangentes(const SepGeo::Visual& M,Derivadas* Datos,std::size_t Capacidad,F Emitir)
     {
-        if ((!M.Caliza() && !M.Muro() && !M.FirmeConMapa()) || !Datos || Capacidad<M.N) return false;
+        if ((!M.Caliza() && !M.Muro() && !M.Fabrica() && !M.FirmeConMapa()) || !Datos || Capacidad<M.N) return false;
         for (std::uint32_t I=0;I<M.N;++I) Datos[I]={};
         for (std::uint32_t I=0;I<M.Tri*3;I+=3)
         {
@@ -56,7 +56,7 @@ namespace SepCaliza
                 D.V=Sumar(D.V,Y);
             }
         }
-        if (M.FirmeConMapa() && !M.Jardin() && M.Calzada()!=11)
+        if (M.FirmeConMapa() && !M.Jardin() && M.Calzada()!=11 && !M.Hiladas())
         {
             // El pavimento se proyecta en planta con la misma orientación en todo
             // el sector. Sumamos los ejes horizontales de las caras ponderados
@@ -68,7 +68,7 @@ namespace SepCaliza
                 EjeV=Sumar(EjeV,Datos[I].V);
             }
             // ES01 y las teselas periódicas de Canvas invierten el eje V de Blender.
-            // En LF01 las tangentes se siguen resolviendo por vértice al curvarse el eje.
+            // En LF01 y las hiladas de BA01 las tangentes se siguen resolviendo por vértice al curvarse el eje.
             const double Orientacion=M.Canal() || M.Calzada()?-1.:1.;
             if (!(Orientacion*(EjeU.X*EjeV.Y-EjeU.Y*EjeV.X)>1.e-10)) return false;
             for (std::uint32_t I=0;I<M.N;++I)

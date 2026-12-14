@@ -1,0 +1,376 @@
+{
+  "credito": "Fotografías de Jl FilpoC, 18/02/2025. CC BY-SA 4.0. Coordenadas anotadas sobre los originales. Solo se incluyen las miniaturas publicadas en Referencias.",
+  "sha256": {
+    "Referencias/Castillo.csv": "14c437c5a1595ae478b877553534598af43b52906c39494c9ad4cf3636778afa",
+    "Referencias/Contraste_F01.json": "f513ab98a85da6d883a5d093dc3b34979173b0578f4053fb75f8222b5c89c857",
+    "Referencias/Direcciones.csv": "1f86b69a84fbb54b898f75730a3bf918ba8b24eecc9ee6a00e73d3ed2bd09462",
+    "Geometria/Castillo/Mirada/Corona/Reloj_E.json": "d2dcb69d7db874131f6e4f970fd4fbb9ea30774309873689ae567c4eee29ec13"
+  },
+  "fotos": {
+    "regidor": {
+      "origen": "https://upload.wikimedia.org/wikipedia/commons/5/53/Fachada_de_la_Casa_del_Regidor%2C_Sep%C3%BAlveda.jpg",
+      "original_px": [
+        2672,
+        2809
+      ],
+      "original_sha256": "95de3a5438a77c93f744bcc5ee331f38a60115ef3da2cf45f6ba683aa19ad698",
+      "miniatura_px": [
+        960,
+        1009
+      ],
+      "borde_portal": [
+        [
+          1145,
+          1918
+        ],
+        [
+          1519,
+          1918
+        ],
+        [
+          1521,
+          2420
+        ],
+        [
+          1148,
+          2418
+        ]
+      ],
+      "numero": [
+        1049,
+        1884,
+        1082,
+        1917
+      ],
+      "placa2": [
+        911,
+        2092,
+        1033,
+        2193
+      ],
+      "placa": [
+        1637,
+        1980,
+        1757,
+        2059
+      ],
+      "lector_2_centro_miniatura": [
+        382,
+        683
+      ],
+      "esfera": [
+        1184,
+        579,
+        1412,
+        785
+      ],
+      "varios": {
+        "cartel_izquierdo": [
+          121,
+          1863,
+          166,
+          1952
+        ],
+        "esfera_marca_IV": [
+          1354,
+          699,
+          1386,
+          732
+        ]
+      },
+      "miniatura_sha256": "167fc3df280ac4948a87a610b985772117b228da58cef57c4a0e1288ef7e1c04"
+    },
+    "castillo": {
+      "origen": "https://commons.wikimedia.org/wiki/File:Castillo_de_Fern%C3%A1n_Gonz%C3%A1lez,_Sep%C3%BAlveda.jpg",
+      "original_px": [
+        2386,
+        3086
+      ],
+      "original_sha256": "9afefbb83282f0da42e7d767c979a14e3e97745642e3d72beea05665e90da43b",
+      "miniatura_px": [
+        960,
+        1242
+      ],
+      "borde_portal": [
+        [
+          1218,
+          2114
+        ],
+        [
+          1424,
+          2110
+        ],
+        [
+          1426,
+          2427
+        ],
+        [
+          1217,
+          2427
+        ]
+      ],
+      "numero": [
+        1165,
+        2091,
+        1181,
+        2110
+      ],
+      "placa2": [
+        1093,
+        2222,
+        1156,
+        2284
+      ],
+      "placa": [
+        1487,
+        2147,
+        1554,
+        2197
+      ],
+      "lector_2_centro_miniatura": [
+        474,
+        846
+      ],
+      "esfera": [
+        1263,
+        1145,
+        1402,
+        1303
+      ],
+      "varios": {
+        "cartel_izquierdo": [
+          691,
+          2086,
+          714,
+          2145
+        ]
+      },
+      "miniatura_sha256": "428e16a1dd6f7bc60fa295159dc3b7bf4b3fdbac3dc2c80a81584766dd34f7ee"
+    }
+  },
+  "observacion": "Placa clara a la izquierda exterior del dintel, un 1 oscuro. Segundo lector sobre miniaturas sin consultar la malla, los demás puntos ni la estimación de la dirección.",
+  "sistema": "U en metros desde la esquina izquierda de 0540, Z igual a cota menos 900. Distancia D por la normal positiva hacia la plaza.",
+  "traza": "Dos homografías por imagen. Una utiliza los vértices de fachada del control F01. La otra utiliza el contorno inmediato del vano, común a ambas fotos y al modelo. La variación de perspectiva se controla con las dos placas laterales. El tamaño y la separación a la fábrica requieren medida en calle.",
+  "sensibilidad": "Se ensayan 729 combinaciones por foto moviendo cada lado del contorno del vano ±2 px y el centro de placa ±2 px en la imagen original. El efecto de un posible retranqueo del plano de carpintería queda fuera de este intervalo.",
+  "caras_0540_u_z_m": [
+    [
+      0.0,
+      78.88
+    ],
+    [
+      9.938,
+      78.88
+    ],
+    [
+      9.938,
+      87.829
+    ],
+    [
+      0.0,
+      87.829
+    ]
+  ],
+  "contorno_vano_u_z_m": [
+    [
+      4.723,
+      82.021
+    ],
+    [
+      6.602,
+      82.021
+    ],
+    [
+      6.602,
+      79.51
+    ],
+    [
+      4.723,
+      79.51
+    ]
+  ],
+  "controles": {
+    "regidor": {
+      "centro_en_miniatura_px": [
+        382.814371,
+        682.664471
+      ],
+      "distancia_a_segunda_lectura_px": 0.8808,
+      "u_z_ancho_alto_segun_frente_m": [
+        4.328635,
+        82.126447,
+        0.163928,
+        0.169299
+      ],
+      "u_z_ancho_alto_segun_portal_m": [
+        4.322196,
+        82.108707,
+        0.166727,
+        0.165392
+      ],
+      "control_placas_previas": {
+        "placa": {
+          "previo_m": [
+            7.475,
+            81.4795
+          ],
+          "local_m": [
+            7.489298,
+            81.515312
+          ],
+          "desvio_m": [
+            0.014298,
+            0.035812
+          ]
+        },
+        "placa2": {
+          "previo_m": [
+            3.889,
+            80.907
+          ],
+          "local_m": [
+            3.840636,
+            80.893055
+          ],
+          "desvio_m": [
+            -0.048364,
+            -0.013945
+          ]
+        }
+      },
+      "sensibilidad_n": 729,
+      "minimo_u_z_m": [
+        4.297299,
+        82.088119
+      ],
+      "maximo_u_z_m": [
+        4.346563,
+        82.129628
+      ],
+      "observado_px": [
+        1065.5,
+        1900.5
+      ],
+      "predicho_px": [
+        1063.85519,
+        1897.450409
+      ],
+      "error_px": [
+        -1.64481,
+        -3.049591
+      ],
+      "distancia_centro_px": 3.46488
+    },
+    "castillo": {
+      "centro_en_miniatura_px": [
+        471.95306,
+        845.372975
+      ],
+      "distancia_a_segunda_lectura_px": 2.1408,
+      "u_z_ancho_alto_segun_frente_m": [
+        4.003593,
+        82.07712,
+        0.139842,
+        0.147138
+      ],
+      "u_z_ancho_alto_segun_portal_m": [
+        4.305387,
+        82.138425,
+        0.148775,
+        0.155278
+      ],
+      "control_placas_previas": {
+        "placa": {
+          "previo_m": [
+            7.475,
+            81.4795
+          ],
+          "local_m": [
+            7.459287,
+            81.512438
+          ],
+          "desvio_m": [
+            -0.015713,
+            0.032938
+          ]
+        },
+        "placa2": {
+          "previo_m": [
+            3.889,
+            80.907
+          ],
+          "local_m": [
+            3.863198,
+            80.905481
+          ],
+          "desvio_m": [
+            -0.025802,
+            -0.001519
+          ]
+        }
+      },
+      "sensibilidad_n": 729,
+      "minimo_u_z_m": [
+        4.258832,
+        82.103871
+      ],
+      "maximo_u_z_m": [
+        4.350098,
+        82.173965
+      ],
+      "observado_px": [
+        1173.0,
+        2100.5
+      ],
+      "predicho_px": [
+        1173.913258,
+        2102.242483
+      ],
+      "error_px": [
+        0.913258,
+        1.742483
+      ],
+      "distancia_centro_px": 1.9673
+    }
+  },
+  "diferencia_entre_fotos_frente_m": [
+    0.325042,
+    0.049328,
+    0.024086,
+    0.022161
+  ],
+  "diferencia_entre_fotos_local_m": [
+    0.016809,
+    0.029718,
+    0.017953,
+    0.010114
+  ],
+  "placa": {
+    "numero": 1,
+    "u_m": 4.314,
+    "z_m": 82.124,
+    "d_m": 0.027,
+    "ancho_m": 0.159,
+    "alto_m": 0.159,
+    "centro_xyz_m": [
+      48.825283,
+      -16.586006,
+      82.124
+    ],
+    "eje_xy": [
+      0.336081,
+      0.941833
+    ],
+    "normal_xy": [
+      0.941833,
+      -0.336081
+    ],
+    "distancia_xy_DGC_m": 2.782623,
+    "direccion_dgc": "PZ ESPAÑA 1",
+    "direccion_xy_m": [
+      51.3425,
+      -15.4
+    ],
+    "arista": "F0540-00-010"
+  },
+  "limites": "Hipótesis de placa cuadrada, anclaje, relieve y tipografía. El soporte de calle de F0542/29 dice PLAZA DEL TRIGO. Su posición no autoriza a cambiar la dirección catastral de 0540."
+}

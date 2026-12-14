@@ -1,0 +1,108 @@
+{
+  "node": "v24.22.3",
+  "three": "170",
+  "firmas": {
+    "motor": "eac4d56dbac118548a413cae98f1532ad88a7c8d6a14aad2826b8cdec093d331",
+    "figuras": "37175cbb2305e87bc0605f1a12e439873a8ce79a088b0fe7f3c8fa2791d983bb",
+    "escena": "b08171a6d8a0be6d1d9ee871647f1788df630a6abf648004c4b2d5972bee528c",
+    "pisadas": "f5e26a14c642e8c344596d0b53e350a2a5705f8b9da29c59a016fd21a5b04d28",
+    "geo": "0d6d709cbe59a19d85d6e560da3e775c926af5db445c1a7e95c2a2f82224a823",
+    "partida": "dd8f3d1d7a9cbabdfa2360de27f9c95fbcb3358467a8d9800a9f03b8262a2fe1",
+    "azogue": "818eeef5cc85cf0437452e28493d1c6df4c88ec56e2618a0698c881c0c1e9db5",
+    "locomocion.js": "bf55c1980e660d952446be15931dab7cb2715322388df3bb55f4a2882e5e1376",
+    "actuacion.js": "badbafe079f65cf5dd60dae4196ef9d5d14c5c97a4024da4f5526f4cd5c770aa",
+    "vestuario.js": "e9c62623e250ff14c803ebe4432a89767d7ba2b9f27ae13b4c851d3b5b75c5b1",
+    "viraje.js": "d4ffb2cf1d74f52cf5527539c6a7350192e03bd76b40f0c40a9e6cb40cb71956"
+  },
+  "retomar": [
+    {
+      "sentido": 0,
+      "retomar": false,
+      "muestras": 4500,
+      "visibles": 2765,
+      "acciones": [
+        true,
+        true
+      ],
+      "trayectoria": "dafb9116af1f88d2e91f3f50f82116235418f144c61a7aa947969653868fc1da",
+      "errorMano": 1.7404671430534633e-14,
+      "errorAnilla": 1.7404671430534633e-14,
+      "errorUnion": 3.256115871121665e-14,
+      "deslizamientos": 0,
+      "deriva": 1.4210854715202004e-14
+    },
+    {
+      "sentido": 0,
+      "retomar": true,
+      "muestras": 4500,
+      "visibles": 4415,
+      "acciones": [
+        true,
+        true,
+        true
+      ],
+      "trayectoria": "1304554a6898890329e58d6bdfc3b2d70292cfb0edf844bdff829ca332a2859b",
+      "errorMano": 1.7404671430534633e-14,
+      "errorAnilla": 1.7404671430534633e-14,
+      "errorUnion": 3.256115871121665e-14,
+      "deslizamientos": 0,
+      "deriva": 1.4210854715202004e-14
+    },
+    {
+      "sentido": -1,
+      "retomar": true,
+      "muestras": 1114,
+      "visibles": 1084,
+      "acciones": [
+        true,
+        true
+      ],
+      "trayectoria": "a5ea9cae1312c0c9989d1a27580f4d9dbb09fdd1c0a43141e59302fc446ae630",
+      "errorMano": 2.0175535360778957e-14,
+      "errorAnilla": 2.0175535360778957e-14,
+      "errorUnion": 4.02041788225783e-14,
+      "deslizamientos": 0,
+      "deriva": 1.7763568394002505e-15
+    },
+    {
+      "sentido": 1,
+      "retomar": true,
+      "muestras": 1134,
+      "visibles": 1104,
+      "acciones": [
+        true,
+        true
+      ],
+      "trayectoria": "e9846852e4ac57ed18be0c3adec2e7417bd8ebfb58362a948eedfb843aebb07d",
+      "errorMano": 2.0175535360778957e-14,
+      "errorAnilla": 2.0175535360778957e-14,
+      "errorUnion": 4.023360010629817e-14,
+      "deslizamientos": 0,
+      "deriva": 1.4210854715202004e-14
+    }
+  ],
+  "cruce": [
+    {
+      "sentido": -1,
+      "carga": 1,
+      "muestras": 645,
+      "visibles": 645,
+      "errorMano": 2.0116800053149086e-14,
+      "errorAnilla": 2.0116800053149086e-14,
+      "errorUnion": 4.02041788225783e-14,
+      "deslizamientos": 0,
+      "deriva": 1.1102230246251565e-16
+    },
+    {
+      "sentido": 1,
+      "carga": 1,
+      "muestras": 646,
+      "visibles": 646,
+      "errorMano": 2.0116800053149086e-14,
+      "errorAnilla": 2.0116800053149086e-14,
+      "errorUnion": 4.0194366942304644e-14,
+      "deslizamientos": 0,
+      "deriva": 2.7755575615628914e-17
+    }
+  ]
+}

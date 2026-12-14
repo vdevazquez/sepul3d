@@ -1,0 +1,63 @@
+{
+ "fuentes": {
+  "motor.js": "823e0a70c806a2f3f128475ee26ded4ac61b03e82b98c231d7742dc55ecba22f",
+  "geo.js": "0d6d709cbe59a19d85d6e560da3e775c926af5db445c1a7e95c2a2f82224a823",
+  "control.json": "7d200b88ce5fa1c72390d9550c545dae02c72cff913a44ab89eb73c00afd906c",
+  "viraje.js": "77ed2673ba98c2ef69312dc0ccd437e50752e28dbce293be281724dc3cb1e405",
+  "distancia.js": "4c3a89ea3157af4c1cb9053eec52dda9eb19887737b7340dd2b01a67d4ff86fc",
+  "entrada": "dfe22eae138798de6c4776329d9cec9590fa03ad6bdf9a0c8c549af0e3aa6e1d",
+  "ramales": "b2ff754c0c7ef4e87da698f36f838e2b4447f7086b4e343b79d9f0ce6ff0310d",
+  "figuras.js": "37175cbb2305e87bc0605f1a12e439873a8ce79a088b0fe7f3c8fa2791d983bb",
+  "pisadas.js": "f5e26a14c642e8c344596d0b53e350a2a5705f8b9da29c59a016fd21a5b04d28",
+  "ramal.js": "280de68b03ccfe20116effcbb2bc08e303137615318106cb51cc4dbac0df9d75",
+  "actuacion.js": "badbafe079f65cf5dd60dae4196ef9d5d14c5c97a4024da4f5526f4cd5c770aa",
+  "vestuario.js": "e9c62623e250ff14c803ebe4432a89767d7ba2b9f27ae13b4c851d3b5b75c5b1",
+  "sonido.js": "db03f0494dae5e76b7e3df0f06f2c834d33b5146be8fae6000f73b5d1ebff670"
+ },
+ "registro": "147305959b934fac569695ca2a2a4ee6c57d59613e4fc876f4eb60c2a8998992",
+ "pasos": 689,
+ "marcas": [
+  {
+   "accion": "tomar",
+   "paso": 157
+  },
+  {
+   "accion": "soltar",
+   "paso": 652
+  }
+ ],
+ "duracion_s": 11.48333,
+ "ligados": 495,
+ "elvira_m": 10.30913,
+ "mula_m": 5.29365,
+ "separacion_m": [
+  1.42939,
+  2.23741
+ ],
+ "giro_mula_grados": {
+  "desde": 158,
+  "hasta": 652,
+  "grados": 112.78445
+ },
+ "cambio_mayor_grados": 2.76968,
+ "salto_camara": [
+  163,
+  0.18847
+ ],
+ "contactos_camara": 0,
+ "llamadas_a_pisada": {
+  "elvira": 30,
+  "mula": 44
+ },
+ "fotos": 248,
+ "sin_interprete": 0,
+ "sin_ramal": [],
+ "visibles": 7,
+ "proyeccion_1152x648_px": [
+  60,
+  145,
+  420
+ ],
+ "distancia_a_mano_mm": 0,
+ "distancia_a_anilla_mm": 0
+}

@@ -12,7 +12,10 @@ stairs={'0817':root.parent/'Precision'/'Terraza'/'Pie0817.json','0584':root.pare
         '0591':root.parent/'Precision'/'Paso591'/'Pie0591.json',
         'fueros':root.parent/'Precision'/'Fueros'/'PieFueros.json',
         'levante':levante/'Rasante_estudio.json',
-        'encaje':levante/'Encaje_estudio.json'}
+        'encaje':levante/'Encaje_estudio.json',
+        '0571':root.parent/'Referencias'/'Fernan'/'Pie0571.json',
+        '0556':root/'Portales'/'Corral'/'Pie0556.json',
+        '0762':root.parent/'Referencias'/'Sur18'/'Pie0762.json'}
 apoyo0583=stairs['0583'].with_name('Apoyo0583.json')
 
 def apoyos_vigentes():

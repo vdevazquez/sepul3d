@@ -131,7 +131,29 @@ class Tono:
             zip(*[(x/self.periodo,1.-y/self.periodo) for x,y in f['puntos']])))
         self.traza=dict(material='M_Calzada' if oscura else 'M_Tono_LF02',periodo_m=self.periodo,
             texturas_sha256=sha(r.read_bytes()),origen_entero=[self.u0,self.v0],desvanecer_m=self.radio)
+        self.banda=None
+        if self.sector=='BA01':
+            # Conservar la definición del asfalto. Su proyección horizontal se
+            # reconstruye también a partir de ENU al activar -Asfalto.
+            assert (self.u0,self.v0)==(16,-17)
+            referencia=self.traza
+            r=ruta_calzada/'Adoquin/Hiladas.json'
+            d=leer_json(r)
+            texturas=r.parent/'Texturas.json'
+            self.periodo=d['periodo']
+            self.banda=curvatura(d['eje'])
+            self.origen=d['origen_uv']
+            self.marca=18
+            # Restar un número entero de repeticiones deja la parte gruesa
+            # en el intervalo de binary16 sin mover una sola junta.
+            self.u0,self.v0=19,0
+            self.traza=dict(material='M_Adoquin_BA01',periodo_m=self.periodo,
+                texturas_sha256=sha(texturas.read_bytes()),origen_entero=[self.u0,self.v0],
+                desvanecer_m=self.radio,eje_sha256=sha(r.read_bytes()),asfalto=referencia)
     def __call__(self,x,y):
+        if self.banda:
+            s,d=self.banda(x,y)
+            return ((s+self.origen[0])/self.periodo-self.u0,1.-(-d+self.origen[1])/self.periodo-self.v0)
         return x/self.periodo-self.u0,1.-y/self.periodo-self.v0
     def tinte(self,x,y):
         d=self.radio

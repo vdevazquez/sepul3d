@@ -1,3 +1,8 @@
+import alzados from '../Arte/Villa/Exterior/Alzados.json' with {type:'json'}
+const reemplazadas=new Set(alzados.flatMap(q=>q.anteriores))
+import nuevasBases from '../Arte/Villa/Exterior/Bases.json' with {type:'json'}
+import {ampliacion} from './region.js'
+import {paisajeExterior} from './terrazas.js'
 import {asignar,cubrir} from './bajoCubierta.js'
 import {guardarCotas} from './paramentos.js'
 import {mojado,matiz,density} from './humedad.js'
@@ -9,8 +14,8 @@ import * as T from 'three'
 import apoyosVuelo from '../Arte/Geometria/apoyos_2025.json' with {type:'json'}
 import esquinaAzogue from '../Arte/Precision/PieAzogue/Apoyo0583.json' with {type:'json'}
 import solar from '../Arte/Trigo/Solar/abierto.json' with {type:'json'}
-const apoyos={...apoyosVuelo,...esquinaAzogue}
-import {usarNube,height,parts,heights,equipamiento,portico,dem,gate,feet,dist,lerp,clamp,main,ejePaso,hill,access} from './geo.js'
+const apoyos={...apoyosVuelo,...esquinaAzogue,...(extendida?nuevasBases:{})}
+import {extendida,usarNube,height,parts,heights,equipamiento,portico,dem,gate,feet,dist,lerp,clamp,main,ejePaso,hill,access} from './geo.js'
 import orto from '../Arte/Referencias/IGN/PNOA_2023_07_25cm.jpg'
 
 export const world=(p,h=0)=>new T.Vector3(p[0],height(p)+h,-p[1])
@@ -87,9 +92,11 @@ function relief(scene,texture,ao){
  // Término central con subdivisión bilineal. La malla exterior comparte todos los bordes de celda MDT.
  const sizes=[[0,299,0,119],[0,299,180,299],[0,119,119,180],[180,299,119,180],[119,180,119,180]]
  const surfaces=[],respaldo={}
+ const exterior=extendida?paisajeExterior(scene,texture):null
  let cubiertas=()=>{}
  for(const [x0,x1,y0,y1] of sizes){
   const center=x0===119&&y0===119,sub=center?10:1,w=(x1-x0)*sub,h=(y1-y0)*sub
+  if(extendida&&!center)continue
   let geo=new T.PlaneGeometry(5*(x1-x0),5*(y1-y0),w,h)
   geo.setAttribute("uv2",geo.attributes.uv.clone())
   const pos=geo.attributes.position,uv=geo.attributes.uv,uv1=uv.clone(),colors=[]
@@ -119,6 +126,8 @@ function relief(scene,texture,ao){
     const bottom=Math.min(row+tile,h),right=Math.min(col+tile,w),v=new T.Vector3()
     for(let i=row;i<=bottom;i++)box.expandByPoint(v.fromBufferAttribute(pos,i*(w+1)+right))
     for(let j=col;j<=right;j++)box.expandByPoint(v.fromBufferAttribute(pos,bottom*(w+1)+j))
+    if(center&&indices.length===6*(right-col)*(bottom-row))
+       chunk.userData.baldosa=[col,row,right-col,bottom-row]
     chunk.boundingBox=box
     chunk.boundingSphere=box.getBoundingSphere(new T.Sphere());chunk.setIndex(indices)
     const m=new T.Mesh(chunk,mat)
@@ -130,11 +139,12 @@ function relief(scene,texture,ao){
  talud(scene,texture,ao,surfaces)
  photo.channel=1
  const orthoMat=new T.MeshBasicMaterial({map:photo})
- return (enabled,modelos)=>{cubiertas(modelos);for(let [m,mat] of surfaces)m.material=enabled?orthoMat:mat}
+ return (enabled,modelos,cam,movil,vertical)=>{exterior?.(cam,movil,vertical);cubiertas(modelos);for(let [m,mat] of surfaces)m.material=enabled?orthoMat:mat}
 }
 function extrusion(scene,tex){
  const models=cargar(scene),group={},original={}
  const below=[],std=[],solid=[],test=[],bounds=[],edge=[],flat=[]
+ const cambios=[],nuevos=new Map()
  function triangle(dst,a,b,c,shade,roof=false){
   const dx=b[0]-a[0],dy=b[1]-a[1]
   const east=Math.abs(dx)>Math.abs(dy)
@@ -145,7 +155,23 @@ function extrusion(scene,tex){
  }
  for(const [id,[,rings]] of parts.entries()){
   const [lo,hi]=heights[id],color=new T.Color([0xd6cabb,0xe1d6c6,0xcac1b6,0xded1bb,0xd8cebc][(id*31)%5])
-  const dst=id===591?solid:piezas[id]?(group[id]=[]):std
+  // Solo se retiran los ajustes cuya sustitución de Blender ha quedado registrada.
+  const ajuste=extendida&&!reemplazadas.has(id)&&ampliacion.get(id)
+  if(reemplazadas.has(id)&&!piezas[id])throw Error('Falta el alzado de '+id)
+  if(ajuste&&piezas[id])throw Error('Dos cubiertas para '+id)
+  const dst=id===591?solid:piezas[id]?(group[id]=[]):ajuste?cambios:std
+  if(ajuste){
+    const {v,t,l,suelo,color:tono}=ajuste
+    const clave=Math.floor(v[0][0]/90)*100+Math.floor(v[0][1]/90)
+    if(!nuevos.has(clave))nuevos.set(clave,[])
+    const s=nuevos.get(clave)
+    const rgb=new T.Color().setRGB(...tono.map(a=>clamp((a/255)**2.2,.085,.73)))
+    for(const [a,b,c] of t)triangle(s,v[a],v[b],v[c],rgb,true)
+    for(const [i,j] of l){
+     const a=v[i],b=v[j],c=[a[0],a[1],suelo],d=[b[0],b[1],suelo]
+     triangle(s,c,d,b,color);triangle(s,c,b,a,color)
+    }
+  }
   const loops=rings.map((ring,index)=>{
    const v=ring.filter((a,j)=>dist(a,ring[(j+1)%ring.length])>.0001).map(a=>new T.Vector2(...a))
    if(T.ShapeUtils.isClockWise(v)===(index===0))v.reverse()
@@ -153,12 +179,12 @@ function extrusion(scene,tex){
     const a=v[j].toArray(),b=v[(j+1)%v.length].toArray()
     triangle(dst,[...a,lo],[...b,lo],[...b,hi],color)
     triangle(dst,[...b,hi],[...a,hi],[...a,lo],color)
-    if(usarNube&&id in apoyos&&!piezas[id]){
+    if(usarNube&&id in apoyos&&!piezas[id]&&!ajuste){
       const bottom=apoyos[id]
       triangle(below,[...a,bottom],[...b,bottom],[...b,lo],color)
       triangle(below,[...b,lo],[...a,lo],[...a,bottom],color)
     }
-    if(!piezas[id]){
+    if(!piezas[id]&&!ajuste){
       edge.push(a[0],hi,-a[1],b[0],hi,-b[1],a[0],lo,-a[1],a[0],hi,-a[1])
       bounds.push(a[0],height(a)+.11,-a[1],b[0],height(b)+.11,-b[1])
     }
@@ -174,9 +200,13 @@ function extrusion(scene,tex){
    const g=new T.BufferGeometry(),buf=new T.InterleavedBuffer(new Float32Array(data),8)
    for(const [k,n,i] of [['position',3,0],['uv',2,3],['color',3,5]])g.setAttribute(k,new T.InterleavedBufferAttribute(buf,n,i))
    g.computeVertexNormals()
-   const m=new T.Mesh(g,mat);m.userData.fija='pared';m.receiveShadow=true;m.castShadow=true;scene.add(m);return m
+   const m=new T.Mesh(g,mat);m.userData.fija='pared';m.userData.masa=true;m.receiveShadow=true;m.castShadow=true;scene.add(m);return m
  }
  for(let [id,data] of Object.entries(group))original[id]=assemble(data)
+ const antiguo=cambios.length?assemble(cambios):null
+ const alternos=[...nuevos.entries()].map(([key,data])=>{
+   const m=assemble(data);m.name='Villa_2025_'+key;m.userData.levantamiento=true;return m
+ })
  const skirt=below.length?assemble(below):null,blocks=assemble(std),gateA=assemble(solid),gateB=assemble(test)
  function lines(raw,color,opacity){
   const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(raw,3))
@@ -191,7 +221,10 @@ function extrusion(scene,tex){
   const guide=new T.Line(new T.BufferGeometry().setFromPoints(points),new T.LineBasicMaterial({color}))
   scene.add(guide);guides.push(guide)
  }
- return (lab,debug,traces)=>{if(skirt)skirt.visible=lab;for(const [id,o] of Object.entries(models)){o.visible=lab;if(original[id])original[id].visible=!lab}
+ return (lab,debug,traces)=>{
+ if(antiguo)antiguo.visible=!lab
+ for(const m of alternos)m.visible=lab
+ if(skirt)skirt.visible=lab;for(const [id,o] of Object.entries(models)){o.visible=lab;if(original[id])original[id].visible=!lab}
  for(const [id,k] of Object.entries(sustitutos))original[id].visible=!lab||!models[k];gateA.visible=!lab;gateB.visible=lab&&!models[591];contact.visible=!!debug;for(const m of guides)m.visible=!!(debug||traces)&&(m!==guides[0]||lab);return models}
 }
 export function landscape(scene,renderer){
@@ -232,8 +265,8 @@ export function landscape(scene,renderer){
  }))
  scene.add(sphere);scene.fog=new T.FogExp2(0xe4e6e2,.00315)
  
- return (p,time,lab,debug,traces,orto,lightMode)=>{
-  cambio(lab);ground(orto,houses(lab,debug,traces));superficies(lab&&!orto)
+ return (p,time,lab,debug,traces,orto,lightMode,cam=null,movil=false,vertical=0)=>{
+  cambio(lab);ground(orto,houses(lab,debug,traces),cam||world(p,1.65),movil,vertical);superficies(lab&&!orto)
   // Hora solar aparente aproximada en intervalos de 15 s, otoño 15 de octubre. Este, cenit y sur.
   const phi=41.297*Math.PI/180,delta=-9.5*Math.PI/180,angle=(Math.round(time*4)/240-12)*Math.PI/12
   const sunDir=new T.Vector3(-Math.cos(delta)*Math.sin(angle),Math.sin(phi)*Math.sin(delta)+Math.cos(phi)*Math.cos(delta)*Math.cos(angle),Math.sin(phi)*Math.cos(delta)*Math.cos(angle)-Math.cos(phi)*Math.sin(delta))

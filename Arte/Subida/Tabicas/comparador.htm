@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Subida El Salvador · cinco cambios de nivel</title>
+<style>
+*{box-sizing:border-box}
+body{--oliva:#e1ce90;--sombra:#151b1c;background:var(--sombra);color:#f3efdf;margin:0;font:16px/1.46 system-ui,sans-serif}
+main,footer{margin:auto;max-width:1088px;padding:20px 32px}
+main{padding-bottom:0}
+header,nav,.sect,.bar,.zona,.selector{display:flex;align-items:center;gap:12px}
+header{justify-content:space-between;border-bottom:1px solid #485451;padding-bottom:12px}
+small{font-size:12px}
+.ident{text-transform:uppercase;font-weight:700;font-size:12px;letter-spacing:.16em;color:var(--oliva)}
+h1{font:normal clamp(28px,4.2vw,46px)/1.12 Georgia,serif;margin:14px 0 6px}
+p{margin:0 0 14px;max-width:85ch}
+nav{margin:12px 0;gap:6px;flex-wrap:wrap}
+button{font:inherit;color:inherit;padding:8px 14px;min-height:40px;background:#283333;border:1px solid #465350;border-radius:4px;cursor:pointer}
+button:hover{border-color:#c3d3c8}
+button[aria-pressed=true]{background:var(--oliva);color:#18211e;border-color:var(--oliva)}
+button:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #9fe4e1;outline-offset:3px}
+#escenas button{font-size:14px}
+.sect{justify-content:space-between;color:#e1e0d3;font-size:14px;margin-bottom:5px}
+#foto{--corte:54%;position:relative;width:100%;aspect-ratio:16/9;background:#0c1212;overflow:hidden;border-radius:4px;cursor:ew-resize;touch-action:pan-y;user-select:none}
+img{position:absolute;width:100%;height:100%;display:block;inset:0;pointer-events:none}
+#cantos{clip-path:inset(0 calc(100% - var(--corte)) 0 0)}
+#regla{position:absolute;left:var(--corte);top:0;bottom:0;width:2px;background:#fffced;box-shadow:0 0 4px #161b19;transform:translateX(-1px)}
+#regla:after{content:"‹  ›";position:absolute;top:50%;left:1px;transform:translate(-50%,-50%);background:#101716db;line-height:34px;width:36px;font-size:21px;white-space:pre;text-align:center;border:1px solid;border-radius:50%;color:#fffced}
+.rotulo{position:absolute;top:10px;background:#101716db;color:#fffef5;padding:4px 10px;border-radius:3px;font-weight:650;font-size:13px}
+#izq{left:10px}
+#der{right:10px}
+.bar{margin:12px 0 6px}
+input[type=range]{flex:1;min-width:55px;width:100%;height:34px;margin:0;accent-color:var(--oliva);cursor:pointer}
+#detalle{color:#f0efe7;margin-top:12px;min-height:2.9em}
+.rasgos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:20px 0}
+.rasgos div{border-top:1px solid #59625a;padding:10px 0}
+b{font-weight:650}
+.rasgos b{display:block;font-family:Georgia,serif;font-weight:400;color:var(--oliva);font-size:clamp(22px,3vw,32px)}
+.rasgos span{font-size:13px;line-height:1.3;display:block;color:#d0d6ce}
+details{padding:12px 0;border-top:1px solid #485451}
+summary{cursor:pointer;color:var(--oliva);font-weight:600}
+details p{margin:8px 0}
+a{color:#c6e0cf}
+table{width:100%;border-collapse:collapse;text-align:right;font-size:14px;font-variant-numeric:tabular-nums}
+td,th{border-top:1px solid #465350;padding:6px 3px}
+td:first-child,th:first-child{text-align:left}
+footer{font-size:13px;color:#c1ccc4}
+#error{padding:8px;background:#562c25}
+@media(max-width:650px){
+ main,footer{padding:12px}
+ .ident{letter-spacing:.09em;font-size:11px}
+ header small{font-size:11px;max-width:32%;text-align:right}
+ body{font-size:15px}
+ button,#escenas button{font-size:13px;padding:6px 9px}
+ .sect{font-size:12px}
+ .bar{gap:6px}
+ .rotulo{font-size:11px;top:6px;padding:3px 6px}
+ #izq{left:6px}#der{right:6px}
+ .rasgos{margin:12px 0}
+ .rasgos span{font-size:12px}
+ table{font-size:12px}
+}
+</style>
+</head>
+<body>
+<main>
+<header><div class="ident">Sepúlveda · El peso del agua</div><small>Estudio de la Subida · H06</small></header>
+<h1>Subida El Salvador</h1>
+<p>Compara la misma vista con cinco fragmentos de canto de piedra y con el perfil continuo. La pendiente y la cámara de marcha se conservan.</p>
+<nav id="escenas" aria-label="Elegir vista"></nav>
+<div class="sect"><b id="titulo"></b><span id="luz"></span></div>
+<div id="error" role="alert" hidden>Falta una captura. Si abriste el visor de proyecto, conserva junto a él la carpeta Apoyo.</div>
+<noscript>Abre este documento en un navegador con JavaScript activo para comparar las vistas.</noscript>
+<div id="foto" role="group" aria-label="Comparación de capturas con el mismo punto de vista">
+<img id="perfil" alt="Suelo continuo de referencia">
+<img id="cantos" alt="Mismo lugar con los cinco fragmentos de ensayo">
+<div id="regla" aria-hidden="true"></div>
+<span id="izq" class="rotulo">Cantos</span><span id="der" class="rotulo">Continuo</span>
+</div>
+<div class="bar">
+<button id="todo" type="button">Ver cantos</button>
+<input id="cursor" type="range" aria-label="Porcentaje de la vista de cantos" min="0" max="100" value="54">
+<button id="nada" type="button">Ver continuo</button>
+</div>
+<div class="sect"><span>Desliza sobre la imagen o usa la barra.</span><button type="button" id="mitad">Mitad</button></div>
+<p id="detalle" aria-live="polite"></p>
+<div class="rasgos">
+<div><b>112</b><span>ecos de suelo para el ajuste de 2025</span></div>
+<div><b>9–15 cm</b><span>cambios de altura estimados</span></div>
+<div><b>1 221</b><span>poses probadas con las botas de Elvira</span></div>
+</div>
+<details><summary>Qué se ha medido</summary>
+<p>La tabla recoge cambios de altura ajustados sobre la pendiente del empedrado. La posición se mide en metros de recorrido horizontal desde el teatro. La anchura es la del fragmento que se ensaya. Los extremos del escalón real y el recuento completo quedan por medir en la calle.</p>
+<table><thead><tr><th>Lugar</th><th>Recorrido</th><th>Altura</th><th>Ancho de prueba</th></tr></thead><tbody>@@FILAS@@</tbody></table>
+<p>Las ortofotos de 2014, 2017, 2020, 2023 y 2025 muestran mayor claridad en 22 de 25 comparaciones centrales. La nube de 2018 es demasiado dispersa para confirmar las caras verticales. La longitud del cuarto fragmento es especialmente incierta.</p>
+</details>
+<details><summary>Cómo se ha probado la marcha</summary>
+<p>Las parejas se capturaron en Chromium con Three.js. Comparten encuadre, posición, dirección, altura y sol. Las vistas de paseo se hicieron con el movimiento guiado. Las demás usan una cámara de inspección del escenario. Las líneas de color son la guía de la prueba.</p>
+<p>La raíz del cuerpo se desplaza sobre la superficie continua. Los pies y la sombra humana se apoyan en la piedra que se dibuja. En 351 648 sondas de suela, ninguna de las 1 662 suelas en apoyo penetró más de un milímetro. El muestreo cubre cinco posiciones, en ambos sentidos. No garantiza todas las posturas posibles.</p>
+<p>En el juego con terreno de 2025, abre el mapa con M y elige «Subida · Comparar con el perfil continuo». Puedes volver a los cinco cantos desde el mismo menú. La maqueta MDT05 conserva su terreno.</p>
+</details>
+</main>
+<footer>Capturas del prototipo de estudio, 1024 × 576 px. Geometría y materiales provisionales. Obra derivada de LiDAR-PNOA-cob3 2022–2025 y PNOA histórico, CC BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Dirección General del Catastro, 40227. © Colaboradores de OpenStreetMap, ODbL 1.0. La adaptación de las referencias de El Salvador se facilita bajo CC BY-SA 4.0. Imágenes de referencia en Wikimedia Commons de Windwhistler, Borjaanimal, Marlene VD, Rowanwindwhistler y Wamba Wambez. Los créditos completos constan en el proyecto.<p>@@CREDITOS@@</p></footer>
+<script>
+'use strict'
+const datos=@@DATOS@@
+const el=k=>document.getElementById(k)
+const zona=el('foto'),barra=el('cursor')
+function cambiar(valor){
+ const v=Math.min(100,Math.max(0,Math.round(Number(valor))))
+ barra.value=v
+ barra.setAttribute('aria-valuetext',v+' % de cantos y '+(100-v)+' % continuo')
+ zona.style.setProperty('--corte',v+'%')
+ el('regla').hidden=v===0||v===100
+ el('izq').hidden=v<22
+ el('der').hidden=v>78
+}
+function situar(e){
+ const b=zona.getBoundingClientRect()
+ cambiar((e.clientX-b.left)*100/b.width)
+}
+let dedo=null
+zona.addEventListener('pointerdown',e=>{
+ if(e.button!==0)return
+ dedo=e.pointerId
+ zona.setPointerCapture(dedo)
+ situar(e)
+})
+zona.addEventListener('pointermove',e=>{if(e.pointerId===dedo)situar(e)})
+zona.addEventListener('lostpointercapture',()=>{dedo=null})
+barra.oninput=()=>cambiar(barra.value)
+el('nada').onclick=()=>cambiar(0)
+el('mitad').onclick=()=>cambiar(50)
+el('todo').onclick=()=>cambiar(100)
+for(const k of ['perfil','cantos'])el(k).onerror=()=>{el('error').hidden=false}
+function elegir(i){
+ const q=datos[i]
+ el('error').hidden=true
+ el('titulo').textContent=q.nombre
+ el('luz').textContent=q.punto+' m · '+q.hora+' h solares'
+ el('detalle').textContent=q.nota
+ for(const t of el('escenas').children)t.setAttribute('aria-pressed',String(Number(t.dataset.pos)===i))
+ el('cantos').src=q.cantos
+ el('perfil').src=q.perfil
+}
+datos.forEach((q,i)=>{
+ const b=document.createElement('button')
+ b.type='button'
+ b.textContent=q.boton
+ b.dataset.pos=i
+ b.onclick=()=>elegir(i)
+ el('escenas').appendChild(b)
+})
+elegir(0)
+cambiar(54)
+</script>
+</body>
+</html>

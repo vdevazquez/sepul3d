@@ -1,0 +1,289 @@
+{
+ "2018": {
+  "n": 174,
+  "admitidos": 149,
+  "por_pasada": {
+   "70": {
+    "n": 69,
+    "n_en_banda": 66,
+    "cota_q5": [
+     85.92,
+     94.9,
+     95.41,
+     96.158,
+     96.3
+    ],
+    "retornos_primeros_en_banda": 66
+   },
+   "71": {
+    "n": 105,
+    "n_en_banda": 83,
+    "cota_q5": [
+     86.67,
+     90.144,
+     95.34,
+     96.086,
+     96.18
+    ],
+    "retornos_primeros_en_banda": 83
+   }
+  },
+  "excluidos": [
+   {
+    "z_m": 92.36,
+    "clase": 6,
+    "orden": 1,
+    "n": 1,
+    "primer_eco_z_m": null,
+    "primer_eco_en_cubierta": false
+   },
+   {
+    "z_m": 92.46,
+    "clase": 6,
+    "orden": 2,
+    "n": 2,
+    "primer_eco_z_m": 94.89,
+    "primer_eco_en_cubierta": true
+   },
+   {
+    "z_m": 90.42,
+    "clase": 6,
+    "orden": 1,
+    "n": 1,
+    "primer_eco_z_m": null,
+    "primer_eco_en_cubierta": false
+   },
+   {
+    "z_m": 90.51,
+    "clase": 6,
+    "orden": 1,
+    "n": 1,
+    "primer_eco_z_m": null,
+    "primer_eco_en_cubierta": false
+   },
+   {
+    "z_m": 92.35,
+    "clase": 6,
+    "orden": 2,
+    "n": 2,
+    "primer_eco_z_m": 94.81,
+    "primer_eco_en_cubierta": true
+   },
+   {
+    "z_m": 90.7,
+    "clase": 6,
+    "orden": 1,
+    "n": 1,
+    "primer_eco_z_m": null,
+    "primer_eco_en_cubierta": false
+   },
+   {
+    "z_m": 92.15,
+    "clase": 6,
+    "orden": 1,
+    "n": 1,
+    "primer_eco_z_m": null,
+    "primer_eco_en_cubierta": false
+   },
+   {
+    "z_m": 90.1,
+    "clase": 6,
+    "orden": 1,
+    "n": 1,
+    "primer_eco_z_m": null,
+    "primer_eco_en_cubierta": false
+   },
+   {
+    "z_m": 92.38,
+    "clase": 6,
+    "orden": 1,
+    "n": 1,
+    "primer_eco_z_m": null,
+    "primer_eco_en_cubierta": false
+   },
+   {
+    "z_m": 90.32,
+    "clase": 6,
+    "orden": 1,
+    "n": 1,
+    "primer_eco_z_m": null,
+    "primer_eco_en_cubierta": false
+   },
+   {
+    "z_m": 89.99,
+    "clase": 6,
+    "orden": 1,
+    "n": 1,
+    "primer_eco_z_m": null,
+    "primer_eco_en_cubierta": false
+   },
+   {
+    "z_m": 92.39,
+    "clase": 6,
+    "orden": 2,
+    "n": 2,
+    "primer_eco_z_m": 94.92,
+    "primer_eco_en_cubierta": true
+   },
+   {
+    "z_m": 92.16,
+    "clase": 6,
+    "orden": 2,
+    "n": 2,
+    "primer_eco_z_m": 94.82,
+    "primer_eco_en_cubierta": true
+   },
+   {
+    "z_m": 87.63,
+    "clase": 6,
+    "orden": 1,
+    "n": 1,
+    "primer_eco_z_m": null,
+    "primer_eco_en_cubierta": false
+   },
+   {
+    "z_m": 85.92,
+    "clase": 6,
+    "orden": 2,
+    "n": 2,
+    "primer_eco_z_m": 91.71,
+    "primer_eco_en_cubierta": false
+   },
+   {
+    "z_m": 92.85,
+    "clase": 6,
+    "orden": 1,
+    "n": 1,
+    "primer_eco_z_m": null,
+    "primer_eco_en_cubierta": false
+   },
+   {
+    "z_m": 91.66,
+    "clase": 6,
+    "orden": 1,
+    "n": 1,
+    "primer_eco_z_m": null,
+    "primer_eco_en_cubierta": false
+   },
+   {
+    "z_m": 89.92,
+    "clase": 6,
+    "orden": 1,
+    "n": 1,
+    "primer_eco_z_m": null,
+    "primer_eco_en_cubierta": false
+   },
+   {
+    "z_m": 92.03,
+    "clase": 6,
+    "orden": 1,
+    "n": 1,
+    "primer_eco_z_m": null,
+    "primer_eco_en_cubierta": false
+   },
+   {
+    "z_m": 90.61,
+    "clase": 6,
+    "orden": 1,
+    "n": 1,
+    "primer_eco_z_m": null,
+    "primer_eco_en_cubierta": false
+   },
+   {
+    "z_m": 86.67,
+    "clase": 6,
+    "orden": 1,
+    "n": 1,
+    "primer_eco_z_m": null,
+    "primer_eco_en_cubierta": false
+   },
+   {
+    "z_m": 86.84,
+    "clase": 6,
+    "orden": 1,
+    "n": 1,
+    "primer_eco_z_m": null,
+    "primer_eco_en_cubierta": false
+   },
+   {
+    "z_m": 92.23,
+    "clase": 6,
+    "orden": 2,
+    "n": 2,
+    "primer_eco_z_m": 94.7,
+    "primer_eco_en_cubierta": true
+   },
+   {
+    "z_m": 86.67,
+    "clase": 6,
+    "orden": 1,
+    "n": 1,
+    "primer_eco_z_m": null,
+    "primer_eco_en_cubierta": false
+   },
+   {
+    "z_m": 92.37,
+    "clase": 6,
+    "orden": 2,
+    "n": 2,
+    "primer_eco_z_m": 94.75,
+    "primer_eco_en_cubierta": true
+   }
+  ],
+  "excluidos_de_orden_posterior": 7,
+  "excluidos_con_primero_en_banda": 6,
+  "n_excluidos_sin_primero": 0,
+  "sha256": "459f36d26eb48644b53defd12e322a8b109398cff7403ac629ce88ea81122900",
+  "control_asociado": "Se agrupan puntos con el mismo tiempo en el mismo identificador de línea. No corrige ni reemplaza la clasificación oficial."
+ },
+ "2025": {
+  "n": 358,
+  "admitidos": 355,
+  "por_pasada": {
+   "7531": {
+    "n": 358,
+    "n_en_banda": 355,
+    "cota_q5": [
+     84.95,
+     94.8941,
+     95.3475,
+     96.0649,
+     96.19
+    ],
+    "retornos_primeros_en_banda": 350
+   }
+  },
+  "excluidos": [
+   {
+    "z_m": 84.95,
+    "clase": 2,
+    "orden": 4,
+    "n": 4,
+    "primer_eco_z_m": 94.8,
+    "primer_eco_en_cubierta": true
+   },
+   {
+    "z_m": 90.745,
+    "clase": 6,
+    "orden": 3,
+    "n": 3,
+    "primer_eco_z_m": 94.769,
+    "primer_eco_en_cubierta": true
+   },
+   {
+    "z_m": 84.965,
+    "clase": 2,
+    "orden": 2,
+    "n": 2,
+    "primer_eco_z_m": null,
+    "primer_eco_en_cubierta": false
+   }
+  ],
+  "excluidos_de_orden_posterior": 3,
+  "excluidos_con_primero_en_banda": 2,
+  "n_excluidos_sin_primero": 1,
+  "sha256": "b3045b595c2072013df96e2b82339e80076faafc784068c0cbeb44eec6fb1af8",
+  "control_asociado": "Se agrupan puntos con el mismo tiempo en el mismo identificador de línea. No corrige ni reemplaza la clasificación oficial."
+ },
+ "advertencia": "El orden de retorno aporta una vía de contraste. Un eco bajo puede proceder de una abertura, vegetación, una superficie real más baja o un borde de la construcción. Se conserva el recuento del desacuerdo."
+}

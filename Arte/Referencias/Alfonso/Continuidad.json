@@ -1,0 +1,51 @@
+{
+ "nota": "Posiciones de control en planta libres en el plano 9 y afectadas por un obstáculo del plano 10. Carga mediante World, nuevo arranque y medio segundo de marcha real. Éxito al avanzar al menos 32 cm sin choque con el muro, la bestia, el carro del corral ni la cámara. Hasta ocho rumbos ensayados por caso. Los brazos se miden en tercera persona.",
+ "aislado": false,
+ "sumas": {
+  "geo.js": "0d6d709cbe59a19d85d6e560da3e775c926af5db445c1a7e95c2a2f82224a823",
+  "motor.js": "a19d6ad20a5d296d14d4d66f06c23c7c39a9440e4c6e1738e8ea0652b8f61dad",
+  "continuidad.js": "d0979c1805db0a4fd175fc1db23c48b7787bcc22f37ccffb47e3885b1ff74cdc",
+  "contactoMula.js": "5fbbf0d1f911f212ed9f83362ab15fe536d839683cb41a8eb864100afec9530c",
+  "contornos.json": "3cfc47c94f6b6e33bdd7b9021853ebaa2b8ed393321cb0a9520c83a600d1d42e",
+  "../Arte/Subida/Ladera/salvar.js": "eb9ea388561f999327ce8c16e9f4c342fc159d76f7da706af00b0be95f668c44",
+  "../Arte/Subida/Ladera/prismas_ladera.json": "7830ee861e62fefa1c539bafd7f209ca8eb91390a66209dfc02666fa269d263b",
+  "../Arte/Referencias/Alfonso/Prismas.json": "36fcd45efaa5ce2dacdd96e66c7bd3e1b6638c2fea6d0e05e109ea02a8f1f017",
+  "../Arte/Referencias/Alfonso/PrismasPeana.json": "285f63fdf5ad67bcb440834321acd127fab678155e52ea52dd426310de5a1e61"
+ },
+ "plano": 10,
+ "hz": [
+  30,
+  60,
+  120
+ ],
+ "lotes": {
+  "Curva": {
+   "poligonos": "7fd3382cd45ca608421f6f38ce5c8bf197ddbe4fe31d522bed39f6a011aee52a",
+   "guardados": 210,
+   "mula_con_ramal": 168,
+   "salidas": 210,
+   "primera": 205,
+   "fallos": 0,
+   "contacto_al_cargar": 0,
+   "camara_primer_rumbo": 0,
+   "menor_avance_m": 0.42643,
+   "mayor_paso_vertical_m": 0.01051,
+   "firmas": "2207d6c1e9c1d622384f8eb6b1e343b3f2127d4d3199d476a992f4d5d8a2c507",
+   "muestra": []
+  },
+  "Peana": {
+   "poligonos": "a5f1b7c50a6fd67853568174d50e29c3056bc3ab8d067f99820250fd83f383ba",
+   "guardados": 99,
+   "mula_con_ramal": 75,
+   "salidas": 99,
+   "primera": 95,
+   "fallos": 0,
+   "contacto_al_cargar": 0,
+   "camara_primer_rumbo": 0,
+   "menor_avance_m": 0.35074,
+   "mayor_paso_vertical_m": 0.04528,
+   "firmas": "4af159d2cb59d02502f6450841458b5d269fbf199cca2a658c31d9f03e492961",
+   "muestra": []
+  }
+ }
+}

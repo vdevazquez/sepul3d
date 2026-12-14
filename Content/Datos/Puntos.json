@@ -2,7 +2,7 @@
   {
     "punto": 1,
     "fuente": "Pruebas/Mision/Partidas/01_Antes_de_la_queja.json",
-    "sha256": "eff846dc6074b3a84eba04e2ed48040171a3e01d707cebbeeef142acf6b1e5de",
+    "sha256": "bb394425415b954d2c698f82cf511af37a1f5ffdcffe96a290992af275efba0c",
     "ordenes": 16,
     "resolucion": "abierta",
     "laboratorio": true,
@@ -38,7 +38,7 @@
   {
     "punto": 2,
     "fuente": "Pruebas/Mision/Partidas/02_Antes_del_pacto.json",
-    "sha256": "be3fb2040a34cd27cfc8d7737f189d494c5dcf3e238f135d3a91cd160ea70d8b",
+    "sha256": "214e758187772bbfd58f4e62bfa648d149a79188a4995cdb3976f6e3a9beacf4",
     "ordenes": 6,
     "resolucion": "abierta",
     "laboratorio": true,
@@ -66,7 +66,7 @@
   {
     "punto": 3,
     "fuente": "Pruebas/Mision/Partidas/03_Tras_acusar_por_el_aro.json",
-    "sha256": "90eb30cfd81548a0623bcd2632670b442128c678fc2840184b1998984c840683",
+    "sha256": "9a85bed5d9ee1d53bdafd20d0369a591319e86a0456ee221ca21636f1e0f8a16",
     "ordenes": 2,
     "resolucion": "abierta",
     "laboratorio": true,
@@ -87,7 +87,7 @@
   {
     "punto": 4,
     "fuente": "Pruebas/Mision/Partidas/04_Uno_entregado.json",
-    "sha256": "ae27a06d031b838de0c45ac6be536dfe5deb2ddda9770e2bff88c14defbdab41",
+    "sha256": "4e4ed11dfeba437b2022860f234ac5c38ba9f4fa410e8bee000f69a89e6a1a3a",
     "ordenes": 10,
     "resolucion": "abierta",
     "laboratorio": true,
@@ -115,7 +115,7 @@
   {
     "punto": 5,
     "fuente": "Pruebas/Mision/Partidas/05_Camino_del_Trigo.json",
-    "sha256": "dacc6c00c1667f7b73b90ee8ac335c6f2bbf63cdc88b6ef0d454228eb66cd13b",
+    "sha256": "dd8f3d1d7a9cbabdfa2360de27f9c95fbcb3358467a8d9800a9f03b8262a2fe1",
     "ordenes": 11,
     "resolucion": "abierta",
     "laboratorio": true,
@@ -158,7 +158,7 @@
   {
     "punto": 6,
     "fuente": "Pruebas/Mision/Partidas/06_Ultima_entrega.json",
-    "sha256": "33e2c74a60784ded158da6adc8aa68de19ef228caeef741764c0809a32bb15b1",
+    "sha256": "69d3bc980e6865f5e7c2b98a6afdbbde0c69cdefceb28a5e2be3dbbdcbf99774",
     "ordenes": 11,
     "resolucion": "abierta",
     "laboratorio": true,
@@ -193,7 +193,7 @@
   {
     "punto": 7,
     "fuente": "Pruebas/Mision/Partidas/07_Alba_publica.json",
-    "sha256": "6bc0d28a162e34c5686279b30a31ca0b1555671e914a1143e9082a2d010e90b4",
+    "sha256": "1cf27e988fa97fcc12b8085ec5a456876242017983136c3b02ede3b34473c3bb",
     "ordenes": 17,
     "resolucion": "publica",
     "laboratorio": true,
@@ -228,7 +228,7 @@
   {
     "punto": 8,
     "fuente": "Pruebas/Mision/Partidas/08_Alba_privada.json",
-    "sha256": "4331873b62f8a844700090fb23f559d24cfd8a557d50b27ace991eea2ac5a654",
+    "sha256": "572943bbaed6fb40d9d74d753f9cadd4afc33d4967d5244a5ee55a8a4be326ca",
     "ordenes": 12,
     "resolucion": "privada",
     "laboratorio": true,
@@ -263,7 +263,7 @@
   {
     "punto": 9,
     "fuente": "Pruebas/Mision/Partidas/09_Alba_silencio.json",
-    "sha256": "a6e0fafb439fd15ac9dc93247719aa100e747942a3850ddfaadd307125cb2d5f",
+    "sha256": "f4d1426c100a431643c6ddc66a4bad542ca172b06a6167e6a478aa07f6ec98a7",
     "ordenes": 3,
     "resolucion": "silencio",
     "laboratorio": true,

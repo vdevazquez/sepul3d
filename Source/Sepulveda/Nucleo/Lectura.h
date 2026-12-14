@@ -31,6 +31,20 @@ namespace SepLectura
         return Aviso::Investigar;
     }
 
+    struct Entorno
+    {
+        bool EnTrigo=false;
+        bool EnPuesto=false;
+        bool MulaCerca=false;
+    };
+
+    // Las distancias de calle están expresadas en centímetros de Unreal.
+    // Entrar en la plaza no da por sí solo acceso a la acción de descargar.
+    inline Entorno Situar(double Distancia, bool Vista, bool Oferta, bool MulaCerca)
+    {
+        return {Oferta || (Distancia<=1050. && Vista), Oferta, MulaCerca};
+    }
+
     constexpr int Apartados=5;
     using Marcas=std::array<int,Apartados>;
     struct Indice

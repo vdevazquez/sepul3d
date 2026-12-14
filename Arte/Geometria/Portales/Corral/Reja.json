@@ -1,0 +1,42 @@
+{
+ "tramo": "F0556-00-006",
+ "eje": [
+  15.7426884,
+  77.6055045
+ ],
+ "huella_xy_m": [
+  [
+   15.169712,
+   77.9497892
+  ],
+  [
+   16.2894479,
+   77.2210119
+  ],
+  [
+   16.2080947,
+   77.0961814
+  ],
+  [
+   15.0883026,
+   77.8249952
+  ]
+ ],
+ "ancho_m": 1.336,
+ "saliente_max_m": 0.173,
+ "z_cierre_actual": 75.29,
+ "z_dintel": 77.985,
+ "muestras": 101019,
+ "piso_min_max_m": [
+  75.5092771,
+  75.5413858
+ ],
+ "nivel_m": 75.56,
+ "banda_vista_min_max_m": [
+  0.0252341,
+  0.0507229
+ ],
+ "criterio": "Se reserva el espacio dentro del alcance previo del hierro. El borde se coloca 15 mm sobre la máxima cota de terreno muestreada en el marco y se redondea hacia arriba a 5 mm. La profundidad es ilustrativa y la posición del elemento no equivale a una medición directa.",
+ "rasante_sha256": "6e27eab72dc4c88cae7b9d4fc13fa7200ec1d586fee14f4e99e6b6c73fb74138",
+ "limitacion": "No se conoce si existe acceso. El primer eco de terreno 2025 dentro del ancho se sitúa a unos 1,13 m hacia la calle. El marco y las barras son lectura de fachada. Se conservan sin cambios el suelo y la huella de colisión."
+}

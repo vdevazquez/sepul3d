@@ -1,0 +1,24 @@
+{
+  "navegador": "156.0.8078.79",
+  "archivos": {
+    "Follaje": {
+      "sha256": "cb81f54116a1d1266c70eb1de1bb4116b1d99ae56774a9ea3aaa49b7e6a9c394",
+      "px": [
+        1024,
+        1024
+      ],
+      "sha_pixeles": "40d68d695970e45cc7d152b5461ae52c0cb4c58e48b13e29a5144b2aabd87f62",
+      "espacio": "sRGB con alfa de cobertura"
+    },
+    "Corteza": {
+      "sha256": "01c3f70a14fbb793ef9c5db77b7eb9a3ba508b4173cd17c948bec4a6e8da5fea",
+      "px": [
+        512,
+        512
+      ],
+      "sha_pixeles": "4ecaa90a9d2847b1e73ca506bc2ed9e1a45ec1763458df0c3634c4598bd0ccb5",
+      "espacio": "RGB lineal multiplicativo"
+    }
+  },
+  "nota": "Mapas originales procedimentales. La rasterización de los trazos con Canvas 2D puede variar entre equipos. No se asigna ninguna especie verificada."
+}

@@ -1,0 +1,88 @@
+{
+ "archivo": "2025_giro.png",
+ "sha256": "4f45fcae51a483be23dd6c91d881ab376b034d941a7fbfecc8a1f7291563f4f8",
+ "dimensiones": [
+  960,
+  540
+ ],
+ "control_camara_modo": "giro",
+ "focal_mm": 19.042354583740234,
+ "factor": 1,
+ "origen_recorte_uv": [
+  480.0,
+  270.0
+ ],
+ "error_maximo_px": 0.00011359866731421423,
+ "marcas": {
+  "punta_cruz": {
+   "ref_m": [
+    43.00667190551758,
+    -17.851062774658203,
+    103.77100372314453
+   ],
+   "primera_pieza": null,
+   "diferencia_m": null,
+   "error_px": 5.503196315222901e-05
+  },
+  "centro_cruz": {
+   "ref_m": [
+    43.00666809082031,
+    -17.851062774658203,
+    103.33499908447266
+   ],
+   "primera_pieza": "Ensayo · Castillo_ensayo · Metal",
+   "diferencia_m": -0.07388409138215479,
+   "error_px": 4.294965907037574e-05
+  },
+  "arco": {
+   "ref_m": [
+    43.29850769042969,
+    -18.02550506591797,
+    100.77899932861328
+   ],
+   "primera_pieza": "Ensayo · Castillo_ensayo · Piedra",
+   "diferencia_m": -0.11183434227407929,
+   "error_px": 3.884806711136471e-05
+  },
+  "perfil_izquierdo": {
+   "ref_m": [
+    42.807228088378906,
+    -18.886390686035156,
+    101.8030014038086
+   ],
+   "primera_pieza": null,
+   "diferencia_m": null,
+   "error_px": 0.0001013956068623116
+  },
+  "campana_alta": {
+   "ref_m": [
+    43.00667190551758,
+    -17.851062774658203,
+    99.40499877929688
+   ],
+   "primera_pieza": "Ensayo · Castillo_ensayo · Metal",
+   "diferencia_m": -0.22460510617474228,
+   "error_px": 0.00011359866731421423
+  },
+  "campana_baja": {
+   "ref_m": [
+    43.00667190551758,
+    -17.851062774658203,
+    98.13600158691406
+   ],
+   "primera_pieza": "Ensayo · Castillo_ensayo · Metal",
+   "diferencia_m": 0.39115588617922015,
+   "error_px": 9.45643686846405e-05
+  },
+  "reloj": {
+   "ref_m": [
+    49.18408203125,
+    -15.443643569946289,
+    88.85299682617188
+   ],
+   "primera_pieza": "Ensayo · Castillo_ensayo · Metal",
+   "diferencia_m": -0.06897019513242597,
+   "error_px": 8.830789453159935e-05
+  }
+ }
+}

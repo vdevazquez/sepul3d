@@ -18,12 +18,12 @@
       87.809312
     ]
   ],
-  "limites": "Lectura exterior parcial, sin vanos de la planta baja por oclusión. Esgrafiado de interpretación propia. Confirmar fecha y forma exacta del revestimiento, número y posición de los pilares, aleros, fondo de galería y encuentros con 19.",
+  "limites": "Ensayo del bajo hacia España 19. Posición y dimensiones estimadas. Consultar Sur18/Cotejo.json y Sur18/Cotas.json. Otros vanos inferiores pendientes. Esgrafiado de interpretación propia. Confirmar fecha y forma exacta del revestimiento, número y posición de los pilares, aleros, fondo de galería y encuentros con 19.",
   "origen": "EPSG:25830 trasladado. Metros Blender, glTF (x,z,−y).",
-  "referencia": "DGC 40227, 0761 y 0762. PNOA LiDAR 13/09/2025. Franja de esgrafiado junto a España 19 en Luis Rogelio HM, Sepulveda - 037, 30/08/2009, CC BY-SA 4.0. Contraste institucional sin fecha comprobada.",
+  "referencia": "DGC 40227, 0761 y 0762. PNOA LiDAR 13/09/2025. Franja de esgrafiado junto a España 19 en Luis Rogelio HM, Sepulveda - 037, 30/08/2009, CC BY-SA 4.0. Contraste institucional sin fecha comprobada. Bajo occidental provisional según la foto publicada el 17/06/2026 en El Pregonero, artículo 11045. Cotejo en Sur18.",
   "malla": {
-    "triangulos": 34272,
+    "triangulos": 38388,
     "primitivas": 5,
-    "bytes": 3205272
+    "bytes": 3583048
   }
 }

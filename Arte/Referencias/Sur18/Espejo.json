@@ -1,0 +1,157 @@
+{
+ "metodo": "La orientación, distancia al vidrio y altura de la toma se mantienen al pasar de un vano al otro. Se comparan visibilidad directa del marco y 552 rayos de reflexión horizontales. La prueba desatiende los herrajes delante del paño de vidrio y corta el trazado a 47 m.",
+ "limites": "Simulación de oclusiones. No se asignan las fachadas lejanas a edificios concretos de la fotografía. La esquina del 17 fue una restricción de ajuste del vano occidental. El este se ensaya con la misma distancia al apoyo de la derecha.",
+ "mallas": {
+  "Sur16": "cd4bce14b38e1c231762d55cbc25f15e5567267a3dce0f78b54b8439e4fb14ee",
+  "Sur17": "95be9c45b1cd262e6435a320e4e08018e8f83f0cf6bb9528884cca034ae6624d",
+  "Sur18": "62ed73b4a4ec8ab2b92cb4ab45cdc73abe93921b3a2406926be78861d607905b",
+  "Sur19": "fd34ed82d87588672688c7ed462d3331e919fbc315839bf96797c545384cabb6",
+  "Sur24": "064453b467c1f740a17885b4b74d98f42b89ae2eae3eb554a28c8a55ea1d9fc7",
+  "Esquina25": "ab9be798a0c3389b21d52070729c0d01ca685a1fe887bb7093cd8a95d8df30e8",
+  "Plaza821": "e7d9b149a6b9024f80121a19c889443e25cce4d5fa750c247af0a9c510f60741",
+  "Plaza834": "e714bfe7dac0a53a9140c6257dfcf2a6bf407c19518b242d4f85b867e8a02d57",
+  "Este11": "8275c0319f58761b5be72398766295c1fb39281d5beed3b68e74f61e368de163",
+  "Este9": "b11271a0cec9994724681c5c8c9a2b665c1edb85d86c177815f188aaac92eddf",
+  "Soportales": "9a8b7bcffc00f9b4e836399eb829f3de899ba3ef961a465f6e9c73209e517bb5",
+  "Casco": "cd0b4107eafc5795fbedf6d1d589e161c45d65b4bd3b82556f18f74b4b6faa06"
+ },
+ "occidental": {
+  "centro_u_m": 7.3733,
+  "visor": {
+   "posicion_m": [
+    81.488977,
+    -43.810366,
+    79.68856
+   ],
+   "altura_aparente_sobre_malla_m": 1.378935
+  },
+  "contorno": {
+   "marcas": 26,
+   "con_obstaculo": 0,
+   "obstrucciones": {}
+  },
+  "reflejo": {
+   "horizonte_xy_px": [
+    [
+     24,
+     370.70536
+    ],
+    [
+     575,
+     375.606083
+    ]
+   ],
+   "esquina_17_px": [
+    297.5215,
+    373.138124
+   ],
+   "columnas": 552,
+   "tramos_minimo_3_px": [
+    {
+     "desde": 24,
+     "hasta": 35,
+     "primera_malla": "Sur18"
+    },
+    {
+     "desde": 36,
+     "hasta": 297,
+     "primera_malla": "Casco"
+    },
+    {
+     "desde": 298,
+     "hasta": 395,
+     "primera_malla": "Sur17"
+    },
+    {
+     "desde": 396,
+     "hasta": 417,
+     "primera_malla": "Este9"
+    },
+    {
+     "desde": 418,
+     "hasta": 547,
+     "primera_malla": "Soportales"
+    },
+    {
+     "desde": 548,
+     "hasta": 575,
+     "primera_malla": "Sur19"
+    }
+   ],
+   "zona_central_px": [
+    96,
+    531
+   ],
+   "con_17_en_zona": 98,
+   "porcentaje_zona_con_17": 22.477064,
+   "columna_ultimo_17": 395
+  }
+ },
+ "oriental": {
+  "centro_u_m": 2.955256,
+  "visor": {
+   "posicion_m": [
+    85.465044,
+    -45.736505,
+    79.68856
+   ],
+   "altura_aparente_sobre_malla_m": 1.716462
+  },
+  "contorno": {
+   "marcas": 26,
+   "con_obstaculo": 0,
+   "obstrucciones": {}
+  },
+  "reflejo": {
+   "horizonte_xy_px": [
+    [
+     24,
+     370.70536
+    ],
+    [
+     575,
+     375.606083
+    ]
+   ],
+   "esquina_17_px": [
+    708.299229,
+    376.791677
+   ],
+   "columnas": 552,
+   "tramos_minimo_3_px": [
+    {
+     "desde": 24,
+     "hasta": 35,
+     "primera_malla": "Sur16"
+    },
+    {
+     "desde": 36,
+     "hasta": 73,
+     "primera_malla": "Sur18"
+    },
+    {
+     "desde": 74,
+     "hasta": 346,
+     "primera_malla": "Sur16"
+    },
+    {
+     "desde": 347,
+     "hasta": 540,
+     "primera_malla": "Casco"
+    },
+    {
+     "desde": 541,
+     "hasta": 575,
+     "primera_malla": "Sur18"
+    }
+   ],
+   "zona_central_px": [
+    96,
+    531
+   ],
+   "con_17_en_zona": 0,
+   "porcentaje_zona_con_17": 0.0,
+   "columna_ultimo_17": null
+  }
+ }
+}

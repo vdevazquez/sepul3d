@@ -1,0 +1,1429 @@
+{
+ "crs": "ETRS89 / UTM zona 30N, EPSG 25830. Metros desde (437250, 4572050, 900). S en planta desde Teatro sobre la vía 292662915. E positivo a la izquierda al subir.",
+ "credito": "Obra derivada de LiDAR-PNOA-cob3 2022–2025 y LiDAR-PNOA-cob2 2017, CC BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Dirección General del Catastro, 40227, producto derivado sin carácter oficial. © colaboradores de OpenStreetMap · ODbL 1.0 · https://www.openstreetmap.org/copyright",
+ "fuentes": {
+  "medicion_desembarco": "1b3c2434e39085aa6349a651e25425207bd0dc4f1e081ad9228e372737cd0476",
+  "registro": "9a1e43d9cb5d458f5ac96b882f1f1ec83f7bd82d900d6b1c19320534fb693dbe",
+  "Trazos": "5d9c861475a40956b5e7b64dd456b3be60c040be955c1c3ecf4464c85662014b",
+  "Perfil_recta": "46f2838089bcd15a2cb642829777370f9fdf1be3caf7b2866ea70734b71fe277",
+  "Terraza": "3453663cbee58a17615a6e8d09ec5479ef1689cc053a70704422014e9100375d",
+  "camara30": "1729d2e3d0ed43efd45374273e74b054c84cda4f935e1c0bb1132365c58d7c3c"
+ },
+ "registro_vertical_2018_m": {
+  "70": -0.037606,
+  "71": -0.127448
+ },
+ "estado": "Medición de coherencia de formas. Las elecciones de línea y numeración son hipótesis. No mide directamente el número de tabicas.",
+ "fotos": {
+  "F30": {
+   "autor": "Pelayo2",
+   "fecha": "2002-08-21",
+   "ficha": "https://commons.wikimedia.org/wiki/File:SepIglSalvador_21.8.2002.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/SepIglSalvador_21.8.2002.jpg",
+   "dimension": [
+    1024,
+    1536
+   ],
+   "sha256": "307782a768b726a2547c6e72923147c252057326ee0160f4813fe96e25bdcd12",
+   "licencia": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "F4": {
+   "autor": "Wamba Wambez",
+   "fecha": "2010-07-24",
+   "ficha": "https://commons.wikimedia.org/wiki/File:IGLESIA_DE_SAN_SALVADOR_-_panoramio.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/IGLESIA_DE_SAN_SALVADOR_-_panoramio.jpg",
+   "dimension": [
+    4288,
+    2848
+   ],
+   "sha256": "96229879534d6f2fa37889529ad375cad7d26cfa7e788befb47e2c5e3cc5278e",
+   "licencia": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+ },
+ "licencia": "Observaciones, perfiles y localización de cantos sobre las fuentes citadas. Estudio SEPÚLVEDA — EL PESO DEL AGUA. Adaptación CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/. Sin incorporar las imágenes a las mallas ni texturas.",
+ "magnitudes": "Diferencias en píxeles equivalentes de cada toma, positivas cuando el modelo cae más abajo en la imagen. Se evalúa la recta 3D a la abscisa de cada lectura. Se busca la mediana por canto, y luego cada canto cuenta una vez. Offset es la media de esas medianas. Centrar suprime solo una traslación vertical global por foto. No se suprimen ni escala ni rotación. Fuera de corte cuenta las lecturas prolongadas fuera del ancho del estudio.",
+ "limites": "En F30 la numeración de 9 asocia el primer trazo oscuro al canto de cabeza y los demás a los ocho inferiores. La de 10 y 11 asigna la banda clara al canto de cabeza. Se ensayan también las dos con la banda fuera. Las extrapolaciones son para banda clara y dos primeros trazos por debajo de los nueve principales, incluso si caen fuera del tramo. F4 mide las tres aristas superiores y extrapola la cuarta.",
+ "modulo": "Ajuste continuo de profundidad por el mismo principio, manteniendo el gradiente de la nube y la mitad de una huella entre el canto superior y el encuentro de planos. Equivalente es el desarrollo de los tres planos entre la profundidad óptica. No es un conteo. Se exige el mismo desplazamiento en todas las aristas de cada imagen. La numeración inicial es 1 en F30 y 0 en F4.",
+ "camaras": "F30 usa las orientaciones de Tabicas/Camara_con_banda.json. La nominal es todos. Centro y libre son pruebas extremas. En F4 se orienta respecto de la cabecera y el pretil sin utilizar la posición de las gradas, con corrección radial estimada de su rectitud. La nominal es comun. Las alternativas varían la solución arquitectónica, el peso del pretil o la distorsión. En rms_9_10_11 cada pareja expresa el error de las medianas directo y centrado.",
+ "lente_F4": {
+  "k": -0.07138768,
+  "k_por_trazo": [
+   -0.08111541,
+   -0.07385851,
+   -0.06618328
+  ],
+  "rms_sin": [
+   1.0663,
+   1.1432,
+   1.1765,
+   0.3311
+  ],
+  "rms_con": [
+   0.3909,
+   0.2533,
+   0.3331,
+   0.33
+  ],
+  "modelo": "Modelo radial de un término en la convención del estudio de las puertas. Referido a f 730 px. Se estiman solo los tres primeros trazos. El cuarto queda fuera."
+ },
+ "apoyos_F4": {
+  "n": 21,
+  "nombre_controles": [
+   "S limateja galería",
+   "N teja de encuentro",
+   "S alero nave",
+   "S hombro nave",
+   "S torre",
+   "S cornisa lateral",
+   "S basa de columna",
+   "Medio basa de columna",
+   "N basa de columna",
+   "S anillo",
+   "Medio anillo",
+   "N anillo",
+   "Ventana S",
+   "Ventana S apoyo",
+   "Ventana E",
+   "Remate ventana S",
+   "Remate espadaña",
+   "Base espadaña",
+   "S arco portada",
+   "N arco portada",
+   "Clave portada"
+  ],
+  "mediana_residuo_px": 2.28,
+  "p90_residuo_px": 5.013,
+  "verticales_px": [
+   2.132,
+   7.276,
+   8.952
+  ],
+  "altura_sobre_malla_m": 1.56,
+  "residuo_esquina_px": [
+   -6.322,
+   5.179
+  ],
+  "eje_en_x_px": [
+   -7.422,
+   -2.706,
+   5.177,
+   12.411
+  ],
+  "borde_en_y_px": [
+   -7.104,
+   -9.605,
+   -9.68,
+   -11.735
+  ]
+ },
+ "comparacion_F30": {
+  "9": {
+   "n": 181,
+   "indices": [
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0
+   ],
+   "intervalo_e": [
+    -2.003,
+    -1.601,
+    0.528,
+    2.433,
+    2.737
+   ],
+   "fuera_de_corte": 0,
+   "medianas_residuo_vertical": [
+    -17.191,
+    -17.162,
+    -17.038,
+    -16.636,
+    -16.27,
+    -15.7,
+    -15.38,
+    -15.001,
+    -13.97
+   ],
+   "rms_medianas": 16.0728,
+   "offset": -16.0385,
+   "rms_medianas_centradas": 1.0489,
+   "rms_completa": 16.248,
+   "rms_centrada": 1.0542,
+   "diferencia_de_intervalos": [
+    -0.055,
+    0.202,
+    0.414,
+    0.341,
+    0.502,
+    0.4,
+    0.434,
+    1.054
+   ],
+   "diferencia_pendiente_por_100px": [
+    -0.251,
+    -0.177,
+    -0.212,
+    -0.335,
+    -0.082,
+    -0.193,
+    -0.061,
+    0.182,
+    0.171
+   ],
+   "extrapolaciones_centradas": [
+    -1.036,
+    1.174,
+    3.026
+   ]
+  },
+  "10": {
+   "n": 181,
+   "indices": [
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0,
+    9.0
+   ],
+   "intervalo_e": [
+    -2.002,
+    -1.603,
+    0.519,
+    2.402,
+    2.694
+   ],
+   "fuera_de_corte": 0,
+   "medianas_residuo_vertical": [
+    -8.916,
+    -9.635,
+    -10.286,
+    -10.708,
+    -11.212,
+    -11.521,
+    -12.141,
+    -12.743,
+    -12.735
+   ],
+   "rms_medianas": 11.1715,
+   "offset": -11.0997,
+   "rms_medianas_centradas": 1.264,
+   "rms_completa": 10.9373,
+   "rms_centrada": 1.2722,
+   "diferencia_de_intervalos": [
+    -0.808,
+    -0.584,
+    -0.407,
+    -0.516,
+    -0.394,
+    -0.537,
+    -0.545,
+    0.03
+   ],
+   "diferencia_pendiente_por_100px": [
+    -0.231,
+    -0.159,
+    -0.196,
+    -0.32,
+    -0.07,
+    -0.183,
+    -0.053,
+    0.187,
+    0.173
+   ],
+   "extrapolaciones_centradas": [
+    3.032,
+    -3.601,
+    -2.87
+   ]
+  },
+  "10_banda_fuera": {
+   "n": 181,
+   "indices": [
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0
+   ],
+   "intervalo_e": [
+    -2.003,
+    -1.6,
+    0.544,
+    2.445,
+    2.739
+   ],
+   "fuera_de_corte": 0,
+   "medianas_residuo_vertical": [
+    -17.001,
+    -17.883,
+    -18.71,
+    -19.297,
+    -19.959,
+    -20.463,
+    -21.271,
+    -22.057,
+    -22.245
+   ],
+   "rms_medianas": 19.9503,
+   "offset": -19.8761,
+   "rms_medianas_centradas": 1.7191,
+   "rms_completa": 19.6366,
+   "rms_centrada": 1.7089,
+   "diferencia_de_intervalos": [
+    -0.967,
+    -0.748,
+    -0.576,
+    -0.69,
+    -0.574,
+    -0.722,
+    -0.736,
+    -0.167
+   ],
+   "diferencia_pendiente_por_100px": [
+    -0.251,
+    -0.179,
+    -0.216,
+    -0.341,
+    -0.091,
+    -0.204,
+    -0.075,
+    0.165,
+    0.151
+   ],
+   "extrapolaciones_centradas": [
+    3.866,
+    -4.545,
+    -4.024
+   ]
+  },
+  "11": {
+   "n": 181,
+   "indices": [
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0,
+    9.0
+   ],
+   "intervalo_e": [
+    -2.002,
+    -1.602,
+    0.533,
+    2.416,
+    2.7
+   ],
+   "fuera_de_corte": 0,
+   "medianas_residuo_vertical": [
+    -9.504,
+    -10.996,
+    -12.45,
+    -13.702,
+    -15.061,
+    -16.281,
+    -17.829,
+    -19.395,
+    -20.393
+   ],
+   "rms_medianas": 15.4769,
+   "offset": -15.0679,
+   "rms_medianas_centradas": 3.5345,
+   "rms_completa": 14.8269,
+   "rms_centrada": 3.4834,
+   "diferencia_de_intervalos": [
+    -1.58,
+    -1.385,
+    -1.239,
+    -1.38,
+    -1.291,
+    -1.469,
+    -1.514,
+    -0.977
+   ],
+   "diferencia_pendiente_por_100px": [
+    -0.233,
+    -0.162,
+    -0.201,
+    -0.328,
+    -0.079,
+    -0.194,
+    -0.067,
+    0.171,
+    0.155
+   ],
+   "extrapolaciones_centradas": [
+    7.156,
+    -8.341,
+    -8.698
+   ]
+  },
+  "11_banda_fuera": {
+   "n": 181,
+   "indices": [
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0
+   ],
+   "intervalo_e": [
+    -2.003,
+    -1.599,
+    0.556,
+    2.455,
+    2.741
+   ],
+   "fuera_de_corte": 0,
+   "medianas_residuo_vertical": [
+    -16.846,
+    -18.471,
+    -20.07,
+    -21.459,
+    -22.946,
+    -24.314,
+    -26.027,
+    -27.742,
+    -28.893
+   ],
+   "rms_medianas": 23.3041,
+   "offset": -22.9742,
+   "rms_medianas_centradas": 3.9078,
+   "rms_completa": 22.5905,
+   "rms_centrada": 3.8455,
+   "diferencia_de_intervalos": [
+    -1.711,
+    -1.52,
+    -1.377,
+    -1.522,
+    -1.438,
+    -1.619,
+    -1.669,
+    -1.136
+   ],
+   "diferencia_pendiente_por_100px": [
+    -0.251,
+    -0.18,
+    -0.219,
+    -0.346,
+    -0.098,
+    -0.213,
+    -0.087,
+    0.151,
+    0.135
+   ],
+   "extrapolaciones_centradas": [
+    7.837,
+    -9.109,
+    -9.635
+   ]
+  }
+ },
+ "comparacion_F4": {
+  "9": {
+   "n": 111,
+   "indices": [
+    0.0,
+    1.0,
+    2.0
+   ],
+   "intervalo_e": [
+    -1.143,
+    -0.646,
+    1.353,
+    2.539,
+    2.719
+   ],
+   "fuera_de_corte": 0,
+   "medianas_residuo_vertical": [
+    -5.586,
+    -0.906,
+    8.661
+   ],
+   "rms_medianas": 5.9732,
+   "offset": 0.7228,
+   "rms_medianas_centradas": 5.9293,
+   "rms_completa": 6.0237,
+   "rms_centrada": 5.8967,
+   "diferencia_de_intervalos": [
+    5.069,
+    9.463
+   ],
+   "diferencia_pendiente_por_100px": [
+    -0.014,
+    -0.479,
+    -1.053
+   ],
+   "extrapolaciones_centradas": 16.972
+  },
+  "10": {
+   "n": 111,
+   "indices": [
+    0.0,
+    1.0,
+    2.0
+   ],
+   "intervalo_e": [
+    -1.161,
+    -0.683,
+    1.301,
+    2.527,
+    2.708
+   ],
+   "fuera_de_corte": 0,
+   "medianas_residuo_vertical": [
+    -5.262,
+    -4.853,
+    -1.785
+   ],
+   "rms_medianas": 4.2593,
+   "offset": -3.9665,
+   "rms_medianas_centradas": 1.5519,
+   "rms_completa": 4.2446,
+   "rms_centrada": 1.7817,
+   "diferencia_de_intervalos": [
+    0.75,
+    3.049
+   ],
+   "diferencia_pendiente_por_100px": [
+    -0.026,
+    -0.339,
+    -0.687
+   ],
+   "extrapolaciones_centradas": 3.433
+  },
+  "11": {
+   "n": 111,
+   "indices": [
+    0.0,
+    1.0,
+    2.0
+   ],
+   "intervalo_e": [
+    -1.175,
+    -0.713,
+    1.259,
+    2.516,
+    2.698
+   ],
+   "fuera_de_corte": 0,
+   "medianas_residuo_vertical": [
+    -5.021,
+    -8.015,
+    -9.903
+   ],
+   "rms_medianas": 7.9064,
+   "offset": -7.6467,
+   "rms_medianas_centradas": 2.0101,
+   "rms_completa": 8.2265,
+   "rms_centrada": 2.0728,
+   "diferencia_de_intervalos": [
+    -2.694,
+    -1.858
+   ],
+   "diferencia_pendiente_por_100px": [
+    -0.035,
+    -0.227,
+    -0.402
+   ],
+   "extrapolaciones_centradas": -6.499
+  }
+ },
+ "pruebas_camaras": {
+  "F30": {
+   "todos": {
+    "posicion_local": [
+     -27.12499,
+     27.149549,
+     100.567143
+    ],
+    "pk_e": [
+     57.57898,
+     -2.13327
+    ],
+    "angulos": [
+     19.4021309,
+     11.5330256,
+     -1.6411882
+    ],
+    "f_px": 1847.7038,
+    "k": 0.0150204,
+    "centro": [
+     480.0,
+     720.0
+    ],
+    "modulo": {
+     "huella": 0.306603,
+     "contrahuella": 0.210297,
+     "equivalente": 9.5287,
+     "rms": 0.20969
+    },
+    "rms_9_10_11": [
+     [
+      16.0728,
+      1.0489
+     ],
+     [
+      11.1715,
+      1.264
+     ],
+     [
+      15.4769,
+      3.5345
+     ]
+    ]
+   },
+   "sin_altura": {
+    "posicion_local": [
+     -27.01235,
+     27.106096,
+     100.564991
+    ],
+    "pk_e": [
+     57.45847,
+     -2.1406
+    ],
+    "angulos": [
+     19.3896799,
+     11.5074182,
+     -1.6292776
+    ],
+    "f_px": 1850.8283,
+    "k": 0.0144023,
+    "centro": [
+     480.0,
+     720.0
+    ],
+    "modulo": {
+     "huella": 0.306824,
+     "contrahuella": 0.210449,
+     "equivalente": 9.5219,
+     "rms": 0.20726
+    },
+    "rms_9_10_11": [
+     [
+      15.7568,
+      1.0346
+     ],
+     [
+      10.8597,
+      1.2803
+     ],
+     [
+      15.172,
+      3.5494
+     ]
+    ]
+   },
+   "centro": {
+    "posicion_local": [
+     -36.261744,
+     29.380761,
+     101.223277
+    ],
+    "pk_e": [
+     66.81602,
+     -0.3625
+    ],
+    "angulos": [
+     22.029023,
+     13.2913351,
+     -2.7162929
+    ],
+    "f_px": 1613.4732,
+    "k": 0.0508042,
+    "centro": [
+     480.0,
+     720.0
+    ],
+    "modulo": {
+     "huella": 0.278193,
+     "contrahuella": 0.19081,
+     "equivalente": 10.5019,
+     "rms": 0.39598
+    },
+    "rms_9_10_11": [
+     [
+      38.3154,
+      3.7919
+     ],
+     [
+      32.6869,
+      1.4228
+     ],
+     [
+      37.057,
+      1.3141
+     ]
+    ]
+   },
+   "altura": {
+    "posicion_local": [
+     -25.975246,
+     27.524754,
+     100.16215
+    ],
+    "pk_e": [
+     56.68943,
+     -2.95266
+    ],
+    "angulos": [
+     18.5271283,
+     11.693008,
+     -1.5109796
+    ],
+    "f_px": 1868.9102,
+    "k": 0.0068322,
+    "centro": [
+     480.0,
+     720.0
+    ],
+    "modulo": {
+     "huella": 0.316442,
+     "contrahuella": 0.217045,
+     "equivalente": 9.2325,
+     "rms": 0.21349
+    },
+    "rms_9_10_11": [
+     [
+      24.9076,
+      0.2762
+     ],
+     [
+      20.2294,
+      2.0456
+     ],
+     [
+      24.3098,
+      4.2309
+     ]
+    ]
+   },
+   "libre": {
+    "posicion_local": [
+     -22.532562,
+     25.086133,
+     98.067483
+    ],
+    "pk_e": [
+     52.5444,
+     -2.16671
+    ],
+    "angulos": [
+     19.0242128,
+     12.8687772,
+     -1.6710814
+    ],
+    "f_px": 2034.7098,
+    "k": 0.0079235,
+    "centro": [
+     480.0,
+     720.0
+    ],
+    "modulo": {
+     "huella": 0.353098,
+     "contrahuella": 0.242187,
+     "equivalente": 8.274,
+     "rms": 0.23491
+    },
+    "rms_9_10_11": [
+     [
+      50.0264,
+      2.5757
+     ],
+     [
+      45.896,
+      4.541
+     ],
+     [
+      49.4282,
+      6.461
+     ]
+    ]
+   }
+  },
+  "F4": {
+   "comun": {
+    "posicion_local": [
+     -56.533849,
+     34.72536,
+     106.923215
+    ],
+    "pk_e": [
+     87.47455,
+     3.20797
+    ],
+    "angulos": [
+     35.7025582,
+     22.0678513,
+     -2.6728727
+    ],
+    "f_px": 730.888,
+    "k": -0.0715615,
+    "centro": [
+     480.0,
+     319.0
+    ],
+    "modulo": {
+     "huella": 0.280674,
+     "contrahuella": 0.192512,
+     "equivalente": 10.409,
+     "rms": 0.46738
+    },
+    "rms_9_10_11": [
+     [
+      5.9732,
+      5.9293
+     ],
+     [
+      4.2593,
+      1.5519
+     ],
+     [
+      7.9064,
+      2.0101
+     ]
+    ]
+   },
+   "separadas": {
+    "posicion_local": [
+     -55.982365,
+     34.474138,
+     106.786757
+    ],
+    "pk_e": [
+     86.86854,
+     3.20708
+    ],
+    "angulos": [
+     35.2574145,
+     21.9263411,
+     -2.493168
+    ],
+    "f_px": 744.9307,
+    "k": -0.0743377,
+    "centro": [
+     480.0,
+     319.0
+    ],
+    "modulo": {
+     "huella": 0.325961,
+     "contrahuella": 0.223574,
+     "equivalente": 8.9629,
+     "rms": 0.33111
+    },
+    "rms_9_10_11": [
+     [
+      15.6434,
+      0.3685
+     ],
+     [
+      19.6198,
+      3.6209
+     ],
+     [
+      23.0747,
+      6.3446
+     ]
+    ]
+   },
+   "sin_2010": {
+    "posicion_local": [
+     -56.603287,
+     34.86936,
+     107.069154
+    ],
+    "pk_e": [
+     87.59758,
+     3.10589
+    ],
+    "angulos": [
+     35.499675,
+     21.9155362,
+     -2.8611371
+    ],
+    "f_px": 726.6453,
+    "k": -0.0707331,
+    "centro": [
+     480.0,
+     319.0
+    ],
+    "modulo": {
+     "huella": 0.255957,
+     "contrahuella": 0.175559,
+     "equivalente": 11.4142,
+     "rms": 0.54239
+    },
+    "rms_9_10_11": [
+     [
+      29.3464,
+      10.2814
+     ],
+     [
+      22.6443,
+      5.2594
+     ],
+     [
+      17.8234,
+      1.4366
+     ]
+    ]
+   },
+   "sin_2017": {
+    "posicion_local": [
+     -55.989972,
+     34.457777,
+     106.782659
+    ],
+    "pk_e": [
+     86.86865,
+     3.22512
+    ],
+    "angulos": [
+     35.1190724,
+     22.038565,
+     -2.5624373
+    ],
+    "f_px": 748.9038,
+    "k": -0.0751328,
+    "centro": [
+     480.0,
+     319.0
+    ],
+    "modulo": {
+     "huella": 0.324675,
+     "contrahuella": 0.222692,
+     "equivalente": 8.9984,
+     "rms": 0.29294
+    },
+    "rms_9_10_11": [
+     [
+      13.7518,
+      0.2931
+     ],
+     [
+      17.8089,
+      3.5121
+     ],
+     [
+      21.3106,
+      6.2441
+     ]
+    ]
+   },
+   "ligera": {
+    "posicion_local": [
+     -56.515972,
+     34.720979,
+     106.894887
+    ],
+    "pk_e": [
+     87.45647,
+     3.20452
+    ],
+    "angulos": [
+     35.6729889,
+     22.123758,
+     -2.6597213
+    ],
+    "f_px": 732.1,
+    "k": -0.071799,
+    "centro": [
+     480.0,
+     319.0
+    ],
+    "modulo": {
+     "huella": 0.284798,
+     "contrahuella": 0.195341,
+     "equivalente": 10.2583,
+     "rms": 0.39174
+    },
+    "rms_9_10_11": [
+     [
+      6.5667,
+      5.2962
+     ],
+     [
+      8.4966,
+      1.005
+     ],
+     [
+      12.2133,
+      2.4519
+     ]
+    ]
+   },
+   "fuerte": {
+    "posicion_local": [
+     -56.540998,
+     34.724474,
+     106.948369
+    ],
+    "pk_e": [
+     87.48068,
+     3.21175
+    ],
+    "angulos": [
+     35.7199424,
+     22.0085255,
+     -2.6957173
+    ],
+    "f_px": 730.0555,
+    "k": -0.0713985,
+    "centro": [
+     480.0,
+     319.0
+    ],
+    "modulo": {
+     "huella": 0.276705,
+     "contrahuella": 0.18979,
+     "equivalente": 10.5583,
+     "rms": 0.42876
+    },
+    "rms_9_10_11": [
+     [
+      8.0782,
+      6.5319
+     ],
+     [
+      2.0856,
+      2.0855
+     ],
+     [
+      4.0711,
+      1.5269
+     ]
+    ]
+   },
+   "primera_lente": {
+    "posicion_local": [
+     -56.54863,
+     34.733251,
+     106.927489
+    ],
+    "pk_e": [
+     87.49127,
+     3.20694
+    ],
+    "angulos": [
+     35.7181504,
+     22.0734044,
+     -2.6783089
+    ],
+    "f_px": 731.3326,
+    "k": -0.0814118,
+    "centro": [
+     480.0,
+     319.0
+    ],
+    "modulo": {
+     "huella": 0.279115,
+     "contrahuella": 0.191443,
+     "equivalente": 10.4672,
+     "rms": 0.41073
+    },
+    "rms_9_10_11": [
+     [
+      6.2505,
+      6.1417
+     ],
+     [
+      3.9456,
+      1.749
+     ],
+     [
+      7.4445,
+      1.81
+     ]
+    ]
+   },
+   "tercera_lente": {
+    "posicion_local": [
+     -56.525665,
+     34.72101,
+     106.920843
+    ],
+    "pk_e": [
+     87.4653,
+     3.20852
+    ],
+    "angulos": [
+     35.6939098,
+     22.0648151,
+     -2.6700376
+    ],
+    "f_px": 730.6583,
+    "k": -0.0663027,
+    "centro": [
+     480.0,
+     319.0
+    ],
+    "modulo": {
+     "huella": 0.281255,
+     "contrahuella": 0.19291,
+     "equivalente": 10.3875,
+     "rms": 0.44454
+    },
+    "rms_9_10_11": [
+     [
+      5.8881,
+      5.8728
+     ],
+     [
+      4.4996,
+      1.481
+     ],
+     [
+      8.1417,
+      2.0615
+     ]
+    ]
+   }
+  }
+ },
+ "pruebas_traza": {
+  "F30": [
+   {
+    "cambio_cabeza_m": -0.085,
+    "inclinacion_k": 0.08,
+    "huella": 0.302542,
+    "contrahuella": 0.207511,
+    "equivalente": 9.6567,
+    "rms": 0.35586
+   },
+   {
+    "cambio_cabeza_m": -0.085,
+    "inclinacion_k": 0.12913951,
+    "huella": 0.306182,
+    "contrahuella": 0.210008,
+    "equivalente": 9.5419,
+    "rms": 0.21061
+   },
+   {
+    "cambio_cabeza_m": -0.085,
+    "inclinacion_k": 0.17,
+    "huella": 0.310171,
+    "contrahuella": 0.212744,
+    "equivalente": 9.4192,
+    "rms": 0.21606
+   },
+   {
+    "cambio_cabeza_m": 0.0,
+    "inclinacion_k": 0.08,
+    "huella": 0.302956,
+    "contrahuella": 0.207795,
+    "equivalente": 9.6435,
+    "rms": 0.35543
+   },
+   {
+    "cambio_cabeza_m": 0.0,
+    "inclinacion_k": 0.12913951,
+    "huella": 0.306603,
+    "contrahuella": 0.210297,
+    "equivalente": 9.5287,
+    "rms": 0.20969
+   },
+   {
+    "cambio_cabeza_m": 0.0,
+    "inclinacion_k": 0.17,
+    "huella": 0.31061,
+    "contrahuella": 0.213045,
+    "equivalente": 9.4058,
+    "rms": 0.21585
+   },
+   {
+    "cambio_cabeza_m": 0.085,
+    "inclinacion_k": 0.08,
+    "huella": 0.303371,
+    "contrahuella": 0.20808,
+    "equivalente": 9.6303,
+    "rms": 0.35501
+   },
+   {
+    "cambio_cabeza_m": 0.085,
+    "inclinacion_k": 0.12913951,
+    "huella": 0.307026,
+    "contrahuella": 0.210587,
+    "equivalente": 9.5156,
+    "rms": 0.20878
+   },
+   {
+    "cambio_cabeza_m": 0.085,
+    "inclinacion_k": 0.17,
+    "huella": 0.31105,
+    "contrahuella": 0.213347,
+    "equivalente": 9.3925,
+    "rms": 0.21564
+   }
+  ],
+  "F4": [
+   {
+    "cambio_cabeza_m": -0.085,
+    "inclinacion_k": 0.08,
+    "huella": 0.26514,
+    "contrahuella": 0.181857,
+    "equivalente": 11.0189,
+    "rms": 1.10062
+   },
+   {
+    "cambio_cabeza_m": -0.085,
+    "inclinacion_k": 0.12913951,
+    "huella": 0.276016,
+    "contrahuella": 0.189317,
+    "equivalente": 10.5847,
+    "rms": 0.45705
+   },
+   {
+    "cambio_cabeza_m": -0.085,
+    "inclinacion_k": 0.17,
+    "huella": 0.282619,
+    "contrahuella": 0.193846,
+    "equivalente": 10.3374,
+    "rms": 0.11262
+   },
+   {
+    "cambio_cabeza_m": 0.0,
+    "inclinacion_k": 0.08,
+    "huella": 0.270194,
+    "contrahuella": 0.185324,
+    "equivalente": 10.8128,
+    "rms": 1.10754
+   },
+   {
+    "cambio_cabeza_m": 0.0,
+    "inclinacion_k": 0.12913951,
+    "huella": 0.280674,
+    "contrahuella": 0.192512,
+    "equivalente": 10.409,
+    "rms": 0.46738
+   },
+   {
+    "cambio_cabeza_m": 0.0,
+    "inclinacion_k": 0.17,
+    "huella": 0.287043,
+    "contrahuella": 0.19688,
+    "equivalente": 10.1781,
+    "rms": 0.11364
+   },
+   {
+    "cambio_cabeza_m": 0.085,
+    "inclinacion_k": 0.08,
+    "huella": 0.275254,
+    "contrahuella": 0.188794,
+    "equivalente": 10.614,
+    "rms": 1.11419
+   },
+   {
+    "cambio_cabeza_m": 0.085,
+    "inclinacion_k": 0.12913951,
+    "huella": 0.284898,
+    "contrahuella": 0.195409,
+    "equivalente": 10.2547,
+    "rms": 0.42755
+   },
+   {
+    "cambio_cabeza_m": 0.085,
+    "inclinacion_k": 0.17,
+    "huella": 0.291479,
+    "contrahuella": 0.199923,
+    "equivalente": 10.0232,
+    "rms": 0.11469
+   }
+  ]
+ },
+ "pruebas_altura": {
+  "F30": {
+   "-0.040": {
+    "huella": 0.305772,
+    "contrahuella": 0.209727,
+    "equivalente": 9.5546,
+    "rms": 0.2076
+   },
+   "+0.000": {
+    "huella": 0.306603,
+    "contrahuella": 0.210297,
+    "equivalente": 9.5287,
+    "rms": 0.20969
+   },
+   "+0.040": {
+    "huella": 0.307438,
+    "contrahuella": 0.21087,
+    "equivalente": 9.5029,
+    "rms": 0.21182
+   }
+  },
+  "F4": {
+   "-0.040": {
+    "huella": 0.274624,
+    "contrahuella": 0.188362,
+    "equivalente": 10.6383,
+    "rms": 0.41855
+   },
+   "+0.000": {
+    "huella": 0.280674,
+    "contrahuella": 0.192512,
+    "equivalente": 10.409,
+    "rms": 0.46738
+   },
+   "+0.040": {
+    "huella": 0.285812,
+    "contrahuella": 0.196036,
+    "equivalente": 10.2219,
+    "rms": 0.37415
+   }
+  }
+ },
+ "pico": {
+  "motivo": "Centro aproximado del volumen redondeado, lectura manual. Se estima el radio a partir de unos diez píxeles en F30. No interviene en la orientación ni en la solución de la escalera. Los dos centros de cámara usan apoyos arquitectónicos comunes. La imagen próxima corta el lado izquierdo del remate con el árbol.",
+  "centro_del_modelo": [
+   -60.766,
+   52.423,
+   109.836
+  ],
+  "radio_m": 0.188,
+  "F30": {
+   "centro_leido": [
+    797.0,
+    727.0
+   ],
+   "centro_proyectado": [
+    781.62,
+    725.6
+   ],
+   "desvio_px": [
+    -15.38,
+    -1.4
+   ],
+   "radio_vertical_proyectado": 8.46,
+   "borde_proyectado": [
+    [
+     525.16,
+     739.14
+    ],
+    [
+     595.0,
+     741.61
+    ],
+    [
+     659.15,
+     743.87
+    ],
+    [
+     718.28,
+     745.96
+    ],
+    [
+     772.96,
+     747.88
+    ],
+    [
+     788.57,
+     748.44
+    ],
+    [
+     813.83,
+     749.33
+    ],
+    [
+     861.69,
+     751.01
+    ],
+    [
+     906.3,
+     752.58
+    ],
+    [
+     931.64,
+     753.48
+    ]
+   ]
+  },
+  "F4": {
+   "centro_leido": [
+    937.0,
+    444.0
+   ],
+   "centro_proyectado": [
+    919.36,
+    442.33
+   ],
+   "desvio_px": [
+    -17.64,
+    -1.67
+   ],
+   "radio_vertical_proyectado": 8.42,
+   "borde_proyectado": [
+    [
+     1051.85,
+     443.41
+    ],
+    [
+     1006.7,
+     451.9
+    ],
+    [
+     975.91,
+     457.57
+    ],
+    [
+     953.6,
+     461.63
+    ],
+    [
+     936.71,
+     464.67
+    ],
+    [
+     932.41,
+     465.44
+    ],
+    [
+     925.89,
+     466.61
+    ],
+    [
+     914.79,
+     468.58
+    ],
+    [
+     905.71,
+     470.19
+    ],
+    [
+     901.01,
+     471.02
+    ]
+   ]
+  },
+  "angulo_rayos_grados": 39.675,
+  "cruce_libre": [
+   -60.46593,
+   52.60539,
+   109.7576
+  ],
+  "cruce_menos_modelo": [
+   0.30007,
+   0.18239,
+   -0.0784
+  ]
+ }
+}

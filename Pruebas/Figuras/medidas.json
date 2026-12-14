@@ -28,21 +28,21 @@
     },
     "diferenciaConsultaAlturaCentro_mm": {
       "n": 2000,
-      "mediana": 0.00094,
+      "mediana": 0.00093,
       "p95": 0.00273,
       "p99": 0.00325,
       "maximo": 0.00366
     },
     "diferenciaMDT05Centro_mm": {
       "n": 2000,
-      "mediana": 324.40898,
+      "mediana": 321.74813,
       "p95": 1839.96346,
       "p99": 3541.96554,
       "maximo": 7866.78893
     },
     "bordeBarbacana": {
-      "celdasExcluidas": 1485,
-      "rayosDescartadosYRepuestos": 3,
+      "celdasExcluidas": 2471,
+      "rayosDescartadosYRepuestos": 6,
       "alcance": "La comprobación de la rejilla regular excluye las celdas trianguladas por separado. El ensayo de marcha sí consulta los triángulos locales cuando la huella coincide con una de estas celdas."
     }
   },
@@ -148,8 +148,8 @@
       "minY": 0
     },
     "mula": {
-      "mallas": 17,
-      "triangulos": 6096,
+      "mallas": 18,
+      "triangulos": 6232,
       "anchoAltoFondo_m": [
         0.75328,
         1.87604,
@@ -158,10 +158,10 @@
       "minY": 0
     },
     "mulaCargada": {
-      "mallas": 19,
-      "triangulos": 7312,
+      "mallas": 20,
+      "triangulos": 7448,
       "anchoAltoFondo_m": [
-        1.08935,
+        1.04878,
         1.82404,
         2.19733
       ],
@@ -590,7 +590,7 @@
       "alturaCentroSobreMalla_mm": {
         "n": 5085,
         "mediana": 0.65389,
-        "p95": 4.29346,
+        "p95": 4.29343,
         "p99": 8.12328,
         "maximo": 17.75337
       },
@@ -659,8 +659,8 @@
         "n": 4307,
         "mediana": 0.62413,
         "p95": 3.4651,
-        "p99": 12.34578,
-        "maximo": 12.69319
+        "p99": 12.34579,
+        "maximo": 12.6932
       },
       "penetracionTestigosAdicionales_mm": {
         "n": 4307,

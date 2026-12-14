@@ -38,7 +38,11 @@ function chocar(r,punto,anilla,impacto){
   if(!rayo.intersectTriangle(p[i[j]],p[i[j+1]],p[i[j+2]],false,corte))continue
   if(corte.distanceTo(a)>l+.0000001)continue
   // Aísla el acople metálico en la anilla. Se conserva el recuento bruto.
-  impacto(r.nombre,corte.distanceTo(anilla),corte.distanceTo(punto),corte,r.o.name==='Antebrazo y mano'&&i[j]>=84)
+  // El último aro del puño de la manga aún es tejido. Identificar la
+  // piel con el mismo atributo de material que emplea el juego.
+  const hilo=r.o.geometry.attributes.hilo
+  const mano=r.o.name==='Antebrazo y mano'&&(hilo?hilo.getW(i[j])%32===5:i[j]>=96)
+  impacto(r.nombre,corte.distanceTo(anilla),corte.distanceTo(punto),corte,mano)
  }
 }
 const suelo=[0,0]

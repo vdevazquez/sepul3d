@@ -319,7 +319,7 @@ static void Recorrer(const Trayectoria& G,Escena& Logica,Escena& Vista,bool Redu
     Serie Original,ConDetalle,Adaptada,Protegida,Paso;
     double DetalleMax=0.,SaltoPaso=0.,InstanteMax=0.;
     double Rumbo=G.Mirada,Incl=-G.Inclinacion-SepVista::AlzarEnTrigo(0.,G.Ruta==0);
-    double Seguimiento=0.,Lado=0.,Alterno=0.,Util=-1.;
+    double Seguimiento=0.,Lado=0.,Alterno=0.,Util=-1.,Retoma=0.;
     const double Dt=1./G.Hz;
     const bool Completa=G.Hz==60 && !Reducir;
     P Anterior{};
@@ -374,8 +374,9 @@ static void Recorrer(const Trayectoria& G,Escena& Logica,Escena& Vista,bool Redu
             return HayMula?std::min(Trazado,BarrerCapsulaMula(Arranque,Futuro,Animal)):Trazado;
         };
         const double Limite=SepVista::MargenOptico(D,SepVista::Horizontal(56.,16./9.));
-        const double Hombro=Portal.Hombro(SepVista::AnticiparHombro(Seguimiento,Izq,Limite,Mover,Sonda));
-        Alterno=std::clamp(SepVista::Amortiguar(Alterno,Hombro,Dt,10.),-Limite,Limite);
+        const bool SalidaLibre=SepVista::FueraDelVano(Portal);
+        const double Hombro=Portal.Hombro(SepVista::AnticiparHombro(Seguimiento,Izq,Limite,Mover,Sonda,SalidaLibre));
+        Alterno=std::clamp(SepVista::Retomar(Alterno,Hombro,Dt,Retoma,SalidaLibre),-Limite,Limite);
         const double Largo=std::hypot(Alterno,D);
         const double Tope=Sonda(Alterno,0.);
         Adaptada.Anadir(Pie,O.T,Largo*Tope,0);
@@ -437,6 +438,9 @@ static void Recorrer(const Trayectoria& G,Escena& Logica,Escena& Vista,bool Redu
         std::cout<<"   Azogue 161 a 177 m · mínimo "<<Paso.Corto<<" cm, máximo cambio de brazo "<<Paso.Cambio
                  <<" cm, desplazamiento espacial máximo "<<SaltoPaso<<" cm.\n";
     assert(Adaptada.Corto>0.);
+    // En las rutas largas se protege también el codo de salida de la plaza
+    // (instante de control 33,2 s), sin asociar ningún ajuste a ese lugar.
+    assert(Protegida.Cambio*G.Hz<=400.);
 }
 
 int main(int Cantidad,char** Argumentos)

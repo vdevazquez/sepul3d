@@ -44,6 +44,47 @@ with tempfile.TemporaryDirectory() as tmp,zipfile.ZipFile(path) as z,sync_playwr
  check(n>420000,'Oclusión por vértice de Blender en '+str(n)+' muestras')
  def shot(name):
   a.screenshot(path=str(out/(name+'.jpg')),quality=92)
+ if '--movimiento' in sys.argv:
+  a.set_default_timeout(120000)
+  p=BASE/'Movimiento'
+  (out/'movimiento').mkdir(exist_ok=True)
+  banco=a.evaluate((p/'entreactos.js').read_text())
+  (out/'movimiento'/'teclas.json').write_text(json.dumps(banco,ensure_ascii=False,indent=1)+'\n')
+  check(banco['iguales'],'Teclado a 10 cadencias de dibujo simuladas, toque de 5 ms, frenadas y pérdida de foco')
+  for vez in [1,2]:
+   a.keyboard.press('h')
+   a.locator('#sheet button').filter(has_text='Nueva partida').first.click()
+   a.locator('#sheet button').filter(has_text='Empezar de nuevo').first.click()
+   a.evaluate('game.run(4)')
+   check(a.locator('#intro').is_visible(),'Título al empezar la partida '+str(vez))
+   if vez==1:
+    shot('movimiento/Inicio')
+    a.keyboard.down('w')
+    a.evaluate('()=>{const u=game.input(1/60);game.run(20,u)}')
+    a.keyboard.up('w')
+    check(not a.locator('#intro').is_visible(),'Vista libre al empezar a andar con W')
+    shot('movimiento/Andar')
+    a.evaluate('game.run(35)')
+   else:
+    a.evaluate('game.run(36)')
+    check(a.locator('#intro').is_visible(),'El título no hereda la retirada de la partida anterior')
+  a.keyboard.press('h')
+  with a.expect_file_chooser() as fc:
+   a.locator('#sheet button').filter(has_text='Importar JSON').first.click()
+  dia=next(n for n in z.namelist() if n.startswith('Partidas/09'))
+  fc.value.set_files({'name':Path(dia).name,'mimeType':'application/json','buffer':z.read(dia)})
+  a.wait_for_function("()=>game.menu===''")
+  a.evaluate('game.run(5)')
+  a.keyboard.press('e')
+  a.evaluate('game.run(1)')
+  data=a.evaluate('game.w.data')
+  a.evaluate('game.run(75)')
+  shot('movimiento/Charla')
+  check(a.evaluate("game.menu==='talk'&&game.stage.actuacion.dialogo==='ines'") and data==a.evaluate('game.w.data'),'Inés habla sin adelantar la jornada')
+  a.keyboard.press('Escape')
+  a.evaluate('game.run(1)')
+  a.evaluate('game.run(30)')
+  check(a.evaluate("game.stage.cam.zoom===1&&!game.stage.cam.view?.enabled&&!document.body.classList.contains('conversa')"),'Se recupera la proyección jugable al salir')
  script=(BASE/'reproducir.js').read_text()
  for kind,ts in [('ruta',[0,15,30,41,45,60,75,93,106.5,108]),('subida',[0,14,36,45,77,112,151])]:
   a.evaluate("game.resume(game.spawn())")
@@ -90,7 +131,7 @@ with tempfile.TemporaryDirectory() as tmp,zipfile.ZipFile(path) as z,sync_playwr
  # El evento pagehide guarda de nuevo con la última fracción de minuto ya simulada.
  # Comparamos el último estado vivo completo y además la decisión del autoguardado del desenlace.
  live=a.evaluate('game.w.data')
- a.reload()
+ a.reload(timeout=180000)
  recovered=a.evaluate("game.read('auto')")
  report['guardado']={'instante_accion':saved['minuto'],'ultimo_instante':live['s']['minuto'],'recargado':recovered['s']['minuto']}
  check(live==recovered,'Estado idéntico al instante de abandonar la página')

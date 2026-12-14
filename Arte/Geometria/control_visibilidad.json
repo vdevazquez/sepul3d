@@ -1,10 +1,10 @@
 {
-  "camaras_perspectiva": 92,
-  "controles_opticos": 460,
+  "camaras_perspectiva": 113,
+  "controles_opticos": 565,
   "error_traslado_max_px": 0.010137,
-  "tramos_ensayados": 265,
-  "con_dos_o_mas_puntos_en_vista": 192,
-  "aproximados_con_vista": 130,
+  "tramos_ensayados": 269,
+  "con_dos_o_mas_puntos_en_vista": 204,
+  "aproximados_con_vista": 136,
   "aproximados_sin_vista": [],
-  "criterio": "Mínimo de dos puntos del plano de referencia en el encuadre útil y visibles sin obstáculo cercano anterior. Cinco estaciones por altura y hasta cinco alturas teóricas. En la banda alta de F0537-00-002 se usan cotas de 87,2, 89,2 y 90,95 m. Se tolera un relieve de 51 cm delante del plano. El vuelo o la esquina que se ve puede ocultar un vano. No verifica el estado real ni la visibilidad íntegra."
+  "criterio": "Mínimo de dos puntos del plano de referencia en el encuadre útil y visibles sin obstáculo cercano anterior. Cinco estaciones por altura y hasta cinco alturas teóricas. En F0556-00-004 se usan 79,7, 81,4 y 83,5 m sobre el origen local. En la banda alta de F0537-00-002 se usan cotas de 87,2, 89,2 y 90,95 m. En la cuarta vista de F0542-00-029, C109, se comprueba una cuadrícula de 3 × 3 sobre el nombre de calle. En C108 se conserva la retícula general. Se tolera un relieve de 51 cm delante del plano. El vuelo o la esquina que se ve puede ocultar un vano. No verifica el estado real ni la visibilidad íntegra."
 }

@@ -1,0 +1,234 @@
+{
+  "07.asf": {
+    "url": "http://mocap.cs.cmu.edu/subjects/07/07.asf",
+    "sha256": "c29414591d76a34885bff0b04a2666bf9659f869751a2549591c55277cf95b04"
+  },
+  "07_01.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/07/07_01.amc",
+    "sha256": "3ca8e8b834481c97c32e9dd555f8c9023e33b6c52d93c9d556c83570204bf3f2"
+  },
+  "07_02.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/07/07_02.amc",
+    "sha256": "a6062c6c6bce037241d345ca8d802ab36a5cf003b60f759aa7b1db545219c065"
+  },
+  "07_07.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/07/07_07.amc",
+    "sha256": "d732fbfe22e7e1d6742f338ebf165fe187bcce5ed1d989954750d69b1d19d753"
+  },
+  "07_09.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/07/07_09.amc",
+    "sha256": "c013ecf5ba601dbfca29793ec22522e072a56d6936c414ef864b3c8c77964b36"
+  },
+  "09.asf": {
+    "url": "http://mocap.cs.cmu.edu/subjects/09/09.asf",
+    "sha256": "be10dbce393fd60a2d322410032d618757afcc5bb2f7a508d887c5b0213f1897"
+  },
+  "09_01.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/09/09_01.amc",
+    "sha256": "02c94e8c2d4d2ff05f9a784f06403700c2c9d7caedd9bd92b50284d1a05f2bee"
+  },
+  "09_03.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/09/09_03.amc",
+    "sha256": "2d2114dcc00c3e4d5f08b95e36a7e82883804d3dcfbcb1a4a5c976eebbc538b1"
+  },
+  "09_07.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/09/09_07.amc",
+    "sha256": "123e5ebb29f428a6048a4bca264dcdae09d25d383bb8aed435fd32935c8bd2c9"
+  },
+  "09_11.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/09/09_11.amc",
+    "sha256": "061415f9a707270f9ad570ca904bb0478f02080a960811d6d47a3c104fd9de4b"
+  },
+  "139.asf": {
+    "url": "http://mocap.cs.cmu.edu/subjects/139/139.asf",
+    "sha256": "c72f244092c214c2c4fd496d214a20ec7bb58dbb626458dda2a2b953a465ae85"
+  },
+  "139_02.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/139/139_02.amc",
+    "sha256": "110a27cb2c1d1c5b051b10b3a7db204db3699e27302e23cf444205dccc41634a"
+  },
+  "143.asf": {
+    "url": "http://mocap.cs.cmu.edu/subjects/143/143.asf",
+    "sha256": "6d7207da3bb9eceeaa32f23fb641b69f5836d11242b00c052e7d64f0cbe20a35"
+  },
+  "143_11.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/143/143_11.amc",
+    "sha256": "8095a2e4c530b78519dcd365462ca5d005fe4a563193d9726757eb836f8fc8c2"
+  },
+  "143_17.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/143/143_17.amc",
+    "sha256": "a895b4c8821feb4d50ea40d67c663592d9dc3162732b9c5203b366727faea1a0"
+  },
+  "16.asf": {
+    "url": "http://mocap.cs.cmu.edu/subjects/16/16.asf",
+    "sha256": "2323f876564610f84bfbec9b90b8ebffb57515673b7f4a45b0fb0849af465bdb"
+  },
+  "16_15.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/16/16_15.amc",
+    "sha256": "0873a7753a04c34de2a94dc768b61ef4ed8395f0bd351c2019864b16883b0f89"
+  },
+  "16_16.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/16/16_16.amc",
+    "sha256": "b8ec17da1da966b886215e5c4974d29d63beefd72a68139134e2863cce0a6316"
+  },
+  "16_17.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/16/16_17.amc",
+    "sha256": "a59f9c90eb2af8197c6390edddbcf761bbec1cf03b6907128212102fe2123a2c"
+  },
+  "16_18.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/16/16_18.amc",
+    "sha256": "ada52b0763c59fb5f315f6dde672da0e56f8721df18859c21fa6b7e9fbba2540"
+  },
+  "16_19.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/16/16_19.amc",
+    "sha256": "691d578a676bf9e091dac59001a6cb78daa7141ad5639f943c684dee7f4e64e6"
+  },
+  "16_20.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/16/16_20.amc",
+    "sha256": "6c04d5c4e41cfbbc2cbd09af953de10922881037d48e83211dfa11cdb652896c"
+  },
+  "16_21.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/16/16_21.amc",
+    "sha256": "351283886a5fcc555f187068955472b284f00c51df44d612a1a21da271f1ad92"
+  },
+  "16_22.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/16/16_22.amc",
+    "sha256": "63ef893fdf30fb13df11fce58174af731b3310d54bd2b0594590877079679344"
+  },
+  "16_27.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/16/16_27.amc",
+    "sha256": "2b4a3a04722e47ad4a95ec43cbf35df2fcd372ba8ba54429cc8908191bcec129"
+  },
+  "16_28.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/16/16_28.amc",
+    "sha256": "340f35c866eacd9e47e00be521a52eb417db5e929d3039f7b0d82c48f7a5b703"
+  },
+  "16_29.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/16/16_29.amc",
+    "sha256": "dff46c9787eb0ae8b079e15ce85533f240eec72935082b647d4b1f771b920939"
+  },
+  "16_30.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/16/16_30.amc",
+    "sha256": "ac7f2a63171ccc55eb0cdaa8deef94aa87c7ee37d630757e36e2dcfa6d2dcc58"
+  },
+  "16_31.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/16/16_31.amc",
+    "sha256": "25f37eb959b54e9a0f69920020b944f4f7b2899eb98675ce15e82ccc1ad714b5"
+  },
+  "16_32.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/16/16_32.amc",
+    "sha256": "d533e248eb80f1b0fdb2fa9458097522cc69c9569e1fc22a6c5029d9a433fd6c"
+  },
+  "16_41.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/16/16_41.amc",
+    "sha256": "9668934d40c782c803857d2501f1cbdd7987ce3ae5f62eac9a3bc784ca459511"
+  },
+  "16_42.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/16/16_42.amc",
+    "sha256": "4ecd57577fe8b2f2f0dd0f0406feaf113be6b439895c9761a1a5caed8fd68cd5"
+  },
+  "16_43.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/16/16_43.amc",
+    "sha256": "579c9a2f678c7ab85fc0372d084e5d55d80f8e71473584f4510c7f22490a675a"
+  },
+  "16_44.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/16/16_44.amc",
+    "sha256": "a368cec25c3670d4b0e0f2f8e62dc7a5e82c8df3d000211192e1c25db23e8eed"
+  },
+  "16_47.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/16/16_47.amc",
+    "sha256": "079ed19c9e76e26eeda493ceeac1e119ad0841b54d009d11bb6e4eb6ffaac4ab"
+  },
+  "16_51.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/16/16_51.amc",
+    "sha256": "87d43d1090593dcd02490f2681e4ed57a0b0dee5bae9dee21d36980cc6982546"
+  },
+  "16_52.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/16/16_52.amc",
+    "sha256": "3e4a2f48019847e782f0e7837e8f396801ebbdb37d0f1a1daf9a82128f7cf3e1"
+  },
+  "16_53.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/16/16_53.amc",
+    "sha256": "deaa9b50dbd7da1392f91c3eebfb6e62808e0baec48f02ea8e6477386a6a462e"
+  },
+  "16_54.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/16/16_54.amc",
+    "sha256": "2313f8ff93fda43d4d7d75ef904d49d38637fe16c902b7a0acd747f852567309"
+  },
+  "16_55.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/16/16_55.amc",
+    "sha256": "3a07233c0ce26e213588b409252a9fcbdb81dc0d87bc3e2920cef3bde00b7589"
+  },
+  "16_58.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/16/16_58.amc",
+    "sha256": "6973238ecf49983c10afe860dd76ae96e979d70165eb0faf202960e02e8eb24a"
+  },
+  "36.asf": {
+    "url": "http://mocap.cs.cmu.edu/subjects/36/36.asf",
+    "sha256": "05e190867ead216b5dcdc94b210aa19b2eaaf383df44f1d9bb247e64fbf1c02b"
+  },
+  "36_02.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/36/36_02.amc",
+    "sha256": "bbbf8ebb9b7e7c96a114169169d7200c3bd2c77e3d4673427de446bee80f7bfa"
+  },
+  "36_03.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/36/36_03.amc",
+    "sha256": "344542610a7c98b3afb0f2f32af33f2c68687468cbed6cd84dca04fba0bad59f"
+  },
+  "36_09.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/36/36_09.amc",
+    "sha256": "f31bc36034b295fdd14e7e1b286580c2834d6fab2da5c75c4375aca49b566f6f"
+  },
+  "39.asf": {
+    "url": "http://mocap.cs.cmu.edu/subjects/39/39.asf",
+    "sha256": "33357d52c4f15ca736f9f0e70bd3e7a6b95eecd80001829417211e3198b70762"
+  },
+  "39_11.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/39/39_11.amc",
+    "sha256": "b0aeadbbeef414e5301223867fdc649c8345300ca3037facacc1b991ca0bbfde"
+  },
+  "47.asf": {
+    "url": "http://mocap.cs.cmu.edu/subjects/47/47.asf",
+    "sha256": "58d5d204a5c60ade4c7df08af19c049b43c5d0b484546494a44129e71abc606b"
+  },
+  "47_01.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/47/47_01.amc",
+    "sha256": "a1a89858f94d62fa90fcbf04ffec2b214221d0939a329ba1529a8118e892d77e"
+  },
+  "79.asf": {
+    "url": "http://mocap.cs.cmu.edu/subjects/79/79.asf",
+    "sha256": "aa7fb254b0e7b9155df59e0f0cf76cbe34c476c6f4b3f015e63d5ae170d2fe2d"
+  },
+  "79_25.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/79/79_25.amc",
+    "sha256": "6826fad12ae62b692e7852b0bf27b74692d3e2987bccca921cf907ec67e4a1a4"
+  },
+  "83.asf": {
+    "url": "http://mocap.cs.cmu.edu/subjects/83/83.asf",
+    "sha256": "b4eabfbcaeadf39faba73e6a5b2857830da73a8549266c95370863155e177093"
+  },
+  "83_27.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/83/83_27.amc",
+    "sha256": "e1b0cd9eefed91e870ac595e2a858a5cfef430e140b24f8ed3c49f12722ded00"
+  },
+  "83_35.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/83/83_35.amc",
+    "sha256": "7f34e80b3d267057d4fa4e241c5a3ecab0d911314a5b686a1af4182895be44a1"
+  },
+  "83_36.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/83/83_36.amc",
+    "sha256": "7ddcc090889dad5796e23e5479788e9407521b09eca3bf39082dcaa533156e20"
+  },
+  "83_37.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/83/83_37.amc",
+    "sha256": "9ba233d6ecc2c6f09c12698127622610e7bcaf0802891ec875b2f79ff758769f"
+  },
+  "83_38.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/83/83_38.amc",
+    "sha256": "bb59820b7ad72541534917c2d86d405f3208d5823fff0bb80586cfd1d54f819c"
+  },
+  "83_39.amc": {
+    "url": "http://mocap.cs.cmu.edu/subjects/83/83_39.amc",
+    "sha256": "0da900181ff9e79dcceceb0c3d6df07688847cf368c0f95aa7b181ad56b9b1c9"
+  }
+}

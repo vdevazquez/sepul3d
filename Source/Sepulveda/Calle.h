@@ -11,14 +11,20 @@
 #include "Nucleo/Tomas.h"
 #include "Nucleo/Audio.h"
 #include "Nucleo/Animacion.h"
+#include "Nucleo/Espera.h"
+#include "Nucleo/Voces.h"
 #include "Nucleo/Zancada.h"
 #include "Nucleo/Contactos.h"
 #include "Nucleo/Tejido.h"
 #include "Nucleo/Obstaculo.h"
 #include "Nucleo/Flanco.h"
+#include "Nucleo/Cordon.h"
 #include "Nucleo/Muestreo.h"
+#include "Nucleo/Tabicas.h"
 #include "Nucleo/Rotulo.h"
 #include "Nucleo/Reguero.h"
+#include "Nucleo/Ensamblaje.h"
+#include "Nucleo/Cascos.h"
 #include "Calle.generated.h"
 
 class UProceduralMeshComponent;
@@ -61,6 +67,39 @@ struct FMarchaSep
     bool bActualizada = false;
 };
 
+// La segunda sección usa puños articulados. La primera conserva el
+// vestido de la marcha hasta volver al control de la jugadora.
+struct FPrendaSep
+{
+    bool bCreada=false;
+    TArray<FVector> Pos, Norm;
+    TArray<FVector2D> UV, PatronTela, TramaTela;
+    TArray<FColor> Colores;
+    TArray<int32> Tri;
+};
+
+// Copia visual de la maniobra. Nunca sustituye los volúmenes del juego
+// ni los datos persistidos de la partida. Se desecha al terminar o cancelar.
+struct FTrasladoSep
+{
+    SepPorte::Disposicion Entorno;
+    SepPorte::Camino Camino;
+    SepPorte::PasoLateral Cesion;
+    SepPorte::Encuadre Encuadre;
+    SepPorte::Piezas Partes;
+    SepPorte::Figura Figura;
+    SepPorte::PlanoCamara Vista,Antes;
+    SepPorte::Retirada Paso;
+    SepPorte::Cascos Apoyos;
+    FPrendaSep Abrigo;
+    bool bRamal=false;
+    double Ultimo=0.,Escuchado=0.;
+    FTransform Raiz[3],Sacos[2];
+    TArray<FVector> Forma[3],Normales[3];
+    bool bVisible[2]{},bViandantes[2]{},bJugadora=false,bActivo=false;
+    double Orientacion=0.;
+};
+
 struct FReferenciaSep
 {
     UPrimitiveComponent* Volumen = nullptr;
@@ -77,6 +116,7 @@ struct FControlSep
 {
     float Andar = 165, Correr = 420, Subir = 115, Bajar = 136, Ramal = 190, Cargada = 148;
     float Aceleracion = 520, Frenada = 840, Giro = 5.1f, Radio = 27.5f, RadioMula = 57;
+    double GiroManual=5.55, AceleracionGiro=36.6;
     float Alcance = 265, Camara = 365, FOV = 56, Ojo = 165;
 };
 
@@ -91,6 +131,16 @@ struct FVecinoSep
     FVector Punto = FVector::ZeroVector;
     FVector PuestoInicial = FVector::ZeroVector;
     bool bPresente = true;
+};
+
+struct FClienteSep
+{
+    FString Nombre, Oficio, Rasgo;
+};
+
+struct FReplicaSep
+{
+    FString Saludo, Pregunta, Respuesta;
 };
 
 struct FAccionSep
@@ -121,11 +171,18 @@ public:
     bool bSinCaliza = false;
     bool bSinAdoquin = false;
     bool bSinAtlas = false;
+    bool bAsfalto = false;
     UPROPERTY(Transient) TObjectPtr<UStaticMesh> AroCuenta;
     UPROPERTY(Transient) TObjectPtr<UStaticMesh> AroMolino;
     double Paseo = 0;
     float FraccionMinuto = 0;
     void Actualizar(Sep::Estado& Estado, float Dt, FVector Pies, FRotator Giro, double Rapidez, bool bGuias);
+    double IniciarTraslado(const Sep::Estado& E,Sep::Acto Accion,double Aspecto,bool bQuieta,
+                           FVector Pies,double RumboInicial);
+    bool ValidarTraslado(FVector Pies,FVector& Destino,bool& bMover) const;
+    void MostrarTraslado(double Tiempo);
+    void RetirarTraslado();
+    const SepPorte::PlanoCamara& VistaTraslado() const { return Traslado.Vista; }
     bool AlternarVano(FVector Pies, const Sep::Estado& E);
     bool AlternarOrto();
     bool bOrto = false;
@@ -167,12 +224,20 @@ public:
     bool AjustarSoportal(FVector& Pie,FVector& Animal,double& Giro,bool bRamal,int32 PlanoGuardado,bool& bCambio) const;
     bool AfectaLevante(FVector Pie,FVector Animal,double Giro,bool bRamal) const;
     bool AjustarLevante(FVector& Pie,FVector& Animal,double& Giro,bool bRamal,int32 PlanoGuardado,bool& bCambio) const;
+    bool AfectaMuretes(FVector Pie,FVector Animal,double Giro,bool bRamal) const;
+    bool AjustarMuretes(FVector& Pie,FVector& Animal,double& Giro,bool bRamal,int32 PlanoGuardado,bool& bCambio) const;
+    bool AfectaFernan(FVector Pie,FVector Animal,double Giro,bool bRamal) const;
+    bool AjustarFernan(FVector& Pie,FVector& Animal,double& Giro,bool bRamal,int32 PlanoGuardado,bool& bCambio) const;
+    bool AplicarRescate(FVector& Pie,FVector& Animal,double& Giro,bool bRamal,SepGeo::Posicion A,SepGeo::Posicion B,double Angulo,bool bPeldanos=false) const;
     bool AjustarMuebles(FVector& Pie,FVector& Animal,bool bRamal) const;
     bool HombroIzquierdo(FVector Pie,double Giro) const;
     bool Accesible(FVector Pies, Sep::Sitio Id) const;
-    bool NombreVisible(FVector Origen, Sep::Sitio Id, const AActor* Interprete) const;
+    bool NombreVisible(FVector Origen, Sep::Sitio Id, const AActor* Interprete,int32 Cliente=-1) const;
     Sep::Contexto Contexto(const Sep::Estado& E, Sep::Sitio Id) const;
-    TArray<Sep::Sitio> Cercanos(FVector Pies, FVector Frente) const;
+    bool AccesibleFila(const Sep::Estado& E,FVector Pies,int32 I) const;
+    TArray<int32> Cercanos(const Sep::Estado& E,FVector Pies, FVector Frente) const;
+    const FClienteSep& ClienteEn(int32 I) const {return Clientes[I];}
+    const FReplicaSep& ReplicaEn(int32 K) const {return Replicas[K];}
     FString Texto(const Sep::Estado& E, Sep::Sitio Id) const;
     FString Nombre(Sep::Sitio Id) const;
     FString Tarea(const Sep::Estado& E, Sep::Sitio Id) const;
@@ -234,6 +299,7 @@ private:
     SepGeo::Puerta ColisionPuerta;
     SepGeo::Linderos ParedesMula;
     SepGeo::Muestreo SondaLaboratorio;
+    SepGeo::MuestreoReferencia SondaOriginal;
     double DesvioPaso=0.;
     TArray<USceneComponent*> Rastro;
     TArray<FApoyoObjetoSep> ObjetosDeSuelo;
@@ -253,7 +319,14 @@ private:
     FVector PuntoRuta(double Metros) const;
     void Pasear(Sep::Estado& E, float Dt, FVector Pies);
     void OrientarPersonas(float Dt, FVector Pies);
+    FClienteSep Clientes[7];
+    FReplicaSep Replicas[21];
+    bool LeerClientes();
     TArray<USceneComponent*> Fila;
+    FMarchaSep Posturas[7];
+    SepEspera::Reloj RelojesFila[7];
+    SepEspera::Calce ApoyosFila[7][2];
+    void AnimarFila(float Dt,FVector Pies);
     TArray<FVector> InicioClientes;
     TArray<SepGeo::HuellaMueble> HuellasMuebles;
     TArray<USceneComponent*> Pan;
@@ -266,7 +339,12 @@ private:
     TArray<SepTejido::Pieza> Tejidos;
     TArray<SepGeo::Visual> Modelos;
     FMarchaSep Marcha, Trote;
+    FTrasladoSep Traslado;
+    double CotaTraslado(SepGeo::Posicion Punto) const;
+    bool LimiteTraslado(SepGeo::Posicion Punto,double Radio,bool bVista) const;
     TArray<UStaticMeshComponent*> Ramal;
+    SepCordon::Cabo GestoRamal;
+    void DibujarRamal(const Sep::Estado& E,float Dt,double Rapidez);
     USceneComponent* Lona = nullptr;
     USceneComponent* Jugadora = nullptr;
     USceneComponent* Puesto = nullptr;
@@ -275,7 +353,10 @@ private:
     int32 UltimoMinuto = -1;
     bool LeerTablas();
     bool CrearRelieve();
-    bool CrearBorde(TArray<uint8>& Omitidas);
+    SepTabicas::Contacto AlturasBota;
+    bool CrearBorde(TArray<uint8>& Omitidas,const SepTabicas::Presentacion& Escalones);
+    void VerTabicas(bool bDetalle);
+    double PisoVisible(SepGeo::Posicion Q) const;
     bool CrearEnsayos();
     bool bFachadas = false;
     void Iluminar(int32 Minuto);

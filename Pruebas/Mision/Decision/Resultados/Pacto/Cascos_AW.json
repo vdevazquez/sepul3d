@@ -1,0 +1,124 @@
+{
+  "plataforma": "Node v24.22.3",
+  "fuentes": {
+    "verCascos.mjs": "47d3cfc7c2c13f3a6932148a48bcc95f1f8d8115a7398cf2732cf40f216be182",
+    "cascos.js": "382d6dafe208f2e55bb163f9ada33fd1db99670bdb95efefa66bb6f12e5e0180",
+    "../../Porte/mesa.mjs": "a327beca91db5d212623baaf00986d3587789e2da792fc534dbd0530233f9f34",
+    "../../../PrototipoWeb/figuras.js": "0b5ea78a0da9df70b027ca3bc926200bf8753b43a1e37cbc98538f690314891c",
+    "../../../PrototipoWeb/porte.js": "30281e8f6b1ef6f8a5207583cc4d89422a490be5ef2b37595d8b8587907bcdcd",
+    "../../../PrototipoWeb/pisadas.js": "7cb8c3c445927bf63660fd95e71c8c51505e3879d08dcdac6a5bb168b33c6fe3",
+    "../../../PrototipoWeb/sombraContacto.js": "ebf3717f1e1547540bcb34f2d947b8563b99012635e8c11e3a341b723955a327"
+  },
+  "hz": 60,
+  "maniobras": {
+    "cargarS1": {
+      "html": "476ca5f229fe93ff0e930ce02bef7fe7bf353e78249de73ba1789221e89086c5",
+      "partida": "5eea9e37380bea828259e18d82a61c6d43b4413f900ebccccfa8949eb4c88c26",
+      "postura": "bf03daab096064c9773a582c5dbb58f97d408e8a3263d57d88061322a5422b51",
+      "velocidad_mula_m_s": 1.39391106872832,
+      "muestras": 430,
+      "marcas": 1720,
+      "fuera_de_un_mm": 1396,
+      "error_maximo_mm": 440.000045,
+      "muestras_sin_sombra": 0,
+      "mitad": {
+        "error_mm": [
+          360.000058,
+          315.327953,
+          440.000045,
+          56
+        ],
+        "sombra": true,
+        "mula": true,
+        "peso": [
+          1,
+          0.087337,
+          0.999919,
+          1
+        ]
+      }
+    },
+    "descargarS1": {
+      "html": "476ca5f229fe93ff0e930ce02bef7fe7bf353e78249de73ba1789221e89086c5",
+      "partida": "a934e0ef32c9b329e6845d31fa9cf3dbd014d20315658ca3c9ff7cb3c35362ac",
+      "postura": "c92aeb45a71a51d6b2b9c1f1f3d8e0185b7adaaba600acc35ba689b58a72752f",
+      "velocidad_mula_m_s": 0.006739641452506869,
+      "muestras": 485,
+      "marcas": 1940,
+      "fuera_de_un_mm": 1455,
+      "error_maximo_mm": 4.360944,
+      "muestras_sin_sombra": 0,
+      "mitad": {
+        "error_mm": [
+          3.568045,
+          2.976905,
+          4.360944,
+          0.555029
+        ],
+        "sombra": true,
+        "mula": true,
+        "peso": [
+          1,
+          0.977898,
+          0.989818,
+          1
+        ]
+      }
+    },
+    "cargarS2": {
+      "html": "476ca5f229fe93ff0e930ce02bef7fe7bf353e78249de73ba1789221e89086c5",
+      "partida": "ee268f3f5f2cffdffc1e99c117f6db2758a42be2692ce58f350e257c9495cee3",
+      "postura": "6476519b0af60ae8260dede4d92d7ca386291527d43a00e325d9c4fe35f40a7a",
+      "velocidad_mula_m_s": 1.3163672024987418,
+      "muestras": 325,
+      "marcas": 1300,
+      "fuera_de_un_mm": 1056,
+      "error_maximo_mm": 440.000045,
+      "muestras_sin_sombra": 0,
+      "mitad": {
+        "error_mm": [
+          360.000058,
+          315.327955,
+          440.000045,
+          56
+        ],
+        "sombra": true,
+        "mula": true,
+        "peso": [
+          1,
+          0.087399,
+          1,
+          1
+        ]
+      }
+    },
+    "descargarS2": {
+      "html": "476ca5f229fe93ff0e930ce02bef7fe7bf353e78249de73ba1789221e89086c5",
+      "partida": "8b1fc50e0e5290cefed212a91e042c92393a749e6177375803fc4a88f7f9baa6",
+      "postura": "bd7a91007bdae9e40dfe907c02b9c90d4d4cd9b4e776c63cedfc258787b9c749",
+      "velocidad_mula_m_s": 0.00714832740029908,
+      "muestras": 457,
+      "marcas": 1828,
+      "fuera_de_un_mm": 1371,
+      "error_maximo_mm": 4.625388,
+      "muestras_sin_sombra": 0,
+      "mitad": {
+        "error_mm": [
+          3.784409,
+          3.157421,
+          4.625388,
+          0.588686
+        ],
+        "sombra": true,
+        "mula": true,
+        "peso": [
+          1,
+          0.976574,
+          0.988427,
+          1
+        ]
+      }
+    }
+  },
+  "alcance": "Cada muestra reproduce la transición desde el último paso registrado antes de E. Se mide en planta el desvío de las cuatro marcas enviadas al sombreador respecto de los cascos, sin lectura de píxeles."
+}

@@ -1,0 +1,898 @@
+{
+  "firmas": {
+    "figuras.js?antes": "0b5ea78a0da9df70b027ca3bc926200bf8753b43a1e37cbc98538f690314891c",
+    "figuras.js?despues": "37175cbb2305e87bc0605f1a12e439873a8ce79a088b0fe7f3c8fa2791d983bb",
+    "locomocion.js": "07ce98e7d2f03b131426f4a96fe78b37586d8671c5551dd8afd6c41c1b200f90"
+  },
+  "modelo": "despues",
+  "series": {
+    "recta": {
+      "n": 4650,
+      "hasta1mm": {
+        "n": 4897,
+        "supera2mm": 0,
+        "supera10mm": 0,
+        "max": 0,
+        "k": "correr",
+        "i": 473,
+        "lado": 1,
+        "h0": 0,
+        "h1": 0,
+        "v": 4.2,
+        "estado": [
+          1,
+          1
+        ],
+        "base": 0,
+        "pivote": 0
+      },
+      "bajaVelocidad": {
+        "n": 3589,
+        "supera2mm": 0,
+        "supera10mm": 0,
+        "max": 0,
+        "k": "vecino",
+        "i": 424,
+        "lado": 1,
+        "h0": 0,
+        "h1": 0,
+        "v": 1.13,
+        "estado": [
+          1,
+          1
+        ],
+        "base": 0,
+        "pivote": 0
+      },
+      "fijo": {
+        "n": 4897,
+        "supera2mm": 0,
+        "supera10mm": 0,
+        "max": 0,
+        "k": "correr",
+        "i": 473,
+        "lado": 1,
+        "h0": 0,
+        "h1": 0,
+        "v": 4.2,
+        "estado": [
+          1,
+          1
+        ],
+        "base": 0,
+        "pivote": 0
+      },
+      "ultimoVuelo": {
+        "n": 182,
+        "supera2mm": 169,
+        "supera10mm": 136,
+        "max": 61.85028,
+        "k": "gh",
+        "i": 201,
+        "lado": 0,
+        "h0": 2.15653,
+        "h1": 0,
+        "v": 2.13936,
+        "estado": [
+          0,
+          1
+        ],
+        "base": 61.87326,
+        "pivote": 61.85028
+      },
+      "primerVuelo": {
+        "n": 182,
+        "supera2mm": 180,
+        "supera10mm": 46,
+        "max": 28.84913,
+        "k": "planta",
+        "i": 55,
+        "lado": 1,
+        "h0": 0,
+        "h1": 6.21415,
+        "v": 1.65,
+        "estado": [
+          1,
+          0
+        ],
+        "base": 28.84913,
+        "pivote": 28.84913
+      }
+    },
+    "desnivel": {
+      "n": 13743,
+      "hasta1mm": {
+        "n": 15526,
+        "supera2mm": 0,
+        "supera10mm": 0,
+        "max": 0,
+        "k": "barbacana",
+        "i": 3264,
+        "lado": 1,
+        "h0": 0,
+        "h1": 0,
+        "v": 1.65,
+        "estado": [
+          1,
+          1
+        ],
+        "base": 0,
+        "pivote": 0
+      },
+      "bajaVelocidad": {
+        "n": 14798,
+        "supera2mm": 0,
+        "supera10mm": 0,
+        "max": 0,
+        "k": "barbacana",
+        "i": 3264,
+        "lado": 1,
+        "h0": 0,
+        "h1": 0,
+        "v": 1.65,
+        "estado": [
+          1,
+          1
+        ],
+        "base": 0,
+        "pivote": 0
+      },
+      "fijo": {
+        "n": 15526,
+        "supera2mm": 0,
+        "supera10mm": 0,
+        "max": 0,
+        "k": "barbacana",
+        "i": 3264,
+        "lado": 1,
+        "h0": 0,
+        "h1": 0,
+        "v": 1.65,
+        "estado": [
+          1,
+          1
+        ],
+        "base": 0,
+        "pivote": 0
+      },
+      "primerVuelo": {
+        "n": 572,
+        "supera2mm": 562,
+        "supera10mm": 364,
+        "max": 30.78863,
+        "k": "bajada",
+        "i": 2863,
+        "lado": 0,
+        "h0": 0,
+        "h1": 10.11506,
+        "v": 1.36,
+        "estado": [
+          1,
+          0
+        ],
+        "base": 28.74823,
+        "pivote": 30.78863
+      },
+      "ultimoVuelo": {
+        "n": 569,
+        "supera2mm": 539,
+        "supera10mm": 345,
+        "max": 76.79144,
+        "k": "cr",
+        "i": 1251,
+        "lado": 0,
+        "h0": 9.77911,
+        "h1": 0,
+        "v": 4.2,
+        "estado": [
+          0,
+          1
+        ],
+        "base": 76.73838,
+        "pivote": 76.79144
+      }
+    },
+    "giroEnCuesta": {
+      "n": 2775,
+      "hasta1mm": {
+        "n": 3282,
+        "supera2mm": 0,
+        "supera10mm": 0,
+        "max": 0,
+        "k": "giros_altos_andar",
+        "i": 743,
+        "lado": 0,
+        "h0": 0,
+        "h1": 0,
+        "v": 1.15,
+        "estado": [
+          1,
+          1
+        ],
+        "base": 0,
+        "pivote": 0
+      },
+      "bajaVelocidad": {
+        "n": 3276,
+        "supera2mm": 0,
+        "supera10mm": 0,
+        "max": 0,
+        "k": "giros_altos_andar",
+        "i": 743,
+        "lado": 0,
+        "h0": 0,
+        "h1": 0,
+        "v": 1.15,
+        "estado": [
+          1,
+          1
+        ],
+        "base": 0,
+        "pivote": 0
+      },
+      "fijo": {
+        "n": 3282,
+        "supera2mm": 0,
+        "supera10mm": 0,
+        "max": 0,
+        "k": "giros_altos_andar",
+        "i": 743,
+        "lado": 0,
+        "h0": 0,
+        "h1": 0,
+        "v": 1.15,
+        "estado": [
+          1,
+          1
+        ],
+        "base": 0,
+        "pivote": 0
+      },
+      "primerVuelo": {
+        "n": 149,
+        "supera2mm": 137,
+        "supera10mm": 102,
+        "max": 69.34717,
+        "k": "giros_altos_andar",
+        "i": 335,
+        "lado": 1,
+        "h0": 0.00002,
+        "h1": 6,
+        "v": 1.36,
+        "estado": [
+          1,
+          0
+        ],
+        "base": 69.34717,
+        "pivote": 69.34717
+      },
+      "ultimoVuelo": {
+        "n": 149,
+        "supera2mm": 129,
+        "supera10mm": 76,
+        "max": 79.07191,
+        "k": "giros_altos_andar",
+        "i": 358,
+        "lado": 0,
+        "h0": 8.07531,
+        "h1": 0,
+        "v": 1.36,
+        "estado": [
+          0,
+          1
+        ],
+        "base": 79.26137,
+        "pivote": 79.07191
+      }
+    },
+    "virajes": {
+      "n": 50220,
+      "hasta1mm": {
+        "n": 57499,
+        "supera2mm": 0,
+        "supera10mm": 0,
+        "max": 1.54814,
+        "k": "A-90_9",
+        "i": 182,
+        "lado": 1,
+        "h0": 0.08634,
+        "h1": 0.92889,
+        "v": 1.65,
+        "estado": [
+          0,
+          0
+        ],
+        "base": 1.54814,
+        "pivote": 1.54814
+      },
+      "bajaVelocidad": {
+        "n": 48033,
+        "supera2mm": 0,
+        "supera10mm": 0,
+        "max": 1.54814,
+        "k": "A-90_9",
+        "i": 182,
+        "lado": 1,
+        "h0": 0.08634,
+        "h1": 0.92889,
+        "v": 1.65,
+        "estado": [
+          0,
+          0
+        ],
+        "base": 1.54814,
+        "pivote": 1.54814
+      },
+      "fijo": {
+        "n": 57491,
+        "supera2mm": 0,
+        "supera10mm": 0,
+        "max": 0,
+        "k": "C-45_2",
+        "i": 193,
+        "lado": 1,
+        "h0": 0,
+        "h1": 0,
+        "v": 4.2,
+        "estado": [
+          1,
+          1
+        ],
+        "base": 0,
+        "pivote": 0
+      },
+      "primerVuelo": {
+        "n": 1993,
+        "supera2mm": 1980,
+        "supera10mm": 559,
+        "max": 78.67119,
+        "k": "C90_4",
+        "i": 150,
+        "lado": 0,
+        "h0": 0,
+        "h1": 6,
+        "v": 1.72567,
+        "estado": [
+          1,
+          0
+        ],
+        "base": 78.67119,
+        "pivote": 78.67119
+      },
+      "ultimoVuelo": {
+        "n": 1961,
+        "supera2mm": 1880,
+        "supera10mm": 1466,
+        "max": 91.83935,
+        "k": "C135_5",
+        "i": 148,
+        "lado": 1,
+        "h0": 10.3805,
+        "h1": 0,
+        "v": 1.82,
+        "estado": [
+          0,
+          1
+        ],
+        "base": 91.45435,
+        "pivote": 91.83935
+      },
+      "alzar": {
+        "n": 5,
+        "supera2mm": 0,
+        "supera10mm": 0,
+        "max": 1.38179,
+        "k": "A-45_0",
+        "i": 136,
+        "lado": 1,
+        "h0": 0,
+        "h1": 0.82908,
+        "v": 1.65,
+        "estado": [
+          1,
+          0
+        ],
+        "base": 1.38179,
+        "pivote": 1.38179
+      },
+      "traslado": {
+        "n": 3,
+        "supera2mm": 0,
+        "supera10mm": 0,
+        "max": 1.54814,
+        "k": "A-90_9",
+        "i": 182,
+        "lado": 1,
+        "h0": 0.08634,
+        "h1": 0.92889,
+        "v": 1.65,
+        "estado": [
+          0,
+          0
+        ],
+        "base": 1.54814,
+        "pivote": 1.54814
+      }
+    },
+    "cambios": {
+      "n": 15303,
+      "hasta1mm": {
+        "n": 17407,
+        "supera2mm": 0,
+        "supera10mm": 0,
+        "max": 1.61726,
+        "k": "cambio18",
+        "i": 89,
+        "lado": 0,
+        "h0": 0.87661,
+        "h1": 0.97036,
+        "v": 1.65,
+        "estado": [
+          0,
+          0
+        ],
+        "base": 1.61726,
+        "pivote": 1.61726
+      },
+      "bajaVelocidad": {
+        "n": 14739,
+        "supera2mm": 0,
+        "supera10mm": 0,
+        "max": 1.61726,
+        "k": "cambio18",
+        "i": 89,
+        "lado": 0,
+        "h0": 0.87661,
+        "h1": 0.97036,
+        "v": 1.65,
+        "estado": [
+          0,
+          0
+        ],
+        "base": 1.61726,
+        "pivote": 1.61726
+      },
+      "fijo": {
+        "n": 17400,
+        "supera2mm": 0,
+        "supera10mm": 0,
+        "max": 0,
+        "k": "cambio3",
+        "i": 494,
+        "lado": 0,
+        "h0": 0,
+        "h1": 0,
+        "v": 0.84,
+        "estado": [
+          1,
+          1
+        ],
+        "base": 0,
+        "pivote": 0
+      },
+      "primerVuelo": {
+        "n": 755,
+        "supera2mm": 728,
+        "supera10mm": 290,
+        "max": 80.26869,
+        "k": "cambio3",
+        "i": 426,
+        "lado": 0,
+        "h0": 0,
+        "h1": 6,
+        "v": 1.7883,
+        "estado": [
+          1,
+          0
+        ],
+        "base": 80.26869,
+        "pivote": 80.26869
+      },
+      "ultimoVuelo": {
+        "n": 755,
+        "supera2mm": 722,
+        "supera10mm": 565,
+        "max": 103.62656,
+        "k": "cambio0",
+        "i": 217,
+        "lado": 1,
+        "h0": 2.16232,
+        "h1": 0,
+        "v": 2.13936,
+        "estado": [
+          0,
+          1
+        ],
+        "base": 103.6394,
+        "pivote": 103.62656
+      },
+      "alzar": {
+        "n": 5,
+        "supera2mm": 0,
+        "supera10mm": 0,
+        "max": 1.46102,
+        "k": "cambio18",
+        "i": 88,
+        "lado": 0,
+        "h0": 0,
+        "h1": 0.87661,
+        "v": 1.65,
+        "estado": [
+          1,
+          0
+        ],
+        "base": 1.46102,
+        "pivote": 1.46102
+      },
+      "traslado": {
+        "n": 2,
+        "supera2mm": 0,
+        "supera10mm": 0,
+        "max": 1.61726,
+        "k": "cambio18",
+        "i": 89,
+        "lado": 0,
+        "h0": 0.87661,
+        "h1": 0.97036,
+        "v": 1.65,
+        "estado": [
+          0,
+          0
+        ],
+        "base": 1.61726,
+        "pivote": 1.61726
+      }
+    },
+    "reversiones": {
+      "n": 13800,
+      "hasta1mm": {
+        "n": 15529,
+        "supera2mm": 0,
+        "supera10mm": 0,
+        "max": 1.48632,
+        "k": "repite1.65_0.5_0.5",
+        "i": 362,
+        "lado": 1,
+        "h0": 0,
+        "h1": 0.89179,
+        "v": 1.65,
+        "estado": [
+          1,
+          0
+        ],
+        "base": 1.48632,
+        "pivote": 1.48632
+      },
+      "bajaVelocidad": {
+        "n": 13261,
+        "supera2mm": 0,
+        "supera10mm": 0,
+        "max": 1.48632,
+        "k": "repite1.65_0.5_0.5",
+        "i": 362,
+        "lado": 1,
+        "h0": 0,
+        "h1": 0.89179,
+        "v": 1.65,
+        "estado": [
+          1,
+          0
+        ],
+        "base": 1.48632,
+        "pivote": 1.48632
+      },
+      "fijo": {
+        "n": 15525,
+        "supera2mm": 0,
+        "supera10mm": 0,
+        "max": 0,
+        "k": "repite4.2_0.35_0.25",
+        "i": 316,
+        "lado": 1,
+        "h0": 0,
+        "h1": 0,
+        "v": 3.88612,
+        "estado": [
+          1,
+          1
+        ],
+        "base": 0,
+        "pivote": 0
+      },
+      "primerVuelo": {
+        "n": 601,
+        "supera2mm": 588,
+        "supera10mm": 261,
+        "max": 83.67416,
+        "k": "repite4.2_0.35_0.5",
+        "i": 289,
+        "lado": 0,
+        "h0": 0,
+        "h1": 6,
+        "v": 1.97917,
+        "estado": [
+          1,
+          0
+        ],
+        "base": 83.67416,
+        "pivote": 83.67416
+      },
+      "ultimoVuelo": {
+        "n": 601,
+        "supera2mm": 581,
+        "supera10mm": 430,
+        "max": 100.12956,
+        "k": "repite4.2_0.15_1",
+        "i": 192,
+        "lado": 1,
+        "h0": 2.19524,
+        "h1": 0,
+        "v": 2.10667,
+        "estado": [
+          0,
+          1
+        ],
+        "base": 102.0091,
+        "pivote": 100.12956
+      },
+      "alzar": {
+        "n": 3,
+        "supera2mm": 0,
+        "supera10mm": 0,
+        "max": 1.48632,
+        "k": "repite1.65_0.5_0.5",
+        "i": 362,
+        "lado": 1,
+        "h0": 0,
+        "h1": 0.89179,
+        "v": 1.65,
+        "estado": [
+          1,
+          0
+        ],
+        "base": 1.48632,
+        "pivote": 1.48632
+      },
+      "traslado": {
+        "n": 1,
+        "supera2mm": 0,
+        "supera10mm": 0,
+        "max": 0.46831,
+        "k": "repite1.65_0.5_0.25",
+        "i": 426,
+        "lado": 1,
+        "h0": 0.29443,
+        "h1": 0.28099,
+        "v": 1.09,
+        "estado": [
+          0,
+          0
+        ],
+        "base": 0.46831,
+        "pivote": 0.46831
+      }
+    },
+    "calles": {
+      "n": 17949,
+      "hasta1mm": {
+        "n": 22263,
+        "supera2mm": 0,
+        "supera10mm": 0,
+        "max": 1.55494,
+        "k": "lateral",
+        "i": 128,
+        "lado": 0,
+        "h0": 0,
+        "h1": 0.93296,
+        "v": 1.65,
+        "estado": [
+          1,
+          0
+        ],
+        "base": 1.55494,
+        "pivote": 1.55494
+      },
+      "bajaVelocidad": {
+        "n": 21375,
+        "supera2mm": 0,
+        "supera10mm": 0,
+        "max": 1.55494,
+        "k": "lateral",
+        "i": 128,
+        "lado": 0,
+        "h0": 0,
+        "h1": 0.93296,
+        "v": 1.65,
+        "estado": [
+          1,
+          0
+        ],
+        "base": 1.55494,
+        "pivote": 1.55494
+      },
+      "fijo": {
+        "n": 22248,
+        "supera2mm": 0,
+        "supera10mm": 0,
+        "max": 0,
+        "k": "recorrer",
+        "i": 3080,
+        "lado": 1,
+        "h0": 0,
+        "h1": 0,
+        "v": 0.62498,
+        "estado": [
+          1,
+          1
+        ],
+        "base": 0,
+        "pivote": 0
+      },
+      "primerVuelo": {
+        "n": 685,
+        "supera2mm": 664,
+        "supera10mm": 182,
+        "max": 73.22389,
+        "k": "recorrer",
+        "i": 3507,
+        "lado": 0,
+        "h0": 0,
+        "h1": 6,
+        "v": 1.51372,
+        "estado": [
+          1,
+          0
+        ],
+        "base": 73.26655,
+        "pivote": 73.22389
+      },
+      "ultimoVuelo": {
+        "n": 684,
+        "supera2mm": 628,
+        "supera10mm": 439,
+        "max": 98.41016,
+        "k": "prisaS",
+        "i": 196,
+        "lado": 1,
+        "h0": 7.00065,
+        "h1": 0,
+        "v": 1.9814,
+        "estado": [
+          0,
+          1
+        ],
+        "base": 98.11947,
+        "pivote": 98.41016
+      },
+      "alzar": {
+        "n": 4,
+        "supera2mm": 0,
+        "supera10mm": 0,
+        "max": 1.55494,
+        "k": "lateral",
+        "i": 128,
+        "lado": 0,
+        "h0": 0,
+        "h1": 0.93296,
+        "v": 1.65,
+        "estado": [
+          1,
+          0
+        ],
+        "base": 1.55494,
+        "pivote": 1.55494
+      },
+      "traslado": {
+        "n": 11,
+        "supera2mm": 0,
+        "supera10mm": 0,
+        "max": 1.00547,
+        "k": "lateral",
+        "i": 129,
+        "lado": 0,
+        "h0": 0.93296,
+        "h1": 0.60328,
+        "v": 1.65,
+        "estado": [
+          0,
+          0
+        ],
+        "base": 1.00547,
+        "pivote": 1.00547
+      }
+    },
+    "trigo": {
+      "n": 825,
+      "hasta1mm": {
+        "n": 889,
+        "supera2mm": 0,
+        "supera10mm": 0,
+        "max": 0,
+        "k": "trigo",
+        "i": 37,
+        "lado": 0,
+        "h0": 0,
+        "h1": 0,
+        "v": 0.18017,
+        "estado": [
+          1,
+          1
+        ],
+        "base": 0,
+        "pivote": 0
+      },
+      "bajaVelocidad": {
+        "n": 768,
+        "supera2mm": 0,
+        "supera10mm": 0,
+        "max": 0,
+        "k": "trigo",
+        "i": 37,
+        "lado": 0,
+        "h0": 0,
+        "h1": 0,
+        "v": 0.18017,
+        "estado": [
+          1,
+          1
+        ],
+        "base": 0,
+        "pivote": 0
+      },
+      "fijo": {
+        "n": 889,
+        "supera2mm": 0,
+        "supera10mm": 0,
+        "max": 0,
+        "k": "trigo",
+        "i": 37,
+        "lado": 0,
+        "h0": 0,
+        "h1": 0,
+        "v": 0.18017,
+        "estado": [
+          1,
+          1
+        ],
+        "base": 0,
+        "pivote": 0
+      },
+      "primerVuelo": {
+        "n": 40,
+        "supera2mm": 40,
+        "supera10mm": 10,
+        "max": 50.79767,
+        "k": "trigo",
+        "i": 170,
+        "lado": 0,
+        "h0": 0,
+        "h1": 8.7338,
+        "v": 1.65,
+        "estado": [
+          1,
+          0
+        ],
+        "base": 49.03184,
+        "pivote": 50.79767
+      },
+      "ultimoVuelo": {
+        "n": 40,
+        "supera2mm": 39,
+        "supera10mm": 35,
+        "max": 87.5067,
+        "k": "trigo",
+        "i": 500,
+        "lado": 0,
+        "h0": 5.72964,
+        "h1": 0,
+        "v": 1.68,
+        "estado": [
+          0,
+          1
+        ],
+        "base": 87.41022,
+        "pivote": 87.5067
+      }
+    }
+  }
+}

@@ -1,0 +1,199 @@
+{
+ "escena": "03 · Ensayo arquitectónico · piloto",
+ "objeto": "Ensayo · Salvador_ensayo · Hierro de poniente",
+ "archivo": "Subida/Poniente/Salvador_H06.glb",
+ "glb": "f7164e4d8feafc591db31a59864ca51ed4f3ba1f41d374cbefeb887ac8a82fd1",
+ "terreno": "ab7670e1bb855bf68cd8f7bd49f0eea4d18f6927ec8c5f5e9702a5bb3184979a",
+ "opticas": "5c8f186df3978d35f1d1f9d23e0d5d39526d7c7474853f95c88c3b2b625bcbd3",
+ "otros_perfiles": "34c337ea30b04e616a129bf3b89bc7c33c5222494516ab1893d08d04ead9042e",
+ "verificacion_vertices_glb_y_blender": true,
+ "perfiles_sur_a_norte": [
+  {
+   "centro": [
+    -96.1951675415039,
+    54.10394287109375,
+    111.47799682617188
+   ],
+   "vertices": 10,
+   "suelo_menos_extremo_m": -0.01324462890625,
+   "intervalo_en_perimetro_m": [
+    -0.0149383544921875,
+    -0.0115509033203125
+   ],
+   "separacion_aparente_px": 2.221050897303023
+  },
+  {
+   "centro": [
+    -96.16261291503906,
+    54.28223419189453,
+    111.47799682617188
+   ],
+   "vertices": 10,
+   "suelo_menos_extremo_m": -0.00511932373046875,
+   "intervalo_en_perimetro_m": [
+    -0.00681304931640625,
+    -0.00342559814453125
+   ],
+   "separacion_aparente_px": 0.8584997270362285
+  },
+  {
+   "centro": [
+    -96.14105987548828,
+    54.40024185180664,
+    111.47799682617188
+   ],
+   "vertices": 10,
+   "suelo_menos_extremo_m": 0.0010833740234375,
+   "intervalo_en_perimetro_m": [
+    -0.0004119873046875,
+    0.0025787353515625
+   ],
+   "separacion_aparente_px": 0.18168436526476092
+  },
+  {
+   "centro": [
+    -96.11897277832031,
+    54.52121353149414,
+    111.47799682617188
+   ],
+   "vertices": 10,
+   "suelo_menos_extremo_m": 0.00730133056640625,
+   "intervalo_en_perimetro_m": [
+    0.0059051513671875,
+    0.008697509765625
+   ],
+   "separacion_aparente_px": 1.224485927620635
+  },
+  {
+   "centro": [
+    -96.09686279296875,
+    54.642269134521484,
+    111.47799682617188
+   ],
+   "vertices": 10,
+   "suelo_menos_extremo_m": 0.007537841796875,
+   "intervalo_en_perimetro_m": [
+    0.00614166259765625,
+    0.0089263916015625
+   ],
+   "separacion_aparente_px": 1.2640912558667843
+  },
+  {
+   "centro": [
+    -96.07579803466797,
+    54.757633209228516,
+    111.47799682617188
+   ],
+   "vertices": 10,
+   "suelo_menos_extremo_m": 0.00775146484375,
+   "intervalo_en_perimetro_m": [
+    0.0063629150390625,
+    0.00914764404296875
+   ],
+   "separacion_aparente_px": 1.2998616371084026
+  },
+  {
+   "centro": [
+    -96.05524444580078,
+    54.870182037353516,
+    111.47799682617188
+   ],
+   "vertices": 10,
+   "suelo_menos_extremo_m": 0.007965087890625,
+   "intervalo_en_perimetro_m": [
+    0.0065765380859375,
+    0.00936126708984375
+   ],
+   "separacion_aparente_px": 1.335633117786841
+  },
+  {
+   "centro": [
+    -96.02887725830078,
+    55.014583587646484,
+    111.47799682617188
+   ],
+   "vertices": 10,
+   "suelo_menos_extremo_m": 0.0096893310546875,
+   "intervalo_en_perimetro_m": [
+    0.0087432861328125,
+    0.01064300537109375
+   ],
+   "separacion_aparente_px": 1.6247209444783797
+  },
+  {
+   "centro": [
+    -96.00723266601562,
+    55.13308334350586,
+    111.47799682617188
+   ],
+   "vertices": 10,
+   "suelo_menos_extremo_m": 0.01142120361328125,
+   "intervalo_en_perimetro_m": [
+    0.01047515869140625,
+    0.01218414306640625
+   ],
+   "separacion_aparente_px": 1.9150933247318649
+  },
+  {
+   "centro": [
+    -95.98030090332031,
+    55.28059387207031,
+    111.47799682617188
+   ],
+   "vertices": 10,
+   "suelo_menos_extremo_m": 0.012786865234375,
+   "intervalo_en_perimetro_m": [
+    0.0123138427734375,
+    0.0132598876953125
+   ],
+   "separacion_aparente_px": 2.144032400774155
+  },
+  {
+   "centro": [
+    -95.95651245117188,
+    55.41083908081055,
+    111.47799682617188
+   ],
+   "vertices": 10,
+   "suelo_menos_extremo_m": 0.01374053955078125,
+   "intervalo_en_perimetro_m": [
+    0.01326751708984375,
+    0.01421356201171875
+   ],
+   "separacion_aparente_px": 2.3038860489167003
+  },
+  {
+   "centro": [
+    -95.93588256835938,
+    55.5237922668457,
+    111.47799682617188
+   ],
+   "vertices": 10,
+   "suelo_menos_extremo_m": 0.0155181884765625,
+   "intervalo_en_perimetro_m": [
+    0.01483917236328125,
+    0.01619720458984375
+   ],
+   "separacion_aparente_px": 2.6019322774365845
+  },
+  {
+   "centro": [
+    -95.91207122802734,
+    55.65421676635742,
+    111.47799682617188
+   ],
+   "vertices": 10,
+   "suelo_menos_extremo_m": 0.02169036865234375,
+   "intervalo_en_perimetro_m": [
+    0.0210113525390625,
+    0.02236175537109375
+   ],
+   "separacion_aparente_px": 3.6370088819064295
+  }
+ ],
+ "max_desfase_entre_lecturas_m": 3.2036132812506696e-06,
+ "hundimiento_maximo_centro_m": 0.02169036865234375,
+ "holgura_maxima_centro_m": 0.01324462890625,
+ "holgura_maxima_proyectada_c96_px": 2.221050897303023,
+ "alcance": "La cota constante responde a una lectura de 13 barrotes de ensayo. No implica recuento certificado ni documentación de anclajes o umbral. La presentación no abre la galería al tránsito."
+}

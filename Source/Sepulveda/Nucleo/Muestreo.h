@@ -6,6 +6,46 @@
 
 namespace SepGeo
 {
+    // La capa de referencia usa el MDT05 original de la maqueta. Su malla
+    // tiene otra diagonal y otro paso. Se conserva con independencia del
+    // parche de estudio para consultar la cámara sin miles de trazas físicas.
+    class MuestreoReferencia
+    {
+        std::vector<double> Cotas;
+    public:
+        bool Preparar(const Bloque& B)
+        {
+            Cotas.clear();
+            if (B.Id!=-1 || B.N!=90000 || B.Tri!=178802) return false;
+            Cotas.reserve(LadoRef*LadoRef);
+            for (int I=0;I<LadoRef;++I) for (int J=0;J<LadoRef;++J)
+            {
+                const int Ind=(I+Borde)*300+J+Borde;
+                const auto Q=B.Vertice(Ind);
+                if (std::abs(Q.X-(Semilado-500.*I))>.001 || std::abs(Q.Y-(500.*J-Semilado))>.001) return false;
+                if (I+1<LadoRef && J+1<LadoRef)
+                {
+                    const auto K=6*((I+Borde)*299+J+Borde);
+                    int N=K;
+                    for (int D:{0,300,301,0,301,1}) if (B.Indice(N++)!=std::uint32_t(Ind+D)) return false;
+                }
+                Cotas.push_back(Q.Z);
+            }
+            return true;
+        }
+        bool Medir(Posicion Q,double& Z) const
+        {
+            if (Cotas.size()!=LadoRef*LadoRef || !(std::abs(Q.X)<=Semilado && std::abs(Q.Y)<=Semilado)) return false;
+            const double U=(Semilado-Q.X)/500.,V=(Semilado+Q.Y)/500.;
+            const int I=std::min(LadoRef-2,int(U)),J=std::min(LadoRef-2,int(V));
+            const int K=I*LadoRef+J;
+            const double A=U-I,B=V-J;
+            Z=(1.-std::max(A,B))*Cotas[K]+std::min(A,B)*Cotas[K+LadoRef+1]+
+                std::abs(A-B)*Cotas[K+(A>B?LadoRef:1)];
+            return true;
+        }
+    };
+
     // Consulta de suelo al anticipar un cambio a laboratorio. Los cuerpos de
     // Chaos de la capa oculta pueden carecer de un estado físico consultable.
     // Se copia la malla de colisión, conservando la diagonal SO-NE y los

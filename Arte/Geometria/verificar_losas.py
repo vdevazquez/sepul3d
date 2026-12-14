@@ -243,7 +243,7 @@ def comprobar_calzadas(scene):
     for obj in scene.objects:
         if not obj.name.startswith('Apariencia · '):continue
         i=obj.name.split(' · ')[1];modelo=paños[i]
-        if i in ('P01','P05','T01','ES01','J01')or modelo['tipo']not in p.claves:continue
+        if i in ('P01','P05','T01','T02','ES01','J01')or modelo['tipo']not in p.claves:continue
         m=obj.data;mat=m.materials[0];clave=p.claves[modelo['tipo']]
         meta=p.read(p.calzadas/(clave+'.json'))
         uv=m.uv_layers.active.data
@@ -272,14 +272,15 @@ def comprobar_tono(scene,i):
     obj=next(o for o in scene.objects if o.name.startswith('Apariencia · '+i+' ·'))
     m=obj.data
     fondo=p.read(p.tonos[i])
-    folder=p.tonos[i].parent if i=='BA01' else p.lf02.parent/'Tono'
+    folder=p.adoquin if i=='BA01' else p.lf02.parent/'Tono'
     info=p.read(folder/'Texturas.json')
     mat=m.materials[0]
-    assert mat['periodo_m']==1.82
+    assert mat['periodo_m']==info['ancho_m']==info['fondo_m']==(2.16 if i=='BA01' else 1.82)
     mapas={}
     for tex in (n for n in mat.node_tree.nodes if n.type=='TEX_IMAGE'):
         im=tex.image;k=im.name.split(' · ')[-1].lower()
         assert tex.extension=='REPEAT'and im.packed_file
+        assert list(im.size)==[info['w'],info['h']]
         assert im.colorspace_settings.name==('sRGB'if k=='color'else'Non-Color')
         mapas[k]=hashlib.sha256(im.packed_file.data).hexdigest()
         assert mapas[k]==info[k]
@@ -300,9 +301,29 @@ def comprobar_tono(scene,i):
     x,y=xy.T
     f=.91+.047*np.sin(x*1.72+np.cos(y*.68))+.026*np.cos(y*2.7+x)
     delta=np.abs(np.c_[f,f,f,alfa]-colores).max()
-    err=max(np.linalg.norm(np.array(t.uv)-xy[b.vertex_index]/1.82)*info['w'] for b,t in zip(m.loops,uv))
+    control={}
+    if i=='BA01':
+        from banda_calzada import comprobar
+        atlas=np.load(p.atlas,allow_pickle=False)
+        caras=np.array([q.vertices[:] for q in m.polygons])
+        vi=np.array([b.vertex_index for b in m.loops])
+        assert np.array_equal(xy,atlas['verticesBA01'])
+        assert np.array_equal(caras,atlas['carasBA01'])
+        assert np.array_equal(colores,atlas['tinteBA01'])
+        assert mat['sha256_hiladas']==hashlib.sha256(p.hiladas.read_bytes()).hexdigest()
+        real=np.array([q.uv[:]for q in uv])
+        esperado=atlas['bandaBA01'][vi]
+        err=np.linalg.norm((real-esperado)*[info['w'],info['h']],axis=1).max()
+        por_vertice=np.empty_like(xy)
+        por_vertice[vi]=real
+        assert np.array_equal(por_vertice[vi],real)
+        curva=comprobar(xy,caras,por_vertice,p.read(p.hiladas))
+        assert curva['caras_invertidas']==0 and curva['error_inverso_m'][-1]<.00001
+        assert curva['error_centro_max_m']<.004
+        control=dict(desarrollo=curva,sha256_hiladas=mat['sha256_hiladas'])
+    else:err=max(np.linalg.norm(np.array(t.uv)-xy[b.vertex_index]/1.82)*info['w']for b,t in zip(m.loops,uv))
     assert err<.002 and delta<1e-6 and np.ptp(alfa)>.99
     sha=lambda r:hashlib.sha256(r.read_bytes()).hexdigest()
     return dict(vertices=len(m.vertices),triangulos=len(m.polygons),mapas=mapas,sha256={r.name:sha(r)for r in [p.tonos[i],folder/'Texturas.json',p.mezcla]},
         error_uv_max_px=round(float(err),7),error_rgba_max=round(float(delta),10),desvanecer_m=fondo['desvanecer'],
-        vertices_mezcla=int(np.sum((alfa>.001)&(alfa<.999))),altura_m=info['altura_m'])
+        vertices_mezcla=int(np.sum((alfa>.001)&(alfa<.999))),altura_m=info['altura_m'],**control)

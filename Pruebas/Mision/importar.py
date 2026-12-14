@@ -37,9 +37,8 @@ with sync_playwright() as pw:
         copia=pagina.evaluate("game.w.data")
         if muestra.startswith('10'):
             assert original['plano']==2
-            assert copia['plano']==8
-            assert {**original,'plano':8}==copia,muestra
-        else:assert original==copia,muestra
+        assert copia['plano']==9
+        assert {**original,'plano':9}==copia,muestra
         control=pagina.evaluate("({vecinos:game.w.nearby(),pan:game.w.state.pan,cola:game.w.state.cola})")
         captura=muestra[:2] in ['07','08','09','10']
         if captura:
@@ -74,7 +73,7 @@ with sync_playwright() as pw:
     assert len(resultados)==10
     assert not errores,errores
     evidencia={'navegador':navegador.version,'vista':'1280 x 720','modo':'qa con reloj detenido',
-               'prueba':'Ajustes, Importar JSON, cotejo completo del estado y dibujo por partida. Solo la 10 migra del plano 2 al 8 sin mover actores ni cambiar el relato.',
+               'prueba':'Ajustes, Importar JSON, cotejo del estado y dibujo por partida. Se acepta únicamente el cambio de número de plano al 9, sin mover actores ni cambiar el relato.',
                'html_sha256':hashlib.sha256(juego.read_bytes()).hexdigest(),
                'errores':errores,'resultados':resultados}
     if guardar:

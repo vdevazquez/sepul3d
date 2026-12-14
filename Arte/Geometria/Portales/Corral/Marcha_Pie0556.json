@@ -1,0 +1,949 @@
+{
+ "propuesta": "Pie0556",
+ "integrado": true,
+ "sha256": "0329ce5ca0263d15b2e5ac8e2cde241fd68f031eb22c8966c9848e9e9033bfda",
+ "archivos": {
+  "PrototipoWeb/geo.js": "0d6d709cbe59a19d85d6e560da3e775c926af5db445c1a7e95c2a2f82224a823",
+  "PrototipoWeb/motor.js": "823e0a70c806a2f3f128475ee26ded4ac61b03e82b98c231d7742dc55ecba22f",
+  "PrototipoWeb/borde.js": "cae7399bb1c7a28b97399c1d5699c36cf74710da8f651d0ccf934cf0f2bc421b",
+  "PrototipoWeb/contornos.json": "3cfc47c94f6b6e33bdd7b9021853ebaa2b8ed393321cb0a9520c83a600d1d42e",
+  "Arte/Geometria/Alfonso_ensayo.glb": "dfb48e5dcaae46e859780b20003c5aeb79664282cc8e1627adb4df9515c5104a",
+  "Arte/Nube/suelo2025.json": "6e27eab72dc4c88cae7b9d4fc13fa7200ec1d586fee14f4e99e6b6c73fb74138",
+  "Arte/Nube/Borde.json": "279dc0e448f33a646053852ee8b6e3681ab06a0ab542656dc641ce5ee3f93f9a",
+  "Pruebas/Mision/Llegada/AN10/Aventura.json": "08df23c302e4614fc8220aac89b8056caff3f06e54ff2a25085a201909a5d687"
+ },
+ "cierre": {
+  "limite_m": 0.0000037,
+  "limite_n": 3216,
+  "prueba_n": 39601,
+  "max_error_nodos_m": 0.0000037
+ },
+ "ruta": {
+  "actual": {
+   "paso": [
+    {
+     "pk": 158,
+     "n": 3794,
+     "x": 8.665369894753946,
+     "y": 71.77916073414877
+    },
+    {
+     "pk": 183,
+     "n": 940,
+     "x": -10.821109302405244,
+     "y": 85.7099645716155
+    }
+   ],
+   "total": 4734,
+   "dist_elvira_m": 7.6479223,
+   "dist_camara_m": 7.5554167,
+   "sha256": "9243c188a8a12485abcad3ff4ead872617356ae64cff0c363aa80440c995f1f2"
+  },
+  "propuesta": {
+   "paso": [
+    {
+     "pk": 158,
+     "n": 3794,
+     "x": 8.665369894753946,
+     "y": 71.77916073414877
+    },
+    {
+     "pk": 183,
+     "n": 940,
+     "x": -10.821109302405244,
+     "y": 85.7099645716155
+    }
+   ],
+   "total": 4734,
+   "dist_elvira_m": 7.6479223,
+   "dist_camara_m": 7.5554167,
+   "sha256": "9243c188a8a12485abcad3ff4ead872617356ae64cff0c363aa80440c995f1f2"
+  }
+ },
+ "frente": {
+  "actual": [
+   {
+    "nombre": "madera",
+    "actor": "Elvira",
+    "R": 0.275,
+    "v": 1.65,
+    "sentido": 1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0152314,
+    "fallos": []
+   },
+   {
+    "nombre": "madera",
+    "actor": "Elvira",
+    "R": 0.275,
+    "v": 1.65,
+    "sentido": -1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0152314,
+    "fallos": []
+   },
+   {
+    "nombre": "madera",
+    "actor": "Elvira",
+    "R": 0.275,
+    "v": 3.2,
+    "sentido": 1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0295108,
+    "fallos": []
+   },
+   {
+    "nombre": "madera",
+    "actor": "Elvira",
+    "R": 0.275,
+    "v": 3.2,
+    "sentido": -1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0295108,
+    "fallos": []
+   },
+   {
+    "nombre": "madera",
+    "actor": "Mula",
+    "R": 0.57,
+    "v": 1.65,
+    "sentido": 1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0152844,
+    "fallos": []
+   },
+   {
+    "nombre": "madera",
+    "actor": "Mula",
+    "R": 0.57,
+    "v": 1.65,
+    "sentido": -1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0152844,
+    "fallos": []
+   },
+   {
+    "nombre": "madera",
+    "actor": "Mula",
+    "R": 0.57,
+    "v": 3.2,
+    "sentido": 1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0288705,
+    "fallos": []
+   },
+   {
+    "nombre": "madera",
+    "actor": "Mula",
+    "R": 0.57,
+    "v": 3.2,
+    "sentido": -1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0288705,
+    "fallos": []
+   },
+   {
+    "nombre": "derecha",
+    "actor": "Elvira",
+    "R": 0.275,
+    "v": 1.65,
+    "sentido": 1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0024007,
+    "fallos": []
+   },
+   {
+    "nombre": "derecha",
+    "actor": "Elvira",
+    "R": 0.275,
+    "v": 1.65,
+    "sentido": -1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0024007,
+    "fallos": []
+   },
+   {
+    "nombre": "derecha",
+    "actor": "Elvira",
+    "R": 0.275,
+    "v": 3.2,
+    "sentido": 1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0046514,
+    "fallos": []
+   },
+   {
+    "nombre": "derecha",
+    "actor": "Elvira",
+    "R": 0.275,
+    "v": 3.2,
+    "sentido": -1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0046514,
+    "fallos": []
+   },
+   {
+    "nombre": "derecha",
+    "actor": "Mula",
+    "R": 0.57,
+    "v": 1.65,
+    "sentido": 1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0024091,
+    "fallos": []
+   },
+   {
+    "nombre": "derecha",
+    "actor": "Mula",
+    "R": 0.57,
+    "v": 1.65,
+    "sentido": -1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0024091,
+    "fallos": []
+   },
+   {
+    "nombre": "derecha",
+    "actor": "Mula",
+    "R": 0.57,
+    "v": 3.2,
+    "sentido": 1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0045505,
+    "fallos": []
+   },
+   {
+    "nombre": "derecha",
+    "actor": "Mula",
+    "R": 0.57,
+    "v": 3.2,
+    "sentido": -1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0045505,
+    "fallos": []
+   }
+  ],
+  "propuesta": [
+   {
+    "nombre": "madera",
+    "actor": "Elvira",
+    "R": 0.275,
+    "v": 1.65,
+    "sentido": 1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0301576,
+    "fallos": []
+   },
+   {
+    "nombre": "madera",
+    "actor": "Elvira",
+    "R": 0.275,
+    "v": 1.65,
+    "sentido": -1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0301576,
+    "fallos": []
+   },
+   {
+    "nombre": "madera",
+    "actor": "Elvira",
+    "R": 0.275,
+    "v": 3.2,
+    "sentido": 1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0584303,
+    "fallos": []
+   },
+   {
+    "nombre": "madera",
+    "actor": "Elvira",
+    "R": 0.275,
+    "v": 3.2,
+    "sentido": -1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0584303,
+    "fallos": []
+   },
+   {
+    "nombre": "madera",
+    "actor": "Mula",
+    "R": 0.57,
+    "v": 1.65,
+    "sentido": 1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0302626,
+    "fallos": []
+   },
+   {
+    "nombre": "madera",
+    "actor": "Mula",
+    "R": 0.57,
+    "v": 1.65,
+    "sentido": -1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0302626,
+    "fallos": []
+   },
+   {
+    "nombre": "madera",
+    "actor": "Mula",
+    "R": 0.57,
+    "v": 3.2,
+    "sentido": 1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0571626,
+    "fallos": []
+   },
+   {
+    "nombre": "madera",
+    "actor": "Mula",
+    "R": 0.57,
+    "v": 3.2,
+    "sentido": -1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0571626,
+    "fallos": []
+   },
+   {
+    "nombre": "derecha",
+    "actor": "Elvira",
+    "R": 0.275,
+    "v": 1.65,
+    "sentido": 1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0024007,
+    "fallos": []
+   },
+   {
+    "nombre": "derecha",
+    "actor": "Elvira",
+    "R": 0.275,
+    "v": 1.65,
+    "sentido": -1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0024007,
+    "fallos": []
+   },
+   {
+    "nombre": "derecha",
+    "actor": "Elvira",
+    "R": 0.275,
+    "v": 3.2,
+    "sentido": 1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0046514,
+    "fallos": []
+   },
+   {
+    "nombre": "derecha",
+    "actor": "Elvira",
+    "R": 0.275,
+    "v": 3.2,
+    "sentido": -1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0046514,
+    "fallos": []
+   },
+   {
+    "nombre": "derecha",
+    "actor": "Mula",
+    "R": 0.57,
+    "v": 1.65,
+    "sentido": 1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0024091,
+    "fallos": []
+   },
+   {
+    "nombre": "derecha",
+    "actor": "Mula",
+    "R": 0.57,
+    "v": 1.65,
+    "sentido": -1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0024091,
+    "fallos": []
+   },
+   {
+    "nombre": "derecha",
+    "actor": "Mula",
+    "R": 0.57,
+    "v": 3.2,
+    "sentido": 1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0045505,
+    "fallos": []
+   },
+   {
+    "nombre": "derecha",
+    "actor": "Mula",
+    "R": 0.57,
+    "v": 3.2,
+    "sentido": -1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0045505,
+    "fallos": []
+   }
+  ]
+ },
+ "a_traves": {
+  "actual": [
+   {
+    "nombre": "madera",
+    "actor": "Elvira",
+    "R": 0.275,
+    "v": 1.65,
+    "sentido": 1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0287001,
+    "fallos": []
+   },
+   {
+    "nombre": "madera",
+    "actor": "Elvira",
+    "R": 0.275,
+    "v": 1.65,
+    "sentido": -1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0287001,
+    "fallos": []
+   },
+   {
+    "nombre": "madera",
+    "actor": "Elvira",
+    "R": 0.275,
+    "v": 3.2,
+    "sentido": 1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0557119,
+    "fallos": []
+   },
+   {
+    "nombre": "madera",
+    "actor": "Elvira",
+    "R": 0.275,
+    "v": 3.2,
+    "sentido": -1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0557119,
+    "fallos": []
+   },
+   {
+    "nombre": "madera",
+    "actor": "Mula",
+    "R": 0.57,
+    "v": 1.65,
+    "sentido": 1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0287001,
+    "fallos": []
+   },
+   {
+    "nombre": "madera",
+    "actor": "Mula",
+    "R": 0.57,
+    "v": 1.65,
+    "sentido": -1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0287001,
+    "fallos": []
+   },
+   {
+    "nombre": "madera",
+    "actor": "Mula",
+    "R": 0.57,
+    "v": 3.2,
+    "sentido": 1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0557119,
+    "fallos": []
+   },
+   {
+    "nombre": "madera",
+    "actor": "Mula",
+    "R": 0.57,
+    "v": 3.2,
+    "sentido": -1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0557119,
+    "fallos": []
+   },
+   {
+    "nombre": "derecha",
+    "actor": "Elvira",
+    "R": 0.275,
+    "v": 1.65,
+    "sentido": 1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0052829,
+    "fallos": []
+   },
+   {
+    "nombre": "derecha",
+    "actor": "Elvira",
+    "R": 0.275,
+    "v": 1.65,
+    "sentido": -1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0052829,
+    "fallos": []
+   },
+   {
+    "nombre": "derecha",
+    "actor": "Elvira",
+    "R": 0.275,
+    "v": 3.2,
+    "sentido": 1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.010255,
+    "fallos": []
+   },
+   {
+    "nombre": "derecha",
+    "actor": "Elvira",
+    "R": 0.275,
+    "v": 3.2,
+    "sentido": -1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.010255,
+    "fallos": []
+   },
+   {
+    "nombre": "derecha",
+    "actor": "Mula",
+    "R": 0.57,
+    "v": 1.65,
+    "sentido": 1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0052829,
+    "fallos": []
+   },
+   {
+    "nombre": "derecha",
+    "actor": "Mula",
+    "R": 0.57,
+    "v": 1.65,
+    "sentido": -1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0052829,
+    "fallos": []
+   },
+   {
+    "nombre": "derecha",
+    "actor": "Mula",
+    "R": 0.57,
+    "v": 3.2,
+    "sentido": 1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.010255,
+    "fallos": []
+   },
+   {
+    "nombre": "derecha",
+    "actor": "Mula",
+    "R": 0.57,
+    "v": 3.2,
+    "sentido": -1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.010255,
+    "fallos": []
+   }
+  ],
+  "propuesta": [
+   {
+    "nombre": "madera",
+    "actor": "Elvira",
+    "R": 0.275,
+    "v": 1.65,
+    "sentido": 1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0409131,
+    "fallos": []
+   },
+   {
+    "nombre": "madera",
+    "actor": "Elvira",
+    "R": 0.275,
+    "v": 1.65,
+    "sentido": -1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0409131,
+    "fallos": []
+   },
+   {
+    "nombre": "madera",
+    "actor": "Elvira",
+    "R": 0.275,
+    "v": 3.2,
+    "sentido": 1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0794196,
+    "fallos": []
+   },
+   {
+    "nombre": "madera",
+    "actor": "Elvira",
+    "R": 0.275,
+    "v": 3.2,
+    "sentido": -1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0794196,
+    "fallos": []
+   },
+   {
+    "nombre": "madera",
+    "actor": "Mula",
+    "R": 0.57,
+    "v": 1.65,
+    "sentido": 1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0409131,
+    "fallos": []
+   },
+   {
+    "nombre": "madera",
+    "actor": "Mula",
+    "R": 0.57,
+    "v": 1.65,
+    "sentido": -1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0409131,
+    "fallos": []
+   },
+   {
+    "nombre": "madera",
+    "actor": "Mula",
+    "R": 0.57,
+    "v": 3.2,
+    "sentido": 1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0794196,
+    "fallos": []
+   },
+   {
+    "nombre": "madera",
+    "actor": "Mula",
+    "R": 0.57,
+    "v": 3.2,
+    "sentido": -1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0794196,
+    "fallos": []
+   },
+   {
+    "nombre": "derecha",
+    "actor": "Elvira",
+    "R": 0.275,
+    "v": 1.65,
+    "sentido": 1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0052829,
+    "fallos": []
+   },
+   {
+    "nombre": "derecha",
+    "actor": "Elvira",
+    "R": 0.275,
+    "v": 1.65,
+    "sentido": -1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0052829,
+    "fallos": []
+   },
+   {
+    "nombre": "derecha",
+    "actor": "Elvira",
+    "R": 0.275,
+    "v": 3.2,
+    "sentido": 1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.010255,
+    "fallos": []
+   },
+   {
+    "nombre": "derecha",
+    "actor": "Elvira",
+    "R": 0.275,
+    "v": 3.2,
+    "sentido": -1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.010255,
+    "fallos": []
+   },
+   {
+    "nombre": "derecha",
+    "actor": "Mula",
+    "R": 0.57,
+    "v": 1.65,
+    "sentido": 1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0052829,
+    "fallos": []
+   },
+   {
+    "nombre": "derecha",
+    "actor": "Mula",
+    "R": 0.57,
+    "v": 1.65,
+    "sentido": -1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.0052829,
+    "fallos": []
+   },
+   {
+    "nombre": "derecha",
+    "actor": "Mula",
+    "R": 0.57,
+    "v": 3.2,
+    "sentido": 1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.010255,
+    "fallos": []
+   },
+   {
+    "nombre": "derecha",
+    "actor": "Mula",
+    "R": 0.57,
+    "v": 3.2,
+    "sentido": -1,
+    "n": 25,
+    "llegan": 25,
+    "solapes": 0,
+    "max_dz": 0.010255,
+    "fallos": []
+   }
+  ]
+ },
+ "salidas": [
+  {
+   "radio": 0.275,
+   "vel": 1.65,
+   "actual": {
+    "evaluados": 2689,
+    "bloqueos": 0,
+    "calle": 2599,
+    "arranques": 41584,
+    "vacios": 0,
+    "max_z": 0.0291682,
+    "interiores": 0,
+    "atrapados": 0,
+    "ejemplo": []
+   },
+   "propuesta": {
+    "evaluados": 2689,
+    "bloqueos": 0,
+    "calle": 2599,
+    "arranques": 41584,
+    "vacios": 0,
+    "max_z": 0.0432026,
+    "interiores": 0,
+    "atrapados": 0,
+    "ejemplo": []
+   }
+  },
+  {
+   "radio": 0.275,
+   "vel": 3.2,
+   "actual": {
+    "evaluados": 2689,
+    "bloqueos": 0,
+    "calle": 2599,
+    "arranques": 41584,
+    "vacios": 0,
+    "max_z": 0.0565685,
+    "interiores": 0,
+    "atrapados": 0,
+    "ejemplo": []
+   },
+   "propuesta": {
+    "evaluados": 2689,
+    "bloqueos": 0,
+    "calle": 2599,
+    "arranques": 41584,
+    "vacios": 0,
+    "max_z": 0.0837869,
+    "interiores": 0,
+    "atrapados": 0,
+    "ejemplo": []
+   }
+  },
+  {
+   "radio": 0.57,
+   "vel": 1.65,
+   "actual": {
+    "evaluados": 1326,
+    "bloqueos": 0,
+    "calle": 1263,
+    "arranques": 20208,
+    "vacios": 0,
+    "max_z": 0.0291682,
+    "interiores": 0,
+    "atrapados": 0,
+    "ejemplo": []
+   },
+   "propuesta": {
+    "evaluados": 1326,
+    "bloqueos": 0,
+    "calle": 1263,
+    "arranques": 20208,
+    "vacios": 0,
+    "max_z": 0.0432026,
+    "interiores": 0,
+    "atrapados": 0,
+    "ejemplo": []
+   }
+  },
+  {
+   "radio": 0.57,
+   "vel": 3.2,
+   "actual": {
+    "evaluados": 1326,
+    "bloqueos": 0,
+    "calle": 1263,
+    "arranques": 20208,
+    "vacios": 0,
+    "max_z": 0.0565685,
+    "interiores": 0,
+    "atrapados": 0,
+    "ejemplo": []
+   },
+   "propuesta": {
+    "evaluados": 1326,
+    "bloqueos": 0,
+    "calle": 1263,
+    "arranques": 20208,
+    "vacios": 0,
+    "max_z": 0.0837869,
+    "interiores": 0,
+    "atrapados": 0,
+    "ejemplo": []
+   }
+  }
+ ]
+}

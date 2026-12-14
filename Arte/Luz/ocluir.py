@@ -62,7 +62,10 @@ def procesar(f):
  result['transmision_p10_mediana_p90']=np.round(np.percentile(vals,[10,50,90])/255,4).tolist()
  m[f.stem]=result
  print(f.name,k,result['transmision_p10_mediana_p90'],round(time.monotonic()-inicio,1),flush=True)
-files=sorted(root.parent.glob('*/*_ensayo.glb'))
+from sys import path as dirs
+dirs.insert(0,str(root))
+from vigentes import mallas
+files=mallas()
 for path in files:procesar(path)
 m={k:v for k,v in m.items() if k in [p.stem for p in files]}
 d={k:d[k] for r in m.values() for k in r['canales']}

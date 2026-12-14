@@ -24,7 +24,8 @@ function plano(d,p,hit){
 function recogerBrazo(r,s,w,dt,activa){
  const d=w.data,p=d.p
  const {brazo,bajo,mano}=r
- const hit=wall(p,.91,d.lab,s.nodes.elvira.position.y+.84)
+ const limite=wall(p,1.3,d.lab,s.nodes.elvira.position.y+.84)
+ const hit=limite&&limite.d<.91?limite:null
  let acercar=0,adelante=0
  r.pared=plano(d,d.p,hit)
  r.muro=plano(d,d.m,wall(d.m,1.14,d.lab,s.nodes.mula.position.y+1.04))
@@ -37,6 +38,22 @@ function recogerBrazo(r,s,w,dt,activa){
    const m=s.nodes.elvira.matrixWorld.elements
    adelante=suave((nx*m[8]+nz*m[10]+.58)/.64)
   }
+ }
+ // En marcha, mantener el ramal fuera del vaivén de la saya. Dejar
+ // espacio para cerrar el brazo al giro o al acercarse al paramento.
+ let pedido=0
+ if(activa&&w.speed>.85&&w.ms>.74){
+  const q=s.nodes.elvira.worldToLocal(r.anilla.getWorldPosition(r.a))
+  pedido=suave((w.speed-.85)/.62)*suave((w.ms-.74)/.65)*
+    suave((q.z-.46)/.33)*suave((.68-Math.abs(q.x))/.35)*suave(((limite?.d??1.3)-.83)/.43)
+ }
+ const previo=r.apertura??0
+ r.apertura=previo+max(-dt*3.4,min(dt*1.72,pedido-previo))
+ const abrir=r.abierta=suave((r.apertura-.25)/.75)
+ if(abrir>.00001){
+  brazo.rotation.x-=.028*abrir
+  brazo.rotation.z-=.305*abrir
+  bajo.rotation.x-=.042*abrir
  }
  // Al girar de espaldas, volver gradualmente a la postura de marcha.
  const factor=max(acercar,(r.recogida||0)-dt*4.1)
@@ -221,6 +238,17 @@ function forma(r,piso,dt,flecha){
     curva[i].y=mezclar(curva[i].y,mezclar(origen.y,fin.y,f)-.262*sin(f*PI),larga)
    }
   }
+  // La apertura de la manga deja el puño algo más alto. Repartir el
+  // peso del cabo en los seis nudos siguientes evita el giro agudo
+  // entre los dos primeros tramos. Mantener el anclaje de la mano.
+  if(r.abierta>0){
+   const b=curva[1],c=curva[2]
+   const margen=suave((origen.y-r.tronco.parent.parent.position.y-.36)/.2)
+   const bajar=margen*r.abierta*min(.093,max(.031,(c.y-b.y+.005)*.92))
+   b.y-=.21*bajar;c.y-=bajar
+   curva[3].y-=.70*bajar;curva[4].y-=.43*bajar
+   curva[5].y-=.23*bajar;curva[6].y-=.08*bajar
+  }
  }
  return r.forma
 }
@@ -312,18 +340,40 @@ export function actualizarRamal(s,w,piso) {
  r.bajo.rotation.z=0
  const u=gesto(r,t,activa,cambia,dt)
  r.t=t
- // En primera persona y en el hombro se simula la caída sin dibujarla.
+ // La gravedad sigue activa aunque un extremo se salga del encuadre.
  const d=w.data
  if(!activa&&entry>=0||!mula.visible&&Math.hypot(d.p[0]-d.m[0],d.p[1]-d.m[1])>8){for(const c of cuerdas)c.visible=false;r.suelto=false;r.anclado=false;return}
  recogerBrazo(r,s,w,dt,activa)
  r.anilla.getWorldPosition(r.b)
  guias(r,w)
- if(activa){
+ // Abrir los dedos y dejar correr el cabo. Si la orden se revierte
+ // durante el mismo gesto, se retoma la curva que ya pasaba por la mano.
+ if(cambia){
+  r.abrir=undefined
+  // En marcha con la mula detrás, la línea aún tira de la mano.
+  // Junto al muro o en una maniobra corta se deja caer desde la pose previa.
+  if(!activa&&r.anclado&&w.speed>.2&&!r.pared&&!r.muro){
+   const {a,p,m}=w.data
+   if((p[0]-m[0])*sin(a)+(p[1]-m[1])*Math.cos(a)>1.1)r.abrir=t
+  }
+ }
+ const liberar=r.abrir===undefined?1:(t-r.abrir)/.36
+ if(activa||liberar<1){
   r.mano.getWorldPosition(r.a)
+  if(!activa){
+   const desliza=suave((liberar-.62)/.38)
+   r.a.addScaledVector(r.delta.subVectors(r.b,r.a).normalize(),.093*desliza)
+   r.a.y-=.092*desliza
+  }
   const distancia=r.a.distanceTo(r.b)
-  const flecha=.032+.193*(1-suave((distancia-.81)/.62))+.092*(1-u)
+  const flecha=.032+.193*(1-suave((distancia-.81)/.62))+(activa?.092*(1-u):0)
   const pts=forma(r,piso,dt,flecha)
-  for(let i=0;i<cuerdas.length;i++)situar(cuerdas[i],pts[i],pts[i+1],r)
+  if(activa){
+   for(let i=0;i<cuerdas.length;i++)situar(cuerdas[i],pts[i],pts[i+1],r)
+  }else{
+   cuerdas[0].visible=false
+   for(let i=1;i<cuerdas.length;i++)situar(cuerdas[i],pts[i-1],pts[i+1===cuerdas.length?i+1:i],r)
+  }
   r.hasta.copy(r.a);r.boca.copy(r.b);r.flecha=flecha
   r.anclado=true;r.suelto=false
  }else{
@@ -333,5 +383,19 @@ export function actualizarRamal(s,w,piso) {
   if(dt>0)caer(r,dt,mula,piso)
   for(let i=1;i<cuerdas.length;i++)situar(cuerdas[i],r.actual[i-1],r.actual[i],r)
  }
- if(!mula.visible||s.view.shoulder)for(const c of cuerdas)c.visible=false
+ // Una pared puede obligar a ocultar la cofia. Si la mano ya queda
+ // fuera de cuadro, se sigue viendo la línea real desde la anilla de
+ // la mula hasta el borde. No mover el anclaje ni dibujar un cabo
+ // suspendido delante de la lente si aún se ve el lugar del puño.
+ let ocultar=!mula.visible
+ if(!ocultar&&s.view.shoulder){
+  if(!s.cam?.isPerspectiveCamera)ocultar=true
+  else{
+   const a=r.delta.copy(r.a).project(s.cam)
+   const limite=r.oculto?1.063:1.014
+   r.oculto=(activa||liberar<1)&&a.z>=-1&&a.z<=1&&max(Math.abs(a.x),Math.abs(a.y))<limite
+   ocultar=r.oculto
+  }
+ }else r.oculto=false
+ if(ocultar)for(const c of cuerdas)c.visible=false
 }

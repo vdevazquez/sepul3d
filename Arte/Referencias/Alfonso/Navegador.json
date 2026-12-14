@@ -1,0 +1,170 @@
+[
+ {
+  "fichero": "local",
+  "sha256": "2de7057e122a15cf536e1b639a11ea07757841d707ca855e988ff5d67c70b8fe",
+  "ancho": 1380,
+  "alto": 980,
+  "vistas": {
+   "Hastial": {
+    "ancho": 515.5,
+    "alto": 686.0,
+    "tamanos": [
+     [
+      780,
+      1038
+     ],
+     [
+      780,
+      1038
+     ]
+    ]
+   },
+   "Ruta": {
+    "ancho": 726.7,
+    "alto": 408.8,
+    "tamanos": [
+     [
+      1024,
+      576
+     ],
+     [
+      1024,
+      576
+     ]
+    ]
+   }
+  },
+  "archivos": [
+   "Comparar.html",
+   "Hastial_Antes.png",
+   "Hastial_Propuesta.png",
+   "Ruta_Antes.png",
+   "Ruta_Propuesta.png"
+  ],
+  "errores": []
+ },
+ {
+  "fichero": "local",
+  "sha256": "2de7057e122a15cf536e1b639a11ea07757841d707ca855e988ff5d67c70b8fe",
+  "ancho": 390,
+  "alto": 844,
+  "vistas": {
+   "Hastial": {
+    "ancho": 346.6,
+    "alto": 461.2,
+    "tamanos": [
+     [
+      780,
+      1038
+     ],
+     [
+      780,
+      1038
+     ]
+    ]
+   },
+   "Ruta": {
+    "ancho": 346.6,
+    "alto": 195.0,
+    "tamanos": [
+     [
+      1024,
+      576
+     ],
+     [
+      1024,
+      576
+     ]
+    ]
+   }
+  },
+  "archivos": [
+   "Comparar.html",
+   "Hastial_Antes.png",
+   "Hastial_Propuesta.png",
+   "Ruta_Antes.png",
+   "Ruta_Propuesta.png"
+  ],
+  "errores": []
+ },
+ {
+  "fichero": "autónomo",
+  "sha256": "9c905aaf22b42077192eb5f2b9c957182ac9bbc706d3c8d0c198d96b071f7db1",
+  "ancho": 1380,
+  "alto": 980,
+  "vistas": {
+   "Hastial": {
+    "ancho": 515.5,
+    "alto": 686.0,
+    "tamanos": [
+     [
+      780,
+      1038
+     ],
+     [
+      780,
+      1038
+     ]
+    ]
+   },
+   "Ruta": {
+    "ancho": 726.7,
+    "alto": 408.8,
+    "tamanos": [
+     [
+      1024,
+      576
+     ],
+     [
+      1024,
+      576
+     ]
+    ]
+   }
+  },
+  "archivos": [
+   "Alfonso.html"
+  ],
+  "errores": []
+ },
+ {
+  "fichero": "autónomo",
+  "sha256": "9c905aaf22b42077192eb5f2b9c957182ac9bbc706d3c8d0c198d96b071f7db1",
+  "ancho": 390,
+  "alto": 844,
+  "vistas": {
+   "Hastial": {
+    "ancho": 346.6,
+    "alto": 461.2,
+    "tamanos": [
+     [
+      780,
+      1038
+     ],
+     [
+      780,
+      1038
+     ]
+    ]
+   },
+   "Ruta": {
+    "ancho": 346.6,
+    "alto": 195.0,
+    "tamanos": [
+     [
+      1024,
+      576
+     ],
+     [
+      1024,
+      576
+     ]
+    ]
+   }
+  },
+  "archivos": [
+   "Alfonso.html"
+  ],
+  "errores": []
+ }
+]

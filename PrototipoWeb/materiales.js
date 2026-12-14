@@ -1,6 +1,11 @@
+import {superficieVilla} from './superficieVilla.js'
+import alzados from '../Arte/Villa/Exterior/Alzados.json' with {type:'json'}
+const nuevos=new Set(alzados.map(q=>q.lote))
 // Grano de acabado del ensayo. La lectura de juntas, huecos y materiales procede de cada glTF.
 // Las muestras de color son lineales, el tamaño del poro y la veta son aproximaciones.
 import * as T from 'three'
+import {sobreFachada} from '../Arte/Geometria/Castillo/Materiales/paramento.js'
+import {texturasLigeras} from './calidad.js'
 import {sobreMuro} from '../Arte/Geometria/Barbacana/Muro/paramento.js'
 import {mampuesto,paramento} from './paramentos.js'
 import {vidriera} from './vidrios.js'
@@ -60,7 +65,24 @@ export function superficie(m){
    rgb.setXYZ(i,rgb.getX(i)*k,rgb.getY(i)*k,rgb.getZ(i)*k)
  }
  rgb.needsUpdate=true;m.userData.ao=factor.length
- if(attr.uv&&['Piedra','Teja','Madera','Tela','Lona','Residuo de altura'].includes(kind)){
+ const fuera=nuevos.has(key.split(' · ')[1])
+ if(fuera&&['Adoquín de Campo','Patio del ábside','Firme claro','Parterre','Bordillo claro','Borde de cruz','Cruz de la plaza'].includes(kind)){
+   m.userData.fija='firme';m.castShadow=false
+   if(kind==='Cruz de la plaza'||kind==='Borde de cruz'||kind==='Bordillo claro'){
+      mat.polygonOffset=true;mat.polygonOffsetFactor=-1
+      mat.polygonOffsetUnits=kind==='Borde de cruz'?-4:-6
+      const [color,h]=detail('Piedra')
+      mat.map=color;mat.bumpMap=h;mat.bumpScale=.011
+      return
+   }
+ }
+ if(kind==='Seto'){
+   const [c,h]=detail('Piedra')
+   mat.map=c;mat.bumpMap=h;mat.bumpScale=.064;mat.roughness=.91
+   return
+ }
+ if(attr.uv&&sobreFachada(T,mat,texturasLigeras))return
+ if(!(fuera&&attr.uv&&superficieVilla(mat,kind))&&attr.uv&&['Piedra','Teja','Madera','Tela','Lona','Residuo de altura'].includes(kind)){
   const [col,h]=detail(kind)
   mat.map=col;mat.bumpMap=h;mat.bumpScale=kind==='Piedra'?.016:.006
   mat.roughness=kind==='Madera'?.71:.88
@@ -68,7 +90,7 @@ export function superficie(m){
  const roca=kind==='Mampostería'||kind==='Mampostería clara'
  if(roca&&attr.uv&&sobreMuro(T,mat))return
  if(roca&&attr.uv)mampuesto(mat,kind==='Mampostería clara')
- if(kind==='Piedra'||roca||kind==='Revoco')paramento(mat)
+ if(kind==='Piedra'||roca||kind==='Revoco'||kind.startsWith('Sillería'))paramento(mat,fuera)
  if(kind==='Cristal'&&!vidriera(m)){
   mat.roughness=.25
   // Reflexión difusa de cielo. Conserva el brillo diurno de la iluminación local.

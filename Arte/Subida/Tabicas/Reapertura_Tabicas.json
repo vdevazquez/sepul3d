@@ -1,0 +1,37 @@
+{
+ "blend": {
+  "sha256": "742fa4a772446326ed686b3594b0ed02394afd2e0df97b33bc6cf6f9bbe0fdb2",
+  "bytes": 3934477
+ },
+ "glb": {
+  "sha256": "f154490664a74084ddaec6436dd4a239d57dadfe90a9bcc8f42f417de088fdc0",
+  "bytes": 4172168
+ },
+ "version": "4.3.2",
+ "seleccion": [
+  "Tabicas · prueba"
+ ],
+ "comprobaciones": {
+  "Tabicas · prueba": {
+   "antes": {
+    "nombre": "Tabicas · prueba",
+    "vertices": 2647,
+    "triangulos": 5222,
+    "uv": 1,
+    "color": 0,
+    "normal_mala": 0
+   },
+   "reimportado": {
+    "nombre": "Tabicas · prueba",
+    "vertices": 15208,
+    "triangulos": 5222,
+    "uv": 1,
+    "color": 0,
+    "normal_mala": 0
+   },
+   "maximo_m": 0.0
+  }
+ },
+ "primitivas": 2,
+ "texturas": 2
+}

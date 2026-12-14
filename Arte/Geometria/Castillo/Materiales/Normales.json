@@ -1,0 +1,34 @@
+{
+  "metodo": "L8 lineal. Diferencias centrales por metro horizontal y vertical. Normal de tangente normalizada, XY redondeados al entero más próximo sobre 255 y Z positiva reconstruida. Error angular en P50, P99, P99,9 y máximo. Verifica los datos en CPU antes de la compresión o el sombreado de cada motor.",
+  "script": "c82555413862f2a29584db7ec8350de1eb3b08c8f5fe3dd3cad58fef402d011f",
+  "mapas": {
+    "Regidor": {
+      "altura": "a214a86d617dcd3e9d462bbf3e75b1a06c2fc43afe49dd32f6581100adfcc676",
+      "ficha": "39b6dcd0bb2f14258ee9628a631fe70e8eb955046184634fbc782834c4bc7de7",
+      "muestras": 1048576,
+      "z_minima": 0.6358324,
+      "z_reconstruida_minima": 0.6314456,
+      "z_nula": 0,
+      "error_grados": [
+        0.1803697,
+        0.3036206,
+        0.3197488,
+        0.435544
+      ]
+    },
+    "Torreones": {
+      "altura": "e0848a032b10335c8f5c8618295f013f120f01fbc03d71fc35fef71e9b96e229",
+      "ficha": "0b2521741b5642ee28137d698fc4f0933bf65fb5e8990066afa96ad123b23a57",
+      "muestras": 1048576,
+      "z_minima": 0.1631294,
+      "z_reconstruida_minima": 0.1499968,
+      "z_nula": 0,
+      "error_grados": [
+        0.2136324,
+        0.668287,
+        0.9442007,
+        1.7851593
+      ]
+    }
+  }
+}

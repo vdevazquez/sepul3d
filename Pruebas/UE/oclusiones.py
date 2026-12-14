@@ -23,14 +23,15 @@ def huella(path):return hashlib.sha256(path.read_bytes()).hexdigest()
 
 def describir():
     estudios=leer(datos/'Ensayos.json')
-    nombres={0:'Sin contacto',1:'Terreno'}
+    nombres={0:'Sin contacto',1:'Terreno',2090:'Huellas de El Salvador',2091:'Tabicas de El Salvador'}
     zonas={
         'Borde':'Talud de Barbacana','Pie0584':'Rasante de 0584','Pie0530B':'Rasante de 0530',
         'Desembarco':'Desembarco de El Salvador','Pie0817':'Rasante de 0817',
         'PiePretil':'Rasante del pretil','Pie0551':'Rasante del Ayuntamiento',
         'Perfil_2':'Lateral de El Salvador','Pie0583':'Rasante de 0583','Pie0591':'Pie de la jamba del Azogue',
         'PieFueros':'Calle de los Fueros','Rasante_estudio':'Acceso este de El Salvador',
-        'Encaje_estudio':'Pie del acceso este'}
+        'Encaje_estudio':'Pie del acceso este','Pie0571':'Pie de Fernán González 12',
+        'Pie0556':'Acceso del Vado 0556','Pie0762':'Rasante de España 18'}
     superficies={}
     materiales={}
     numero=10000
@@ -50,20 +51,22 @@ def describir():
         for _ in f['materiales']:
             familia=f['elementos'][0].get('uv',{}).get('material')
             marca={'M_Adoquin_Losa':9,'M_Adoquin_Azogue':10,'M_Adoquin_Plaza':11}.get(familia,0)
-            materiales[numero]={'P01':2,'P05':3,'T01':4,'ES01':7,'J01':8,'LF02':12,'BA02':12,'BA01':13}.get(pano,marca)
+            materiales[numero]={'P01':2,'P05':3,'T01':4,'ES01':7,'J01':8,'LF02':12,'BA02':12,'BA01':13,'T02':14}.get(pano,marca)
             superficies[numero]=codigo
             numero+=1
     equivalencias={
         'Fondo':'Cubiertas al sur','Ladera':'Ladera de Los Fueros','Levante':'Apoyo oriental del pórtico',
         'Casco_2025':'Cubiertas de 2025','Trigo':'Casa consistorial','Norte':'Frente norte',
-        'Carcel':'Antigua cárcel','Castillo':'Castillo','Salvador':'El Salvador','Teatro':'Teatro Bretón',
+        'Carcel':'Antigua cárcel','Castillo':'Castillo','Salvador_H06':'El Salvador','Teatro':'Teatro Bretón',
         'Museo':'Museo de los Fueros','Santos':'Santos Justo y Pastor','Fernan':'Fernán González',
+        'Fernan12':'Fernán González 12','Cubierta571':'Cubierta de Fernán González 12',
         'Oeste':'Trigo · oeste','Sur':'Trigo · sur','Codo':'Codo de la Subida','Sur24':'España 20 a 24',
         'Esquina25':'España 25 / Trigo 8','Copas':'Copas de 2023','Vehiculos':'Vehículos de 2023','Azogue':'Puerta del Azogue',
         'Plaza821':'Frente 0821','Plaza834':'Frente 0834','Cruce':'Cruce de Santos',
         'Remate':'Remate 0585','Terraza':'Terraza en Barbacana','Soportales':'Soportales de España',
         'Moviles':'Mobiliario de las plazas','Encuentro':'Encuentro de Trigo 7 y 8',
         'Fueros':'Calle de los Fueros','Merlones':'Remate alto de Barbacana','Cierre':'Tapia de El Salvador','Ramaje_UE':'Ramaje de la Subida · 2025',
+        'RamajeMargen_UE':'Copas del último tramo · 2025','Margen':'Murete de la Subida','Curva':'Pretil de Alfonso VI','Peana':'Peana de Alfonso VI',
         'Este9':'España 9','Este11':'España 11','Pretil':'Pretil de El Salvador',
         'Ala537':'Fernán González 4','Eulogio':'Plaza de Eulogio Horcajo','Fernan5':'Fernán González 5'
     }
@@ -72,6 +75,13 @@ def describir():
         clave=Path(f['archivo']).stem.removesuffix('_ensayo')
         nombres[5000+f['parte']]=equivalencias.get(clave,'España '+clave[3:] if clave.startswith('Sur') else clave)
         for nombre in f['materiales']:
+            if nombre in ('Sillería · Regidor','Mampostería · Castillo'):
+                assert f['parte']==540
+                regidor=nombre=='Sillería · Regidor'
+                clave_pano=(45000 if regidor else 46000)+f['parte']
+                superficies[clave_pano]=5000+f['parte']
+                materiales[clave_pano]=15 if regidor else 16
+                continue
             piedra=nombre.split(' · ')[0]
             if piedra not in ('Mampostería','Mampostería clara'):continue
             base=30000 if piedra=='Mampostería clara' else 35000
@@ -121,6 +131,29 @@ def producir(archivo):
     fichas=[]
     controles=[]
     opticas=leer(raiz/'Arte/Geometria/Opticas.json')
+    puntos={m['camara'].split()[0]:m for m in leer(raiz/'Arte/Geometria/control_montaje.json')['composiciones']}
+    # Blender comprueba el primer triángulo incluso cuando el material
+    # tiene alfa cero. Guardar ambos contactos y contrastar el hueco con
+    # la máscara de la hoja antes de usar la lectura sin ese triángulo.
+    f_frondas=raiz/'Arte/Geometria/Portales/Revision/Frondas.json'
+    f_alfa=raiz/'Arte/Subida/Ladera/Eje_copas.json'
+    frondas=leer(f_frondas)
+    alfa=leer(f_alfa)
+    assert huella(raiz/'Arte/Geometria/Opticas.json')==frondas['sha256']['Opticas.json']
+    for clave in ('C105','C106'):
+        ficha=frondas['camaras'][clave]
+        assert alfa[clave]==[] and ficha['completo']==ficha['sin_hojas']
+    hojarasca=frondas['camaras']['C107']
+    hoja=hojarasca['completo']
+    assert len(alfa['C107'])==1
+    calado=alfa['C107'][0]
+    assert hoja['objeto']==calado['coleccion']+' · '+calado['malla']=='Ramaje · Follaje'
+    assert hoja['indice']==calado['cara']==722
+    assert abs(hoja['distancia_m']-calado['distancia'])<.00001
+    assert math.dist(hoja['impacto_m'],calado['punto'])<.00001
+    assert not calado['visible'] and calado['alfa']==0.
+    assert hojarasca['sin_hojas']['objeto']=='Ensayo · Eulogio_ensayo · Piedra'
+    ejes=[]
     errores_ojo=[]
     errores_frente=[]
     comprobacion_este=[]
@@ -135,9 +168,12 @@ def producir(archivo):
     controles_vuelo={16:(160,90,'Plaza de Eulogio Horcajo','Ramaje de la Subida · 2025','Ramaje de la Subida · 2025'),
                      30:(178,128,'España 19','España 19','Vehículos de 2023'),
                      82:(100,47,'Pavimento P05','Pavimento P05','Vehículos de 2023'),
-                     83:(78,19,'El Salvador','Ramaje de la Subida · 2025','Ramaje de la Subida · 2025')}
+                     83:(78,19,'El Salvador','Ramaje de la Subida · 2025','Ramaje de la Subida · 2025'),
+                     105:(197,31,'El Salvador','Copas del último tramo · 2025','Copas del último tramo · 2025'),
+                     106:(225,38,'El Salvador','Copas del último tramo · 2025','Copas del último tramo · 2025'),
+                     107:(187,36,'Sin contacto','Copas del último tramo · 2025','Copas del último tramo · 2025')}
     pruebas={
-        1:[(104,153,9,'Pavimento T02')],
+        1:[(104,153,14,'Pavimento T02')],
         2:[(44,160,9,'Pavimento LF01'),(72,140,12,'Tono de la calzada LF02')],
         29:[(203,168,0,'Cubiertas al sur')],
         3:[(133,157,9,'Pavimento P02')],
@@ -149,14 +185,14 @@ def producir(archivo):
         13:[(136,153,7,'Pavimento ES01')],16:[(204,152,7,'Pavimento ES01')],
         47:[(126,150,7,'Pavimento ES01')],
         23:[(67,94,6,'Talud de Barbacana'),(113,17,6,'Talud de Barbacana')],
-        71:[(57,57,1,'Castillo')],
+        71:[(57,57,16,'Castillo')],
         75:[(144,134,4,'Pavimento T01')],
         77:[(143,62,1,'Fernán González 4')],
         81:[(267,131,2,'Pavimento P01')],
         82:[(82,120,3,'Pavimento P05')],
         83:[(33,63,0,'Tapia de El Salvador'),(180,31,0,'Codo de la Subida'),
             (78,19,0,'Ramaje de la Subida · 2025'),(180,131,7,'Pavimento ES01')],
-        84:[(99,66,5,'Castillo'),(21,84,5,'Encuentro de Trigo 7 y 8'),(117,16,1,'Castillo')],
+        84:[(99,66,5,'Castillo'),(21,84,5,'Encuentro de Trigo 7 y 8'),(117,16,16,'Castillo')],
         85:[(209,83,5,'Antigua cárcel')],
         86:[(16,35,6,'Talud de Barbacana'),(138,26,6,'Remate alto de Barbacana')],
         87:[(271,159,11,'Pavimento A02')],
@@ -166,12 +202,73 @@ def producir(archivo):
         91:[(84,106,5,'Ladera de Los Fueros')],
         92:[(275,63,0,'Bajada'),(184,130,5,'Ladera de Los Fueros')],
         93:[(176,164,0,'Apoyo oriental del pórtico'),(24,166,0,'Pretil de El Salvador'),
-            (236,177,0,'Acceso este de El Salvador'),(202,85,0,'El Salvador')]}
-    nombres_acabado=['','Junta profunda','Adoquín P01','Adoquín P05','Losas T01','Junta enrasada','Muralla de Barbacana','Canal de la Subida','Suelo de jardín','Losa clara','Adoquín del Azogue','Adoquín regular','Tono intermedio','Asfalto']
+            (236,177,0,'Acceso este de El Salvador'),(202,85,0,'El Salvador')],
+        94:[(145,29,0,'Cubierta de Fernán González 12'),(205,94,0,'Fernán González 12'),
+            (57,147,1,'Fernán González 12')],
+        95:[(242,64,0,'Alfonso'),(141,132,0,'Acceso del Vado 0556')],
+        96:[(24,72,0,'El Salvador')],
+        97:[(284,49,0,'Fernán González 12'),(159,108,1,'Fernán González 12')],
+        98:[(101,148,1,'Fernán González 12'),(156,171,0,'Pie de Fernán González 12')],
+        99:[(146,25,5,'Alfonso'),(141,23,0,'Alfonso'),(20,54,0,'Puerta del Azogue')],
+        100:[(153,56,0,'Castillo'),(168,60,16,'Castillo'),(123,106,5,'Castillo'),
+             (162,150,9,'Pavimento P02'),(184,161,0,'Mobiliario de las plazas')],
+        101:[(141,51,0,'Castillo'),(148,59,16,'Castillo'),(121,103,5,'Castillo'),(184,159,2,'Pavimento P01')],
+        102:[(149,47,0,'Castillo'),(163,57,16,'Castillo'),(117,104,5,'Castillo'),(220,112,0,'Barbacana')],
+        103:[(160,90,5,'Pretil de Alfonso VI'),(121,102,5,'Pretil de Alfonso VI'),(178,130,0,'Terreno')],
+        104:[(160,119,0,'Peana de Alfonso VI'),(150,41,0,'Santos Justo y Pastor'),
+             (46,33,0,'Puerta del Azogue'),(23,93,11,'Pavimento A02')],
+        105:[(116,133,7,'Pavimento ES01'),(197,31,0,'Copas del último tramo · 2025'),
+             (255,139,0,'Murete de la Subida'),(164,37,0,'El Salvador'),(102,151,0,'Tabicas de El Salvador')],
+        106:[(160,90,7,'Pavimento ES01'),(225,38,0,'Copas del último tramo · 2025'),
+             (272,152,0,'Murete de la Subida'),(184,91,0,'Desembarco de El Salvador')],
+        107:[(160,90,0,'Plaza de Eulogio Horcajo'),(159,90,0,'Ramaje de la Subida · 2025'),
+             (187,36,0,'Copas del último tramo · 2025'),(202,151,7,'Pavimento ES01'),
+             (88,155,0,'Murete de la Subida')],
+        108:[(129,99,15,'Castillo'),(160,90,0,'Castillo'),(206,174,9,'Pavimento P02')],
+        109:[(160,90,0,'Castillo'),(94,45,5,'Castillo')],
+        110:[(160,90,14,'Pavimento T02')],
+        111:[(160,90,13,'Calzada de Barbacana BA01')],
+        112:[(160,90,13,'Calzada de Barbacana BA01')],
+        113:[(160,90,13,'Calzada de Barbacana BA01')],
+        114:[(160,90,0,'España 18')]}
+    nombres_acabado=['','Junta profunda','Adoquín P01','Adoquín P05','Losas T01','Junta enrasada','Muralla de Barbacana','Canal de la Subida','Suelo de jardín','Losa clara','Adoquín del Azogue','Adoquín regular','Tono intermedio','Adoquín de Barbacana','Losas de la Cárcel','Sillería del Regidor','Torreones del Castillo']
     prismas=leer(raiz/'Arte/Subida/Frentes/Bordes/prismas_cierre.json')
+    referencias_muro={
+        'Pretil de Alfonso VI':leer(raiz/'Arte/Referencias/mobiliario_curva.json'),
+        'Peana de Alfonso VI':leer(raiz/'Arte/Referencias/mobiliario_peana.json'),
+        'Murete de la Subida':leer(raiz/'Arte/Subida/Ladera/prismas_ladera.json')}
+    control_muro={103:('Pretil de Alfonso VI',14),104:('Peana de Alfonso VI',1),
+                  105:('Murete de la Subida',19),106:('Murete de la Subida',7),
+                  107:('Murete de la Subida',32)}
+    bordes=[]
     with archivo.open('rb') as f:
         for v in camaras:
-            i,norte,este,z,rumbo,pitch,hfov,vfov=struct.unpack('<i7d',f.read(60))
+            (i,pieza,dist_eje,pieza_sin,dist_sin,pieza_equiv,dist_equiv,
+             norte,este,z,rumbo,pitch,hfov,vfov)=struct.unpack('<iHdHdHd7d',f.read(90))
+            if i>=18:
+                centro_eje=nombre(superficies.get(pieza,pieza),tabla)
+                ref=puntos[v['id']]
+                separacion=abs(dist_eje-ref['distancia_optica_m'])
+                # El visor conserva la primera intersección real de cada versión.
+                # La tercera medida aísla las vistas de firme con otra elevación
+                # gráfica. No desplaza ninguna cara de juego ni de colisión.
+                ajuste=3.5 if i in (83,105,106) else -6. if i in (75,81,82,110,111,112,113) else 0.
+                control=ref['distancia_optica_m']
+                if i==107:
+                    assert ref['primer_impacto']==hoja['objeto'] and abs(hoja['distancia_m']-control)<.0006
+                    assert centro_eje=='Plaza de Eulogio Horcajo'
+                    control=hojarasca['sin_hojas']['distancia_m']
+                ejes.append(dict(camara=v['id'],superficie=centro_eje,distancia_m=round(dist_eje,7),
+                      impacto_blender=ref['primer_impacto'],distancia_blender_m=ref['distancia_optica_m'],
+                      desviacion_mm=round(separacion*1000,4),
+                      sin_vegetacion=nombre(superficies.get(pieza_sin,pieza_sin),tabla),distancia_sin_m=round(dist_sin,7),
+                      correccion_vertical_de_control_mm=ajuste,distancia_misma_lamina_m=round(dist_equiv,7),
+                      distancia_comparable_blender_m=round(control,7),
+                      desviacion_misma_lamina_mm=round(1000*abs(dist_equiv-control),4)))
+                if i==107:
+                    ejes[-1].update(hoja=calado,control_sin_hojas=hojarasca['sin_hojas'])
+                assert abs(dist_equiv-control)<.0006,ejes[-1]
+                assert pieza_sin==pieza_equiv
             assert v['id']==f'C{i:02d}'
             assert math.dist((este*.01,norte*.01),v['p'])<.00001
             assert abs(math.degrees(2*math.atan(18/v['focal']))-hfov)<1.e-5
@@ -194,7 +291,7 @@ def producir(archivo):
                     if (codigo,prof)==origen[indice]:continue
                     id_base,prof_base=b[indice]
                     if variante==0:
-                        assert id_base in (7004,7009) and (prof==0 or prof>=prof_base)
+                        assert id_base in (7004,7009,7010) and (prof==0 or prof>=prof_base)
                     else:
                         assert codigo==7005 and prof and (prof_base==0 or prof_base>=prof)
                     cambios.append((indice,superficies.get(codigo,codigo),prof,materiales.get(codigo,0)))
@@ -234,6 +331,24 @@ def producir(archivo):
                     comprobacion_este.append((error,indice))
                 assert len(comprobacion_este)>4000 and max(comprobacion_este)[0]<.008
                 assert len({k for _,k in comprobacion_este})==6
+            if i in control_muro:
+                titulo,n_prismas=control_muro[i]
+                piezas=referencias_muro[titulo]
+                ident=next(c for c,nombre0 in tabla.items() if nombre0==titulo)
+                rayos=[]
+                for pos,(codigo,cm) in enumerate(b):
+                    if codigo!=ident:continue
+                    assert cm>0
+                    q=retroproyectar(pos%w,pos//w,cm)
+                    error,indice=min((distancia_al_prisma(*q,a),k) for k,a in enumerate(piezas))
+                    rayos.append((error,indice,pos%w,pos//w))
+                assert len(rayos)>2000 and max(rayos)[0]<.006
+                visibles=sorted({indice+1 for _,indice,_,_ in rayos})
+                assert len(visibles)==n_prismas
+                error,indice,x,y=max(rayos)
+                bordes.append(dict(camara=v['id'],superficie=titulo,muestras=len(rayos),
+                                   prismas_visibles=visibles,maxima_salida_del_volumen_mm=round(1000*error,4),
+                                   muestra_extrema=[x,y],prisma_mas_cercano=indice+1))
             for x,y,tipo,etiqueta in pruebas.get(i,[]):
                 j0=y*w+x
                 codigo,cm=b[j0]
@@ -294,7 +409,7 @@ def producir(archivo):
             pierde=sum(not db and da>0 for (_,da),(_,db) in zip(a,b))
             perfil=porcentaje(aparece+pierde)
             dif=porcentaje(antes+despues)
-            lotes=sorted(((r,m) for m,r in cantidades.items() if m>=5000 and m not in (7004,7009)),reverse=True)
+            lotes=sorted(((r,m) for m,r in cantidades.items() if m>=5000 and m not in (7004,7009,7010)),reverse=True)
             mayor=lotes[0] if lotes else (0,0)
             filas.append(dict(id=v['id'],nombre=v['nombre'],este_m=round(437250+este*.01,4),norte_m=round(4572050+norte*.01,4),
                 cota_ojo_m=round(900+z*.01,4),focal_mm=v['focal'],sensor_horizontal_mm=36,
@@ -303,14 +418,15 @@ def producir(archivo):
                 muestra_160_90_A=nombre(c[0],tabla),profundidad_A_m=c[1]/100 if c[1] else '',
                 muestra_160_90_B=nombre(k[0],tabla),profundidad_B_m=k[1]/100 if k[1] else '',
                 B_principal_arquitectura=nombre(mayor[1],tabla),B_arquitectura_principal_pct=porcentaje(mayor[0]),
-                B_copas_pct=porcentaje(cantidades[7004]+cantidades[7009]),B_apoyos_pct=porcentaje(cierres),
-                B_ramaje_pct=porcentaje(cantidades[7009]),B2_vehiculos_pct=porcentaje(len(alternativas[1])),
+                B_copas_pct=porcentaje(cantidades[7004]+cantidades[7009]+cantidades[7010]),B_apoyos_pct=porcentaje(cierres),
+                B_ramaje_pct=porcentaje(cantidades[7009]+cantidades[7010]),B2_vehiculos_pct=porcentaje(len(alternativas[1])),
                 B_sin_contacto_pct=porcentaje(cantidades[0]),B_aparece_pct=porcentaje(aparece),B_desaparece_pct=porcentaje(pierde),
                 B_mas_cerca_050_pct=porcentaje(antes),B_mas_lejos_050_pct=porcentaje(despues),
                 cambio_total_pct=porcentaje(antes+despues+aparece+pierde),
                 B_caliza=estadistica[1],B_enrasada=estadistica[5],B_P01=estadistica[2],
                 B_P05=estadistica[3],B_T01=estadistica[4],B_muralla=estadistica[6],
-                B_ES01=estadistica[7],B_J01=estadistica[8],B_tono=estadistica[12],B_asfalto=estadistica[13]))
+                B_ES01=estadistica[7],B_J01=estadistica[8],B_tono=estadistica[12],B_BA01=estadistica[13],
+                B_T02=estadistica[14],B_silleria=estadistica[15],B_torreones=estadistica[16]))
             fichas[-1].update(cambio=dif,silueta=perfil,base=porcentaje(cierres))
             if i<=16:
                 controles.append((v['id'],z*.01))
@@ -318,7 +434,7 @@ def producir(archivo):
     assert len(vuelos)==len(controles_vuelo) and min(total_cambios)>0
     print(f'83 OK  P · {2*n*len(fichas)} muestras adicionales de profundidad. '
           f'Al ocultar la vegetación cambian {total_cambios[0]} y al añadir los vehículos {total_cambios[1]}. '
-          'C16, C30, C82 y C83 cotejadas con las tres combinaciones.')
+          'C16, C30, C82, C83 y C105 a C107 cotejadas con las tres combinaciones.')
     with (raiz/'Arte/Geometria/Camaras.csv').open(encoding='utf-8-sig',newline='') as f:
         referencias=list(csv.DictReader(f,delimiter=';'))
     desviaciones=[abs(z-float(p['Z'])) for (id,z),p in zip(controles,referencias)]
@@ -346,6 +462,37 @@ def producir(archivo):
     for id,parte in [('C90','0489'),('C91','0490'),('C92','0490')]:
         assert centros[id]==('Parte '+parte,'Ladera de Los Fueros')
     assert centros['C93']==('Parte 0396','El Salvador')
+    assert centros['C94']==('Parte 0571','Fernán González 12')
+    assert centros['C95']==('Parte 0556','Alfonso')
+    assert centros['C96']==('Parte 0396','El Salvador')
+    assert centros['C97']==('Pie de Fernán González 12','Fernán González 12')
+    assert centros['C98']==('Pie de Fernán González 12','Pie de Fernán González 12')
+    assert centros['C99']==('Parte 0556','Alfonso')
+    assert all(centros[k]==('Sin contacto','Castillo') for k in ('C100','C101','C102'))
+    assert centros['C103']==('Terreno','Pretil de Alfonso VI')
+    assert centros['C104']==('Terreno','Terreno')
+    assert centros['C105']==('Lateral de El Salvador','Pavimento ES01')
+    assert centros['C106']==('Desembarco de El Salvador','Pavimento ES01')
+    assert centros['C107']==('Parte 0507','Plaza de Eulogio Horcajo')
+    assert centros['C108']==('Parte 0540','Castillo')
+    assert centros['C109']==('Parte 0542','Castillo')
+    assert centros['C110']==('Terreno','Pavimento T02')
+    for i in range(111,114): assert centros[f'C{i}']==('Terreno','Calzada de Barbacana BA01')
+    assert centros['C114']==('Parte 0759','España 18')
+    print("150 OK  C110 a C113 · T02 y Barbacana. C114 · bajo el soporte de España 18.")
+    assert [q['camara'] for q in ejes if q['superficie']!=q['sin_vegetacion']]==['C19']
+    assert [q['camara'] for q in ejes if q['desviacion_mm']>.6]==['C19','C75','C81','C82','C83','C105','C106','C107','C110','C111','C112','C113']
+    assert len(ejes)==len(camaras)-16
+    max_error=max(q['desviacion_misma_lamina_mm'] for q in ejes)
+    assert max_error<.6,max_error
+    print(f'137 OK  {len(ejes)} ejes de Blender frente al cliente. C19 con copas, C107 entre las frondas y diez vistas de firmes con cota de presentación distinta. '
+          f'Al aislar estas diferencias la mayor desviación axial es {max_error:.4f} mm.')
+    print('138 OK  C99, hastial de Alfonso VI. C100 a C102, frente del Reloj desde tres posiciones de la plaza.')
+    assert len(bordes)==5
+    print(f'140 OK  C103 a C107 · {sum(q["muestras"] for q in bordes)} reproyecciones sobre el pretil, la peana '
+          f'y el murete. Salida máxima del volumen {max(q["maxima_salida_del_volumen_mm"] for q in bordes)} mm.')
+    print('141 OK  C107 · Cara 722 con alfa cero. Eulogio a 32,928 m. C108 y C109 · portada y placa del Castillo.')
+    print('131 OK  C94 a C98. Centros y diez muestras de Fernán González 12, Vado, El Salvador y tres rasantes.')
     print(f'121 OK  C90 a C92 · Ladera. C93 · {len(comprobacion_este)} muestras del acceso este '
           f'contra los 6 prismas. Máximo {max(comprobacion_este)[0]*1000:.3f} mm fuera del volumen.')
     assert centros['C86']==('Talud de Barbacana','Talud de Barbacana')
@@ -361,9 +508,11 @@ def producir(archivo):
     salida.writerows(filas)
     digest={f:huella(datos/f) for f in ('Maqueta.spl','Ensayos.spl','Suelo2025.spl','Borde.spl','Camaras.spl','mobiliario_lotes.json','Recorte.spl','Sustituidas.json')}
     info=dict(vistas=len(fichas),ancho=w,alto=h,muestras=2*n*len(fichas),sha256=digest,
-              muestras_adicionales=2*n*len(fichas),comprobaciones_vuelo=vuelos,
+              cotejo_hojas_sha256={p.name:huella(p) for p in (f_frondas,f_alfa)},
+              ejes=ejes,muestras_adicionales=2*n*len(fichas),comprobaciones_vuelo=vuelos,
               cambios_al_ocultar_vegetacion=total_cambios[0],cambios_al_anadir_coches=total_cambios[1],
               comprobaciones_plaza=detalle,comprobaciones_tapia=giro,comprobaciones_acabados=paños,
+              comprobaciones_muretes=bordes,
               maxima_diferencia_ojos_c01_c16_blender_m=round(max(desviaciones),7),
               maxima_diferencia_xyz_blender_mm=round(max(errores_ojo)*1000,6),
               maxima_diferencia_eje_blender_grados=round(max(errores_frente),7),
@@ -371,7 +520,7 @@ def producir(archivo):
                                por_prisma=[sum(i==k for _,i in comprobacion_este) for k in range(len(apoyos_este))]),
               metodo='Comparación catastral A y estudios B a igual cota de rasante 2025 y ojo a 1,65 m. Sensor 36 mm. Caras opacas por ambas caras, centro de celda, umbral >0,5 m de cambio axial o contacto que aparece o desaparece. Intervalo de registro 0,04 a 655,35 m, se satura la profundidad en el límite superior. Se identifican los sectores con mapas de piedra y pavimento. Sin render, evaluación de materiales, personajes ni aceptación topográfica.')
     html=(destino/'visibilidad.plantilla').read_text(encoding='utf-8')
-    data=json.dumps(dict(tabla=tabla,fichas=fichas),ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
+    data=json.dumps(dict(tabla=tabla,fichas=fichas,ejes=ejes),ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
     html=html.replace('/*RESULTADOS*/',data)
     for nombre_archivo,contenido in [('Visibilidad.csv',stream.getvalue()),('Visibilidad.json',json.dumps(info,ensure_ascii=False,indent=2)),('Visibilidad.html',html)]:
         path=destino/nombre_archivo

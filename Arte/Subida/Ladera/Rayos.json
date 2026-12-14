@@ -1,0 +1,3713 @@
+{
+ "procedencia": "Obra derivada de LiDAR-PNOA-cob3 2022–2025 y LiDAR-PNOA-cob2 2017, CC BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es.",
+ "ramaje": "c6bcb3f5307e03c63dae8e3c3545a2487bf84fb575d7f7f2703dc8d8b5025cc4",
+ "margen": "dbd8ad3c9767a36fd407bad5d905019dde36e8e0fd06c2999adb1b3dfd3c631b",
+ "modulo": "bc6309c3e30e8d83e3e290b57c6db9f2729926f12083ccd4ed26971d8eff3020",
+ "precision": "Proyección del mismo primer retorno a partir de la mediana de la dirección de pulso. Sin simular diámetro o energía. Píxel más próximo del calado. Sonda a tres niveles adicionales de la persona y en las seis direcciones ortogonales alrededor de la lente a diez centímetros.",
+ "0": {
+  "caras": 59764,
+  "hojas": {
+   "vertices": 51660,
+   "entre_fachadas": 0,
+   "en_calzada": [
+    2.318,
+    2.612,
+    5.027,
+    6.84,
+    7.961
+   ],
+   "sobre_pretil": null,
+   "sobre_jardin": [
+    2.318,
+    2.446,
+    2.681,
+    3.049,
+    3.621
+   ],
+   "sobre_eje": [
+    2.414,
+    2.468,
+    3.694,
+    4.437,
+    4.614
+   ]
+  },
+  "madera": {
+   "vertices": 9064,
+   "entre_fachadas": 0,
+   "en_calzada": [
+    2.479,
+    2.674,
+    4.978,
+    6.762,
+    7.628
+   ],
+   "sobre_pretil": null,
+   "sobre_jardin": [
+    2.425,
+    2.435,
+    2.741,
+    3.01,
+    3.017
+   ],
+   "sobre_eje": [
+    2.491,
+    2.492,
+    2.499,
+    2.506,
+    2.506
+   ]
+  },
+  "porosidad": {
+   "pendiente": {
+    "pares": 1046,
+    "dx": [
+     -0.088,
+     -0.088,
+     -0.088,
+     -0.087,
+     -0.087
+    ],
+    "dy": [
+     0.248,
+     0.249,
+     0.255,
+     0.259,
+     0.261
+    ]
+   },
+   "conjunto": {
+    "rayos": 1269,
+    "positivos": 1058,
+    "con_contacto": 999,
+    "ambos": 962,
+    "huecos_observados_pct": 16.627,
+    "huecos_modelo_pct": 21.277,
+    "interseccion_union_pct": 87.854,
+    "dz": [
+     -5.673,
+     -1.086,
+     -0.112,
+     1.249,
+     6.658
+    ]
+   },
+   "sectores": {
+    "I72": {
+     "rayos": 351,
+     "positivos": 322,
+     "con_contacto": 319,
+     "ambos": 310,
+     "huecos_observados_pct": 8.262,
+     "huecos_modelo_pct": 9.117,
+     "interseccion_union_pct": 93.656,
+     "dz": [
+      -3.072,
+      -0.681,
+      -0.097,
+      1.434,
+      6.658
+     ]
+    },
+    "I79": {
+     "rayos": 155,
+     "positivos": 146,
+     "con_contacto": 137,
+     "ambos": 133,
+     "huecos_observados_pct": 5.806,
+     "huecos_modelo_pct": 11.613,
+     "interseccion_union_pct": 88.667,
+     "dz": [
+      -5.673,
+      -1.816,
+      -0.113,
+      1.703,
+      5.782
+     ]
+    },
+    "I84": {
+     "rayos": 203,
+     "positivos": 184,
+     "con_contacto": 169,
+     "ambos": 164,
+     "huecos_observados_pct": 9.36,
+     "huecos_modelo_pct": 16.749,
+     "interseccion_union_pct": 86.772,
+     "dz": [
+      -4.952,
+      -1.068,
+      -0.108,
+      0.621,
+      3.824
+     ]
+    },
+    "D74": {
+     "rayos": 86,
+     "positivos": 43,
+     "con_contacto": 25,
+     "ambos": 21,
+     "huecos_observados_pct": 50.0,
+     "huecos_modelo_pct": 70.93,
+     "interseccion_union_pct": 44.681,
+     "dz": [
+      -0.424,
+      -0.4,
+      -0.113,
+      0.708,
+      0.914
+     ]
+    },
+    "D81": {
+     "rayos": 152,
+     "positivos": 134,
+     "con_contacto": 126,
+     "ambos": 120,
+     "huecos_observados_pct": 11.842,
+     "huecos_modelo_pct": 17.105,
+     "interseccion_union_pct": 85.714,
+     "dz": [
+      -2.145,
+      -1.169,
+      -0.134,
+      1.042,
+      3.257
+     ]
+    },
+    "D86": {
+     "rayos": 150,
+     "positivos": 138,
+     "con_contacto": 131,
+     "ambos": 130,
+     "huecos_observados_pct": 8.0,
+     "huecos_modelo_pct": 12.667,
+     "interseccion_union_pct": 93.525,
+     "dz": [
+      -2.823,
+      -0.85,
+      -0.126,
+      1.009,
+      2.055
+     ]
+    },
+    "D90": {
+     "rayos": 108,
+     "positivos": 91,
+     "con_contacto": 87,
+     "ambos": 84,
+     "huecos_observados_pct": 15.741,
+     "huecos_modelo_pct": 19.444,
+     "interseccion_union_pct": 89.362,
+     "dz": [
+      -1.794,
+      -0.407,
+      -0.109,
+      0.89,
+      1.48
+     ]
+    }
+   }
+  },
+  "Camaras_muro": {
+   "total": {
+    "poses": 35492,
+    "actor_visible": 27823,
+    "foliage_ante_actor": 1084,
+    "entre_actor_y_lente": 1084,
+    "madera_ante_lente": 35,
+    "cuerpo_oculto_parcial": 1494,
+    "murete": 0,
+    "cerca_lente": 352,
+    "entre_fotogramas": 81
+   },
+   "por_caso": {
+    "0": {
+     "poses": 1122,
+     "actor_visible": 1122,
+     "foliage_ante_actor": 3,
+     "entre_actor_y_lente": 3,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 11,
+     "murete": 0,
+     "cerca_lente": 9,
+     "entre_fotogramas": 0
+    },
+    "1": {
+     "poses": 1122,
+     "actor_visible": 1122,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "2": {
+     "poses": 1122,
+     "actor_visible": 1122,
+     "foliage_ante_actor": 8,
+     "entre_actor_y_lente": 8,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 18,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "3": {
+     "poses": 1122,
+     "actor_visible": 1122,
+     "foliage_ante_actor": 10,
+     "entre_actor_y_lente": 10,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 21,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "4": {
+     "poses": 1122,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "5": {
+     "poses": 1122,
+     "actor_visible": 1122,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "6": {
+     "poses": 1122,
+     "actor_visible": 1122,
+     "foliage_ante_actor": 1,
+     "entre_actor_y_lente": 1,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 7,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "7": {
+     "poses": 1122,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "8": {
+     "poses": 952,
+     "actor_visible": 952,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "9": {
+     "poses": 952,
+     "actor_visible": 936,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "10": {
+     "poses": 952,
+     "actor_visible": 952,
+     "foliage_ante_actor": 73,
+     "entre_actor_y_lente": 73,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 82,
+     "murete": 0,
+     "cerca_lente": 51,
+     "entre_fotogramas": 3
+    },
+    "11": {
+     "poses": 952,
+     "actor_visible": 952,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "12": {
+     "poses": 952,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "13": {
+     "poses": 952,
+     "actor_visible": 942,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "14": {
+     "poses": 952,
+     "actor_visible": 952,
+     "foliage_ante_actor": 148,
+     "entre_actor_y_lente": 148,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 171,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "15": {
+     "poses": 952,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "16": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "17": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 1,
+     "entre_actor_y_lente": 1,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 1,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "18": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 1,
+     "entre_actor_y_lente": 1,
+     "madera_ante_lente": 1,
+     "cuerpo_oculto_parcial": 3,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "19": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "20": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "21": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 1,
+     "entre_actor_y_lente": 1,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 1,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "22": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 10,
+     "entre_actor_y_lente": 10,
+     "madera_ante_lente": 1,
+     "cuerpo_oculto_parcial": 13,
+     "murete": 0,
+     "cerca_lente": 6,
+     "entre_fotogramas": 3
+    },
+    "23": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "24": {
+     "poses": 225,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "25": {
+     "poses": 225,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "26": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "27": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 20,
+     "entre_actor_y_lente": 20,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 19,
+     "murete": 0,
+     "cerca_lente": 14,
+     "entre_fotogramas": 3
+    },
+    "28": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "29": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 14,
+     "entre_actor_y_lente": 14,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 23,
+     "murete": 0,
+     "cerca_lente": 4,
+     "entre_fotogramas": 1
+    },
+    "30": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 12,
+     "entre_actor_y_lente": 12,
+     "madera_ante_lente": 2,
+     "cuerpo_oculto_parcial": 17,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "31": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 51,
+     "entre_actor_y_lente": 51,
+     "madera_ante_lente": 3,
+     "cuerpo_oculto_parcial": 73,
+     "murete": 0,
+     "cerca_lente": 23,
+     "entre_fotogramas": 7
+    },
+    "32": {
+     "poses": 225,
+     "actor_visible": 189,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "33": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 15,
+     "entre_actor_y_lente": 15,
+     "madera_ante_lente": 1,
+     "cuerpo_oculto_parcial": 17,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "34": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 14,
+     "entre_actor_y_lente": 14,
+     "madera_ante_lente": 4,
+     "cuerpo_oculto_parcial": 31,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "35": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 20,
+     "entre_actor_y_lente": 20,
+     "madera_ante_lente": 1,
+     "cuerpo_oculto_parcial": 25,
+     "murete": 0,
+     "cerca_lente": 4,
+     "entre_fotogramas": 0
+    },
+    "36": {
+     "poses": 225,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "37": {
+     "poses": 225,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "38": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "39": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 82,
+     "entre_actor_y_lente": 82,
+     "madera_ante_lente": 1,
+     "cuerpo_oculto_parcial": 91,
+     "murete": 0,
+     "cerca_lente": 21,
+     "entre_fotogramas": 4
+    },
+    "40": {
+     "poses": 225,
+     "actor_visible": 185,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "41": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 12,
+     "entre_actor_y_lente": 12,
+     "madera_ante_lente": 1,
+     "cuerpo_oculto_parcial": 25,
+     "murete": 0,
+     "cerca_lente": 3,
+     "entre_fotogramas": 0
+    },
+    "42": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 5,
+     "entre_actor_y_lente": 5,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 30,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "43": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 48,
+     "entre_actor_y_lente": 48,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 57,
+     "murete": 0,
+     "cerca_lente": 18,
+     "entre_fotogramas": 5
+    },
+    "44": {
+     "poses": 225,
+     "actor_visible": 171,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "45": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 18,
+     "entre_actor_y_lente": 18,
+     "madera_ante_lente": 2,
+     "cuerpo_oculto_parcial": 34,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "46": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 42,
+     "entre_actor_y_lente": 42,
+     "madera_ante_lente": 5,
+     "cuerpo_oculto_parcial": 45,
+     "murete": 0,
+     "cerca_lente": 10,
+     "entre_fotogramas": 3
+    },
+    "47": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 49,
+     "entre_actor_y_lente": 49,
+     "madera_ante_lente": 1,
+     "cuerpo_oculto_parcial": 52,
+     "murete": 0,
+     "cerca_lente": 1,
+     "entre_fotogramas": 0
+    },
+    "48": {
+     "poses": 225,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "49": {
+     "poses": 225,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "50": {
+     "poses": 225,
+     "actor_visible": 185,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "51": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 59,
+     "entre_actor_y_lente": 59,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 59,
+     "murete": 0,
+     "cerca_lente": 25,
+     "entre_fotogramas": 9
+    },
+    "52": {
+     "poses": 225,
+     "actor_visible": 203,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "53": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 8,
+     "entre_actor_y_lente": 8,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 16,
+     "murete": 0,
+     "cerca_lente": 8,
+     "entre_fotogramas": 2
+    },
+    "54": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 4,
+     "entre_actor_y_lente": 4,
+     "madera_ante_lente": 1,
+     "cuerpo_oculto_parcial": 5,
+     "murete": 0,
+     "cerca_lente": 5,
+     "entre_fotogramas": 3
+    },
+    "55": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 15,
+     "entre_actor_y_lente": 15,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 21,
+     "murete": 0,
+     "cerca_lente": 8,
+     "entre_fotogramas": 0
+    },
+    "56": {
+     "poses": 225,
+     "actor_visible": 191,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "57": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 20,
+     "entre_actor_y_lente": 20,
+     "madera_ante_lente": 2,
+     "cuerpo_oculto_parcial": 22,
+     "murete": 0,
+     "cerca_lente": 7,
+     "entre_fotogramas": 3
+    },
+    "58": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 10,
+     "entre_actor_y_lente": 10,
+     "madera_ante_lente": 1,
+     "cuerpo_oculto_parcial": 22,
+     "murete": 0,
+     "cerca_lente": 11,
+     "entre_fotogramas": 3
+    },
+    "59": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 17,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "60": {
+     "poses": 225,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "61": {
+     "poses": 225,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "62": {
+     "poses": 225,
+     "actor_visible": 211,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "63": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 30,
+     "entre_actor_y_lente": 30,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 34,
+     "murete": 0,
+     "cerca_lente": 4,
+     "entre_fotogramas": 1
+    },
+    "64": {
+     "poses": 225,
+     "actor_visible": 203,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "65": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 6,
+     "entre_actor_y_lente": 6,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 7,
+     "murete": 0,
+     "cerca_lente": 9,
+     "entre_fotogramas": 3
+    },
+    "66": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 1,
+     "entre_actor_y_lente": 1,
+     "madera_ante_lente": 1,
+     "cuerpo_oculto_parcial": 5,
+     "murete": 0,
+     "cerca_lente": 1,
+     "entre_fotogramas": 0
+    },
+    "67": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 27,
+     "entre_actor_y_lente": 27,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 51,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "68": {
+     "poses": 225,
+     "actor_visible": 192,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "69": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 11,
+     "entre_actor_y_lente": 11,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 12,
+     "murete": 0,
+     "cerca_lente": 2,
+     "entre_fotogramas": 0
+    },
+    "70": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 4,
+     "entre_actor_y_lente": 4,
+     "madera_ante_lente": 1,
+     "cuerpo_oculto_parcial": 9,
+     "murete": 0,
+     "cerca_lente": 1,
+     "entre_fotogramas": 0
+    },
+    "71": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 44,
+     "entre_actor_y_lente": 44,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 71,
+     "murete": 0,
+     "cerca_lente": 6,
+     "entre_fotogramas": 1
+    },
+    "72": {
+     "poses": 225,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "73": {
+     "poses": 225,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "74": {
+     "poses": 225,
+     "actor_visible": 204,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "75": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 28,
+     "entre_actor_y_lente": 28,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 50,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "76": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "77": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 7,
+     "entre_actor_y_lente": 7,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 6,
+     "murete": 0,
+     "cerca_lente": 5,
+     "entre_fotogramas": 4
+    },
+    "78": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 5,
+     "entre_actor_y_lente": 5,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 7,
+     "murete": 0,
+     "cerca_lente": 8,
+     "entre_fotogramas": 2
+    },
+    "79": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "80": {
+     "poses": 225,
+     "actor_visible": 196,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "81": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 9,
+     "entre_actor_y_lente": 9,
+     "madera_ante_lente": 2,
+     "cuerpo_oculto_parcial": 15,
+     "murete": 0,
+     "cerca_lente": 7,
+     "entre_fotogramas": 3
+    },
+    "82": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 16,
+     "entre_actor_y_lente": 16,
+     "madera_ante_lente": 1,
+     "cuerpo_oculto_parcial": 21,
+     "murete": 0,
+     "cerca_lente": 14,
+     "entre_fotogramas": 4
+    },
+    "83": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 1,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "84": {
+     "poses": 225,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "85": {
+     "poses": 225,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "86": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "87": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "88": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "89": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 4,
+     "entre_actor_y_lente": 4,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 6,
+     "murete": 0,
+     "cerca_lente": 6,
+     "entre_fotogramas": 1
+    },
+    "90": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 13,
+     "entre_actor_y_lente": 13,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 18,
+     "murete": 0,
+     "cerca_lente": 13,
+     "entre_fotogramas": 4
+    },
+    "91": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 4,
+     "entre_actor_y_lente": 4,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 4,
+     "murete": 0,
+     "cerca_lente": 3,
+     "entre_fotogramas": 0
+    },
+    "92": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "93": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 10,
+     "entre_actor_y_lente": 10,
+     "madera_ante_lente": 1,
+     "cuerpo_oculto_parcial": 12,
+     "murete": 0,
+     "cerca_lente": 5,
+     "entre_fotogramas": 2
+    },
+    "94": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 38,
+     "entre_actor_y_lente": 38,
+     "madera_ante_lente": 2,
+     "cuerpo_oculto_parcial": 45,
+     "murete": 0,
+     "cerca_lente": 34,
+     "entre_fotogramas": 6
+    },
+    "95": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 46,
+     "entre_actor_y_lente": 46,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 62,
+     "murete": 0,
+     "cerca_lente": 6,
+     "entre_fotogramas": 1
+    },
+    "96": {
+     "poses": 225,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "97": {
+     "poses": 225,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "98": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "99": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 7,
+     "entre_actor_y_lente": 7,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 29,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    }
+   },
+   "incidencias": 1605,
+   "ejemplos": [
+    [
+     0.0,
+     882.0,
+     -52.5607,
+     36.4359,
+     104.6581,
+     -49.1618,
+     35.1674,
+     106.5168,
+     -1.1907,
+     0.1035,
+     0.0
+    ],
+    [
+     0.0,
+     883.0,
+     -52.5781,
+     36.4438,
+     104.6624,
+     -49.1795,
+     35.1755,
+     106.5229,
+     -1.1907,
+     0.104,
+     0.0
+    ],
+    [
+     0.0,
+     884.0,
+     -52.5955,
+     36.4518,
+     104.6666,
+     -49.1971,
+     35.1836,
+     106.5288,
+     -1.1907,
+     0.1045,
+     0.0
+    ],
+    [
+     0.0,
+     885.0,
+     -52.613,
+     36.4598,
+     104.6708,
+     -49.2148,
+     35.1916,
+     106.5347,
+     -1.1907,
+     0.105,
+     0.0
+    ],
+    [
+     0.0,
+     886.0,
+     -52.6304,
+     36.4678,
+     104.6751,
+     -49.2324,
+     35.1997,
+     106.5406,
+     -1.1907,
+     0.1054,
+     0.0
+    ],
+    [
+     0.0,
+     887.0,
+     -52.6478,
+     36.4757,
+     104.6793,
+     -49.25,
+     35.2078,
+     106.5464,
+     -1.1907,
+     0.1059,
+     0.0
+    ],
+    [
+     0.0,
+     888.0,
+     -52.6652,
+     36.4837,
+     104.6835,
+     -49.2676,
+     35.2158,
+     106.5521,
+     -1.1907,
+     0.1063,
+     0.0
+    ],
+    [
+     0.0,
+     889.0,
+     -52.6827,
+     36.4917,
+     104.6877,
+     -49.2852,
+     35.2239,
+     106.5578,
+     -1.1907,
+     0.1067,
+     0.0
+    ]
+   ]
+  },
+  "Camaras_muro_adicional": {
+   "total": {
+    "poses": 20750,
+    "actor_visible": 19925,
+    "foliage_ante_actor": 781,
+    "entre_actor_y_lente": 781,
+    "madera_ante_lente": 77,
+    "cuerpo_oculto_parcial": 1071,
+    "murete": 0,
+    "cerca_lente": 336,
+    "entre_fotogramas": 77
+   },
+   "por_caso": {
+    "0": {
+     "poses": 799,
+     "actor_visible": 762,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "1": {
+     "poses": 799,
+     "actor_visible": 799,
+     "foliage_ante_actor": 27,
+     "entre_actor_y_lente": 27,
+     "madera_ante_lente": 12,
+     "cuerpo_oculto_parcial": 34,
+     "murete": 0,
+     "cerca_lente": 15,
+     "entre_fotogramas": 4
+    },
+    "2": {
+     "poses": 799,
+     "actor_visible": 799,
+     "foliage_ante_actor": 81,
+     "entre_actor_y_lente": 81,
+     "madera_ante_lente": 4,
+     "cuerpo_oculto_parcial": 93,
+     "murete": 0,
+     "cerca_lente": 27,
+     "entre_fotogramas": 5
+    },
+    "3": {
+     "poses": 799,
+     "actor_visible": 767,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "4": {
+     "poses": 799,
+     "actor_visible": 799,
+     "foliage_ante_actor": 22,
+     "entre_actor_y_lente": 22,
+     "madera_ante_lente": 5,
+     "cuerpo_oculto_parcial": 46,
+     "murete": 0,
+     "cerca_lente": 17,
+     "entre_fotogramas": 5
+    },
+    "5": {
+     "poses": 799,
+     "actor_visible": 799,
+     "foliage_ante_actor": 101,
+     "entre_actor_y_lente": 101,
+     "madera_ante_lente": 12,
+     "cuerpo_oculto_parcial": 103,
+     "murete": 0,
+     "cerca_lente": 25,
+     "entre_fotogramas": 7
+    },
+    "6": {
+     "poses": 804,
+     "actor_visible": 743,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "7": {
+     "poses": 804,
+     "actor_visible": 804,
+     "foliage_ante_actor": 32,
+     "entre_actor_y_lente": 32,
+     "madera_ante_lente": 10,
+     "cuerpo_oculto_parcial": 52,
+     "murete": 0,
+     "cerca_lente": 15,
+     "entre_fotogramas": 5
+    },
+    "8": {
+     "poses": 804,
+     "actor_visible": 804,
+     "foliage_ante_actor": 64,
+     "entre_actor_y_lente": 64,
+     "madera_ante_lente": 4,
+     "cuerpo_oculto_parcial": 71,
+     "murete": 0,
+     "cerca_lente": 21,
+     "entre_fotogramas": 4
+    },
+    "9": {
+     "poses": 804,
+     "actor_visible": 750,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "10": {
+     "poses": 804,
+     "actor_visible": 741,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "11": {
+     "poses": 804,
+     "actor_visible": 804,
+     "foliage_ante_actor": 34,
+     "entre_actor_y_lente": 34,
+     "madera_ante_lente": 8,
+     "cuerpo_oculto_parcial": 61,
+     "murete": 0,
+     "cerca_lente": 23,
+     "entre_fotogramas": 5
+    },
+    "12": {
+     "poses": 804,
+     "actor_visible": 804,
+     "foliage_ante_actor": 53,
+     "entre_actor_y_lente": 53,
+     "madera_ante_lente": 1,
+     "cuerpo_oculto_parcial": 66,
+     "murete": 0,
+     "cerca_lente": 22,
+     "entre_fotogramas": 4
+    },
+    "13": {
+     "poses": 804,
+     "actor_visible": 739,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "14": {
+     "poses": 678,
+     "actor_visible": 612,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "15": {
+     "poses": 678,
+     "actor_visible": 678,
+     "foliage_ante_actor": 24,
+     "entre_actor_y_lente": 24,
+     "madera_ante_lente": 3,
+     "cuerpo_oculto_parcial": 50,
+     "murete": 0,
+     "cerca_lente": 13,
+     "entre_fotogramas": 2
+    },
+    "16": {
+     "poses": 678,
+     "actor_visible": 678,
+     "foliage_ante_actor": 62,
+     "entre_actor_y_lente": 62,
+     "madera_ante_lente": 1,
+     "cuerpo_oculto_parcial": 74,
+     "murete": 0,
+     "cerca_lente": 22,
+     "entre_fotogramas": 3
+    },
+    "17": {
+     "poses": 678,
+     "actor_visible": 612,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "18": {
+     "poses": 678,
+     "actor_visible": 678,
+     "foliage_ante_actor": 34,
+     "entre_actor_y_lente": 34,
+     "madera_ante_lente": 4,
+     "cuerpo_oculto_parcial": 62,
+     "murete": 0,
+     "cerca_lente": 26,
+     "entre_fotogramas": 10
+    },
+    "19": {
+     "poses": 678,
+     "actor_visible": 678,
+     "foliage_ante_actor": 59,
+     "entre_actor_y_lente": 59,
+     "madera_ante_lente": 1,
+     "cuerpo_oculto_parcial": 69,
+     "murete": 0,
+     "cerca_lente": 24,
+     "entre_fotogramas": 4
+    },
+    "20": {
+     "poses": 682,
+     "actor_visible": 586,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "21": {
+     "poses": 682,
+     "actor_visible": 682,
+     "foliage_ante_actor": 36,
+     "entre_actor_y_lente": 36,
+     "madera_ante_lente": 4,
+     "cuerpo_oculto_parcial": 77,
+     "murete": 0,
+     "cerca_lente": 12,
+     "entre_fotogramas": 4
+    },
+    "22": {
+     "poses": 682,
+     "actor_visible": 682,
+     "foliage_ante_actor": 56,
+     "entre_actor_y_lente": 56,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 63,
+     "murete": 0,
+     "cerca_lente": 27,
+     "entre_fotogramas": 6
+    },
+    "23": {
+     "poses": 682,
+     "actor_visible": 588,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "24": {
+     "poses": 682,
+     "actor_visible": 587,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "25": {
+     "poses": 682,
+     "actor_visible": 682,
+     "foliage_ante_actor": 45,
+     "entre_actor_y_lente": 45,
+     "madera_ante_lente": 8,
+     "cuerpo_oculto_parcial": 91,
+     "murete": 0,
+     "cerca_lente": 15,
+     "entre_fotogramas": 5
+    },
+    "26": {
+     "poses": 682,
+     "actor_visible": 682,
+     "foliage_ante_actor": 51,
+     "entre_actor_y_lente": 51,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 59,
+     "murete": 0,
+     "cerca_lente": 32,
+     "entre_fotogramas": 4
+    },
+    "27": {
+     "poses": 682,
+     "actor_visible": 586,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    }
+   },
+   "incidencias": 1199,
+   "ejemplos": [
+    [
+     1.0,
+     138.0,
+     -42.8425,
+     31.9916,
+     102.3001,
+     -44.3675,
+     35.1053,
+     104.8209,
+     2.687,
+     0.2899,
+     0.0
+    ],
+    [
+     1.0,
+     139.0,
+     -42.8599,
+     31.9996,
+     102.3031,
+     -44.2982,
+     35.1571,
+     104.8162,
+     2.7148,
+     0.2876,
+     0.0
+    ],
+    [
+     1.0,
+     140.0,
+     -42.8773,
+     32.0075,
+     102.3065,
+     -44.2279,
+     35.2064,
+     104.8116,
+     2.7426,
+     0.2854,
+     0.0
+    ],
+    [
+     1.0,
+     141.0,
+     -42.8947,
+     32.0155,
+     102.3099,
+     -44.1566,
+     35.2532,
+     104.8069,
+     2.7704,
+     0.283,
+     0.0
+    ],
+    [
+     1.0,
+     142.0,
+     -42.9122,
+     32.0235,
+     102.3132,
+     -44.0844,
+     35.2975,
+     104.802,
+     2.7981,
+     0.2807,
+     0.0
+    ],
+    [
+     1.0,
+     174.0,
+     -43.47,
+     32.2786,
+     102.478,
+     -41.6525,
+     35.3164,
+     104.7475,
+     3.6807,
+     0.2182,
+     0.0
+    ],
+    [
+     1.0,
+     175.0,
+     -43.4874,
+     32.2865,
+     102.4831,
+     -41.5858,
+     35.2749,
+     104.7438,
+     3.7083,
+     0.2157,
+     0.0
+    ],
+    [
+     1.0,
+     176.0,
+     -43.5048,
+     32.2945,
+     102.4882,
+     -41.5203,
+     35.2312,
+     104.74,
+     3.7359,
+     0.2132,
+     0.0
+    ]
+   ]
+  },
+  "Camaras_protegida": {
+   "total": {
+    "poses": 35492,
+    "actor_visible": 27262,
+    "foliage_ante_actor": 0,
+    "entre_actor_y_lente": 0,
+    "madera_ante_lente": 0,
+    "cuerpo_oculto_parcial": 0,
+    "murete": 0,
+    "cerca_lente": 0,
+    "entre_fotogramas": 0
+   },
+   "por_caso": {
+    "0": {
+     "poses": 1122,
+     "actor_visible": 1122,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "1": {
+     "poses": 1122,
+     "actor_visible": 1122,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "2": {
+     "poses": 1122,
+     "actor_visible": 1122,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "3": {
+     "poses": 1122,
+     "actor_visible": 1122,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "4": {
+     "poses": 1122,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "5": {
+     "poses": 1122,
+     "actor_visible": 1122,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "6": {
+     "poses": 1122,
+     "actor_visible": 1122,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "7": {
+     "poses": 1122,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "8": {
+     "poses": 952,
+     "actor_visible": 952,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "9": {
+     "poses": 952,
+     "actor_visible": 936,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "10": {
+     "poses": 952,
+     "actor_visible": 952,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "11": {
+     "poses": 952,
+     "actor_visible": 952,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "12": {
+     "poses": 952,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "13": {
+     "poses": 952,
+     "actor_visible": 942,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "14": {
+     "poses": 952,
+     "actor_visible": 952,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "15": {
+     "poses": 952,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "16": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "17": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "18": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "19": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "20": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "21": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "22": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "23": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "24": {
+     "poses": 225,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "25": {
+     "poses": 225,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "26": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "27": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "28": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "29": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "30": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "31": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "32": {
+     "poses": 225,
+     "actor_visible": 161,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "33": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "34": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "35": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "36": {
+     "poses": 225,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "37": {
+     "poses": 225,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "38": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "39": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "40": {
+     "poses": 225,
+     "actor_visible": 174,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "41": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "42": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "43": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "44": {
+     "poses": 225,
+     "actor_visible": 140,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "45": {
+     "poses": 225,
+     "actor_visible": 192,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "46": {
+     "poses": 225,
+     "actor_visible": 192,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "47": {
+     "poses": 225,
+     "actor_visible": 192,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "48": {
+     "poses": 225,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "49": {
+     "poses": 225,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "50": {
+     "poses": 225,
+     "actor_visible": 176,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "51": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "52": {
+     "poses": 225,
+     "actor_visible": 171,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "53": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "54": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "55": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "56": {
+     "poses": 225,
+     "actor_visible": 140,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "57": {
+     "poses": 225,
+     "actor_visible": 210,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "58": {
+     "poses": 225,
+     "actor_visible": 210,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "59": {
+     "poses": 225,
+     "actor_visible": 210,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "60": {
+     "poses": 225,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "61": {
+     "poses": 225,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "62": {
+     "poses": 225,
+     "actor_visible": 174,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "63": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "64": {
+     "poses": 225,
+     "actor_visible": 177,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "65": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "66": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "67": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "68": {
+     "poses": 225,
+     "actor_visible": 149,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "69": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "70": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "71": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "72": {
+     "poses": 225,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "73": {
+     "poses": 225,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "74": {
+     "poses": 225,
+     "actor_visible": 180,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "75": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "76": {
+     "poses": 225,
+     "actor_visible": 197,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "77": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "78": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "79": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "80": {
+     "poses": 225,
+     "actor_visible": 156,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "81": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "82": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "83": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "84": {
+     "poses": 225,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "85": {
+     "poses": 225,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "86": {
+     "poses": 225,
+     "actor_visible": 201,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "87": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "88": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "89": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "90": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "91": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "92": {
+     "poses": 225,
+     "actor_visible": 192,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "93": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "94": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "95": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "96": {
+     "poses": 225,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "97": {
+     "poses": 225,
+     "actor_visible": 0,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "98": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "99": {
+     "poses": 225,
+     "actor_visible": 225,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    }
+   },
+   "incidencias": 0,
+   "ejemplos": []
+  },
+  "Camaras_protegida_adicional": {
+   "total": {
+    "poses": 20750,
+    "actor_visible": 18953,
+    "foliage_ante_actor": 0,
+    "entre_actor_y_lente": 0,
+    "madera_ante_lente": 0,
+    "cuerpo_oculto_parcial": 0,
+    "murete": 0,
+    "cerca_lente": 0,
+    "entre_fotogramas": 0
+   },
+   "por_caso": {
+    "0": {
+     "poses": 799,
+     "actor_visible": 707,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "1": {
+     "poses": 799,
+     "actor_visible": 799,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "2": {
+     "poses": 799,
+     "actor_visible": 799,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "3": {
+     "poses": 799,
+     "actor_visible": 710,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "4": {
+     "poses": 799,
+     "actor_visible": 799,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "5": {
+     "poses": 799,
+     "actor_visible": 799,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "6": {
+     "poses": 804,
+     "actor_visible": 615,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "7": {
+     "poses": 804,
+     "actor_visible": 779,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "8": {
+     "poses": 804,
+     "actor_visible": 779,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "9": {
+     "poses": 804,
+     "actor_visible": 625,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "10": {
+     "poses": 804,
+     "actor_visible": 619,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "11": {
+     "poses": 804,
+     "actor_visible": 779,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "12": {
+     "poses": 804,
+     "actor_visible": 779,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "13": {
+     "poses": 804,
+     "actor_visible": 631,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "14": {
+     "poses": 678,
+     "actor_visible": 580,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "15": {
+     "poses": 678,
+     "actor_visible": 678,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "16": {
+     "poses": 678,
+     "actor_visible": 678,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "17": {
+     "poses": 678,
+     "actor_visible": 583,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "18": {
+     "poses": 678,
+     "actor_visible": 678,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "19": {
+     "poses": 678,
+     "actor_visible": 678,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "20": {
+     "poses": 682,
+     "actor_visible": 530,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "21": {
+     "poses": 682,
+     "actor_visible": 682,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "22": {
+     "poses": 682,
+     "actor_visible": 682,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "23": {
+     "poses": 682,
+     "actor_visible": 535,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "24": {
+     "poses": 682,
+     "actor_visible": 530,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "25": {
+     "poses": 682,
+     "actor_visible": 682,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "26": {
+     "poses": 682,
+     "actor_visible": 682,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    },
+    "27": {
+     "poses": 682,
+     "actor_visible": 536,
+     "foliage_ante_actor": 0,
+     "entre_actor_y_lente": 0,
+     "madera_ante_lente": 0,
+     "cuerpo_oculto_parcial": 0,
+     "murete": 0,
+     "cerca_lente": 0,
+     "entre_fotogramas": 0
+    }
+   },
+   "incidencias": 0,
+   "ejemplos": []
+  }
+ },
+ "1": {
+  "caras": 36364,
+  "hojas": {
+   "vertices": 25335,
+   "entre_fachadas": 0,
+   "en_calzada": [
+    2.318,
+    2.578,
+    4.903,
+    6.796,
+    8.004
+   ],
+   "sobre_pretil": null,
+   "sobre_jardin": [
+    2.318,
+    2.474,
+    2.703,
+    3.059,
+    3.422
+   ],
+   "sobre_eje": [
+    2.414,
+    2.446,
+    3.604,
+    4.469,
+    4.897
+   ]
+  },
+  "madera": {
+   "vertices": 9064,
+   "entre_fachadas": 0,
+   "en_calzada": [
+    2.479,
+    2.674,
+    4.978,
+    6.762,
+    7.628
+   ],
+   "sobre_pretil": null,
+   "sobre_jardin": [
+    2.425,
+    2.435,
+    2.741,
+    3.01,
+    3.017
+   ],
+   "sobre_eje": [
+    2.491,
+    2.492,
+    2.499,
+    2.506,
+    2.506
+   ]
+  },
+  "porosidad": {
+   "pendiente": {
+    "pares": 1046,
+    "dx": [
+     -0.088,
+     -0.088,
+     -0.088,
+     -0.087,
+     -0.087
+    ],
+    "dy": [
+     0.248,
+     0.249,
+     0.255,
+     0.259,
+     0.261
+    ]
+   },
+   "conjunto": {
+    "rayos": 1269,
+    "positivos": 1058,
+    "con_contacto": 974,
+    "ambos": 939,
+    "huecos_observados_pct": 16.627,
+    "huecos_modelo_pct": 23.247,
+    "interseccion_union_pct": 85.91,
+    "dz": [
+     -4.667,
+     -1.089,
+     -0.146,
+     1.219,
+     6.614
+    ]
+   },
+   "sectores": {
+    "I72": {
+     "rayos": 351,
+     "positivos": 322,
+     "con_contacto": 318,
+     "ambos": 309,
+     "huecos_observados_pct": 8.262,
+     "huecos_modelo_pct": 9.402,
+     "interseccion_union_pct": 93.353,
+     "dz": [
+      -3.175,
+      -0.725,
+      -0.15,
+      1.384,
+      6.614
+     ]
+    },
+    "I79": {
+     "rayos": 155,
+     "positivos": 146,
+     "con_contacto": 126,
+     "ambos": 123,
+     "huecos_observados_pct": 5.806,
+     "huecos_modelo_pct": 18.71,
+     "interseccion_union_pct": 82.55,
+     "dz": [
+      -3.988,
+      -1.205,
+      -0.104,
+      1.881,
+      4.444
+     ]
+    },
+    "I84": {
+     "rayos": 203,
+     "positivos": 184,
+     "con_contacto": 174,
+     "ambos": 166,
+     "huecos_observados_pct": 9.36,
+     "huecos_modelo_pct": 14.286,
+     "interseccion_union_pct": 86.458,
+     "dz": [
+      -4.667,
+      -1.104,
+      -0.144,
+      0.618,
+      2.816
+     ]
+    },
+    "D74": {
+     "rayos": 86,
+     "positivos": 43,
+     "con_contacto": 19,
+     "ambos": 16,
+     "huecos_observados_pct": 50.0,
+     "huecos_modelo_pct": 77.907,
+     "interseccion_union_pct": 34.783,
+     "dz": [
+      -0.532,
+      -0.449,
+      -0.108,
+      0.759,
+      0.914
+     ]
+    },
+    "D81": {
+     "rayos": 152,
+     "positivos": 134,
+     "con_contacto": 119,
+     "ambos": 116,
+     "huecos_observados_pct": 11.842,
+     "huecos_modelo_pct": 21.711,
+     "interseccion_union_pct": 84.672,
+     "dz": [
+      -2.395,
+      -1.149,
+      -0.174,
+      1.107,
+      4.419
+     ]
+    },
+    "D86": {
+     "rayos": 150,
+     "positivos": 138,
+     "con_contacto": 129,
+     "ambos": 128,
+     "huecos_observados_pct": 8.0,
+     "huecos_modelo_pct": 14.0,
+     "interseccion_union_pct": 92.086,
+     "dz": [
+      -3.58,
+      -1.321,
+      -0.187,
+      0.709,
+      1.923
+     ]
+    },
+    "D90": {
+     "rayos": 108,
+     "positivos": 91,
+     "con_contacto": 84,
+     "ambos": 81,
+     "huecos_observados_pct": 15.741,
+     "huecos_modelo_pct": 22.222,
+     "interseccion_union_pct": 86.17,
+     "dz": [
+      -1.856,
+      -0.633,
+      -0.147,
+      0.967,
+      1.666
+     ]
+    }
+   }
+  }
+ },
+ "2": {
+  "caras": 27228,
+  "hojas": {
+   "vertices": 15057,
+   "entre_fachadas": 0,
+   "en_calzada": [
+    2.318,
+    2.576,
+    4.829,
+    6.8,
+    7.909
+   ],
+   "sobre_pretil": null,
+   "sobre_jardin": [
+    2.318,
+    2.468,
+    2.657,
+    3.003,
+    3.127
+   ],
+   "sobre_eje": [
+    2.444,
+    2.496,
+    3.673,
+    4.518,
+    4.897
+   ]
+  },
+  "madera": {
+   "vertices": 9064,
+   "entre_fachadas": 0,
+   "en_calzada": [
+    2.479,
+    2.674,
+    4.978,
+    6.762,
+    7.628
+   ],
+   "sobre_pretil": null,
+   "sobre_jardin": [
+    2.425,
+    2.435,
+    2.741,
+    3.01,
+    3.017
+   ],
+   "sobre_eje": [
+    2.491,
+    2.492,
+    2.499,
+    2.506,
+    2.506
+   ]
+  },
+  "porosidad": {
+   "pendiente": {
+    "pares": 1046,
+    "dx": [
+     -0.088,
+     -0.088,
+     -0.088,
+     -0.087,
+     -0.087
+    ],
+    "dy": [
+     0.248,
+     0.249,
+     0.255,
+     0.259,
+     0.261
+    ]
+   },
+   "conjunto": {
+    "rayos": 1269,
+    "positivos": 1058,
+    "con_contacto": 921,
+    "ambos": 891,
+    "huecos_observados_pct": 16.627,
+    "huecos_modelo_pct": 27.423,
+    "interseccion_union_pct": 81.893,
+    "dz": [
+     -4.128,
+     -1.537,
+     -0.177,
+     1.192,
+     6.582
+    ]
+   },
+   "sectores": {
+    "I72": {
+     "rayos": 351,
+     "positivos": 322,
+     "con_contacto": 299,
+     "ambos": 291,
+     "huecos_observados_pct": 8.262,
+     "huecos_modelo_pct": 14.815,
+     "interseccion_union_pct": 88.182,
+     "dz": [
+      -4.128,
+      -1.389,
+      -0.183,
+      1.259,
+      6.582
+     ]
+    },
+    "I79": {
+     "rayos": 155,
+     "positivos": 146,
+     "con_contacto": 116,
+     "ambos": 112,
+     "huecos_observados_pct": 5.806,
+     "huecos_modelo_pct": 25.161,
+     "interseccion_union_pct": 74.667,
+     "dz": [
+      -3.153,
+      -1.963,
+      -0.134,
+      2.03,
+      5.04
+     ]
+    },
+    "I84": {
+     "rayos": 203,
+     "positivos": 184,
+     "con_contacto": 168,
+     "ambos": 161,
+     "huecos_observados_pct": 9.36,
+     "huecos_modelo_pct": 17.241,
+     "interseccion_union_pct": 84.293,
+     "dz": [
+      -3.305,
+      -2.022,
+      -0.163,
+      0.765,
+      3.308
+     ]
+    },
+    "D74": {
+     "rayos": 86,
+     "positivos": 43,
+     "con_contacto": 15,
+     "ambos": 12,
+     "huecos_observados_pct": 50.0,
+     "huecos_modelo_pct": 82.558,
+     "interseccion_union_pct": 26.087,
+     "dz": [
+      -0.4,
+      -0.335,
+      -0.097,
+      0.601,
+      0.842
+     ]
+    },
+    "D81": {
+     "rayos": 152,
+     "positivos": 134,
+     "con_contacto": 112,
+     "ambos": 110,
+     "huecos_observados_pct": 11.842,
+     "huecos_modelo_pct": 26.316,
+     "interseccion_union_pct": 80.882,
+     "dz": [
+      -1.845,
+      -0.851,
+      -0.206,
+      0.879,
+      4.412
+     ]
+    },
+    "D86": {
+     "rayos": 150,
+     "positivos": 138,
+     "con_contacto": 125,
+     "ambos": 124,
+     "huecos_observados_pct": 8.0,
+     "huecos_modelo_pct": 16.667,
+     "interseccion_union_pct": 89.209,
+     "dz": [
+      -3.37,
+      -1.545,
+      -0.221,
+      1.243,
+      2.023
+     ]
+    },
+    "D90": {
+     "rayos": 108,
+     "positivos": 91,
+     "con_contacto": 84,
+     "ambos": 81,
+     "huecos_observados_pct": 15.741,
+     "huecos_modelo_pct": 22.222,
+     "interseccion_union_pct": 86.17,
+     "dz": [
+      -1.869,
+      -1.103,
+      -0.186,
+      0.946,
+      1.545
+     ]
+    }
+   }
+  }
+ }
+}

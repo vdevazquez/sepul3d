@@ -46,7 +46,7 @@ if __name__=='__main__':
         with zipfile.ZipFile(B/'Unreal/Sepulveda_UE5.zip') as z:
             for v in z.namelist():
                 if v.endswith(('.tga','.wav','.png','.jpg','.spl')):d.add(v.removeprefix('Sepulveda/'))
-        d.update(['Arte/Geometria/Copia.blend','PrototipoWeb/Jugar.html'])
+        d.update(['Arte/Geometria/Copia.blend','PrototipoWeb/Jugar.html','PrototipoWeb/Visitar.html'])
     else:
         d={p.relative_to(B).as_posix() for p in B.rglob('*') if p.is_file() and
            not any(k in p.parts for k in ('.git','node_modules','__pycache__','Temporal'))}

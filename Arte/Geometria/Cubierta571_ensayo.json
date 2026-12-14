@@ -1,0 +1,22 @@
+{
+ "malla": {
+  "triangulos": 4872,
+  "primitivas": 2,
+  "bytes": 538464
+ },
+ "sha256": "d31bfbf753ee64a283d947f49bcf4c60d104c65e7a4afff75f6c88f8ff6b39df",
+ "estado": "Lectura provisional de la cubierta. Base DGC intacta.",
+ "version": "B",
+ "fuente": 571,
+ "sustituye_visual": [
+  571
+ ],
+ "sobre_parte": [],
+ "testero_por_separado": "../Referencias/Fernan12_ensayo.glb",
+ "fichero_control": "Techos/Fernan12/Control571.json",
+ "credito": "Reconstrucción provisional. Dirección General del Catastro, 40227. Interpretación de la cubierta con LiDAR 2025 y contraste de 2018. Obra derivada de LiDAR-PNOA-cob2 2017 y LiDAR-PNOA-cob3 2022–2025 CC BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Contraste de rasgos exteriores con ficha 390 del PECH y vista de calle de 2015. Sin proyección de fotografías. Cotas orientativas y alero provisional. El soporte no incorpora huecos, instalaciones ni carpinterías.",
+ "tramos": [],
+ "observaciones": "La fachada permanece neutra. La teja de la arista 5 y 6 se incluye para coincidir con la viga del testero en estudio. Sin colisión adicional.",
+ "blend_sha256": "addbe8384d855f802ffcaf0fa6b9284269070436dfe592680d760f8262c5e854",
+ "archivo_malla": "Techos/Fernan12/Malla571_B.json"
+}

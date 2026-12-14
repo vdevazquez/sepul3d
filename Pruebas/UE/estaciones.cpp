@@ -41,6 +41,31 @@ struct Proyeccion
         return {F*Producto(Derecha),-F*Producto(Arriba),Producto(Frente)};
     }
     static P Proyectar(P A) { return {Ancho*.5+A.X/A.Z,Alto*.5+A.Y/A.Z,1./A.Z}; }
+    // El eje de la lente cae entre cuatro muestras. Un barrote fino de C96
+    // puede interponerse en el eje aunque el píxel vecino vea el paño del fondo.
+    Pixel Eje(const std::vector<Superficie>& Lotes,Pixel R,bool SoloCalzada=false) const
+    {
+        for (const auto& S:Lotes)
+        {
+            if (SoloCalzada && !S.AjusteComparacion) continue;
+            std::vector<P> Q;
+            Q.reserve(S.Vertices.size());
+            const double Cambio=SoloCalzada?S.AjusteComparacion:0.;
+            for(const auto& V:S.Vertices) Q.push_back(Convertir({V.X,V.Y,V.Z+Cambio}));
+            for (std::size_t I=0;I<S.Indices.size();I+=3)
+            {
+                const auto A=Q[S.Indices[I]],B=Q[S.Indices[I+1]],C=Q[S.Indices[I+2]];
+                if (std::max({A.Z,B.Z,C.Z})<Cerca ||
+                    std::min({A.X,B.X,C.X})>0. || std::max({A.X,B.X,C.X})<0. ||
+                    std::min({A.Y,B.Y,C.Y})>0. || std::max({A.Y,B.Y,C.Y})<0.) continue;
+                const double U=B.X*C.Y-B.Y*C.X,V=C.X*A.Y-C.Y*A.X,W=A.X*B.Y-A.Y*B.X,D=U+V+W;
+                if (std::abs(D)<1.e-10 || U/D< -1.e-9 || V/D< -1.e-9 || W/D< -1.e-9) continue;
+                const double Z=(U*A.Z+V*B.Z+W*C.Z)/D;
+                if (Z>=Cerca && R.Inversa<1./Z) R={1./Z,S.Pieza==2?Id(10000+S.Numero[I/3]):S.Pieza};
+            }
+        }
+        return R;
+    }
     static void Raster(Pantalla& M,Id Codigo,P A,P B,P C)
     {
         A=Proyectar(A); B=Proyectar(B); C=Proyectar(C);
@@ -93,7 +118,7 @@ struct Proyeccion
             Local.reserve(S.Vertices.size());
             for (const P V:S.Vertices) Local.push_back(Convertir(V));
             for (std::size_t I=0;I<S.Indices.size();I+=3)
-                Cara(M,S.Pieza==2?Id(10000+I/3):S.Pieza,
+                Cara(M,S.Pieza==2?Id(10000+S.Numero[I/3]):S.Pieza,
                      Local[S.Indices[I]],Local[S.Indices[I+1]],Local[S.Indices[I+2]]);
         }
     }
@@ -132,7 +157,24 @@ int main(int Argc,char** Argv)
         Calculo.Procesar(B,Mundo.Vegetacion);
         Pantalla B2=B;
         Calculo.Procesar(B2,Mundo.Vehiculos);
+        Pixel EjeEstudio{},EjeLibre{},EjeHomologo{};
+        if (V.Numero>=18)
+        {
+            auto R=Calculo.Eje(Mundo.Compartida,{});
+            EjeLibre=Calculo.Eje(Mundo.Detalle,R);
+            EjeHomologo=EjeLibre.Pieza>=40000 && EjeLibre.Pieza<45000?Calculo.Eje(Mundo.Detalle,{},true):EjeLibre;
+            EjeEstudio=Calculo.Eje(Mundo.Vegetacion,EjeLibre);
+            R=EjeEstudio;
+            if (V.Numero>=94)
+                std::cout<<"C"<<V.Numero<<" · eje "<<.01/R.Inversa<<" m, muestra vecina "
+                         <<.01/B[Centro].Inversa<<" m, superficie "<<R.Pieza<<"\n";
+        }
         Escribir(F,V.Numero);
+        for (auto Lectura:{EjeEstudio,EjeLibre,EjeHomologo})
+        {
+            Escribir(F,Lectura.Pieza);
+            Escribir(F,Lectura.Inversa>0.?.01/Lectura.Inversa:0.);
+        }
         for (double K:{O.X,O.Y,O.Z,V.RumboGrados(),V.InclinarGrados(O.Z),V.HorizontalGrados(),V.VerticalGrados(16./9.)})
             Escribir(F,K);
         for (const auto* Vista:{&A,&B,&B0,&B2})

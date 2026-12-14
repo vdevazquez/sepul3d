@@ -1,0 +1,88 @@
+{
+ "archivo": "2016_elevar.png",
+ "sha256": "b77f496de9049ef745d4bee1f9d13e189ad4b96b05dc35a9bf82db047b16d8e3",
+ "dimensiones": [
+  960,
+  720
+ ],
+ "control_camara_modo": "elevar",
+ "focal_mm": 25.34593963623047,
+ "factor": 1,
+ "origen_recorte_uv": [
+  480.0,
+  360.0
+ ],
+ "error_maximo_px": 0.00033900922108512756,
+ "marcas": {
+  "punta_cruz": {
+   "ref_m": [
+    43.00667190551758,
+    -17.851062774658203,
+    103.77100372314453
+   ],
+   "primera_pieza": "Ensayo · Castillo_ensayo · Metal",
+   "diferencia_m": -0.03671081612213811,
+   "error_px": 0.000201848272171457
+  },
+  "centro_cruz": {
+   "ref_m": [
+    43.00666809082031,
+    -17.851062774658203,
+    103.33499908447266
+   ],
+   "primera_pieza": "Ensayo · Castillo_ensayo · Metal",
+   "diferencia_m": -0.0364846940235779,
+   "error_px": 0.00033900922108512756
+  },
+  "arco": {
+   "ref_m": [
+    43.29850769042969,
+    -18.02550506591797,
+    100.77899932861328
+   ],
+   "primera_pieza": "Ensayo · Castillo_ensayo · Piedra",
+   "diferencia_m": 0.0,
+   "error_px": 0.000309828895766678
+  },
+  "perfil_izquierdo": {
+   "ref_m": [
+    42.807228088378906,
+    -18.886390686035156,
+    101.8030014038086
+   ],
+   "primera_pieza": "Ensayo · Castillo_ensayo · Piedra",
+   "diferencia_m": 0.0,
+   "error_px": 0.00024178178667478878
+  },
+  "campana_alta": {
+   "ref_m": [
+    43.00667190551758,
+    -17.851062774658203,
+    99.40499877929688
+   ],
+   "primera_pieza": "Ensayo · Castillo_ensayo · Metal",
+   "diferencia_m": -0.062359577477437256,
+   "error_px": 0.00033456686205950685
+  },
+  "campana_baja": {
+   "ref_m": [
+    43.00667190551758,
+    -17.851062774658203,
+    98.13600158691406
+   ],
+   "primera_pieza": "Ensayo · Castillo_ensayo · Piedra",
+   "diferencia_m": -0.48402214395417786,
+   "error_px": 0.00027292457516943196
+  },
+  "reloj": {
+   "ref_m": [
+    49.18408203125,
+    -15.443643569946289,
+    88.85299682617188
+   ],
+   "primera_pieza": "Ensayo · Castillo_ensayo · Metal",
+   "diferencia_m": -0.06679640143459409,
+   "error_px": 0.00031211524912222287
+  }
+ }
+}

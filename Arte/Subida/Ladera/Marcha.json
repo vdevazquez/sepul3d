@@ -1,0 +1,483 @@
+{
+ "version": "v24.22.3",
+ "huellas": {
+  "Visible.json": "279fbe488d0214aeef5b6b7fdebd7abe597aadd03e78cdeb46bf1689ae3349c1",
+  "Perfil_2.json": "567e74d713e916ee645775e0206f2b08818eaf2b73ae28ecc2cf3a914f381d1a",
+  "control.json": "9bb9066edb7e771d907c0e7d3481cd4511b637c6e5916940f21a68d1433f6d9f",
+  "motor.js": "a19d6ad20a5d296d14d4d66f06c23c7c39a9440e4c6e1738e8ea0652b8f61dad",
+  "geo.js": "0d6d709cbe59a19d85d6e560da3e775c926af5db445c1a7e95c2a2f82224a823",
+  "borde.js": "44fc7a12b204a2e04020ceb8588e3a40e57d75bfdc344d09cec1db14566d23c4",
+  "contornos.json": "3cfc47c94f6b6e33bdd7b9021853ebaa2b8ed393321cb0a9520c83a600d1d42e",
+  "tramado.js": "cf35ab9c44d4abd905023bbb8ec2307bf3e9f39fa981175ed1d9a0959946f883",
+  "firme.js": "0ecbc6c3e245e01fb9c7bf1bd07085bf93a48e4562e1478207536c634190d0b7"
+ },
+ "pruebas": {
+  "primera": {
+   "control": {
+    "grupos": {
+     "Subida": {
+      "n": 4,
+      "pasos": 17848,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0164127,
+      "max_delta2_z": 0.0156438,
+      "max_camara_m": 0.0279849,
+      "p95_rms_delta2_z": 0.0005086
+     },
+     "portico": {
+      "n": 4,
+      "pasos": 5418,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0033149,
+      "max_delta2_z": 0.0023218,
+      "max_camara_m": 0.0276991,
+      "p95_rms_delta2_z": 0.0001861
+     },
+     "lateral": {
+      "n": 4,
+      "pasos": 2276,
+      "sin_acabar": 2,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0785931,
+      "max_delta2_z": 0.0701432,
+      "max_camara_m": 0.0808964,
+      "p95_rms_delta2_z": 0.0039265
+     },
+     "paralela": {
+      "n": 128,
+      "pasos": 53884,
+      "sin_acabar": 4,
+      "contactos": 84,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0209321,
+      "max_delta2_z": 0.0074934,
+      "max_camara_m": 0.0728736,
+      "p95_rms_delta2_z": 0.0010851
+     },
+     "cruce": {
+      "n": 120,
+      "pasos": 14342,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0113232,
+      "max_delta2_z": 0.0069262,
+      "max_camara_m": 0.0679804,
+      "p95_rms_delta2_z": 0.0010357
+     }
+    },
+    "total": {
+     "n": 260,
+     "pasos": 93768,
+     "sin_acabar": 6,
+     "contactos": 84,
+     "camara_baja": 0,
+     "inversiones": 0,
+     "max_dz": 0.0785931,
+     "max_delta2_z": 0.0701432,
+     "max_camara_m": 0.0808964,
+     "p95_rms_delta2_z": 0.0010498
+    },
+    "controles": {
+     "consultas": 75625,
+     "centros": 898,
+     "error_centros_m": 1.4210854715202004e-14,
+     "alturaMin": 102.94840209960938,
+     "alturaMax": 105.52999877929688
+    },
+    "rendimiento": {
+     "total_ms": 37381.736298,
+     "mediana_ms_paso_manual": 0.3103761,
+     "p95_ms_paso_manual": 0.7253626
+    }
+   },
+   "ensayo": {
+    "grupos": {
+     "Subida": {
+      "n": 4,
+      "pasos": 17848,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0164127,
+      "max_delta2_z": 0.0156438,
+      "max_camara_m": 0.0279849,
+      "p95_rms_delta2_z": 0.0005086
+     },
+     "portico": {
+      "n": 4,
+      "pasos": 5418,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0033149,
+      "max_delta2_z": 0.0023218,
+      "max_camara_m": 0.0276991,
+      "p95_rms_delta2_z": 0.0001861
+     },
+     "lateral": {
+      "n": 4,
+      "pasos": 2276,
+      "sin_acabar": 2,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0785931,
+      "max_delta2_z": 0.0701432,
+      "max_camara_m": 0.0808964,
+      "p95_rms_delta2_z": 0.0039265
+     },
+     "paralela": {
+      "n": 128,
+      "pasos": 53884,
+      "sin_acabar": 4,
+      "contactos": 84,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0209321,
+      "max_delta2_z": 0.0074934,
+      "max_camara_m": 0.0728736,
+      "p95_rms_delta2_z": 0.0010851
+     },
+     "cruce": {
+      "n": 120,
+      "pasos": 14342,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0113232,
+      "max_delta2_z": 0.0069262,
+      "max_camara_m": 0.0679804,
+      "p95_rms_delta2_z": 0.0010357
+     }
+    },
+    "total": {
+     "n": 260,
+     "pasos": 93768,
+     "sin_acabar": 6,
+     "contactos": 84,
+     "camara_baja": 0,
+     "inversiones": 0,
+     "max_dz": 0.0785931,
+     "max_delta2_z": 0.0701432,
+     "max_camara_m": 0.0808964,
+     "p95_rms_delta2_z": 0.0010498
+    },
+    "controles": {
+     "consultas": 75625,
+     "centros": 898,
+     "error_centros_m": 1.4210854715202004e-14,
+     "alturaMin": 102.94840209960938,
+     "alturaMax": 105.52999877929688
+    },
+    "rendimiento": {
+     "total_ms": 21919.750881,
+     "mediana_ms_paso_manual": 0.1872028,
+     "p95_ms_paso_manual": 0.3532775
+    }
+   },
+   "iguales": 260
+  },
+  "tercera": {
+   "control": {
+    "grupos": {
+     "Subida": {
+      "n": 4,
+      "pasos": 17848,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0164127,
+      "max_delta2_z": 0.0156438,
+      "max_camara_m": 0.1238503,
+      "p95_rms_delta2_z": 0.0005086
+     },
+     "portico": {
+      "n": 4,
+      "pasos": 5418,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0033149,
+      "max_delta2_z": 0.0023218,
+      "max_camara_m": 0.0470724,
+      "p95_rms_delta2_z": 0.0001861
+     },
+     "lateral": {
+      "n": 4,
+      "pasos": 2276,
+      "sin_acabar": 2,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0785931,
+      "max_delta2_z": 0.0701432,
+      "max_camara_m": 0.0927382,
+      "p95_rms_delta2_z": 0.0039265
+     },
+     "paralela": {
+      "n": 128,
+      "pasos": 53884,
+      "sin_acabar": 4,
+      "contactos": 84,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0209321,
+      "max_delta2_z": 0.0074934,
+      "max_camara_m": 0.2275662,
+      "p95_rms_delta2_z": 0.0010851
+     },
+     "cruce": {
+      "n": 120,
+      "pasos": 14342,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0113232,
+      "max_delta2_z": 0.0069262,
+      "max_camara_m": 0.213363,
+      "p95_rms_delta2_z": 0.0010357
+     }
+    },
+    "total": {
+     "n": 260,
+     "pasos": 93768,
+     "sin_acabar": 6,
+     "contactos": 84,
+     "camara_baja": 0,
+     "inversiones": 0,
+     "max_dz": 0.0785931,
+     "max_delta2_z": 0.0701432,
+     "max_camara_m": 0.2275662,
+     "p95_rms_delta2_z": 0.0010498
+    },
+    "controles": {
+     "consultas": 75625,
+     "centros": 898,
+     "error_centros_m": 1.4210854715202004e-14,
+     "alturaMin": 102.94840209960938,
+     "alturaMax": 105.52999877929688
+    },
+    "rendimiento": {
+     "total_ms": 34748.414093,
+     "mediana_ms_paso_manual": 0.3662705,
+     "p95_ms_paso_manual": 0.609511
+    }
+   },
+   "ensayo": {
+    "grupos": {
+     "Subida": {
+      "n": 4,
+      "pasos": 17848,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0164127,
+      "max_delta2_z": 0.0156438,
+      "max_camara_m": 0.1238503,
+      "p95_rms_delta2_z": 0.0005086
+     },
+     "portico": {
+      "n": 4,
+      "pasos": 5418,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0033149,
+      "max_delta2_z": 0.0023218,
+      "max_camara_m": 0.0470724,
+      "p95_rms_delta2_z": 0.0001861
+     },
+     "lateral": {
+      "n": 4,
+      "pasos": 2276,
+      "sin_acabar": 2,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0785931,
+      "max_delta2_z": 0.0701432,
+      "max_camara_m": 0.0927382,
+      "p95_rms_delta2_z": 0.0039265
+     },
+     "paralela": {
+      "n": 128,
+      "pasos": 53884,
+      "sin_acabar": 4,
+      "contactos": 84,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0209321,
+      "max_delta2_z": 0.0074934,
+      "max_camara_m": 0.2275662,
+      "p95_rms_delta2_z": 0.0010851
+     },
+     "cruce": {
+      "n": 120,
+      "pasos": 14342,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0113232,
+      "max_delta2_z": 0.0069262,
+      "max_camara_m": 0.213363,
+      "p95_rms_delta2_z": 0.0010357
+     }
+    },
+    "total": {
+     "n": 260,
+     "pasos": 93768,
+     "sin_acabar": 6,
+     "contactos": 84,
+     "camara_baja": 0,
+     "inversiones": 0,
+     "max_dz": 0.0785931,
+     "max_delta2_z": 0.0701432,
+     "max_camara_m": 0.2275662,
+     "p95_rms_delta2_z": 0.0010498
+    },
+    "controles": {
+     "consultas": 75625,
+     "centros": 898,
+     "error_centros_m": 1.4210854715202004e-14,
+     "alturaMin": 102.94840209960938,
+     "alturaMax": 105.52999877929688
+    },
+    "rendimiento": {
+     "total_ms": 33857.538739,
+     "mediana_ms_paso_manual": 0.3100947,
+     "p95_ms_paso_manual": 0.9419233
+    }
+   },
+   "iguales": 260
+  },
+  "velocidad": {
+   "control": {
+    "grupos": {
+     "carrera": {
+      "n": 64,
+      "pasos": 19082,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0241386,
+      "max_delta2_z": 0.0078248,
+      "max_camara_m": 0.1516146,
+      "rms_delta2_z_max": 0.0013072
+     },
+     "pie": {
+      "n": 16,
+      "pasos": 6024,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0148246,
+      "max_delta2_z": 0.0054078,
+      "max_camara_m": 0.0758095,
+      "rms_delta2_z_max": 0.0007963
+     },
+     "cruce": {
+      "n": 20,
+      "pasos": 2040,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0099084,
+      "max_delta2_z": 0.0059501,
+      "max_camara_m": 0.213363,
+      "rms_delta2_z_max": 0.0008218
+     }
+    },
+    "total": {
+     "n": 100,
+     "pasos": 27146,
+     "sin_acabar": 0,
+     "contactos": 0,
+     "camara_baja": 0,
+     "inversiones": 0,
+     "max_dz": 0.0241386,
+     "max_delta2_z": 0.0078248,
+     "max_camara_m": 0.213363,
+     "rms_delta2_z_max": 0.0013072
+    }
+   },
+   "ensayo": {
+    "grupos": {
+     "carrera": {
+      "n": 64,
+      "pasos": 19082,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0241386,
+      "max_delta2_z": 0.0078248,
+      "max_camara_m": 0.1516146,
+      "rms_delta2_z_max": 0.0013072
+     },
+     "pie": {
+      "n": 16,
+      "pasos": 6024,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0148246,
+      "max_delta2_z": 0.0054078,
+      "max_camara_m": 0.0758095,
+      "rms_delta2_z_max": 0.0007963
+     },
+     "cruce": {
+      "n": 20,
+      "pasos": 2040,
+      "sin_acabar": 0,
+      "contactos": 0,
+      "camara_baja": 0,
+      "inversiones": 0,
+      "max_dz": 0.0099084,
+      "max_delta2_z": 0.0059501,
+      "max_camara_m": 0.213363,
+      "rms_delta2_z_max": 0.0008218
+     }
+    },
+    "total": {
+     "n": 100,
+     "pasos": 27146,
+     "sin_acabar": 0,
+     "contactos": 0,
+     "camara_baja": 0,
+     "inversiones": 0,
+     "max_dz": 0.0241386,
+     "max_delta2_z": 0.0078248,
+     "max_camara_m": 0.213363,
+     "rms_delta2_z_max": 0.0013072
+    }
+   },
+   "iguales": 100
+  }
+ },
+ "sha256_detalle": "ffde965e546422580a135f39ca01ac09fd6ce8ba3b599ee8a4f34891c589bc18",
+ "metodo": "Se ejecutan marcha_perfil y marcha_foco en nativo, con y sin perfilContinuo=1. La comparación entre cada fila de marcha exige igualdad exacta. Los procesos no modifican ficheros del motor."
+}

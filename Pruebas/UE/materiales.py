@@ -40,8 +40,8 @@ class Editor:
         exec(codigo,self.espacio)
 
     def iniciar(self):
-        for tipo in ('Caliza','Enrasada','Muro','Jardin'):self.espacio['caliza'](tipo)
-        for zona in ('P01','P05','T01','ES01','Losa','Azogue','Plaza','LF02','BA01'):self.espacio['pavimento'](zona)
+        for tipo in ('Caliza','Enrasada','Muro','Jardin','Regidor','Torreones'):self.espacio['caliza'](tipo)
+        for zona in ('P01','P05','T01','T02','ES01','Losa','Azogue','Plaza','LF02','BA01','Hiladas'):self.espacio['pavimento'](zona)
 
     def existe(self,nombre):
         return self.paquetes[self.ruta+nombre]
@@ -94,20 +94,20 @@ class Editor:
 def comprobar():
     e=Editor()
     e.iniciar()
-    assert len(e.paquetes)==len(e.guardados)==len(set(e.guardados))==38
+    assert len(e.paquetes)==len(e.guardados)==len(set(e.guardados))==50
     for imagen in e.paquetes.values():
         if imagen['clase']!='imagen':continue
-        color=imagen['nombre'] in ('T_Adoquin','T_Trigo','T_Canal','T_Jardin','T_Losa','T_Azogue','T_Plaza','T_Tono','T_Calzada')
+        color=imagen['nombre'] in ('T_Adoquin','T_Trigo','T_Canal','T_Jardin','T_Losa','T_Azogue','T_Plaza','T_Tono','T_Calzada','T_Carcel','T_Barbacana')
         normal=imagen['nombre'].endswith('_N')
-        borde='TA_CLAMP' if imagen['nombre'].startswith(('T_Trigo','T_Canal')) else 'TA_WRAP'
+        borde='TA_CLAMP' if imagen['nombre'].startswith(('T_Trigo','T_Canal','T_Regidor','T_Carcel')) else 'TA_WRAP'
         assert imagen['srgb']==color and imagen['address_x']==imagen['address_y']==borde
         assert imagen['compression_settings']==('TC_NORMALMAP' if normal else 'TC_DEFAULT' if color else 'TC_MASKS')
         if color:assert not imagen['compression_no_alpha']
         if normal:assert not imagen['flip_green_channel']
-    for nombre in ('P01','P05','T01','ES01','Losa','Azogue','Plaza'):
-        p=e.existe('M_Canal_ES01' if nombre=='ES01' else 'M_Losas_T01' if nombre=='T01' else 'M_Adoquin_'+nombre)['pines']
-        color='T_Canal' if nombre=='ES01' else 'T_Trigo' if nombre=='T01' else 'T_Adoquin'
-        normal=color+'_N' if nombre in ('ES01','T01') else 'T_Adoquin_'+nombre+'_N'
+    for nombre in ('P01','P05','T01','T02','ES01','Losa','Azogue','Plaza'):
+        p=e.existe('M_Canal_ES01' if nombre=='ES01' else 'M_Losas_'+nombre if nombre in ('T01','T02') else 'M_Adoquin_'+nombre)['pines']
+        color={'ES01':'T_Canal','T01':'T_Trigo','T02':'T_Carcel'}.get(nombre,'T_Adoquin')
+        normal=color+'_N' if nombre in ('ES01','T01','T02') else 'T_Adoquin_'+nombre+'_N'
         if nombre in ('Losa','Azogue','Plaza'):color,normal='T_'+nombre,'T_'+nombre+'_N'
         base,pin=p['MP_BASE_COLOR']
         assert base['texture'] is e.existe(color) and base['sampler_type']=='SAMPLERTYPE_COLOR' and pin=='RGB'
@@ -118,7 +118,7 @@ def comprobar():
         suma=base['UVs'][0]
         assert suma['clase']=='suma' and n['UVs'][0] is suma
         assert suma['A'][0]['coordinate_index']==1 and suma['B'][0]['coordinate_index']==2
-    for material,textura in (('M_Tono_LF02','T_Tono'),('M_Calzada','T_Calzada')):
+    for material,textura in (('M_Tono_LF02','T_Tono'),('M_Calzada','T_Calzada'),('M_Adoquin_BA01','T_Barbacana')):
         p=e.existe(material)['pines']
         peso=p['MP_BASE_COLOR'][0]['Alpha']
         assert peso[0]['clase']=='vertice' and peso[1]=='A'
@@ -142,7 +142,7 @@ def comprobar():
     n=p['MP_BASE_COLOR'][0]
     assert n['B'][0]['r']==1.12 and n['A'][0]['B'][0]['texture'] is e.existe('T_Enrasada')
     assert n['A'][0]['A'][0]['clase']=='vertice'
-    for nombre in ('Caliza','Enrasada','Muro','Jardin'):
+    for nombre in ('Caliza','Enrasada','Muro','Jardin','Regidor','Torreones'):
         p=e.existe('M_'+nombre)['pines']
         base=p['MP_BASE_COLOR'][0]
         assert p['MP_ROUGHNESS'][0]['r']==(.96 if nombre=='Jardin' else .94 if nombre=='Muro' else .90)
@@ -158,7 +158,7 @@ def comprobar():
     e.existe('M_Adoquin_P01')['two_sided']=False
     e.existe('T_Adoquin')['address_y']='EDICION'
     e.iniciar()
-    assert len(e.guardados)==38 and not e.existe('M_Adoquin_P01')['two_sided']
+    assert len(e.guardados)==50 and not e.existe('M_Adoquin_P01')['two_sided']
     assert e.existe('T_Adoquin')['address_y']=='EDICION'
     fallos=['T_Adoquin','T_Adoquin_P01_N','T_Adoquin_P05_N','guardar M_Adoquin_P01','guardar T_Adoquin',
             'guardar T_Adoquin_P05_N','M_Adoquin_P05 MP_ROUGHNESS','M_Adoquin_P01 MP_BASE_COLOR',
@@ -171,11 +171,15 @@ def comprobar():
             'T_Losa','T_Azogue_N','guardar M_Adoquin_Plaza','M_Adoquin_Losa MP_NORMAL',
             'M_Adoquin_Plaza MP_BASE_COLOR','M_Adoquin_Azogue MP_ROUGHNESS',
             'T_Tono','T_Tono_N','guardar M_Tono_LF02','M_Tono_LF02 MP_NORMAL','M_Tono_LF02 MP_BASE_COLOR',
-            'T_Calzada','T_Calzada_N','guardar M_Calzada','M_Calzada MP_ROUGHNESS']
+            'T_Calzada','T_Calzada_N','guardar M_Calzada','M_Calzada MP_ROUGHNESS',
+            'T_Regidor','T_Regidor_N','guardar M_Regidor','M_Regidor MP_NORMAL',
+            'T_Torreones','T_Torreones_N','guardar M_Torreones','M_Torreones MP_BASE_COLOR',
+            'T_Carcel','T_Carcel_N','guardar M_Losas_T02','M_Losas_T02 MP_ROUGHNESS',
+            'T_Barbacana','T_Barbacana_N','guardar M_Adoquin_BA01','M_Adoquin_BA01 MP_NORMAL']
     for caso in fallos:
         try:Editor(caso).iniciar()
         except RuntimeError:continue
         raise AssertionError('No se detectó '+caso)
-    print(f'65 OK  Materiales · 25 texturas, 13 grafos, preservación de cambios y {len(fallos)} errores. Editor simulado.')
+    print(f'65 OK  Materiales · 33 texturas, 17 grafos, preservación de cambios y {len(fallos)} errores. Editor simulado.')
 
 if __name__=='__main__':comprobar()

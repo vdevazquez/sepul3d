@@ -1,0 +1,82 @@
+{
+ "estado": "Estudio H06. Medidas aproximadas de niveles exteriores, sin levantamiento de obra.",
+ "origen_epsg25830": [
+  437250,
+  4572050,
+  900
+ ],
+ "origen": [
+  -30.55,
+  75.9
+ ],
+ "T": [
+  0.7085396172553271,
+  -0.7056710358089486
+ ],
+ "N": [
+  0.7056710358089486,
+  0.7085396172553271
+ ],
+ "uvw": [
+  [
+   0.0,
+   0.12,
+   89.58
+  ],
+  [
+   1.8,
+   0.13,
+   89.42
+  ],
+  [
+   3.7,
+   -0.09,
+   89.13
+  ],
+  [
+   5.7,
+   -0.3,
+   88.79
+  ],
+  [
+   8.25,
+   -0.04,
+   88.55
+  ],
+  [
+   10.32,
+   0.04,
+   88.33
+  ],
+  [
+   12.18,
+   0.22,
+   88.1
+  ],
+  [
+   13.35,
+   0.415,
+   88.0
+  ],
+  [
+   14.31,
+   0.527,
+   87.84
+  ]
+ ],
+ "ecuacion": "Z local = a*u + b*v + c + d*u² + e*u*v. Ajuste robusto a 90 C2 de la calle alta. La z se extingue dentro del muro.",
+ "coeficientes": [
+  -0.12936058683424,
+  0.021173406965836188,
+  88.92136391834904,
+  0.0010073652021187506,
+  -0.00866020409939727
+ ],
+ "ancho_m": 0.5,
+ "altura_ensayo_m": {
+  "portal": 86.44,
+  "alero": 94.565
+ },
+ "acceso": "Portal y cancela representados como cerrados. El quiebro de la linde y las elevaciones de los dos vuelos apoyan el recinto. Respaldo insuficiente para suponer peldaños, determinar la luz exacta o habilitar entrada.",
+ "fuentes": "DGC 40227 INSPIRE CP, BU y AD de 21 de agosto de 2026. Observación exterior 13/04/2015 y catálogo municipal PECH pp. 257–258. PNOA 2018 y 2025, ortofoto julio 2023 y 2025."
+}

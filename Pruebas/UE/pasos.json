@@ -1,12 +1,12 @@
 {
   "metodo": "Ensayo por el eje en planta cada 5 cm o menos. Incluye huellas, pies provisionales del Azogue, mueble experimental, coches y troncos. Excluye personas, desniveles, tiempo de respuesta y obstáculos móviles. Mínimos muestreados, sin certificación de paso. 10000+ son muebles y 20000+ corresponden al vuelo PNOA.",
   "borde": {
-    "celdas": 2073,
-    "caras": 6852,
-    "vertices": 3928,
-    "aristas_coincidentes": 982,
-    "area_horizontal_m2": 518.2499999999999,
-    "caras_relieve_total": 746906
+    "celdas": 2533,
+    "caras": 9340,
+    "vertices": 5267,
+    "aristas_coincidentes": 1166,
+    "area_horizontal_m2": 633.2499999999999,
+    "caras_relieve_total": 748474
   },
   "galibo": {
     "metodo": "Intersección en planta de las caras del dintel SPL1 con cada triángulo de la rasante LDR1 bajo él. Extremos de la distancia vertical entre planos en los vértices de cada intersección. Dintel y terreno interpolados, sin comprobación sobre el terreno.",
@@ -116,7 +116,7 @@
       "tramo_m": 3.8189,
       "minimo_centro_m": 4.5824,
       "holgura_m": 4.0124,
-      "referencia": 10212,
+      "referencia": 10235,
       "estacion_m": 3.8189,
       "p_local_m": [
         31.0,
@@ -130,7 +130,7 @@
       "tramo_m": 92.83,
       "minimo_centro_m": 0.1202,
       "holgura_m": -0.1548,
-      "referencia": 10384,
+      "referencia": 10451,
       "estacion_m": 1.5997,
       "p_local_m": [
         19.8242,
@@ -144,7 +144,7 @@
       "tramo_m": 92.4749,
       "minimo_centro_m": 0.1782,
       "holgura_m": -0.0968,
-      "referencia": 10384,
+      "referencia": 10451,
       "estacion_m": 1.2497,
       "p_local_m": [
         19.7962,
@@ -158,7 +158,7 @@
       "tramo_m": 92.8366,
       "minimo_centro_m": 0.2833,
       "holgura_m": 0.0083,
-      "referencia": 10387,
+      "referencia": 10454,
       "estacion_m": 0.0,
       "p_local_m": [
         21.2099,
@@ -172,7 +172,7 @@
       "tramo_m": 92.8309,
       "minimo_centro_m": 0.2833,
       "holgura_m": 0.0083,
-      "referencia": 10387,
+      "referencia": 10454,
       "estacion_m": 0.0,
       "p_local_m": [
         21.21,

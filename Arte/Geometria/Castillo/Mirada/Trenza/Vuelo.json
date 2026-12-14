@@ -1,0 +1,315 @@
+{
+ "sha256_glb": "17d9d401ce8f0e3526fa58dfe4a23884675d90e151e43e0ae39584890815365e",
+ "ventana": "En ejes de espadaña a ±2,1 m del centro. Cota local superior a 98,60 m. Sin trasladar los vuelos entre sí.",
+ "vertical": "Altura de la primera intersección desde arriba menos la del eco, en m. Orden mínimo, mediana, p95 y máximo. El nido es Madera y la cruz y campanas son Metal. Sin correcciones por clase.",
+ "sensibilidad": "Cada radio usa para cada eco la mejor aproximación entre XY original y 16 direcciones a esa distancia. Control optimista de sensibilidad al borde, sin corregir la posición de la malla ni del vuelo.",
+ "comparacion": {
+  "2018": {
+   "sha256_laz": "459f36d26eb48644b53defd12e322a8b109398cff7403ac629ce88ea81122900",
+   "todos": {
+    "n": 8,
+    "z_local_m": [
+     101.12,
+     101.725,
+     101.832,
+     101.86
+    ],
+    "en_modelo": 6,
+    "dz_m": [
+     -0.5545,
+     -0.0247,
+     0.0713,
+     0.0989
+    ]
+   },
+   "clasificaciones": {
+    "6": 8
+   },
+   "banda_sobre_101_5m": {
+    "n": 7,
+    "z_local_m": [
+     101.59,
+     101.73,
+     101.836,
+     101.86
+    ],
+    "en_modelo": 6,
+    "dz_m": [
+     -0.5545,
+     -0.0247,
+     0.0713,
+     0.0989
+    ]
+   },
+   "banda_coincidente_con_nido": {
+    "n": 5,
+    "z_local_m": [
+     101.59,
+     101.73,
+     101.77,
+     101.78
+    ],
+    "en_modelo": 5,
+    "dz_m": [
+     -0.117,
+     -0.0137,
+     0.0768,
+     0.0989
+    ]
+   },
+   "por_material": {
+    "Madera": {
+     "n": 5,
+     "z_local_m": [
+      101.59,
+      101.73,
+      101.77,
+      101.78
+     ],
+     "en_modelo": 5,
+     "dz_m": [
+      -0.117,
+      -0.0137,
+      0.0768,
+      0.0989
+     ]
+    },
+    "Piedra": {
+     "n": 1,
+     "z_local_m": [
+      101.86,
+      101.86,
+      101.86,
+      101.86
+     ],
+     "en_modelo": 1,
+     "dz_m": [
+      -0.5545,
+      -0.5545,
+      -0.5545,
+      -0.5545
+     ]
+    },
+    "fuera": {
+     "n": 2,
+     "z_local_m": [
+      101.12,
+      101.395,
+      101.6425,
+      101.67
+     ],
+     "en_modelo": 0,
+     "dz_m": null
+    }
+   },
+   "sensibilidad": {
+    "0": {
+     "desvios_horizontales": 1,
+     "con_malla": 6,
+     "residuo_vertical_min_abs_m": [
+      0.0115,
+      0.0674,
+      0.4451,
+      0.5545
+     ],
+     "compatibilidad_15cm": 5
+    },
+    "0.075": {
+     "desvios_horizontales": 17,
+     "con_malla": 7,
+     "residuo_vertical_min_abs_m": [
+      0.0004,
+      0.0236,
+      0.335,
+      0.4314
+     ],
+     "compatibilidad_15cm": 6
+    },
+    "0.15": {
+     "desvios_horizontales": 17,
+     "con_malla": 7,
+     "residuo_vertical_min_abs_m": [
+      0.0018,
+      0.0234,
+      0.2185,
+      0.268
+     ],
+     "compatibilidad_15cm": 6
+    },
+    "0.3": {
+     "desvios_horizontales": 17,
+     "con_malla": 8,
+     "residuo_vertical_min_abs_m": [
+      0.0007,
+      0.0105,
+      0.1302,
+      0.1652
+     ],
+     "compatibilidad_15cm": 7
+    }
+   }
+  },
+  "2025": {
+   "sha256_laz": "b3045b595c2072013df96e2b82339e80076faafc784068c0cbeb44eec6fb1af8",
+   "todos": {
+    "n": 35,
+    "z_local_m": [
+     98.635,
+     101.487,
+     101.7326,
+     101.767
+    ],
+    "en_modelo": 31,
+    "dz_m": [
+     -0.182,
+     0.053,
+     2.7099,
+     3.0407
+    ]
+   },
+   "clasificaciones": {
+    "5": 17,
+    "6": 18
+   },
+   "banda_sobre_101_5m": {
+    "n": 17,
+    "z_local_m": [
+     101.592,
+     101.679,
+     101.7518,
+     101.767
+    ],
+    "en_modelo": 17,
+    "dz_m": [
+     -0.144,
+     0.0005,
+     0.3381,
+     1.3428
+    ]
+   },
+   "banda_coincidente_con_nido": {
+    "n": 16,
+    "z_local_m": [
+     101.592,
+     101.678,
+     101.7528,
+     101.767
+    ],
+    "en_modelo": 16,
+    "dz_m": [
+     -0.144,
+     -0.0006,
+     0.0615,
+     0.0869
+    ]
+   },
+   "por_material": {
+    "Madera": {
+     "n": 26,
+     "z_local_m": [
+      98.635,
+      101.628,
+      101.7425,
+      101.767
+     ],
+     "en_modelo": 26,
+     "dz_m": [
+      -0.144,
+      0.0427,
+      2.7541,
+      3.0407
+     ]
+    },
+    "Metal": {
+     "n": 1,
+     "z_local_m": [
+      101.717,
+      101.717,
+      101.717,
+      101.717
+     ],
+     "en_modelo": 1,
+     "dz_m": [
+      1.3428,
+      1.3428,
+      1.3428,
+      1.3428
+     ]
+    },
+    "Piedra": {
+     "n": 4,
+     "z_local_m": [
+      100.661,
+      100.9295,
+      101.0372,
+      101.047
+     ],
+     "en_modelo": 4,
+     "dz_m": [
+      -0.182,
+      0.2018,
+      0.3579,
+      0.3744
+     ]
+    },
+    "fuera": {
+     "n": 4,
+     "z_local_m": [
+      99.276,
+      100.7095,
+      101.388,
+      101.487
+     ],
+     "en_modelo": 0,
+     "dz_m": null
+    }
+   },
+   "sensibilidad": {
+    "0": {
+     "desvios_horizontales": 1,
+     "con_malla": 31,
+     "residuo_vertical_min_abs_m": [
+      0.0005,
+      0.1185,
+      2.7099,
+      3.0407
+     ],
+     "compatibilidad_15cm": 19
+    },
+    "0.075": {
+     "desvios_horizontales": 17,
+     "con_malla": 34,
+     "residuo_vertical_min_abs_m": [
+      0.0,
+      0.0844,
+      2.7589,
+      3.038
+     ],
+     "compatibilidad_15cm": 23
+    },
+    "0.15": {
+     "desvios_horizontales": 17,
+     "con_malla": 35,
+     "residuo_vertical_min_abs_m": [
+      0.0003,
+      0.0486,
+      2.5996,
+      3.0335
+     ],
+     "compatibilidad_15cm": 24
+    },
+    "0.3": {
+     "desvios_horizontales": 17,
+     "con_malla": 35,
+     "residuo_vertical_min_abs_m": [
+      0.0005,
+      0.0336,
+      2.3509,
+      2.9433
+     ],
+     "compatibilidad_15cm": 25
+    }
+   }
+  }
+ }
+}

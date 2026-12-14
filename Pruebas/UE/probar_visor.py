@@ -20,16 +20,17 @@ plaza=registro['comprobaciones_plaza']
 giro=registro['comprobaciones_tapia']
 acabados=registro['comprobaciones_acabados']
 vuelos=registro['comprobaciones_vuelo']
-assert [q['camara'] for q in vuelos]==['C16','C30','C82','C83']
-assert len(acabados)==44
+assert [q['camara'] for q in vuelos]==['C16','C30','C82','C83','C105','C106','C107']
+assert len(acabados)==101
 estaciones_control={m["camara"] for m in plaza+giro+vuelos+acabados}|{"C77"}
+ejes={e['camara']:e for e in registro['ejes']}
 leidos=[]
 assert [m['tramo'] for m in giro]==[39,47,46]
 assert [m['codigo'] for m in plaza]==['P02','P01','E3','P05']
 with (raiz/'Visibilidad.csv').open(encoding='utf-8',newline='') as f:
     filas=list(csv.DictReader(f,delimiter=';'))
 def foto(nombre):
-    if args.capturas:pagina.screenshot(path=str(args.capturas/nombre))
+    if args.capturas:pagina.screenshot(path=str(args.capturas/nombre),full_page=True)
 def esperar(identificador):
     pagina.wait_for_function('id=>document.body.dataset.toma===id',arg=identificador,timeout=8000)
 def texto(id):return pagina.locator('#'+id).text_content()
@@ -57,11 +58,20 @@ with sync_playwright() as pw:
         assert texto('nombre')==fila['nombre']
         assert texto('lente').split(' ')[0]==fila['focal_mm'].removesuffix('.0').replace('.',',')
         assert texto('muestra')=='160 · 90'
+        eje=ejes.get(fila['id'])
+        assert pagina.locator('#eje').is_visible()==bool(eje)
+        if eje:
+            assert texto('contacto').split(' · B')[0]==eje['superficie']
+            for control,campo in [('axial','distancia_m'),('blender','distancia_blender_m')]:
+                assert texto(control)==f"{eje[campo]:.3f}".replace('.',',')+' m'
+            if eje['camara']=='C19':assert 'Sin las copas' in texto('motivo')
+            if eje['camara']=='C107':assert '722' in texto('motivo') and '32,928 m' in texto('motivo')
+            if eje['correccion_vertical_de_control_mm']:assert 'vertical' in texto('motivo')
         for letra in 'AB':
             assert texto('pieza'+letra)==fila['muestra_160_90_'+letra]
             d=fila['profundidad_'+letra+'_m']
             assert texto('cota'+letra)==('—' if not d else ('≥ ' if float(d)==655.35 else '')+f'{float(d):.2f}'.replace('.',',')+' m')
-        if fila['id'] in ('C02','C06','C29','C49','C65','C73','C74','C75','C78','C79','C80','C81','C82','C83','C84','C85','C90','C91','C92','C93'):
+        if fila['id'] in ('C02','C06','C29','C49','C65','C73','C74','C75','C78','C79','C80','C81','C82','C83','C84','C85','C90','C91','C92','C93','C94','C95','C96','C97','C98','C99','C100','C101','C102','C103','C104','C105','C106','C107','C108','C109','C110','C111','C112','C113','C114'):
             foto('Estacion_'+fila['id']+'.png')
         if fila['id'] in estaciones_control:
             area=pagina.locator('#vista').bounding_box()
@@ -78,7 +88,8 @@ with sync_playwright() as pw:
                         else:pagina.keyboard.press('p')
                     assert int(pagina.locator('body').get_attribute('data-perfil'))==perfil
                     assert texto('piezaB')==q['superficies'][perfil]
-                    assert texto('cotaB')==f"{q['profundidades_m'][perfil]:.2f}".replace('.',',')+' m'
+                    distancia=q['profundidades_m'][perfil]
+                    assert texto('cotaB')==('—' if not distancia else f"{distancia:.2f}".replace('.',',')+' m')
                     if q['grupos'][perfil]==3:assert texto('acabado')=='Adoquín P05'
                     else:assert texto('acabado')==''
                     foto('Estacion_'+fila['id']+'_P'+str(perfil)+'.png')
@@ -126,18 +137,31 @@ with sync_playwright() as pw:
     for w,h in [(1920,1080),(1024,768),(820,1180),(390,844),(360,800)]:
         ancho(w,h)
         if w==390:foto('Estacion_C15_movil.png')
+    for camara in ('C100','C107'):
+        avanzar(next(i for i,fila in enumerate(filas) if fila['id']==camara))
+        ancho(360,800)
+        assert pagina.locator('#eje').is_visible()
+        foto('Estacion_'+camara+'_movil.png')
     assert leidos==acabados
     assert not errores and pagina.locator('#error').is_hidden(),errores
     informe=dict(navegador='Chromium '+navegador.version,
         sha256=hashlib.sha256(html).hexdigest(),vistas=len(filas),controles_acabados=len(leidos),
         verificaciones=['Apertura directa en C08 y vuelta a C01','Códigos, títulos, distancias focales y profundidades A/B de la muestra 160 por 90 en todas las estaciones',
+            f'{len(ejes)} comprobaciones del eje óptico. Retirar las copas en C19, identificar el punto transparente de C107 y comparar diez vistas de pavimento',
             'C77, paño de 0537 en la muestra 149 por 60',
             'C47, C78 y C79, cara del cierre en la Subida El Salvador',
             'C81 y C82, paños P02, P01 y P05 y banco E3 mediante el puntero',
             'C90 a C92, Ladera de Los Fueros y Bajada. C93, pórtico, rasante y pretil',
-            'P y botón de vegetación y vehículos en C16, C30, C82 y C83',
+            'C94 a C98, cubierta, fachada y pretil de Fernán 12, portal del Vado, poniente del Salvador y rasantes',
+            'C99, hastial de Alfonso VI y Azogue. C100, C101 y C102, fachada del Castillo y plaza',
+            'C103 y C104, pretil, peana y acceso desde Alfonso VI',
+            'C105 a C107, murete, tabicas y dos conjuntos de frondas en la Subida',
+            'C108 y C109, puerta de la Casa del Regidor y placa de la Plaza del Trigo',
+            'C110 a C113, losas de T02 e hiladas en Barbacana',
+            'C114, bajo el soporte de España 18',
+            'P y botón de vegetación y vehículos en C16, C30, C82, C83 y C105 a C107',
             f'Cuatro modos de visualización y {len(acabados)} puntos de control de acabados y superficies','Límites y posición intermedia de la división',
-            'Flechas y selección con puntero','Anchuras de 360, 390, 820, 1024 y 1920 px'],
+            'Flechas y selección con puntero','Anchuras de 360, 390, 820, 1024 y 1920 px','C100 y C107 en pantalla de 360 px'],
         errores=errores,alcance='HTML de control de geometrías del cliente. Sin Unreal ni medición en la calle.')
     navegador.close()
 if args.registrar:(raiz/'PruebaVisor.json').write_text(json.dumps(informe,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')

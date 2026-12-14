@@ -1,0 +1,238 @@
+{
+ "fuentes": {
+  "motor.js": "823e0a70c806a2f3f128475ee26ded4ac61b03e82b98c231d7742dc55ecba22f",
+  "geo.js": "0d6d709cbe59a19d85d6e560da3e775c926af5db445c1a7e95c2a2f82224a823",
+  "control.json": "7d200b88ce5fa1c72390d9550c545dae02c72cff913a44ab89eb73c00afd906c",
+  "viraje.js": "a10a52c767600c8f06b55fcc07d6d61754f7adc52388df0ab05df7e1fddbe631",
+  "distancia.js": "4c3a89ea3157af4c1cb9053eec52dda9eb19887737b7340dd2b01a67d4ff86fc",
+  "entrada": "dfe22eae138798de6c4776329d9cec9590fa03ad6bdf9a0c8c549af0e3aa6e1d",
+  "vueltas": "d4da0ffa45b6e231cbb2a1fd9340df86c92fdfe1e554ff9d1c6b8b8bc451e4cd",
+  "roces": "cbd9563e2250b8c8837212509ad9424e70153d4a95c52f55c271f17e741af9b5"
+ },
+ "registro": "55d01a8d68cb594706ee0553ba3e00764f758131d19cd47be6834f84bdb7bc30",
+ "radio_m": 0.275,
+ "contacto_mm": 1,
+ "variantes": {
+  "roceD0": {
+   "primero": 349,
+   "ultimo": 452,
+   "pasos_por_pared": {
+    "543": 104
+   },
+   "perforaciones": []
+  },
+  "roceI1": {
+   "primero": 349,
+   "ultimo": 453,
+   "pasos_por_pared": {
+    "543": 105
+   },
+   "perforaciones": []
+  },
+  "roceD1": {
+   "primero": 349,
+   "ultimo": 452,
+   "pasos_por_pared": {
+    "543": 104
+   },
+   "perforaciones": []
+  },
+  "roceI5": {
+   "primero": 349,
+   "ultimo": 454,
+   "pasos_por_pared": {
+    "543": 106
+   },
+   "perforaciones": []
+  },
+  "roceD5": {
+   "primero": 349,
+   "ultimo": 451,
+   "pasos_por_pared": {
+    "543": 103
+   },
+   "perforaciones": []
+  },
+  "roceI12": {
+   "primero": 349,
+   "ultimo": 456,
+   "pasos_por_pared": {
+    "543": 108
+   },
+   "perforaciones": []
+  },
+  "roceD12": {
+   "primero": 349,
+   "ultimo": 449,
+   "pasos_por_pared": {
+    "543": 101
+   },
+   "perforaciones": []
+  },
+  "roceI36": {
+   "primero": 349,
+   "ultimo": 468,
+   "pasos_por_pared": {
+    "543": 120
+   },
+   "perforaciones": []
+  },
+  "roceD36": {
+   "primero": 349,
+   "ultimo": 442,
+   "pasos_por_pared": {
+    "543": 94
+   },
+   "perforaciones": []
+  },
+  "roceI60": {
+   "primero": 349,
+   "ultimo": 488,
+   "pasos_por_pared": {
+    "543": 140
+   },
+   "perforaciones": []
+  },
+  "roceD60": {
+   "primero": 349,
+   "ultimo": 437,
+   "pasos_por_pared": {
+    "543": 89
+   },
+   "perforaciones": []
+  },
+  "roceI90": {
+   "primero": 349,
+   "ultimo": 499,
+   "pasos_por_pared": {
+    "543": 151
+   },
+   "perforaciones": []
+  },
+  "roceD90": {
+   "primero": 349,
+   "ultimo": 431,
+   "pasos_por_pared": {
+    "543": 83
+   },
+   "perforaciones": []
+  },
+  "roceI135": {
+   "primero": 349,
+   "ultimo": 499,
+   "pasos_por_pared": {
+    "543": 151
+   },
+   "perforaciones": []
+  },
+  "roceD135": {
+   "primero": 349,
+   "ultimo": 425,
+   "pasos_por_pared": {
+    "543": 77
+   },
+   "perforaciones": []
+  },
+  "roceI180": {
+   "primero": 349,
+   "ultimo": 499,
+   "pasos_por_pared": {
+    "543": 151
+   },
+   "perforaciones": []
+  },
+  "roceD180": {
+   "primero": 349,
+   "ultimo": 422,
+   "pasos_por_pared": {
+    "543": 74
+   },
+   "perforaciones": []
+  }
+ },
+ "eje": [
+  {
+   "i": 348,
+   "p": [
+    7.80745,
+    -42.2493
+   ],
+   "rumbo": 0.712,
+   "orientacion": 1.3801,
+   "v": 1.12772,
+   "contacto": {
+    "id": 543,
+    "d_m": 0.2751,
+    "p": [
+     7.77448,
+     -41.97618
+    ]
+   }
+  },
+  {
+   "i": 349,
+   "p": [
+    7.82693,
+    -42.24694
+   ],
+   "rumbo": 0.712,
+   "orientacion": 1.37056,
+   "v": 1.17739,
+   "contacto": {
+    "id": 543,
+    "d_m": 0.2751,
+    "p": [
+     7.79396,
+     -41.97383
+    ]
+   }
+  },
+  {
+   "i": 360,
+   "p": [
+    8.09141,
+    -42.21501
+   ],
+   "rumbo": 0.712,
+   "orientacion": 1.34045,
+   "v": 1.6669,
+   "contacto": {
+    "id": 543,
+    "d_m": 0.2751,
+    "p": [
+     8.05844,
+     -41.9419
+    ]
+   }
+  },
+  {
+   "i": 444,
+   "p": [
+    11.68041,
+    -41.78172
+   ],
+   "rumbo": 0.712,
+   "orientacion": 1.33865,
+   "v": 2.99302,
+   "contacto": {
+    "id": 543,
+    "d_m": 0.2751,
+    "p": [
+     11.64744,
+     -41.5086
+    ]
+   }
+  },
+  {
+   "i": 499,
+   "p": [
+    14.29452,
+    -39.98661
+   ],
+   "rumbo": 0.712,
+   "orientacion": 0.71208,
+   "v": 4.2,
+   "contacto": null
+  }
+ ]
+}

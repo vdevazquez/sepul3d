@@ -11,9 +11,13 @@ def cargar(path):
         datos=d['p'] if 'p' in d else np.column_stack([d[k]for k in 'xyzc'])
         return datos[datos[:,3]==6,:3]
     import laspy
-    d=laspy.read(path)
-    mask=(d.x>437240)&(d.x<437405)&(d.y>4571950)&(d.y<4572102)&(d.classification==6)
-    return np.column_stack([np.asarray(a)[mask]for a in [d.x,d.y,d.z]])-[437250,4572050,900]
+    trozos=[]
+    with laspy.open(path,laz_backend=laspy.LazBackend.Lazrs)as fuente:
+        for d in fuente.chunk_iterator(200000):
+            mask=(d.x>437240)&(d.x<437405)&(d.y>4571950)&(d.y<4572102)&(d.classification==6)
+            if np.any(mask):
+                trozos.append(np.column_stack([np.asarray(a)[mask]for a in [d.x,d.y,d.z]])-[437250,4572050,900])
+    return np.vstack(trozos)
 data=np.unique(np.vstack([cargar(Path(k)) for k in sys.argv[1:3]]),axis=0)
 src=Path(sys.argv[3])
 P=json.loads((src/'Base_Sepulveda/Volumenes_Catastro.json').read_text(encoding='utf-8'))
@@ -32,9 +36,12 @@ stats={}
 ocupacion=set()
 verticales=[];espaciales=[];anillos=[];propias=[];dependientes=[]
 sin_puntos=[]
+# El contraste de las plazas se limita a estas cubiertas. Las demás calles y piezas de mobiliario
+# tienen controles propios. Encuentro se verifica por su matriz, para no duplicar partes.
+parcelas={'Esquina25','Este11','Este9','Plaza821','Plaza834','Soportales','Sur13','Sur15','Sur16','Sur17','Sur18','Sur19','Sur24','Trigo'}
 for archivo in sorted(root.glob('*_ensayo.glb')):
     nombre=archivo.name.replace('_ensayo.glb','')
-    if nombre in ['Salvador','Museo','Cruce','Moviles']:continue
+    if nombre not in parcelas and nombre!='Encuentro':continue
     tris,digest=triangulos(nombre)
     info=json.loads(archivo.with_suffix('.json').read_text(encoding='utf-8'))
     if nombre=='Encuentro':
@@ -85,6 +92,7 @@ for archivo in sorted(root.glob('*_ensayo.glb')):
             v=esq.mean(axis=0);z,dz=piso(*v)
             medidas.append({'XY':v.round(3).tolist(),'Z':float(z),'diferencia_diagonales_m':float(dz),'alto':ob['alto']})
         conjunto['mobiliario']=medidas
+assert set(stats)==parcelas
 (root/'Control_plaza.json').write_text(json.dumps(stats,ensure_ascii=False,indent=2),encoding='utf-8')
 
 pts=np.vstack(anillos)

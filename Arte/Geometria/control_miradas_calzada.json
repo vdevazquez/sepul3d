@@ -1,0 +1,173 @@
+{
+  "sha256": {
+    "miradas_calzada.py": "b60f91ac9499622dd8a15ca9adb8fa70b6bd2b9252df5f7f027762c9ddadd89b",
+    "Miradas_calzada.json": "7120700d5effacff8fb2d1d1d0d4e889de961b80e96251d39049118f88ec6a3d",
+    "control_montaje.json": "c117eed1df2ab9ba65e2de2998455df3f6a07f3e4929b7409b1874b132f09b63",
+    "Opticas.json": "5c8f186df3978d35f1d1f9d23e0d5d39526d7c7474853f95c88c3b2b625bcbd3",
+    "paños.npz": "2b300822baadf678f19cf32fc0b8b4437812a869b324029d58c0048a2ddc2013",
+    "Calzadas/Rayos.json": "6505e4dae1f1cb77d2b4590627f9f3d947a014b059f1ee51f1f2534eb56722d6"
+  },
+  "lectura": "Primer triángulo en una cuadrícula uniforme de 64 × 36, a 1,65 m de altura y 56° de campo vertical. Alcance de 60 m. El centro es un rayo adicional. La cobertura alfa se pondera con Tinte interpolado en la intersección. Se ignoran iluminación, filtrado y opacidad de otras superficies.",
+  "vistas": {
+    "C110": {
+      "objeto": "Apariencia · T02 · losa_clara",
+      "origen_m": [
+        20.6018009,
+        -42.9424019,
+        78.9620361
+      ],
+      "primer_contacto_m": [
+        23.2070503,
+        -37.7058334,
+        77.3957672
+      ],
+      "distancia_m": 6.0549296,
+      "uv_centro": [
+        0.4814892,
+        0.4938978
+      ],
+      "alfa_centro": 1.0,
+      "tamano": [
+        64,
+        36
+      ],
+      "rayos": 2304,
+      "primer_impacto": 875,
+      "caras_distintas": 350,
+      "fraccion_geometrica": 0.3797743,
+      "fraccion_ponderada_alfa": 0.3797743,
+      "fraccion_opaca": 0.3797743,
+      "error_en_m": 4.1e-06,
+      "limites_uv": [
+        [
+          0.2935798,
+          0.1400965
+        ],
+        [
+          0.8917184,
+          0.8824783
+        ]
+      ]
+    },
+    "C111": {
+      "objeto": "Apariencia · BA01 · calzada",
+      "origen_m": [
+        47.9199982,
+        -0.32,
+        79.8152008
+      ],
+      "primer_contacto_m": [
+        46.7699165,
+        3.9432347,
+        77.7577438
+      ],
+      "distancia_m": 4.8714461,
+      "uv_centro": [
+        3.2815654,
+        -0.0734964
+      ],
+      "alfa_centro": 1.0,
+      "tamano": [
+        64,
+        36
+      ],
+      "rayos": 2304,
+      "primer_impacto": 1122,
+      "caras_distintas": 251,
+      "fraccion_geometrica": 0.4869792,
+      "fraccion_ponderada_alfa": 0.4169055,
+      "fraccion_opaca": 0.296441,
+      "error_en_m": 4.2e-06,
+      "limites_uv": [
+        [
+          1.8068667,
+          -1.1047494
+        ],
+        [
+          13.1596035,
+          1.6417497
+        ]
+      ]
+    },
+    "C112": {
+      "objeto": "Apariencia · BA01 · calzada",
+      "origen_m": [
+        43.7999992,
+        12.7600002,
+        78.5363998
+      ],
+      "primer_contacto_m": [
+        40.2636223,
+        16.3573494,
+        76.6702499
+      ],
+      "distancia_m": 5.3786056,
+      "uv_centro": [
+        9.8350289,
+        0.0220876
+      ],
+      "alfa_centro": 1.0,
+      "tamano": [
+        64,
+        36
+      ],
+      "rayos": 2304,
+      "primer_impacto": 854,
+      "caras_distintas": 212,
+      "fraccion_geometrica": 0.3706597,
+      "fraccion_ponderada_alfa": 0.2993692,
+      "fraccion_opaca": 0.1662326,
+      "error_en_m": 4.1e-06,
+      "limites_uv": [
+        [
+          8.1082068,
+          -1.1909054
+        ],
+        [
+          31.584406,
+          1.0089899
+        ]
+      ]
+    },
+    "C113": {
+      "objeto": "Apariencia · BA01 · calzada",
+      "origen_m": [
+        13.5799999,
+        55.0999985,
+        77.5044022
+      ],
+      "primer_contacto_m": [
+        16.4897919,
+        50.5715179,
+        75.852562
+      ],
+      "distancia_m": 5.6305063,
+      "uv_centro": [
+        29.1536236,
+        -0.0502067
+      ],
+      "alfa_centro": 1.0,
+      "tamano": [
+        64,
+        36
+      ],
+      "rayos": 2304,
+      "primer_impacto": 1029,
+      "caras_distintas": 257,
+      "fraccion_geometrica": 0.4466146,
+      "fraccion_ponderada_alfa": 0.3840884,
+      "fraccion_opaca": 0.2673611,
+      "error_en_m": 4e-06,
+      "limites_uv": [
+        [
+          12.1540133,
+          -1.2011827
+        ],
+        [
+          30.9441936,
+          1.0227592
+        ]
+      ]
+    }
+  }
+}

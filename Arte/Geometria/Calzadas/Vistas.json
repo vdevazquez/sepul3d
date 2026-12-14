@@ -1,0 +1,319 @@
+{
+  "sha256": {
+    "Calzadas/Base.sha256": "8e8fc7f139b5450c321bbc6a0fe0d433089ae3339d00e1b94b97b80d21cc723f",
+    "Calzadas/vistas.py": "9690b3ffad18194588bea4ddec78d0c94923593a44104e3b6340b72d7edf8406",
+    "Calzadas/medidas.py": "0b01a9e80f6e9532dff5b9ecfb164d96914c3e91190386a3cb03b291ad9e1be7",
+    "Calzadas/Rayos.json": "6505e4dae1f1cb77d2b4590627f9f3d947a014b059f1ee51f1f2534eb56722d6",
+    "Calzadas/Control_T02.json": "0751455a0cb3c5d903847372f0028c9a546bcef8628c27ae012903da70f7b13a",
+    "Calzadas/Control_BA01.json": "72b156792e67f81c48d6e62512c3735583c702ec5544ad876a19b04dfe961df6",
+    "control_miradas_calzada.json": "75b764f3a2c128cb99ff4e8ddbb5eed37e4aac61d5bd1d9d173de2fae21d5951",
+    "Opticas.json": "5c8f186df3978d35f1d1f9d23e0d5d39526d7c7474853f95c88c3b2b625bcbd3",
+    "Miradas_calzada.json": "7120700d5effacff8fb2d1d1d0d4e889de961b80e96251d39049118f88ec6a3d",
+    "firmes.json": "d1609ea5251ea402f96e0b37bcc7faf01a021d54adbef574616d2197ae89826e",
+    "banda_calzada.py": "2b55c5cf125cb06598f8d53af96ba82f863ad3f18dac7eeb02bafef92c5b3880",
+    "../Calzada/BA01.json": "8502fca4fd8db68122dc5c27708b97735f362d201c44d82e616665c5f1a33cdf",
+    "../Calzada/Adoquin/Hiladas.json": "23b32cc63214af426b81641eff9208d6c45ffa65e41290148c364c3591c77e41",
+    "../Referencias/Pavimentos/Texturas.json": "4b6144e6717cad7d5b0a9f6f204f647420c3e8e140515cfe5ac9a6c4e399923d"
+  },
+  "base": {
+    "Estudio_Sepulveda.blend": "a76bf2bfc23bb53623e78223fef393de0ead67806d344feeaf1e30fd1f9fc829",
+    "Opticas.json": "7bce5251cee4bfceccfc57cdbdb5e77df17766f3f47b08e2780fbb3260a140f7",
+    "control_glb.json": "7b9833e56ec879c5bc85e1e2604edcf7ba8e3036afe63f98bb81980f0d63aea1"
+  },
+  "muestra": "La luma aparente usa 0,2126 R + 0,7152 G + 0,0722 B en el PNG sRGB. Se selecciona un píxel por rayo con alfa > 0,999. Las ternas son P05, mediana y P95. El detalle mide la media de las diferencias absolutas entre vecinos a dos píxeles a cada lado, en ambos ejes. Incluye la iluminación y el ruido del render.",
+  "alcance": "Los dos lados comparten la escena 03 de PLANO 10. Solo se cambian el material y las UV de la lámina estudiada. El control de rayos corresponde al montaje posterior, con las posiciones y mallas verificadas.",
+  "vistas": {
+    "C110": {
+      "zona": "T02",
+      "titulo": "C110 · Losas de la Cárcel",
+      "A": {
+        "captura": "C110_A.png",
+        "sha256": "969d027cb21b5dc03ad49a3c37fda357f34edeb3bde400d14bd7f68364fcb148",
+        "tamano_px": [
+          936,
+          526
+        ],
+        "motor": "Cycles",
+        "muestras": 8,
+        "rgb_mediana": [
+          182.0,
+          174.0,
+          162.0
+        ],
+        "luma": [
+          139.99122,
+          174.8344,
+          184.9788
+        ],
+        "diferencias_a_4px": [
+          0.6424,
+          4.0341,
+          17.71359
+        ]
+      },
+      "B": {
+        "captura": "C110_B.png",
+        "sha256": "52b9584af819539229be00bdc9a92c880b91f817fe855cfb0772f5925fc62ee9",
+        "tamano_px": [
+          936,
+          526
+        ],
+        "motor": "Cycles",
+        "muestras": 8,
+        "rgb_mediana": [
+          179.0,
+          166.0,
+          151.0
+        ],
+        "luma": [
+          126.38676,
+          167.408,
+          185.051
+        ],
+        "diferencias_a_4px": [
+          1.34797,
+          6.4659,
+          27.15481
+        ]
+      },
+      "celdas": 875,
+      "opacas": 875,
+      "error_reproyeccion_max_px": 0.005294,
+      "error_interpolacion_m": [
+        2e-07,
+        7e-07,
+        1.3e-06
+      ],
+      "error_interpolacion_max_m": 1.7e-06,
+      "delta_luma": [
+        -38.8792,
+        -5.8636,
+        10.38146
+      ],
+      "delta_absoluta": [
+        0.78028,
+        8.3702,
+        38.92572
+      ]
+    },
+    "C111": {
+      "zona": "BA01",
+      "titulo": "C111 · Entrada de la Barbacana a la altura del 1",
+      "A": {
+        "captura": "C111_A.png",
+        "sha256": "d1934bd12f2416253beff539ab858086881d68cc2d6e11d991a26559b6314aff",
+        "tamano_px": [
+          936,
+          526
+        ],
+        "motor": "Cycles",
+        "muestras": 8,
+        "rgb_mediana": [
+          43.0,
+          43.0,
+          43.0
+        ],
+        "luma": [
+          38.14762,
+          43.0,
+          78.32414
+        ],
+        "diferencias_a_4px": [
+          0.4639,
+          1.9278,
+          7.1424
+        ]
+      },
+      "B": {
+        "captura": "C111_B.png",
+        "sha256": "4084ca53e21a7fffc4025c73ae14f30e8bc21ad4ee22866d0b632f77bd4c8482",
+        "tamano_px": [
+          936,
+          526
+        ],
+        "motor": "Cycles",
+        "muestras": 8,
+        "rgb_mediana": [
+          47.0,
+          46.0,
+          47.0
+        ],
+        "luma": [
+          36.21982,
+          46.353,
+          78.3486
+        ],
+        "diferencias_a_4px": [
+          0.5361,
+          3.0722,
+          11.8271
+        ]
+      },
+      "celdas": 1122,
+      "opacas": 683,
+      "error_reproyeccion_max_px": 0.0038898,
+      "error_interpolacion_m": [
+        3.34e-05,
+        0.0003134,
+        0.0011636
+      ],
+      "error_interpolacion_max_m": 0.0023537,
+      "delta_luma": [
+        -10.89972,
+        3.1404,
+        11.7874
+      ],
+      "delta_absoluta": [
+        0.353,
+        4.7914,
+        14.47936
+      ]
+    },
+    "C112": {
+      "zona": "BA01",
+      "titulo": "C112 · Curva de la Barbacana junto al 4",
+      "A": {
+        "captura": "C112_A.png",
+        "sha256": "108ec3efe16e7ccddba6b71852e4f81438daabd4e76e21ae15e514c6e38ffe5d",
+        "tamano_px": [
+          936,
+          526
+        ],
+        "motor": "Cycles",
+        "muestras": 8,
+        "rgb_mediana": [
+          38.0,
+          40.0,
+          43.0
+        ],
+        "luma": [
+          34.7192,
+          39.7914,
+          92.40998
+        ],
+        "diferencias_a_4px": [
+          0.50341,
+          2.0361,
+          6.41731
+        ]
+      },
+      "B": {
+        "captura": "C112_B.png",
+        "sha256": "222563e7c79f436eec8861b4d4c9ab0588f0b21f1051d58e46a0c08b16fda735",
+        "tamano_px": [
+          936,
+          526
+        ],
+        "motor": "Cycles",
+        "muestras": 8,
+        "rgb_mediana": [
+          42.0,
+          44.0,
+          47.0
+        ],
+        "luma": [
+          30.7192,
+          43.7914,
+          98.55078
+        ],
+        "diferencias_a_4px": [
+          0.6063,
+          3.0702,
+          10.65544
+        ]
+      },
+      "celdas": 854,
+      "opacas": 383,
+      "error_reproyeccion_max_px": 0.0036051,
+      "error_interpolacion_m": [
+        1.29e-05,
+        0.0002688,
+        0.0011269
+      ],
+      "error_interpolacion_max_m": 0.0021033,
+      "delta_luma": [
+        -9.33896,
+        4.0,
+        10.77336
+      ],
+      "delta_absoluta": [
+        0.5807,
+        5.0,
+        13.20538
+      ]
+    },
+    "C113": {
+      "zona": "BA01",
+      "titulo": "C113 · Regreso por la Barbacana junto al 12",
+      "A": {
+        "captura": "C113_A.png",
+        "sha256": "ef797a6128135fa230b25840922bfdcfe12c1b058f4b019a991354cdba25962c",
+        "tamano_px": [
+          936,
+          526
+        ],
+        "motor": "Cycles",
+        "muestras": 8,
+        "rgb_mediana": [
+          124.0,
+          118.0,
+          108.0
+        ],
+        "luma": [
+          105.698,
+          118.4473,
+          154.7662
+        ],
+        "diferencias_a_4px": [
+          0.3937,
+          2.0,
+          7.438825
+        ]
+      },
+      "B": {
+        "captura": "C113_B.png",
+        "sha256": "9884ee2a56fcb12e3077494968858b8bef54b6a455841e1bb32be1cac2e2e7c4",
+        "tamano_px": [
+          936,
+          526
+        ],
+        "motor": "Cycles",
+        "muestras": 8,
+        "rgb_mediana": [
+          136.0,
+          129.0,
+          120.0
+        ],
+        "luma": [
+          98.35875,
+          129.7301,
+          166.6609
+        ],
+        "diferencias_a_4px": [
+          0.597775,
+          3.8235,
+          24.673
+        ]
+      },
+      "celdas": 1029,
+      "opacas": 616,
+      "error_reproyeccion_max_px": 0.0043752,
+      "error_interpolacion_m": [
+        3.29e-05,
+        0.00032,
+        0.0009446
+      ],
+      "error_interpolacion_max_m": 0.0018672,
+      "delta_luma": [
+        -16.6109,
+        11.6017,
+        21.001
+      ],
+      "delta_absoluta": [
+        2.2838,
+        12.3911,
+        23.4212
+      ]
+    }
+  }
+}

@@ -74,7 +74,7 @@ export function materialesLigeros(renderer,scene,camera){
  }
  renderer.renderBufferDirect=function(cam,s,g,material,o,grupo){
   const mat=usar&&cam===camera&&s===scene&&material.isMeshStandardMaterial&&
-   !material.transparent&&!material.alphaTest&&!material.wireframe&&!o.isInstancedMesh&&!o.isSkinnedMesh&&g.attributes.normal&&!g.attributes.marca&&
+   !material.userData.pasoHombro&&!material.transparent&&!material.alphaTest&&!material.wireframe&&!o.isInstancedMesh&&!o.isSkinnedMesh&&g.attributes.normal&&!g.attributes.marca&&
    (!material.map||g.attributes.uv)&&(!material.aoMap||g.attributes.uv2)?
     cache.get(material)??preparar(material):material
   return draw.call(renderer,cam,s,g,mat,o,grupo)

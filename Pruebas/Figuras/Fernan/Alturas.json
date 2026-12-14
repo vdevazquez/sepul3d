@@ -1,0 +1,303 @@
+{
+  "fuentes": {
+    "geo.js": "87999754c51db5e9c5b729e9bf5152e00360529325a5b7c25130cf1fd82262cd",
+    "motor.js": "0765a6d8980f55f8ebce255ede65bf8fb3334131c27490417d42d9bf08a2556e",
+    "continuidad.js": "3d94da0be3f10b2b9aed5174eabb4c888443399707339d7a4f2aa16c7d249f90",
+    "recuperarFernan.js": "917e2f432f8f000665ef84f42ec13beb67bddfce581f860d40d0cf29c23d378f",
+    "contactoMula.js": "5fbbf0d1f911f212ed9f83362ab15fe536d839683cb41a8eb864100afec9530c",
+    "contornos.json": "b7d488f8ed86f6a84e5de0f32275c9628fecd44a030a6036c7e98dce8ce7c2bb",
+    "../Arte/Referencias/Fernan/Pie0571.json": "9667958fbdbaae01fa870307d8f8780733be831dada871b78c54100c2d9f8485"
+  },
+  "todos": {
+    "n": 2890,
+    "ramal": 1847,
+    "cambioPlanoMismoLugarSobreDosMetros": 17,
+    "sobreDosMetrosZ": 355,
+    "sobreDosMetrosZAmbos": 32,
+    "afectaElvira": 174,
+    "afectaMula": 213,
+    "plantaElvira": {
+      "maximo": 4.0018958,
+      "grupo": "entreNiveles",
+      "k": "1/0.81/1"
+    },
+    "cotaElvira": {
+      "maximo": 2.8809793,
+      "grupo": "patioJuntos",
+      "k": "8/12/3.14"
+    },
+    "plantaMula": {
+      "maximo": 4.0339351,
+      "grupo": "patioJuntos",
+      "k": "12/0/5.06"
+    },
+    "cotaMula": {
+      "maximo": 2.9114184,
+      "grupo": "entreNiveles",
+      "k": "9/-1.1/-1"
+    }
+  },
+  "grupos": {
+    "inicial": {
+      "n": 2,
+      "ramal": 2,
+      "cambioPlanoMismoLugarSobreDosMetros": 0,
+      "sobreDosMetrosZ": 0,
+      "sobreDosMetrosZAmbos": 0,
+      "afectaElvira": 0,
+      "afectaMula": 0,
+      "plantaElvira": {
+        "maximo": 0.3374106,
+        "grupo": "inicial",
+        "k": 1
+      },
+      "cotaElvira": {
+        "maximo": 1.5851118,
+        "grupo": "inicial",
+        "k": 1
+      },
+      "plantaMula": {
+        "maximo": 0.6466677,
+        "grupo": "inicial",
+        "k": 15
+      },
+      "cotaMula": {
+        "maximo": 0.0578871,
+        "grupo": "inicial",
+        "k": 1
+      }
+    },
+    "vuelta": {
+      "n": 26,
+      "ramal": 26,
+      "cambioPlanoMismoLugarSobreDosMetros": 0,
+      "sobreDosMetrosZ": 26,
+      "sobreDosMetrosZAmbos": 0,
+      "afectaElvira": 26,
+      "afectaMula": 0,
+      "plantaElvira": {
+        "maximo": 1.6656803,
+        "grupo": "vuelta",
+        "k": 289
+      },
+      "cotaElvira": {
+        "maximo": 2.7827988,
+        "grupo": "vuelta",
+        "k": 289
+      },
+      "plantaMula": {
+        "maximo": 1.1114388,
+        "grupo": "vuelta",
+        "k": 280
+      },
+      "cotaMula": {
+        "maximo": 0.1569494,
+        "grupo": "vuelta",
+        "k": 280
+      }
+    },
+    "entreNiveles": {
+      "n": 562,
+      "ramal": 562,
+      "cambioPlanoMismoLugarSobreDosMetros": 2,
+      "sobreDosMetrosZ": 71,
+      "sobreDosMetrosZAmbos": 5,
+      "afectaElvira": 9,
+      "afectaMula": 67,
+      "plantaElvira": {
+        "maximo": 4.0018958,
+        "grupo": "entreNiveles",
+        "k": "1/0.81/1"
+      },
+      "cotaElvira": {
+        "maximo": 2.4871081,
+        "grupo": "entreNiveles",
+        "k": "8/0.12/-1"
+      },
+      "plantaMula": {
+        "maximo": 3.7796106,
+        "grupo": "entreNiveles",
+        "k": "9/0.46/-1"
+      },
+      "cotaMula": {
+        "maximo": 2.9114184,
+        "grupo": "entreNiveles",
+        "k": "9/-1.1/-1"
+      }
+    },
+    "andante": {
+      "n": 240,
+      "ramal": 0,
+      "cambioPlanoMismoLugarSobreDosMetros": 2,
+      "sobreDosMetrosZ": 14,
+      "sobreDosMetrosZAmbos": 0,
+      "afectaElvira": 14,
+      "afectaMula": 0,
+      "plantaElvira": {
+        "maximo": 2.871492,
+        "grupo": "andante",
+        "k": "5/0.81"
+      },
+      "cotaElvira": {
+        "maximo": 2.6523225,
+        "grupo": "andante",
+        "k": "4/0.81"
+      },
+      "plantaMula": {
+        "maximo": 0,
+        "grupo": "andante",
+        "k": "0/-0.47"
+      },
+      "cotaMula": {
+        "maximo": 0,
+        "grupo": "andante",
+        "k": "0/-0.47"
+      }
+    },
+    "mismoLado": {
+      "n": 429,
+      "ramal": 429,
+      "cambioPlanoMismoLugarSobreDosMetros": 1,
+      "sobreDosMetrosZ": 23,
+      "sobreDosMetrosZAmbos": 5,
+      "afectaElvira": 12,
+      "afectaMula": 16,
+      "plantaElvira": {
+        "maximo": 3.1246405,
+        "grupo": "mismoLado",
+        "k": "4/0.81/1"
+      },
+      "cotaElvira": {
+        "maximo": 2.6637092,
+        "grupo": "mismoLado",
+        "k": "3/0.81/1"
+      },
+      "plantaMula": {
+        "maximo": 3.5950977,
+        "grupo": "mismoLado",
+        "k": "14/0.81/-1"
+      },
+      "cotaMula": {
+        "maximo": 2.6294541,
+        "grupo": "mismoLado",
+        "k": "1/0.81/1"
+      }
+    },
+    "suelta": {
+      "n": 266,
+      "ramal": 0,
+      "cambioPlanoMismoLugarSobreDosMetros": 0,
+      "sobreDosMetrosZ": 21,
+      "sobreDosMetrosZAmbos": 0,
+      "afectaElvira": 0,
+      "afectaMula": 21,
+      "plantaElvira": {
+        "maximo": 0,
+        "grupo": "suelta",
+        "k": "3/-0.47"
+      },
+      "cotaElvira": {
+        "maximo": 0,
+        "grupo": "suelta",
+        "k": "3/-0.47"
+      },
+      "plantaMula": {
+        "maximo": 2.7646105,
+        "grupo": "suelta",
+        "k": "9/0.81"
+      },
+      "cotaMula": {
+        "maximo": 2.789561,
+        "grupo": "suelta",
+        "k": "5/0.81"
+      }
+    },
+    "patioJuntos": {
+      "n": 828,
+      "ramal": 828,
+      "cambioPlanoMismoLugarSobreDosMetros": 9,
+      "sobreDosMetrosZ": 158,
+      "sobreDosMetrosZAmbos": 22,
+      "afectaElvira": 95,
+      "afectaMula": 85,
+      "plantaElvira": {
+        "maximo": 3.8409854,
+        "grupo": "patioJuntos",
+        "k": "4/11/1.47"
+      },
+      "cotaElvira": {
+        "maximo": 2.8809793,
+        "grupo": "patioJuntos",
+        "k": "8/12/3.14"
+      },
+      "plantaMula": {
+        "maximo": 4.0339351,
+        "grupo": "patioJuntos",
+        "k": "12/0/5.06"
+      },
+      "cotaMula": {
+        "maximo": 2.8767531,
+        "grupo": "patioJuntos",
+        "k": "6/3/0"
+      }
+    },
+    "patioMula": {
+      "n": 278,
+      "ramal": 0,
+      "cambioPlanoMismoLugarSobreDosMetros": 1,
+      "sobreDosMetrosZ": 24,
+      "sobreDosMetrosZAmbos": 0,
+      "afectaElvira": 0,
+      "afectaMula": 24,
+      "plantaElvira": {
+        "maximo": 0,
+        "grupo": "patioMula",
+        "k": "0/2"
+      },
+      "cotaElvira": {
+        "maximo": 0,
+        "grupo": "patioMula",
+        "k": "0/2"
+      },
+      "plantaMula": {
+        "maximo": 3.1418825,
+        "grupo": "patioMula",
+        "k": "7/11"
+      },
+      "cotaMula": {
+        "maximo": 2.8379238,
+        "grupo": "patioMula",
+        "k": "6/11"
+      }
+    },
+    "patioPie": {
+      "n": 259,
+      "ramal": 0,
+      "cambioPlanoMismoLugarSobreDosMetros": 2,
+      "sobreDosMetrosZ": 18,
+      "sobreDosMetrosZAmbos": 0,
+      "afectaElvira": 18,
+      "afectaMula": 0,
+      "plantaElvira": {
+        "maximo": 3.238698,
+        "grupo": "patioPie",
+        "k": "6/12"
+      },
+      "cotaElvira": {
+        "maximo": 2.8413019,
+        "grupo": "patioPie",
+        "k": "6/11"
+      },
+      "plantaMula": {
+        "maximo": 0,
+        "grupo": "patioPie",
+        "k": "0/8"
+      },
+      "cotaMula": {
+        "maximo": 0,
+        "grupo": "patioPie",
+        "k": "0/8"
+      }
+    }
+  }
+}

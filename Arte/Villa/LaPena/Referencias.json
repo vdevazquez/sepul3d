@@ -1,0 +1,339 @@
+{
+  "uso": "Referencias fotográficas de estudio. No se incorporan las fotografías ni recortes de las mismas. Las lecturas de proporciones y colores y la geometría propia son aproximaciones sin comprobación sobre el terreno. Las fechas proceden de cada ficha y del EXIF disponible.",
+  "commons": [
+    {
+      "id": 0,
+      "autor": "Miguelansago",
+      "ficha": "https://commons.wikimedia.org/wiki/File:Iglesia_de_la_Virgen_de_la_Pe%C3%B1a_%28Sep%C3%BAlveda%29.jpg",
+      "fecha": "4 September 2011",
+      "licencia": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+      "tamano_px": [
+        4288,
+        2848
+      ],
+      "orientacion_exif": 1,
+      "fecha_exif": "2011:09:04 13:53:29",
+      "archivo_consultado": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Iglesia_de_la_Virgen_de_la_Pe%C3%B1a_%28Sep%C3%BAlveda%29.jpg",
+      "sha256": "b8f8c3d38e670d15b03545ce7a9d1cb42410e451630a7ea51c604d2acf8247e2"
+    },
+    {
+      "id": 23,
+      "autor": "Rowanwindwhistler",
+      "ficha": "https://commons.wikimedia.org/wiki/File:IglesiaDeLaVirgenDeLaPe%C3%B1a20120909194201SAM_1094.jpg",
+      "fecha": "9 September 2012, 19:42:01",
+      "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+      "tamano_px": [
+        2736,
+        3648
+      ],
+      "orientacion_exif": 1,
+      "fecha_exif": "2012:09:09 19:42:01",
+      "archivo_consultado": "https://upload.wikimedia.org/wikipedia/commons/8/88/IglesiaDeLaVirgenDeLaPe%C3%B1a20120909194201SAM_1094.jpg",
+      "sha256": "3237bf54e20c06755eb415836694b50ad3c23ce4ae8c69e2a2b54743aeee9063"
+    },
+    {
+      "id": 25,
+      "autor": "Rowanwindwhistler",
+      "ficha": "https://commons.wikimedia.org/wiki/File:IglesiaDeLaVirgenDeLaPe%C3%B1a20120909194601SAM_1096.jpg",
+      "fecha": "9 September 2012, 19:46:01",
+      "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+      "tamano_px": [
+        2736,
+        3648
+      ],
+      "orientacion_exif": 1,
+      "fecha_exif": "2012:09:09 19:46:01",
+      "archivo_consultado": "https://upload.wikimedia.org/wikipedia/commons/4/4d/IglesiaDeLaVirgenDeLaPe%C3%B1a20120909194601SAM_1096.jpg",
+      "sha256": "0c99776960a5645d8280ad4c348dcd83c5026c671addb8c16cd7b6ad39931d3f"
+    },
+    {
+      "id": 35,
+      "autor": "Luis Rogelio HM",
+      "ficha": "https://commons.wikimedia.org/wiki/File:Sepulveda_-_044_%2831411233675%29.jpg",
+      "fecha": "30 August 2009, 11:00",
+      "licencia": "https://creativecommons.org/licenses/by-sa/2.0",
+      "tamano_px": [
+        3072,
+        2304
+      ],
+      "orientacion_exif": 1,
+      "fecha_exif": "2009:08:30 11:00:46",
+      "archivo_consultado": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Sepulveda_-_044_%2831411233675%29.jpg",
+      "sha256": "ff2ffa0854c2066170c75763288ead94d3dfe85d0bb7f1844d69fc6e1d69c95e"
+    },
+    {
+      "id": 37,
+      "autor": "Luis Rogelio HM",
+      "ficha": "https://commons.wikimedia.org/wiki/File:Sepulveda_-_047_%2830604116373%29.jpg",
+      "fecha": "30 August 2009, 10:56",
+      "licencia": "https://creativecommons.org/licenses/by-sa/2.0",
+      "tamano_px": [
+        2304,
+        3072
+      ],
+      "orientacion_exif": 1,
+      "fecha_exif": "2009:08:30 10:56:52",
+      "archivo_consultado": "https://upload.wikimedia.org/wikipedia/commons/9/98/Sepulveda_-_047_%2830604116373%29.jpg",
+      "sha256": "13e74354ee6dd1bc8f86f7766ee2f27113aeed72c91b94c6a9b75530ddadb2b1"
+    },
+    {
+      "id": 38,
+      "autor": "Luis Rogelio HM",
+      "ficha": "https://commons.wikimedia.org/wiki/File:Sepulveda_-_048_%2830604113843%29.jpg",
+      "fecha": "30 August 2009, 10:56",
+      "licencia": "https://creativecommons.org/licenses/by-sa/2.0",
+      "tamano_px": [
+        2304,
+        3072
+      ],
+      "orientacion_exif": 1,
+      "fecha_exif": "2009:08:30 10:56:00",
+      "archivo_consultado": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Sepulveda_-_048_%2830604113843%29.jpg",
+      "sha256": "a1f71881c899e97a9e8afb25a72e2d4250c7d667d7da961e4376c7755c528566"
+    },
+    {
+      "id": 21,
+      "autor": "Rowanwindwhistler",
+      "ficha": "https://commons.wikimedia.org/wiki/File:IglesiaDeLaVirgenDeLaPe%C3%B1a20120909193909SAM_1092.jpg",
+      "fecha": "9 September 2012, 19:39:09",
+      "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+      "tamano_px": [
+        2736,
+        3648
+      ],
+      "orientacion_exif": 1,
+      "fecha_exif": "2012:09:09 19:39:09",
+      "archivo_consultado": "https://upload.wikimedia.org/wikipedia/commons/b/bd/IglesiaDeLaVirgenDeLaPe%C3%B1a20120909193909SAM_1092.jpg",
+      "sha256": "7f95c96c2ec1af5581a2f8fc50bc554a29b8e61404585846201105f2ed9e4c8c"
+    },
+    {
+      "id": 40,
+      "autor": "Rowanwindwhistler",
+      "ficha": "https://commons.wikimedia.org/wiki/File:VistaFrontal-rectangular.jpg",
+      "fecha": "2 November 2008",
+      "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+      "tamano_px": [
+        960,
+        501
+      ],
+      "orientacion_exif": null,
+      "fecha_exif": null,
+      "archivo_consultado": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/VistaFrontal-rectangular.jpg/960px-VistaFrontal-rectangular.jpg",
+      "sha256": "eed4f92e12e78c4628581ebc4efc810aef31a06f2f1a5ad44adad39debd9a4a2"
+    },
+    {
+      "id": 9,
+      "autor": "Rowanwindwhistler",
+      "ficha": "https://commons.wikimedia.org/wiki/File:Galer%C3%ADaVirgenDeLaPe%C3%B1a-rectangular.jpg",
+      "fecha": "2 November 2008",
+      "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+      "tamano_px": [
+        2036,
+        2644
+      ],
+      "orientacion_exif": null,
+      "fecha_exif": null,
+      "archivo_consultado": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Galer%C3%ADaVirgenDeLaPe%C3%B1a-rectangular.jpg",
+      "sha256": "1c4f7dc6dc63b980349285509f2e952e1946756dcbc1ae7dcaf6bb559a523513"
+    },
+    {
+      "id": 33,
+      "autor": "Rowanwindwhistler",
+      "ficha": "https://commons.wikimedia.org/wiki/File:InteriorDeLaGaler%C3%ADaVirgenDeLaPe%C3%B1aSep%C3%BAlveda_fused.jpg",
+      "fecha": "13 September 2012, 12:48:19",
+      "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+      "tamano_px": [
+        960,
+        1081
+      ],
+      "orientacion_exif": null,
+      "fecha_exif": null,
+      "archivo_consultado": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/InteriorDeLaGaler%C3%ADaVirgenDeLaPe%C3%B1aSep%C3%BAlveda_fused.jpg/960px-InteriorDeLaGaler%C3%ADaVirgenDeLaPe%C3%B1aSep%C3%BAlveda_fused.jpg",
+      "sha256": "54215fcd6f3b7564f5c16fdfc2fcb42f0d21db8b95d3f722450ca46bf9733412"
+    },
+    {
+      "id": 12,
+      "autor": "Benjamín Núñez González",
+      "ficha": "https://commons.wikimedia.org/wiki/File:Iglesia_de_la_Virgen_de_la_Pe%C3%B1a%2C_Sep%C3%BAlveda%2C_Segovia%2C_Espa%C3%B1a%2C_2017_09.jpg",
+      "fecha": "15 July 2017, 19:01:28",
+      "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+      "tamano_px": [
+        4000,
+        3000
+      ],
+      "orientacion_exif": 6,
+      "fecha_exif": "2017:07:15 19:01:28",
+      "archivo_consultado": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Iglesia_de_la_Virgen_de_la_Pe%C3%B1a%2C_Sep%C3%BAlveda%2C_Segovia%2C_Espa%C3%B1a%2C_2017_09.jpg",
+      "sha256": "0fb915f011c8082ae8975aeef84a2bc8a173e8843be1209cf99157c7d34ffe2a"
+    },
+    {
+      "id": 22,
+      "autor": "Rowanwindwhistler",
+      "ficha": "https://commons.wikimedia.org/wiki/File:IglesiaDeLaVirgenDeLaPe%C3%B1a20120909193945SAM_1093.jpg",
+      "fecha": "9 September 2012, 19:39:45",
+      "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+      "tamano_px": [
+        2736,
+        3648
+      ],
+      "orientacion_exif": 1,
+      "fecha_exif": "2012:09:09 19:39:45",
+      "archivo_consultado": "https://upload.wikimedia.org/wikipedia/commons/4/45/IglesiaDeLaVirgenDeLaPe%C3%B1a20120909193945SAM_1093.jpg",
+      "sha256": "b1173874eb5f6680dea3895178c38f921e58d11f278ffbc14a64d07e16f8322f"
+    },
+    {
+      "id": 36,
+      "autor": "Luis Rogelio HM",
+      "ficha": "https://commons.wikimedia.org/wiki/File:Sepulveda_-_045_%2830604121613%29.jpg",
+      "fecha": "30 August 2009, 10:54",
+      "licencia": "https://creativecommons.org/licenses/by-sa/2.0",
+      "tamano_px": [
+        2304,
+        3072
+      ],
+      "orientacion_exif": 1,
+      "fecha_exif": "2009:08:30 10:54:59",
+      "archivo_consultado": "https://upload.wikimedia.org/wikipedia/commons/1/18/Sepulveda_-_045_%2830604121613%29.jpg",
+      "sha256": "d786eaa2e79cd831195e9b8778e5c515eb0c41cf68a9c44df0c09255ef86fba5"
+    },
+    {
+      "id": 39,
+      "autor": "Borjaanimal",
+      "ficha": "https://commons.wikimedia.org/wiki/File:Sep%C3%BAlveda_-_Iglesia_de_Santa_Mar%C3%ADa_de_la_Pe%C3%B1a_%28Portada%29.jpg",
+      "fecha": "8 October 2017, 12:37:32",
+      "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+      "tamano_px": [
+        3456,
+        4608
+      ],
+      "orientacion_exif": 1,
+      "fecha_exif": "2017:10:08 12:37:32",
+      "archivo_consultado": "https://upload.wikimedia.org/wikipedia/commons/0/00/Sep%C3%BAlveda_-_Iglesia_de_Santa_Mar%C3%ADa_de_la_Pe%C3%B1a_%28Portada%29.jpg",
+      "sha256": "df129cb30d49c36efd9b62e6382f58d4f08c29940d08e4c701020b7cf7a3d68c"
+    },
+    {
+      "id": 2,
+      "autor": "Rowanwindwhistler",
+      "ficha": "https://commons.wikimedia.org/wiki/File:AleroNorteVirgenDeLaPe%C3%B1a-rectangular.jpg",
+      "fecha": "2 November 2008",
+      "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+      "tamano_px": [
+        10256,
+        800
+      ],
+      "orientacion_exif": null,
+      "fecha_exif": null,
+      "archivo_consultado": "https://upload.wikimedia.org/wikipedia/commons/5/5c/AleroNorteVirgenDeLaPe%C3%B1a-rectangular.jpg",
+      "sha256": "71522b52de9327e8e0bd30bf7746a9910e423a00cd5cce483b53cc2d3644d492"
+    },
+    {
+      "id": 7,
+      "autor": "Rowanwindwhistler",
+      "ficha": "https://commons.wikimedia.org/wiki/File:DetalleDel%C3%81bside2-rectangular.jpg",
+      "fecha": "2 November 2008",
+      "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+      "tamano_px": [
+        5802,
+        2280
+      ],
+      "orientacion_exif": null,
+      "fecha_exif": null,
+      "archivo_consultado": "https://upload.wikimedia.org/wikipedia/commons/8/86/DetalleDel%C3%81bside2-rectangular.jpg",
+      "sha256": "31d7d9be8ebbbecc0e8dd7d141e8fa7783e5e09fe2cbb1e1d50b98e41487adba"
+    },
+    {
+      "id": 10,
+      "autor": "Rowanwindwhistler",
+      "ficha": "https://commons.wikimedia.org/wiki/File:HileraDelP%C3%B3rtico-rectangular.jpg",
+      "fecha": "2 November 2008",
+      "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+      "tamano_px": [
+        5483,
+        1386
+      ],
+      "orientacion_exif": null,
+      "fecha_exif": null,
+      "archivo_consultado": "https://upload.wikimedia.org/wikipedia/commons/8/8d/HileraDelP%C3%B3rtico-rectangular.jpg",
+      "sha256": "eddfb483a16f6df0213c9816075c30c2626a57a84d31e14bd87ae4541528c7aa"
+    },
+    {
+      "id": 19,
+      "autor": "Rowanwindwhistler",
+      "ficha": "https://commons.wikimedia.org/wiki/File:IglesiaDeLaVirgenDeLaPe%C3%B1a20120909193410P1160374.jpg",
+      "fecha": "9 September 2012, 19:34:10",
+      "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+      "tamano_px": [
+        3072,
+        2304
+      ],
+      "orientacion_exif": 1,
+      "fecha_exif": "2012:09:09 19:34:10",
+      "archivo_consultado": "https://upload.wikimedia.org/wikipedia/commons/3/33/IglesiaDeLaVirgenDeLaPe%C3%B1a20120909193410P1160374.jpg",
+      "sha256": "85dfb97a06d2053976ab8c62b4c2135a27f4c8f91003d76ce846f8bb1b0492b0"
+    },
+    {
+      "id": 27,
+      "autor": "Rowanwindwhistler",
+      "ficha": "https://commons.wikimedia.org/wiki/File:IglesiaDeLaVirgenDeLaPe%C3%B1a20120909194745SAM_1102.jpg",
+      "fecha": "9 September 2012, 19:47:45",
+      "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+      "tamano_px": [
+        3648,
+        2736
+      ],
+      "orientacion_exif": 1,
+      "fecha_exif": "2012:09:09 19:47:45",
+      "archivo_consultado": "https://upload.wikimedia.org/wikipedia/commons/5/54/IglesiaDeLaVirgenDeLaPe%C3%B1a20120909194745SAM_1102.jpg",
+      "sha256": "cd5b03ffad2a9854645ba82049a343569f80be1265b78c43869f55a07a5a601d"
+    },
+    {
+      "id": 11,
+      "autor": "Benjamín Núñez González",
+      "ficha": "https://commons.wikimedia.org/wiki/File:Iglesia_de_la_Virgen_de_la_Pe%C3%B1a%2C_Sep%C3%BAlveda%2C_Segovia%2C_Espa%C3%B1a%2C_2017_04.jpg",
+      "fecha": "15 July 2017, 18:57:12",
+      "licencia": "https://creativecommons.org/licenses/by-sa/4.0",
+      "tamano_px": [
+        4000,
+        3000
+      ],
+      "orientacion_exif": 1,
+      "fecha_exif": "2017:07:15 18:57:12",
+      "archivo_consultado": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Iglesia_de_la_Virgen_de_la_Pe%C3%B1a%2C_Sep%C3%BAlveda%2C_Segovia%2C_Espa%C3%B1a%2C_2017_04.jpg",
+      "sha256": "246bde157c325035f81a6c9c7e5fc7371ebadd90b4b63ba6571c0d93a01b5cad"
+    },
+    {
+      "id": 14,
+      "autor": "Rowanwindwhistler",
+      "ficha": "https://commons.wikimedia.org/wiki/File:IglesiaDeLaVirgenDeLaPe%C3%B1a20120909193150P1160365.jpg",
+      "fecha": "9 September 2012, 19:31:50",
+      "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+      "tamano_px": [
+        960,
+        720
+      ],
+      "orientacion_exif": null,
+      "fecha_exif": null,
+      "archivo_consultado": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/IglesiaDeLaVirgenDeLaPe%C3%B1a20120909193150P1160365.jpg/960px-IglesiaDeLaVirgenDeLaPe%C3%B1a20120909193150P1160365.jpg",
+      "sha256": "a81820ab2c520bcf894e2f1f698c7ef6763544d15548fb3d62e3273fb31ea4fb"
+    },
+    {
+      "id": 32,
+      "autor": "Rowanwindwhistler",
+      "ficha": "https://commons.wikimedia.org/wiki/File:IglesiaDeLaVirgenDeLaPe%C3%B1a20120909194829SAM_1107.jpg",
+      "fecha": "9 September 2012, 19:48:29",
+      "licencia": "https://creativecommons.org/licenses/by-sa/3.0",
+      "tamano_px": [
+        960,
+        720
+      ],
+      "orientacion_exif": null,
+      "fecha_exif": null,
+      "archivo_consultado": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/IglesiaDeLaVirgenDeLaPe%C3%B1a20120909194829SAM_1107.jpg/960px-IglesiaDeLaVirgenDeLaPe%C3%B1a20120909194829SAM_1107.jpg",
+      "sha256": "64d7f14f114717783e5d3cda558f09c319444a293c97138f85e9296571861c82"
+    }
+  ],
+  "dgc": {
+    "direccion": "Plaza Campo de la Virgen 2. Foto exterior de la DGC, municipio 40227. Consulta sin copia.",
+    "sha256": "4c518606a0f4765094d62d903db977faaf1a74f00fd4eaf45976d34b5171eef6"
+  }
+}

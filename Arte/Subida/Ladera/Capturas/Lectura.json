@@ -1,0 +1,444 @@
+{
+ "version": "156.0.8078.79",
+ "sha": "3415f7bf08dfe2f5b1e79f2eb36a4ed90c52b127611fd34f0481f94440365281",
+ "resolucion": [
+  1280,
+  720
+ ],
+ "motor": {
+  "gl": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "lotes": 48,
+  "glb": "dbd8ad3c9767a36fd407bad5d905019dde36e8e0fd06c2999adb1b3dfd3c631b",
+  "caras": 13136
+ },
+ "origen": "Obra derivada de LiDAR-PNOA-cob3 2022–2025 y LiDAR-PNOA-cob2 2017, CC BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es.",
+ "nota": "Estudio temporal con la misma cámara de inspección y el mismo avance. Solo cambia la visibilidad del murete, la cobertura de la banda del firme y la presentación del follaje. Los giros reutilizan las posiciones ensayadas en Camaras_protegida.json.",
+ "vistas": {
+  "P73": {
+   "Conjunto": {
+    "draw_ms": 1637.8999999985099,
+    "modo": "Conjunto",
+    "estacion": "P73",
+    "p": [
+     -41.961259882795375,
+     31.58911493808056
+    ],
+    "m": 72.91768115452193,
+    "vueltas": 3806,
+    "sol": 9,
+    "rumbo": -1.1429482293262818,
+    "camera": [
+     -41.961259882795375,
+     31.58911493808056,
+     103.74139616444056,
+     -1.1420338788602429,
+     -0.10500000000000001
+    ],
+    "hombro": true,
+    "pared": true,
+    "banda": true,
+    "copas": true,
+    "es01": 8924,
+    "triangulos": 280710,
+    "draws": 164,
+    "memoria": [
+     613,
+     15
+    ],
+    "erroresGL": 0,
+    "nombre": "P73_Conjunto.png",
+    "sha256": "d2a8733e13b2935191feb3703c6d622671488d633f8e2be1793558653822bfde"
+   }
+  },
+  "P77": {
+   "Original": {
+    "draw_ms": 801.6000000014901,
+    "modo": "Original",
+    "estacion": "P77",
+    "p": [
+     -46.336494215965644,
+     33.58947514512906
+    ],
+    "m": 77.72851436975267,
+    "vueltas": 251,
+    "sol": 9,
+    "rumbo": -1.1418767397678227,
+    "camera": [
+     -46.336494215965644,
+     33.58947514512906,
+     104.82827380014673,
+     -1.1418767269994872,
+     0
+    ],
+    "hombro": true,
+    "pared": false,
+    "banda": false,
+    "copas": false,
+    "es01": 8803,
+    "triangulos": 187861,
+    "draws": 155,
+    "memoria": [
+     614,
+     15
+    ],
+    "erroresGL": 0,
+    "nombre": "P77_Original.png",
+    "sha256": "8c1382c332ce4e087922579eefef10c9b732e7ea66fe62570750e13c6b0bc4c3"
+   },
+   "Conjunto": {
+    "draw_ms": 492.70000000298023,
+    "modo": "Conjunto",
+    "estacion": "P77",
+    "p": [
+     -46.336494215965644,
+     33.58947514512906
+    ],
+    "m": 77.72851436975267,
+    "vueltas": 0,
+    "sol": 9,
+    "rumbo": -1.1418767397678227,
+    "camera": [
+     -46.336494215965644,
+     33.58947514512906,
+     104.82827380014673,
+     -1.1418767269994872,
+     0
+    ],
+    "hombro": true,
+    "pared": true,
+    "banda": true,
+    "copas": true,
+    "es01": 8924,
+    "triangulos": 254466,
+    "draws": 168,
+    "memoria": [
+     614,
+     15
+    ],
+    "erroresGL": 0,
+    "nombre": "P77_Conjunto.png",
+    "sha256": "d1d9dcdd090e12a65f07ef1e7b541af03c5cb711e76ad39fc970d600a87cb554"
+   },
+   "Margen": {
+    "draw_ms": 412.20000000298023,
+    "modo": "Margen",
+    "estacion": "P77",
+    "p": [
+     -46.336494215965644,
+     33.58947514512906
+    ],
+    "m": 77.72851436975267,
+    "vueltas": 0,
+    "sol": 9,
+    "rumbo": -1.1418767397678227,
+    "camera": [
+     -46.336494215965644,
+     33.58947514512906,
+     104.82827380014673,
+     -1.1418767269994872,
+     0
+    ],
+    "hombro": true,
+    "pared": true,
+    "banda": true,
+    "copas": false,
+    "es01": 8924,
+    "triangulos": 194702,
+    "draws": 165,
+    "memoria": [
+     614,
+     15
+    ],
+    "erroresGL": 0,
+    "nombre": "P77_Margen.png",
+    "sha256": "8608ab2bca5236d5cd250de77838d550acbe2efa0702566dfd3401ff7c1cb76b"
+   }
+  },
+  "P81": {
+   "Original": {
+    "draw_ms": 562.8000000044703,
+    "modo": "Original",
+    "estacion": "P81",
+    "p": [
+     -49.59599131786696,
+     35.08008889024937
+    ],
+    "m": 81.31268103641936,
+    "vueltas": 187,
+    "sol": 9,
+    "rumbo": -1.1418767248085135,
+    "camera": [
+     -49.59599131786696,
+     35.08008889024937,
+     105.64369799288403,
+     -1.1418767248054609,
+     -0.109
+    ],
+    "hombro": true,
+    "pared": false,
+    "banda": false,
+    "copas": false,
+    "es01": 8803,
+    "triangulos": 181051,
+    "draws": 133,
+    "memoria": [
+     614,
+     15
+    ],
+    "erroresGL": 0,
+    "nombre": "P81_Original.png",
+    "sha256": "e77f11abd2ab5b6fdc2dec2205db6f7a7d7130136784582749b579c8f1a038ec"
+   },
+   "Conjunto": {
+    "draw_ms": 628.6000000014901,
+    "modo": "Conjunto",
+    "estacion": "P81",
+    "p": [
+     -49.59599131786696,
+     35.08008889024937
+    ],
+    "m": 81.31268103641936,
+    "vueltas": 0,
+    "sol": 9,
+    "rumbo": -1.1418767248085135,
+    "camera": [
+     -49.59599131786696,
+     35.08008889024937,
+     105.64369799288403,
+     -1.1418767248054609,
+     -0.109
+    ],
+    "hombro": true,
+    "pared": true,
+    "banda": true,
+    "copas": true,
+    "es01": 8924,
+    "triangulos": 243528,
+    "draws": 146,
+    "memoria": [
+     614,
+     15
+    ],
+    "erroresGL": 0,
+    "nombre": "P81_Conjunto.png",
+    "sha256": "c168418fd5f550191dc78cc04f7ef6c477fce635787bb261b3412ca986473219"
+   }
+  },
+  "P85": {
+   "Conjunto": {
+    "draw_ms": 422.19999999552965,
+    "modo": "Conjunto",
+    "estacion": "P85",
+    "p": [
+     -52.99493214332326,
+     36.63447221332212
+    ],
+    "m": 85.0501810364194,
+    "vueltas": 195,
+    "sol": 9,
+    "rumbo": -1.1418767248048627,
+    "camera": [
+     -52.99493214332326,
+     36.63447221332212,
+     106.41618437376955,
+     -1.1418767248049446,
+     0
+    ],
+    "hombro": true,
+    "pared": true,
+    "banda": true,
+    "copas": true,
+    "es01": 8924,
+    "triangulos": 227676,
+    "draws": 158,
+    "memoria": [
+     614,
+     15
+    ],
+    "erroresGL": 0,
+    "nombre": "P85_Conjunto.png",
+    "sha256": "67d1c28f7fd1a6ae3be28d2e35d66b36ce6102f1a97995494827297e599e686a"
+   }
+  },
+  "P83": {
+   "Conjunto": {
+    "draw_ms": 1891.2999999970198,
+    "modo": "Conjunto",
+    "estacion": "P83",
+    "p": [
+     -51.43540196456794,
+     35.92127718399606
+    ],
+    "m": 83.33531033333301,
+    "vueltas": 413,
+    "sol": 15,
+    "rumbo": 1.9997159287848798,
+    "camera": [
+     -51.43540196456794,
+     35.92127718399606,
+     106.0509440036504,
+     1.9997159287848465,
+     0.18000000000000002
+    ],
+    "hombro": true,
+    "pared": true,
+    "banda": true,
+    "copas": true,
+    "es01": 8924,
+    "triangulos": 834987,
+    "draws": 750,
+    "memoria": [
+     999,
+     31
+    ],
+    "erroresGL": 0,
+    "nombre": "P83_Conjunto.png",
+    "sha256": "d49bd9f23c24290dfe7397eba6e2d8ea74593b929d2e77600ac3bec65719a367"
+   }
+  },
+  "V83": {
+   "Conjunto": {
+    "draw_ms": 535.7999999970198,
+    "modo": "Conjunto",
+    "estacion": "V83",
+    "p": [
+     -51.43540196456794,
+     35.92127718399606
+    ],
+    "m": 83.33531033333301,
+    "vueltas": 0,
+    "sol": 15,
+    "rumbo": 1.9997159287848798,
+    "camera": [
+     -54.6333827248654,
+     37.09786076302374,
+     107.11461193020845,
+     1.947726413449294,
+     0.3460500981161014
+    ],
+    "hombro": false,
+    "pared": true,
+    "banda": true,
+    "copas": true,
+    "es01": 8924,
+    "triangulos": 900619,
+    "draws": 783,
+    "memoria": [
+     1005,
+     31
+    ],
+    "erroresGL": 0,
+    "nombre": "V83_Conjunto.png",
+    "sha256": "aeb373987c3ed787484820449adef37ccab2715817c6609dffe61e1fe6419ac5"
+   }
+  },
+  "G79": {
+   "Conjunto": {
+    "draw_ms": 18.600000001490116,
+    "modo": "Conjunto",
+    "estacion": "G79",
+    "p": [
+     -47.702137,
+     34.862770999999995
+    ],
+    "m": 79.5000003507009,
+    "vueltas": 4150,
+    "sol": 9,
+    "rumbo": -2.936714,
+    "camera": [
+     -47.612767,
+     35.29181,
+     104.964041,
+     -2.936714,
+     -0.283252
+    ],
+    "hombro": true,
+    "pared": true,
+    "banda": true,
+    "copas": true,
+    "es01": 8924,
+    "triangulos": 181288,
+    "draws": 142,
+    "memoria": [
+     1093,
+     31
+    ],
+    "erroresGL": 0,
+    "nombre": "G79_Conjunto.png",
+    "sha256": "a93da24b359ad383a18f42753f3a5670124b4105c2bd63893c4787b87bb294a8"
+   }
+  },
+  "G81": {
+   "Conjunto": {
+    "draw_ms": 56.399999998509884,
+    "modo": "Conjunto",
+    "estacion": "G81",
+    "p": [
+     -49.520967999999996,
+     35.694548
+    ],
+    "m": 81.50000014677339,
+    "vueltas": 4254,
+    "sol": 9,
+    "rumbo": -4.583324,
+    "camera": [
+     -52.206571,
+     36.003926,
+     106.698596,
+     -4.583324,
+     0.45206999999999997
+    ],
+    "hombro": false,
+    "pared": true,
+    "banda": true,
+    "copas": true,
+    "es01": 8924,
+    "triangulos": 948217,
+    "draws": 940,
+    "memoria": [
+     1116,
+     32
+    ],
+    "erroresGL": 0,
+    "nombre": "G81_Conjunto.png",
+    "sha256": "2c3afb80e3dd4393c417cf4f1fdeaec6b906e6969bae77a6a6ec175ab82d1b1a"
+   }
+  },
+  "G85": {
+   "Conjunto": {
+    "draw_ms": 77.5,
+    "modo": "Conjunto",
+    "estacion": "G85",
+    "p": [
+     -52.794864,
+     37.191747
+    ],
+    "m": 85.1000001279424,
+    "vueltas": 4442,
+    "sol": 9,
+    "rumbo": -3.5661709999999998,
+    "camera": [
+     -54.082696,
+     39.934323,
+     106.334221,
+     -3.5661709999999998,
+     0.055000999999999994
+    ],
+    "hombro": false,
+    "pared": true,
+    "banda": true,
+    "copas": true,
+    "es01": 8924,
+    "triangulos": 719650,
+    "draws": 717,
+    "memoria": [
+     1186,
+     32
+    ],
+    "erroresGL": 0,
+    "nombre": "G85_Conjunto.png",
+    "sha256": "38a42baea20e5cb773269f0b09424c315e6f42fc5bc178d2e2879bd5ff718829"
+   }
+  }
+ }
+}

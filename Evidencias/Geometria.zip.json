@@ -1,12 +1,13 @@
 {
   "archivo": "Geometria.zip",
-  "sha256": "8140170658dbb322d3a64c04d0109b2511280b561710ea432765b1872231c420",
-  "bytes": 34226849,
+  "sha256": "51cbc047c3457ec5d6a0ad3cd0340a287f4e52a59066b66193522d057c0ed5cc",
+  "bytes": 38496604,
   "partes": {
-    "Geometria.zip.001": "f69f44f138eb267ed982f8bb244312ee8afe1adbdc9081acfaea22eb4bb0cd74",
-    "Geometria.zip.002": "f6e4b1bfd42260aadfa13d4d07474a7fabfe2c3a94096d2b79501613b48ca6cf",
-    "Geometria.zip.003": "820dab44e3d42ab1d0da64c70cfe7686f07d786c4e6b5fd98b5aaacb27ad523f",
-    "Geometria.zip.004": "c99425b9c5df57da4d88a33eb4ed396e2e1071d3883199851296be46175cef17",
-    "Geometria.zip.005": "84d5599efaa9505579f87e1ec7ceb1515e7579335ef8f8b91fb8b4a0e927a9a4"
+    "Geometria.zip.001": "6b5b78d55923f93cba94ce922a51d83fe269a30d2fae53ab625f4d6de3b83362",
+    "Geometria.zip.002": "b51e42f469b70f56bf8a0a7641d34db5791ff3c842aedb07b05ac6cb649be1f2",
+    "Geometria.zip.003": "83c3ec2f696e33d510d6168fb0d243a5b3b4f9d916afda9d1fd9466d0f270183",
+    "Geometria.zip.004": "50434740ec299b9f641f2939d5e1cc3253349b3f5bed28ab9ed53efa5127722c",
+    "Geometria.zip.005": "6b43fb20ec1ae227a184e27ab241c4cc88c428ece10285a831d6ca5e3d382bec",
+    "Geometria.zip.006": "a3f5d922a12f7ff9e7a7ed83bdb0f1c387f7e8c5e125fb9599eb42cda4d07607"
   }
 }

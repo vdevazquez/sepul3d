@@ -7,7 +7,7 @@
   "limite": "Se omiten actores, vegetación, vehículos, mobiliario ajeno a los GLB, capas superficiales de firme y bruma. Medida de geometría presentada, sin medir color ni segmentar fotografías. Los extremos de presencia pueden estar separados por intervalos de ocultación. Una arista sin muestra puede aparecer en otro ángulo.",
   "umbral_visible_pct": 0.03,
   "revision_prioritaria_desde_pct": 1,
-  "triangulos_procesados": 1828783,
+  "triangulos_procesados": 1866867,
   "vistas_en_eje": 62,
   "vistas_web": 11,
   "tramos_con_muestra_en_eje": {
@@ -193,8 +193,8 @@
     "88": 676
   },
   "sha256_tomas": "5e6f79f31ab6c005b476348273b6b94aa15c24e42a00e92dcd3de24a2396b955",
-  "sha256_glb_control": "de16d0b3db1b4090ef886b4e3234b442f2c15b8379ec5ce0b3a23d5f799a1f88",
-  "sha256_terreno_control": "5e1b2811ec10cc20cab0160d1065313f5916cbdcc6ecb8d27343edf000cdaa15",
-  "sha256_frentes": "499e424844cbe93f1f4397b01631f39d2dce6762e162c56b7ea1ee5fc7da9741",
+  "sha256_glb_control": "27fa6ff1c41cc3de3f0101ce5a3f0c231d94eb597bf959576e1c04713fc5c00d",
+  "sha256_terreno_control": "ab7670e1bb855bf68cd8f7bd49f0eea4d18f6927ec8c5f5e9702a5bb3184979a",
+  "sha256_frentes": "e3a373d1fb1896927c1df598de00115f293929bab3934a6890d7a6e2c88b497e",
   "credito": "Cálculo sobre DGC 40227, IGN e ITACyL, vuelo 2025 y eje © OpenStreetMap contributors. Créditos específicos en Docs/Geometria y en los estudios."
 }

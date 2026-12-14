@@ -1,0 +1,387 @@
+{
+ "opticas": {
+  "K30": {
+   "posicion": [
+    -27.12498967,
+    27.14954904,
+    100.56714302
+   ],
+   "rotacion_blender": [
+    [
+     0.4782384322,
+     0.1887898387,
+     0.8576980214
+    ],
+    [
+     0.8777813087,
+     -0.0715468272,
+     -0.4736882127
+    ],
+    [
+     -0.0280619632,
+     0.9794076923,
+     -0.1999327347
+    ]
+   ],
+   "proyeccion": "Pinhole sin distorsión radial. Los cálculos de medida sí incluyen la deformación.",
+   "escala": 1.066666667,
+   "tamano": [
+    1024,
+    1536
+   ],
+   "f_px": 1970.8840917,
+   "f_mm_36_horizontal": 69.28889385,
+   "radial": 0.01502043,
+   "centro": [
+    512.0333333,
+    768.0333333
+   ],
+   "prueba_xyz": [
+    [
+     -60.2680771,
+     36.6967819,
+     108.0202994
+    ],
+    [
+     -58.4057908,
+     39.1089338,
+     107.35
+    ],
+    [
+     -58.9880347,
+     37.8357519,
+     107.35
+    ],
+    [
+     -58.7958361,
+     37.1980532,
+     106.95
+    ],
+    [
+     -60.766,
+     52.423,
+     109.836
+    ]
+   ],
+   "prueba_pinhole": [
+    [
+     72.577637,
+     747.45876
+    ],
+    [
+     241.16259,
+     774.902264
+    ],
+    [
+     158.799669,
+     776.023056
+    ],
+    [
+     125.874332,
+     794.548725
+    ],
+    [
+     781.538541,
+     725.609653
+    ]
+   ],
+   "prueba_distorsion": [
+    [
+     72.248743,
+     747.443362
+    ],
+    [
+     241.08569,
+     774.904214
+    ],
+    [
+     158.629151,
+     776.026913
+    ],
+    [
+     125.650614,
+     794.564087
+    ],
+    [
+     781.61611,
+     725.597443
+    ]
+   ],
+   "error_max_px": 0.0005623
+  },
+  "K04": {
+   "posicion": [
+    -56.53384866,
+    34.72536044,
+    106.92321495
+   ],
+   "rotacion_blender": [
+    [
+     0.6965950647,
+     0.2974895391,
+     0.652881909
+    ],
+    [
+     0.7161613605,
+     -0.233498104,
+     -0.6577165334
+    ],
+    [
+     -0.0432171222,
+     0.9257313528,
+     -0.3757043288
+    ]
+   ],
+   "proyeccion": "Pinhole sin distorsión radial. Los cálculos de medida sí incluyen la deformación.",
+   "escala": 1.0,
+   "tamano": [
+    960,
+    638
+   ],
+   "f_px": 730.8879737,
+   "f_mm_36_horizontal": 27.40829901,
+   "radial": -0.07156146,
+   "centro": [
+    480.0,
+    319.0
+   ],
+   "prueba_xyz": [
+    [
+     -60.2680771,
+     36.6967819,
+     108.0202994
+    ],
+    [
+     -58.4057908,
+     39.1089338,
+     107.35
+    ],
+    [
+     -58.9880347,
+     37.8357519,
+     107.35
+    ],
+    [
+     -58.7958361,
+     37.1980532,
+     106.95
+    ],
+    [
+     -60.766,
+     52.423,
+     109.836
+    ]
+   ],
+   "prueba_pinhole": [
+    [
+     262.010455,
+     416.928338
+    ],
+    [
+     791.313841,
+     522.101423
+    ],
+    [
+     575.86512,
+     522.675192
+    ],
+    [
+     525.544393,
+     606.708914
+    ],
+    [
+     932.7707,
+     446.097724
+    ]
+   ],
+   "prueba_distorsion": [
+    [
+     263.678166,
+     416.179145
+    ],
+    [
+     785.551768,
+     518.342242
+    ],
+    [
+     575.214361,
+     521.292586
+    ],
+    [
+     525.026705,
+     603.438623
+    ],
+    [
+     919.356867,
+     442.332313
+    ]
+   ],
+   "error_max_px": 0.0036747
+  }
+ },
+ "estado": "Los extremos de los paños y las huellas son cortes de ensayo. No se conoce el número de peldaños ni el despiece. No es una superficie de juego.",
+ "proyecto": "El Salvador · medidor de hipótesis de la escalera superior",
+ "credito": "Obra derivada de LiDAR-PNOA-cob3 2022–2025 y LiDAR-PNOA-cob2 2017, CC BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. Dirección General del Catastro, 40227, producto derivado sin carácter oficial. © colaboradores de OpenStreetMap · ODbL 1.0 · https://www.openstreetmap.org/copyright",
+ "crs": "ETRS89 / UTM zona 30N, EPSG 25830. Metros desde (437250, 4572050, 900). S en planta desde Teatro sobre la vía 292662915. E positivo a la izquierda al subir.",
+ "marco_t": "T = S − k E. El sentido de E crece hacia la izquierda al subir.",
+ "k": 0.12913951,
+ "extremos_t": [
+  87.52,
+  92.12
+ ],
+ "extremos_e": [
+  -2.165,
+  2.866
+ ],
+ "soporte": {
+  "objeto": "Rasante de trabajo · superficie de fondo",
+  "union": {
+   "caras_iniciales": 73,
+   "caras_finales": 231,
+   "nuevos": 79
+  },
+  "cambios": 405,
+  "jardin": 122,
+  "subida_maxima": 1.47813,
+  "rebaja_maxima": 3.66994
+ },
+ "alternativas": {
+  "n09": {
+   "coleccion": "01 · Alternativa de 9 módulos",
+   "modelo": "Recta_09.glb",
+   "motivo": "9 divisiones iguales de la subida. Ancho de corte entre referencias laterales. El bisel solo ayuda a leer las aristas. Sin conteo verificado ni juntas añadidas.",
+   "activo_al_abrir": false,
+   "sha": "df68fb4c60a9f9c642c5895b018b491f252920c23a0d3a3e68a2a3e49140dab7",
+   "triangulos": 356,
+   "primitivas": 3,
+   "bytes": 34908
+  },
+  "n10": {
+   "coleccion": "02 · Alternativa de 10 módulos",
+   "modelo": "Recta_10.glb",
+   "motivo": "10 divisiones iguales de la subida. Ancho de corte entre referencias laterales. El bisel solo ayuda a leer las aristas. Sin conteo verificado ni juntas añadidas.",
+   "activo_al_abrir": true,
+   "sha": "ddec2411fb385bdd3183ed1f649581aff28df192af2e520f0cb52815d8ffda00",
+   "triangulos": 392,
+   "primitivas": 3,
+   "bytes": 37764
+  },
+  "n11": {
+   "coleccion": "03 · Alternativa de 11 módulos",
+   "modelo": "Recta_11.glb",
+   "motivo": "11 divisiones iguales de la subida. Ancho de corte entre referencias laterales. El bisel solo ayuda a leer las aristas. Sin conteo verificado ni juntas añadidas.",
+   "activo_al_abrir": false,
+   "sha": "d757717d3cd1da0dcdf30eb7c99fb7ae79acbf407cf33a827192d12542454258",
+   "triangulos": 428,
+   "primitivas": 3,
+   "bytes": 40624
+  },
+  "terraza": {
+   "coleccion": "04 · Paño de terraza",
+   "modelo": "Terraza_Q.glb",
+   "motivo": "15,20 m de línea de coronación probable. Paramento entre dos cotas y banda de apoyo a la parte alta. Despiece y remates de estudio. Extremos abiertos a comprobación.",
+   "activo_al_abrir": true,
+   "sha": "be48c2bfe166bb02db20501b27bd2fb7cc77cbf6a9212f8680b4ad0a587f9fea",
+   "triangulos": 29536,
+   "primitivas": 4,
+   "bytes": 2422308
+  },
+  "lateral": {
+   "coleccion": "05 · Fragmento del pretil derecho",
+   "modelo": "Lateral_R.glb",
+   "motivo": "Tres únicos retornos sobre la banda derecha. Se ensaya un segmento entre los extremos medidos y la altura interpolada. No conecta con el murete bajo árboles.",
+   "activo_al_abrir": true,
+   "sha": "abe511bc55010450f4056530f9c57ec5a939deb4165557dd79e33115293d3e13",
+   "triangulos": 40,
+   "primitivas": 2,
+   "bytes": 8276
+  },
+  "remate": {
+   "coleccion": "06 · Remate · un retorno",
+   "modelo": "Pico_Q.glb",
+   "motivo": "Un eco en 2025 y un bulto redondo en la vista lejana. Eje y cota superior corresponden al eco. Basa, radio y forma son hipótesis desmontables.",
+   "activo_al_abrir": true,
+   "sha": "68483630568f66d00de820b2499f3dd64f8d1740c132866c75a64f321660ed89",
+   "triangulos": 1120,
+   "primitivas": 1,
+   "bytes": 88244
+  }
+ },
+ "vistas": [
+  {
+   "id": "R01",
+   "nombre": "Lectura al pie",
+   "origen": [
+    -52.99493214332326,
+    36.63447221332212,
+    106.41618437376955
+   ],
+   "mira": [
+    -58.405792236328125,
+    39.10893249511719,
+    106.41618347167969
+   ],
+   "focal": 19.042355,
+   "altura_m": 1.64999,
+   "tipo": "calado de la cámara del ensayo interactivo"
+  },
+  {
+   "id": "R02",
+   "nombre": "Contrapicado junto al pretil",
+   "origen": [
+    -55.94703674316406,
+    35.829280853271484,
+    106.85299682617188
+   ],
+   "mira": [
+    -59.62074661254883,
+    39.81849670410156,
+    108.41000366210938
+   ],
+   "focal": 21.4,
+   "altura_m": 1.61894,
+   "tipo": "observación técnica, sin acreditar un acceso ni un puesto de jugador"
+  },
+  {
+   "id": "R03",
+   "nombre": "Coronación desde la plataforma",
+   "origen": [
+    -59.426998138427734,
+    44.240142822265625,
+    109.48737335205078
+   ],
+   "mira": [
+    -60.411956787109375,
+    51.78019332885742,
+    108.79900360107422
+   ],
+   "focal": 24.0,
+   "altura_m": 1.65774,
+   "tipo": "observación técnica, sin acreditar un acceso ni un puesto de jugador"
+  },
+  {
+   "id": "R04",
+   "nombre": "Lectura lateral desde el jardín",
+   "origen": [
+    -51.32376480102539,
+    46.56126403808594,
+    107.27999877929688
+   ],
+   "mira": [
+    -59.6085090637207,
+    49.518123626708984,
+    107.80999755859375
+   ],
+   "focal": 29.0,
+   "altura_m": 4.24657,
+   "tipo": "observación técnica, sin acreditar un acceso ni un puesto de jugador"
+  }
+ ],
+ "controles": {
+  "Canto": "c8a808e1d40c8284b18c8878e0c0f99dc80d6fb90974550a11a86d9f2c8e4135",
+  "Perfil_recta": "46f2838089bcd15a2cb642829777370f9fdf1be3caf7b2866ea70734b71fe277",
+  "Terraza": "3453663cbee58a17615a6e8d09ec5479ef1689cc053a70704422014e9100375d",
+  "Apoyo_jardin": "dbef47bdf71d71431e6930bfef5e51dbc5ca8c5998c3c4a410986a283e1ed726",
+  "Cruce": "60c7d1c6927febd6181ede3396b1f287829c348b07afac9a7a1953986cf48834"
+ }
+}

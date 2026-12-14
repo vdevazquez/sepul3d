@@ -28,9 +28,9 @@ def comprobar():
     assert 0<a<1 and 0<b<1 and abs(u-a)<1.e-12 and abs(1.-v-b)<1.e-12
     rm=[t['origen_xy'][i]+u*t['ancho_m']*t['eje_u'][i]+v*t['alto_m']*t['eje_v'][i]for i in range(2)]
     return [u,v,hypot(x-rm[0],y-rm[1])]
- puntos=[test(x,y)for x,y in leer('Firme_estudio.json')[0]['puntos']]
+ puntos=[test(x,y)for x,y in leer('../../../firme.json')[0]['puntos']]
  puntos.extend(test(a[1],a[2])for a in leer('Bandas_estudio.json')['datos'])
- assert sha((R/'Firme_estudio.json').read_bytes())==t['mascara_sha256']
+ assert sha((R/'../../../firme.json').read_bytes())==t['mascara_sha256']
  assert sha((R/'Bandas_estudio.json').read_bytes())==t['secciones_sha256']
  assert sha((R/'canaleta.js').read_bytes())==t['shader_sha256']
  u,v,d=zip(*puntos)

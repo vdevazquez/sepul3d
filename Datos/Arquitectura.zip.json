@@ -1,11 +1,12 @@
 {
   "archivo": "Arquitectura.zip",
-  "sha256": "3ed8ac66fa35ed650a7e734e1dd31b1d704f1fd5b0033308ff7d64a9c71cc709",
-  "bytes": 24307160,
+  "sha256": "12ceb53b02411e90403a44452e83f224daa7c31869d74aab3ecd01616dd8c3f2",
+  "bytes": 30563289,
   "partes": {
-    "Arquitectura.zip.001": "67b9dbae07ccbf17077533852d5ea3c1e462d007d0bc727855b0f2eb28db7a1c",
-    "Arquitectura.zip.002": "b8fd144554e71b90c03f09543608fded522ea470436d50e2d70869722b59164e",
-    "Arquitectura.zip.003": "2558549e3fbcca15f0e35cfacf6fa1080e229263565b9a7b6f395dec75616726",
-    "Arquitectura.zip.004": "91eb6461d270ce940630b2bbfb0a08c45e275ff3b2bccff849d4bcff4ba9fce3"
+    "Arquitectura.zip.001": "4a84a60a45199a7898bd5a104d731e16850f49cc7454e1f30e73d1130fba6fa9",
+    "Arquitectura.zip.002": "182a6f96a614d60efcd746e6bcc36b9cf5ea2c9844d32f79d9546e697c95bc81",
+    "Arquitectura.zip.003": "d6c18ac6b4e624fe7e0cd09bfcdc8f9d553ba1b951b5720470386a5340ba2216",
+    "Arquitectura.zip.004": "9b97520746d04f41fcb5f775c1687660dc6bc0dc3d1dcf3208e4c622d596b6b1",
+    "Arquitectura.zip.005": "27453e46abb011cdf3ce14b96458a84e430f8511974fd6127089fab960cd31d3"
   }
 }

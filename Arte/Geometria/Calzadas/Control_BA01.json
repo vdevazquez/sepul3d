@@ -1,0 +1,177 @@
+{
+  "escena": "a76bf2bfc23bb53623e78223fef393de0ead67806d344feeaf1e30fd1f9fc829",
+  "base": "a76bf2bfc23bb53623e78223fef393de0ead67806d344feeaf1e30fd1f9fc829",
+  "mallas": {
+    "T02": {
+      "malla": "64935207be17352bd60478574e51f9a7136e92cbc9cfde081e1d7d8a6224ded8",
+      "tinte": null
+    },
+    "BA01": {
+      "malla": "e22a16398d6abfc3d803e97aa524a02fc48809c194a12566c7791b8e708dd6a9",
+      "tinte": "e17c4d01c678ebf6b68790eb054d74602c88bc912ea8394a24416d1bd26d518e"
+    }
+  },
+  "camaras": {
+    "C110": {
+      "xyz": [
+        20.6018009185791,
+        -42.94240188598633,
+        78.9620361328125
+      ],
+      "frente": [
+        0.4302689731121063,
+        0.8648437857627869,
+        -0.25867709517478943
+      ],
+      "focal": 19.042354583740234
+    },
+    "C111": {
+      "xyz": [
+        47.91999816894531,
+        -0.3199999928474426,
+        79.81520080566406
+      ],
+      "frente": [
+        -0.23608632385730743,
+        0.8751475214958191,
+        -0.42235061526298523
+      ],
+      "focal": 19.042354583740234
+    },
+    "C112": {
+      "xyz": [
+        43.79999923706055,
+        12.760000228881836,
+        78.5363998413086
+      ],
+      "frente": [
+        -0.6574896574020386,
+        0.6688253283500671,
+        -0.3469582796096802
+      ],
+      "focal": 19.042354583740234
+    },
+    "C113": {
+      "xyz": [
+        13.579999923706055,
+        55.099998474121094,
+        77.50440216064453
+      ],
+      "frente": [
+        0.5167905688285828,
+        -0.8042760491371155,
+        -0.2933727502822876
+      ],
+      "focal": 19.042354583740234
+    }
+  },
+  "imagenes": {},
+  "control": {
+    "vertices": 2456,
+    "triangulos": 3930,
+    "mapas": {
+      "color": "794862d9ef4ca0260b4459844c741239ecbc4dee28096fee644f8a486b5cbe02",
+      "rugosidad": "345d2b91d357696982227020122b0d77538c4dba48c19e925dc82076b1a9561a",
+      "altura": "fc49933344091bd76ddc6dc07f93fc7ec02d05749ca7bef0ec38dbaa4fe633d0"
+    },
+    "sha256": {
+      "BA01.json": "8502fca4fd8db68122dc5c27708b97735f362d201c44d82e616665c5f1a33cdf",
+      "Texturas.json": "d375470b2fce1faa463d7db763bd0d30b3e00e90189e125cc1e5eaccb63bfbe7",
+      "mezcla.js": "ff6ca860d4a7ab16f30a2d379b9e73a1c488c080fd50a81a7834f357e751cbcb"
+    },
+    "error_uv_max_px": 0.0019287,
+    "error_rgba_max": 2.98e-08,
+    "desvanecer_m": 0.58,
+    "vertices_mezcla": 382,
+    "altura_m": 0.0064,
+    "desarrollo": {
+      "periodo_m": 2.16,
+      "estaciones": 82,
+      "origen_uv": [
+        0.0,
+        0.0
+      ],
+      "limites_sd_m": [
+        [
+          -0.06511236,
+          -4.32817795
+        ],
+        [
+          80.99990936,
+          3.76367088
+        ]
+      ],
+      "vertices": 2456,
+      "triangulos": 3930,
+      "error_inverso_m": [
+        0.0,
+        1e-08,
+        6.5e-07,
+        3.88e-06,
+        4.68e-06
+      ],
+      "error_centro_m": [
+        4.05e-06,
+        0.0001961,
+        0.00274169
+      ],
+      "error_centro_max_m": 0.00371077,
+      "planta_m2": 368.50000581,
+      "desarrollo_m2": 364.65925715,
+      "caras_invertidas": 0,
+      "superficie_invertida_m2": 0.0,
+      "cociente_uv_planta": [
+        0.88505696,
+        0.9971617,
+        1.04934223
+      ],
+      "estiramiento_maximo": [
+        0.99588058,
+        1.00051956,
+        1.04902216
+      ],
+      "estiramiento_minimo": [
+        0.88333022,
+        0.99659076,
+        1.0015917
+      ],
+      "relacion_maxima": [
+        1.00052628,
+        1.00949429,
+        1.13252387
+      ],
+      "por_lado": {
+        "izquierda": {
+          "triangulos": 2084,
+          "planta_m2": 198.3898153,
+          "longitudinal": [
+            0.87763474,
+            0.99319865,
+            1.03403712
+          ],
+          "transversal": [
+            0.99504388,
+            1.00000065,
+            1.00500586
+          ]
+        },
+        "derecha": {
+          "triangulos": 1846,
+          "planta_m2": 170.11019051,
+          "longitudinal": [
+            0.90514851,
+            1.0025893,
+            1.05541259
+          ],
+          "transversal": [
+            0.99530761,
+            1.00000074,
+            1.00479003
+          ]
+        }
+      },
+      "lectura": "El error de vuelta en los vértices muestra mínimo, P01, P50, P99 y máximo. Las demás ternas dan P01, P50 y P99 por área de planta. En el centro se mide el error de volver al plano desde la interpolación lineal de UV de cada cara. Una razón mayor de uno indica más metros gráficos por metro horizontal. Las normales apuntan a la derecha de la progresiva al desarrollar el ancho del paño."
+    },
+    "sha256_hiladas": "23b32cc63214af426b81641eff9208d6c45ffa65e41290148c364c3591c77e41"
+  }
+}

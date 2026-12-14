@@ -1,8 +1,8 @@
 {
   "sha256_suelo_2025": "6e27eab72dc4c88cae7b9d4fc13fa7200ec1d586fee14f4e99e6b6c73fb74138",
-  "vertices": 460830,
-  "triangulos": 920462,
-  "interior_2025": 740054,
+  "vertices": 461614,
+  "triangulos": 922030,
+  "interior_2025": 739134,
   "exterior_MDT05": 170872,
   "enlace": 2684,
   "aristas_sin_pareja_exclusivamente_perimetro_externo": 1196,
@@ -21,7 +21,7 @@
     "minimo_componente_Z_normalizada": 0.00051607,
     "area_horizontal_m2": 105.0,
     "distancia_pieza_0585_m": 0.271257,
-    "aristas_de_sombreado_separadas": 369,
+    "aristas_de_sombreado_separadas": 462,
     "material": {
       "caras": 324,
       "material": "Barbacana · muralla de poniente",
@@ -204,6 +204,48 @@
     "minimo_componente_Z_normalizada": 0.81921859,
     "area_horizontal_m2": 0.75
   },
+  "pie_0571": {
+    "sha256": "9667958fbdbaae01fa870307d8f8780733be831dada871b78c54100c2d9f8485",
+    "celdas_excluidas": 382,
+    "vertices_reutilizados": 361,
+    "vertices_añadidos": 657,
+    "triangulos": 1908,
+    "actualizados_solo_interiores": 138,
+    "intervalo_diferencias_m": [
+      -1.1348801,
+      1.7331735
+    ],
+    "minimo_componente_Z_normalizada": 0.09022342,
+    "area_horizontal_m2": 95.5
+  },
+  "pie_0556": {
+    "sha256": "0329ce5ca0263d15b2e5ac8e2cde241fd68f031eb22c8966c9848e9e9033bfda",
+    "celdas_excluidas": 16,
+    "vertices_reutilizados": 25,
+    "vertices_añadidos": 10,
+    "triangulos": 52,
+    "actualizados_solo_interiores": 9,
+    "intervalo_diferencias_m": [
+      -0.9904259,
+      -0.1820434
+    ],
+    "minimo_componente_Z_normalizada": 0.44848657,
+    "area_horizontal_m2": 4.0
+  },
+  "pie_0762": {
+    "sha256": "ca425013d3cd630616aec7890c01ea6fd619bc7fab268257e5f7a07360e653f7",
+    "celdas_excluidas": 62,
+    "vertices_reutilizados": 84,
+    "vertices_añadidos": 202,
+    "triangulos": 528,
+    "actualizados_solo_interiores": 32,
+    "intervalo_diferencias_m": [
+      7.32e-05,
+      0.5189227
+    ],
+    "minimo_componente_Z_normalizada": 0.3262357,
+    "area_horizontal_m2": 15.5
+  },
   "presentacion_0566": {
     "sha256": "9e594e0727a8a63147426b8d191342548c2ab547265d9b58849f0601f63e8378",
     "caras_enteras_ocultas": 809,
@@ -228,7 +270,7 @@
       "0585"
     ],
     "area_oculta_total_m2": 114.382487,
-    "triangulos_visibles": 919625,
+    "triangulos_visibles": 921193,
     "triangulos_de_respaldo": 942,
     "respaldo": "Objeto oculto con los triángulos completos de la malla física. La visual añade las porciones exteriores."
   }

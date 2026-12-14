@@ -2,6 +2,16 @@
 
 **Estado de comprobación del 14 de diciembre de 2026.** La Subida se completa en ambos sentidos sobre el terreno de 2025, con correcciones en el primer giro, el desembarco y el borde de la iglesia. En la vía lateral posterior hay dos detenciones al bajar. Falta levantar la posición de cada peldaño. Los seis cuerpos del acceso, el Teatro y el codo tienen huella catastral y ensayo de cubierta sobre la nube. El alzado actual, los límites del pavimento y los apoyos del mobiliario necesitan nuevas medidas a pie de calle.
 
+## El último tramo hacia la iglesia
+
+[Comparar el murete y las copas en dos vistas](Ladera/Comparar.html) · [Plano de control](Ladera/Plano_camara.pdf) · [Mediciones y limitaciones](Ladera/LEEME.md)
+
+El plano 10 incorpora el tramo de 14,53 m del margen derecho de la rampa y ensaya la cámara bajo siete sectores de copa. Las dos caras de corte, la sección del muro y los apoyos vegetales son provisionales. La investigación de los [cinco fragmentos de tabica](Tabicas/LEEME.md) se mantiene separada de la escalera recta de acceso a la terraza.
+
+[Escalera alta y terraza del jardín](Recta/LEEME.md) · [Informe de las tres lecturas](Recta/Tres_lecturas.pdf) · [Ensayo de movimiento](Recta/Movimiento.md) · [Estudio en Blender](Recta/Recta.blend) · [Cómo probar la subida](../../Docs/Subida.md) · [Elvira sobre dos suelos](Recta/Cuerpo.md) · [Carrera lateral](Recta/Frenada.md)
+
+La parte recta se eleva unos 2,00 m en 2,92 m horizontales según los dos cambios de pendiente de 2025. Nueve cantos oscuros y una banda clara admiten varias interpretaciones. Se comparan nueve, diez y once divisiones en una escena separada. Faltan una vista lateral contemporánea y la posición inequívoca del borde de arriba.
+
 ## Por dónde empezar
 
 * [Cuaderno móvil en un ZIP](Cuaderno_Subida.zip) con [instrucciones](Uso_del_cuaderno.txt), [aplicación autónoma](Campo.html), [dos hojas A4](Campo.pdf), [21 referencias geográficas](Tomas.csv) y [perfil con coordenadas](Estaciones.json). Funciona sin enviar información al proyecto.

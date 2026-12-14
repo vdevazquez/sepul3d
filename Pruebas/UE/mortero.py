@@ -82,8 +82,8 @@ def comprobar_primitivas():
     datos=aqui.parents[1]/'Content/Datos'
     fuentes_glb=json.loads((datos/'Ensayos.json').read_text(encoding='utf-8'))['fuentes']
     destinos={'Mampostería':1,'Mampostería clara':5}
-    recuento={1:0,5:0,12:0}
-    vertices={1:0,5:0,12:0}
+    recuento={1:0,5:0,12:0,16:0,17:0}
+    vertices={1:0,5:0,12:0,16:0,17:0}
     claros=set()
     with (datos/'Ensayos.spl').open('rb') as f:
         marca,total=struct.unpack('<4sI',f.read(8))
@@ -93,11 +93,11 @@ def comprobar_primitivas():
                 parte,n,c,tono,_,_=struct.unpack('<4I2f',f.read(24))
                 assert parte==fuente['parte']
                 familia=material.split(' · ')[0]
-                clave=destinos.get(familia)
+                clave={'Sillería · Regidor':16,'Mampostería · Castillo':17}.get(material,destinos.get(familia))
                 if clave==1 and Path(fuente['archivo']).stem in ('Remate_ensayo','Merlones_ensayo'):clave=12
                 total-=1
                 if not clave:
-                    assert (tono>>24) not in (1,5,12)
+                    assert (tono>>24) not in recuento
                     f.seek(36*n+12*c,1)
                     continue
                 assert (tono>>24)==clave
@@ -121,7 +121,8 @@ def comprobar_primitivas():
                 f.seek(12*c,1)
         assert not total and not f.read(1)
     assert {'Carcel_ensayo','Castillo_ensayo','Encuentro_ensayo'}<=claros
-    assert recuento[12]==2
+    assert recuento[12]==2 and recuento[16]==recuento[17]==1
+    print(f"147 OK  Coordenadas idénticas a glTF en la sillería del Regidor y los torreones · {vertices[16]} y {vertices[17]} vértices.")
     print(f"79 OK  UV de glTF a VIS1 sin cambios. Junta profunda en {recuento[1]} secciones y {vertices[1]} vértices. "
           f"Enrasada en {recuento[5]} secciones y {vertices[5]} vértices. Muro continuo en {vertices[12]} vértices del remate y los merlones.")
 

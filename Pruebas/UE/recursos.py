@@ -13,7 +13,7 @@ datos=raiz/'Content'/'Datos'
 meta=json.loads((datos/'Figuras.json').read_text(encoding="utf-8"))
 archivo=(datos/'Figuras.spl').read_bytes()
 sig,n=struct.unpack_from('<4sI',archivo)
-assert sig==b'FIG1' and n==len(meta['fuentes'])==25
+assert sig==b'FIG1' and n==len(meta['fuentes'])==32
 tabla=[]
 pos=8
 for i,f in enumerate(meta['fuentes']):
@@ -28,6 +28,7 @@ for i,f in enumerate(meta['fuentes']):
         assert 1.5<alto<2 and abs(minimo[2])<.001
         assert ancho<2.1
     if i==7: assert 2.10<largo<2.40
+    if i>=25: assert 1.5<alto<1.92 and abs(minimo[2])<.015 and 'espera' in f
     medir='sin medir'
     estado='Pendiente de inspección en motor'
     colision='caja de banco' if i not in (8,14,23,24) else 'sin colisión'

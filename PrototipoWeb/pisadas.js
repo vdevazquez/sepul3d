@@ -3,9 +3,10 @@
 // Puede haber varios apoyos dentro de un cuadro lento, o ninguno durante el giro.
 import {sueloVisual} from './figuras.js'
 import {dist} from './geo.js'
+import {bordeZ} from './borde.js'
 
 export function situar(o,p,yaw){
- const base=sueloVisual(p),c=Math.cos(yaw),a=Math.sin(yaw)
+ const base=bordeZ(...p)??sueloVisual(p),c=Math.cos(yaw),a=Math.sin(yaw)
  o.position.set(p[0],base,-p[1]);o.rotation.y=-yaw
  return (x,z)=>sueloVisual([p[0]+c*x-a*z,p[1]-a*x-c*z])-base
 }
@@ -21,10 +22,12 @@ export function pisadas(nodes){
    contactos.length=0
    if(nombre==='mula'&&dist(p,pt)>44){poses[nombre]=null;return}
    const suelo=situar(actor,pt,yaw)
+   actor.userData.lab=!!w.data.lab
+   actor.userData.mando=nombre==='elvira'?w.mando:null
    actor.userData.animate(t,v,peso,s.ramal,suelo,nombre==='mula'?s.sacos:undefined)
    poses[nombre]={w,t,x:pt[0],y:pt[1],yaw,v,peso,ramal:s.ramal,s1:s.sacos.S1,s2:s.sacos.S2,suelo}
    for(const [i,pie] of actor.userData.apoyos.entries()){
-    const u=pie.userData,vuelo=u.vuelo??0
+    const u=pie.userData,vuelo=u.despeje??u.vuelo??0
     const registro=vuelos.get(pie)??{t:-1,cima:0}
     if(!continua||Math.abs(registro.t-t)> .1||u.cambioForzado)registro.cima=0
     registro.t=t

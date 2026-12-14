@@ -1,6 +1,8 @@
 #include "Calle.h"
 #include "Nucleo/Auxilio.h"
 #include "Nucleo/Levante.h"
+#include "Nucleo/Fernan.h"
+#include "Nucleo/Muretes.h"
 
 #include "Nucleo/Claves.h"
 #include "Nucleo/Malla.h"
@@ -178,7 +180,7 @@ UMaterialInterface* ACalle::Tinte(int32 Color)
     return M;
 }
 
-bool ACalle::CrearBorde(TArray<uint8>& Omitidas)
+bool ACalle::CrearBorde(TArray<uint8>& Omitidas,const SepTabicas::Presentacion& Escalones)
 {
     TArray<uint8> Bytes;
     if (!FFileHelper::LoadFileToArray(Bytes,*RutaDatos(TEXT("Borde.spl")))) return false;
@@ -186,7 +188,8 @@ bool ACalle::CrearBorde(TArray<uint8>& Omitidas)
     Omitidas.SetNumUninitialized(SepGeo::CeldasLab);
     if (!SepGeo::LeerBorde(Bytes.GetData(),Bytes.Num(),Omitidas.GetData(),Omitidas.Num(),B)) return false;
     if (!SondaLaboratorio.Preparar(B)) return false;
-    FSeccionSep Partes[3],Talud;
+    if (!Escalones.Compatible(B) || !AlturasBota.Preparar(Escalones)) return false;
+    FSeccionSep Partes[3],Talud,Perfil,FirmeTabicas[2];
     UMaterialInterface* Piedra=bSinCaliza ? nullptr : LoadObject<UMaterialInterface>(
         nullptr,TEXT("/Game/Materiales/M_Muro.M_Muro"),nullptr,LOAD_NoWarn);
     const bool bHayPared=Piedra && SepTalud::Resolver(B,[&](uint32,const SepTalud::Punto& Q){
@@ -199,14 +202,12 @@ bool ACalle::CrearBorde(TArray<uint8>& Omitidas)
         Tangente.TangentX=FVector(Q.Tangente.X,Q.Tangente.Y,Q.Tangente.Z);
         Tangente.bFlipTangentY=Q.Invertir;
     });
-    for (uint32 I=0; I<B.Tri; ++I)
+    const auto AnadirTriangulo=[](const SepGeo::Parche& Superficie,uint32 I,FSeccionSep& S)
     {
-        if (bHayPared && SepTalud::EnPared(B,I)) continue;
-        FSeccionSep& S=Partes[B.Indice(I,3)];
         FVector P[3];
         for (uint32 J=0; J<3; ++J)
         {
-            const auto Q=B.Vertice(B.Indice(I,J));
+            const auto Q=Superficie.Vertice(Superficie.Indice(I,J));
             P[J]=FVector(Q.X,Q.Y,Q.Z);
         }
         const FVector N=FVector::CrossProduct(P[2]-P[0],P[1]-P[0]).GetSafeNormal();
@@ -217,12 +218,41 @@ bool ACalle::CrearBorde(TArray<uint8>& Omitidas)
             S.Norm.Add(N);
             S.UV.Emplace(.5+V.Y/150000.,.5-V.X/150000.);
         }
+        return true;
+    };
+    for (uint32 I=0; I<B.Tri; ++I)
+    {
+        if (bHayPared && SepTalud::EnPared(B,I)) continue;
+        if (!AnadirTriangulo(B,I,Escalones.Sustituye(I)?Perfil:Partes[B.Indice(I,3)])) return false;
     }
+    const auto& Malla=Escalones.Malla;
+    for (uint32 I=0;I<Malla.Tri;++I)
+        if (!AnadirTriangulo(Malla,I,FirmeTabicas[Malla.Indice(I,3)])) return false;
     Partes[0].Crear(BordeLab,Tinte(0x88867b),0);
     Partes[1].Crear(BordeLab,Tinte(0xb9ac94),1);
     Partes[2].Crear(BordeLab,Tinte(0xad9f85),2);
     if (bHayPared) Talud.Crear(BordeLab,Piedra,3,true,true);
+    // Dejar solo el perfil continuo en Chaos. Las dos secciones nuevas
+    // reciben y proyectan sombra, pero no intervienen en trazas ni barridos.
+    Perfil.Crear(BordeLab,Tinte(0x88867b),4,true);
+    FirmeTabicas[0].Crear(BordeLab,Tinte(0x88867b),5,false);
+    FirmeTabicas[1].Crear(BordeLab,Tinte(0x968978),6,false);
+    VerTabicas(true);
     return true;
+}
+
+void ACalle::VerTabicas(bool bDetalle)
+{
+    BordeLab->SetMeshSectionVisible(4,!bDetalle);
+    BordeLab->SetMeshSectionVisible(5,bDetalle);
+    BordeLab->SetMeshSectionVisible(6,bDetalle);
+}
+
+double ACalle::PisoVisible(SepGeo::Posicion Q) const
+{
+    double Z=0.;
+    if (bLaboratorio && AlturasBota.Medir(Q,Z)) return Z;
+    return Piso(FVector(Q.X,Q.Y,Q.Z)).Z;
 }
 
 bool ACalle::CrearRelieve()
@@ -239,7 +269,7 @@ bool ACalle::CrearRelieve()
     TArray<uint8> SueloNube;
     if (!FFileHelper::LoadFileToArray(SueloNube,*RutaDatos(TEXT("Suelo2025.spl")))) return false;
     TArray<uint8> Omitidas;
-    if (!CrearBorde(Omitidas)) return false;
+    if (!CrearBorde(Omitidas,Limites.Escalones)) return false;
     bool bCentroLeido = false;
     bool bBaseLeida = false;
     TArray<TSharedPtr<FJsonValue>> Lista;
@@ -257,6 +287,7 @@ bool ACalle::CrearRelieve()
         ParedesMula.Edificio(B);
         if (B.Id == -1)
         {
+            SondaOriginal.Preparar(B);
             Suelo.Agregar(B);
             for (int32 I=0; I<Suelo.Pos.Num(); ++I)
             {
@@ -398,6 +429,7 @@ void ACalle::MostrarCapa(bool bConVano)
     for (auto& V : Gente) if (V.Raiz) V.PuestoInicial=Piso(V.PuestoInicial);
     for (auto& C : InicioClientes) C=Piso(C);
     for (auto* C : Fila) C->SetWorldLocation(Piso(C->GetComponentLocation()));
+    for (auto& Postura:Posturas) Postura.bActualizada=false;
     for (auto* C : Rastro) C->SetWorldLocation(Piso(C->GetComponentLocation()));
     for (auto* C : {Puesto,Carro}) if (C) C->SetWorldLocation(Piso(C->GetComponentLocation()));
     AsentarObjetos();
@@ -422,6 +454,8 @@ bool ACalle::AlternarVano(FVector Pies, const Sep::Estado& E)
 {
     if (E.Escena!=Sep::Espacio::Calle || (!bLaboratorio && AfectaPretil(Pies,PuntoMula(),E.Ramal)) ||
         (!bLaboratorio && AfectaLevante(Pies,PuntoMula(),Vecino(Sep::Sitio::Mula).Raiz->GetComponentRotation().Yaw,E.Ramal)) ||
+        (!bLaboratorio && AfectaFernan(Pies,PuntoMula(),Vecino(Sep::Sitio::Mula).Raiz->GetComponentRotation().Yaw,E.Ramal)) ||
+        (!bLaboratorio && AfectaMuretes(Pies,PuntoMula(),Vecino(Sep::Sitio::Mula).Raiz->GetComponentRotation().Yaw,E.Ramal)) ||
         !PuedeConmutar(Pies,PuntoMula(),Referencias)) return false;
     MostrarCapa(!bLaboratorio);
     if (!bLaboratorio && bRondaActiva)
@@ -573,21 +607,83 @@ bool ACalle::AjustarLevante(FVector& Pie,FVector& Animal,double& Giro,bool bRama
         return SondaLaboratorio.Medir(Q,Z) ? Z : Piso(FVector(Q.X,Q.Y,Q.Z)).Z;
     };
     double Angulo=FMath::DegreesToRadians(Giro);
+    if (PlanoGuardado>=8) { bCambio=false; return PlanoGuardado<=SepFueros::Plano; }
     const auto Resultado=SepLevante::Recuperar(A,B,Angulo,bRamal,PlanoGuardado,bLaboratorio && bFachadas,Cota);
     bCambio=Resultado==SepLevante::Resultado::Reubicada;
     if (!bCambio) return Resultado==SepLevante::Resultado::SinCambio;
-    const auto Aceptar=[&](SepGeo::Posicion Q,FVector& AntesDe,double Radio)
+    return AplicarRescate(Pie,Animal,Giro,bRamal,A,B,Angulo);
+}
+
+bool ACalle::AfectaMuretes(FVector Pie,FVector Animal,double Giro,bool bRamal) const
+{
+    const auto Cota=[&](SepGeo::Posicion Q)
+    {
+        double Z=0.;
+        return SondaLaboratorio.Medir(Q,Z) ? Z : Piso(FVector(Q.X,Q.Y,Q.Z),true).Z;
+    };
+    return bFachadas && SepMuretes::Estorba({Pie.X,Pie.Y,Pie.Z},{Animal.X,Animal.Y,Animal.Z},
+                                             FMath::DegreesToRadians(Giro),bRamal,Cota);
+}
+
+bool ACalle::AjustarMuretes(FVector& Pie,FVector& Animal,double& Giro,bool bRamal,
+                            int32 PlanoGuardado,bool& bCambio) const
+{
+    SepGeo::Posicion A{Pie.X,Pie.Y,Pie.Z},B{Animal.X,Animal.Y,Animal.Z};
+    const auto Cota=[&](SepGeo::Posicion Q)
+    {
+        double Z=0.;
+        return SondaLaboratorio.Medir(Q,Z) ? Z : Piso(FVector(Q.X,Q.Y,Q.Z)).Z;
+    };
+    double Angulo=FMath::DegreesToRadians(Giro);
+    const auto Resultado=SepMuretes::Recuperar(A,B,Angulo,bRamal,PlanoGuardado,bLaboratorio && bFachadas,Cota);
+    bCambio=Resultado==SepMuretes::Resultado::Reubicada;
+    if (!bCambio) return Resultado==SepMuretes::Resultado::SinCambio;
+    return AplicarRescate(Pie,Animal,Giro,bRamal,A,B,Angulo,!bRamal);
+}
+
+bool ACalle::AfectaFernan(FVector Pie,FVector Animal,double Giro,bool bRamal) const
+{
+    const auto Cota=[&](SepGeo::Posicion Q)
+    {
+        double Z=0.;
+        return SondaLaboratorio.Medir(Q,Z) ? Z : Piso(FVector(Q.X,Q.Y,Q.Z),true).Z;
+    };
+    return bFachadas && SepFernan::Estorba({Pie.X,Pie.Y,Pie.Z},{Animal.X,Animal.Y,Animal.Z},
+                                             FMath::DegreesToRadians(Giro),bRamal,Cota);
+}
+
+bool ACalle::AjustarFernan(FVector& Pie,FVector& Animal,double& Giro,bool bRamal,
+                            int32 PlanoGuardado,bool& bCambio) const
+{
+    SepGeo::Posicion A{Pie.X,Pie.Y,Pie.Z},B{Animal.X,Animal.Y,Animal.Z};
+    const auto Cota=[&](SepGeo::Posicion Q)
+    {
+        double Z=0.;
+        return SondaLaboratorio.Medir(Q,Z) ? Z : Piso(FVector(Q.X,Q.Y,Q.Z)).Z;
+    };
+    double Angulo=FMath::DegreesToRadians(Giro);
+    if (PlanoGuardado>=SepFernan::Revision) { bCambio=false; return PlanoGuardado<=SepFueros::Plano; }
+    const auto Resultado=SepFernan::Recuperar(A,B,Angulo,bRamal,PlanoGuardado,bLaboratorio && bFachadas,Cota);
+    bCambio=Resultado==SepFernan::Resultado::Reubicada;
+    if (!bCambio) return Resultado==SepFernan::Resultado::SinCambio;
+    return AplicarRescate(Pie,Animal,Giro,bRamal,A,B,Angulo);
+}
+
+bool ACalle::AplicarRescate(FVector& Pie,FVector& Animal,double& Giro,bool bRamal,
+                             SepGeo::Posicion A,SepGeo::Posicion B,double Angulo,bool bPeldanos) const
+{
+    const auto Aceptar=[&](SepGeo::Posicion Q,FVector& AntesDe,double Radio,bool bEscaleraPermitida)
     {
         if (SepLevante::Dist2(Q,SepGeo::Posicion{AntesDe.X,AntesDe.Y,AntesDe.Z})<1.e-10) return true;
         FVector Apoyo;
         if (!MedirPiso(FVector(Q.X,Q.Y,Q.Z),Apoyo) || FMath::Abs(Apoyo.Z-Q.Z)>2.) return false;
-        if (!Transitable(Apoyo,Radio-.05) || EnEscalera(Apoyo) ||
+        if (!Transitable(Apoyo,Radio-.05) || (!bEscaleraPermitida && EnEscalera(Apoyo)) ||
             !LibreDeActores(Apoyo,Radio,Vecino(Sep::Sitio::Mula).Volumen)) return false;
         AntesDe=Apoyo;
         return true;
     };
     FVector Nueva=Pie,NuevaMula=Animal;
-    if (!Aceptar(A,Nueva,Control.Radio) || !Aceptar(B,NuevaMula,Control.RadioMula) ||
+    if (!Aceptar(A,Nueva,Control.Radio,bPeldanos && !bRamal) || !Aceptar(B,NuevaMula,Control.RadioMula,false) ||
         (bRamal && !RamalLibre(NuevaMula,Nueva))) return false;
     Pie=Nueva;
     Animal=NuevaMula;
@@ -788,6 +884,27 @@ void ACalle::AsentarObjetos(USceneComponent* Solo)
 
 void ACalle::EscucharPisada(SepAudio::Mezcla& Sonido)
 {
+    if (Traslado.bActivo)
+    {
+        auto& T=Traslado;
+        const double Antes=T.Escuchado;
+        T.Escuchado=T.Ultimo;
+        Sonido.ApoyarCascos(T.Paso.Golpes(Antes,T.Ultimo));
+        for (std::size_t I=1;I<T.Camino.Pasos.size();++I)
+        {
+            const auto& Paso=T.Camino.Pasos[I];
+            const double Pulso=T.Paso.Duracion()+T.Camino.Pisada(I);
+            if (Pulso<=Antes || Pulso>T.Ultimo) continue;
+            const int32 Lado=int32((I-1)%2);
+            const auto& Pie=Paso.Botas[Lado].Pie;
+            const auto& Anterior=T.Camino.Pasos[I-1].Botas[Lado].Pie;
+            const FVector Apoyo(Pie.X,Pie.Y,CotaTraslado(Pie));
+            const double Rapidez=SepPorte::Plano(Paso.Raiz.Pie,T.Camino.Pasos[I-1].Raiz.Pie)
+                                 /FMath::Max(.001,Paso.T-T.Camino.Pasos[I-1].T);
+            Sonido.Pisada(TipoSuelo(Apoyo),Lado,Rapidez,Apoyo.Z-CotaTraslado(Anterior));
+        }
+        return;
+    }
     const unsigned Mascaras=Marcha.Pisadas.Consumir();
     for (int32 Lado=0;Lado<2;++Lado)
     {
@@ -858,13 +975,51 @@ bool ACalle::EnEscalera(FVector Pies) const
     return false;
 }
 
+bool ACalle::LeerClientes()
+{
+    TSharedPtr<FJsonObject> Libro;
+    if (!LeerJSON(TEXT("voces.json"),Libro) || !Libro.IsValid() ||
+        !Libro->HasTypedField<EJson::Array>(TEXT("personas")) ||
+        !Libro->HasTypedField<EJson::Object>(TEXT("hornadas"))) return false;
+    const auto& Personas=Libro->GetArrayField(TEXT("personas"));
+    if (Personas.Num()!=SepVoces::Vecinos) return false;
+    for (int32 I=0;I<Personas.Num();++I)
+    {
+        if (Personas[I]->Type!=EJson::Object) return false;
+        const auto& Persona=Personas[I]->AsObject();
+        auto& Cliente=Clientes[I];
+        if (!Persona || !Persona->TryGetStringField(TEXT("nombre"),Cliente.Nombre) ||
+            !Persona->TryGetStringField(TEXT("oficio"),Cliente.Oficio) ||
+            !Persona->TryGetStringField(TEXT("rasgo"),Cliente.Rasgo) ||
+            Cliente.Nombre.IsEmpty() || Cliente.Oficio.IsEmpty() || Cliente.Rasgo.IsEmpty()) return false;
+    }
+    const auto& Turnos=Libro->GetObjectField(TEXT("hornadas"));
+    for (int32 H=0;H<SepVoces::Turnos;++H)
+    {
+        const FString K=UTF8_TO_TCHAR(SepVoces::Clave[H]);
+        if (!Turnos || !Turnos->HasTypedField<EJson::Array>(K)) return false;
+        const auto& Frases=Turnos->GetArrayField(K);
+        if (Frases.Num()!=SepVoces::Inicio[H+1]-SepVoces::Inicio[H]) return false;
+        for (int32 I=0;I<Frases.Num();++I)
+        {
+            if (Frases[I]->Type!=EJson::Array) return false;
+            const auto& Fragmentos=Frases[I]->AsArray();
+            if (Fragmentos.Num()!=3) return false;
+            for (const auto& Linea:Fragmentos)
+                if (Linea->Type!=EJson::String || Linea->AsString().IsEmpty()) return false;
+            Replicas[SepVoces::Inicio[H]+I]={Fragmentos[0]->AsString(),Fragmentos[1]->AsString(),Fragmentos[2]->AsString()};
+        }
+    }
+    return true;
+}
+
 bool ACalle::LeerTablas()
 {
     TSharedPtr<FJsonObject> Lugares, TextoMision, Movimiento;
     TArray<TSharedPtr<FJsonValue>> Trazas;
     if (!LeerJSON(TEXT("lugares.json"),Lugares) || !LeerJSON(TEXT("mision.json"),TextoMision)
         || !LeerJSON(TEXT("EjesOSM.json"),Trazas) || !Lugares.IsValid() || !TextoMision.IsValid()) return false;
-    if (!LeerJSON(TEXT("control.json"),Movimiento) || !Movimiento.IsValid()) return false;
+    if (!LeerJSON(TEXT("control.json"),Movimiento) || !Movimiento.IsValid() || !LeerClientes()) return false;
     const auto Cm = [&](const TCHAR* K) { return float(Movimiento->GetNumberField(K)*100.); };
     Control.Andar = Cm(TEXT("andar"));
     Control.Correr = Cm(TEXT("correr"));
@@ -880,7 +1035,11 @@ bool ACalle::LeerTablas()
     Control.Camara = Cm(TEXT("distanciaCamara"));
     Control.Ojo = Cm(TEXT("ojo"));
     Control.Giro = float(Movimiento->GetNumberField(TEXT("giro")));
+    Control.GiroManual = Movimiento->GetNumberField(TEXT("giroManual"));
+    Control.AceleracionGiro = Movimiento->GetNumberField(TEXT("aceleracionGiro"));
     Control.FOV = float(Movimiento->GetNumberField(TEXT("fovVertical")));
+    if (Control.Aceleracion<=0 || Control.Frenada<=0 || Control.Correr<Control.Andar ||
+        Control.GiroManual<=0. || Control.AceleracionGiro<=0.) return false;
     if (Control.Radio<=0 || Control.Radio>=85 || Control.RadioMula<=0 || Control.RadioMula>=67
         || Control.FOV<30 || Control.FOV>95 || Control.Andar<=0 || Control.Camara<100) return false;
     auto Punto = [&](const TArray<TSharedPtr<FJsonValue>>& XY)
@@ -1045,7 +1204,7 @@ bool ACalle::Construir(bool bConVano, bool bBancoRecursos, bool bVacio, bool bSo
     MostrarCapa(bConVano);
     if (!LeerTablas())
     {
-        Error = TEXT("Revisar Datos/mision.json, lugares.json y EjesOSM.json.");
+        Error = TEXT("Revisar Datos/mision.json, voces.json, control.json, lugares.json y EjesOSM.json.");
         return false;
     }
     if (!bBanco && (Inicio.Z<6500 || Inicio.Z>9500))
@@ -1127,7 +1286,8 @@ bool ACalle::Acomodar(FVector Origen,FVector Pies,UCapsuleComponent* Volumen,USc
     };
     if (!SepGeo::BuscarSitio(Punto(Origen),Punto(Previo),Punto(Pies),Punto(Animal),Radio,Control.Radio,
                           Control.RadioMula,Admitir,Salida,
-                          bReiniciar && Volumen!=Vecino(Sep::Sitio::Ines).Volumen)) return false;
+                          bReiniciar && Volumen!=Vecino(Sep::Sitio::Ines).Volumen,
+                          CuerposFila.Contains(Volumen),Punto(Puesto->GetComponentLocation()))) return false;
     const FVector Meta(Salida.X,Salida.Y,Salida.Z);
     if (SoloDestino) *SoloDestino=Meta;
     else if (!Actual.Equals(Meta,.01)) Raiz->SetWorldLocation(Meta);
@@ -1164,6 +1324,14 @@ void ACalle::ActualizarPuesto(const Sep::Estado& E,FVector Pies)
     {
         const bool bVisible = bAbierto && I < E.Cola() &&
             Acomodar(InicioClientes[I],Pies,CuerposFila[I],Fila[I],!Fila[I]->IsVisible());
+        if (bVisible)
+        {
+            const auto Q=Fila[I]->GetComponentLocation();
+            const auto Hacia=(I>0 && Fila[I-1]->IsVisible()) ? Fila[I-1]->GetComponentLocation() : Vecino(S::Ines).Punto;
+            const double YawFila=SepEspera::Mirar(I,{Q.X,Q.Y,Q.Z},{Hacia.X,Hacia.Y,Hacia.Z});
+            Fila[I]->SetWorldRotation(FRotator(0,YawFila,0));
+            if (!Fila[I]->IsVisible()) Posturas[I].bActualizada=false;
+        }
         Fila[I]->SetVisibility(bVisible,true);
         CuerposFila[I]->SetCollisionEnabled(bVisible ? ECollisionEnabled::QueryOnly : ECollisionEnabled::NoCollision);
     }
@@ -1417,6 +1585,7 @@ void ACalle::ReponerMula(FVector Pos, bool bEnCamino)
     V.Punto = Piso(Pos);
     V.Raiz->SetWorldLocation(V.Punto);
     bLlegando = bEnCamino;
+    GestoRamal={};
     LadoMula=0;
 }
 
@@ -1454,6 +1623,49 @@ SepGeo::Cuello ACalle::PerfilMula(FVector Pie) const
     const SepGeo::MarchaAnimal EstadoMula{{M.Punto.X,M.Punto.Y,M.Punto.Z},
         FMath::DegreesToRadians(M.Raiz->GetComponentRotation().Yaw)};
     return SepGeo::Testera(EstadoMula,[&](SepGeo::Posicion Q){return Piso(FVector(Q.X,Q.Y,Q.Z)).Z;});
+}
+
+void ACalle::DibujarRamal(const Sep::Estado& E,float Dt,double Rapidez)
+{
+    const auto Posar=[](const FMarchaSep& M)
+    {
+        const auto& Matriz=M.Malla->GetComponentTransform();
+        const FVector P=Matriz.GetLocation();
+        const double A=FMath::DegreesToRadians(Matriz.Rotator().Yaw);
+        return SepCordon::Postura{&M.Ciclo,{P.X,P.Y,P.Z},M.Fase,M.Peso,FMath::Cos(A),FMath::Sin(A)};
+    };
+    if (!Marcha.Malla || !Trote.Malla || (bLlegando && !E.Ramal) ||
+        (!E.Ramal && FVector::DistSquared2D(Marcha.Malla->GetComponentLocation(),
+                                           Trote.Malla->GetComponentLocation())>4400.*4400.))
+    {
+        GestoRamal={};
+        for (auto* Parte:Ramal) Parte->SetVisibility(false);
+        return;
+    }
+    const auto Arriera=Posar(Marcha),Animal=Posar(Trote);
+    SepCordon::Escena Encuentro;
+    Encuentro.Preparar(Arriera,Animal,E.Sacos[0]==Sep::Ubicacion::Mula,E.Sacos[1]==Sep::Ubicacion::Mula,
+                       ParedesMula,bLaboratorio);
+    const auto Altura=[&](SepGeo::Posicion Q)
+    {
+        double Z=0.;
+        if (bLaboratorio && (AlturasBota.Medir(Q,Z) || SondaLaboratorio.Medir(Q,Z))) return Z;
+        return Piso(FVector(Q.X,Q.Y,Q.Z)).Z;
+    };
+    GestoRamal.Avanzar(Encuentro,E.Ramal,Rapidez,Dt,Altura);
+    const auto ComoVector=[](SepCordon::Punto Q){return FVector(Q.X,Q.Y,Q.Z);};
+    for (int32 I=0;I<Ramal.Num();++I)
+    {
+        const bool bVisible=Jugadora->IsVisible() && I<GestoRamal.Tramos;
+        Ramal[I]->SetVisibility(bVisible);
+        if (!bVisible) continue;
+        const auto A=ComoVector(GestoRamal.Puntos[I]);
+        const auto B=ComoVector(GestoRamal.Puntos[I+1]);
+        const double Largo=(B-A).Size();
+        if (Largo<.01) { Ramal[I]->SetVisibility(false);continue; }
+        Ramal[I]->SetWorldTransform(FTransform(FRotationMatrix::MakeFromZ(B-A).ToQuat(),(A+B)*.5,
+                                              FVector(.024,.024,(Largo+.30)/100.)));
+    }
 }
 
 void ACalle::ActualizarMula(Sep::Estado& E,float Dt,FVector Pies,double Rapidez)
@@ -1525,23 +1737,7 @@ void ACalle::ActualizarMula(Sep::Estado& E,float Dt,FVector Pies,double Rapidez)
         AnimarGranos();
     }
     MostrarGrano(Pies);
-    for (auto* Tramo : Ramal) Tramo->SetVisibility(E.Ramal);
-    if (E.Ramal)
-    {
-        const FVector A = Jugadora->GetComponentTransform().TransformPosition(Marcha.Ancla);
-        const FVector B = M.Raiz->GetComponentTransform().TransformPosition(Trote.Ancla);
-        FVector Prev=A;
-        const double Caida=FMath::Clamp((295.-FVector::Dist(A,B))*.14,2.,18.);
-        for (int32 I=0; I<Ramal.Num(); ++I)
-        {
-            const double T=double(I+1)/Ramal.Num();
-            FVector Q=FMath::Lerp(A,B,T);
-            Q.Z-=FMath::Sin(T*PI)*Caida;
-            Ramal[I]->SetWorldTransform(FTransform(FRotationMatrix::MakeFromZ(Q-Prev).ToQuat(),(Prev+Q)*.5,
-                FVector(.024,.024,((Q-Prev).Size()+.25)/100.)));
-            Prev=Q;
-        }
-    }
+    DibujarRamal(E,Dt,Rapidez);
     for (int32 I=0; I<2; ++I)
     {
         FVector P, Escala(1);
@@ -1552,8 +1748,9 @@ void ACalle::ActualizarMula(Sep::Estado& E,float Dt,FVector Pies,double Rapidez)
             case Sep::Ubicacion::Corral:
             {
                 const auto Sitio=SepOficio::EnCarro(I);
-                P=Lona->GetComponentTransform().TransformPosition(FVector(Sitio.X,Sitio.Y,Sitio.Z));
-                R=Lona->GetComponentRotation();
+                const auto* Carro=LonaRecogida->IsVisible()?LonaRecogida:Lona;
+                P=Carro->GetComponentTransform().TransformPosition(FVector(Sitio.X,Sitio.Y,Sitio.Z));
+                R=Carro->GetComponentRotation();
                 break;
             }
             case Sep::Ubicacion::Mula:
@@ -1587,6 +1784,7 @@ void ACalle::Actualizar(Sep::Estado& E, float Dt, FVector Pies, FRotator Giro, d
     if (!bAislada)
     {
         ActualizarPuesto(E,Pies);
+        AnimarFila(Dt,Pies);
         ActualizarMula(E,Dt,Pies,Rapidez);
         if (!bBanco) Pasear(E,Dt,Pies);
     }
@@ -1631,14 +1829,20 @@ bool ACalle::Accesible(FVector Pies, Sep::Sitio Id) const
         && Visible(Pies+FVector(0,0,145),V.Punto+FVector(0,0,100));
 }
 
-bool ACalle::NombreVisible(FVector Origen, Sep::Sitio Id, const AActor* Interprete) const
+bool ACalle::NombreVisible(FVector Origen, Sep::Sitio Id, const AActor* Interprete,int32 Cliente) const
 {
+    if (Cliente>=0)
+    {
+        if (!Fila.IsValidIndex(Cliente) || !Fila[Cliente]->IsVisible()) return false;
+        Id=Sep::Sitio::Ines; // Solo para el patrón de tres rayos a altura de persona.
+    }
     if (Sep::Id(Id)<0 || Id>=Sep::Sitio::Descanso || !Gente.IsValidIndex(Sep::Id(Id))) return false;
-    const auto& Destino=Vecino(Id);
+    const auto* Volumen=Cliente>=0 ? CuerposFila[Cliente] : Vecino(Id).Volumen;
+    const FVector Destino=Cliente>=0 ? Fila[Cliente]->GetComponentLocation() : Vecino(Id).Punto;
     FCollisionQueryParams Consulta(NAME_None,true,Interprete);
-    if (Destino.Volumen) Consulta.AddIgnoredComponent(Destino.Volumen);
+    if (Volumen) Consulta.AddIgnoredComponent(Volumen);
     const auto Pos=[](FVector V){return SepGeo::Posicion{V.X,V.Y,V.Z};};
-    return SepRotulo::NombreVisible(Id,Pos(Origen),Pos(Destino.Punto),[&](SepRotulo::Rayo R){
+    return SepRotulo::NombreVisible(Id,Pos(Origen),Pos(Destino),[&](SepRotulo::Rayo R){
         const FVector A(R.A.X,R.A.Y,R.A.Z),B(R.B.X,R.B.Y,R.B.Z);
         if (GetWorld()->LineTraceTestByChannel(A,B,ECC_Camera,Consulta)) return false;
         // La malla de lectura está en coordenadas de calle. Las hojas no añaden
@@ -1661,17 +1865,41 @@ bool ACalle::NombreVisible(FVector Origen, Sep::Sitio Id, const AActor* Interpre
     });
 }
 
-TArray<Sep::Sitio> ACalle::Cercanos(FVector Pies, FVector Frente) const
+bool ACalle::AccesibleFila(const Sep::Estado& E,FVector Pies,int32 I) const
 {
-    TArray<Sep::Sitio> R;
-    for (int I=0; I<Sep::Id(Sep::Sitio::Descanso); ++I)
-        if (Accesible(Pies,Sep::Sitio(I))) R.Add(Sep::Sitio(I));
-    const auto Peso = [&](Sep::Sitio S)
+    if (SepVoces::Indice(E,I)<0 || !Fila.IsValidIndex(I) || !Fila[I]->IsVisible()) return false;
+    const FVector Destino=Fila[I]->GetComponentLocation();
+    const double Distancia=FVector::Dist2D(Pies,Destino);
+    if (Distancia>=Control.Alcance) return false;
+    return SepVoces::Cerca(FVector::Dist2D(Pies,Vecino(Sep::Sitio::Ines).Punto),Distancia,true,
+                           RamalLibre(Pies,Destino,8.f));
+}
+
+TArray<int32> ACalle::Cercanos(const Sep::Estado& E,FVector Pies,FVector Frente) const
+{
+    TArray<int32> R;
+    for (int32 I=0;I<Sep::Id(Sep::Sitio::Descanso);++I)
+        if (Accesible(Pies,Sep::Sitio(I))) R.Add(I);
+    const auto Peso = [&](int32 I)
     {
-        const FVector D = Vecino(S).Punto-Pies;
-        return D.Size2D() - 115.*FVector::DotProduct(D.GetSafeNormal2D(),Frente);
+        const FVector D=Vecino(Sep::Sitio(I)).Punto-Pies;
+        return D.Size2D()-115.*FVector::DotProduct(D.GetSafeNormal2D(),Frente);
     };
-    R.Sort([&](Sep::Sitio A, Sep::Sitio B) { return Peso(A) < Peso(B); });
+    R.Sort([&](int32 A,int32 B){return Peso(A)<Peso(B);});
+    // La cola no desplaza a Inés ni a los otros personajes de la misión.
+    // Tab permite recorrer todas las opciones desde el mismo punto de calle.
+    if (E.HornoAbierto() && FVector::DistSquared2D(Pies,Vecino(Sep::Sitio::Ines).Punto)<=1200.*1200.)
+    {
+        const int32 Primero=R.Num();
+        for (int32 I=0;I<E.Cola();++I)
+        {
+            if (!AccesibleFila(E,Pies,I)) continue;
+            const auto D=FVector::DistSquared2D(Pies,Fila[I]->GetComponentLocation());
+            int32 Pos=Primero;
+            while (Pos<R.Num() && FVector::DistSquared2D(Pies,Fila[R[Pos]-Sep::Lugares]->GetComponentLocation())<=D) ++Pos;
+            R.Insert(Sep::Lugares+I,Pos);
+        }
+    }
     return R;
 }
 
@@ -1733,8 +1961,8 @@ FString ACalle::Texto(const Sep::Estado& E, Sep::Sitio Id) const
             if (Id==S::Domingo) T=TEXT("Los seis primeros están molidos. Para la carga que venga ahora hará falta otra jornada.");
         }
         if (Id==S::Martin && E.Abierta() && E.Hay(H::Confesion))
-            T = E.Pacto ? TEXT("Te debo el jornal. Lleva los dos al puesto del Trigo, hermana.") :
-                          TEXT("Habla con Sol, hermana. Si aún necesita el viaje, aceptará tu palabra.");
+            T = E.Pacto ? TEXT("Te debo el jornal, hermana. No descanses hasta que vuelva el trigo a manos de Inés.") :
+                          TEXT("¿Has hablado con Sol? Si aún quiere su viaje, quizá acepte tu palabra.");
         if (Id==S::Domingo && E.Abierta() && E.Hay(H::AroAusente) && !E.Hay(H::Admitir))
             T = TEXT("Has visto lo del aro, entonces. Pregúntame por qué calló la rueda.");
         if (Id==S::Lope && E.Abierta() && E.Hay(H::CulpaRechazada))
@@ -1745,7 +1973,7 @@ FString ACalle::Texto(const Sep::Estado& E, Sep::Sitio Id) const
             else if (E.Ovejas==7) T = TEXT("Las tres están a salvo. Ahora sí puedo decirte qué vi junto al corral.");
             else T = TEXT("Me faltan ovejas. Sigue hacia arriba.");
         }
-        if (Id==S::Sol && E.Abierta() && E.Pacto) T = TEXT("Ya está firmado. Lleva los dos y vuelve mañana por el carro.");
+        if (Id==S::Sol && E.Abierta() && E.Pacto) T = TEXT("Mi parte está hecha. El trigo para Inés y el viaje para mí. Me diste tu palabra.");
         if (Id==S::Sancha && E.Resolucion==Sep::Final::Publica && E.Hay(H::Testigo))
             T = TEXT("Ayer di mi nombre ante Lope. El que me compraba la lana hoy ha pasado de largo.");
         if (E.Testigos & Sep::Mascara(Id)) T = TEXT("Te vi levantar la lona. ") + T;
@@ -1794,6 +2022,7 @@ void ACalle::Contraste(bool bDetalle,int32 Minuto)
     Pieza->SetVisibility(!bDetalle);
     CentroLab->SetMeshSectionVisible(1,!bDetalle);
     CentroLab->SetMeshSectionVisible(2,bDetalle);
+    VerTabicas(bDetalle);
     Originales->SetVisibility(!bDetalle);
     Vano->SetVisibility(false);
     MostrarReferencias(1);
@@ -1838,6 +2067,14 @@ bool ACalle::CrearEnsayos()
         nullptr,TEXT("/Game/Materiales/M_Adoquin_P05.M_Adoquin_P05"),nullptr,LOAD_NoWarn);
     UMaterialInterface* LosasT01=bSinAtlas ? nullptr : LoadObject<UMaterialInterface>(
         nullptr,TEXT("/Game/Materiales/M_Losas_T01.M_Losas_T01"),nullptr,LOAD_NoWarn);
+    UMaterialInterface* LosasT02=bSinAtlas ? nullptr : LoadObject<UMaterialInterface>(
+        nullptr,TEXT("/Game/Materiales/M_Losas_T02.M_Losas_T02"),nullptr,LOAD_NoWarn);
+    UMaterialInterface* SilleriaRegidor=bSinCaliza ? nullptr : LoadObject<UMaterialInterface>(
+        nullptr,TEXT("/Game/Materiales/M_Regidor.M_Regidor"),nullptr,LOAD_NoWarn);
+    UMaterialInterface* TorreonesCastillo=bSinCaliza ? nullptr : LoadObject<UMaterialInterface>(
+        nullptr,TEXT("/Game/Materiales/M_Torreones.M_Torreones"),nullptr,LOAD_NoWarn);
+    UMaterialInterface* AdoquinBA01=(bSinAtlas || bAsfalto) ? nullptr : LoadObject<UMaterialInterface>(
+        nullptr,TEXT("/Game/Materiales/M_Adoquin_BA01.M_Adoquin_BA01"),nullptr,LOAD_NoWarn);
     UMaterialInterface* ParedAlta=bSinCaliza ? nullptr : LoadObject<UMaterialInterface>(
         nullptr,TEXT("/Game/Materiales/M_Muro.M_Muro"),nullptr,LOAD_NoWarn);
     UMaterialInterface* LosaClara=bSinAdoquin ? nullptr : LoadObject<UMaterialInterface>(
@@ -1857,12 +2094,15 @@ bool ACalle::CrearEnsayos()
     // Un componente por primitiva permite a la escena descartar fachadas y zonas de suelo
     // fuera del encuadre. Compartir instancias de material evita recrear acabados idénticos.
     TMap<FVector2D,UMaterialInstanceDynamic*> Acabados;
-    const bool bCorrecto = SepGeo::LeerEnsayo(Bytes.GetData(),Bytes.Num(),[&](const SepGeo::Visual& B)
+    const bool bCorrecto = SepGeo::LeerEnsayo(Bytes.GetData(),Bytes.Num(),[&](SepGeo::Visual B)
     {
+        if (B.Barbacana()) B.ReponerAsfalto=AdoquinBA01==nullptr;
         FSeccionSep G;
         UMaterialInterface* Detalle=B.Muro() ? ParedAlta : B.Enrasada() ? Enrasada : B.Caliza() ? Caliza :
+                                     B.Regidor() ? SilleriaRegidor : B.Torreones() ? TorreonesCastillo :
                                      B.Plaza()==1 ? AdoquinP01 :
                                      B.Plaza()==5 ? AdoquinP05 : B.Trigo() ? LosasT01 :
+                                     B.Carcel() ? LosasT02 : B.Hiladas() ? AdoquinBA01 :
                                      B.Canal() ? CanalES01 : B.Jardin() ? JardinJ01 :
                                      B.Asfalto() ? Asfalto : B.Tono() ? TonoLF02 :
                                      B.Calzada()==9 ? PortalAzogue : B.Calzada()==10 ? PlazaAdoquin :
@@ -1896,8 +2136,8 @@ bool ACalle::CrearEnsayos()
             G.UV.Emplace(Q.U/Periodo,Q.V/Periodo);
             if (Detalle)
             {
-                const auto DU=SepCaliza::Desdoblar(float(Q.U/Periodo),B.Atlas());
-                const auto DV=SepCaliza::Desdoblar(float(Q.V/Periodo),B.Atlas());
+                const auto DU=SepCaliza::Desdoblar(float(Q.U/Periodo),B.UVLimitada());
+                const auto DV=SepCaliza::Desdoblar(float(Q.V/Periodo),B.UVLimitada());
                 UvGruesa.Emplace(DU.Grueso,DV.Grueso);
                 UvResto.Emplace(DU.Fino,DV.Fino);
             }
@@ -1906,7 +2146,7 @@ bool ACalle::CrearEnsayos()
                 // LF02, BA01 y BA02 conservan su transición al terreno en el perfil sin atlas.
                 // Tinte y pigmento medio se mezclan siempre en el espacio lineal.
                 const auto RasanteBase=FLinearColor::FromSRGBColor(FColor(136,134,123));
-                const FColor Medio=B.Asfalto() ? FColor(108,108,107) : FColor(157,153,146);
+                const FColor Medio=(B.Asfalto() || B.Hiladas()) ? FColor(108,108,107) : FColor(157,153,146);
                 const auto Pigmento=FLinearColor::FromSRGBColor(Medio)*(float(Q.R)/255.f);
                 auto Difuso=FMath::Lerp(RasanteBase,Pigmento,float(Q.A)/255.f).ToFColor(false);
                 Difuso.A=255;
@@ -2255,9 +2495,13 @@ bool ACalle::CrearPersonajes()
             else if (C.Modelo==15) Marcha.Ciclo=C;
             else if (C.Modelo==5) MarchaLope.Ciclo=C;
             else if (C.Modelo==16 || C.Modelo==17) PasoVecino[C.Modelo-16].Ciclo=C;
+            else if (C.EnEspera()) Posturas[C.Modelo-SepEspera::Primero].Ciclo=C;
         })) return false;
     if (Trote.Ciclo.N!=Modelos[7].N || Marcha.Ciclo.N!=Modelos[15].N || MarchaLope.Ciclo.N!=Modelos[5].N ||
         PasoVecino[0].Ciclo.N!=Modelos[16].N || PasoVecino[1].Ciclo.N!=Modelos[17].N) return false;
+
+    for (int32 I=0;I<SepEspera::Total;++I)
+        if (Posturas[I].Ciclo.N!=Modelos[SepEspera::Primero+I].N) return false;
 
     if (bBanco && Modelos.IsValidIndex(Recurso))
     {
@@ -2272,7 +2516,7 @@ bool ACalle::CrearPersonajes()
         auto* PiezaBanco=Grupo(FVector(175,0,-CajaLocal.Min.Z));
         PiezaBanco->SetWorldRotation(FRotator(0,180.,0));
         Figura(PiezaBanco,Recurso);
-        if (Recurso!=8 && Recurso!=14 && Recurso<23)
+        if (Recurso!=8 && Recurso!=14 && Recurso!=23 && Recurso!=24)
         {
             auto* Volumen=NewObject<UBoxComponent>(this);
             AddInstanceComponent(Volumen);
@@ -2339,7 +2583,7 @@ bool ACalle::CrearPersonajes()
     Carro = Grupo(Piso(bBanco ? P + FVector(50,150,0) : FVector(-2040,5680,0)));
     Figura(Carro,9);
     Cuerpo(Carro,94,94);
-    for (int32 I=0; I<10; ++I)
+    for (int32 I=0; I<SepCordon::N; ++I)
         Ramal.Add(Forma(GetRootComponent(),Barril,FVector::ZeroVector,{2.4,2.4,100},0x735032));
     for (int32 I=0; I<2; ++I) Sacos[I] = Figura(GetRootComponent(),20+I);
     Puesto->SetWorldRotation(FRotator(0,180,0));
@@ -2358,8 +2602,8 @@ bool ACalle::CrearPersonajes()
         const FVector C = Piso(bBanco ? Vecino(S::Ines).Punto + FVector(-90.-I*69.,(I%2)*18.,0) :
                                   FVector(-3740.-39.*I,2565.-82.*I,0));
         USceneComponent* Cliente = Grupo(C);
-        Cliente->SetWorldRotation(FRotator(0,67.6,0));
-        Figura(Cliente,16+I%2);
+        Cliente->SetWorldRotation(FRotator(0,SepEspera::Figuras[I].Orientacion,0));
+        Figura(Cliente,SepEspera::Primero+I,&Posturas[I]);
         InicioClientes.Add(C);
         Fila.Add(Cliente);
         CuerposFila.Add(Cuerpo(Cliente,25.7f,80));
@@ -2415,6 +2659,44 @@ AActor* ACalle::CamaraRelato(Sep::Espacio Escena) const
     return nullptr;
 }
 
+void ACalle::AnimarFila(float Dt,FVector Pies)
+{
+    for (int32 I=0;I<Fila.Num();++I)
+    {
+        auto& M=Posturas[I];
+        const auto* Cliente=Fila[I];
+        const FVector O=Cliente->GetComponentLocation();
+        const double Rumbo=Cliente->GetComponentRotation().Yaw;
+        const bool bMover=!M.bActualizada || !O.Equals(M.Anterior,.01) || FMath::Abs(Rumbo-M.Yaw)>.01;
+        auto& Ritmo=RelojesFila[I];
+        if (!Ritmo.Pulso(Dt,FVector::Dist2D(O,Pies),Cliente->IsVisible(),bMover)) continue;
+        if (bMover)
+        {
+            const auto Referencia=[&](SepGeo::Posicion Q)
+            {
+                double Z=0.;
+                return SondaLaboratorio.Medir(Q,Z)?Z:Piso(FVector(Q.X,Q.Y,Q.Z)).Z;
+            };
+            const auto Actual=[&](SepGeo::Posicion Q)
+            {
+                return bLaboratorio?Referencia(Q):Piso(FVector(Q.X,Q.Y,Q.Z)).Z;
+            };
+            for (int32 J=0;J<2;++J)
+            {
+                const auto Pie=SepEspera::Figuras[I].Zapato[J];
+                FVector Centro=FVector::ZeroVector;
+                const uint32 N=M.Ciclo.Cantidad(Pie);
+                for (uint32 K=0;K<N;++K) Centro+=M.Inicial[M.Ciclo.Inicio(Pie)+K];
+                Centro/=double(N);
+                ApoyosFila[I][J]=SepEspera::Alinear({Centro.X,Centro.Y,Centro.Z},I,
+                                      {O.X,O.Y,O.Z},Rumbo,Referencia,Actual);
+            }
+        }
+        M.Fase=float(Ritmo.Tiempo/M.Ciclo.Duracion);
+        Animar(M,Dt,0.);
+    }
+}
+
 void ACalle::Animar(FMarchaSep& M, float Dt, double Velocidad)
 {
     if (!M.Malla) return;
@@ -2425,22 +2707,23 @@ void ACalle::Animar(FMarchaSep& M, float Dt, double Velocidad)
     const bool bRecolocada=!M.bActualizada || DistanciaRecorrida>=100. || !(Dt>0.);
     M.Pisadas.Iniciar(Dt,bRecolocada);
     const float Yaw = float(Raiz.Rotator().Yaw);
-    if (M.bActualizada && DistanciaRecorrida<.1 && Velocidad<.1 && M.Peso<.001f && FMath::Abs(Yaw-M.Yaw)<.05f) return;
-    if (Clip.Modelo==15)
+    if (!Clip.EnEspera() && M.bActualizada && DistanciaRecorrida<.1 && Velocidad<.1 && M.Peso<.001f && FMath::Abs(Yaw-M.Yaw)<.05f) return;
+    if (Clip.EnEspera()) M.Peso=1.f;
+    else if (Clip.Modelo==15)
     {
         M.Paso.Avanzar(M.bActualizada?DistanciaRecorrida:0.,Velocidad,Dt,EnEscalera(Actual),Clip.Velocidad*Clip.Duracion);
         M.Fase=float(M.Paso.Fase);
     }
     else if (M.bActualizada && DistanciaRecorrida<100) M.Fase += float(DistanciaRecorrida)/(Clip.Velocidad*Clip.Duracion);
     M.Fase -= FMath::FloorToFloat(M.Fase);
-    M.Peso = FMath::FInterpConstantTo(M.Peso,FMath::Clamp(float(Velocidad)/65.f,0.f,1.f),Dt,6.f);
+    if (!Clip.EnEspera()) M.Peso = FMath::FInterpConstantTo(M.Peso,FMath::Clamp(float(Velocidad)/65.f,0.f,1.f),Dt,6.f);
     M.Anterior=Actual;
     M.Yaw=Yaw;
     M.bActualizada=true;
     const auto Punto = Clip.Ancla(M.Fase,M.Peso);
     M.Ancla = FVector(Punto.X,Punto.Y,Punto.Z);
 
-    // Cada ciclo avanza con la distancia recorrida.
+    // El desplazamiento gobierna la marcha. La fila avanza por tiempo de espera.
     for (uint32 Parte=0; Parte<Clip.Partes; ++Parte)
     {
         const bool bPernera=Clip.Modelo==15 && Parte>=6 && Parte<=9;
@@ -2478,7 +2761,14 @@ void ACalle::Animar(FMarchaSep& M, float Dt, double Velocidad)
             const double Cantidad=double(Fin-Primero);
             auto& Suela=Suelas[Lado];
             Suela=M.Paso.Alinear(Lado,NEU(Centro/Cantidad),Base/Cantidad,M.Peso,NEU(Actual),
-                       FMath::DegreesToRadians(double(Yaw)),[&](SepPaso::Punto Q){return Piso(Vector(Q)).Z;});
+                       FMath::DegreesToRadians(double(Yaw)),[&](SepPaso::Punto Q){return PisoVisible(Q);});
+            if (bLaboratorio && SepTabicas::Presentacion::Cerca(NEU(Actual)) && Fin-Primero>=12)
+            {
+                SepTabicas::P Bota[12];
+                for (uint32 I=0;I<12;++I)
+                    Bota[I]=NEU(Raiz.TransformPosition(Vector(Suela.Aplicar(NEU(M.Deformada[Primero+I])))));
+                Suela.Centro.Z+=AlturasBota.Despejar(Bota);
+            }
             const double Alza=SepPaso::AlturaPie(Primero,Fin,[&](uint32 I){return M.Deformada[I].Z;},
                 M.Peso*M.Paso.Momento(Lado).Elevar*Suela.N.Z);
             for (uint32 I=Primero;I<Fin;++I)
@@ -2511,12 +2801,31 @@ void ACalle::Animar(FMarchaSep& M, float Dt, double Velocidad)
         FVector Centro = FVector::ZeroVector;
         for (uint32 I=InicioPie; I<FinPie; ++I) Centro+=M.Deformada[I];
         Centro/=double(FinPie-InicioPie);
-        const double Z = Piso(Raiz.TransformPosition(Centro)).Z - Actual.Z;
+        const auto Global=Raiz.TransformPosition(Centro);
+        const double Z = PisoVisible({Global.X,Global.Y,Global.Z}) - Actual.Z;
         for (uint32 I=InicioPie; I<FinPie; ++I) M.Deformada[I].Z+=Z;
         for (uint32 I=Clip.Inicio(Pie-1); I<InicioPie; ++I)
             M.Deformada[I].Z+=Z*FMath::Clamp((48.-M.Inicial[I].Z)/36.,0.,1.);
     };
-    if (Clip.Modelo==7) { Apoyo(7); Apoyo(10); Apoyo(13); Apoyo(16); }
+    if (Clip.EnEspera())
+    {
+        const auto I=Clip.Modelo-SepEspera::Primero;
+        for (int32 J=0;J<2;++J)
+        {
+            const auto Pie=SepEspera::Figuras[I].Zapato[J];
+            const auto& Calce=ApoyosFila[I][J];
+            const auto Fin=Clip.Inicio(Pie)+Clip.Cantidad(Pie);
+            for (uint32 K=Clip.Inicio(Pie-1); K<Fin; ++K)
+            {
+                auto& Q=M.Deformada[K];
+                const double Peso=K<Clip.Inicio(Pie)?FMath::Clamp((48.-M.Inicial[K].Z)/36.,0.,1.):1.;
+                Q.Z+=Peso*Calce.Elevar({Q.X,Q.Y,Q.Z});
+                auto& Normal=M.Normales[K];
+                Normal=FVector(Normal.X-Peso*Calce.X*Normal.Z,Normal.Y-Peso*Calce.Y*Normal.Z,Normal.Z).GetSafeNormal();
+            }
+        }
+    }
+    else if (Clip.Modelo==7) { Apoyo(7); Apoyo(10); Apoyo(13); Apoyo(16); }
     else if (Clip.Modelo==16) { Apoyo(8); Apoyo(11); }
     else if (Clip.Modelo!=15) { Apoyo(7); Apoyo(9); }
     const TArray<FProcMeshTangent> SinTangentes;
@@ -2568,6 +2877,8 @@ bool ACalle::AlternarOrto()
         LoadObject<UMaterialInterface>(nullptr,TEXT("/Game/Materiales/M_Orto.M_Orto"),nullptr,LOAD_NoWarn);
     if (!M) return false;
     for (UProceduralMeshComponent* C : {Terreno.Get(),CentroRef.Get(),CentroLab.Get(),BordeLab.Get()}) C->SetMaterial(0,M);
+    BordeLab->SetMaterial(4,M);
+    BordeLab->SetMaterial(5,M);
     CentroLab->SetMaterial(1,M);
     CentroLab->SetMaterial(2,M);
     bOrto = !bOrto;

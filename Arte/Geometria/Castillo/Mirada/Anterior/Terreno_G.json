@@ -1,0 +1,263 @@
+{
+  "sha256_suelo_2025": "6e27eab72dc4c88cae7b9d4fc13fa7200ec1d586fee14f4e99e6b6c73fb74138",
+  "vertices": 461412,
+  "triangulos": 921626,
+  "interior_2025": 739258,
+  "exterior_MDT05": 170872,
+  "enlace": 2684,
+  "aristas_sin_pareja_exclusivamente_perimetro_externo": 1196,
+  "desviacion_maxima_borde_m": 0.0,
+  "area_proyectada_m2": 2235025.0,
+  "rotura_barbacana": {
+    "sha256_borde": "279dc0e448f33a646053852ee8b6e3681ab06a0ab542656dc641ce5ee3f93f9a",
+    "celdas_excluidas": 420,
+    "vertices_reutilizados": 140,
+    "triangulos": 598,
+    "caras_por_material": [
+      274,
+      282,
+      42
+    ],
+    "minimo_componente_Z_normalizada": 0.00051607,
+    "area_horizontal_m2": 105.0,
+    "distancia_pieza_0585_m": 0.271257,
+    "aristas_de_sombreado_separadas": 462,
+    "material": {
+      "caras": 324,
+      "material": "Barbacana · muralla de poniente",
+      "uv": "Barbacana · cota y abscisa",
+      "error_max_px": 6.071e-05,
+      "validacion": "Mismas ternas XYZ que los 324 triángulos del Borde, sin mover cotas.",
+      "texturas": {
+        "Color.png": "1078000219654c05fec9f88020f76d8c4a60ba401237a9c652e625997a1ee61b",
+        "Altura.png": "f63eedc96f8d3b634bbc761f92ed4c2b35212e095a5969e1b00e3e036da1529e",
+        "paramento.js": "a0b405650f7a72cf6abea9cb15ae3503037f3c687a18c8494afaac226ce81027",
+        "Perfil.json": "a4b674a95753625da7d11104efc90b4d1499547c61a10f25dc01b768ecf45843"
+      }
+    }
+  },
+  "pie_0817": {
+    "sha256": "3efed3f90f63fd686422fe0431459cbc285f58304f3c429de63cc8b53803ab81",
+    "celdas_excluidas": 47,
+    "vertices_reutilizados": 34,
+    "vertices_añadidos": 48,
+    "triangulos": 128,
+    "actualizados_solo_interiores": 0,
+    "intervalo_diferencias_m": [
+      0,
+      0
+    ],
+    "minimo_componente_Z_normalizada": 0.20655417,
+    "area_horizontal_m2": 11.75
+  },
+  "pie_0584": {
+    "sha256": "cb26dab363c14426a5a13e630847048e25b1352f2c591c21d6b01054e68c1cc6",
+    "celdas_excluidas": 9,
+    "vertices_reutilizados": 24,
+    "vertices_añadidos": 28,
+    "triangulos": 74,
+    "actualizados_solo_interiores": 0,
+    "intervalo_diferencias_m": [
+      0,
+      0
+    ],
+    "minimo_componente_Z_normalizada": 0.00704434,
+    "area_horizontal_m2": 2.25
+  },
+  "pie_0530": {
+    "sha256": "5e6d21b85705678808e44f269a013ef840e412bef2c811715e46dd4cf73ee786",
+    "celdas_excluidas": 104,
+    "vertices_reutilizados": 70,
+    "vertices_añadidos": 141,
+    "triangulos": 350,
+    "actualizados_solo_interiores": 0,
+    "intervalo_diferencias_m": [
+      0,
+      0
+    ],
+    "minimo_componente_Z_normalizada": 0.04457939,
+    "area_horizontal_m2": 26.0
+  },
+  "pie_desembarco": {
+    "sha256": "f64f56e62bf6aa2229561cd44fc300c267d1b1d4208472405ae2988a3447dfa8",
+    "celdas_excluidas": 71,
+    "vertices_reutilizados": 93,
+    "vertices_añadidos": 192,
+    "triangulos": 526,
+    "actualizados_solo_interiores": 50,
+    "intervalo_diferencias_m": [
+      -0.0267958,
+      0.0551936
+    ],
+    "minimo_componente_Z_normalizada": 0.80284728,
+    "area_horizontal_m2": 17.75
+  },
+  "pie_pretil": {
+    "sha256": "4a4d64286d0d8ec36261f60ab35bdea62e9e7aa68861671c29307cd72a22fb88",
+    "celdas_excluidas": 518,
+    "vertices_reutilizados": 536,
+    "vertices_añadidos": 218,
+    "triangulos": 1322,
+    "actualizados_solo_interiores": 346,
+    "intervalo_diferencias_m": [
+      -0.4046131,
+      1.1311059
+    ],
+    "minimo_componente_Z_normalizada": 0.23150029,
+    "area_horizontal_m2": 129.5
+  },
+  "pie_0551": {
+    "sha256": "e636eb6291f51d4d6b6910572c35779bbe0effcecfb823c623b6e19ecc6dc7e0",
+    "celdas_excluidas": 195,
+    "vertices_reutilizados": 243,
+    "vertices_añadidos": 538,
+    "triangulos": 1466,
+    "actualizados_solo_interiores": 145,
+    "intervalo_diferencias_m": [
+      -0.0685753,
+      0.0955515
+    ],
+    "minimo_componente_Z_normalizada": 0.91801951,
+    "area_horizontal_m2": 48.75
+  },
+  "pie_perfil_2": {
+    "sha256": "567e74d713e916ee645775e0206f2b08818eaf2b73ae28ecc2cf3a914f381d1a",
+    "celdas_excluidas": 121,
+    "vertices_reutilizados": 157,
+    "vertices_añadidos": 328,
+    "triangulos": 898,
+    "actualizados_solo_interiores": 57,
+    "intervalo_diferencias_m": [
+      -0.0394815,
+      0.0350916
+    ],
+    "minimo_componente_Z_normalizada": 0.88019289,
+    "area_horizontal_m2": 30.25
+  },
+  "pie_0583": {
+    "sha256": "05c2992d9fd85c4f39fd9f7818935755a108596475fcf29d1c860c085018d3eb",
+    "celdas_excluidas": 24,
+    "vertices_reutilizados": 37,
+    "vertices_añadidos": 0,
+    "triangulos": 48,
+    "actualizados_solo_interiores": 13,
+    "intervalo_diferencias_m": [
+      -1.31971,
+      -0.19399
+    ],
+    "minimo_componente_Z_normalizada": 0.06071615,
+    "area_horizontal_m2": 6.0
+  },
+  "pie_0591": {
+    "sha256": "6358fca824fe4c91c599de582c63d9bd24892d95f609e02f33a1658183ba3aae",
+    "celdas_excluidas": 20,
+    "vertices_reutilizados": 33,
+    "vertices_añadidos": 0,
+    "triangulos": 40,
+    "actualizados_solo_interiores": 9,
+    "intervalo_diferencias_m": [
+      -1.53643,
+      -0.03508
+    ],
+    "minimo_componente_Z_normalizada": 0.24276047,
+    "area_horizontal_m2": 5.0
+  },
+  "pie_fueros": {
+    "sha256": "5bc255ccff4e962e9f8fe0682ba1e3e8e71f7da22189654cb332af45114875a6",
+    "celdas_excluidas": 403,
+    "vertices_reutilizados": 238,
+    "vertices_añadidos": 428,
+    "triangulos": 1092,
+    "actualizados_solo_interiores": 0,
+    "intervalo_diferencias_m": [
+      0,
+      0
+    ],
+    "minimo_componente_Z_normalizada": 0.09201032,
+    "area_horizontal_m2": 100.75
+  },
+  "pie_levante": {
+    "sha256": "277a8147dce9c7bbf8c443e37299e4f1a3ce18a4987f91e79b62b7276bfbf017",
+    "celdas_excluidas": 138,
+    "vertices_reutilizados": 168,
+    "vertices_añadidos": 0,
+    "triangulos": 276,
+    "actualizados_solo_interiores": 110,
+    "intervalo_diferencias_m": [
+      -0.803442,
+      -0.001933
+    ],
+    "minimo_componente_Z_normalizada": 0.78933539,
+    "area_horizontal_m2": 34.5
+  },
+  "pie_encaje": {
+    "sha256": "2817e0e9070adbafd36ae48896974ca85afc17687ccbd10ba43534cef435960e",
+    "celdas_excluidas": 3,
+    "vertices_reutilizados": 8,
+    "vertices_añadidos": 14,
+    "triangulos": 34,
+    "actualizados_solo_interiores": 0,
+    "intervalo_diferencias_m": [
+      0,
+      0
+    ],
+    "minimo_componente_Z_normalizada": 0.81921859,
+    "area_horizontal_m2": 0.75
+  },
+  "pie_0571": {
+    "sha256": "9667958fbdbaae01fa870307d8f8780733be831dada871b78c54100c2d9f8485",
+    "celdas_excluidas": 382,
+    "vertices_reutilizados": 361,
+    "vertices_añadidos": 657,
+    "triangulos": 1908,
+    "actualizados_solo_interiores": 138,
+    "intervalo_diferencias_m": [
+      -1.1348801,
+      1.7331735
+    ],
+    "minimo_componente_Z_normalizada": 0.09022342,
+    "area_horizontal_m2": 95.5
+  },
+  "pie_0556": {
+    "sha256": "0329ce5ca0263d15b2e5ac8e2cde241fd68f031eb22c8966c9848e9e9033bfda",
+    "celdas_excluidas": 16,
+    "vertices_reutilizados": 25,
+    "vertices_añadidos": 10,
+    "triangulos": 52,
+    "actualizados_solo_interiores": 9,
+    "intervalo_diferencias_m": [
+      -0.9904259,
+      -0.1820434
+    ],
+    "minimo_componente_Z_normalizada": 0.44848657,
+    "area_horizontal_m2": 4.0
+  },
+  "presentacion_0566": {
+    "sha256": "9e594e0727a8a63147426b8d191342548c2ab547265d9b58849f0601f63e8378",
+    "caras_enteras_ocultas": 809,
+    "caras_recortadas": 47,
+    "porciones_exteriores": 72,
+    "area_exterior_repuesta_m2": 2.226383,
+    "area_oculta_dentro_huella_m2": 104.773617,
+    "maximo_error_plano_exterior_m": 2.338e-05
+  },
+  "presentacion_0585": {
+    "sha256": "a6def6f8e40172408328fffba86095b5a593fabf7715caa9008bb142c00f1559",
+    "caras_enteras_ocultas": 65,
+    "caras_recortadas": 21,
+    "porciones_exteriores": 33,
+    "area_exterior_repuesta_m2": 1.141129,
+    "area_oculta_dentro_huella_m2": 9.608871,
+    "maximo_error_plano_exterior_m": 1.032e-05
+  },
+  "presentacion": {
+    "partes": [
+      "0566",
+      "0585"
+    ],
+    "area_oculta_total_m2": 114.382487,
+    "triangulos_visibles": 920789,
+    "triangulos_de_respaldo": 942,
+    "respaldo": "Objeto oculto con los triángulos completos de la malla física. La visual añade las porciones exteriores."
+  }
+}

@@ -1,0 +1,130 @@
+{
+ "nota": "Análisis de marcha en el entorno de la curva. Los trayectos paralelos a 1,42 m del eje del pretil son sondas físicas en zona libre. Se mantienen los ejes OSM. Las pruebas perpendiculares excluyen los árboles y vehículos.",
+ "Ejes": [
+  -1,
+  1
+ ],
+ "frecuencias": [
+  30,
+  60,
+  120
+ ],
+ "rapidez_m_s": [
+  [
+   0.5,
+   1.65,
+   3.85
+  ],
+  [
+   0.5,
+   1.77
+  ]
+ ],
+ "radios_m": [
+  0.275,
+  0.57
+ ],
+ "plano": 10,
+ "aislado": false,
+ "sumas": {
+  "geo.js": "0d6d709cbe59a19d85d6e560da3e775c926af5db445c1a7e95c2a2f82224a823",
+  "motor.js": "a19d6ad20a5d296d14d4d66f06c23c7c39a9440e4c6e1738e8ea0652b8f61dad",
+  "continuidad.js": "d0979c1805db0a4fd175fc1db23c48b7787bcc22f37ccffb47e3885b1ff74cdc",
+  "contactoMula.js": "5fbbf0d1f911f212ed9f83362ab15fe536d839683cb41a8eb864100afec9530c",
+  "contornos.json": "3cfc47c94f6b6e33bdd7b9021853ebaa2b8ed393321cb0a9520c83a600d1d42e",
+  "../Arte/Subida/Ladera/salvar.js": "eb9ea388561f999327ce8c16e9f4c342fc159d76f7da706af00b0be95f668c44",
+  "../Arte/Subida/Ladera/prismas_ladera.json": "7830ee861e62fefa1c539bafd7f209ca8eb91390a66209dfc02666fa269d263b",
+  "../Arte/Referencias/Alfonso/Prismas.json": "36fcd45efaa5ce2dacdd96e66c7bd3e1b6638c2fea6d0e05e109ea02a8f1f017",
+  "../Arte/Referencias/Alfonso/PrismasPeana.json": "285f63fdf5ad67bcb440834321acd127fab678155e52ea52dd426310de5a1e61"
+ },
+ "base": {
+  "eje": {
+   "casos": 30,
+   "completados": 30,
+   "invasiones": 0,
+   "longitud_m": 34.0246,
+   "firmas": "cecc53166d151d47435a26b86b036fa9876062239b81fe8e3a9223a4526a742e",
+   "margen_m": 1.35,
+   "mayor_paso_vertical_m": 0.01492,
+   "fallos": []
+  },
+  "lado_calle": {
+   "casos": 30,
+   "completados": 30,
+   "invasiones": 0,
+   "longitud_m": 11.02195,
+   "firmas": "3b42d84952ea2898eba5e4b1a6df5ea01389618348e9496df0a33f5cf5e2f6da",
+   "margen_m": 1.35,
+   "mayor_paso_vertical_m": 0.01622,
+   "fallos": []
+  },
+  "lado_patio": {
+   "casos": 30,
+   "completados": 30,
+   "invasiones": 0,
+   "longitud_m": 12.79837,
+   "firmas": "41401895075874966fae34cfa003e62505a4659670bb4e7ae064990f63c39116",
+   "margen_m": 1.35,
+   "mayor_paso_vertical_m": 0.01807,
+   "fallos": []
+  },
+  "transversales": {
+   "intentados": 684,
+   "posibles": 684,
+   "completados": 684,
+   "invasiones": 0,
+   "trazas": "0a7f2778ef60831af5bfb009b02c25e07a94b523ad4f049a1593fb6315e6b156",
+   "rayos": {
+    "por_serie": 140,
+    "cortados_bajo_corona": 0,
+    "cortados_sobre_corona": 0,
+    "cortados_altura_ojo": 0
+   }
+  }
+ },
+ "conPretil": {
+  "eje": {
+   "casos": 30,
+   "completados": 30,
+   "invasiones": 0,
+   "longitud_m": 34.0246,
+   "firmas": "cecc53166d151d47435a26b86b036fa9876062239b81fe8e3a9223a4526a742e",
+   "margen_m": 1.35,
+   "mayor_paso_vertical_m": 0.01492,
+   "fallos": []
+  },
+  "lado_calle": {
+   "casos": 30,
+   "completados": 30,
+   "invasiones": 0,
+   "longitud_m": 11.02195,
+   "firmas": "3101e5ee542a7382f6886dc36a444edc4f0a4e865e79c536cbf4aa8583f566c1",
+   "margen_m": 0.52403,
+   "mayor_paso_vertical_m": 0.01622,
+   "fallos": []
+  },
+  "lado_patio": {
+   "casos": 30,
+   "completados": 30,
+   "invasiones": 0,
+   "longitud_m": 12.79837,
+   "firmas": "d79a44e5a82629c933e52c8446af9c8e647bcd925f349b8d4eace92832808b01",
+   "margen_m": 0.52403,
+   "mayor_paso_vertical_m": 0.01807,
+   "fallos": []
+  },
+  "transversales": {
+   "intentados": 684,
+   "posibles": 684,
+   "completados": 0,
+   "invasiones": 0,
+   "trazas": "567d4bd931fbf77a59ff195e263c106920bd40cf50ed4ee75cd7cf21b9ad127b",
+   "rayos": {
+    "por_serie": 140,
+    "cortados_bajo_corona": 140,
+    "cortados_sobre_corona": 0,
+    "cortados_altura_ojo": 0
+   }
+  }
+ }
+}

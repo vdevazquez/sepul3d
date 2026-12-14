@@ -1,0 +1,125 @@
+{
+  "origen": "Benjamín Núñez González, 02/07/2016, CC BY-SA 4.0, imagen completa de 4000 × 3000.",
+  "archivo": "https://commons.wikimedia.org/wiki/File:Castillo_de_Fern%C3%A1n_Gonzalez,_Sep%C3%BAlveda,_2016_02.jpg",
+  "firma": "cc0ef6c61e0d29ae0cb6eec3900c6473346166552b29fbc0efd9cbf072ff105a",
+  "script": "00891a7d4a7afd0724c511368b400be72c5493ace99e1dd43caebb989f3bd687",
+  "contorno_px": [
+    [
+      2043.0,
+      2111.0
+    ],
+    [
+      2235.0,
+      2105.0
+    ],
+    [
+      2245.0,
+      2383.0
+    ],
+    [
+      2049.0,
+      2390.0
+    ]
+  ],
+  "limite": "Sombra intensa y esquina inferior derecha oculta. La medida vertical usa el intervalo de 13 a 81,5 % del vano. La medida horizontal usa solo la hoja izquierda. Los contrastes no se consideran equivalentes a una medida del color.",
+  "madera": {
+    "2016": {
+      "ciclos_altura": 10.36,
+      "autocorrelacion_u": 0.51094,
+      "paso_est_m": [
+        0.20669,
+        0.242375
+      ]
+    },
+    "A": {
+      "ciclos_altura": 8.0,
+      "autocorrelacion_u": 0.94706,
+      "paso_est_m": [
+        0.234875,
+        0.313875
+      ]
+    },
+    "B": {
+      "ciclos_altura": 9.72,
+      "autocorrelacion_u": 0.98463,
+      "paso_est_m": [
+        0.201993,
+        0.258333
+      ]
+    }
+  },
+  "optica": "599a44ebd5a158203878e1f1ff6ed0dd6617657cf8eaff8d62f7088b86cd6cc4",
+  "piedra": [
+    {
+      "u_de_ensayo_m": 1.615,
+      "franja": "coronacion",
+      "u_2016_m": 1.79872,
+      "senal_relativa": 0.19568,
+      "desvio_m": 0.18372,
+      "u_inicial_m": 1.56,
+      "desvio_inicial_m": 0.23872,
+      "u_desde_jamba_m": 1.70207,
+      "desvio_desde_jamba_m": 0.08707
+    },
+    {
+      "u_de_ensayo_m": 3.029,
+      "franja": "coronacion",
+      "u_2016_m": 3.19036,
+      "senal_relativa": 0.3137,
+      "desvio_m": 0.16136,
+      "u_inicial_m": 2.965,
+      "desvio_inicial_m": 0.22536,
+      "u_desde_jamba_m": 3.09371,
+      "desvio_desde_jamba_m": 0.06471
+    },
+    {
+      "u_de_ensayo_m": 8.035,
+      "franja": "coronacion",
+      "u_2016_m": 7.9725,
+      "senal_relativa": 0.136,
+      "desvio_m": -0.0625
+    },
+    {
+      "u_de_ensayo_m": 8.3,
+      "franja": "inferior",
+      "u_2016_m": 8.28671,
+      "senal_relativa": 0.04691,
+      "desvio_m": -0.01329
+    }
+  ],
+  "Zocalo.json": "cb4a98bfba92adb96a806305e1c1ec6df81c50a5748edd3f1b4ead3eca225786",
+  "fijo_izquierda": {
+    "punto": "Borde vertical de la jamba izquierda sobre el labio del zócalo",
+    "original_px": [
+      2049.0,
+      2403.0
+    ],
+    "u_z_proyectados_m": [
+      4.820647,
+      79.431015
+    ],
+    "u_referencia_m": 4.724,
+    "sesgo_m": 0.096647,
+    "u_z_segun_fondo_de_120_y_173mm_m": [
+      [
+        4.822077,
+        79.429235
+      ],
+      [
+        4.820392,
+        79.431332
+      ]
+    ],
+    "criterio": "Se descuenta la desviación del pie de jamba en el mismo plano. Se conserva la escala original de 2016, sin aplicar ningún ajuste a la separación de las dos juntas."
+  },
+  "exclusiones": {
+    "inferior_izquierda": "La estructura del banco se antepone a la fábrica en u entre 3,83 y 4,22 m, incluido el máximo aparente de 3,976 m. La señal de 2025 queda sin verificar. No se representa como junta en el ensayo.",
+    "derecha": "El extremo interior de la coronación está tapado. Se conserva la proyección absoluta y se registra su incertidumbre."
+  },
+  "separacion_izquierda_m": {
+    "u_inicial_m": 1.405,
+    "u_de_ensayo_m": 1.414,
+    "u_2016_m": 1.39164
+  },
+  "criterio_piedra": "Máximos oscuros de los perfiles verticales sobre proyecciones de 0,17 y 0,20 m de altura. Se registra el más próximo entre los siete máximos locales más intensos de cada lado, salvo ocultaciones. Una junta se acepta como indicio si la misma partición aparece en 2025. La separación exacta permanece abierta."
+}

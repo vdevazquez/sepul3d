@@ -1,0 +1,81 @@
+{
+ "registro": "cb0ef922f553fe3a18f4f6baa5264b64857e88ba62158eee2af1925d8c591b74",
+ "partida": "526ecc92d7d3732f9032ddeb165517886ffbd4df39ffe854bfe23ab87f3291ec",
+ "actuacion": null,
+ "Hz": 30,
+ "primero": 2235,
+ "respuesta": 2409,
+ "fin_exclusivo": 2640,
+ "mayor_giro_grados": 0,
+ "mayor_paso_de_palma_mm": 0,
+ "espera": {
+  "ines": {
+   "eje3": 16.096,
+   "horizontal": 8.69
+  },
+  "fila0": {
+   "eje3": 35.677,
+   "horizontal": 34.468
+  },
+  "fila1": {
+   "eje3": 14.969,
+   "horizontal": 7.952
+  }
+ },
+ "instantes": [
+  {
+   "cuadro": 2235,
+   "cabeza_grados": {
+    "eje3": 35.677,
+    "horizontal": 34.468
+   },
+   "giro_grados": 0,
+   "paso_de_palma_mm": 0
+  },
+  {
+   "cuadro": 2244,
+   "cabeza_grados": {
+    "eje3": 35.677,
+    "horizontal": 34.468
+   },
+   "giro_grados": 0,
+   "paso_de_palma_mm": 0
+  },
+  {
+   "cuadro": 2408,
+   "cabeza_grados": {
+    "eje3": 35.677,
+    "horizontal": 34.468
+   },
+   "giro_grados": 0,
+   "paso_de_palma_mm": 0
+  },
+  {
+   "cuadro": 2409,
+   "cabeza_grados": {
+    "eje3": 35.677,
+    "horizontal": 34.468
+   },
+   "giro_grados": 0,
+   "paso_de_palma_mm": 0
+  },
+  {
+   "cuadro": 2418,
+   "cabeza_grados": {
+    "eje3": 35.677,
+    "horizontal": 34.468
+   },
+   "giro_grados": 0,
+   "paso_de_palma_mm": 0
+  },
+  {
+   "cuadro": 2640,
+   "cabeza_grados": {
+    "eje3": 35.677,
+    "horizontal": 34.468
+   },
+   "giro_grados": 0,
+   "paso_de_palma_mm": 0
+  }
+ ]
+}

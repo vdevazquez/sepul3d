@@ -1,0 +1,91 @@
+{
+ "blend": "ea13e4e5375879221cd85ad015e2fa395e1cc01c590e54f6ea1ad0d8f4bb5436",
+ "poses": "cbef3b86b46127a0df470790bb3cbd71fe01f0135013f9ec34e4bb8e0ac0d1bb",
+ "vistas": {
+  "Suelo_Centro_9_03.png": {
+   "pose": [
+    -47.01491268363163,
+    32.470235986024505,
+    104.78314939943583,
+    -1.114106088211508,
+    0.235
+   ],
+   "focal_mm": 19.042354583740234,
+   "formato": [
+    1024,
+    576
+   ],
+   "impacto": "Apariencia · ES01 · empedrado_irregular",
+   "xyz": [
+    -50.25857162475586,
+    34.0639533996582,
+    103.91786193847656
+   ],
+   "sha256": "5a9f14b264402a6e78f508b7bf041200276fc516ab1176b3ffca3d43d39ebb02"
+  },
+  "Suelo_Bota_9_03.png": {
+   "pose": [
+    -46.493222312609795,
+    33.68314124068502,
+    103.73630906563488,
+    -2.1888973407995915,
+    0.116
+   ],
+   "focal_mm": 19.042354583740234,
+   "formato": [
+    1024,
+    576
+   ],
+   "impacto": "Apariencia · ES01 · empedrado_irregular",
+   "xyz": [
+    -48.3458137512207,
+    32.36585998535156,
+    103.471435546875
+   ],
+   "sha256": "1107721322bcc2e3cc097c5954fa148c122e432cf3ab72452615bba4f907f8ac"
+  },
+  "Suelo_Centro_9_04.png": {
+   "pose": [
+    -47.01491268363163,
+    32.470235986024505,
+    104.78314939943583,
+    -1.114106088211508,
+    0.235
+   ],
+   "focal_mm": 19.042354583740234,
+   "formato": [
+    1024,
+    576
+   ],
+   "impacto": "Tabicas 04 · ES01",
+   "xyz": [
+    -50.25857162475586,
+    34.0639533996582,
+    103.91786193847656
+   ],
+   "sha256": "24385e0d849a31fba58876cd0ee544edd9a53a427baae023e203f4ab7a9c11ae"
+  },
+  "Suelo_Bota_9_04.png": {
+   "pose": [
+    -46.493222312609795,
+    33.68314124068502,
+    103.73630906563488,
+    -2.1888973407995915,
+    0.116
+   ],
+   "focal_mm": 19.042354583740234,
+   "formato": [
+    1024,
+    576
+   ],
+   "impacto": "Tabicas 04 · ES01",
+   "xyz": [
+    -48.345680236816406,
+    32.3659553527832,
+    103.4714584350586
+   ],
+   "sha256": "331b7ba7897947f6537f491c49ab65067195bff6b81c21a96b60f07069e7b833"
+  }
+ },
+ "alcance": "En el montaje de Blender se repiten las dos poses del visor. Se conserva la iluminación de la maqueta y se omiten figuras. El empedrado está desplazado 4 mm por presentación."
+}

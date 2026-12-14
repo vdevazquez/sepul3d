@@ -1,0 +1,112 @@
+{
+  "script": "25280a81d4c0a04e95a44461e7ea40c8e27de36c170664191972bbe5d8b8668d",
+  "lote": "6b89dcd6106c97700479cb7f39f082416a88fafe85b74c441f95575ac4906538",
+  "metodo": "Aristas contra caras en ambas direcciones. Se excluyen pares de planos paralelos. Se prueban las superficies del Castillo, Esquina25 y Norte en el recinto local después de retirar la varilla sustituida.",
+  "caras_anteriores_retiradas": 28,
+  "caras_nuevas": 500,
+  "componentes": {
+    "Trigo": {
+      "triangulos": 224,
+      "contactos": [
+        {
+          "parte": "Castillo Metal",
+          "puntos_distintos": 20,
+          "extremo_mas_proximo": 1,
+          "distancia_maxima_m": 0.016165
+        },
+        {
+          "parte": "Trigo Piedra",
+          "puntos_distintos": 38,
+          "extremo_mas_proximo": 0,
+          "distancia_maxima_m": 0.036367
+        }
+      ]
+    },
+    "Empalme": {
+      "triangulos": 20,
+      "contactos": [
+        {
+          "parte": "Castillo Metal",
+          "puntos_distintos": 59,
+          "extremo_mas_proximo": 1,
+          "distancia_maxima_m": 0.017348
+        }
+      ]
+    },
+    "Cornisa": {
+      "triangulos": 32,
+      "contactos": [
+        {
+          "parte": "Castillo Metal",
+          "puntos_distintos": 26,
+          "extremo_mas_proximo": 0,
+          "distancia_maxima_m": 0.015875
+        },
+        {
+          "parte": "Castillo Sillería",
+          "puntos_distintos": 18,
+          "extremo_mas_proximo": 1,
+          "distancia_maxima_m": 0.209522,
+          "caja_contacto_en_fachada_m": [
+            [
+              9.784811,
+              0.181812,
+              85.444504
+            ],
+            [
+              9.990151,
+              0.195,
+              85.509003
+            ]
+          ],
+          "entrada_maxima_por_el_filo_m": 0.016959
+        }
+      ]
+    },
+    "Barbacana": {
+      "triangulos": 224,
+      "contactos": [
+        {
+          "parte": "Castillo Sillería",
+          "puntos_distintos": 13,
+          "extremo_mas_proximo": 0,
+          "distancia_maxima_m": 0.026065,
+          "caja_contacto_en_fachada_m": [
+            [
+              9.980401,
+              0.17586,
+              85.481263
+            ],
+            [
+              9.998001,
+              0.194999,
+              85.509003
+            ]
+          ]
+        },
+        {
+          "parte": "Barbacana Piedra",
+          "puntos_distintos": 14,
+          "extremo_mas_proximo": 1,
+          "distancia_maxima_m": 0.035722
+        }
+      ]
+    }
+  },
+  "encuentros_mutuos": [
+    {
+      "par": [
+        "Trigo",
+        "Empalme"
+      ],
+      "puntos_distintos": 20
+    },
+    {
+      "par": [
+        "Cornisa",
+        "Barbacana"
+      ],
+      "puntos_distintos": 20
+    }
+  ]
+}

@@ -107,14 +107,17 @@ namespace SepOficio
     // La carga usa un anclaje móvil en el lomo. Ángulos de escena en grados.
     struct Albarda
     {
-        P Anclaje{},Escala{.91,.91,.935};
-        double Rumbo=0.,Balanceo=0.,Cabeceo=2.35;
+        P Anclaje{},Escala{.42,1.5,1.229};
+        double Rumbo=0.,Balanceo=0.,Cabeceo=0.;
     };
     constexpr Albarda EnMula(int I)
     {
         const double L=I?1.:-1.;
-        return {{-3.6,L*37.7,100.6},{.91,.91,.935},L*90.,L*7.45,2.35};
+        // Con acimut ±90° el cabeceo local de 0,041 rad pasa al eje
+        // longitudinal del saco. Se suma al balanceo de 0,13 rad.
+        constexpr double Angulo=(.041+.13)*180./3.14159265358979323846;
+        return {{5.7,L*44.7,100.6},{.42,1.5,1.229},L*90.,L*Angulo,0.};
     }
     constexpr P EnPuesto(int I){return {-15.9,I?61.2:-61.2,91.};}
-    constexpr P EnCarro(int I){return {0.,I?28.:-28.,67.9};}
+    constexpr P EnCarro(int I){return {26.,I?25.7:-25.7,67.9};}
 }

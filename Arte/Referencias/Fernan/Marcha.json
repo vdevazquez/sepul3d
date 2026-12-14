@@ -1,0 +1,1038 @@
+{
+ "Base": {
+  "fuente": {
+   "geo": "2c1817d92007d7286f561330ca397216ddf9edf32c2233493093fc1403fa6221",
+   "malla": "9667958fbdbaae01fa870307d8f8780733be831dada871b78c54100c2d9f8485",
+   "tramos": 0
+  },
+  "perfiles": {
+   "alta": {
+    "longitud": 20.4489385,
+    "n": 890,
+    "lo": 1.063525,
+    "at": [
+     20.4489385,
+     -33.4700717,
+     77.3072397
+    ],
+    "grad": 3.0641116,
+    "angulo": [
+     11.373286,
+     -27.3603814,
+     70.6973075
+    ],
+    "bloques": 0,
+    "pasosEscalera": 0,
+    "afectado": 0.0024247,
+    "menorConObjetos": null,
+    "pruebas": 30,
+    "completas": 18,
+    "salto_vertical_m": 0.1496816,
+    "sentidos": {
+     "1": [
+      9,
+      15
+     ],
+     "-1": [
+      9,
+      15
+     ]
+    }
+   },
+   "baja": {
+    "longitud": 20.6522058,
+    "n": 898,
+    "lo": 1.4308306,
+    "at": [
+     4.2316324,
+     -25.3078234,
+     80.4723366
+    ],
+    "grad": 0.7536324,
+    "angulo": [
+     3.0127383,
+     -25.9000147,
+     81.5377061
+    ],
+    "bloques": 0,
+    "pasosEscalera": 0,
+    "afectado": 9.0517472,
+    "menorConObjetos": null,
+    "pruebas": 30,
+    "completas": 30,
+    "salto_vertical_m": 0.0674175,
+    "sentidos": {
+     "1": [
+      15,
+      15
+     ],
+     "-1": [
+      15,
+      15
+     ]
+    }
+   },
+   "guiada": {
+    "longitud": 21.5848198,
+    "n": 939,
+    "lo": 1.063525,
+    "at": [
+     21.5848198,
+     -33.4700717,
+     77.3072397
+    ],
+    "grad": 2.046042,
+    "angulo": [
+     11.8153327,
+     -26.9893777,
+     70.074722
+    ],
+    "bloques": 0,
+    "pasosEscalera": 0,
+    "afectado": 1.4439801,
+    "menorConObjetos": null,
+    "pruebas": 30,
+    "completas": 22,
+    "salto_vertical_m": 0.1696835,
+    "sentidos": {
+     "1": [
+      11,
+      15
+     ],
+     "-1": [
+      11,
+      15
+     ]
+    }
+   },
+   "reunion": {
+    "longitud": 42.2325712,
+    "n": 1837,
+    "lo": 1.063525,
+    "at": [
+     42.2325712,
+     -33.4700717,
+     77.3072397
+    ],
+    "grad": 2.046042,
+    "angulo": [
+     32.4618348,
+     -26.9884077,
+     70.0739347
+    ],
+    "bloques": 0,
+    "pasosEscalera": 0,
+    "afectado": 9.0517472,
+    "menorConObjetos": null,
+    "pruebas": 30,
+    "completas": 22,
+    "salto_vertical_m": 0.1696835,
+    "sentidos": {
+     "1": [
+      11,
+      15
+     ],
+     "-1": [
+      11,
+      15
+     ]
+    }
+   }
+  },
+  "cruces": {
+   "total": 6384,
+   "inicio_no_valido": 48,
+   "completados": 5027,
+   "con_inicio_valido": 5027
+  },
+  "tiempo_ms": 3181.374414
+ },
+ "Completa": {
+  "fuente": {
+   "geo": "2c1817d92007d7286f561330ca397216ddf9edf32c2233493093fc1403fa6221",
+   "malla": "9667958fbdbaae01fa870307d8f8780733be831dada871b78c54100c2d9f8485",
+   "tramos": 8
+  },
+  "perfiles": {
+   "alta": {
+    "longitud": 20.4489385,
+    "n": 890,
+    "lo": 0.0014639,
+    "at": [
+     3.4464503,
+     -20.729161,
+     66.4047508
+    ],
+    "grad": 0.8091014,
+    "angulo": [
+     3.0558526,
+     -20.358847,
+     66.2805164
+    ],
+    "bloques": 123,
+    "pasosEscalera": 0,
+    "afectado": 0.0024247,
+    "menorConObjetos": null,
+    "pruebas": 30,
+    "completas": 0,
+    "salto_vertical_m": 0.0264541,
+    "sentidos": {
+     "1": [
+      0,
+      15
+     ],
+     "-1": [
+      0,
+      15
+     ]
+    }
+   },
+   "baja": {
+    "longitud": 20.6522058,
+    "n": 898,
+    "lo": 1.4308306,
+    "at": [
+     4.2316324,
+     -25.3078234,
+     80.4723366
+    ],
+    "grad": 0.7536324,
+    "angulo": [
+     3.0127383,
+     -25.9000147,
+     81.5377061
+    ],
+    "bloques": 0,
+    "pasosEscalera": 0,
+    "afectado": 9.0517472,
+    "menorConObjetos": null,
+    "pruebas": 30,
+    "completas": 30,
+    "salto_vertical_m": 0.0674175,
+    "sentidos": {
+     "1": [
+      15,
+      15
+     ],
+     "-1": [
+      15,
+      15
+     ]
+    }
+   },
+   "guiada": {
+    "longitud": 21.5848198,
+    "n": 939,
+    "lo": 1.0472749,
+    "at": [
+     2.7354564,
+     -19.8228029,
+     65.0271808
+    ],
+    "grad": 0.2859013,
+    "angulo": [
+     2.0688326,
+     -19.2159129,
+     65.3026757
+    ],
+    "bloques": 0,
+    "pasosEscalera": 0,
+    "afectado": 1.4439801,
+    "menorConObjetos": null,
+    "pruebas": 30,
+    "completas": 30,
+    "salto_vertical_m": 0.0352702,
+    "sentidos": {
+     "1": [
+      15,
+      15
+     ],
+     "-1": [
+      15,
+      15
+     ]
+    }
+   },
+   "reunion": {
+    "longitud": 42.2325712,
+    "n": 1837,
+    "lo": 1.04727,
+    "at": [
+     23.3807974,
+     -19.8205711,
+     65.0280912
+    ],
+    "grad": 0.7536324,
+    "angulo": [
+     3.0346758,
+     -25.8893565,
+     81.5185317
+    ],
+    "bloques": 0,
+    "pasosEscalera": 0,
+    "afectado": 9.0517472,
+    "menorConObjetos": null,
+    "pruebas": 30,
+    "completas": 30,
+    "salto_vertical_m": 0.071126,
+    "sentidos": {
+     "1": [
+      15,
+      15
+     ],
+     "-1": [
+      15,
+      15
+     ]
+    }
+   }
+  },
+  "cruces": {
+   "total": 6384,
+   "inicio_no_valido": 48,
+   "completados": 0,
+   "con_inicio_valido": 0
+  },
+  "tiempo_ms": 24839.95945
+ },
+ "Recinto": {
+  "fuente": {
+   "geo": "2c1817d92007d7286f561330ca397216ddf9edf32c2233493093fc1403fa6221",
+   "malla": "9667958fbdbaae01fa870307d8f8780733be831dada871b78c54100c2d9f8485",
+   "tramos": 9
+  },
+  "perfiles": {
+   "alta": {
+    "longitud": 20.4489385,
+    "n": 890,
+    "lo": 0.0014639,
+    "at": [
+     3.4464503,
+     -20.729161,
+     66.4047508
+    ],
+    "grad": 0.8091014,
+    "angulo": [
+     3.0558526,
+     -20.358847,
+     66.2805164
+    ],
+    "bloques": 123,
+    "pasosEscalera": 0,
+    "afectado": 0.0024247,
+    "menorConObjetos": null,
+    "pruebas": 30,
+    "completas": 0,
+    "salto_vertical_m": 0.0264541,
+    "sentidos": {
+     "1": [
+      0,
+      15
+     ],
+     "-1": [
+      0,
+      15
+     ]
+    }
+   },
+   "baja": {
+    "longitud": 20.6522058,
+    "n": 898,
+    "lo": 1.4308306,
+    "at": [
+     4.2316324,
+     -25.3078234,
+     80.4723366
+    ],
+    "grad": 0.7536324,
+    "angulo": [
+     3.0127383,
+     -25.9000147,
+     81.5377061
+    ],
+    "bloques": 0,
+    "pasosEscalera": 0,
+    "afectado": 9.0517472,
+    "menorConObjetos": null,
+    "pruebas": 30,
+    "completas": 30,
+    "salto_vertical_m": 0.0674175,
+    "sentidos": {
+     "1": [
+      15,
+      15
+     ],
+     "-1": [
+      15,
+      15
+     ]
+    }
+   },
+   "guiada": {
+    "longitud": 21.5848198,
+    "n": 939,
+    "lo": 1.0472749,
+    "at": [
+     2.7354564,
+     -19.8228029,
+     65.0271808
+    ],
+    "grad": 0.2859013,
+    "angulo": [
+     2.0688326,
+     -19.2159129,
+     65.3026757
+    ],
+    "bloques": 0,
+    "pasosEscalera": 0,
+    "afectado": 1.4439801,
+    "menorConObjetos": null,
+    "pruebas": 30,
+    "completas": 30,
+    "salto_vertical_m": 0.0352702,
+    "sentidos": {
+     "1": [
+      15,
+      15
+     ],
+     "-1": [
+      15,
+      15
+     ]
+    }
+   },
+   "reunion": {
+    "longitud": 42.2325712,
+    "n": 1837,
+    "lo": 1.04727,
+    "at": [
+     23.3807974,
+     -19.8205711,
+     65.0280912
+    ],
+    "grad": 0.7536324,
+    "angulo": [
+     3.0346758,
+     -25.8893565,
+     81.5185317
+    ],
+    "bloques": 0,
+    "pasosEscalera": 0,
+    "afectado": 9.0517472,
+    "menorConObjetos": null,
+    "pruebas": 30,
+    "completas": 30,
+    "salto_vertical_m": 0.071126,
+    "sentidos": {
+     "1": [
+      15,
+      15
+     ],
+     "-1": [
+      15,
+      15
+     ]
+    }
+   }
+  },
+  "cruces": {
+   "total": 6384,
+   "inicio_no_valido": 900,
+   "completados": 0,
+   "con_inicio_valido": 0
+  },
+  "tiempo_ms": 32810.363923
+ },
+ "0.70_Recinto": {
+  "fuente": {
+   "geo": "2c1817d92007d7286f561330ca397216ddf9edf32c2233493093fc1403fa6221",
+   "malla": "9667958fbdbaae01fa870307d8f8780733be831dada871b78c54100c2d9f8485",
+   "tramos": 9
+  },
+  "perfiles": {
+   "alta": {
+    "longitud": 20.4489385,
+    "n": 890,
+    "lo": 0.0014639,
+    "at": [
+     3.4464503,
+     -20.729161,
+     66.4047508
+    ],
+    "grad": 0.8091014,
+    "angulo": [
+     3.0558526,
+     -20.358847,
+     66.2805164
+    ],
+    "bloques": 123,
+    "pasosEscalera": 0,
+    "afectado": 0.0024247,
+    "menorConObjetos": null,
+    "pruebas": 30,
+    "completas": 0,
+    "salto_vertical_m": 0.0264541,
+    "sentidos": {
+     "1": [
+      0,
+      15
+     ],
+     "-1": [
+      0,
+      15
+     ]
+    }
+   },
+   "baja": {
+    "longitud": 20.6522058,
+    "n": 898,
+    "lo": 1.4308306,
+    "at": [
+     4.2316324,
+     -25.3078234,
+     80.4723366
+    ],
+    "grad": 0.7536324,
+    "angulo": [
+     3.0127383,
+     -25.9000147,
+     81.5377061
+    ],
+    "bloques": 0,
+    "pasosEscalera": 0,
+    "afectado": 9.0517472,
+    "menorConObjetos": null,
+    "pruebas": 30,
+    "completas": 30,
+    "salto_vertical_m": 0.0674175,
+    "sentidos": {
+     "1": [
+      15,
+      15
+     ],
+     "-1": [
+      15,
+      15
+     ]
+    }
+   },
+   "guiada": {
+    "longitud": 21.0388702,
+    "n": 915,
+    "lo": 0.4438774,
+    "at": [
+     5.5413855,
+     -22.181499,
+     66.9099136
+    ],
+    "grad": 0.2809477,
+    "angulo": [
+     1.8394641,
+     -19.0534173,
+     65.5081281
+    ],
+    "bloques": 0,
+    "pasosEscalera": 0,
+    "afectado": 0.8394524,
+    "menorConObjetos": null,
+    "pruebas": 30,
+    "completas": 18,
+    "salto_vertical_m": 0.0358443,
+    "sentidos": {
+     "1": [
+      9,
+      15
+     ],
+     "-1": [
+      9,
+      15
+     ]
+    }
+   },
+   "reunion": {
+    "longitud": 41.6866151,
+    "n": 1813,
+    "lo": 0.4438774,
+    "at": [
+     26.1892193,
+     -22.1815715,
+     66.9099651
+    ],
+    "grad": 0.7536324,
+    "angulo": [
+     3.0350983,
+     -25.8891513,
+     81.5181624
+    ],
+    "bloques": 0,
+    "pasosEscalera": 0,
+    "afectado": 9.0517472,
+    "menorConObjetos": null,
+    "pruebas": 30,
+    "completas": 18,
+    "salto_vertical_m": 0.0674175,
+    "sentidos": {
+     "1": [
+      9,
+      15
+     ],
+     "-1": [
+      9,
+      15
+     ]
+    }
+   }
+  },
+  "cruces": {
+   "total": 0,
+   "inicio_no_valido": 0,
+   "completados": 0,
+   "con_inicio_valido": 0
+  },
+  "tiempo_ms": 4934.015206
+ },
+ "0.85_Recinto": {
+  "fuente": {
+   "geo": "2c1817d92007d7286f561330ca397216ddf9edf32c2233493093fc1403fa6221",
+   "malla": "9667958fbdbaae01fa870307d8f8780733be831dada871b78c54100c2d9f8485",
+   "tramos": 9
+  },
+  "perfiles": {
+   "alta": {
+    "longitud": 20.4489385,
+    "n": 890,
+    "lo": 0.0014639,
+    "at": [
+     3.4464503,
+     -20.729161,
+     66.4047508
+    ],
+    "grad": 0.8091014,
+    "angulo": [
+     3.0558526,
+     -20.358847,
+     66.2805164
+    ],
+    "bloques": 123,
+    "pasosEscalera": 0,
+    "afectado": 0.0024247,
+    "menorConObjetos": null,
+    "pruebas": 30,
+    "completas": 0,
+    "salto_vertical_m": 0.0264541,
+    "sentidos": {
+     "1": [
+      0,
+      15
+     ],
+     "-1": [
+      0,
+      15
+     ]
+    }
+   },
+   "baja": {
+    "longitud": 20.6522058,
+    "n": 898,
+    "lo": 1.4308306,
+    "at": [
+     4.2316324,
+     -25.3078234,
+     80.4723366
+    ],
+    "grad": 0.7536324,
+    "angulo": [
+     3.0127383,
+     -25.9000147,
+     81.5377061
+    ],
+    "bloques": 0,
+    "pasosEscalera": 0,
+    "afectado": 9.0517472,
+    "menorConObjetos": null,
+    "pruebas": 30,
+    "completas": 30,
+    "salto_vertical_m": 0.0674175,
+    "sentidos": {
+     "1": [
+      15,
+      15
+     ],
+     "-1": [
+      15,
+      15
+     ]
+    }
+   },
+   "guiada": {
+    "longitud": 21.1486925,
+    "n": 920,
+    "lo": 0.5918365,
+    "at": [
+     5.6549765,
+     -22.2769559,
+     66.7962403
+    ],
+    "grad": 0.2827735,
+    "angulo": [
+     1.8390167,
+     -19.0425904,
+     65.4815311
+    ],
+    "bloques": 0,
+    "pasosEscalera": 0,
+    "afectado": 0.9536915,
+    "menorConObjetos": null,
+    "pruebas": 30,
+    "completas": 30,
+    "salto_vertical_m": 0.0362564,
+    "sentidos": {
+     "1": [
+      15,
+      15
+     ],
+     "-1": [
+      15,
+      15
+     ]
+    }
+   },
+   "reunion": {
+    "longitud": 41.7964388,
+    "n": 1818,
+    "lo": 0.5918365,
+    "at": [
+     26.3009494,
+     -22.2755108,
+     66.7952125
+    ],
+    "grad": 0.7536324,
+    "angulo": [
+     3.0117346,
+     -25.9005024,
+     81.5385834
+    ],
+    "bloques": 0,
+    "pasosEscalera": 0,
+    "afectado": 9.0517472,
+    "menorConObjetos": null,
+    "pruebas": 30,
+    "completas": 30,
+    "salto_vertical_m": 0.0674175,
+    "sentidos": {
+     "1": [
+      15,
+      15
+     ],
+     "-1": [
+      15,
+      15
+     ]
+    }
+   }
+  },
+  "cruces": {
+   "total": 0,
+   "inicio_no_valido": 0,
+   "completados": 0,
+   "con_inicio_valido": 0
+  },
+  "tiempo_ms": 6748.091294
+ },
+ "0.95_Recinto": {
+  "fuente": {
+   "geo": "2c1817d92007d7286f561330ca397216ddf9edf32c2233493093fc1403fa6221",
+   "malla": "9667958fbdbaae01fa870307d8f8780733be831dada871b78c54100c2d9f8485",
+   "tramos": 9
+  },
+  "perfiles": {
+   "alta": {
+    "longitud": 20.4489385,
+    "n": 890,
+    "lo": 0.0014639,
+    "at": [
+     3.4464503,
+     -20.729161,
+     66.4047508
+    ],
+    "grad": 0.8091014,
+    "angulo": [
+     3.0558526,
+     -20.358847,
+     66.2805164
+    ],
+    "bloques": 123,
+    "pasosEscalera": 0,
+    "afectado": 0.0024247,
+    "menorConObjetos": null,
+    "pruebas": 30,
+    "completas": 0,
+    "salto_vertical_m": 0.0264541,
+    "sentidos": {
+     "1": [
+      0,
+      15
+     ],
+     "-1": [
+      0,
+      15
+     ]
+    }
+   },
+   "baja": {
+    "longitud": 20.6522058,
+    "n": 898,
+    "lo": 1.4308306,
+    "at": [
+     4.2316324,
+     -25.3078234,
+     80.4723366
+    ],
+    "grad": 0.7536324,
+    "angulo": [
+     3.0127383,
+     -25.9000147,
+     81.5377061
+    ],
+    "bloques": 0,
+    "pasosEscalera": 0,
+    "afectado": 9.0517472,
+    "menorConObjetos": null,
+    "pruebas": 30,
+    "completas": 30,
+    "salto_vertical_m": 0.0674175,
+    "sentidos": {
+     "1": [
+      15,
+      15
+     ],
+     "-1": [
+      15,
+      15
+     ]
+    }
+   },
+   "guiada": {
+    "longitud": 21.223174,
+    "n": 923,
+    "lo": 0.6904758,
+    "at": [
+     5.7254283,
+     -22.3353584,
+     66.7167346
+    ],
+    "grad": 0.2835156,
+    "angulo": [
+     1.8854824,
+     -19.0788379,
+     65.4472292
+    ],
+    "bloques": 0,
+    "pasosEscalera": 0,
+    "afectado": 1.0406571,
+    "menorConObjetos": null,
+    "pruebas": 30,
+    "completas": 30,
+    "salto_vertical_m": 0.0363529,
+    "sentidos": {
+     "1": [
+      15,
+      15
+     ],
+     "-1": [
+      15,
+      15
+     ]
+    }
+   },
+   "reunion": {
+    "longitud": 41.8709212,
+    "n": 1821,
+    "lo": 0.6904758,
+    "at": [
+     26.3733919,
+     -22.3355348,
+     66.71686
+    ],
+    "grad": 0.7536324,
+    "angulo": [
+     3.0121311,
+     -25.9003097,
+     81.5382368
+    ],
+    "bloques": 0,
+    "pasosEscalera": 0,
+    "afectado": 9.0517472,
+    "menorConObjetos": null,
+    "pruebas": 30,
+    "completas": 30,
+    "salto_vertical_m": 0.0674175,
+    "sentidos": {
+     "1": [
+      15,
+      15
+     ],
+     "-1": [
+      15,
+      15
+     ]
+    }
+   }
+  },
+  "cruces": {
+   "total": 0,
+   "inicio_no_valido": 0,
+   "completados": 0,
+   "con_inicio_valido": 0
+  },
+  "tiempo_ms": 5984.629106
+ },
+ "1_Recinto": {
+  "fuente": {
+   "geo": "2c1817d92007d7286f561330ca397216ddf9edf32c2233493093fc1403fa6221",
+   "malla": "9667958fbdbaae01fa870307d8f8780733be831dada871b78c54100c2d9f8485",
+   "tramos": 9
+  },
+  "perfiles": {
+   "alta": {
+    "longitud": 20.4489385,
+    "n": 890,
+    "lo": 0.0014639,
+    "at": [
+     3.4464503,
+     -20.729161,
+     66.4047508
+    ],
+    "grad": 0.8091014,
+    "angulo": [
+     3.0558526,
+     -20.358847,
+     66.2805164
+    ],
+    "bloques": 123,
+    "pasosEscalera": 0,
+    "afectado": 0.0024247,
+    "menorConObjetos": null,
+    "pruebas": 30,
+    "completas": 0,
+    "salto_vertical_m": 0.0264541,
+    "sentidos": {
+     "1": [
+      0,
+      15
+     ],
+     "-1": [
+      0,
+      15
+     ]
+    }
+   },
+   "baja": {
+    "longitud": 20.6522058,
+    "n": 898,
+    "lo": 1.4308306,
+    "at": [
+     4.2316324,
+     -25.3078234,
+     80.4723366
+    ],
+    "grad": 0.7536324,
+    "angulo": [
+     3.0127383,
+     -25.9000147,
+     81.5377061
+    ],
+    "bloques": 0,
+    "pasosEscalera": 0,
+    "afectado": 9.0517472,
+    "menorConObjetos": null,
+    "pruebas": 30,
+    "completas": 30,
+    "salto_vertical_m": 0.0674175,
+    "sentidos": {
+     "1": [
+      15,
+      15
+     ],
+     "-1": [
+      15,
+      15
+     ]
+    }
+   },
+   "guiada": {
+    "longitud": 21.2597662,
+    "n": 925,
+    "lo": 0.7397955,
+    "at": [
+     5.7458828,
+     -22.3522648,
+     66.6682373
+    ],
+    "grad": 0.2838508,
+    "angulo": [
+     1.8846495,
+     -19.0748068,
+     65.4396475
+    ],
+    "bloques": 0,
+    "pasosEscalera": 0,
+    "afectado": 1.0842281,
+    "menorConObjetos": null,
+    "pruebas": 30,
+    "completas": 30,
+    "salto_vertical_m": 0.0363876,
+    "sentidos": {
+     "1": [
+      15,
+      15
+     ],
+     "-1": [
+      15,
+      15
+     ]
+    }
+   },
+   "reunion": {
+    "longitud": 41.9075138,
+    "n": 1823,
+    "lo": 0.7397955,
+    "at": [
+     26.4134577,
+     -22.3684223,
+     66.6797289
+    ],
+    "grad": 0.7536324,
+    "angulo": [
+     3.0344442,
+     -25.889469,
+     81.5187341
+    ],
+    "bloques": 0,
+    "pasosEscalera": 0,
+    "afectado": 9.0517472,
+    "menorConObjetos": null,
+    "pruebas": 30,
+    "completas": 30,
+    "salto_vertical_m": 0.0674175,
+    "sentidos": {
+     "1": [
+      15,
+      15
+     ],
+     "-1": [
+      15,
+      15
+     ]
+    }
+   }
+  },
+  "cruces": {
+   "total": 0,
+   "inicio_no_valido": 0,
+   "completados": 0,
+   "con_inicio_valido": 0
+  },
+  "tiempo_ms": 6907.812731
+ }
+}

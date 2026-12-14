@@ -34,8 +34,8 @@
       "vistas": 98,
       "longitud_m": 94.8151,
       "aristas": {
-        "pendiente": 24,
-        "aproximado": 47,
+        "pendiente": 23,
+        "aproximado": 49,
         "fuera del registro": 9
       }
     },
@@ -44,27 +44,27 @@
       "longitud_m": 23.0433,
       "aristas": {
         "fuera del registro": 12,
-        "pendiente": 21,
-        "aproximado": 12
+        "pendiente": 20,
+        "aproximado": 13
       }
     },
     "Inicio": {
       "vistas": 190,
       "longitud_m": 187.0212,
       "aristas": {
-        "aproximado": 79,
+        "aproximado": 84,
         "fuera del registro": 22,
-        "pendiente": 57
+        "pendiente": 53
       }
     }
   },
   "vistas": 514,
-  "pares_vista_arista": 6115,
-  "aristas_distintas": 353,
-  "triangulos": 1828783,
+  "pares_vista_arista": 6121,
+  "aristas_distintas": 354,
+  "triangulos": 1866867,
   "sha256_perfiles": "fc4c9ce72a7ca1a886869d9b763db0d7fa7b7e36da8f4aec065bb7bd20d9e627",
-  "sha256_glb_control": "de16d0b3db1b4090ef886b4e3234b442f2c15b8379ec5ce0b3a23d5f799a1f88",
-  "sha256_terreno_control": "5e1b2811ec10cc20cab0160d1065313f5916cbdcc6ecb8d27343edf000cdaa15",
-  "sha256_frentes": "499e424844cbe93f1f4397b01631f39d2dce6762e162c56b7ea1ee5fc7da9741",
+  "sha256_glb_control": "27fa6ff1c41cc3de3f0101ce5a3f0c231d94eb597bf959576e1c04713fc5c00d",
+  "sha256_terreno_control": "ab7670e1bb855bf68cd8f7bd49f0eea4d18f6927ec8c5f5e9702a5bb3184979a",
+  "sha256_frentes": "e3a373d1fb1896927c1df598de00115f293929bab3934a6890d7a6e2c88b497e",
   "credito": "Cálculo sobre DGC 40227, IGN e ITACyL, vuelo 2025 y eje © OpenStreetMap contributors. Créditos específicos en Docs/Geometria y en los estudios."
 }

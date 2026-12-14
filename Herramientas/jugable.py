@@ -13,6 +13,9 @@ files['Partidas/10_Alba_reparada.json']=(root/'Pruebas/Mision/Jugador/Alba_repar
 for f in ['Calles_OSM.json','Hitos_OSM.json']:
  files['Datos_OSM/'+f]=(root/'BaseOriginal/Base_Sepulveda'/f).read_bytes()
 files['Fotografias.csv']=(root/'Arte/Referencias/Fotografias.csv').read_bytes()
+for f in ['BarlowCondensed-OFL.txt','Manrope-OFL.txt']:
+    files['Tipografia/'+f]=(root/'PrototipoWeb/Tipografia'/f).read_bytes()
+files['Datos_OSM/Cauces_OSM.json']=(root/'Arte/Calles/Cauces_OSM.json').read_bytes()
 files['Datos_OSM/Atributos_OSM.json']=(root/'Arte/Calles/Atributos_OSM.json').read_bytes()
 for f in [] if '--sin-capturas' in sys.argv else sorted((root/'Docs/Capturas').glob('??_Alba_*.jpg')):
  files['Capturas/'+f.name]=f.read_bytes()
@@ -40,3 +43,4 @@ with ZipFile(dst,'r') as z:
  assert len([n for n in z.namelist() if n.startswith('Partidas/')])==10
  assert z.read('Jugar.html')==(root/'PrototipoWeb/Jugar.html').read_bytes()
 print(dst,dst.stat().st_size,hashlib.sha256(dst.read_bytes()).hexdigest())
+

@@ -28,6 +28,10 @@ footer{border-top:1px solid var(--borde);margin-top:19px;padding-top:15px;font-s
 details{border-top:1px solid var(--borde);margin-top:14px;padding-top:13px}
 details p{max-width:92ch;margin-top:8px;color:#c4d2cd}summary{cursor:pointer}a{color:var(--oro);text-underline-offset:3px}#error{background:#9e4c33;padding:12px}
 [hidden]{display:none!important}
+#eje{display:grid;grid-template-columns:1fr minmax(135px,250px) minmax(135px,250px);gap:10px 24px;border-top:1px solid var(--borde);padding:16px 0 4px;align-items:center;font-variant-numeric:tabular-nums}
+#eje .rot{margin-bottom:4px}#eje .long{display:block;color:var(--tinta);font-size:20px}
+#motivo{max-width:72ch;margin-top:3px}#eje strong{font-weight:550}
+@media(max-width:780px){#eje{grid-template-columns:1fr 1fr}#eje div:first-child{grid-column:1/-1}}
 #acabado{display:block;color:#ecd3ac;margin-top:3px}
 #perfil{display:flex;align-items:center;text-align:left;gap:12px;color:#d9e3dd;font-size:13px;width:100%;margin-top:13px;padding:8px 11px;background:#1a3030}
 #perfil kbd{padding:1px 5px;border:1px solid #6f8e84;color:var(--oro);border-radius:3px;font-weight:600}
@@ -57,12 +61,18 @@ aside{display:grid;grid-template-columns:1fr 1fr;gap:0 22px}.punto:first-of-type
 <div class="punto comparar"><div class="cab"><span class="rot">Cambio en la vista</span><span id="porcentaje" class="cifra"></span></div>
 <div class="volumen"><i id="desplazado"></i><i id="horizonte"></i></div><p class="regla" id="variacion"></p><small id="apoyo"></small></div>
 </aside></main>
+<section id="eje" hidden aria-label="Comprobación de la dirección de la mirada">
+<div><p class="rot">Eje óptico · Centro exacto</p><strong id="contacto"></strong><p id="motivo" class="regla"></p></div>
+<div><p class="rot">Proyecto UE5</p><span id="axial" class="long"></span></div>
+<div><p class="rot">Blender</p><span id="blender" class="long"></span></div>
+</section>
 <details><summary>Cómo leer los resultados y repetir la prueba</summary>
 <p>Se calcula la primera intersección en el centro de cada celda de una cuadrícula de 320 × 180. La distancia indicada es la profundidad sobre el eje óptico. La coordenada de la superficie se estima a partir de esa profundidad, redondeada al centímetro. Las medidas se expresan en metros, en ETRS89 / UTM 30N.</p>
-<p>Las dos capas usan la misma rasante de ensayo de 2025 y un ojo a 1,65 m. A presenta solo las masas de referencia. B incorpora los estudios de fachada, el vano provisional, el pavimento y las copas. P añade vehículos, oculta la vegetación y los coches o vuelve a mostrar la vegetación. La opción inicial combina copas de julio de 2023 y ramaje de la Subida del vuelo de 2025. En C83, muestra 78 · 19, prueba a retirar el ramaje para ver El Salvador. La prueba omite personajes. Usa triángulos opacos por ambos lados, sin iluminación, sombras ni transparencia.</p>
-<p>El tono de cada zona del suelo señala su procedencia. El contorno de un ajuste sigue las celdas que sustituye en la rejilla. Los paños P01 y P05 de la Plaza de España se dibujan 10 mm por encima de la rasante. El visor identifica la superficie continua de cada paño y omite la textura. También ES01 y J01 se representan a 10 mm de la rasante. J01 identifica un material de jardín provisional sin colisión. En el resto, la junta y la losa se dibujan 4 y 10 mm por encima del terreno físico. En una vista rasante esas pequeñas separaciones se traducen en diferencias mayores sobre el eje óptico.</p>
+<p>En las estaciones con comprobación de Blender el eje cae entre las cuatro celdas centrales. Puede alcanzar una reja o una cuerda fina que no alcance el puntero. Las cifras del pie de pantalla comparan la versión B con vegetación y sin coches con el montaje en Blender. Son cálculos sobre los modelos. La distancia al edificio en la calle sigue pendiente de medición.</p>
+<p>Las dos capas usan la misma rasante de ensayo de 2025 y un ojo a 1,65 m. A presenta solo las masas de referencia. B incorpora los estudios de fachada, el vano provisional, el pavimento y las copas. P añade vehículos, oculta la vegetación y los coches o vuelve a mostrar la vegetación. La opción inicial combina copas de julio de 2023 y ramaje de la Subida del vuelo de 2025. En C83, muestra 78 · 19, o en C105, muestra 197 · 31, prueba a retirar el ramaje para ver El Salvador. La prueba omite personajes. Usa triángulos opacos por ambos lados, sin iluminación, sombras ni transparencia.</p>
+<p>El tono de cada zona del suelo señala su procedencia. El contorno de un ajuste sigue las celdas que sustituye en la rejilla. Los paños P01 y P05 de la Plaza de España se dibujan 10 mm por encima de la rasante. El visor identifica la superficie continua de cada paño y omite la textura. En ES01 la lámina visual queda a 0,5 mm de la rasante y acompaña las caras de las tabicas. En J01 el jardín provisional sin colisión se dibuja a 10 mm. En el resto, la junta y la losa se dibujan 4 y 10 mm por encima del terreno físico. En una vista rasante esas pequeñas separaciones se traducen en diferencias mayores sobre el eje óptico.</p>
 <p>El sombreado de superficies realza los cambios de orientación y profundidad para leer las formas. La vista de diferencias separa los cambios de profundidad mayores de 0,50 m y los lugares donde aparece o desaparece una superficie. Este umbral ayuda a localizar cambios de silueta y volumen. La comparación no mide el error frente a la calle real ni la precisión del levantamiento.</p>
-<p>En Acabados, los colores identifican las ocho asignaciones de textura en la geometría del ensayo. La prueba registra la primera cara visible de cada rayo. No evalúa el material compilado ni la respuesta a la luz.</p>
+<p>En Acabados, los colores identifican las asignaciones de textura en la geometría del ensayo. La prueba registra la primera cara visible de cada rayo. No evalúa el material compilado ni la respuesta a la luz.</p>
 <p>La fachada identificada corresponde al lote de mallas de la ficha. Un lote puede abarcar varias partes. Para examinar el detalle usa el cuaderno del juego web. En el proyecto UE5 se ha preparado el modo <code>-Vistas</code>. Su ejecución sigue pendiente.</p></details>
 <footer><span>Datos DGC · IGN y PNOA CC BY 4.0 · Junta de Castilla y León · ITACyL</span>
 <span><a href="Visibilidad.csv">Tabla CSV</a> &nbsp; / &nbsp; <a href="Inventario.md">Inventario</a> &nbsp; / &nbsp; <a href="../../Content/Datos/Creditos.txt">Fuentes</a></span></footer>
@@ -70,7 +80,7 @@ aside{display:grid;grid-template-columns:1fr 1fr;gap:0 22px}.punto:first-of-type
 <script>
 'use strict'
 const $=id=>document.getElementById(id)
-const {tabla,fichas}=JSON.parse($('datos').textContent)
+const {tabla,fichas,ejes}=JSON.parse($('datos').textContent)
 const W=320,H=180,N=W*H,vista=$('vista'),ctx=vista.getContext('2d')
 const pixels=ctx.createImageData(W,H),elegir=$('estacion')
 const formato=(v,n=2)=>Number(v).toLocaleString('es-ES',{minimumFractionDigits:n,maximumFractionDigits:n,useGrouping:false})
@@ -82,7 +92,8 @@ const mapas=[
  [[78,96,98],'Resto de la escena'],[[221,132,81],'Junta profunda'],[[82,182,168],'Adoquín P01'],
  [[145,172,221],'Adoquín P05'],[[223,188,121],'Losas T01'],[[244,225,182],'Junta enrasada'],
  [[192,124,178],'Muralla de Barbacana'],[[134,186,215],'Canal de la Subida'],[[168,182,92],'Suelo de jardín'],
- [[218,202,167],'Losa clara'],[[191,100,80],'Adoquín del Azogue'],[[123,159,104],'Adoquín regular'],[[166,167,174],'Tono intermedio'],[[104,121,159],'Asfalto']
+ [[218,202,167],'Losa clara'],[[191,100,80],'Adoquín del Azogue'],[[123,159,104],'Adoquín regular'],[[166,167,174],'Tono intermedio'],[[104,121,159],'Adoquín de Barbacana'],
+ [[224,174,128],'Losas de la Cárcel'],[[196,145,98],'Sillería del Regidor'],[[131,171,177],'Torreones del Castillo']
 ]
 const ayudas=[
  [['#b4bebe','Masas'],['#dcac72','Lotes de estudio'],['#9b6151','Bases'],['#6d9681','Vegetación'],['#8e9ddd','Vehículos'],['#617a80','Terreno'],['#779894','Rasante ajustada'],['#98a9af','Pavimento']],
@@ -102,7 +113,7 @@ function color(id,d,j){
  if(id>=4300&&id<5000)return [152,169,175]
  if(id<3000)return [171+id*13%36,177+id*7%25,173+id*5%30]
  if(id<5000)return [161,93,76]
- if(id===7004||id===7009)return [111,151,128]
+ if(id===7004||id===7009||id===7010)return [111,151,128]
  if(id===7005)return [142,157,221]
  if(id===7001)return [198,168,134]
  return [212+id*5%42,142+id*11%64,96+id*13%51]
@@ -220,6 +231,20 @@ async function cargar(n){
  $('id').textContent=v.id+' / Estación'
  $('serie').textContent=(numero+1)+' de '+fichas.length
  $('nombre').textContent=v.nombre
+ const cotejo=ejes.find(e=>e.camara===v.id)
+ $('eje').hidden=!cotejo
+ if(cotejo){
+  $('contacto').textContent=cotejo.superficie+' · B con vegetación'
+  $('axial').textContent=formato(cotejo.distancia_m,3)+' m'
+  $('blender').textContent=formato(cotejo.distancia_blender_m,3)+' m'
+  const otro=cotejo.correccion_vertical_de_control_mm
+  $('motivo').textContent=cotejo.hoja?
+   'Blender intersecta la cara '+cotejo.hoja.cara+' de una hoja en un punto de alfa cero. Por el hueco se ve Eulogio a '+formato(cotejo.distancia_comparable_blender_m,3)+' m.':
+   cotejo.sin_vegetacion!==cotejo.superficie?
+   'Sin las copas se alcanza «'+cotejo.sin_vegetacion+'» a '+formato(cotejo.distancia_sin_m,3)+' m. Pulsa P para cambiar de capa.':
+   otro?'La lámina de pavimento se dibuja a distinta altura. La diferencia de '+formato(Math.abs(otro),1)+' mm en vertical se amplía al mirar en oblicuo.':
+   'El cálculo recorre los triángulos de las dos versiones. Blender redondea esta lectura al milímetro.'
+ }
  $('lente').textContent=String(v.focal).replace('.',',')+' mm   /   sensor de 36 mm   /   ojo a 1,65 m'
  $('coordenadas').textContent='E '+formato(v.p[0]+437250)+'   N '+formato(v.p[1]+4572050)+'   h '+formato(v.z+900)+' m'
  $('orientacion').textContent='Azimut '+formato(azimut(v),1)+'°    ·    inclinación '+formato(v.inclinacion,1)+'°'

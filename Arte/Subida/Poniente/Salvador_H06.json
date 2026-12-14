@@ -1,0 +1,22 @@
+{
+ "origen": "EPSG:25830 trasladado. Metros Blender, glTF (x,z,−y).",
+ "referencia": "Catastro 40227 · Partes 0394 a 0396 · ver Arte/Referencias/LEEME.md · Windwhistler, Borjaanimal, Marlene VD, Commons. Escala nominal. Alturas por fotointerpretación. · Ajuste Z parcial con PNOA LiDAR 2025. SCNE e ITACyL, vuelo 13/09/2025. · Poniente H06. Medidas adaptadas de las fotos 17 y 19 de Rowanwindwhistler (2012), CC BY-SA 3.0, en Commons. Adaptación CC BY-SA 4.0. Edificios INSPIRE de la Dirección General del Catastro 40227, LiDAR-PNOA-cob3 CC BY 4.0 scne.es. © Junta de Castilla y León · ITACyL.",
+ "sustituye_visual": [
+  394,
+  395,
+  396
+ ],
+ "mobiliario": "../../Referencias/mobiliario_salvador.json",
+ "colision": "Se conservan las huellas de las tres partes y se acotan por separado la moldura y la pilastra sudoeste de 0396 para evitar que la cámara roce el resalte. Galería fuera del área jugable en este ensayo.",
+ "largo_nave_sur_m": 18.178,
+ "frente_torre_m": 7.834,
+ "cota_local_cumbrera_torre_m": 133.14,
+ "limites": "Restitución parcial de poniente. La verja y su cabeza horizontal se basan en dos fotografías y el control de profundidad del muro en el vuelo de 2025. Permanecen sin medir la cara interior, el apoyo exacto, los anclajes y el estado actual de los herrajes. La escalera de levante y sus reservas se cargan como recurso independiente.",
+ "malla": {
+  "bytes": 4735400,
+  "primitivas": 6,
+  "triangulos": 50368,
+  "vertices": 95706
+ },
+ "sha256": "f7164e4d8feafc591db31a59864ca51ed4f3ba1f41d374cbefeb887ac8a82fd1"
+}

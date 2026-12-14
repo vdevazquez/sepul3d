@@ -1,0 +1,2141 @@
+{
+  "firmas": {
+    "motor.js": "5aa7948117a1f72cfa2ed24ca18f0c1197e972f9f38467a6e22e5a84149d38d2",
+    "geo.js": "0d6d709cbe59a19d85d6e560da3e775c926af5db445c1a7e95c2a2f82224a823",
+    "contornos.json": "3cfc47c94f6b6e33bdd7b9021853ebaa2b8ed393321cb0a9520c83a600d1d42e",
+    "continuidad.js": "d0979c1805db0a4fd175fc1db23c48b7787bcc22f37ccffb47e3885b1ff74cdc",
+    "mision.js": "60933d90782e8f7050ae1b08a0cede8a7afda68809f6ac27c630448d841f40c0",
+    "contactoMula.js": "5fbbf0d1f911f212ed9f83362ab15fe536d839683cb41a8eb864100afec9530c",
+    "05_Camino_del_Trigo.json": "dd8f3d1d7a9cbabdfa2360de27f9c95fbcb3358467a8d9800a9f03b8262a2fe1",
+    "06_Ultima_entrega.json": "69d3bc980e6865f5e7c2b98a6afdbbde0c69cdefceb28a5e2be3dbbdcbf99774",
+    "posiciones.mjs": "c2b6c5b606349f90a777829fcbd666b214de5e3b6651ac0b8854cae8f4d8d289",
+    "variantesPorte.mjs": "fe313ad52dad28aec6f6c3719cfbfa5c5cb7dbd0d300ed411b8c944b9c48a288",
+    "Aceptadas9.json": "aced6e1d5eb7f08e63c20f6e032f67b9e19f824dc6185db7f19b610b247f2dbb",
+    "salvar.js": "eb9ea388561f999327ce8c16e9f4c342fc159d76f7da706af00b0be95f668c44"
+  },
+  "node": "v24.22.3",
+  "resumen": {
+    "sinObras": {
+      "candidatas": 192,
+      "admitidas": 168,
+      "rectificadas": 0,
+      "exclusiones": {
+        "Elvira · cercanía": 8,
+        "ocupado · puesto": 16
+      },
+      "perdidas": [],
+      "ganadas": []
+    },
+    "desdeGuardado": {
+      "candidatas": 192,
+      "admitidas": 162,
+      "rectificadas": 12,
+      "exclusiones": {
+        "Elvira · cercanía": 8,
+        "accion · Peana": 6,
+        "ocupado · puesto": 16
+      },
+      "perdidas": [
+        "cargarS1/3.8/30",
+        "cargarS1/5.3/0",
+        "cargarS1/5.3/30",
+        "cargarS2/3.8/30",
+        "cargarS2/5.3/0",
+        "cargarS2/5.3/30"
+      ],
+      "ganadas": []
+    },
+    "directa": {
+      "candidatas": 192,
+      "admitidas": 154,
+      "rectificadas": 0,
+      "exclusiones": {
+        "muro · Peana": 10,
+        "Elvira · cercanía": 8,
+        "accion · Peana": 4,
+        "ocupado · puesto": 16
+      },
+      "perdidas": [
+        "cargarS1/1.73/0",
+        "cargarS1/1.73/30",
+        "cargarS1/2.4/0",
+        "cargarS1/2.4/30",
+        "cargarS1/3.8/30",
+        "cargarS1/5.3/0",
+        "cargarS1/5.3/30",
+        "cargarS2/1.73/0",
+        "cargarS2/1.73/30",
+        "cargarS2/2.4/0",
+        "cargarS2/2.4/30",
+        "cargarS2/3.8/30",
+        "cargarS2/5.3/0",
+        "cargarS2/5.3/30"
+      ],
+      "ganadas": []
+    }
+  },
+  "lineas": {
+    "cargarS1/1.73/210": {
+      "m": [
+        9.135,
+        72.3017761
+      ],
+      "p": [
+        8.6653031,
+        71.7792036
+      ],
+      "ma": -2.4094317,
+      "admitidaAntes": false,
+      "sinObras": {
+        "fallo": "Elvira",
+        "detalle": {
+          "distancia": 0.7026359
+        }
+      },
+      "desdeGuardado": {
+        "fallo": "Elvira",
+        "detalle": {
+          "distancia": 0.7026359
+        }
+      },
+      "directa": {
+        "fallo": "Elvira",
+        "detalle": {
+          "distancia": 0.7026359
+        }
+      }
+    },
+    "cargarS1/2.4/210": {
+      "m": [
+        8.8,
+        71.721539
+      ],
+      "p": [
+        8.6653031,
+        71.7792036
+      ],
+      "ma": -1.1662979,
+      "admitidaAntes": false,
+      "sinObras": {
+        "fallo": "Elvira",
+        "detalle": {
+          "distancia": 0.1465212
+        }
+      },
+      "desdeGuardado": {
+        "fallo": "Elvira",
+        "detalle": {
+          "distancia": 0.1465212
+        }
+      },
+      "directa": {
+        "fallo": "Elvira",
+        "detalle": {
+          "distancia": 0.1465212
+        }
+      }
+    },
+    "cargarS2/1.73/210": {
+      "m": [
+        9.135,
+        72.3017761
+      ],
+      "p": [
+        8.6653031,
+        71.7792036
+      ],
+      "ma": -2.4094317,
+      "admitidaAntes": false,
+      "sinObras": {
+        "fallo": "Elvira",
+        "detalle": {
+          "distancia": 0.7026359
+        }
+      },
+      "desdeGuardado": {
+        "fallo": "Elvira",
+        "detalle": {
+          "distancia": 0.7026359
+        }
+      },
+      "directa": {
+        "fallo": "Elvira",
+        "detalle": {
+          "distancia": 0.7026359
+        }
+      }
+    },
+    "cargarS2/2.4/210": {
+      "m": [
+        8.8,
+        71.721539
+      ],
+      "p": [
+        8.6653031,
+        71.7792036
+      ],
+      "ma": -1.1662979,
+      "admitidaAntes": false,
+      "sinObras": {
+        "fallo": "Elvira",
+        "detalle": {
+          "distancia": 0.1465212
+        }
+      },
+      "desdeGuardado": {
+        "fallo": "Elvira",
+        "detalle": {
+          "distancia": 0.1465212
+        }
+      },
+      "directa": {
+        "fallo": "Elvira",
+        "detalle": {
+          "distancia": 0.1465212
+        }
+      }
+    },
+    "descargarS1/1.73/0": {
+      "m": [
+        27,
+        -35.07
+      ],
+      "p": [
+        27.0865211,
+        -38.5356032
+      ],
+      "ma": 3.1166322,
+      "admitidaAntes": false,
+      "sinObras": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 0.58
+        }
+      },
+      "desdeGuardado": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 0.58
+        }
+      },
+      "directa": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 0.58
+        }
+      }
+    },
+    "descargarS1/1.73/30": {
+      "m": [
+        27.865,
+        -35.3017761
+      ],
+      "p": [
+        27.0865211,
+        -38.5356032
+      ],
+      "ma": -2.9053576,
+      "admitidaAntes": false,
+      "sinObras": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 0.9324618
+        }
+      },
+      "desdeGuardado": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 0.9324618
+        }
+      },
+      "directa": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 0.9324618
+        }
+      }
+    },
+    "descargarS1/1.73/60": {
+      "m": [
+        28.4982239,
+        -35.935
+      ],
+      "p": [
+        27.0865211,
+        -38.5356032
+      ],
+      "ma": -2.6442657,
+      "admitidaAntes": false,
+      "sinObras": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 1.5250902
+        }
+      },
+      "desdeGuardado": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 1.5250902
+        }
+      },
+      "directa": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 1.5250902
+        }
+      }
+    },
+    "descargarS1/1.73/180": {
+      "m": [
+        27,
+        -38.53
+      ],
+      "p": [
+        27.0865211,
+        -38.5356032
+      ],
+      "ma": 1.6354675,
+      "admitidaAntes": false,
+      "sinObras": {
+        "fallo": "Elvira",
+        "detalle": {
+          "distancia": 0.0867024
+        }
+      },
+      "desdeGuardado": {
+        "fallo": "Elvira",
+        "detalle": {
+          "distancia": 0.0867024
+        }
+      },
+      "directa": {
+        "fallo": "Elvira",
+        "detalle": {
+          "distancia": 0.0867024
+        }
+      }
+    },
+    "descargarS1/1.73/300": {
+      "m": [
+        25.5017761,
+        -35.935
+      ],
+      "p": [
+        27.0865211,
+        -38.5356032
+      ],
+      "ma": 2.5943076,
+      "admitidaAntes": false,
+      "sinObras": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 1.5250902
+        }
+      },
+      "desdeGuardado": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 1.5250902
+        }
+      },
+      "directa": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 1.5250902
+        }
+      }
+    },
+    "descargarS1/1.73/330": {
+      "m": [
+        26.135,
+        -35.3017761
+      ],
+      "p": [
+        27.0865211,
+        -38.5356032
+      ],
+      "ma": 2.8554287,
+      "admitidaAntes": false,
+      "sinObras": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 0.9324618
+        }
+      },
+      "desdeGuardado": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 0.9324618
+        }
+      },
+      "directa": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 0.9324618
+        }
+      }
+    },
+    "descargarS1/2.4/0": {
+      "m": [
+        27,
+        -34.4
+      ],
+      "p": [
+        27.0865211,
+        -38.5356032
+      ],
+      "ma": 3.1206747,
+      "admitidaAntes": false,
+      "sinObras": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 1.25
+        }
+      },
+      "desdeGuardado": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 1.25
+        }
+      },
+      "directa": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 1.25
+        }
+      }
+    },
+    "descargarS1/2.4/30": {
+      "m": [
+        28.2,
+        -34.721539
+      ],
+      "p": [
+        27.0865211,
+        -38.5356032
+      ],
+      "ma": -2.8575464,
+      "admitidaAntes": false,
+      "sinObras": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 1.5172474
+        }
+      },
+      "desdeGuardado": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 1.5172474
+        }
+      },
+      "directa": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 1.5172474
+        }
+      }
+    },
+    "descargarS1/2.4/180": {
+      "m": [
+        27,
+        -39.2
+      ],
+      "p": [
+        27.0865211,
+        -38.5356032
+      ],
+      "ma": 0.1294963,
+      "admitidaAntes": false,
+      "sinObras": {
+        "fallo": "Elvira",
+        "detalle": {
+          "distancia": 0.6700067
+        }
+      },
+      "desdeGuardado": {
+        "fallo": "Elvira",
+        "detalle": {
+          "distancia": 0.6700067
+        }
+      },
+      "directa": {
+        "fallo": "Elvira",
+        "detalle": {
+          "distancia": 0.6700067
+        }
+      }
+    },
+    "descargarS1/2.4/330": {
+      "m": [
+        25.8,
+        -34.721539
+      ],
+      "p": [
+        27.0865211,
+        -38.5356032
+      ],
+      "ma": 2.8162676,
+      "admitidaAntes": false,
+      "sinObras": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 1.5172474
+        }
+      },
+      "desdeGuardado": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 1.5172474
+        }
+      },
+      "directa": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 1.5172474
+        }
+      }
+    },
+    "descargarS2/1.73/0": {
+      "m": [
+        27,
+        -35.07
+      ],
+      "p": [
+        27.0865211,
+        -38.5356032
+      ],
+      "ma": 3.1166322,
+      "admitidaAntes": false,
+      "sinObras": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 0.58
+        }
+      },
+      "desdeGuardado": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 0.58
+        }
+      },
+      "directa": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 0.58
+        }
+      }
+    },
+    "descargarS2/1.73/30": {
+      "m": [
+        27.865,
+        -35.3017761
+      ],
+      "p": [
+        27.0865211,
+        -38.5356032
+      ],
+      "ma": -2.9053576,
+      "admitidaAntes": false,
+      "sinObras": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 0.9324618
+        }
+      },
+      "desdeGuardado": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 0.9324618
+        }
+      },
+      "directa": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 0.9324618
+        }
+      }
+    },
+    "descargarS2/1.73/60": {
+      "m": [
+        28.4982239,
+        -35.935
+      ],
+      "p": [
+        27.0865211,
+        -38.5356032
+      ],
+      "ma": -2.6442657,
+      "admitidaAntes": false,
+      "sinObras": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 1.5250902
+        }
+      },
+      "desdeGuardado": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 1.5250902
+        }
+      },
+      "directa": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 1.5250902
+        }
+      }
+    },
+    "descargarS2/1.73/180": {
+      "m": [
+        27,
+        -38.53
+      ],
+      "p": [
+        27.0865211,
+        -38.5356032
+      ],
+      "ma": 1.6354675,
+      "admitidaAntes": false,
+      "sinObras": {
+        "fallo": "Elvira",
+        "detalle": {
+          "distancia": 0.0867024
+        }
+      },
+      "desdeGuardado": {
+        "fallo": "Elvira",
+        "detalle": {
+          "distancia": 0.0867024
+        }
+      },
+      "directa": {
+        "fallo": "Elvira",
+        "detalle": {
+          "distancia": 0.0867024
+        }
+      }
+    },
+    "descargarS2/1.73/300": {
+      "m": [
+        25.5017761,
+        -35.935
+      ],
+      "p": [
+        27.0865211,
+        -38.5356032
+      ],
+      "ma": 2.5943076,
+      "admitidaAntes": false,
+      "sinObras": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 1.5250902
+        }
+      },
+      "desdeGuardado": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 1.5250902
+        }
+      },
+      "directa": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 1.5250902
+        }
+      }
+    },
+    "descargarS2/1.73/330": {
+      "m": [
+        26.135,
+        -35.3017761
+      ],
+      "p": [
+        27.0865211,
+        -38.5356032
+      ],
+      "ma": 2.8554287,
+      "admitidaAntes": false,
+      "sinObras": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 0.9324618
+        }
+      },
+      "desdeGuardado": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 0.9324618
+        }
+      },
+      "directa": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 0.9324618
+        }
+      }
+    },
+    "descargarS2/2.4/0": {
+      "m": [
+        27,
+        -34.4
+      ],
+      "p": [
+        27.0865211,
+        -38.5356032
+      ],
+      "ma": 3.1206747,
+      "admitidaAntes": false,
+      "sinObras": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 1.25
+        }
+      },
+      "desdeGuardado": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 1.25
+        }
+      },
+      "directa": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 1.25
+        }
+      }
+    },
+    "descargarS2/2.4/30": {
+      "m": [
+        28.2,
+        -34.721539
+      ],
+      "p": [
+        27.0865211,
+        -38.5356032
+      ],
+      "ma": -2.8575464,
+      "admitidaAntes": false,
+      "sinObras": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 1.5172474
+        }
+      },
+      "desdeGuardado": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 1.5172474
+        }
+      },
+      "directa": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 1.5172474
+        }
+      }
+    },
+    "descargarS2/2.4/180": {
+      "m": [
+        27,
+        -39.2
+      ],
+      "p": [
+        27.0865211,
+        -38.5356032
+      ],
+      "ma": 0.1294963,
+      "admitidaAntes": false,
+      "sinObras": {
+        "fallo": "Elvira",
+        "detalle": {
+          "distancia": 0.6700067
+        }
+      },
+      "desdeGuardado": {
+        "fallo": "Elvira",
+        "detalle": {
+          "distancia": 0.6700067
+        }
+      },
+      "directa": {
+        "fallo": "Elvira",
+        "detalle": {
+          "distancia": 0.6700067
+        }
+      }
+    },
+    "descargarS2/2.4/330": {
+      "m": [
+        25.8,
+        -34.721539
+      ],
+      "p": [
+        27.0865211,
+        -38.5356032
+      ],
+      "ma": 2.8162676,
+      "admitidaAntes": false,
+      "sinObras": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 1.5172474
+        }
+      },
+      "desdeGuardado": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 1.5172474
+        }
+      },
+      "directa": {
+        "fallo": "ocupado",
+        "detalle": {
+          "nombre": "puesto",
+          "indice": 0,
+          "pos": [
+            27,
+            -35.65
+          ],
+          "radio": 0.96,
+          "distancia": 1.5172474
+        }
+      }
+    },
+    "cargarS1/1.73/0": {
+      "m": [
+        10,
+        75.53
+      ],
+      "p": [
+        8.6653031,
+        71.7792036
+      ],
+      "ma": -2.7997215,
+      "admitidaAntes": true,
+      "desdeGuardado": {
+        "conflictos": [
+          {
+            "id": "Peana",
+            "afecta": {
+              "p": false,
+              "m": true,
+              "cuello": true,
+              "cordel": false
+            }
+          }
+        ],
+        "adaptacion": {
+          "m": [
+            9.5461222,
+            76.0125717
+          ],
+          "ma": 6.2658172,
+          "p": [
+            8.6653031,
+            71.7792036
+          ],
+          "delta": 0.6624806,
+          "otro": 0
+        }
+      },
+      "directa": {
+        "fallo": "muro",
+        "detalle": {
+          "d": 0.4298402,
+          "c": [
+            10.2860498,
+            75.8508397
+          ],
+          "id": "Peana"
+        },
+        "conflictos": [
+          {
+            "id": "Peana",
+            "afecta": {
+              "p": false,
+              "m": true,
+              "cuello": true,
+              "cordel": false
+            }
+          }
+        ]
+      }
+    },
+    "cargarS1/1.73/30": {
+      "m": [
+        10.865,
+        75.2982239
+      ],
+      "p": [
+        8.6653031,
+        71.7792036
+      ],
+      "ma": -2.5829302,
+      "admitidaAntes": true,
+      "desdeGuardado": {
+        "conflictos": [
+          {
+            "id": "Peana",
+            "afecta": {
+              "p": false,
+              "m": true,
+              "cuello": true,
+              "cordel": false
+            }
+          }
+        ],
+        "adaptacion": {
+          "m": [
+            11.7605982,
+            74.8778001
+          ],
+          "ma": 6.9016137,
+          "p": [
+            8.6653031,
+            71.7792036
+          ],
+          "delta": 0.9893696,
+          "otro": 0
+        }
+      },
+      "directa": {
+        "fallo": "muro",
+        "detalle": {
+          "d": 0.0297086,
+          "c": [
+            10.8786631,
+            75.3246043
+          ],
+          "id": "Peana"
+        },
+        "conflictos": [
+          {
+            "id": "Peana",
+            "afecta": {
+              "p": false,
+              "m": true,
+              "cuello": true,
+              "cordel": false
+            }
+          }
+        ]
+      }
+    },
+    "cargarS1/1.73/60": {
+      "m": [
+        11.4982239,
+        74.665
+      ],
+      "p": [
+        8.6653031,
+        71.7792036
+      ],
+      "ma": -2.3654403,
+      "admitidaAntes": true,
+      "desdeGuardado": {
+        "conflictos": [
+          {
+            "id": "Peana",
+            "afecta": {
+              "p": false,
+              "m": false,
+              "cuello": true,
+              "cordel": false
+            }
+          }
+        ],
+        "adaptacion": {
+          "m": [
+            11.7605982,
+            74.8778001
+          ],
+          "ma": 6.9016137,
+          "p": [
+            8.6653031,
+            71.7792036
+          ],
+          "delta": 0.3378226,
+          "otro": 0
+        }
+      },
+      "directa": {
+        "conflictos": [
+          {
+            "id": "Peana",
+            "afecta": {
+              "p": false,
+              "m": false,
+              "cuello": true,
+              "cordel": false
+            }
+          }
+        ]
+      }
+    },
+    "cargarS1/2.4/0": {
+      "m": [
+        10,
+        76.2
+      ],
+      "p": [
+        8.6653031,
+        71.7792036
+      ],
+      "ma": -2.8483815,
+      "admitidaAntes": true,
+      "desdeGuardado": {
+        "conflictos": [
+          {
+            "id": "Peana",
+            "afecta": {
+              "p": false,
+              "m": true,
+              "cuello": true,
+              "cordel": false
+            }
+          }
+        ],
+        "adaptacion": {
+          "m": [
+            9.5434905,
+            76.1640797
+          ],
+          "ma": 3.1242246,
+          "p": [
+            8.6653031,
+            71.7792036
+          ],
+          "delta": 0.4579205,
+          "otro": 0
+        }
+      },
+      "directa": {
+        "fallo": "muro",
+        "detalle": {
+          "d": 0.1729355,
+          "c": [
+            10.1729095,
+            76.2030034
+          ],
+          "id": "Peana"
+        },
+        "conflictos": [
+          {
+            "id": "Peana",
+            "afecta": {
+              "p": false,
+              "m": true,
+              "cuello": true,
+              "cordel": false
+            }
+          }
+        ]
+      }
+    },
+    "cargarS1/2.4/30": {
+      "m": [
+        11.2,
+        75.878461
+      ],
+      "p": [
+        8.6653031,
+        71.7792036
+      ],
+      "ma": -2.5878036,
+      "admitidaAntes": true,
+      "desdeGuardado": {
+        "conflictos": [
+          {
+            "id": "Peana",
+            "afecta": {
+              "p": false,
+              "m": true,
+              "cuello": true,
+              "cordel": false
+            }
+          }
+        ],
+        "adaptacion": {
+          "m": [
+            11.9880345,
+            75.1974401
+          ],
+          "ma": -2.5878036,
+          "p": [
+            8.6653031,
+            71.7792036
+          ],
+          "delta": 1.0415314,
+          "otro": 0
+        }
+      },
+      "directa": {
+        "fallo": "muro",
+        "detalle": {
+          "d": 0.4069086,
+          "c": [
+            11.5315453,
+            75.6425536
+          ],
+          "id": "Peana"
+        },
+        "conflictos": [
+          {
+            "id": "Peana",
+            "afecta": {
+              "p": false,
+              "m": true,
+              "cuello": true,
+              "cordel": false
+            }
+          }
+        ]
+      }
+    },
+    "cargarS1/3.8/30": {
+      "m": [
+        11.9,
+        77.0908965
+      ],
+      "p": [
+        8.6653031,
+        71.7792036
+      ],
+      "ma": -2.5945988,
+      "admitidaAntes": true,
+      "desdeGuardado": {
+        "fallo": "accion",
+        "detalle": {
+          "texto": "Esa acción ya no está disponible.",
+          "id": "Peana",
+          "barrera": {
+            "radio": 0.09,
+            "punto": [
+              11.7840548,
+              76.7578141
+            ],
+            "paso": 7,
+            "total": 46,
+            "d": 0.0402749,
+            "c": [
+              11.7536259,
+              76.7314295
+            ],
+            "id": "Peana"
+          },
+          "auxilio": false,
+          "distanciaMula": 4.0741878,
+          "pasoMula": false,
+          "mulaCerca": false
+        },
+        "conflictos": [
+          {
+            "id": "Peana",
+            "afecta": {
+              "p": false,
+              "m": true,
+              "cuello": true,
+              "cordel": false
+            }
+          }
+        ],
+        "adaptacion": {
+          "m": [
+            12.1042698,
+            77.2887039
+          ],
+          "ma": 2.4272603,
+          "p": [
+            8.6653031,
+            71.7792036
+          ],
+          "delta": 0.2843482,
+          "otro": 0
+        }
+      },
+      "directa": {
+        "fallo": "muro",
+        "detalle": {
+          "d": 0.3460817,
+          "c": [
+            11.6385246,
+            76.8641739
+          ],
+          "id": "Peana"
+        },
+        "conflictos": [
+          {
+            "id": "Peana",
+            "afecta": {
+              "p": false,
+              "m": true,
+              "cuello": true,
+              "cordel": false
+            }
+          }
+        ]
+      }
+    },
+    "cargarS1/5.3/0": {
+      "m": [
+        10,
+        79.1
+      ],
+      "p": [
+        8.6653031,
+        71.7792036
+      ],
+      "ma": -2.9612575,
+      "admitidaAntes": true,
+      "desdeGuardado": {
+        "fallo": "accion",
+        "detalle": {
+          "texto": "Esa acción ya no está disponible.",
+          "id": "Peana",
+          "barrera": {
+            "radio": 0.24,
+            "punto": [
+              10,
+              76.45
+            ],
+            "paso": 15,
+            "total": 30,
+            "d": 0.1760385,
+            "c": [
+              10.169448,
+              76.402283
+            ],
+            "id": "Peana"
+          },
+          "auxilio": true,
+          "distanciaMula": 5.3,
+          "pasoMula": false,
+          "mulaCerca": false
+        }
+      },
+      "directa": {
+        "fallo": "accion",
+        "detalle": {
+          "texto": "Esa acción ya no está disponible.",
+          "id": "Peana",
+          "barrera": {
+            "radio": 0.24,
+            "punto": [
+              10,
+              76.45
+            ],
+            "paso": 15,
+            "total": 30,
+            "d": 0.1760385,
+            "c": [
+              10.169448,
+              76.402283
+            ],
+            "id": "Peana"
+          },
+          "auxilio": true,
+          "distanciaMula": 5.3,
+          "pasoMula": false,
+          "mulaCerca": false
+        }
+      }
+    },
+    "cargarS1/5.3/30": {
+      "m": [
+        12.65,
+        78.3899346
+      ],
+      "p": [
+        8.6653031,
+        71.7792036
+      ],
+      "ma": -2.5991448,
+      "admitidaAntes": true,
+      "desdeGuardado": {
+        "fallo": "accion",
+        "detalle": {
+          "texto": "Esa acción ya no está disponible.",
+          "id": "Peana",
+          "barrera": {
+            "radio": 0.24,
+            "punto": [
+              11.7666667,
+              76.8599564
+            ],
+            "paso": 10,
+            "total": 30,
+            "d": 0.0940524,
+            "c": [
+              11.6956072,
+              76.7983415
+            ],
+            "id": "Peana"
+          },
+          "auxilio": true,
+          "distanciaMula": 5.3,
+          "pasoMula": false,
+          "mulaCerca": false
+        }
+      },
+      "directa": {
+        "fallo": "accion",
+        "detalle": {
+          "texto": "Esa acción ya no está disponible.",
+          "id": "Peana",
+          "barrera": {
+            "radio": 0.24,
+            "punto": [
+              11.7666667,
+              76.8599564
+            ],
+            "paso": 10,
+            "total": 30,
+            "d": 0.0940524,
+            "c": [
+              11.6956072,
+              76.7983415
+            ],
+            "id": "Peana"
+          },
+          "auxilio": true,
+          "distanciaMula": 5.3,
+          "pasoMula": false,
+          "mulaCerca": false
+        }
+      }
+    },
+    "cargarS2/1.73/0": {
+      "m": [
+        10,
+        75.53
+      ],
+      "p": [
+        8.6653031,
+        71.7792036
+      ],
+      "ma": -2.7997215,
+      "admitidaAntes": true,
+      "desdeGuardado": {
+        "conflictos": [
+          {
+            "id": "Peana",
+            "afecta": {
+              "p": false,
+              "m": true,
+              "cuello": true,
+              "cordel": false
+            }
+          }
+        ],
+        "adaptacion": {
+          "m": [
+            9.5461222,
+            76.0125717
+          ],
+          "ma": 6.2658172,
+          "p": [
+            8.6653031,
+            71.7792036
+          ],
+          "delta": 0.6624806,
+          "otro": 0
+        }
+      },
+      "directa": {
+        "fallo": "muro",
+        "detalle": {
+          "d": 0.4298402,
+          "c": [
+            10.2860498,
+            75.8508397
+          ],
+          "id": "Peana"
+        },
+        "conflictos": [
+          {
+            "id": "Peana",
+            "afecta": {
+              "p": false,
+              "m": true,
+              "cuello": true,
+              "cordel": false
+            }
+          }
+        ]
+      }
+    },
+    "cargarS2/1.73/30": {
+      "m": [
+        10.865,
+        75.2982239
+      ],
+      "p": [
+        8.6653031,
+        71.7792036
+      ],
+      "ma": -2.5829302,
+      "admitidaAntes": true,
+      "desdeGuardado": {
+        "conflictos": [
+          {
+            "id": "Peana",
+            "afecta": {
+              "p": false,
+              "m": true,
+              "cuello": true,
+              "cordel": false
+            }
+          }
+        ],
+        "adaptacion": {
+          "m": [
+            11.7605982,
+            74.8778001
+          ],
+          "ma": 6.9016137,
+          "p": [
+            8.6653031,
+            71.7792036
+          ],
+          "delta": 0.9893696,
+          "otro": 0
+        }
+      },
+      "directa": {
+        "fallo": "muro",
+        "detalle": {
+          "d": 0.0297086,
+          "c": [
+            10.8786631,
+            75.3246043
+          ],
+          "id": "Peana"
+        },
+        "conflictos": [
+          {
+            "id": "Peana",
+            "afecta": {
+              "p": false,
+              "m": true,
+              "cuello": true,
+              "cordel": false
+            }
+          }
+        ]
+      }
+    },
+    "cargarS2/1.73/60": {
+      "m": [
+        11.4982239,
+        74.665
+      ],
+      "p": [
+        8.6653031,
+        71.7792036
+      ],
+      "ma": -2.3654403,
+      "admitidaAntes": true,
+      "desdeGuardado": {
+        "conflictos": [
+          {
+            "id": "Peana",
+            "afecta": {
+              "p": false,
+              "m": false,
+              "cuello": true,
+              "cordel": false
+            }
+          }
+        ],
+        "adaptacion": {
+          "m": [
+            11.7605982,
+            74.8778001
+          ],
+          "ma": 6.9016137,
+          "p": [
+            8.6653031,
+            71.7792036
+          ],
+          "delta": 0.3378226,
+          "otro": 0
+        }
+      },
+      "directa": {
+        "conflictos": [
+          {
+            "id": "Peana",
+            "afecta": {
+              "p": false,
+              "m": false,
+              "cuello": true,
+              "cordel": false
+            }
+          }
+        ]
+      }
+    },
+    "cargarS2/2.4/0": {
+      "m": [
+        10,
+        76.2
+      ],
+      "p": [
+        8.6653031,
+        71.7792036
+      ],
+      "ma": -2.8483815,
+      "admitidaAntes": true,
+      "desdeGuardado": {
+        "conflictos": [
+          {
+            "id": "Peana",
+            "afecta": {
+              "p": false,
+              "m": true,
+              "cuello": true,
+              "cordel": false
+            }
+          }
+        ],
+        "adaptacion": {
+          "m": [
+            9.5434905,
+            76.1640797
+          ],
+          "ma": 3.1242246,
+          "p": [
+            8.6653031,
+            71.7792036
+          ],
+          "delta": 0.4579205,
+          "otro": 0
+        }
+      },
+      "directa": {
+        "fallo": "muro",
+        "detalle": {
+          "d": 0.1729355,
+          "c": [
+            10.1729095,
+            76.2030034
+          ],
+          "id": "Peana"
+        },
+        "conflictos": [
+          {
+            "id": "Peana",
+            "afecta": {
+              "p": false,
+              "m": true,
+              "cuello": true,
+              "cordel": false
+            }
+          }
+        ]
+      }
+    },
+    "cargarS2/2.4/30": {
+      "m": [
+        11.2,
+        75.878461
+      ],
+      "p": [
+        8.6653031,
+        71.7792036
+      ],
+      "ma": -2.5878036,
+      "admitidaAntes": true,
+      "desdeGuardado": {
+        "conflictos": [
+          {
+            "id": "Peana",
+            "afecta": {
+              "p": false,
+              "m": true,
+              "cuello": true,
+              "cordel": false
+            }
+          }
+        ],
+        "adaptacion": {
+          "m": [
+            11.9880345,
+            75.1974401
+          ],
+          "ma": -2.5878036,
+          "p": [
+            8.6653031,
+            71.7792036
+          ],
+          "delta": 1.0415314,
+          "otro": 0
+        }
+      },
+      "directa": {
+        "fallo": "muro",
+        "detalle": {
+          "d": 0.4069086,
+          "c": [
+            11.5315453,
+            75.6425536
+          ],
+          "id": "Peana"
+        },
+        "conflictos": [
+          {
+            "id": "Peana",
+            "afecta": {
+              "p": false,
+              "m": true,
+              "cuello": true,
+              "cordel": false
+            }
+          }
+        ]
+      }
+    },
+    "cargarS2/3.8/30": {
+      "m": [
+        11.9,
+        77.0908965
+      ],
+      "p": [
+        8.6653031,
+        71.7792036
+      ],
+      "ma": -2.5945988,
+      "admitidaAntes": true,
+      "desdeGuardado": {
+        "fallo": "accion",
+        "detalle": {
+          "texto": "Esa acción ya no está disponible.",
+          "id": "Peana",
+          "barrera": {
+            "radio": 0.09,
+            "punto": [
+              11.7840548,
+              76.7578141
+            ],
+            "paso": 7,
+            "total": 46,
+            "d": 0.0402749,
+            "c": [
+              11.7536259,
+              76.7314295
+            ],
+            "id": "Peana"
+          },
+          "auxilio": false,
+          "distanciaMula": 4.0741878,
+          "pasoMula": false,
+          "mulaCerca": false
+        },
+        "conflictos": [
+          {
+            "id": "Peana",
+            "afecta": {
+              "p": false,
+              "m": true,
+              "cuello": true,
+              "cordel": false
+            }
+          }
+        ],
+        "adaptacion": {
+          "m": [
+            12.1042698,
+            77.2887039
+          ],
+          "ma": 2.4272603,
+          "p": [
+            8.6653031,
+            71.7792036
+          ],
+          "delta": 0.2843482,
+          "otro": 0
+        }
+      },
+      "directa": {
+        "fallo": "muro",
+        "detalle": {
+          "d": 0.3460817,
+          "c": [
+            11.6385246,
+            76.8641739
+          ],
+          "id": "Peana"
+        },
+        "conflictos": [
+          {
+            "id": "Peana",
+            "afecta": {
+              "p": false,
+              "m": true,
+              "cuello": true,
+              "cordel": false
+            }
+          }
+        ]
+      }
+    },
+    "cargarS2/5.3/0": {
+      "m": [
+        10,
+        79.1
+      ],
+      "p": [
+        8.6653031,
+        71.7792036
+      ],
+      "ma": -2.9612575,
+      "admitidaAntes": true,
+      "desdeGuardado": {
+        "fallo": "accion",
+        "detalle": {
+          "texto": "Esa acción ya no está disponible.",
+          "id": "Peana",
+          "barrera": {
+            "radio": 0.24,
+            "punto": [
+              10,
+              76.45
+            ],
+            "paso": 15,
+            "total": 30,
+            "d": 0.1760385,
+            "c": [
+              10.169448,
+              76.402283
+            ],
+            "id": "Peana"
+          },
+          "auxilio": true,
+          "distanciaMula": 5.3,
+          "pasoMula": false,
+          "mulaCerca": false
+        }
+      },
+      "directa": {
+        "fallo": "accion",
+        "detalle": {
+          "texto": "Esa acción ya no está disponible.",
+          "id": "Peana",
+          "barrera": {
+            "radio": 0.24,
+            "punto": [
+              10,
+              76.45
+            ],
+            "paso": 15,
+            "total": 30,
+            "d": 0.1760385,
+            "c": [
+              10.169448,
+              76.402283
+            ],
+            "id": "Peana"
+          },
+          "auxilio": true,
+          "distanciaMula": 5.3,
+          "pasoMula": false,
+          "mulaCerca": false
+        }
+      }
+    },
+    "cargarS2/5.3/30": {
+      "m": [
+        12.65,
+        78.3899346
+      ],
+      "p": [
+        8.6653031,
+        71.7792036
+      ],
+      "ma": -2.5991448,
+      "admitidaAntes": true,
+      "desdeGuardado": {
+        "fallo": "accion",
+        "detalle": {
+          "texto": "Esa acción ya no está disponible.",
+          "id": "Peana",
+          "barrera": {
+            "radio": 0.24,
+            "punto": [
+              11.7666667,
+              76.8599564
+            ],
+            "paso": 10,
+            "total": 30,
+            "d": 0.0940524,
+            "c": [
+              11.6956072,
+              76.7983415
+            ],
+            "id": "Peana"
+          },
+          "auxilio": true,
+          "distanciaMula": 5.3,
+          "pasoMula": false,
+          "mulaCerca": false
+        }
+      },
+      "directa": {
+        "fallo": "accion",
+        "detalle": {
+          "texto": "Esa acción ya no está disponible.",
+          "id": "Peana",
+          "barrera": {
+            "radio": 0.24,
+            "punto": [
+              11.7666667,
+              76.8599564
+            ],
+            "paso": 10,
+            "total": 30,
+            "d": 0.0940524,
+            "c": [
+              11.6956072,
+              76.7983415
+            ],
+            "id": "Peana"
+          },
+          "auxilio": true,
+          "distanciaMula": 5.3,
+          "pasoMula": false,
+          "mulaCerca": false
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+ "copia": "db4e051afb3f6c8dde9639ff9486ea906f78e0d4275e8562330cfb1b49ed43dd",
+ "original": "28046cc62a4ddee2863619ba0b18e760bc64d5d535e8691fa63603b96b3c085d",
+ "camara": "17",
+ "capas": {
+  "06 · Metal anterior hasta la bóveda · desactivado": false,
+  "09 · Control numérico de jambas y suelo · oculto": false,
+  "07 · A · reja en el plano óptico": true,
+  "08 · A · bandas parciales por contrastar": true,
+  "07 · B · reja referida al muro de la maqueta": false,
+  "08 · B · bandas parciales por contrastar": false
+ },
+ "glb": {
+  "A": {
+   "sha256": "1f0d384f15aee5a4aa8fb72d570d2c60665d58947456182b6700b80ce99e4dfb",
+   "mallas": {
+    "A Poniente · lectura del hierro · Metal": {
+     "original": [
+      268,
+      480,
+      1,
+      1
+     ],
+     "reimportado": [
+      804,
+      480,
+      1,
+      1
+     ],
+     "error_maximo_m": 0.0
+    },
+    "A Poniente · bandas inferiores · Metal": {
+     "original": [
+      24,
+      36,
+      1,
+      1
+     ],
+     "reimportado": [
+      72,
+      36,
+      1,
+      1
+     ],
+     "error_maximo_m": 0.0
+    }
+   }
+  },
+  "B": {
+   "sha256": "22806627879f2e74a170ea9109a170eb6bf2975efd395bb49dbe3ad2bc20b1fd",
+   "mallas": {
+    "B Poniente · lectura del hierro · Metal": {
+     "original": [
+      268,
+      480,
+      1,
+      1
+     ],
+     "reimportado": [
+      804,
+      480,
+      1,
+      1
+     ],
+     "error_maximo_m": 0.0
+    },
+    "B Poniente · bandas inferiores · Metal": {
+     "original": [
+      24,
+      36,
+      1,
+      1
+     ],
+     "reimportado": [
+      72,
+      36,
+      1,
+      1
+     ],
+     "error_maximo_m": 0.0
+    }
+   }
+  }
+ },
+ "campos": [
+  "vértices",
+  "triángulos",
+  "canales UV",
+  "canales de color"
+ ]
+}

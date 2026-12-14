@@ -1,0 +1,44 @@
+{
+ "sha256": "d31bfbf753ee64a283d947f49bcf4c60d104c65e7a4afff75f6c88f8ff6b39df",
+ "primitivas": [
+  {
+   "material": "Piedra · Cubierta571_ensayo",
+   "n": 2340,
+   "n_xyz": 5536,
+   "area_minima_m2": 0.000600204,
+   "cota_m": [
+    84.49,
+    84.49,
+    94.92894,
+    95.89927,
+    95.98322
+   ],
+   "dot_normal": 0.99999993,
+   "max_discrepancia_uv_m": 6.33e-06,
+   "lados_unicos": 3510,
+   "incidencia_uno": 0,
+   "incidencia_mayor_dos": 0,
+   "xyz_sha256": "51aa75c5a8940aea660485455d684e1fc3286de68467a84fc0103e5d4d0ef117"
+  },
+  {
+   "material": "Teja · Cubierta571_ensayo",
+   "n": 2532,
+   "n_xyz": 5900,
+   "area_minima_m2": 0.000351835,
+   "cota_m": [
+    94.46965,
+    94.53991,
+    94.78594,
+    95.88587,
+    96.11322
+   ],
+   "dot_normal": 0.99999985,
+   "max_discrepancia_uv_m": 8.7e-07,
+   "lados_unicos": 3798,
+   "incidencia_uno": 0,
+   "incidencia_mayor_dos": 0,
+   "xyz_sha256": "27753cba82938843732ea8af547fbb689e58ec48682b52dffbc196ba550d3cdc"
+  }
+ ],
+ "criterio": "Cada primitiva se controla por separado. Unir los dos sólidos por posición fusionaría las aristas en contacto debajo de la cubierta."
+}

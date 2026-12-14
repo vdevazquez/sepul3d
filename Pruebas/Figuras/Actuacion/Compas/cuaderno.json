@@ -1,0 +1,1513 @@
+{
+  "hz": 30,
+  "firmas": {
+    "figuras.js": "37175cbb2305e87bc0605f1a12e439873a8ce79a088b0fe7f3c8fa2791d983bb",
+    "locomocion.js": "07ce98e7d2f03b131426f4a96fe78b37586d8671c5551dd8afd6c41c1b200f90",
+    "actuacion.js": "212853cc039ca8e9cc21780e3cf1fecd936b0b4973bef1acae04c76e2462a932",
+    "espera.js": "1f4768ca7223969c70bbdaeeff01c381026b8326d7c2199e729b69816cd11052",
+    "vestuario.js": "d82f986605c558ecbb98d0da90ccc006f79d142827537b780e329a2adb30a32e",
+    "motor.js": "554cd66f722f4fb4055112c811ab0cfab02aa1df1fa25406d4c63a660ac36e0e",
+    "viraje.js": "77ed2673ba98c2ef69312dc0ccd437e50752e28dbce293be281724dc3cb1e405",
+    "pisadas.js": "f5e26a14c642e8c344596d0b53e350a2a5705f8b9da29c59a016fd21a5b04d28",
+    "geo.js": "0d6d709cbe59a19d85d6e560da3e775c926af5db445c1a7e95c2a2f82224a823",
+    "control.json": "7d200b88ce5fa1c72390d9550c545dae02c72cff913a44ab89eb73c00afd906c",
+    "cuaderno.mjs": "20318647c664afa0fe6ef78a23c9279fb6deb70f1362d789230d107a18512fc6",
+    "03_La_bolsa_del_cantero.json": "526ecc92d7d3732f9032ddeb165517886ffbd4df39ffe854bfe23ab87f3291ec"
+  },
+  "series": {
+    "ojo": {
+      "lector": true,
+      "estables": 99,
+      "muestras": 552,
+      "turnos": [
+        {
+          "id": "fila0",
+          "duracion": 2.41,
+          "tic": 0,
+          "picos": {
+            "cabeza_g": {
+              "max": 6.5454408,
+              "tic": 5,
+              "i": 5,
+              "actor": "fila0"
+            },
+            "tronco_g": {
+              "max": 0.1564742,
+              "tic": 31,
+              "i": 31,
+              "actor": "fila1"
+            },
+            "mano_mm": {
+              "max": 34.173377,
+              "tic": 3,
+              "i": 3,
+              "actor": "fila0"
+            }
+          }
+        },
+        {
+          "id": "ines",
+          "duracion": 2.45,
+          "tic": 72,
+          "picos": {
+            "cabeza_g": {
+              "max": 5.5937603,
+              "tic": 77,
+              "i": 5,
+              "actor": "fila0"
+            },
+            "tronco_g": {
+              "max": 0.3989522,
+              "tic": 77,
+              "i": 5,
+              "actor": "ines"
+            },
+            "mano_mm": {
+              "max": 39.8633055,
+              "tic": 79,
+              "i": 7,
+              "actor": "fila0"
+            }
+          },
+          "transicion": {
+            "cabeza_g": {
+              "max": 0.210313,
+              "tic": 72,
+              "i": 0,
+              "actor": "fila2"
+            },
+            "tronco_g": {
+              "max": 0.1011457,
+              "tic": 72,
+              "i": 0,
+              "actor": "fila0"
+            },
+            "mano_mm": {
+              "max": 1.1863612,
+              "tic": 72,
+              "i": 0,
+              "actor": "fila0"
+            }
+          }
+        },
+        {
+          "id": "fila0",
+          "duracion": 2.2,
+          "tic": 146,
+          "picos": {
+            "cabeza_g": {
+              "max": 6.4353854,
+              "tic": 151,
+              "i": 5,
+              "actor": "fila0"
+            },
+            "tronco_g": {
+              "max": 0.8919082,
+              "tic": 153,
+              "i": 7,
+              "actor": "ines"
+            },
+            "mano_mm": {
+              "max": 40.8363452,
+              "tic": 153,
+              "i": 7,
+              "actor": "ines"
+            }
+          },
+          "transicion": {
+            "cabeza_g": {
+              "max": 0.1479569,
+              "tic": 146,
+              "i": 0,
+              "actor": "fila0"
+            },
+            "tronco_g": {
+              "max": 0.0836368,
+              "tic": 146,
+              "i": 0,
+              "actor": "fila2"
+            },
+            "mano_mm": {
+              "max": 1.9622501,
+              "tic": 146,
+              "i": 0,
+              "actor": "ines"
+            }
+          }
+        },
+        {
+          "id": "fila0",
+          "duracion": 0.79,
+          "tic": 212,
+          "picos": {
+            "cabeza_g": {
+              "max": 0.8415786,
+              "tic": 235,
+              "i": 23,
+              "actor": "ines"
+            },
+            "tronco_g": {
+              "max": 0.3728163,
+              "tic": 235,
+              "i": 23,
+              "actor": "ines"
+            },
+            "mano_mm": {
+              "max": 15.7056046,
+              "tic": 216,
+              "i": 4,
+              "actor": "fila0"
+            }
+          },
+          "transicion": {
+            "cabeza_g": {
+              "max": 0.6213461,
+              "tic": 212,
+              "i": 0,
+              "actor": "fila2"
+            },
+            "tronco_g": {
+              "max": 0.1945496,
+              "tic": 212,
+              "i": 0,
+              "actor": "fila2"
+            },
+            "mano_mm": {
+              "max": 1.7042736,
+              "tic": 212,
+              "i": 0,
+              "actor": "fila0"
+            }
+          }
+        },
+        {
+          "id": "fila1",
+          "duracion": 0.88,
+          "tic": 236,
+          "picos": {
+            "cabeza_g": {
+              "max": 5.4801417,
+              "tic": 241,
+              "i": 5,
+              "actor": "fila0"
+            },
+            "tronco_g": {
+              "max": 0.4637816,
+              "tic": 242,
+              "i": 6,
+              "actor": "ines"
+            },
+            "mano_mm": {
+              "max": 18.6581517,
+              "tic": 241,
+              "i": 5,
+              "actor": "ines"
+            }
+          },
+          "transicion": {
+            "cabeza_g": {
+              "max": 0.8759935,
+              "tic": 236,
+              "i": 0,
+              "actor": "ines"
+            },
+            "tronco_g": {
+              "max": 0.3987248,
+              "tic": 236,
+              "i": 0,
+              "actor": "ines"
+            },
+            "mano_mm": {
+              "max": 16.337175,
+              "tic": 236,
+              "i": 0,
+              "actor": "ines"
+            }
+          }
+        },
+        {
+          "id": "ines",
+          "duracion": 0.55,
+          "tic": 262,
+          "picos": {
+            "cabeza_g": {
+              "max": 3.5635713,
+              "tic": 266,
+              "i": 4,
+              "actor": "fila1"
+            },
+            "tronco_g": {
+              "max": 0.2043163,
+              "tic": 266,
+              "i": 4,
+              "actor": "fila1"
+            },
+            "mano_mm": {
+              "max": 4.3589083,
+              "tic": 270,
+              "i": 8,
+              "actor": "ines"
+            }
+          },
+          "transicion": {
+            "cabeza_g": {
+              "max": 0.2785704,
+              "tic": 262,
+              "i": 0,
+              "actor": "ines"
+            },
+            "tronco_g": {
+              "max": 0.1878026,
+              "tic": 262,
+              "i": 0,
+              "actor": "fila1"
+            },
+            "mano_mm": {
+              "max": 1.5648376,
+              "tic": 262,
+              "i": 0,
+              "actor": "ines"
+            }
+          }
+        },
+        {
+          "id": "fila0",
+          "duracion": 0.067,
+          "tic": 279,
+          "picos": {
+            "cabeza_g": {
+              "max": 1.3098923,
+              "tic": 280,
+              "i": 1,
+              "actor": "fila0"
+            },
+            "tronco_g": {
+              "max": 0.1053392,
+              "tic": 280,
+              "i": 1,
+              "actor": "fila2"
+            },
+            "mano_mm": {
+              "max": 10.6802493,
+              "tic": 280,
+              "i": 1,
+              "actor": "ines"
+            }
+          },
+          "transicion": {
+            "cabeza_g": {
+              "max": 0.2367474,
+              "tic": 279,
+              "i": 0,
+              "actor": "fila1"
+            },
+            "tronco_g": {
+              "max": 0.1018754,
+              "tic": 279,
+              "i": 0,
+              "actor": "fila2"
+            },
+            "mano_mm": {
+              "max": 0.8747397,
+              "tic": 279,
+              "i": 0,
+              "actor": "fila2"
+            }
+          }
+        },
+        {
+          "id": "ines",
+          "duracion": 0.033,
+          "tic": 281,
+          "picos": {
+            "cabeza_g": {
+              "max": 1.6528137,
+              "tic": 281,
+              "i": 0,
+              "actor": "ines"
+            },
+            "tronco_g": {
+              "max": 0.2527468,
+              "tic": 281,
+              "i": 0,
+              "actor": "ines"
+            },
+            "mano_mm": {
+              "max": 29.4228107,
+              "tic": 281,
+              "i": 0,
+              "actor": "ines"
+            }
+          },
+          "transicion": {
+            "cabeza_g": {
+              "max": 1.6528137,
+              "tic": 281,
+              "i": 0,
+              "actor": "ines"
+            },
+            "tronco_g": {
+              "max": 0.2527468,
+              "tic": 281,
+              "i": 0,
+              "actor": "ines"
+            },
+            "mano_mm": {
+              "max": 29.4228107,
+              "tic": 281,
+              "i": 0,
+              "actor": "ines"
+            }
+          }
+        },
+        {
+          "id": "fila0",
+          "duracion": 2.17,
+          "tic": 282,
+          "picos": {
+            "cabeza_g": {
+              "max": 6.6849676,
+              "tic": 288,
+              "i": 6,
+              "actor": "fila0"
+            },
+            "tronco_g": {
+              "max": 0.4790684,
+              "tic": 294,
+              "i": 12,
+              "actor": "fila2"
+            },
+            "mano_mm": {
+              "max": 45.00893,
+              "tic": 287,
+              "i": 5,
+              "actor": "ines"
+            }
+          },
+          "transicion": {
+            "cabeza_g": {
+              "max": 0.3758797,
+              "tic": 282,
+              "i": 0,
+              "actor": "fila1"
+            },
+            "tronco_g": {
+              "max": 0.1287337,
+              "tic": 282,
+              "i": 0,
+              "actor": "fila2"
+            },
+            "mano_mm": {
+              "max": 1.2229383,
+              "tic": 282,
+              "i": 0,
+              "actor": "fila2"
+            }
+          }
+        },
+        {
+          "id": "cuaderno",
+          "duracion": 3.3,
+          "tic": 347,
+          "picos": {
+            "cabeza_g": {
+              "max": 0.0000024,
+              "tic": 347,
+              "i": 0,
+              "actor": "fila1"
+            },
+            "tronco_g": {
+              "max": 0.0000017,
+              "tic": 347,
+              "i": 0,
+              "actor": "fila0"
+            },
+            "mano_mm": {
+              "max": 0,
+              "tic": 347,
+              "i": 0,
+              "actor": "ines"
+            }
+          },
+          "transicion": {
+            "cabeza_g": {
+              "max": 0.0000024,
+              "tic": 347,
+              "i": 0,
+              "actor": "fila1"
+            },
+            "tronco_g": {
+              "max": 0.0000017,
+              "tic": 347,
+              "i": 0,
+              "actor": "fila0"
+            },
+            "mano_mm": {
+              "max": 0,
+              "tic": 347,
+              "i": 0,
+              "actor": "ines"
+            }
+          }
+        },
+        {
+          "id": null,
+          "duracion": 0.64,
+          "tic": 446,
+          "picos": {
+            "cabeza_g": {
+              "max": 4.8206301,
+              "tic": 451,
+              "i": 5,
+              "actor": "fila0"
+            },
+            "tronco_g": {
+              "max": 0.4646733,
+              "tic": 447,
+              "i": 1,
+              "actor": "fila1"
+            },
+            "mano_mm": {
+              "max": 41.8827653,
+              "tic": 451,
+              "i": 5,
+              "actor": "fila0"
+            }
+          },
+          "transicion": {
+            "cabeza_g": {
+              "max": 2.9770443,
+              "tic": 446,
+              "i": 0,
+              "actor": "fila0"
+            },
+            "tronco_g": {
+              "max": 0.4561662,
+              "tic": 446,
+              "i": 0,
+              "actor": "fila1"
+            },
+            "mano_mm": {
+              "max": 16.5361137,
+              "tic": 446,
+              "i": 0,
+              "actor": "fila0"
+            }
+          }
+        },
+        {
+          "id": "fila0",
+          "duracion": 1.14,
+          "tic": 465,
+          "picos": {
+            "cabeza_g": {
+              "max": 5.6626693,
+              "tic": 470,
+              "i": 5,
+              "actor": "fila0"
+            },
+            "tronco_g": {
+              "max": 0.467522,
+              "tic": 481,
+              "i": 16,
+              "actor": "fila0"
+            },
+            "mano_mm": {
+              "max": 34.0476973,
+              "tic": 468,
+              "i": 3,
+              "actor": "fila0"
+            }
+          },
+          "transicion": {
+            "cabeza_g": {
+              "max": 0.2136089,
+              "tic": 465,
+              "i": 0,
+              "actor": "fila2"
+            },
+            "tronco_g": {
+              "max": 0.1176333,
+              "tic": 465,
+              "i": 0,
+              "actor": "fila0"
+            },
+            "mano_mm": {
+              "max": 1.0308963,
+              "tic": 465,
+              "i": 0,
+              "actor": "fila0"
+            }
+          }
+        },
+        {
+          "id": "ines",
+          "duracion": 0.145,
+          "tic": 499,
+          "picos": {
+            "cabeza_g": {
+              "max": 6.7123673,
+              "tic": 502,
+              "i": 3,
+              "actor": "fila0"
+            },
+            "tronco_g": {
+              "max": 0.3259008,
+              "tic": 502,
+              "i": 3,
+              "actor": "ines"
+            },
+            "mano_mm": {
+              "max": 20.6089149,
+              "tic": 502,
+              "i": 3,
+              "actor": "fila0"
+            }
+          },
+          "transicion": {
+            "cabeza_g": {
+              "max": 0.1604775,
+              "tic": 499,
+              "i": 0,
+              "actor": "ines"
+            },
+            "tronco_g": {
+              "max": 0.0784478,
+              "tic": 499,
+              "i": 0,
+              "actor": "ines"
+            },
+            "mano_mm": {
+              "max": 0.9859173,
+              "tic": 499,
+              "i": 0,
+              "actor": "ines"
+            }
+          }
+        },
+        {
+          "id": null,
+          "duracion": 0.432,
+          "tic": 503,
+          "picos": {
+            "cabeza_g": {
+              "max": 8.046389,
+              "tic": 504,
+              "i": 1,
+              "actor": "fila0"
+            },
+            "tronco_g": {
+              "max": 0.4335764,
+              "tic": 509,
+              "i": 6,
+              "actor": "fila1"
+            },
+            "mano_mm": {
+              "max": 31.4882702,
+              "tic": 505,
+              "i": 2,
+              "actor": "fila0"
+            }
+          },
+          "transicion": {
+            "cabeza_g": {
+              "max": 7.8063903,
+              "tic": 503,
+              "i": 0,
+              "actor": "fila0"
+            },
+            "tronco_g": {
+              "max": 0.3363203,
+              "tic": 503,
+              "i": 0,
+              "actor": "ines"
+            },
+            "mano_mm": {
+              "max": 24.351291,
+              "tic": 503,
+              "i": 0,
+              "actor": "fila0"
+            }
+          }
+        },
+        {
+          "id": "fila0",
+          "duracion": 0.74,
+          "tic": 516,
+          "picos": {
+            "cabeza_g": {
+              "max": 8.0885218,
+              "tic": 521,
+              "i": 5,
+              "actor": "fila0"
+            },
+            "tronco_g": {
+              "max": 0.161789,
+              "tic": 537,
+              "i": 21,
+              "actor": "fila0"
+            },
+            "mano_mm": {
+              "max": 34.4286915,
+              "tic": 519,
+              "i": 3,
+              "actor": "fila0"
+            }
+          },
+          "transicion": {
+            "cabeza_g": {
+              "max": 0.2963599,
+              "tic": 516,
+              "i": 0,
+              "actor": "ines"
+            },
+            "tronco_g": {
+              "max": 0.1460246,
+              "tic": 516,
+              "i": 0,
+              "actor": "ines"
+            },
+            "mano_mm": {
+              "max": 1.1609974,
+              "tic": 516,
+              "i": 0,
+              "actor": "ines"
+            }
+          }
+        },
+        {
+          "id": null,
+          "duracion": 0.47,
+          "tic": 538,
+          "picos": {
+            "cabeza_g": {
+              "max": 6.7915829,
+              "tic": 540,
+              "i": 2,
+              "actor": "fila0"
+            },
+            "tronco_g": {
+              "max": 0.4310483,
+              "tic": 543,
+              "i": 5,
+              "actor": "fila0"
+            },
+            "mano_mm": {
+              "max": 35.4102843,
+              "tic": 544,
+              "i": 6,
+              "actor": "fila0"
+            }
+          },
+          "transicion": {
+            "cabeza_g": {
+              "max": 0.1213782,
+              "tic": 538,
+              "i": 0,
+              "actor": "fila2"
+            },
+            "tronco_g": {
+              "max": 0.2418481,
+              "tic": 538,
+              "i": 0,
+              "actor": "fila0"
+            },
+            "mano_mm": {
+              "max": 1.0360803,
+              "tic": 538,
+              "i": 0,
+              "actor": "fila0"
+            }
+          }
+        }
+      ],
+      "picos": {
+        "cabeza_g": {
+          "max": 8.0885218,
+          "tic": 521,
+          "i": 5,
+          "actor": "fila0"
+        },
+        "tronco_g": {
+          "max": 0.8919082,
+          "tic": 153,
+          "i": 7,
+          "actor": "ines"
+        },
+        "mano_mm": {
+          "max": 45.00893,
+          "tic": 287,
+          "i": 5,
+          "actor": "ines"
+        }
+      },
+      "transiciones": {
+        "cabeza_g": {
+          "max": 7.8063903,
+          "tic": 503,
+          "i": 0,
+          "actor": "fila0"
+        },
+        "tronco_g": {
+          "max": 0.4561662,
+          "tic": 446,
+          "i": 0,
+          "actor": "fila1"
+        },
+        "mano_mm": {
+          "max": 29.4228107,
+          "tic": 281,
+          "i": 0,
+          "actor": "ines"
+        }
+      }
+    },
+    "exterior": {
+      "lector": false,
+      "estables": 99,
+      "muestras": 552,
+      "turnos": [
+        {
+          "id": "fila0",
+          "duracion": 2.41,
+          "tic": 0,
+          "picos": {
+            "cabeza_g": {
+              "max": 9.8664978,
+              "tic": 5,
+              "i": 5,
+              "actor": "elvira"
+            },
+            "tronco_g": {
+              "max": 0.6834089,
+              "tic": 40,
+              "i": 40,
+              "actor": "elvira"
+            },
+            "mano_mm": {
+              "max": 48.3623018,
+              "tic": 39,
+              "i": 39,
+              "actor": "elvira"
+            }
+          }
+        },
+        {
+          "id": "ines",
+          "duracion": 2.45,
+          "tic": 72,
+          "picos": {
+            "cabeza_g": {
+              "max": 4.401211,
+              "tic": 77,
+              "i": 5,
+              "actor": "fila0"
+            },
+            "tronco_g": {
+              "max": 0.4788286,
+              "tic": 79,
+              "i": 7,
+              "actor": "elvira"
+            },
+            "mano_mm": {
+              "max": 39.8633055,
+              "tic": 79,
+              "i": 7,
+              "actor": "fila0"
+            }
+          },
+          "transicion": {
+            "cabeza_g": {
+              "max": 0.2465158,
+              "tic": 72,
+              "i": 0,
+              "actor": "fila0"
+            },
+            "tronco_g": {
+              "max": 0.1011457,
+              "tic": 72,
+              "i": 0,
+              "actor": "fila0"
+            },
+            "mano_mm": {
+              "max": 1.1863612,
+              "tic": 72,
+              "i": 0,
+              "actor": "fila0"
+            }
+          }
+        },
+        {
+          "id": "fila0",
+          "duracion": 2.2,
+          "tic": 146,
+          "picos": {
+            "cabeza_g": {
+              "max": 5.4738107,
+              "tic": 151,
+              "i": 5,
+              "actor": "fila0"
+            },
+            "tronco_g": {
+              "max": 0.8919082,
+              "tic": 153,
+              "i": 7,
+              "actor": "ines"
+            },
+            "mano_mm": {
+              "max": 50.8893436,
+              "tic": 185,
+              "i": 39,
+              "actor": "elvira"
+            }
+          },
+          "transicion": {
+            "cabeza_g": {
+              "max": 3.994536,
+              "tic": 146,
+              "i": 0,
+              "actor": "ines"
+            },
+            "tronco_g": {
+              "max": 0.0836368,
+              "tic": 146,
+              "i": 0,
+              "actor": "fila2"
+            },
+            "mano_mm": {
+              "max": 1.9622501,
+              "tic": 146,
+              "i": 0,
+              "actor": "ines"
+            }
+          }
+        },
+        {
+          "id": "fila0",
+          "duracion": 0.79,
+          "tic": 212,
+          "picos": {
+            "cabeza_g": {
+              "max": 0.8415786,
+              "tic": 235,
+              "i": 23,
+              "actor": "ines"
+            },
+            "tronco_g": {
+              "max": 0.5405925,
+              "tic": 224,
+              "i": 12,
+              "actor": "elvira"
+            },
+            "mano_mm": {
+              "max": 45.4519204,
+              "tic": 224,
+              "i": 12,
+              "actor": "elvira"
+            }
+          },
+          "transicion": {
+            "cabeza_g": {
+              "max": 0.6213461,
+              "tic": 212,
+              "i": 0,
+              "actor": "fila2"
+            },
+            "tronco_g": {
+              "max": 0.1945496,
+              "tic": 212,
+              "i": 0,
+              "actor": "fila2"
+            },
+            "mano_mm": {
+              "max": 2.4029052,
+              "tic": 212,
+              "i": 0,
+              "actor": "elvira"
+            }
+          }
+        },
+        {
+          "id": "fila1",
+          "duracion": 0.88,
+          "tic": 236,
+          "picos": {
+            "cabeza_g": {
+              "max": 4.8908489,
+              "tic": 243,
+              "i": 7,
+              "actor": "elvira"
+            },
+            "tronco_g": {
+              "max": 0.9783035,
+              "tic": 240,
+              "i": 4,
+              "actor": "elvira"
+            },
+            "mano_mm": {
+              "max": 61.0170228,
+              "tic": 241,
+              "i": 5,
+              "actor": "elvira"
+            }
+          },
+          "transicion": {
+            "cabeza_g": {
+              "max": 0.8759935,
+              "tic": 236,
+              "i": 0,
+              "actor": "ines"
+            },
+            "tronco_g": {
+              "max": 0.3987248,
+              "tic": 236,
+              "i": 0,
+              "actor": "ines"
+            },
+            "mano_mm": {
+              "max": 16.337175,
+              "tic": 236,
+              "i": 0,
+              "actor": "ines"
+            }
+          }
+        },
+        {
+          "id": "ines",
+          "duracion": 0.55,
+          "tic": 262,
+          "picos": {
+            "cabeza_g": {
+              "max": 4.4106687,
+              "tic": 269,
+              "i": 7,
+              "actor": "elvira"
+            },
+            "tronco_g": {
+              "max": 1.0906371,
+              "tic": 266,
+              "i": 4,
+              "actor": "elvira"
+            },
+            "mano_mm": {
+              "max": 70.1460625,
+              "tic": 266,
+              "i": 4,
+              "actor": "elvira"
+            }
+          },
+          "transicion": {
+            "cabeza_g": {
+              "max": 0.4107003,
+              "tic": 262,
+              "i": 0,
+              "actor": "fila1"
+            },
+            "tronco_g": {
+              "max": 0.1878026,
+              "tic": 262,
+              "i": 0,
+              "actor": "fila1"
+            },
+            "mano_mm": {
+              "max": 3.1163853,
+              "tic": 262,
+              "i": 0,
+              "actor": "elvira"
+            }
+          }
+        },
+        {
+          "id": "fila0",
+          "duracion": 0.067,
+          "tic": 279,
+          "picos": {
+            "cabeza_g": {
+              "max": 3.9489319,
+              "tic": 279,
+              "i": 0,
+              "actor": "ines"
+            },
+            "tronco_g": {
+              "max": 0.1053392,
+              "tic": 280,
+              "i": 1,
+              "actor": "fila2"
+            },
+            "mano_mm": {
+              "max": 10.6802493,
+              "tic": 280,
+              "i": 1,
+              "actor": "ines"
+            }
+          },
+          "transicion": {
+            "cabeza_g": {
+              "max": 3.9489319,
+              "tic": 279,
+              "i": 0,
+              "actor": "ines"
+            },
+            "tronco_g": {
+              "max": 0.1018754,
+              "tic": 279,
+              "i": 0,
+              "actor": "fila2"
+            },
+            "mano_mm": {
+              "max": 1.911259,
+              "tic": 279,
+              "i": 0,
+              "actor": "elvira"
+            }
+          }
+        },
+        {
+          "id": "ines",
+          "duracion": 0.033,
+          "tic": 281,
+          "picos": {
+            "cabeza_g": {
+              "max": 3.9886611,
+              "tic": 281,
+              "i": 0,
+              "actor": "ines"
+            },
+            "tronco_g": {
+              "max": 0.2527468,
+              "tic": 281,
+              "i": 0,
+              "actor": "ines"
+            },
+            "mano_mm": {
+              "max": 29.4228107,
+              "tic": 281,
+              "i": 0,
+              "actor": "ines"
+            }
+          },
+          "transicion": {
+            "cabeza_g": {
+              "max": 3.9886611,
+              "tic": 281,
+              "i": 0,
+              "actor": "ines"
+            },
+            "tronco_g": {
+              "max": 0.2527468,
+              "tic": 281,
+              "i": 0,
+              "actor": "ines"
+            },
+            "mano_mm": {
+              "max": 29.4228107,
+              "tic": 281,
+              "i": 0,
+              "actor": "ines"
+            }
+          }
+        },
+        {
+          "id": "fila0",
+          "duracion": 2.17,
+          "tic": 282,
+          "picos": {
+            "cabeza_g": {
+              "max": 7.3878882,
+              "tic": 289,
+              "i": 7,
+              "actor": "elvira"
+            },
+            "tronco_g": {
+              "max": 0.6163553,
+              "tic": 322,
+              "i": 40,
+              "actor": "elvira"
+            },
+            "mano_mm": {
+              "max": 49.567005,
+              "tic": 320,
+              "i": 38,
+              "actor": "elvira"
+            }
+          },
+          "transicion": {
+            "cabeza_g": {
+              "max": 2.5047668,
+              "tic": 282,
+              "i": 0,
+              "actor": "ines"
+            },
+            "tronco_g": {
+              "max": 0.1287337,
+              "tic": 282,
+              "i": 0,
+              "actor": "fila2"
+            },
+            "mano_mm": {
+              "max": 2.0133044,
+              "tic": 282,
+              "i": 0,
+              "actor": "elvira"
+            }
+          }
+        },
+        {
+          "id": "cuaderno",
+          "duracion": 3.3,
+          "tic": 347,
+          "picos": {
+            "cabeza_g": {
+              "max": 0.1592028,
+              "tic": 347,
+              "i": 0,
+              "actor": "fila0"
+            },
+            "tronco_g": {
+              "max": 0.0000017,
+              "tic": 347,
+              "i": 0,
+              "actor": "fila0"
+            },
+            "mano_mm": {
+              "max": 0,
+              "tic": 347,
+              "i": 0,
+              "actor": "elvira"
+            }
+          },
+          "transicion": {
+            "cabeza_g": {
+              "max": 0.1592028,
+              "tic": 347,
+              "i": 0,
+              "actor": "fila0"
+            },
+            "tronco_g": {
+              "max": 0.0000017,
+              "tic": 347,
+              "i": 0,
+              "actor": "fila0"
+            },
+            "mano_mm": {
+              "max": 0,
+              "tic": 347,
+              "i": 0,
+              "actor": "elvira"
+            }
+          }
+        },
+        {
+          "id": null,
+          "duracion": 0.64,
+          "tic": 446,
+          "picos": {
+            "cabeza_g": {
+              "max": 9.6188351,
+              "tic": 451,
+              "i": 5,
+              "actor": "elvira"
+            },
+            "tronco_g": {
+              "max": 0.4686446,
+              "tic": 447,
+              "i": 1,
+              "actor": "elvira"
+            },
+            "mano_mm": {
+              "max": 41.8827653,
+              "tic": 451,
+              "i": 5,
+              "actor": "fila0"
+            }
+          },
+          "transicion": {
+            "cabeza_g": {
+              "max": 4.2758891,
+              "tic": 446,
+              "i": 0,
+              "actor": "elvira"
+            },
+            "tronco_g": {
+              "max": 0.4561662,
+              "tic": 446,
+              "i": 0,
+              "actor": "fila1"
+            },
+            "mano_mm": {
+              "max": 16.5361137,
+              "tic": 446,
+              "i": 0,
+              "actor": "fila0"
+            }
+          }
+        },
+        {
+          "id": "fila0",
+          "duracion": 1.14,
+          "tic": 465,
+          "picos": {
+            "cabeza_g": {
+              "max": 10.3938458,
+              "tic": 469,
+              "i": 4,
+              "actor": "elvira"
+            },
+            "tronco_g": {
+              "max": 0.5514114,
+              "tic": 477,
+              "i": 12,
+              "actor": "elvira"
+            },
+            "mano_mm": {
+              "max": 42.2458377,
+              "tic": 477,
+              "i": 12,
+              "actor": "elvira"
+            }
+          },
+          "transicion": {
+            "cabeza_g": {
+              "max": 0.2136089,
+              "tic": 465,
+              "i": 0,
+              "actor": "fila2"
+            },
+            "tronco_g": {
+              "max": 0.1355454,
+              "tic": 465,
+              "i": 0,
+              "actor": "elvira"
+            },
+            "mano_mm": {
+              "max": 2.4770703,
+              "tic": 465,
+              "i": 0,
+              "actor": "elvira"
+            }
+          }
+        },
+        {
+          "id": "ines",
+          "duracion": 0.145,
+          "tic": 499,
+          "picos": {
+            "cabeza_g": {
+              "max": 6.278452,
+              "tic": 502,
+              "i": 3,
+              "actor": "fila0"
+            },
+            "tronco_g": {
+              "max": 0.9945266,
+              "tic": 502,
+              "i": 3,
+              "actor": "elvira"
+            },
+            "mano_mm": {
+              "max": 75.0913673,
+              "tic": 502,
+              "i": 3,
+              "actor": "elvira"
+            }
+          },
+          "transicion": {
+            "cabeza_g": {
+              "max": 0.1604775,
+              "tic": 499,
+              "i": 0,
+              "actor": "ines"
+            },
+            "tronco_g": {
+              "max": 0.0784478,
+              "tic": 499,
+              "i": 0,
+              "actor": "ines"
+            },
+            "mano_mm": {
+              "max": 1.9724739,
+              "tic": 499,
+              "i": 0,
+              "actor": "elvira"
+            }
+          }
+        },
+        {
+          "id": null,
+          "duracion": 0.432,
+          "tic": 503,
+          "picos": {
+            "cabeza_g": {
+              "max": 7.3307272,
+              "tic": 504,
+              "i": 1,
+              "actor": "fila0"
+            },
+            "tronco_g": {
+              "max": 0.7189651,
+              "tic": 509,
+              "i": 6,
+              "actor": "elvira"
+            },
+            "mano_mm": {
+              "max": 48.590552,
+              "tic": 509,
+              "i": 6,
+              "actor": "elvira"
+            }
+          },
+          "transicion": {
+            "cabeza_g": {
+              "max": 6.9545524,
+              "tic": 503,
+              "i": 0,
+              "actor": "fila0"
+            },
+            "tronco_g": {
+              "max": 0.3363203,
+              "tic": 503,
+              "i": 0,
+              "actor": "ines"
+            },
+            "mano_mm": {
+              "max": 24.351291,
+              "tic": 503,
+              "i": 0,
+              "actor": "fila0"
+            }
+          }
+        },
+        {
+          "id": "fila0",
+          "duracion": 0.74,
+          "tic": 516,
+          "picos": {
+            "cabeza_g": {
+              "max": 7.2626779,
+              "tic": 521,
+              "i": 5,
+              "actor": "elvira"
+            },
+            "tronco_g": {
+              "max": 0.5611262,
+              "tic": 528,
+              "i": 12,
+              "actor": "elvira"
+            },
+            "mano_mm": {
+              "max": 47.0245884,
+              "tic": 528,
+              "i": 12,
+              "actor": "elvira"
+            }
+          },
+          "transicion": {
+            "cabeza_g": {
+              "max": 0.2963599,
+              "tic": 516,
+              "i": 0,
+              "actor": "ines"
+            },
+            "tronco_g": {
+              "max": 0.1460246,
+              "tic": 516,
+              "i": 0,
+              "actor": "ines"
+            },
+            "mano_mm": {
+              "max": 2.3219184,
+              "tic": 516,
+              "i": 0,
+              "actor": "elvira"
+            }
+          }
+        },
+        {
+          "id": null,
+          "duracion": 0.47,
+          "tic": 538,
+          "picos": {
+            "cabeza_g": {
+              "max": 6.8148862,
+              "tic": 540,
+              "i": 2,
+              "actor": "elvira"
+            },
+            "tronco_g": {
+              "max": 1.0355173,
+              "tic": 544,
+              "i": 6,
+              "actor": "elvira"
+            },
+            "mano_mm": {
+              "max": 75.9659862,
+              "tic": 540,
+              "i": 2,
+              "actor": "elvira"
+            }
+          },
+          "transicion": {
+            "cabeza_g": {
+              "max": 0.1873158,
+              "tic": 538,
+              "i": 0,
+              "actor": "fila0"
+            },
+            "tronco_g": {
+              "max": 0.2418481,
+              "tic": 538,
+              "i": 0,
+              "actor": "fila0"
+            },
+            "mano_mm": {
+              "max": 2.1456073,
+              "tic": 538,
+              "i": 0,
+              "actor": "elvira"
+            }
+          }
+        }
+      ],
+      "picos": {
+        "cabeza_g": {
+          "max": 10.3938458,
+          "tic": 469,
+          "i": 4,
+          "actor": "elvira"
+        },
+        "tronco_g": {
+          "max": 1.0906371,
+          "tic": 266,
+          "i": 4,
+          "actor": "elvira"
+        },
+        "mano_mm": {
+          "max": 75.9659862,
+          "tic": 540,
+          "i": 2,
+          "actor": "elvira"
+        }
+      },
+      "transiciones": {
+        "cabeza_g": {
+          "max": 6.9545524,
+          "tic": 503,
+          "i": 0,
+          "actor": "fila0"
+        },
+        "tronco_g": {
+          "max": 0.4561662,
+          "tic": 446,
+          "i": 0,
+          "actor": "fila1"
+        },
+        "mano_mm": {
+          "max": 29.4228107,
+          "tic": 281,
+          "i": 0,
+          "actor": "ines"
+        }
+      }
+    }
+  }
+}

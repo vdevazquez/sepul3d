@@ -1,7 +1,9 @@
+import {arboleda} from './arboleda.js'
 // Posición y silueta horizontal de referencia PNOA MA julio de 2023.
 // Alzados de vegetación contrastados con LiDAR de 2025 en Pruebas/Figuras/Alzado.
 // Los turismos son modelos interpretativos sin matrícula, fabricante ni ocupantes.
 import * as T from 'three';
+import {copasLadera} from '../Arte/Subida/Ladera/ramaje.js';
 import {copasCierre} from '../Arte/Subida/Frentes/Bordes/Copas/Curva/ramaje.js';
 import lecturas from '../Arte/Geometria/objetos_pnoa.json' with {type:'json'};
 import alzados from './cotasVuelo.json' with {type:'json'};
@@ -473,6 +475,7 @@ export function flight(scene){
     const hoja=superficieHojas(),ruedas=[];
     const seto=parte(new T.Group(),'Vegetación · cierre de El Salvador · 2025',scene);
     copasCierre(T,seto,hoja,hojas,Pieza,corteza);
+    copasLadera(T,seto,hoja,hojas,Pieza,corteza);
     for(const o of lecturas) {
         if(o.conflicto)continue;
         if(o.tipo==='vehiculo')turismo(o,coches,ruedas,chapa,cristal);
@@ -490,6 +493,8 @@ export function flight(scene){
     conjunto.computeBoundingSphere();
     apoyoVisual(coches);
     const activar=(vehiculos,vegetacion)=>{coches.visible=!!vehiculos;copas.visible=seto.visible=!!vegetacion};
+    activar.vegetacion=arboleda(scene);
+    activar.vegetacion(false);
     activar.capas={coches,copas,conjunto,seto};
     activar(false,false);
     return activar;

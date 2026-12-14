@@ -1,0 +1,87 @@
+{
+ "criterio": "Mismo nodo, orden, material, orientación y representación binaria de cada triángulo previo. Se verifica la posición, normal, color y UV en sus tres vértices.",
+ "sha256_anterior": "35444173cff26a6e7cd3a9f4578e175f40747d5630e2427962bf963d3cbb15c3",
+ "sha256_actual": "dfb48e5dcaae46e859780b20003c5aeb79664282cc8e1627adb4df9515c5104a",
+ "antes": [
+  39808,
+  5
+ ],
+ "actual": [
+  42580,
+  6
+ ],
+ "miembros": {
+  "Piedra": {
+   "antes": 32336,
+   "ahora": 32816,
+   "diferencias": {
+    "POSITION": 0,
+    "NORMAL": 0,
+    "COLOR_0": 0,
+    "TEXCOORD_0": 0
+   },
+   "sha256_anteriores_inalterados": "63568b98732aa8e1ab9053061e391fc36eccf6ecc39c139e0991427bee789ada"
+  },
+  "Teja": {
+   "antes": 172,
+   "ahora": 220,
+   "diferencias": {
+    "POSITION": 0,
+    "NORMAL": 0,
+    "COLOR_0": 0,
+    "TEXCOORD_0": 0
+   },
+   "sha256_anteriores_inalterados": "46a58e2dd3b992da37cbc9ffd5ba8d2164b906a2194c39130e242f2fabea94c2"
+  },
+  "Madera": {
+   "antes": 1824,
+   "ahora": 2472,
+   "diferencias": {
+    "POSITION": 0,
+    "NORMAL": 0,
+    "COLOR_0": 0,
+    "TEXCOORD_0": 0
+   },
+   "sha256_anteriores_inalterados": "6d4629c4788bcbbd551d4b030f44f40980bc196dc6edb30861cd8e78ef0de70b"
+  },
+  "Metal": {
+   "antes": 5368,
+   "ahora": 6916,
+   "diferencias": {
+    "POSITION": 0,
+    "NORMAL": 0,
+    "COLOR_0": 0,
+    "TEXCOORD_0": 0
+   },
+   "sha256_anteriores_inalterados": "cf5ce2d0bcc3f6a3815bdf679895f1ca4aaef159e9aa03eef2d38ab8389335bf"
+  },
+  "Cristal": {
+   "antes": 108,
+   "ahora": 108,
+   "diferencias": {
+    "POSITION": 0,
+    "NORMAL": 0,
+    "COLOR_0": 0,
+    "TEXCOORD_0": 0
+   },
+   "sha256_anteriores_inalterados": "ac32728a26248ced8fd900a1084b6a340ec48ad477ef97fe2bd249574db7b72f"
+  },
+  "Mampostería clara": {
+   "antes": 0,
+   "ahora": 48
+  }
+ },
+ "nuevas": 2772,
+ "huella": {
+  "n": 8316,
+  "min_med_max_m": [
+   74.849998,
+   80.097,
+   85.890381
+  ]
+ },
+ "saliente_bajo_77_5_m": 0.16285,
+ "balcon_mas_proximo_a_0554_m": 0.11622,
+ "min_z_teja_sobre_0554_m": 84.000786,
+ "minimo_sobre_rejilla_en_vuelos_m": 2.900881
+}

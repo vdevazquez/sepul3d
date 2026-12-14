@@ -4,6 +4,8 @@
  * En planta se usan [este, norte] en metros, en Three.js [este, cota, -norte].
  */
 import * as T from 'three';
+import {apartarMula} from './apartarMula.js';
+import {cederPaso} from './cederPaso.js';
 import {apoyar} from './sombraContacto.js';
 import {persona,sueloVisual} from './figuras.js';
 import {places,dist,lerp,wall,cameraRay,nearObstacle} from './geo.js';
@@ -44,9 +46,9 @@ function obstaculos(w,carga) {
     };
     const fijos=w.fixed?.slice(4)??[];
     const gente=(w.state.activos||[]).map(k=>w.pos[k]).filter(q=>dist(q,m)<10);
-    if(!carga)for(let i=0;i<w.state.cola;i++)gente.push([25.65-.82*i,-37.4-.39*i]);
+    if(!carga)for(let i=0;i<w.state.cola;i++)gente.push(w.pos['fila'+i]);
     const coronas=gente.map(p=>sueloVisual(p)+1.78);
-    const animal=rect(m,ma,.39,1.31,.78,1.79);
+    const animal=rect(m,ma,.39,1.31,.931,1.79);
     const destino=carga?rect(places.corral,PI,.75,.568,.568,1.63):rect(places.puesto,PI,.94,.52,.52,2.18);
     const prueba=(p,r=.34,y)=>wall(p,min(.29,r),lab,y)||animal(p,r,y)||destino(p,r,y)||
         gente.some((q,i)=>dist(q,p)<.226+r&&(y===undefined||y<coronas[i]-.06))||
@@ -56,19 +58,19 @@ function obstaculos(w,carga) {
 
 // Grafo local de visibilidad. Solo propone apoyos alrededor de las dos figuras
 // móviles. Nunca modifica las cotas, la calle o los puntos de interacción.
-function trazar(A,B,obs,d,carga) {
+function trazar(A,B,obs,d,carga,ancho=false) {
     const base=carga?places.corral:places.puesto;
     const puntos=[A.p,B.p];
     for(const marco of [A,B]){
         const q=offset(marco.p,marco.a,-.43);
         puntos.push(q,offset(q,marco.a+PI*.5,.34),offset(q,marco.a-PI*.5,.34));
     }
-    const cajas=[[d.m,d.ma,.39,1.31,.78],[base,PI,carga?.75:.94,carga?.568:.52,carga?.568:.52]];
+    const cajas=[[d.m,d.ma,.39,1.31,.931],[base,PI,carga?.75:.94,carga?.568:.52,carga?.568:.52]];
     for(const [p,a,w,f,b] of cajas) {
         for(const s of [-1,1]) {
             for(const z of [-b,f]) {
                 const dir=z>0?1:-1;
-                for(const [u,v] of [[.60,.26],[.4,.51],[.04,.66]]) {
+                for(const [u,v] of (carga&&p===base?[[.808,.305],[.651,.638],[.531,.769],[.093,.79]]:(ancho&&p===base?[[.68,.35],[.53,.54],[.14,.694]]:[[.60,.26],[.4,.51],[.04,.66]]))) {
                     puntos.push(offset(offset(p,a,z+v*dir),a+PI*.5,s*(w+u)));
                 }
             }
@@ -76,7 +78,11 @@ function trazar(A,B,obs,d,carga) {
     }
     for(const q of obs.gente) {
         if(dist(A.p,q)+dist(B.p,q)>dist(A.p,B.p)+3.6)continue;
-        for(let i=0;i<6;i++)puntos.push(offset(q,PI*i/3,.88));
+        for(let i=0;i<6;i++)puntos.push(offset(q,PI*i/3,ancho?.95:.88));
+    }
+    if(ancho)for(const p of obs.gente){
+        if(dist(A.p,p)+dist(B.p,p)>dist(A.p,B.p)+3.6)continue;
+        for(let l=0;l<8;l++)puntos.push(offset(p,PI*(l+.5)/4,1.125));
     }
     const n=puntos.length;
     const coste=new Float64Array(n),pred=new Int16Array(n),cerrado=new Uint8Array(n);
@@ -87,7 +93,10 @@ function trazar(A,B,obs,d,carga) {
             const pasos=Math.ceil(dist(a,b)/.112);
             for(let i=1;i<pasos;i++){
                 const q=lerp(a,b,i/pasos);
-                if(obs.prueba(q,radio(q,margen)))return false;
+                const libre=radio(q,margen);
+                if(obs.prueba(q,libre))return false;
+                if(carga&&obs.destino(q,min(.674,libre+.248)))return false;
+                if(obs.gente.some(b=>dist(b,q)<min(ancho?.864:.663,(ancho?.395:.333)+libre)))return false;
             }
             return true;
         };
@@ -130,7 +139,7 @@ function caminar(geometria,A,B) {
     const girar=(p,a)=>{
         const prev=apoyo.at(-1).a,da=angle(a-prev);
         const n=Math.ceil((abs(da)-.42)/.92);
-        for(let i=1;i<=n;i++)agregar(p,prev+da*i/n,.206+.05*abs(da)/n);
+        for(let i=1;i<=n;i++)agregar(p,prev+da*i/n,.365+.103*abs(da)/n);
     };
     const ruta=geometria.puntos;
     for(let i=1;i<ruta.length;i++) {
@@ -138,10 +147,10 @@ function caminar(geometria,A,B) {
         if(d<.05)continue;
         const rumbo=bearing(p,q),n=Math.ceil(d/.428);
         if(i===1||abs(angle(rumbo-apoyo.at(-1).a))>1.14)girar(p,rumbo);
-        for(let j=1;j<=n;j++)agregar(lerp(p,q,j/n),rumbo,max(.20,d/n/1.49));
+        for(let j=1;j<=n;j++)agregar(lerp(p,q,j/n),rumbo,max(.496,d/n/.774));
     }
     girar(B.p,B.a);
-    agregar(B.p,B.a,.219);
+    agregar(B.p,B.a,.474);
     const duracion=apoyo.at(-1).t;
     const posicion=(i,u)=>{
         const a=apoyo[i],b=apoyo[min(i+1,apoyo.length-1)];
@@ -164,82 +173,182 @@ function caminar(geometria,A,B) {
         const estado=posicion(i,giro?curva(u):suavizar(u));
         const ca=cos(estado.a),sa=sin(estado.a);
         estado.huellas=huellas[i].map((h,k)=>{
-            const otro=huellas[i+1][k],v=curva(u),q=lerp(h.p,otro.p,v);
+            const vuelo=sat((u-.117)/.766);
+            const otro=huellas[i+1][k],v=curva(vuelo),q=lerp(h.p,otro.p,v);
             const x=q[0]-estado.p[0],n=q[1]-estado.p[1];
-            const alza=h===otro?0:sin(PI*u)**2*min(.112,.051+.067*dist(h.p,otro.p));
+            const alza=h===otro?0:sin(PI*vuelo)**2*min(.085,.044+.043*dist(h.p,otro.p));
             return [ca*x-sa*n,-sa*x-ca*n,alza,estado.a-angulo(h.a,otro.a,v)];
         });
         estado.vaiven=(i%2===0?1:-1)*sin(u*PI);
-        estado.bote=.021*sin(u*PI)**2;
+        estado.bote=(giro?.012:.024)*sin(u*PI)**2;
+        estado.tension=-.019*sin(u*PI)**2+.020*estado.vaiven;
         return estado;
     }};
 }
 
-// Elegir un contraplano lateral con visibilidad del punto de contacto. Se
-// comparan posiciones a lo largo del trayecto, incluidos los extremos.
-function encuadre(marcha,A,B,obs,aspecto,quieta,cargando,lado) {
+function encuadre(marcha,A,B,obs,aspecto,quieta,cargando,lado,d) {
     const distancia=max(2.40,1.39/max(.35,aspecto));
     const objetivo=(pose,alcance)=>offset(pose.p,pose.a,.52*alcance);
-    const faseCamara=f=>curva(cargando?f:(f-.39)/.61);
-    const poste=[places.puesto[0]-lado*.831,places.puesto[1]+.416];
-    const muestras=Array.from({length:17},(_,i)=>{
-        const f=i/16,q=marcha.muestreo(marcha.duracion*f);
-        const r=i===0?A.fondo:i===16?B.fondo:.385;
-        const p=objetivo(q,r),saco=offset(q.p,q.a,r);
-        return {q,p,saco,h:sueloVisual(q.p)+.993,f};
-    });
-    let coste=Infinity,mejor;
-    for(let i=0;i<24;i++) {
-        const a=i*PI/12;
-        for(const giro of quieta?[0]:[0,-PI/4,PI/4,-PI*.5,PI*.5,-PI*.75,PI*.75]){
-            let precio=abs(giro)*1.6;
-            for(let j=0;j<muestras.length;j++){
-                const {q,p,h,f,saco}=muestras[j],dir=a+giro*faseCamara(f),e=offset(p,dir,distancia),z=h+.96;
-                const limite=j===0||j===16;
-                const peso=limite?6:1;
-                const lateral=abs(sin(dir-q.a)),frente=cos(dir-q.a);
-                precio+=peso*(1-lateral+.31*max(0,-frente));
-                // El carro se abre por los costados. El eje de la cámara entra
-                // entre los montantes desde el lado contrario al saco.
-                if(cargando&&j===0)precio+=120*abs(angle(dir-(A.a+PI-lado*.71)));
-                if(!cargando&&j===16)precio+=(quieta?12:85)*abs(angle(dir-(PI+lado*.55)));
-                if(!cargando&&f>.69){
-                    const dx=e[0]-saco[0],dy=e[1]-saco[1];
-                    const u=sat(((poste[0]-saco[0])*dx+(poste[1]-saco[1])*dy)/(dx*dx+dy*dy));
-                    const sep=hypot(poste[0]-saco[0]-u*dx,poste[1]-saco[1]-u*dy);
-                    precio+=max(0,.154-sep)*277;
+    const tramos=[],fijos=[],puesto=places.puesto,carro=places.corral;
+    const poner=(p,z,r,base=-Infinity)=>fijos.push({p,z,r,base});
+    for(let i=0;i<obs.gente.length;i++)poner(obs.gente[i],obs.coronas[i],.24);
+    const piso=sueloVisual(d.m),local=(x,z)=>offset(offset(d.m,d.ma,z),d.ma+PI*.5,x);
+    for(const z of [-.54,-.22,.13,.42])poner(local(0,z),piso+1.495,.391);
+    poner(local(0,.655),piso+1.615,.238);
+    poner(local(0,.964),piso+1.69,.184,piso+1.081);
+    poner(local(0,1.172),piso+1.464,.161,piso+1.055);
+    poner(local(0,.872),piso+1.899,.181,piso+1.539);
+    const otro=lado<0?'S2':'S1';
+    if(d.s.sacos[otro]==='mula')for(const z of [-.105,.193])poner(local(-lado*.441,z),piso+1.561,.159,piso+.99);
+    const mesa=sueloVisual(puesto),tabla=sueloVisual(carro);
+    for(const s of [-1,1]){
+        poner([puesto[0]+s*.30,puesto[1]+.451],mesa+2.142,.067);
+        for(const z of [-.47,.47])poner([carro[0]+s*.687,carro[1]+z],tabla+1.488,.066);
+        for(const z of [-.213,.21])poner([carro[0]+s*.689,carro[1]+z],tabla+1.424,.112,tabla+1.299);
+    }
+    if(d.s.sacos[otro]==='corral')poner([carro[0]+lado*.257,carro[1]-.26],tabla+1.148,.174);
+    const n=max(25,Math.ceil(marcha.duracion*7));
+    for(let j=0;j<=n;j++){
+        const f=j/n,q=marcha.muestreo(marcha.duracion*f);
+        const punta=j===0||j===n;
+        const r=j===0?A.fondo:j===n?B.fondo:.399;
+        const alto=!cargando?fase(f*marcha.duracion,marcha.duracion-1.61,marcha.duracion-.827):0;
+        const p=objetivo(q,r),s=offset(q.p,q.a,r);
+        const b=sueloVisual(q.p),h=b+.993;
+        const z=punta?(j===0&&cargando?tabla+.914:j===n&&!cargando?mesa+1.16:piso+1.228):
+            b+1.072+.229*alto;
+        const puntos=[];
+        for(const {p:o,r:radio,z:y,base} of fijos){
+            const x=o[0]-s[0],norte=o[1]-s[1];
+            if(x*x+norte*norte>(distancia+.79)**2||y<z-.1)continue;
+            puntos.push({x,y:norte,z:y,base,radio});
+        }
+        tramos.push({p,s,h,z,puntos,seno:sin(q.a),coseno:cos(q.a),f:curva(f),k:punta?4:1});
+    }
+    // Proyección de las distancias a los cuerpos, animal y soportes del puesto
+    // en el segmento saco-lente. Un ligero margen contempla el vaivén del pie.
+    const opciones=[],giro=min(.514,marcha.duracion*.115);
+    const alturas=quieta?[1.43,1.74,2.046]:[.86,1.04,1.26,1.48,1.73];
+    const barrido=quieta?[0,-giro,giro]:[0,-.52,.52,-1.04,1.04,-1.57,1.57,-2.09,2.09,-2.46,2.46].filter(g=>1.5*abs(g)<1.07*marcha.duracion);
+    for(const g of barrido){
+        for(const q of tramos){
+            q.avance=sin(g*q.f);
+            q.fondo=cos(g*q.f);
+        }
+        for(let i=0;i<40;i++){
+            const a=i*PI/20,sa=sin(a),ca=cos(a);
+            const costes=alturas.map(alza=>quieta?.45*abs(g)+.5*abs(alza-1.46):.21*abs(g)+2.5*abs(alza-.98));
+            for(const q of tramos){
+                const sx=sa*q.fondo+ca*q.avance,sy=ca*q.fondo-sa*q.avance;
+                const f=sx*q.seno+sy*q.coseno,lateral=abs(sx*q.coseno-sy*q.seno);
+                // Nunca elegir que el centro del pecho barra el punto de mira.
+                // La cara y el jubón ocupan más ancho al inclinarse.
+                let t=.019*(1-lateral)+max(0,-f-.82)*56;
+                // El costado del carro sube con la rueda. Mirando por la otra
+                // carga se pierde la primera palancada incluso si se ve al actor.
+                if(cargando&&q.f===0){
+                    const abierto=sx*lado,oblicuo=sy*q.coseno+sx*q.seno;
+                    // Desde la diagonal exterior el travesaño también queda
+                    // entre el objetivo y la boca del saco al tomarlo.
+                    t+=quieta?max(0,abierto-.62)*3.2:
+                        max(0,abierto-.54)*3.2+max(0,oblicuo+.35)*4+
+                        max(0,-abierto-.44)*max(0,oblicuo+.18)*35;
                 }
-                // Una persona de la cola puede quedar entre el objetivo y el
-                // saco durante la marcha. Valorarla aparte del volumen de mesa.
-                for(let l=0;l<obs.gente.length;l++) {
-                    const otro=obs.gente[l];
-                    if(dist(otro,p)>distancia+.40)continue;
-                    const dx=e[0]-p[0],dy=e[1]-p[1];
-                    const u=sat(((otro[0]-p[0])*dx+(otro[1]-p[1])*dy)/(dx*dx+dy*dy));
-                    const z0=obs.coronas[l];
-                    if(h+.25+.71*u>z0+.05)continue;
-                    const separacion=hypot(otro[0]-p[0]-u*dx,otro[1]-p[1]-u*dy);
-                    precio+=(limite?2:1)*min(25,max(0,(.58-separacion)*62));
+                if(q.k>1)t+=.27*(1-lateral)+.16*max(0,-f);
+                const x=q.p[0]+sx*distancia-q.s[0],y=q.p[1]+sy*distancia-q.s[1];
+                const l=1/(x*x+y*y),raiz=Math.sqrt(l);
+                for(const o of q.puntos){
+                    const u=(o.x*x+o.y*y)*l;
+                    if(u<.015||u>1.05)continue;
+                    const hueco=o.radio+.107-abs(o.x*y-o.y*x)*raiz;
+                    if(hueco<=0)continue;
+                    for(let k=0;k<alturas.length;k++){
+                        const altura=q.z+(q.h+alturas[k]-q.z)*u;
+                        const e=min(hueco,o.z+.103-altura,altura-o.base+.103);
+                        if(e>0)costes[k]+=e*e*43*q.k;
+                    }
                 }
-                if(obs.prueba(e,.16,z))precio+=peso*10;
-                if(cameraRay(p,h,e,z,obs.lab,obs.fijos)<.997)precio+=peso*14;
-                for(let k=1;k<=8;k++) {
-                    const u=k/9,v=lerp(saco,e,u);
-                    if(obs.prueba(v,.068,mezcla(h+.1,z,u))||dist(q.p,v)<.197) {precio+=peso*3;break}
+                for(let k=0;k<alturas.length;k++){
+                    if(!cargando&&abs(q.s[0]+x-puesto[0])<1.005&&abs(q.s[1]+y-puesto[1])<.648&&q.h+alturas[k]<mesa+2.40)costes[k]+=10;
+                    const u=((cargando?tabla+1.581:mesa+2.02)-q.z)/(q.h+alturas[k]-q.z);
+                    const origen=cargando?carro:puesto;
+                    // Incluir el faldón del toldo y el radio del saco en los bordes.
+                    const cubierto=u>0&&u<1&&abs(q.s[0]+x*u-origen[0])<(cargando?.751:quieta?1.16:.977)&&
+                        abs(q.s[1]+y*u-origen[1])<(cargando?.092:quieta?.715:.565);
+                    costes[k]+=(t+(cubierto?(cargando?2:quieta?26:4):0))*q.k;
                 }
-                if(precio>=coste)break;
             }
-            if(precio<coste){coste=precio;mejor=[a,giro]}
+            for(let k=0;k<alturas.length;k++)opciones.push({a,g,alza:alturas[k],mal:costes[k]});
         }
     }
-    const [a,giro]=mejor;
-    return (cam,estado,f,r)=>{
+    opciones.sort((a,b)=>a.mal-b.mal);
+    // Buscar primero una lente que no necesite acercarse para esquivar la
+    // piedra. Si una esquina corta el segmento, ensayarla antes que el resto
+    // al evaluar las demás alternativas, sin descartar el costado contrario.
+    const comprobacion=[tramos[n],tramos[0]];
+    for(let i=1;i<22;i++)comprobacion.push(tramos[Math.round(n*i/22)]);
+    let elegido=opciones[0],precio=Infinity,critica;
+    for(const o of opciones){
+        let coste=o.mal;
+        if(coste>=precio)break;
+        const previa=critica;
+        for(let i=previa?-1:0;i<comprobacion.length;i++){
+            const q=i<0?previa:comprobacion[i];
+            if(i>=0&&q===previa)continue;
+            const p=offset(q.p,o.a+o.g*q.f,distancia);
+            const u=cameraRay(q.p,q.h,p,q.h+o.alza,obs.lab,obs.fijos);
+            if(u<1){
+                coste+=350+874*(1-u);
+                critica=q;
+                if(coste>=precio)break;
+            }
+        }
+        if(coste<precio){elegido=o;precio=coste}
+    }
+    const {a,g,alza}=elegido;
+    const filmar=(cam,estado,f,r)=>{
         const p=objetivo(estado,r),y=sueloVisual(estado.p)+.993;
-        const ideal=offset(p,a+giro*faseCamara(f),distancia);
-        const t=cameraRay(p,y,ideal,y+.96,obs.lab,obs.fijos);
-        cam.position.copy(mundo(lerp(p,ideal,t),y+.96*t));
+        const ideal=offset(p,a+g*curva(f),distancia);
+        const t=cameraRay(p,y,ideal,y+alza,obs.lab,obs.fijos);
+        cam.position.copy(mundo(lerp(p,ideal,t),y+alza*t));
         cam.lookAt(mundo(p,y));cam.updateMatrixWorld(true);
     };
+    filmar.info={a,g,alza,precio};return filmar;
+}
+
+// Plano inmóvil de la maniobra previa. La cámara comprueba los dos extremos
+// del recorrido y la línea a la cabeza. No presupone un lado libre de calle.
+function abrirPlano(inicial,paso,obs,aspecto){
+    const {m,ma,lab}=inicial;
+    const q=paso.destino,c=offset(lerp(m,q,.5),ma,.178);
+    const y=sueloVisual(c)+1.085;
+    const l=max(3.43,2.25/max(.36,aspecto));
+    const puntos=[];
+    for(const a of [m,q]){
+        puntos.push([a,sueloVisual(a)+1.04],[offset(a,ma,1.08),sueloVisual(a)+1.73],
+            [offset(a,ma,-.63),sueloVisual(a)+1.18]);
+    }
+    let costo=Infinity,e;
+    for(let i=0;i<24;i++){
+        const dir=ma+PI*i/12;
+        const ideal=offset(c,dir,l);
+        const t=cameraRay(c,y,ideal,y+1.246,lab,obs.fijos);
+        const pos=lerp(c,ideal,t),h=y+1.246*t;
+        let s=abs(cos(dir-ma))+.7*abs(angle(dir-(inicial.yaw+PI)))+160*(1-t);
+        if(wall(pos,.19,lab,h))s+=200;
+        for(const [p,z] of puntos){
+            if(cameraRay(p,z,pos,h,lab,obs.fijos)<.99)s+=18;
+            for(let u=.16;u<1;u+=.12){
+                const k=lerp(p,pos,u);
+                if(obs.destino(k,.14,mezcla(z,h,u))||obs.gente.some(r=>dist(r,k)<.28)){
+                    s+=3;break;
+                }
+            }
+        }
+        if(s<costo){e=mundo(pos,h);costo=s}
+    }
+    const meta=mundo(c,y);
+    return cam=>{cam.position.copy(e);cam.lookAt(meta);cam.updateMatrixWorld(true)};
 }
 
 /** Llamar a actualizar(t) después de colocar los actores y antes de renderizar.
@@ -248,7 +357,8 @@ function encuadre(marcha,A,B,obs,aspecto,quieta,cargando,lado) {
 export function iniciarPorte(stage,world,idSaco,cargando) {
     const numero=Number(String(idSaco).replace(/^S/i,''));
     if(numero!==1&&numero!==2)throw new Error('El porte requiere S1 o S2');
-    const {scene,cam,nodes,shadows,labels}=stage,d=world.data,k='S'+numero;
+    const {scene,cam,nodes,shadows,labels}=stage,inicial=world.data,k='S'+numero;
+    let d=inicial;
     const lado=numero===1?-1:1,base=cargando?'corral':'puesto',titulo='Saco '+numero;
     const instantanea={...d.s.sacos};
     const animal=nodes.mula,mesa=nodes[base],punto=places[base];
@@ -256,23 +366,24 @@ export function iniciarPorte(stage,world,idSaco,cargando) {
     const originalB=(cargando?animal:mesa).getObjectByName(titulo);
     const originalMula=animal.getObjectByName(titulo);
     const pesos=['S1','S2'].map(n=>Number(instantanea[n]==='mula'));
-    const gMula=suelo(d.m,d.ma),gBase=suelo(punto,PI);
+    const gBase=suelo(punto,PI);
     // Stage actualiza la guiñada sobre los ángulos de Euler existentes. Guardar
     // los tres, pues al descomponer un cuaternión con 180° de guiñada cambian
     // los otros dos y la siguiente actualización puede invertir el puesto.
     const estadoObjeto=o=>({p:o.position.clone(),r:o.rotation.clone(),visible:o.visible});
     const restaurar=(o,e)=>{o.position.copy(e.p);o.rotation.copy(e.r);o.visible=e.visible};
-    const anteriores=[cam,mesa,animal,originalA,originalB,nodes.elvira,shadows?.elvira,stage.marker,...(stage.cord??[])].filter(Boolean).map(o=>[o,estadoObjeto(o)]);
+    const anteriores=[cam,mesa,animal,originalA,originalB,nodes.elvira,shadows?.elvira,shadows?.mula,stage.marker,...(stage.cord??[])].filter(Boolean).map(o=>[o,estadoObjeto(o)]);
     const etiquetas=Object.values(labels??{}).map(l=>[l,l.hidden]);
     const abiertos=d.s.intrusion||d.s.permiso||d.s.pacto||d.s.reparacionTardia;
     const dibujarBase=()=>{
         raiz(mesa,punto,PI);
         mesa.userData.animate(d.t,0,cargando?Object.values(instantanea).filter(x=>x==='corral').length:world.state.pan,abiertos,gBase,instantanea);
     };
-    const dibujarAnimal=(delta,peso)=>{
-        raiz(animal,d.m,d.ma);
+    const dibujarAnimal=(delta,peso,p=d.m,paso)=>{
+        const gMula=suelo(p,d.ma);
+        raiz(animal,p,d.ma);
         pesos[numero-1]=peso;
-        animal.userData.animate(d.t+delta,0,world.state.carga,d.s.ramal,gMula,instantanea,pesos);
+        animal.userData.animate(d.t+delta,0,world.state.carga,d.s.ramal,gMula,instantanea,pesos,paso);
     };
     const actor=persona('elvira');
     actor.name='Elvira · porte';
@@ -284,34 +395,57 @@ export function iniciarPorte(stage,world,idSaco,cargando) {
     if(sombra){sombra.geometry=sombra.geometry.clone();scene.add(sombra)}
     scene.add(actor,saco);
     dibujarBase();dibujarAnimal(0,cargando?0:1);
-    const obs=obstaculos(world,cargando);
-    const soporte=(o,a,r)=>({p:offset(pt(o.getWorldPosition(V())),a,-r),a,fondo:r});
-    const perpendicular=d.ma-lado*PI/2;
-    let asiento=soporte(originalMula,perpendicular,.488);
-    // Si hay poco espacio en el costado elegido, entrar en diagonal o acercar
-    // las botas a la albarda antes de valorar el recorrido alrededor del animal.
-    if(obs.prueba(asiento.p,.25)){
-        buscar: for(const margen of [.267,.241,.216])for(const ang of [0,.28,-.28,.51,-.51,.75,-.75]){
-            for(const r of [.478,.432,.39,.538]){
-                const opcion=soporte(originalMula,perpendicular+ang,r);
-                if(!obs.prueba(opcion.p,margen)){
-                    asiento=opcion;
-                    break buscar;
+    const colocar=p=>{
+        d=p===inicial.m?inicial:{...inicial,m:p};
+        dibujarAnimal(0,cargando?0:1);
+        const obs=obstaculos({data:d,fixed:world.fixed,pos:world.pos,state:world.state},cargando);
+        const soporte=(o,a,r)=>({p:offset(pt(o.getWorldPosition(V())),a,-r),a,fondo:r});
+        const perpendicular=d.ma-lado*PI/2;
+        let asiento=soporte(originalMula,perpendicular,.488);
+        // Si hay poco espacio en el costado elegido, entrar en diagonal o acercar
+        // las botas a la albarda antes de valorar el recorrido alrededor del animal.
+        if(obs.prueba(asiento.p,.25)){
+            buscar: for(const margen of [.267,.241,.216])for(const ang of [0,.28,-.28,.51,-.51,.75,-.75]){
+                for(const r of [.478,.432,.39,.538]){
+                    const opcion=soporte(originalMula,perpendicular+ang,r);
+                    if(!obs.prueba(opcion.p,margen)){
+                        asiento=opcion;
+                        break buscar;
+                    }
                 }
             }
         }
-    }
-    const sobreMesa=mesa.getObjectByName(titulo);
-    let mesaPie;
-    if(cargando){
-        const frente=soporte(sobreMesa,0,.858),detras=soporte(sobreMesa,PI,.858);
-        mesaPie=obs.prueba(frente.p,.215)&&!obs.prueba(detras.p,.215)?detras:frente;
-    }else{
-        mesaPie=soporte(sobreMesa,lado*PI/2,.559);
-    }
-    const [A,B]=cargando?[mesaPie,asiento]:[asiento,mesaPie];
-    const geometria=trazar(A,B,obs,d,cargando), marcha=caminar(geometria,A,B);
-    const rodada=encuadre(marcha,A,B,obs,cam.aspect,stage.opt?.gentle,cargando,lado);
+        const sobreMesa=mesa.getObjectByName(titulo);
+        let mesaPie;
+        if(cargando){
+            const frente=soporte(sobreMesa,0,.858),detras=soporte(sobreMesa,PI,.858);
+            mesaPie=obs.prueba(frente.p,.215)&&!obs.prueba(detras.p,.215)?detras:frente;
+        }else{
+            mesaPie=soporte(sobreMesa,lado*PI/2,.559);
+        }
+        const [A,B]=cargando?[mesaPie,asiento]:[asiento,mesaPie];
+        let geometria=trazar(A,B,obs,d,cargando);
+        if(!cargando&&geometria.margen<.46){
+            const marcha=caminar(geometria,A,B);
+            if(!cederPaso(stage,world,marcha,1.87,3.59+marcha.duracion)||geometria.puntos.some(p=>obs.gente.some(b=>b!==world.pos.fila0&&dist(b,p)<.77))){
+                const ancha=trazar(A,B,obs,d,false,true);
+                if(ancha.margen)geometria=ancha;
+            }
+        }
+        return {obs,A,B,geometria};
+    };
+    const plan=colocar(inicial.m);
+    const libre=c=>cargando?c.B.fondo===.488&&!c.obs.prueba(c.B.p,.246)&&abs(sueloVisual(c.B.p)-sueloVisual(d.m))<.293:c.A.fondo===.488&&abs(sueloVisual(c.A.p)-sueloVisual(d.m))<.293&&dist(c.B.p,d.m)>1.49&&
+        c.obs.gente.every(p=>dist(p,c.A.p)>.76);
+    const estrecho=(cargando&&dist(inicial.m,punto)<2.06)||plan.geometria.margen<.328||!libre(plan);
+    const apartado=(!plan.geometria.margen||estrecho)?apartarMula(world,cargando,lado,q=>{
+        const c=colocar(q);
+        return c.geometria.margen>=.328&&libre(c)?c:null;
+    }):null;
+    // Si la calle no permite el paso, conservar la situación del guardado.
+    const {A,B,obs,geometria}=apartado?.ajuste??(d===inicial?plan:colocar(inicial.m));
+    const marcha=caminar(geometria,A,B);
+    const rodada=encuadre(marcha,A,B,obs,cam.aspect,stage.opt?.gentle,cargando,lado,d);
     const pasajeros=[];
     for(const k of ['paso0','paso1']) {
         if(!nodes[k]?.visible)continue;
@@ -323,25 +457,56 @@ export function iniciarPorte(stage,world,idSaco,cargando) {
             break;
         }
     }
-    const toma=.53,salida=1.36,llegada=salida+marcha.duracion,deja=llegada+.83,duracion=deja+.63;
+    const toma=.69,levantar=.932,salida=1.87,llegada=salida+marcha.duracion,deja=llegada+.97,duracion=deja+.75;
     let liberado=false;
     const objetivos=[V(),V()];
     const rayo=new T.Raycaster(),puntoPalma=V(),desde=V(),hacia=V();
-    const marcas={toma,salida,llegada,deja,pisadas:marcha.pisadas.map(t=>t+salida)};
-    const inspeccion={actor,saco,objetivos,marcas,ruta:geometria.puntos,margen:geometria.margen};
+    const marcas={toma,levantar,salida,llegada,deja,pisadas:marcha.pisadas.map((t,i,v)=>t+salida-.117*(t-(v[i-1]??0)))};
+    const cesion=cargando?null:cederPaso(stage,world,marcha,salida,duracion);
+    const planoPrevio=apartado&&abrirPlano(inicial,apartado,obs,cam.aspect);
+    const preparar=apartado?.duracion??0;
+    if(apartado){
+        marcas.cascos=[];
+        for(let i=0;i<apartado.trancos;i++)for(const f of [.33,.665,1]){
+            // Inversa de u²(3−2u). Dos cascos apoyan casi juntos en el medio.
+            const u=(i+f)/apartado.trancos;
+            marcas.cascos.push(-preparar*(.5+sin(Math.asin(1-2*u)/3)));
+        }
+    }
+    const inspeccion={camara:rodada.info,apartado,cesion,actor,saco,objetivos,marcas,ruta:geometria.puntos,margen:geometria.margen};
     function actualizar(t) {
         if(liberado)return;
+        if(apartado&&t<0){
+            const u=curva(1+t/preparar),pos=lerp(inicial.m,d.m,u);
+            if(stage.marker)stage.marker.visible=false;
+            for(const l of Object.values(labels??{}))l.hidden=true;
+            for(const n of stage.cord??[])n.visible=false;
+            for(const n of pasajeros)n.visible=false;
+            if(sombra)sombra.visible=false;
+            actor.visible=saco.visible=false;
+            mesa.visible=animal.visible=true;
+            dibujarBase();dibujarAnimal(t,cargando?0:1,pos,{x:apartado.x,z:apartado.z,u});
+            if(shadows?.mula)apoyar(shadows.mula,animal,suelo(pos,d.ma));
+            planoPrevio(cam);return;
+        }
+        actor.visible=saco.visible=true;
         t=max(0,min(duracion,t));
-        const u=fase(t,toma,salida), v=fase(t,llegada,deja);
+        const u=fase(t,levantar,salida), v=fase(t,llegada,deja);
         const cerrar=fase(t,.06,toma)*(1-fase(t,deja+.044,duracion-.03));
-        const avance=sat((t-salida)/marcha.duracion);
         const pose=marcha.muestreo(t-salida);
-        const peso=cargando?fase(t,deja-.227,deja+.065):1-fase(t,toma,toma+.17);
-        const aire=u-v, sostener=fase(t,toma,toma+.25)*(1-fase(t,deja-.18,deja+.047));
+        cesion?.mostrar(t);
+        const peso=cargando?fase(t,deja-.227,deja+.065):1-fase(t,levantar,levantar+.17);
+        const aire=u-v, sostener=fase(t,toma-.026,toma+.108)*(1-fase(t,deja-.18,deja+.047));
         const recoge=fase(t,0,toma-.04)*(1-u), deposita=v*(1-fase(t,deja+.12,duracion));
         const baja=cargando?recoge:0, alto=cargando?deposita:recoge,media=cargando?0:deposita;
-        const flexion=.153*baja+.058*media+.031*alto+.042*sostener-pose.bote;
-        const inclina=.054+.757*baja+.265*media+.12*alto+.035*sostener;
+        // La cadera inicia el alzado. La presa apoya unos milímetros más
+        // mientras los dedos aseguran la arpillera y el torso toma tensión.
+        const empuje=fase(t,levantar-.107,levantar)*(1-fase(t,levantar+.093,levantar+.347));
+        const flexion=.153*baja+0.021*media+.031*alto+.042*sostener-pose.bote-.0056*empuje;
+        const inclina=.054+.757*baja+0.175*media+.12*alto+.035*sostener+
+            aire*(.013+pose.tension+.009*sin(2.03*t)
+                -.045*fase(t,levantar+.218,salida)*(1-fase(t,salida,salida+.557))
+                -.027*(cargando?0:fase(t,llegada-1.42,llegada-.55)));
         const terreno=suelo(pose.p,pose.a);
         raiz(actor,pose.p,pose.a);
         nodes.elvira.visible=false;
@@ -353,15 +518,20 @@ export function iniciarPorte(stage,world,idSaco,cargando) {
         dibujarBase();
         dibujarAnimal(.47*sin(PI*t/duracion),peso);
         mesa.visible=animal.visible=true;
+        // E puede detener a la mula a mitad de una zancada. Sustituir siempre
+        // las cuatro huellas de marcha por las de los cascos recién apoyados.
+        if(shadows?.mula)apoyar(shadows.mula,animal,suelo(d.m,d.ma));
         originalA.visible=originalB.visible=false;
         const ancla=aspecto(t<salida?originalA:originalB);
-        const posicion=offset(pose.p,pose.a,.392);
-        const sobreTablero=cargando?0:fase(t,llegada-1.42,llegada-.6);
-        const porte=mundo(posicion,actor.position.y+.832+pose.bote+.004*sin(10*t)+.175*sobreTablero);
+        // Desde el último paso de aproximación, separar el saco del
+        // pecho y alzarlo lo suficiente para dejar libre el canto de la mesa.
+        const sobreTablero=cargando?0:fase(t,llegada-1.61,llegada-.827);
+        const posicion=offset(pose.p,pose.a,.399+.022*sobreTablero);
+        const porte=mundo(posicion,actor.position.y+.832+pose.bote+.004*sin(10*t)+.229*sobreTablero);
         const lateral=offset(posicion,pose.a+PI*.5,.019*pose.vaiven);
         porte.x=lateral[0];porte.z=-lateral[1];
         const or=Q().setFromAxisAngle(Y,PI-pose.a).multiply(Q().setFromEuler(new T.Euler(-.066,.018*pose.vaiven,.036*pose.vaiven)));
-        const desliza=t<salida?fase(t,toma+.175,salida):1-fase(t,llegada,deja-.19);
+        const desliza=t<salida?fase(t,levantar+.183,salida):1-fase(t,llegada,deja-.19);
         saco.position.lerpVectors(ancla.p,porte,desliza);
         saco.position.y=mezcla(ancla.p.y,porte.y,aire)+.162*sin(PI*aire);
         saco.quaternion.slerpQuaternions(ancla.q,or,desliza);
@@ -377,10 +547,20 @@ export function iniciarPorte(stage,world,idSaco,cargando) {
             const s=i*2-1;
             objetivos[i].copy(saco.position).addScaledVector(eje,(.19+s*.036)*saco.scale.y).addScaledVector(derecha,(radio+.039)*s);
         }
+        if(!cargando&&t>deja){
+            // Abrir los dedos sobre la tabla antes de bajar los brazos.
+            const soltar=sin(PI*cerrar);
+            for(const q of objetivos){
+               q.y+=0.175*soltar;
+               q.x-=0.065*sin(pose.a)*soltar;
+               q.z+=0.065*cos(pose.a)*soltar;
+            }
+        }
         const desnivel=min(.49,max(0,actor.position.y+.925-min(objetivos[0].y,objetivos[1].y)))*(cargando?v:1-u)*cerrar;
-        const gesto={tiempo:t,suelo:terreno,huellas:pose.huellas,objetivos,cerrar,
-            flexion:flexion+.641*desnivel,inclina:inclina+1.12*desnivel,
-            vaiven:pose.vaiven,mirada:-.105*cerrar+.05*aire};
+        const gesto={tiempo:t,desdeCarro:cargando&&t<salida,suelo:terreno,huellas:pose.huellas,objetivos,cerrar,
+            flexion:flexion+.641*desnivel,inclina:inclina+1.12*desnivel,contrapeso:.033*baja,
+            vaiven:pose.vaiven,mirada:-.105*cerrar+.05*aire
+                -.071*aire*fase(t,llegada-1.42,llegada-.55)+.016*aire*pose.vaiven};
         saco.updateMatrixWorld(true);
         for(let pase=0;pase<3;pase++){
             actor.userData.porte(gesto);
@@ -407,19 +587,21 @@ export function iniciarPorte(stage,world,idSaco,cargando) {
             if(!cambio)break;
         }
         if(sombra)apoyar(sombra,actor,terreno);
-        rodada(cam,pose,avance,mezcla(t<salida?A.fondo:B.fondo,.392,desliza));
+        rodada(cam,pose,max(0,(t-salida)/marcha.duracion),mezcla(t<salida?A.fondo:B.fondo,.392,desliza));
         inspeccion.cerrar=cerrar;inspeccion.peso=peso;
     }
     function liberar(){
         if(liberado)return;
         liberado=true;
+        cesion?.mostrar(0);
         actor.removeFromParent();saco.removeFromParent();
         actor.traverse(o=>{if(o.isMesh)o.geometry.dispose()});
         if(sombra){sombra.removeFromParent();sombra.geometry.dispose()}
-        dibujarBase();dibujarAnimal(0,cargando?0:1);
+        dibujarBase();dibujarAnimal(0,cargando?0:1,inicial.m);
+        if(shadows?.mula)apoyar(shadows.mula,animal,suelo(inicial.m,inicial.ma));
         for(const [o,e] of anteriores)restaurar(o,e);
         for(const [l,hidden] of etiquetas)l.hidden=hidden;
         cam.updateMatrixWorld(true);
     }
-    return {duracion,actualizar,liberar,inspeccion};
+    return {duracion,preparar,actualizar,liberar,inspeccion};
 }

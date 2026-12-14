@@ -1,10 +1,12 @@
-# Cómo se probó Los dos sacos
+# Cómo se probó Los dos sacos en el hito 05
+
+La [visita libre y las pruebas del hito 06](Villa.md) tienen su propio registro. Los resultados que siguen corresponden a la [revisión 05](https://github.com/vdevazquez/sepul3d/tree/74e47cbfce227f9ff6b97aae701e9efa92e003ba). Para reproducirlos usa esa revisión del código y de los recursos.
 
 Las capturas de juego y las mediciones de pantalla corresponden al prototipo Three.js. Se enviaron entradas al controlador y a la interfaz en Chromium. Los recorridos guiados sirven para repetir encuadres. Las simulaciones sin imagen cubren órdenes de visita, horarios, errores y persistencia. El control de C++ se ejecutó en Linux sin Unreal. Falta una sesión observada con jugadores y vecinos de Sepúlveda.
 
 ## Qué abrir y qué intentar
 
-Descarga [el jugable del hito 05](../Jugar/Sepulveda.zip), extráelo y abre `Jugar.html`. Se puede empezar andando. Guarda una copia desde H antes de importar una partida de ensayo. La importación sustituye el autoguardado del navegador. Guarda también un JSON en disco si quieres trasladarla a otra carpeta, perfil o equipo.
+Descarga [el jugable del hito 05](https://github.com/vdevazquez/sepul3d/blob/74e47cbfce227f9ff6b97aae701e9efa92e003ba/Jugar/Sepulveda.zip), extráelo y abre `Jugar.html`. Se puede empezar andando. Guarda una copia desde H antes de importar una partida de ensayo. La importación sustituye el autoguardado del navegador. Guarda también un JSON en disco si quieres trasladarla a otra carpeta, perfil o equipo.
 
 | Prueba en una partida limpia | Resultado observado y cómo comprobarlo |
 |---|---|

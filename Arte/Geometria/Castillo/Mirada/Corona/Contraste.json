@@ -1,0 +1,2286 @@
+{
+ "variante": "E",
+ "archivos": {
+  "Castillo_G.glb": "9c926dcf2110e9f785a242827404c812ed8234838b48b14817bbc726d9a1f93a",
+  "Reloj_E.glb": "cb25a4748c4d515612a0b9087d51355eefce499c6d62cd7104c7d6cb04024e23",
+  "Proyeccion.json": "599a44ebd5a158203878e1f1ff6ed0dd6617657cf8eaff8d62f7088b86cd6cc4"
+ },
+ "materiales": {
+  "Piedra · Castillo_ensayo": {
+   "triangulos_fuera": 18826,
+   "triangulos_diferentes_fuera": 0,
+   "dentro_G": 446,
+   "dentro_variante": 1230
+  },
+  "Madera · Castillo_ensayo": {
+   "triangulos_fuera": 5804,
+   "triangulos_diferentes_fuera": 0,
+   "dentro_G": 1080,
+   "dentro_variante": 2448
+  },
+  "Cristal · Castillo_ensayo": {
+   "triangulos_fuera": 168,
+   "triangulos_diferentes_fuera": 0,
+   "dentro_G": 0,
+   "dentro_variante": 0
+  },
+  "Metal · Castillo_ensayo": {
+   "triangulos_fuera": 4732,
+   "triangulos_diferentes_fuera": 0,
+   "dentro_G": 584,
+   "dentro_variante": 1576
+  },
+  "Teja · Castillo_ensayo": {
+   "triangulos_fuera": 4988,
+   "triangulos_diferentes_fuera": 0,
+   "dentro_G": 0,
+   "dentro_variante": 0
+  },
+  "Vegetación · Castillo_ensayo": {
+   "triangulos_fuera": 576,
+   "triangulos_diferentes_fuera": 0,
+   "dentro_G": 0,
+   "dentro_variante": 0
+  },
+  "Esmalte · Castillo_ensayo": {
+   "triangulos_fuera": 188,
+   "triangulos_diferentes_fuera": 0,
+   "dentro_G": 0,
+   "dentro_variante": 0
+  },
+  "Mampostería · Castillo_ensayo": {
+   "triangulos_fuera": 19328,
+   "triangulos_diferentes_fuera": 0,
+   "dentro_G": 0,
+   "dentro_variante": 0
+  },
+  "Mampostería clara · Castillo_ensayo": {
+   "triangulos_fuera": 12,
+   "triangulos_diferentes_fuera": 0,
+   "dentro_G": 0,
+   "dentro_variante": 0
+  }
+ },
+ "control": "Mismos centros, orientación, foco y recorte que G. En error se omite el nido y el reloj. Orden mínimo, mediana, P95 y máximo en píxeles a 960 de ancho. Prueba de ajuste sobre las propias imágenes de trabajo, sin testigo métrico independiente.",
+ "control_xyz_local": {
+  "punta_cruz": [
+   43.007697514125276,
+   -17.849345888410294,
+   103.39299774169922
+  ],
+  "centro_cruz": [
+   43.007697123924544,
+   -17.849346923258583,
+   103.016
+  ],
+  "arco": [
+   43.316436767578125,
+   -18.079326629638672,
+   100.19400024414062
+  ],
+  "perfil_izquierdo": [
+   42.931026458740234,
+   -18.66563606262207,
+   101.45600128173828
+  ],
+  "campana_alta": [
+   42.99798829214914,
+   -17.888978481292725,
+   99.24872589111328
+  ],
+  "campana_baja": [
+   42.997988837105886,
+   -17.88897807257516,
+   98.31220245361328
+  ]
+ },
+ "comparaciones": {
+  "2016": {
+   "foto": {
+    "marcas": {
+     "punta_cruz": {
+      "actual": [
+       408.5557,
+       101.2345
+      ],
+      "variante": [
+       408.5612,
+       107.3819
+      ],
+      "lectura": [
+       406,
+       111
+      ],
+      "tolerancia_lectura": 2,
+      "error_actual": [
+       2.5557,
+       -9.7655
+      ],
+      "error_variante": [
+       2.5612,
+       -3.6181
+      ],
+      "distancia_actual": 10.0944,
+      "distancia_variante": 4.4329
+     },
+     "centro_cruz": {
+      "actual": [
+       408.5202,
+       108.333
+      ],
+      "variante": [
+       408.5305,
+       113.549
+      ],
+      "lectura": [
+       406,
+       117
+      ],
+      "tolerancia_lectura": 2,
+      "error_actual": [
+       2.5202,
+       -8.667
+      ],
+      "error_variante": [
+       2.5305,
+       -3.451
+      ],
+      "distancia_actual": 9.0259,
+      "distancia_variante": 4.2793
+     },
+     "arco": {
+      "actual": [
+       406.4688,
+       147.1535
+      ],
+      "variante": [
+       405.4809,
+       156.7866
+      ],
+      "lectura": [
+       406,
+       165
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       0.4688,
+       -17.8465
+      ],
+      "error_variante": [
+       -0.5191,
+       -8.2134
+      ],
+      "distancia_actual": 17.8526,
+      "distancia_variante": 8.2298
+     },
+     "perfil_izquierdo": {
+      "actual": [
+       388.1564,
+       131.7518
+      ],
+      "variante": [
+       392.7899,
+       137.1159
+      ],
+      "lectura": [
+       391,
+       142
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       -2.8436,
+       -10.2482
+      ],
+      "error_variante": [
+       1.7899,
+       -4.8841
+      ],
+      "distancia_actual": 10.6354,
+      "distancia_variante": 5.2018
+     },
+     "campana_alta": {
+      "actual": [
+       408.1902,
+       174.2761
+      ],
+      "variante": [
+       407.4197,
+       176.9274
+      ],
+      "lectura": [
+       407,
+       178
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       1.1902,
+       -3.7239
+      ],
+      "error_variante": [
+       0.4197,
+       -1.0726
+      ],
+      "distancia_actual": 3.9095,
+      "distancia_variante": 1.1518
+     },
+     "campana_baja": {
+      "actual": [
+       408.0797,
+       196.3524
+      ],
+      "variante": [
+       407.3332,
+       193.2201
+      ],
+      "lectura": [
+       407,
+       197
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       1.0797,
+       -0.6476
+      ],
+      "error_variante": [
+       0.3332,
+       -3.7799
+      ],
+      "distancia_actual": 1.259,
+      "distancia_variante": 3.7946
+     },
+     "nido": {
+      "actual": [
+       418.927,
+       117.0573
+      ],
+      "variante": [
+       413.9272,
+       123.0896
+      ],
+      "lectura": [
+       416,
+       127
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       2.927,
+       -9.9427
+      ],
+      "error_variante": [
+       -2.0728,
+       -3.9104
+      ],
+      "distancia_actual": 10.3646,
+      "distancia_variante": 4.4258
+     }
+    },
+    "nido_uv_G": [
+     [
+      404.9581,
+      117.0573
+     ],
+     [
+      435.604,
+      141.6425
+     ]
+    ],
+    "nido_uv_variante": [
+     [
+      396.1749,
+      123.0896
+     ],
+     [
+      436.4894,
+      155.1849
+     ]
+    ],
+    "error_G": [
+     1.259,
+     9.5602,
+     16.0483,
+     17.8526
+    ],
+    "error_variante": [
+     1.1518,
+     4.3561,
+     7.4728,
+     8.2298
+    ]
+   },
+   "elevar": {
+    "marcas": {
+     "punta_cruz": {
+      "actual": [
+       408.5094,
+       110.4919
+      ],
+      "variante": [
+       408.5148,
+       116.6873
+      ],
+      "lectura": [
+       406,
+       111
+      ],
+      "tolerancia_lectura": 2,
+      "error_actual": [
+       2.5094,
+       -0.5081
+      ],
+      "error_variante": [
+       2.5148,
+       5.6873
+      ],
+      "distancia_actual": 2.5603,
+      "distancia_variante": 6.2185
+     },
+     "centro_cruz": {
+      "actual": [
+       408.4735,
+       117.6458
+      ],
+      "variante": [
+       408.4838,
+       122.9026
+      ],
+      "lectura": [
+       406,
+       117
+      ],
+      "tolerancia_lectura": 2,
+      "error_actual": [
+       2.4735,
+       0.6458
+      ],
+      "error_variante": [
+       2.4838,
+       5.9026
+      ],
+      "distancia_actual": 2.5565,
+      "distancia_variante": 6.4039
+     },
+     "arco": {
+      "actual": [
+       406.4127,
+       156.876
+      ],
+      "variante": [
+       405.4206,
+       166.5981
+      ],
+      "lectura": [
+       406,
+       165
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       0.4127,
+       -8.124
+      ],
+      "error_variante": [
+       -0.5794,
+       1.5981
+      ],
+      "distancia_actual": 8.1345,
+      "distancia_variante": 1.6999
+     },
+     "perfil_izquierdo": {
+      "actual": [
+       388.0285,
+       141.3124
+      ],
+      "variante": [
+       392.6799,
+       146.7284
+      ],
+      "lectura": [
+       391,
+       142
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       -2.9715,
+       -0.6876
+      ],
+      "error_variante": [
+       1.6799,
+       4.7284
+      ],
+      "distancia_actual": 3.0501,
+      "distancia_variante": 5.018
+     },
+     "campana_alta": {
+      "actual": [
+       408.1409,
+       184.1103
+      ],
+      "variante": [
+       407.3673,
+       186.7849
+      ],
+      "lectura": [
+       407,
+       178
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       1.1409,
+       6.1103
+      ],
+      "error_variante": [
+       0.3673,
+       8.7849
+      ],
+      "distancia_actual": 6.2159,
+      "distancia_variante": 8.7926
+     },
+     "campana_baja": {
+      "actual": [
+       408.0296,
+       206.3644
+      ],
+      "variante": [
+       407.2801,
+       203.2088
+      ],
+      "lectura": [
+       407,
+       197
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       1.0296,
+       9.3644
+      ],
+      "error_variante": [
+       0.2801,
+       6.2088
+      ],
+      "distancia_actual": 9.4209,
+      "distancia_variante": 6.2152
+     },
+     "nido": {
+      "actual": [
+       418.9207,
+       126.669
+      ],
+      "variante": [
+       413.9006,
+       132.813
+      ],
+      "lectura": [
+       416,
+       127
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       2.9207,
+       -0.331
+      ],
+      "error_variante": [
+       -2.0994,
+       5.813
+      ],
+      "distancia_actual": 2.9394,
+      "distancia_variante": 6.1805
+     }
+    },
+    "nido_uv_G": [
+     [
+      404.8971,
+      126.669
+     ],
+     [
+      435.6634,
+      151.169
+     ]
+    ],
+    "nido_uv_variante": [
+     [
+      396.0788,
+      132.813
+     ],
+     [
+      436.5526,
+      164.5747
+     ]
+    ],
+    "error_G": [
+     2.5565,
+     4.633,
+     9.0993,
+     9.4209
+    ],
+    "error_variante": [
+     1.6999,
+     6.2168,
+     8.1954,
+     8.7926
+    ]
+   },
+   "ocular": {
+    "marcas": {
+     "punta_cruz": {
+      "actual": [
+       407.3775,
+       95.1159
+      ],
+      "variante": [
+       407.3992,
+       101.4091
+      ],
+      "lectura": [
+       406,
+       111
+      ],
+      "tolerancia_lectura": 2,
+      "error_actual": [
+       1.3775,
+       -15.8841
+      ],
+      "error_variante": [
+       1.3992,
+       -9.5909
+      ],
+      "distancia_actual": 15.9437,
+      "distancia_variante": 9.6924
+     },
+     "centro_cruz": {
+      "actual": [
+       407.3601,
+       102.3826
+      ],
+      "variante": [
+       407.3842,
+       107.7203
+      ],
+      "lectura": [
+       406,
+       117
+      ],
+      "tolerancia_lectura": 2,
+      "error_actual": [
+       1.3601,
+       -14.6174
+      ],
+      "error_variante": [
+       1.3842,
+       -9.2797
+      ],
+      "distancia_actual": 14.6806,
+      "distancia_variante": 9.3824
+     },
+     "arco": {
+      "actual": [
+       405.388,
+       142.1768
+      ],
+      "variante": [
+       404.4155,
+       152.0245
+      ],
+      "lectura": [
+       406,
+       165
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       -0.612,
+       -22.8232
+      ],
+      "error_variante": [
+       -1.5845,
+       -12.9755
+      ],
+      "distancia_actual": 22.8315,
+      "distancia_variante": 13.0719
+     },
+     "perfil_izquierdo": {
+      "actual": [
+       386.8297,
+       126.3931
+      ],
+      "variante": [
+       391.5314,
+       131.8867
+      ],
+      "lectura": [
+       391,
+       142
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       -4.1703,
+       -15.6069
+      ],
+      "error_variante": [
+       0.5314,
+       -10.1133
+      ],
+      "distancia_actual": 16.1545,
+      "distancia_variante": 10.1273
+     },
+     "campana_alta": {
+      "actual": [
+       407.1992,
+       169.7504
+      ],
+      "variante": [
+       406.4281,
+       172.4557
+      ],
+      "lectura": [
+       407,
+       178
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       0.1992,
+       -8.2496
+      ],
+      "error_variante": [
+       -0.5719,
+       -5.5443
+      ],
+      "distancia_actual": 8.252,
+      "distancia_variante": 5.5737
+     },
+     "campana_baja": {
+      "actual": [
+       407.1455,
+       192.249
+      ],
+      "variante": [
+       406.3837,
+       189.0603
+      ],
+      "lectura": [
+       407,
+       197
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       0.1455,
+       -4.751
+      ],
+      "error_variante": [
+       -0.6163,
+       -7.9397
+      ],
+      "distancia_actual": 4.7532,
+      "distancia_variante": 7.9636
+     },
+     "nido": {
+      "actual": [
+       417.9117,
+       111.5456
+      ],
+      "variante": [
+       412.8679,
+       117.7809
+      ],
+      "lectura": [
+       416,
+       127
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       1.9117,
+       -15.4544
+      ],
+      "error_variante": [
+       -3.1321,
+       -9.2191
+      ],
+      "distancia_actual": 15.5722,
+      "distancia_variante": 9.7366
+     }
+    },
+    "nido_uv_G": [
+     [
+      403.8137,
+      111.5456
+     ],
+     [
+      434.81,
+      136.3955
+     ]
+    ],
+    "nido_uv_variante": [
+     [
+      394.959,
+      117.7809
+     ],
+     [
+      435.7158,
+      149.9801
+     ]
+    ],
+    "error_G": [
+     4.7532,
+     15.3122,
+     21.1622,
+     22.8315
+    ],
+    "error_variante": [
+     5.5737,
+     9.5374,
+     12.3357,
+     13.0719
+    ]
+   },
+   "giro": {
+    "marcas": {
+     "punta_cruz": {
+      "actual": [
+       444.17,
+       83.5178
+      ],
+      "variante": [
+       444.0974,
+       88.069
+      ]
+     },
+     "centro_cruz": {
+      "actual": [
+       444.0552,
+       88.7735
+      ],
+      "variante": [
+       443.9977,
+       92.6367
+      ]
+     },
+     "arco": {
+      "actual": [
+       442.0517,
+       117.6413
+      ],
+      "variante": [
+       441.2001,
+       124.8057
+      ]
+     },
+     "perfil_izquierdo": {
+      "actual": [
+       428.7359,
+       106.2683
+      ],
+      "variante": [
+       432.0808,
+       110.2277
+      ]
+     },
+     "campana_alta": {
+      "actual": [
+       442.9866,
+       137.7108
+      ],
+      "variante": [
+       442.3831,
+       139.6854
+      ]
+     },
+     "campana_baja": {
+      "actual": [
+       442.6279,
+       154.1402
+      ],
+      "variante": [
+       442.1144,
+       151.8095
+      ]
+     },
+     "nido": {
+      "actual": [
+       451.6693,
+       95.3797
+      ],
+      "variante": [
+       448.0437,
+       99.8973
+      ]
+     }
+    },
+    "nido_uv_G": [
+     [
+      441.1581,
+      95.3797
+     ],
+     [
+      463.8098,
+      113.416
+     ]
+    ],
+    "nido_uv_variante": [
+     [
+      434.5573,
+      99.8973
+     ],
+     [
+      464.4001,
+      123.2748
+     ]
+    ]
+   }
+  },
+  "2018": {
+   "foto": {
+    "marcas": {
+     "punta_cruz": {
+      "actual": [
+       537.721,
+       1.104
+      ],
+      "variante": [
+       537.6414,
+       7.633
+      ],
+      "lectura": [
+       537,
+       13
+      ],
+      "tolerancia_lectura": 2,
+      "error_actual": [
+       0.721,
+       -11.896
+      ],
+      "error_variante": [
+       0.6414,
+       -5.367
+      ],
+      "distancia_actual": 11.9179,
+      "distancia_variante": 5.4051
+     },
+     "centro_cruz": {
+      "actual": [
+       537.5886,
+       8.6486
+      ],
+      "variante": [
+       537.5265,
+       14.1835
+      ],
+      "lectura": [
+       537,
+       18
+      ],
+      "tolerancia_lectura": 2,
+      "error_actual": [
+       0.5886,
+       -9.3514
+      ],
+      "error_variante": [
+       0.5265,
+       -3.8165
+      ],
+      "distancia_actual": 9.3699,
+      "distancia_variante": 3.8526
+     },
+     "arco": {
+      "actual": [
+       533.7022,
+       49.8772
+      ],
+      "variante": [
+       532.4395,
+       60.1491
+      ],
+      "lectura": [
+       535,
+       66
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       -1.2978,
+       -16.1228
+      ],
+      "error_variante": [
+       -2.5605,
+       -5.8509
+      ],
+      "distancia_actual": 16.1749,
+      "distancia_variante": 6.3866
+     },
+     "perfil_izquierdo": {
+      "actual": [
+       516.314,
+       35.8804
+      ],
+      "variante": [
+       520.6829,
+       40.9521
+      ],
+      "lectura": [
+       521,
+       46
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       -4.686,
+       -10.1196
+      ],
+      "error_variante": [
+       -0.3171,
+       -5.0479
+      ],
+      "distancia_actual": 11.1519,
+      "distancia_variante": 5.0578
+     },
+     "campana_alta": {
+      "actual": [
+       536.3632,
+       78.4456
+      ],
+      "variante": [
+       535.5371,
+       81.3188
+      ],
+      "lectura": [
+       535,
+       81
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       1.3632,
+       -2.5544
+      ],
+      "error_variante": [
+       0.5371,
+       0.3188
+      ],
+      "distancia_actual": 2.8954,
+      "distancia_variante": 0.6246
+     },
+     "campana_baja": {
+      "actual": [
+       535.955,
+       101.6961
+      ],
+      "variante": [
+       535.2315,
+       98.4746
+      ],
+      "lectura": [
+       535,
+       101
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       0.955,
+       0.6961
+      ],
+      "error_variante": [
+       0.2315,
+       -2.5254
+      ],
+      "distancia_actual": 1.1818,
+      "distancia_variante": 2.536
+     },
+     "nido": {
+      "actual": [
+       551.0783,
+       15.6694
+      ],
+      "variante": [
+       545.453,
+       23.217
+      ],
+      "lectura": [
+       546,
+       26
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       5.0783,
+       -10.3306
+      ],
+      "error_variante": [
+       -0.547,
+       -2.783
+      ],
+      "distancia_actual": 11.5113,
+      "distancia_variante": 2.8362
+     }
+    },
+    "nido_uv_G": [
+     [
+      532.6866,
+      15.6694
+     ],
+     [
+      564.6379,
+      43.5429
+     ]
+    ],
+    "nido_uv_variante": [
+     [
+      524.6206,
+      23.217
+     ],
+     [
+      565.6643,
+      57.4529
+     ]
+    ],
+    "error_G": [
+     1.1818,
+     10.2609,
+     15.1106,
+     16.1749
+    ],
+    "error_variante": [
+     0.6246,
+     4.4552,
+     6.1412,
+     6.3866
+    ]
+   },
+   "elevar": {
+    "marcas": {
+     "punta_cruz": {
+      "actual": [
+       537.5865,
+       8.7678
+      ],
+      "variante": [
+       537.5064,
+       15.3313
+      ],
+      "lectura": [
+       537,
+       13
+      ],
+      "tolerancia_lectura": 2,
+      "error_actual": [
+       0.5865,
+       -4.2322
+      ],
+      "error_variante": [
+       0.5064,
+       2.3313
+      ],
+      "distancia_actual": 4.2726,
+      "distancia_variante": 2.3856
+     },
+     "centro_cruz": {
+      "actual": [
+       537.4533,
+       16.3519
+      ],
+      "variante": [
+       537.3908,
+       21.9161
+      ],
+      "lectura": [
+       537,
+       18
+      ],
+      "tolerancia_lectura": 2,
+      "error_actual": [
+       0.4533,
+       -1.6481
+      ],
+      "error_variante": [
+       0.3908,
+       3.9161
+      ],
+      "distancia_actual": 1.7093,
+      "distancia_variante": 3.9356
+     },
+     "arco": {
+      "actual": [
+       533.5531,
+       57.882
+      ],
+      "variante": [
+       532.2864,
+       68.2164
+      ],
+      "lectura": [
+       535,
+       66
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       -1.4469,
+       -8.118
+      ],
+      "error_variante": [
+       -2.7136,
+       2.2164
+      ],
+      "distancia_actual": 8.2459,
+      "distancia_variante": 3.5037
+     },
+     "perfil_izquierdo": {
+      "actual": [
+       516.1214,
+       43.7199
+      ],
+      "variante": [
+       520.5011,
+       48.841
+      ],
+      "lectura": [
+       521,
+       46
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       -4.8786,
+       -2.2801
+      ],
+      "error_variante": [
+       -0.4989,
+       2.841
+      ],
+      "distancia_actual": 5.3851,
+      "distancia_variante": 2.8844
+     },
+     "campana_alta": {
+      "actual": [
+       536.2215,
+       86.5194
+      ],
+      "variante": [
+       535.3931,
+       89.4074
+      ],
+      "lectura": [
+       535,
+       81
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       1.2215,
+       5.5194
+      ],
+      "error_variante": [
+       0.3931,
+       8.4074
+      ],
+      "distancia_actual": 5.653,
+      "distancia_variante": 8.4166
+     },
+     "campana_baja": {
+      "actual": [
+       535.8111,
+       109.8953
+      ],
+      "variante": [
+       535.0858,
+       106.6556
+      ],
+      "lectura": [
+       535,
+       101
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       0.8111,
+       8.8953
+      ],
+      "error_variante": [
+       0.0858,
+       5.6556
+      ],
+      "distancia_actual": 8.9322,
+      "distancia_variante": 5.6563
+     },
+     "nido": {
+      "actual": [
+       550.209,
+       23.6499
+      ],
+      "variante": [
+       545.3335,
+       31.2673
+      ],
+      "lectura": [
+       546,
+       26
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       4.209,
+       -2.3501
+      ],
+      "error_variante": [
+       -0.6665,
+       5.2673
+      ],
+      "distancia_actual": 4.8207,
+      "distancia_variante": 5.3093
+     }
+    },
+    "nido_uv_G": [
+     [
+      532.5355,
+      23.6499
+     ],
+     [
+      564.5724,
+      51.4021
+     ]
+    ],
+    "nido_uv_variante": [
+     [
+      524.4498,
+      31.2673
+     ],
+     [
+      565.6019,
+      65.1972
+     ]
+    ],
+    "error_G": [
+     1.7093,
+     5.519,
+     8.7606,
+     8.9322
+    ],
+    "error_variante": [
+     2.3856,
+     3.7196,
+     7.7265,
+     8.4166
+    ]
+   },
+   "ocular": {
+    "marcas": {
+     "punta_cruz": {
+      "actual": [
+       537.0273,
+       -4.6915
+      ],
+      "variante": [
+       536.9565,
+       1.974
+      ],
+      "lectura": [
+       537,
+       13
+      ],
+      "tolerancia_lectura": 2,
+      "error_actual": [
+       0.0273,
+       -17.6915
+      ],
+      "error_variante": [
+       -0.0435,
+       -11.026
+      ],
+      "distancia_actual": 17.6916,
+      "distancia_variante": 11.0261
+     },
+     "centro_cruz": {
+      "actual": [
+       536.9047,
+       3.0104
+      ],
+      "variante": [
+       536.8502,
+       8.6592
+      ],
+      "lectura": [
+       537,
+       18
+      ],
+      "tolerancia_lectura": 2,
+      "error_actual": [
+       -0.0953,
+       -14.9896
+      ],
+      "error_variante": [
+       -0.1498,
+       -9.3408
+      ],
+      "distancia_actual": 14.9899,
+      "distancia_variante": 9.342
+     },
+     "arco": {
+      "actual": [
+       533.0419,
+       45.1351
+      ],
+      "variante": [
+       531.7838,
+       55.6042
+      ],
+      "lectura": [
+       535,
+       66
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       -1.9581,
+       -20.8649
+      ],
+      "error_variante": [
+       -3.2162,
+       -10.3958
+      ],
+      "distancia_actual": 20.9566,
+      "distancia_variante": 10.8819
+     },
+     "perfil_izquierdo": {
+      "actual": [
+       515.4653,
+       30.7785
+      ],
+      "variante": [
+       519.8855,
+       35.9709
+      ],
+      "lectura": [
+       521,
+       46
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       -5.5347,
+       -15.2215
+      ],
+      "error_variante": [
+       -1.1145,
+       -10.0291
+      ],
+      "distancia_actual": 16.1965,
+      "distancia_variante": 10.0909
+     },
+     "campana_alta": {
+      "actual": [
+       535.7724,
+       74.1334
+      ],
+      "variante": [
+       534.9436,
+       77.0555
+      ],
+      "lectura": [
+       535,
+       81
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       0.7724,
+       -6.8666
+      ],
+      "error_variante": [
+       -0.0564,
+       -3.9445
+      ],
+      "distancia_actual": 6.9099,
+      "distancia_variante": 3.9449
+     },
+     "campana_baja": {
+      "actual": [
+       535.3961,
+       97.7739
+      ],
+      "variante": [
+       534.6618,
+       94.4991
+      ],
+      "lectura": [
+       535,
+       101
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       0.3961,
+       -3.2261
+      ],
+      "error_variante": [
+       -0.3382,
+       -6.5009
+      ],
+      "distancia_actual": 3.2504,
+      "distancia_variante": 6.5097
+     },
+     "nido": {
+      "actual": [
+       550.5394,
+       10.4202
+      ],
+      "variante": [
+       544.8657,
+       18.1493
+      ],
+      "lectura": [
+       546,
+       26
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       4.5394,
+       -15.5798
+      ],
+      "error_variante": [
+       -1.1343,
+       -7.8507
+      ],
+      "distancia_actual": 16.2277,
+      "distancia_variante": 7.9323
+     }
+    },
+    "nido_uv_G": [
+     [
+      531.9753,
+      10.4202
+     ],
+     [
+      564.2519,
+      38.5684
+     ]
+    ],
+    "nido_uv_variante": [
+     [
+      523.8639,
+      18.1493
+     ],
+     [
+      565.2945,
+      52.5473
+     ]
+    ],
+    "error_G": [
+     3.2504,
+     15.5932,
+     20.1404,
+     20.9566
+    ],
+    "error_variante": [
+     3.9449,
+     9.7164,
+     10.99,
+     11.0261
+    ]
+   },
+   "giro": {
+    "marcas": {
+     "punta_cruz": {
+      "actual": [
+       452.3666,
+       76.4875
+      ],
+      "variante": [
+       452.3113,
+       81.1266
+      ]
+     },
+     "centro_cruz": {
+      "actual": [
+       452.2732,
+       81.8492
+      ],
+      "variante": [
+       452.2302,
+       85.7879
+      ]
+     },
+     "arco": {
+      "actual": [
+       449.4441,
+       111.4079
+      ],
+      "variante": [
+       448.52,
+       118.8061
+      ]
+     },
+     "perfil_izquierdo": {
+      "actual": [
+       436.7487,
+       101.5813
+      ],
+      "variante": [
+       439.9311,
+       105.1574
+      ]
+     },
+     "campana_alta": {
+      "actual": [
+       451.4025,
+       131.8641
+      ],
+      "variante": [
+       450.7966,
+       133.9489
+      ]
+     },
+     "campana_baja": {
+      "actual": [
+       451.1095,
+       148.6917
+      ],
+      "variante": [
+       450.5762,
+       146.3644
+      ]
+     },
+     "nido": {
+      "actual": [
+       460.792,
+       86.7601
+      ],
+      "variante": [
+       458.3311,
+       92.3731
+      ]
+     }
+    },
+    "nido_uv_G": [
+     [
+      448.6995,
+      86.7601
+     ],
+     [
+      472.082,
+      106.6707
+     ]
+    ],
+    "nido_uv_variante": [
+     [
+      442.8065,
+      92.3731
+     ],
+     [
+      472.8602,
+      116.3836
+     ]
+    ]
+   }
+  },
+  "2025": {
+   "foto": {
+    "marcas": {
+     "punta_cruz": {
+      "actual": [
+       416.6898,
+       -5.7927
+      ],
+      "variante": [
+       416.7481,
+       8.8313
+      ],
+      "lectura": [
+       420,
+       4
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       -3.3102,
+       -9.7927
+      ],
+      "error_variante": [
+       -3.2519,
+       4.8313
+      ],
+      "distancia_actual": 10.337,
+      "distancia_variante": 5.8238
+     },
+     "centro_cruz": {
+      "actual": [
+       416.6793,
+       11.1048
+      ],
+      "variante": [
+       416.739,
+       23.4502
+      ],
+      "lectura": [
+       419,
+       20
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       -2.3207,
+       -8.8952
+      ],
+      "error_variante": [
+       -2.261,
+       3.4502
+      ],
+      "distancia_actual": 9.193,
+      "distancia_variante": 4.1251
+     },
+     "arco": {
+      "actual": [
+       409.5451,
+       103.6016
+      ],
+      "variante": [
+       407.3671,
+       126.1398
+      ],
+      "lectura": [
+       416,
+       127
+      ],
+      "tolerancia_lectura": 4,
+      "error_actual": [
+       -6.4549,
+       -23.3984
+      ],
+      "error_variante": [
+       -8.6329,
+       -0.8602
+      ],
+      "distancia_actual": 24.2725,
+      "distancia_variante": 8.6757
+     },
+     "perfil_izquierdo": {
+      "actual": [
+       376.0014,
+       74.5848
+      ],
+      "variante": [
+       384.5104,
+       85.2751
+      ],
+      "lectura": [
+       390,
+       84
+      ],
+      "tolerancia_lectura": 4,
+      "error_actual": [
+       -13.9986,
+       -9.4152
+      ],
+      "error_variante": [
+       -5.4896,
+       1.2751
+      ],
+      "distancia_actual": 16.8702,
+      "distancia_variante": 5.6357
+     },
+     "campana_alta": {
+      "actual": [
+       416.5845,
+       163.9333
+      ],
+      "variante": [
+       415.083,
+       170.189
+      ],
+      "lectura": [
+       415,
+       171
+      ],
+      "tolerancia_lectura": 5,
+      "error_actual": [
+       1.5845,
+       -7.0667
+      ],
+      "error_variante": [
+       0.083,
+       -0.811
+      ],
+      "distancia_actual": 7.2422,
+      "distancia_variante": 0.8152
+     },
+     "campana_baja": {
+      "actual": [
+       416.5538,
+       213.483
+      ],
+      "variante": [
+       415.0593,
+       206.7484
+      ],
+      "lectura": [
+       415,
+       201
+      ],
+      "tolerancia_lectura": 4,
+      "error_actual": [
+       1.5538,
+       12.483
+      ],
+      "error_variante": [
+       0.0593,
+       5.7484
+      ],
+      "distancia_actual": 12.5793,
+      "distancia_variante": 5.7487
+     },
+     "nido": {
+      "actual": [
+       445.643,
+       27.2806
+      ],
+      "variante": [
+       439.7908,
+       45.658
+      ],
+      "lectura": [
+       428,
+       40
+      ],
+      "tolerancia_lectura": 6,
+      "error_actual": [
+       17.643,
+       -12.7194
+      ],
+      "error_variante": [
+       11.7908,
+       5.658
+      ],
+      "distancia_actual": 21.7499,
+      "distancia_variante": 13.0781
+     }
+    },
+    "nido_uv_G": [
+     [
+      406.27,
+      27.2806
+     ],
+     [
+      470.1273,
+      87.305
+     ]
+    ],
+    "nido_uv_variante": [
+     [
+      391.7954,
+      45.658
+     ],
+     [
+      473.3481,
+      114.4956
+     ]
+    ],
+    "error_G": [
+     7.2422,
+     11.4582,
+     22.4219,
+     24.2725
+    ],
+    "error_variante": [
+     0.8152,
+     5.6922,
+     7.9627,
+     8.6757
+    ]
+   },
+   "elevar": {
+    "marcas": {
+     "punta_cruz": {
+      "actual": [
+       416.6895,
+       -5.3595
+      ],
+      "variante": [
+       416.7478,
+       9.2647
+      ],
+      "lectura": [
+       420,
+       4
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       -3.3105,
+       -9.3595
+      ],
+      "error_variante": [
+       -3.2522,
+       5.2647
+      ],
+      "distancia_actual": 9.9277,
+      "distancia_variante": 6.1882
+     },
+     "centro_cruz": {
+      "actual": [
+       416.679,
+       11.5382
+      ],
+      "variante": [
+       416.7387,
+       23.8839
+      ],
+      "lectura": [
+       419,
+       20
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       -2.321,
+       -8.4618
+      ],
+      "error_variante": [
+       -2.2613,
+       3.8839
+      ],
+      "distancia_actual": 8.7743,
+      "distancia_variante": 4.4942
+     },
+     "arco": {
+      "actual": [
+       409.5447,
+       104.0405
+      ],
+      "variante": [
+       407.3667,
+       126.5794
+      ],
+      "lectura": [
+       416,
+       127
+      ],
+      "tolerancia_lectura": 4,
+      "error_actual": [
+       -6.4553,
+       -22.9595
+      ],
+      "error_variante": [
+       -8.6333,
+       -0.4206
+      ],
+      "distancia_actual": 23.8498,
+      "distancia_variante": 8.6435
+     },
+     "perfil_izquierdo": {
+      "actual": [
+       376.0008,
+       75.0173
+      ],
+      "variante": [
+       384.5099,
+       85.7092
+      ],
+      "lectura": [
+       390,
+       84
+      ],
+      "tolerancia_lectura": 4,
+      "error_actual": [
+       -13.9992,
+       -8.9827
+      ],
+      "error_variante": [
+       -5.4901,
+       1.7092
+      ],
+      "distancia_actual": 16.6333,
+      "distancia_variante": 5.75
+     },
+     "campana_alta": {
+      "actual": [
+       416.5843,
+       164.3694
+      ],
+      "variante": [
+       415.0827,
+       170.6252
+      ],
+      "lectura": [
+       415,
+       171
+      ],
+      "tolerancia_lectura": 5,
+      "error_actual": [
+       1.5843,
+       -6.6306
+      ],
+      "error_variante": [
+       0.0827,
+       -0.3748
+      ],
+      "distancia_actual": 6.8172,
+      "distancia_variante": 0.3839
+     },
+     "campana_baja": {
+      "actual": [
+       416.5535,
+       213.92
+      ],
+      "variante": [
+       415.059,
+       207.1852
+      ],
+      "lectura": [
+       415,
+       201
+      ],
+      "tolerancia_lectura": 4,
+      "error_actual": [
+       1.5535,
+       12.92
+      ],
+      "error_variante": [
+       0.059,
+       6.1852
+      ],
+      "distancia_actual": 13.0131,
+      "distancia_variante": 6.1854
+     },
+     "nido": {
+      "actual": [
+       445.643,
+       27.7278
+      ],
+      "variante": [
+       439.7908,
+       46.1056
+      ],
+      "lectura": [
+       428,
+       40
+      ],
+      "tolerancia_lectura": 6,
+      "error_actual": [
+       17.643,
+       -12.2722
+      ],
+      "error_variante": [
+       11.7908,
+       6.1056
+      ],
+      "distancia_actual": 21.4914,
+      "distancia_variante": 13.2778
+     }
+    },
+    "nido_uv_G": [
+     [
+      406.2697,
+      27.7278
+     ],
+     [
+      470.1275,
+      87.7388
+     ]
+    ],
+    "nido_uv_variante": [
+     [
+      391.7949,
+      46.1056
+     ],
+     [
+      473.3483,
+      114.9206
+     ]
+    ],
+    "error_G": [
+     6.8172,
+     11.4704,
+     22.0457,
+     23.8498
+    ],
+    "error_variante": [
+     0.3839,
+     5.9677,
+     8.0297,
+     8.6435
+    ]
+   },
+   "ocular": {
+    "marcas": {
+     "punta_cruz": {
+      "actual": [
+       416.6704,
+       -6.0689
+      ],
+      "variante": [
+       416.7289,
+       8.5622
+      ],
+      "lectura": [
+       420,
+       4
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       -3.3296,
+       -10.0689
+      ],
+      "error_variante": [
+       -3.2711,
+       4.5622
+      ],
+      "distancia_actual": 10.6051,
+      "distancia_variante": 5.6137
+     },
+     "centro_cruz": {
+      "actual": [
+       416.6602,
+       10.8367
+      ],
+      "variante": [
+       416.7201,
+       23.1881
+      ],
+      "lectura": [
+       419,
+       20
+      ],
+      "tolerancia_lectura": 3,
+      "error_actual": [
+       -2.3398,
+       -9.1633
+      ],
+      "error_variante": [
+       -2.2799,
+       3.1881
+      ],
+      "distancia_actual": 9.4573,
+      "distancia_variante": 3.9194
+     },
+     "arco": {
+      "actual": [
+       409.5257,
+       103.3793
+      ],
+      "variante": [
+       407.3477,
+       125.9273
+      ],
+      "lectura": [
+       416,
+       127
+      ],
+      "tolerancia_lectura": 4,
+      "error_actual": [
+       -6.4743,
+       -23.6207
+      ],
+      "error_variante": [
+       -8.6523,
+       -1.0727
+      ],
+      "distancia_actual": 24.4919,
+      "distancia_variante": 8.7186
+     },
+     "perfil_izquierdo": {
+      "actual": [
+       375.9742,
+       74.3438
+      ],
+      "variante": [
+       384.4853,
+       85.0403
+      ],
+      "lectura": [
+       390,
+       84
+      ],
+      "tolerancia_lectura": 4,
+      "error_actual": [
+       -14.0258,
+       -9.6562
+      ],
+      "error_variante": [
+       -5.5147,
+       1.0403
+      ],
+      "distancia_actual": 17.0284,
+      "distancia_variante": 5.6119
+     },
+     "campana_alta": {
+      "actual": [
+       416.5676,
+       163.732
+      ],
+      "variante": [
+       415.0659,
+       169.9901
+      ],
+      "lectura": [
+       415,
+       171
+      ],
+      "tolerancia_lectura": 5,
+      "error_actual": [
+       1.5676,
+       -7.268
+      ],
+      "error_variante": [
+       0.0659,
+       -1.0099
+      ],
+      "distancia_actual": 7.4351,
+      "distancia_variante": 1.012
+     },
+     "campana_baja": {
+      "actual": [
+       416.5376,
+       213.3006
+      ],
+      "variante": [
+       415.0427,
+       206.5634
+      ],
+      "lectura": [
+       415,
+       201
+      ],
+      "tolerancia_lectura": 4,
+      "error_actual": [
+       1.5376,
+       12.3006
+      ],
+      "error_variante": [
+       0.0427,
+       5.5634
+      ],
+      "distancia_actual": 12.3964,
+      "distancia_variante": 5.5636
+     },
+     "nido": {
+      "actual": [
+       445.6309,
+       27.0337
+      ],
+      "variante": [
+       439.7775,
+       45.4197
+      ],
+      "lectura": [
+       428,
+       40
+      ],
+      "tolerancia_lectura": 6,
+      "error_actual": [
+       17.6309,
+       -12.9663
+      ],
+      "error_variante": [
+       11.7775,
+       5.4197
+      ],
+      "distancia_actual": 21.8854,
+      "distancia_variante": 12.9647
+     }
+    },
+    "nido_uv_G": [
+     [
+      406.249,
+      27.0337
+     ],
+     [
+      470.121,
+      87.0708
+     ]
+    ],
+    "nido_uv_variante": [
+     [
+      391.7716,
+      45.4197
+     ],
+     [
+      473.3425,
+      114.2639
+     ]
+    ],
+    "error_G": [
+     7.4351,
+     11.5008,
+     22.626,
+     24.4919
+    ],
+    "error_variante": [
+     1.012,
+     5.5878,
+     7.9424,
+     8.7186
+    ]
+   },
+   "giro": {
+    "marcas": {
+     "punta_cruz": {
+      "actual": [
+       459.2137,
+       94.3968
+      ],
+      "variante": [
+       459.1843,
+       98.7631
+      ]
+     },
+     "centro_cruz": {
+      "actual": [
+       459.1537,
+       99.4435
+      ],
+      "variante": [
+       459.1322,
+       103.147
+      ]
+     },
+     "arco": {
+      "actual": [
+       456.4222,
+       127.5223
+      ],
+      "variante": [
+       455.5954,
+       134.4842
+      ]
+     },
+     "perfil_izquierdo": {
+      "actual": [
+       445.2163,
+       118.578
+      ],
+      "variante": [
+       448.0329,
+       121.8589
+      ]
+     },
+     "campana_alta": {
+      "actual": [
+       458.5968,
+       146.2822
+      ],
+      "variante": [
+       458.0609,
+       148.2446
+      ]
+     },
+     "campana_baja": {
+      "actual": [
+       458.4106,
+       161.9456
+      ],
+      "variante": [
+       457.9202,
+       159.8007
+      ]
+     },
+     "nido": {
+      "actual": [
+       466.5695,
+       104.3447
+      ],
+      "variante": [
+       463.6841,
+       109.8843
+      ]
+     }
+    },
+    "nido_uv_G": [
+     [
+      455.5313,
+      104.3447
+     ],
+     [
+      476.9718,
+      122.5352
+     ]
+    ],
+    "nido_uv_variante": [
+     [
+      450.5521,
+      109.8843
+     ],
+     [
+      478.0466,
+      130.9029
+     ]
+    ]
+   }
+  }
+ }
+}

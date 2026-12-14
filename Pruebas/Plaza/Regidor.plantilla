@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="es"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La plaza, de cerca · SEPÚLVEDA</title>
+<style>
+*{box-sizing:border-box}html{background:#181b1c;color:#f7ecdb;font:16px/1.53 system-ui,sans-serif}
+body{margin:auto;max-width:1310px;padding:calc(10px + 1.65vw)}
+header,nav,.linea,fieldset{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{justify-content:space-between;margin-bottom:14px}small,footer,figcaption{color:#c8c0af}
+strong{color:#e4ba74;letter-spacing:.22em;text-transform:uppercase;font-size:.81rem}
+h1,h2,h3,p,figure,fieldset{margin:0}h1{font:normal clamp(1.7em,4vw,2.7em) Georgia,serif}
+nav{gap:7px;margin:12px 0}main{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+button,input{cursor:pointer;accent-color:#e4ba74}
+button{color:#ede6dc;background:#252a2d;font:inherit;border:1px solid #474646;border-radius:4px;padding:.47rem .85rem}
+button:hover{background:#463c2d}button[aria-pressed=true]{background:#e8c08a;color:#261f19;border-color:#e8c08a}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+h2{font-size:1.04rem}figure{padding:10px 12px 12px;background:#232729;border-radius:6px;min-width:0}
+.linea{justify-content:space-between;min-height:44px;margin:0 0 6px}
+.linea label{font-size:.92em;display:flex;align-items:center;gap:6px}
+.linea input[type=range]{width:clamp(80px,11vw,168px)}
+canvas,.lupa{display:block;width:100%;height:clamp(260px,43vh,550px);background:#101112;border-radius:3px}
+figcaption{font-size:.9em;margin-top:8px}.lupa{position:relative;cursor:crosshair;touch-action:pan-y;overflow:hidden}
+.lupa img{position:absolute;width:100%;height:100%;object-fit:contain;inset:0;pointer-events:none}
+#corte{position:absolute;top:0;bottom:0;background:#f8cb84;width:1px;left:50%}#corte[hidden]{display:none}
+.op{display:flex;justify-content:space-between;gap:8px;margin-top:9px;align-items:center;font-size:.9rem}
+.op button{font-size:.91rem;padding:.38em .7em}#pausa{margin:8px 0 14px;max-width:1080px}
+footer{padding:1em 0;font-size:.85em;border-top:1px solid #514a40;margin-top:16px}
+aside{display:grid;grid-template-columns:1.1fr 1fr;gap:16px;margin:18px 0}a{color:#f3cd95}
+#dato{font-variant-numeric:tabular-nums;font-size:.92em;color:#d9cebb}footer p+p{margin-top:5px}
+@media(max-width:780px){main,aside{grid-template-columns:1fr}body{padding:14px}nav button{font-size:.89em;padding:.39rem .7rem}
+canvas,.lupa{height:clamp(212px,33vh,360px)}header{gap:5px}.op{flex-wrap:wrap}figure{padding:8px}.linea{gap:5px}#pausa{font-size:.92rem}}
+</style>
+<header><div><strong>SEPÚLVEDA · EL PESO DEL AGUA</strong><h1>La plaza, de cerca</h1></div><small>Sepúlveda de hoy. Una historia de 1300.</small></header>
+<nav aria-label="Detalles de la Casa del Regidor" id="detalles"></nav>
+<p id="pausa" aria-live="polite"></p>
+<main>
+<figure>
+ <div class="linea"><h2>Foto del 18.02.2025</h2><label><input id="señal" type="checkbox" checked> Señalar</label></div>
+ <canvas id="vista" width="640" height="510" aria-label="Fotografía con la ubicación marcada en fino"></canvas>
+ <div class="op"><div id="fotos"><button id="primer" aria-pressed="true">Fachada</button> <button id="segunda" aria-pressed="false">Castillo</button></div><button id="plano">Ver entera</button></div>
+ <figcaption id="credito"></figcaption>
+</figure>
+<figure>
+ <div class="linea"><h2>Modelo en Blender</h2><label>Comparar<input id="barra" type="range" min="0" max="100" step="1" value="0" aria-label="Reparto entre primera y segunda versión"></label></div>
+ <div class="lupa" id="lupa">
+  <img id="b" alt="Revisión con las lecturas contrastadas">
+  <img id="a" alt="Maqueta anterior del mismo punto">
+  <i id="corte" hidden></i>
+ </div>
+ <div class="op"><button id="anterior">Anterior</button><button id="dos">Ambas</button><button id="actual">Revisión</button></div>
+ <figcaption id="ficha"></figcaption>
+</figure>
+</main>
+<aside><p id="nota"></p><p id="dato"></p></aside>
+<footer>
+<p>Las fotos se muestran sin retoques. Las tomas de Blender aíslan el edificio con el ojo a 1,65 m y focal larga. Cambian la perspectiva, la luz y el campo de visión respecto a las fotos. No uses la separación en pantalla como medida de obra.</p>
+<p id="autor"></p>
+<p>Modelo del proyecto basado en datos derivados de la Dirección General del Catastro, IGN y referencias fotográficas. Ver el archivo de créditos. Coordenadas ETRS89 / UTM 30N. La geometría y los materiales siguen en estudio.</p>
+</footer>
+<script>
+'use strict'
+const datos=__DATOS__,{fotos,vistas}=datos
+const $=s=>document.getElementById(s)
+const placa=datos.placa
+const formato=n=>n.toLocaleString('es-ES',{minimumFractionDigits:2,maximumFractionDigits:2})
+const fichas=[
+['Horas','El cuatro del reloj','esfera','La esfera marca las cuatro con cuatro trazos paralelos. Mira el sector inferior derecho y mueve el deslizador para compararlo con la primera lectura.','Ocho cortes sobre dos originales respaldan la lectura IIII. La posición de las agujas corresponde al reloj del ensayo. La esfera es una aproximación.'],
+['Portada','La portada','borde_portal','La puerta sirve para situar las placas. Comprueba los peldaños visibles desde la plaza, los cuarterones y la separación de las rejas.','Las esquinas de la puerta son puntos de ajuste de la perspectiva. Siguen en revisión la piedra, el cableado, el relieve, el dintel y el encuentro con el pavimento.'],
+['Uno','El número 1','numero','Una pequeña placa clara queda a la izquierda del dintel, sobre el plano de sillería. El número concuerda con la dirección catastral de plaza de España, 1.','Dos lecturas sobre originales distintos, referidas a la misma puerta, difieren en '+formato(datos.desfase[0]*100)+' cm a lo ancho y '+formato(datos.desfase[1]*100)+' cm en cota. El lado de '+formato(placa.ancho_m*100)+' cm es una estimación.'],
+['Inscripcion','La inscripción','placa2','Se leen «Sepúlveda», «Villa del» y «CORDERO ASADO» en la placa inferior. El modelo deja en blanco el espacio de las figuras que faltan por documentar.','La armadura de la placa, la tipografía, el acabado, el tono de las letras y las pequeñas ilustraciones requieren una toma frontal más próxima.'],
+['Calle','La placa de calle','cartel_izquierdo','En el paño lateral se lee «PLAZA DEL TRIGO». Está cerca del número 1 de la puerta principal, en una fachada distinta.','Esta placa identifica la calle en el lateral F0542/29. La numeración de la finca contigua corresponde a la dirección catastral plaza de España de F0540. Falta confirmar el dibujo inferior.']
+]
+let i=0,k='regidor',entera=false
+const ref=new Image()
+function obtener(){
+ const [id,nombre,campo]=fichas[i],f=fotos[k]
+ if(id==='Portada'){
+   const [u,,v]=f.borde_portal
+   const c=(v[0]-u[0]),h=(v[1]-u[1])
+   return [u[0]-1.12*c,u[1]-.35*h,v[0]+1.11*c,v[1]+.28*h]
+ }
+ return f[campo]||f.varios[campo]
+}
+function foto(){
+ if(!ref.complete||!ref.naturalWidth)return
+ const lienzo=$('vista'),g=lienzo.getContext('2d')
+ const r=lienzo.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2.5),F=fotos[k]
+ const W=lienzo.width=Math.round(r.width*d),H=lienzo.height=Math.round(r.height*d)
+ const [x,y,a,b]=obtener(),[w,h]=F.original_px
+ const margen=fichas[i][0]==='Portada'?1.04:1.68
+ const z=entera?Math.min(W/w,H/h):Math.min(W/(a-x),H/(b-y))/margen
+ function situar(c,t,n){return t*z<=n?(n-t*z)/2:Math.min(0,Math.max(n-t*z,n/2-z*c))}
+ const X=situar((x+a)/2,w,W),Y=situar((y+b)/2,h,H)
+ g.drawImage(ref,X,Y,w*z,h*z)
+ if($('señal').checked){
+   const f=fichas[i][0]==='Portada'?F.borde_portal:[[x,y],[a,y],[a,b],[x,b]]
+   for(const grosor of [3.4,1.3]){
+    g.lineWidth=grosor*d;g.strokeStyle=grosor>2?'#23150d':'#ffc060'
+    g.beginPath()
+    for(const [u,v]of f)g.lineTo(X+z*u,Y+z*v)
+    g.closePath();g.stroke()
+   }
+ }
+ $('credito').textContent='Jl FilpoC · '+ref.naturalWidth+' × '+ref.naturalHeight+' px · '+(ref.naturalWidth===w?'original':'miniatura')+'. '+(entera?'Vista general.':'Detalle ampliado, con la resolución de la toma.')
+}
+function partir(n){
+ const u=Number.isFinite(n)?n:+$('barra').value
+ $('barra').value=u
+ $('a').style.clipPath='inset(0 '+(100-u)+'% 0 0)'
+ $('corte').hidden=!(u>0&&u<100);$('corte').style.left=u+'%'
+ for(const [id,v]of [['actual',0],['anterior',100],['dos',50]])$(id).setAttribute('aria-pressed',String(id==='dos'?u>0&&u<100:u===v))
+ $('barra').setAttribute('aria-valuetext',u===0?'Revisión':u===100?'Anterior':u+' % anterior, resto revisado')
+}
+function referencia(x){
+ k=x;ref.src=x+'.jpg'
+ $('primer').setAttribute('aria-pressed',String(k==='regidor'))
+ $('segunda').setAttribute('aria-pressed',String(k==='castillo'))
+}
+function seleccionar(j){
+ i=j;const [id,nombre,campo,p,nota]=fichas[i],v=vistas[id]
+ for(const [n,b]of Array.from($('detalles').children).entries())b.setAttribute('aria-pressed',String(i===n))
+ $('a').src=id+'_A.png';$('b').src=id+'_B.png'
+ $('ficha').textContent='La revisión aparece a la derecha del corte. Arrastra la imagen o el deslizador para comparar los dos modelos.'
+ $('dato').textContent='Cámara · E '+formato(v.xyz[0]+437250)+' m · N '+formato(v.xyz[1]+4572050)+' m · cota '+formato(v.xyz[2]+900)+' m. Enfoque en E '+formato(v.mira[0]+437250)+' m, N '+formato(v.mira[1]+4572050)+' m y cota '+formato(v.mira[2]+900)+' m.'
+ $('pausa').textContent=p;$('nota').textContent=nota
+ partir();foto()
+}
+fichas.forEach(([a,t],j)=>{const b=document.createElement('button');b.textContent=t;b.onclick=()=>seleccionar(j);$('detalles').append(b)})
+for(const x of ['regidor','castillo']){
+ const f=fotos[x],e=document.createElement('a');e.href=f.url;e.textContent=f.titulo
+ $('autor').append(e,' · ')
+}
+const lic=document.createElement('a');lic.href='https://creativecommons.org/licenses/by-sa/4.0/';lic.textContent='CC BY-SA 4.0'
+$('autor').append('Jl FilpoC, Wikimedia Commons · ',lic)
+ref.onload=foto
+$('barra').oninput=()=>partir()
+$('plano').onclick=()=>{entera=!entera;$('plano').textContent=entera?'Ver detalle':'Ver entera';foto()}
+$('primer').onclick=()=>referencia('regidor')
+$('segunda').onclick=()=>referencia('castillo')
+$('señal').oninput=foto
+$('anterior').onclick=()=>partir(100)
+$('dos').onclick=()=>partir(50)
+$('actual').onclick=()=>partir(0)
+let arrastre=false
+const mover=e=>{if(arrastre){const r=$('lupa').getBoundingClientRect();partir(Math.round(Math.min(100,Math.max(0,100*(e.clientX-r.left)/r.width))))}}
+$('lupa').onpointerdown=e=>{arrastre=true;$('lupa').setPointerCapture(e.pointerId);mover(e)}
+$('lupa').onpointermove=mover
+$('lupa').onlostpointercapture=()=>arrastre=false
+window.addEventListener('keydown',e=>{if(e.target.type==='range')return
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft')seleccionar((i+(e.key==='ArrowRight'?1:-1)+fichas.length)%fichas.length)
+})
+new ResizeObserver(foto).observe($('vista'));referencia(k);seleccionar(0)
+</script></html>

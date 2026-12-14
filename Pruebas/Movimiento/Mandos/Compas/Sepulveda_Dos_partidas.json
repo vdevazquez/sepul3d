@@ -1,0 +1,205 @@
+{
+  "tomas": [
+    {
+      "inicio": {
+        "juego": "669f150c90f64c09823d915f56c8e366d2b6cc3897e7e9cf0f8f1112e809f662",
+        "guion": {
+          "titulo": "Arranque, cruce de pies, frenada y media vuelta en la Plaza del Trigo",
+          "hz": 60,
+          "ancho": 608,
+          "alto": 672,
+          "cuadros_s": 30,
+          "inicial": {
+            "pitch": 0.144,
+            "zoom": 3.26
+          },
+          "pasos": [
+            [
+              34,
+              ""
+            ],
+            [
+              82,
+              "w"
+            ],
+            [
+              28,
+              "wa"
+            ],
+            [
+              46,
+              "a"
+            ],
+            [
+              60,
+              "d"
+            ],
+            [
+              30,
+              ""
+            ],
+            [
+              84,
+              "s"
+            ],
+            [
+              32,
+              ""
+            ],
+            [
+              86,
+              "a+"
+            ],
+            [
+              40,
+              ""
+            ],
+            [
+              72,
+              "d+"
+            ],
+            [
+              54,
+              "wd+"
+            ],
+            [
+              48,
+              ""
+            ],
+            [
+              76,
+              "s"
+            ],
+            [
+              52,
+              ""
+            ]
+          ]
+        },
+        "metodo": "187a02b57930b6134da3a91076ac5deced92c7d38b9d5984e8cb82b8204353ea",
+        "entorno": "156.0.8078.79",
+        "ajustes": {
+          "n": 412,
+          "posicion": [
+            13.25,
+            -45.59
+          ],
+          "zoom": 3.26,
+          "pitch": 0.144,
+          "fov": 56,
+          "resolucion": [
+            608,
+            672
+          ]
+        }
+      },
+      "jpegConcatenados": "c883d4ae4287fbc3bb79a49c71a32dfc038d225d8b60bee2127efa38a15d321e"
+    },
+    {
+      "inicio": {
+        "juego": "82b2a46f87d19245317a3d9908b6d8f787d66d667d109ff0e2c286acd20b5364",
+        "guion": {
+          "titulo": "Arranque, cruce de pies, frenada y media vuelta en la Plaza del Trigo",
+          "hz": 60,
+          "ancho": 608,
+          "alto": 672,
+          "cuadros_s": 30,
+          "inicial": {
+            "pitch": 0.144,
+            "zoom": 3.26
+          },
+          "pasos": [
+            [
+              34,
+              ""
+            ],
+            [
+              82,
+              "w"
+            ],
+            [
+              28,
+              "wa"
+            ],
+            [
+              46,
+              "a"
+            ],
+            [
+              60,
+              "d"
+            ],
+            [
+              30,
+              ""
+            ],
+            [
+              84,
+              "s"
+            ],
+            [
+              32,
+              ""
+            ],
+            [
+              86,
+              "a+"
+            ],
+            [
+              40,
+              ""
+            ],
+            [
+              72,
+              "d+"
+            ],
+            [
+              54,
+              "wd+"
+            ],
+            [
+              48,
+              ""
+            ],
+            [
+              76,
+              "s"
+            ],
+            [
+              52,
+              ""
+            ]
+          ]
+        },
+        "metodo": "187a02b57930b6134da3a91076ac5deced92c7d38b9d5984e8cb82b8204353ea",
+        "entorno": "156.0.8078.79",
+        "ajustes": {
+          "n": 412,
+          "posicion": [
+            13.25,
+            -45.59
+          ],
+          "zoom": 3.26,
+          "pitch": 0.144,
+          "fov": 56,
+          "resolucion": [
+            608,
+            672
+          ]
+        }
+      },
+      "jpegConcatenados": "0c1dbb01c711a34901ff3da135473df84776dc664dd61b99883e04b65196ac31"
+    }
+  ],
+  "video": {
+    "codec_name": "h264",
+    "width": 1248,
+    "height": 840,
+    "pix_fmt": "yuv420p",
+    "avg_frame_rate": "30/1",
+    "duration": "13.733333",
+    "nb_frames": "412"
+  },
+  "bytes": 9022976,
+  "sha256": "2c136145fec4f2b2b38d55e454bf844fedde303494824793c15439658f8a0e9a"
+}

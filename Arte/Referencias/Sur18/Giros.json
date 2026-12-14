@@ -1,0 +1,537 @@
+{
+ "metodo": "World.camera con la mula a pie en 10 poses del banco. Tres inclinaciones, tres longitudes y giro completo en incrementos de tres grados a 60 Hz. Se ejecuta la cámara con y sin el control de altura sobre la misma posición y orientación. Siete pasadas de los cálculos de altura y retirada sobre las poses con cámara libre. Se excluye el segundo barrido de paredes. Se dan por separado el reloj transcurrido y el tiempo de proceso de Node, que incluye los hilos auxiliares del motor de JavaScript.",
+ "huellas": {
+  "suelo_efectivo": "cae7399bb1c7a28b97399c1d5699c36cf74710da8f651d0ccf934cf0f2bc421b",
+  "pie": "ca425013d3cd630616aec7890c01ea6fd619bc7fab268257e5f7a07360e653f7",
+  "motor": "3f02a7f61faee402b18f3de22c7aeb92e964f523c72550b3ae0422cdf9c406fd",
+  "viraje": "d4ffb2cf1d74f52cf5527539c6a7350192e03bd76b40f0c40a9e6cb40cb71956",
+  "distancia": "4c3a89ea3157af4c1cb9053eec52dda9eb19887737b7340dd2b01a67d4ff86fc",
+  "montaje": "acfaf11937926b630e1ba0582f6abe9c51d404f321a4395af7b2b71978b971a9",
+  "poses": "1ec52d497ef9f97138cfca50c3faebf56d7ac989d303dc3856d92c1056809637",
+  "techo": "dab655a092c02dd6f5ef08014aade33b154e2f0e9d2ce5e0f050a2d0c212ca12",
+  "bandas": "cd51f4b2d3ae4271ed91dae4891d3cd36925bb73a6c553065f0b5aea985dbb14",
+  "reja": "4e5ba77a8a812543db616dd201fa27e392997548dd3321cb4974896ad2d17403",
+  "apoyos": "2cc55e2082537b7b2ef24079c637905dc87b0553d94ebf4a56957fb729ff59fb",
+  "control": "daf58eb484e0911d8aa8a94f56b2e9df83b4bcf735cd5d23efa0f3809e3faaa3"
+ },
+ "posiciones": 10,
+ "pasadas": 90,
+ "lecturas": 10890,
+ "brazo_libre": 10533,
+ "modificados": 10866,
+ "porcentaje": 99.779614,
+ "mayor_descenso_m": 4.711507,
+ "mayor_correccion_grados": 47.624019,
+ "roces_antes": 14,
+ "roces_luego": 0,
+ "nuevos_roces": 0,
+ "menor_cota_relativa_m": [
+  1.611658,
+  1.626741
+ ],
+ "mayor_salto_z_m": [
+  1.912442,
+  0.371123
+ ],
+ "microsegundos_proceso_por_llamada": [
+  9.910472,
+  7.989936,
+  5.360106,
+  4.681003,
+  9.56717,
+  6.327162,
+  4.695528
+ ],
+ "mediana_microsegundos_proceso": 6.327162,
+ "microsegundos_por_llamada": [
+  28.484044,
+  28.653295,
+  23.633334,
+  21.659278,
+  47.774743,
+  38.459628,
+  25.629969
+ ],
+ "mediana_microsegundos": 28.484044,
+ "puntos": [],
+ "giroA": {
+  "pasadas": 90,
+  "lecturas": 10890,
+  "sin_meta_o_con_roce": 14,
+  "rayos": 10890,
+  "obstrucciones": {
+   "n": 3528,
+   "ejemplos": [
+    {
+     "fila": 363,
+     "registro": 3,
+     "glb": 18,
+     "posicion": [
+      86.816454,
+      -48.947655,
+      81.661003
+     ],
+     "fraccion": 0.933941
+    },
+    {
+     "fila": 363,
+     "registro": 3,
+     "glb": 18,
+     "posicion": [
+      86.49772,
+      -48.87019,
+      81.367996
+     ],
+     "fraccion": 0.800543
+    },
+    {
+     "fila": 363,
+     "registro": 3,
+     "glb": 18,
+     "posicion": [
+      86.54232,
+      -48.88103,
+      81.408997
+     ],
+     "fraccion": 0.819209
+    },
+    {
+     "fila": 364,
+     "registro": 3,
+     "glb": 18,
+     "posicion": [
+      86.782002,
+      -49.060621,
+      81.661003
+     ],
+     "fraccion": 0.944956
+    }
+   ]
+  },
+  "diagnostico": {
+   "por_primera_cara_y_distancia_a_lente_m": {
+    "18 · forjado": {
+     "n": 590,
+     "min_p05_med_p95_max": [
+      0.000174,
+      0.065541,
+      0.889415,
+      2.832467,
+      4.111791
+     ],
+     "mas_de_52mm": 568
+    },
+    "18 · dintel exterior": {
+     "n": 489,
+     "min_p05_med_p95_max": [
+      0.003489,
+      0.158721,
+      1.056753,
+      2.990601,
+      4.462588
+     ],
+     "mas_de_52mm": 475
+    },
+    "18 · vigueta": {
+     "n": 922,
+     "min_p05_med_p95_max": [
+      0.009616,
+      0.08646,
+      1.265321,
+      4.00758,
+      4.703929
+     ],
+     "mas_de_52mm": 896
+    },
+    "18 · Piedra": {
+     "n": 433,
+     "min_p05_med_p95_max": [
+      0.00272,
+      0.099822,
+      1.130699,
+      3.896041,
+      4.062293
+     ],
+     "mas_de_52mm": 420
+    },
+    "18 · entablado": {
+     "n": 683,
+     "min_p05_med_p95_max": [
+      0.001296,
+      0.132742,
+      1.466798,
+      4.154442,
+      4.44906
+     ],
+     "mas_de_52mm": 671
+    },
+    "19 · forjado": {
+     "n": 199,
+     "min_p05_med_p95_max": [
+      0.000347,
+      0.052916,
+      0.903227,
+      2.875338,
+      4.179625
+     ],
+     "mas_de_52mm": 191
+    },
+    "19 · vigueta": {
+     "n": 55,
+     "min_p05_med_p95_max": [
+      0.005961,
+      0.050102,
+      0.630773,
+      3.266047,
+      3.48421
+     ],
+     "mas_de_52mm": 52
+    },
+    "19 · dintel exterior": {
+     "n": 15,
+     "min_p05_med_p95_max": [
+      0.067077,
+      0.112033,
+      0.483501,
+      2.01758,
+      2.061925
+     ],
+     "mas_de_52mm": 15
+    },
+    "19 · balcón": {
+     "n": 18,
+     "min_p05_med_p95_max": [
+      0.148722,
+      0.15012,
+      0.637826,
+      2.259195,
+      2.395446
+     ],
+     "mas_de_52mm": 18
+    },
+    "19 · Metal": {
+     "n": 20,
+     "min_p05_med_p95_max": [
+      0.083758,
+      0.181545,
+      1.149162,
+      2.458443,
+      2.558164
+     ],
+     "mas_de_52mm": 20
+    },
+    "17 · Piedra": {
+     "n": 5,
+     "min_p05_med_p95_max": [
+      0.011292,
+      0.227469,
+      1.315175,
+      1.632272,
+      1.667206
+     ],
+     "mas_de_52mm": 4
+    },
+    "18 · Metal": {
+     "n": 25,
+     "min_p05_med_p95_max": [
+      0.012577,
+      0.059092,
+      1.202861,
+      2.671637,
+      3.339179
+     ],
+     "mas_de_52mm": 23
+    },
+    "18 · Madera": {
+     "n": 50,
+     "min_p05_med_p95_max": [
+      0.019298,
+      0.179309,
+      1.139186,
+      2.948168,
+      2.960826
+     ],
+     "mas_de_52mm": 49
+    },
+    "18 · Cristal": {
+     "n": 16,
+     "min_p05_med_p95_max": [
+      0.390505,
+      0.39128,
+      0.817749,
+      1.025889,
+      1.075146
+     ],
+     "mas_de_52mm": 16
+    },
+    "19 · Cristal": {
+     "n": 3,
+     "min_p05_med_p95_max": [
+      0.705354,
+      0.720104,
+      0.852853,
+      0.893541,
+      0.898062
+     ],
+     "mas_de_52mm": 3
+    },
+    "19 · Piedra": {
+     "n": 3,
+     "min_p05_med_p95_max": [
+      0.357478,
+      0.377557,
+      0.558275,
+      0.797476,
+      0.824054
+     ],
+     "mas_de_52mm": 3
+    },
+    "19 · Madera": {
+     "n": 2,
+     "min_p05_med_p95_max": [
+      0.371629,
+      0.405258,
+      0.707912,
+      1.010566,
+      1.044194
+     ],
+     "mas_de_52mm": 2
+    }
+   },
+   "por_sentido": {
+    "Ramal 1 0.6 2.4 · ida": 42,
+    "Ramal 1 0.6 3.65 · ida": 47,
+    "Ramal 1 0.6 5.25 · ida": 48,
+    "Ramal 1 0.98 2.4 · ida": 90,
+    "Ramal 1 0.98 3.65 · ida": 101,
+    "Ramal 1 0.98 5.25 · ida": 98,
+    "Ramal 73 0.225 5.25 · ida": 3,
+    "Ramal 73 0.6 2.4 · ida": 43,
+    "Ramal 73 0.6 3.65 · ida": 41,
+    "Ramal 73 0.6 5.25 · ida": 43,
+    "Ramal 73 0.98 2.4 · ida": 90,
+    "Ramal 73 0.98 3.65 · ida": 85,
+    "Ramal 73 0.98 5.25 · ida": 87,
+    "Ramal 145 0.6 2.4 · ida": 73,
+    "Ramal 145 0.6 3.65 · ida": 75,
+    "Ramal 145 0.6 5.25 · ida": 75,
+    "Ramal 145 0.98 2.4 · ida": 108,
+    "Ramal 145 0.98 3.65 · ida": 109,
+    "Ramal 145 0.98 5.25 · ida": 107,
+    "Ramal 1 0.225 5.25 · vuelta": 5,
+    "Ramal 1 0.6 2.4 · vuelta": 19,
+    "Ramal 1 0.6 3.65 · vuelta": 28,
+    "Ramal 1 0.6 5.25 · vuelta": 35,
+    "Ramal 1 0.98 2.4 · vuelta": 83,
+    "Ramal 1 0.98 3.65 · vuelta": 87,
+    "Ramal 1 0.98 5.25 · vuelta": 90,
+    "Ramal 73 0.225 5.25 · vuelta": 6,
+    "Ramal 73 0.6 2.4 · vuelta": 57,
+    "Ramal 73 0.6 3.65 · vuelta": 60,
+    "Ramal 73 0.6 5.25 · vuelta": 59,
+    "Ramal 73 0.98 2.4 · vuelta": 106,
+    "Ramal 73 0.98 3.65 · vuelta": 109,
+    "Ramal 73 0.98 5.25 · vuelta": 111,
+    "Ramal 145 0.225 5.25 · vuelta": 3,
+    "Ramal 145 0.6 2.4 · vuelta": 40,
+    "Ramal 145 0.6 3.65 · vuelta": 41,
+    "Ramal 145 0.6 5.25 · vuelta": 40,
+    "Ramal 145 0.98 2.4 · vuelta": 91,
+    "Ramal 145 0.98 3.65 · vuelta": 90,
+    "Ramal 145 0.98 5.25 · vuelta": 94,
+    "Entrada 1 0.6 2.4 · ida": 35,
+    "Entrada 1 0.6 3.65 · ida": 36,
+    "Entrada 1 0.6 5.25 · ida": 38,
+    "Entrada 1 0.98 2.4 · ida": 15,
+    "Entrada 1 0.98 3.65 · ida": 26,
+    "Entrada 1 0.98 5.25 · ida": 30,
+    "Entrada 73 0.6 2.4 · ida": 49,
+    "Entrada 73 0.6 3.65 · ida": 52,
+    "Entrada 73 0.6 5.25 · ida": 53,
+    "Entrada 73 0.98 2.4 · ida": 66,
+    "Entrada 73 0.98 3.65 · ida": 64,
+    "Entrada 73 0.98 5.25 · ida": 64,
+    "Salida 1 0.6 2.4 · ida": 44,
+    "Salida 1 0.6 3.65 · ida": 44,
+    "Salida 1 0.6 5.25 · ida": 46,
+    "Salida 1 0.98 2.4 · ida": 40,
+    "Salida 1 0.98 3.65 · ida": 37,
+    "Salida 1 0.98 5.25 · ida": 38,
+    "Salida 49 0.6 2.4 · ida": 24,
+    "Salida 49 0.6 3.65 · ida": 27,
+    "Salida 49 0.6 5.25 · ida": 27,
+    "Salida 49 0.98 2.4 · ida": 15,
+    "Salida 49 0.98 3.65 · ida": 15,
+    "Salida 49 0.98 5.25 · ida": 24
+   }
+  },
+  "centros_interceptados": {
+   "n": 0,
+   "ejemplos": []
+  },
+  "sha256": {
+   "17": "95be9c45b1cd262e6435a320e4e08018e8f83f0cf6bb9528884cca034ae6624d",
+   "18": "62ed73b4a4ec8ab2b92cb4ab45cdc73abe93921b3a2406926be78861d607905b",
+   "19": "fd34ed82d87588672688c7ed462d3331e919fbc315839bf96797c545384cabb6"
+  },
+  "ensayos": "94ab36bc67917e6aba2980a1881f33dc232222553acb8d4f2b2ae298fb0dd5f4",
+  "minimo_sobre_suelo": 1.611658,
+  "mayor_incremento_por_cuadro": 1.912442,
+  "saltos": {
+   "radio_m": {
+    "n": 10890,
+    "min_p05_med_p95_max": [
+     0.469911,
+     0.994269,
+     2.657486,
+     5.317666,
+     6.39284
+    ]
+   },
+   "giro_horizontal_grados": {
+    "n": 10800,
+    "min_p05_med_p95_max": [
+     2.135757,
+     2.500084,
+     2.988147,
+     3.627041,
+     8.803038
+    ]
+   },
+   "giro_vertical_grados": {
+    "n": 10800,
+    "min_p05_med_p95_max": [
+     0.0,
+     0.0,
+     0.28264,
+     1.078943,
+     1.107757
+    ]
+   },
+   "vectores_m": {
+    "n": 10800,
+    "min_p05_med_p95_max": [
+     0.020688,
+     0.046325,
+     0.114311,
+     0.220256,
+     2.812414
+    ]
+   },
+   "horizontal_m": {
+    "n": 10800,
+    "min_p05_med_p95_max": [
+     0.019829,
+     0.045098,
+     0.106442,
+     0.202179,
+     2.597636
+    ]
+   },
+   "vertical_m": {
+    "n": 10800,
+    "min_p05_med_p95_max": [
+     1e-06,
+     0.001222,
+     0.030074,
+     0.119617,
+     1.912442
+    ]
+   },
+   "mayores_40cm": 61,
+   "mayores_1m": 13,
+   "z_mayor_40cm": 23
+  }
+ },
+ "giroB": {
+  "pasadas": 90,
+  "lecturas": 10890,
+  "sin_meta_o_con_roce": 0,
+  "rayos": 10890,
+  "obstrucciones": {
+   "n": 0,
+   "ejemplos": []
+  },
+  "diagnostico": {
+   "por_primera_cara_y_distancia_a_lente_m": {},
+   "por_sentido": {}
+  },
+  "centros_interceptados": {
+   "n": 0,
+   "ejemplos": []
+  },
+  "sha256": {
+   "17": "95be9c45b1cd262e6435a320e4e08018e8f83f0cf6bb9528884cca034ae6624d",
+   "18": "62ed73b4a4ec8ab2b92cb4ab45cdc73abe93921b3a2406926be78861d607905b",
+   "19": "fd34ed82d87588672688c7ed462d3331e919fbc315839bf96797c545384cabb6"
+  },
+  "ensayos": "3e4423072de4e7e661088abd53469d8bf713fd079c529a30fcf2f9ba72e2905d",
+  "minimo_sobre_suelo": 1.626741,
+  "mayor_incremento_por_cuadro": 0.371123,
+  "saltos": {
+   "radio_m": {
+    "n": 10890,
+    "min_p05_med_p95_max": [
+     0.527898,
+     0.946131,
+     2.445561,
+     4.292733,
+     6.085556
+    ]
+   },
+   "giro_horizontal_grados": {
+    "n": 10800,
+    "min_p05_med_p95_max": [
+     1.383808,
+     2.688834,
+     3.000122,
+     3.335777,
+     5.924613
+    ]
+   },
+   "giro_vertical_grados": {
+    "n": 10800,
+    "min_p05_med_p95_max": [
+     0.0,
+     0.022629,
+     0.400583,
+     1.107757,
+     1.107757
+    ]
+   },
+   "vectores_m": {
+    "n": 10800,
+    "min_p05_med_p95_max": [
+     0.022858,
+     0.045671,
+     0.132776,
+     0.29969,
+     0.450882
+    ]
+   },
+   "horizontal_m": {
+    "n": 10800,
+    "min_p05_med_p95_max": [
+     0.022675,
+     0.045307,
+     0.126771,
+     0.274493,
+     0.405259
+    ]
+   },
+   "vertical_m": {
+    "n": 10800,
+    "min_p05_med_p95_max": [
+     0.0,
+     0.000325,
+     0.020628,
+     0.13118,
+     0.371123
+    ]
+   },
+   "mayores_40cm": 23,
+   "mayores_1m": 0,
+   "z_mayor_40cm": 0
+  }
+ }
+}

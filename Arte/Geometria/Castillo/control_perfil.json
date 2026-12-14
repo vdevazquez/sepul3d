@@ -1,6 +1,6 @@
 {
   "sha_control": "d4a974145809b20fe15ca425b474127d9cfc98368e3696ea09666f9062c18c37",
-  "sha_ensayo": "9c926dcf2110e9f785a242827404c812ed8234838b48b14817bbc726d9a1f93a",
+  "sha_ensayo": "7644ced57e8a5a1f8d5e7c877b3fc03379b26c2bc6f477c97d87454350d8069a",
   "tramos": [
     {
       "vista": 2016,
@@ -129,7 +129,7 @@
       "diferencia_ensayo_px": [
         4.19,
         -0.83,
-        -87.98,
+        -79.51,
         0.0,
         4.17
       ]
@@ -421,7 +421,7 @@
       "diferencia_ensayo_px": [
         1.59,
         0.83,
-        -86.99,
+        -81.1,
         0.8,
         8.07
       ]
@@ -724,7 +724,7 @@
       "bajo_espadana_o_nido": [
         false,
         false,
-        true,
+        false,
         true,
         true,
         true,
@@ -733,16 +733,16 @@
         false
       ],
       "control_px": {
-        "n": 5,
-        "mediana": 33.155,
-        "p95": 41.223,
+        "n": 6,
+        "mediana": 28.913,
+        "p95": 40.89,
         "max": 42.553
       },
       "ensayo_px": {
-        "n": 5,
-        "mediana": 11.17,
-        "p95": 18.25,
-        "max": 19.221
+        "n": 6,
+        "mediana": 12.769,
+        "p95": 20.33,
+        "max": 20.7
       },
       "diferencia_control_px": [
         -24.67,
@@ -758,9 +758,9 @@
       "diferencia_ensayo_px": [
         10.47,
         19.22,
-        -121.51,
-        -137.44,
-        -185.12,
+        20.7,
+        -117.76,
+        -176.48,
         12.42,
         11.17,
         8.79,
@@ -974,15 +974,15 @@
   "criterio": "Se excluyen todas las columnas que intersectan el rango proyectado de los vértices situados por encima de Z local 98,14 m en cualquiera de los dos ensayos. La tabla completa se conserva con esas columnas marcadas.",
   "mamposteria_px": {
     "control": {
-      "n": 90,
-      "mediana": 14.152,
-      "p95": 56.605,
+      "n": 91,
+      "mediana": 13.974,
+      "p95": 56.314,
       "max": 63.872
     },
     "ensayo": {
-      "n": 90,
-      "mediana": 4.088,
-      "p95": 19.488,
+      "n": 91,
+      "mediana": 4.114,
+      "p95": 20.034,
       "max": 31.433
     }
   },
@@ -996,8 +996,8 @@
     "ensayo": {
       "n": 97,
       "mediana": 4.193,
-      "p95": 42.544,
-      "max": 185.124
+      "p95": 26.565,
+      "max": 176.482
     }
   }
 }

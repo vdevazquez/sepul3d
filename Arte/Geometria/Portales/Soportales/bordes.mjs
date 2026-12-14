@@ -41,7 +41,7 @@ const bordeHocico=process.argv.includes('--testera')
 const sueltos=process.argv.includes('--sueltos')
 const carga='../../../../Pruebas/Mision/Partidas/05_Camino_del_Trigo.json'
 const ejemplo=JSON.parse(bytes(carga))
-const hashAntes=Object.fromEntries(['geo.js','continuidad.js','recuperarSoportal.js','motor.js','contactoMula.js','contornos.json'].map(k=>[k,sha(bytes(web+k))]))
+const hashAntes=Object.fromEntries(['geo.js','continuidad.js','recuperarSoportal.js','motor.js','viraje.js','distancia.js','contactoMula.js','control.json','borde.js','../Arte/Referencias/Sur18/techo.js','contornos.json'].map(k=>[k,sha(bytes(web+k))]))
 const limite=C.radioElvira+C.radioMula
 const ciego=(g,v)=>!!(bloquea(g,v[0],v[1]-.0005,false)||bloquea(g,v[3].extremo,v[1]-.0005,false)||!g.clear(v[0],v[3].extremo,v[1]-.0005,true))
 const rango=(g,d)=>{

@@ -1,123 +1,123 @@
 aab69892fffa4e09b97ce54bd2a54ce885627dd64513d728d72a119850b560e7  Content/Datos/Maqueta.spl
 64d1bbae661881ab9fded8973fd3c4f307c2d57133ed9c46ac4f2e50a1d440d9  Content/Datos/Suelo2025.spl
-d843be5a2bc8a103987b9477335b69f879eb99d75ebb7af11442e61704f486f9  Content/Datos/Borde.spl
-a33b698e008f092818d51248549a760b947be2ac9ebcc0653cbcfec695edb515  Content/Datos/Ensayos.spl
-fb870cc4301f1624e4e940667d109ffc6bd38e13d4fdde0487aa5c36fc066377  Pruebas/UE/prismas.txt
-d45711f6dbb1016d8a41d7f28468ca39dd8f73fab5e2ef51a2c23be293707fc6  Content/Datos/Figuras.spl
-67712c3cc5c74e62311c9f002adc59f364e2fc1503c341c8271a07e1acaf01d2  Content/Datos/Movimientos.spl
+5f6159e37c38415b6024a9ca81e02c995e6526e254813afafd29673e9f42f7ee  Content/Datos/Borde.spl
+f7fb00f469f3aeddd8b34643ec35c7200935f4bca0fffb52e304f16bb085629d  Content/Datos/Ensayos.spl
+a41875185699c36b98151de8a6c1a9bfe014bd721ab6273982949f6a33c78a47  Pruebas/UE/prismas.txt
+688597678924b365f982bfe8121c1200f7eb8b8626da70ae77f675e85e24553f  Content/Datos/Figuras.spl
+ec8c84dcba32509f3a6f18c0bd6e7606596cf8b49d5856503ce48e468d9949c8  Content/Datos/Movimientos.spl
 c10a7fdd2d7aeb01cab30d75308cd2c4af4c16092e7b135224c75a0f922bb35f  Content/Datos/Puntos.spl
 016543dd2ac7b80eb6cb7bce0a3efd0a5bd6edd62ff958c1b7177e135c3a553f  Trayectorias temporales
-38 OK  Prismas de cámara · 393 contornos, 4704 caras, 303 pares de cotas absolutas. 3624 barridos horizontales y 606 verticales en aislamiento.
+38 OK  Prismas de cámara · 460 contornos, 5524 caras, 370 pares de cotas absolutas. 4440 barridos horizontales y 740 verticales en aislamiento.
 Sonda de 14 cm. Prueba geométrica, sin UE ni renderizado.
 Se incluyen SPL1, LDR1, BOR1 y los prismas de mobiliario. Se compara con VIS1 de arquitectura, sin coches, árboles, firmes ni cierres enterrados.
 El giro y la velocidad provienen de la marcha en planta. Todos los recorridos con mula incluyen su cápsula móvil. Se omiten los demás cuerpos, el retardo del brazo y la respuesta del controlador.
 Encuentro de 0 a 4 s y de 45,5 a 52 s. Cruces cortos del PK 161 al 177 m. Distancias en cm, tiempos en s, PK en m, ángulos en grados. Los campos cara y pecho usan la cápsula. El sufijo _fig indica prueba con las mallas animadas.
    Encuentro 30 Hz normal n=315 salto=36.382 altura=221.979/393.065 ojo_mula_xy=10.067 ojo_mula_z=196.031 pie_grados=4.049 choques=0 cortes=0 oculta=0 cara_fig=0 pecho_fig=0
 Trigo al Museo 30 Hz
-Anticipación y salida suave · 3223 muestras · mediana 365.926 cm · mínimo 327.612 cm a los 99.367 s, EN local -5.531 78.127 · menores de 64 cm 0 · mayor cambio 12.714 cm a los 99.267 s
-   Mayor desplazamiento espacial 39.945 cm a los 32.567 s. 11.123 previsiones geométricas por muestra.
+Anticipación y salida suave · 3223 muestras · mediana 365.925 cm · mínimo 258.113 cm a los 33.167 s, EN local 51.389 -5.703 · menores de 64 cm 0 · mayor cambio 12.714 cm a los 99.267 s
+   Mayor desplazamiento espacial 36.382 cm a los 48.733 s. 12.386 previsiones geométricas por muestra.
    Azogue 161 a 177 m · mínimo 327.612 cm, máximo cambio de brazo 12.714 cm, desplazamiento espacial máximo 19.637 cm.
    Encuentro 60 Hz normal n=630 salto=20.115 altura=221.979/393.069 ojo_mula_xy=16.319 ojo_mula_z=195.893 pie_grados=4.046 choques=0 cortes=0 oculta=0 cara_fig=0 pecho_fig=0
 Trigo al Museo 60 Hz
 Envolvente · 6445 muestras · mediana 365.927 cm · mínimo 203.231 cm a los 32.983 s, EN local 51.464 -6.009 · menores de 64 cm 0 · mayor cambio 271.965 cm a los 32.983 s
 Envolvente y estudios · 6445 muestras · mediana 365.926 cm · mínimo 143.777 cm a los 32.600 s, EN local 51.586 -6.629 · menores de 64 cm 0 · mayor cambio 344.920 cm a los 32.600 s · acortamientos extra >2 cm 8 [2002 = 8]
-Estudios y hombro adaptado · 6445 muestras · mediana 365.927 cm · mínimo 338.485 cm a los 99.267 s, EN local -5.433 78.003 · menores de 64 cm 0 · mayor cambio 6.393 cm a los 99.217 s
-Anticipación y salida suave · 6445 muestras · mediana 365.926 cm · mínimo 325.331 cm a los 99.350 s, EN local -5.518 78.111 · menores de 64 cm 0 · mayor cambio 6.351 cm a los 99.233 s
-   Mayor desplazamiento espacial 21.121 cm a los 32.567 s. 13.239 previsiones geométricas por muestra.
+Estudios y hombro adaptado · 6445 muestras · mediana 365.927 cm · mínimo 338.485 cm a los 99.267 s, EN local -5.433 78.003 · menores de 64 cm 0 · mayor cambio 82.964 cm a los 40.000 s
+Anticipación y salida suave · 6445 muestras · mediana 365.925 cm · mínimo 255.798 cm a los 33.167 s, EN local 51.392 -5.715 · menores de 64 cm 0 · mayor cambio 6.351 cm a los 99.233 s
+   Mayor desplazamiento espacial 20.115 cm a los 48.733 s. 14.499 previsiones geométricas por muestra.
    Azogue 161 a 177 m · mínimo 325.331 cm, máximo cambio de brazo 6.351 cm, desplazamiento espacial máximo 10.094 cm.
    Encuentro 60 Hz reducido n=630 salto=20.115 altura=221.979/393.069 ojo_mula_xy=16.319 ojo_mula_z=195.893 pie_grados=4.046 choques=0 cortes=0 oculta=0 cara_fig=0 pecho_fig=0
 Trigo al Museo 60 Hz · sin retardo
-Anticipación y salida suave · 6445 muestras · mediana 365.926 cm · mínimo 325.819 cm a los 99.350 s, EN local -5.518 78.111 · menores de 64 cm 0 · mayor cambio 6.351 cm a los 99.233 s
-   Mayor desplazamiento espacial 22.568 cm a los 32.567 s. 11.127 previsiones geométricas por muestra.
+Anticipación y salida suave · 6445 muestras · mediana 365.925 cm · mínimo 273.564 cm a los 33.350 s, EN local 51.316 -5.422 · menores de 64 cm 0 · mayor cambio 6.351 cm a los 99.233 s
+   Mayor desplazamiento espacial 20.115 cm a los 48.733 s. 12.391 previsiones geométricas por muestra.
    Azogue 161 a 177 m · mínimo 325.819 cm, máximo cambio de brazo 6.351 cm, desplazamiento espacial máximo 10.326 cm.
    Encuentro 120 Hz normal n=1260 salto=10.022 altura=221.972/393.071 ojo_mula_xy=19.221 ojo_mula_z=195.823 pie_grados=4.045 choques=0 cortes=0 oculta=0 cara_fig=0 pecho_fig=0
 Trigo al Museo 120 Hz
-Anticipación y salida suave · 12890 muestras · mediana 365.926 cm · mínimo 323.704 cm a los 99.333 s, EN local -5.504 78.092 · menores de 64 cm 0 · mayor cambio 3.188 cm a los 99.200 s
-   Mayor desplazamiento espacial 11.149 cm a los 32.567 s. 11.126 previsiones geométricas por muestra.
+Anticipación y salida suave · 12890 muestras · mediana 365.925 cm · mínimo 257.172 cm a los 33.175 s, EN local 51.389 -5.707 · menores de 64 cm 0 · mayor cambio 3.188 cm a los 99.200 s
+   Mayor desplazamiento espacial 10.022 cm a los 48.733 s. 12.386 previsiones geométricas por muestra.
    Azogue 161 a 177 m · mínimo 323.704 cm, máximo cambio de brazo 3.188 cm, desplazamiento espacial máximo 5.251 cm.
 Subida y regreso 30 Hz
-Anticipación y salida suave · 4495 muestras · mediana 365.925 cm · mínimo 247.504 cm a los 149.100 s, EN local 20.218 2.320 · menores de 64 cm 0 · mayor cambio 11.433 cm a los 0.567 s
-   Mayor desplazamiento espacial 48.981 cm a los 80.767 s. 11.076 previsiones geométricas por muestra.
+Anticipación y salida suave · 4495 muestras · mediana 365.925 cm · mínimo 214.725 cm a los 149.200 s, EN local 20.343 2.266 · menores de 64 cm 0 · mayor cambio 11.433 cm a los 0.567 s
+   Mayor desplazamiento espacial 48.981 cm a los 80.767 s. 11.071 previsiones geométricas por muestra.
 Subida y regreso 60 Hz
 Envolvente · 8989 muestras · mediana 365.925 cm · mínimo 52.179 cm a los 149.067 s, EN local 20.214 2.322 · menores de 64 cm 25 · mayor cambio 308.753 cm a los 149.000 s
 Envolvente y estudios · 8989 muestras · mediana 365.925 cm · mínimo 52.179 cm a los 149.067 s, EN local 20.214 2.322 · menores de 64 cm 25 · mayor cambio 308.753 cm a los 149.000 s · acortamientos extra >2 cm 36 [540 = 36]
 Estudios y hombro adaptado · 8989 muestras · mediana 365.925 cm · mínimo 302.773 cm a los 0.017 s, EN local 21.209 1.887 · menores de 64 cm 0 · mayor cambio 2.185 cm a los 0.617 s
-Anticipación y salida suave · 8989 muestras · mediana 365.925 cm · mínimo 230.475 cm a los 149.083 s, EN local 20.235 2.313 · menores de 64 cm 0 · mayor cambio 5.717 cm a los 149.100 s
-   Mayor desplazamiento espacial 24.452 cm a los 80.767 s. 13.094 previsiones geométricas por muestra.
+Anticipación y salida suave · 8989 muestras · mediana 365.925 cm · mínimo 211.575 cm a los 149.183 s, EN local 20.360 2.259 · menores de 64 cm 0 · mayor cambio 5.717 cm a los 149.217 s
+   Mayor desplazamiento espacial 24.452 cm a los 80.767 s. 13.088 previsiones geométricas por muestra.
 Subida y regreso 60 Hz · sin retardo
-Anticipación y salida suave · 8989 muestras · mediana 365.925 cm · mínimo 251.925 cm a los 149.117 s, EN local 20.277 2.295 · menores de 64 cm 0 · mayor cambio 3.617 cm a los 0.567 s
-   Mayor desplazamiento espacial 24.452 cm a los 80.767 s. 11.079 previsiones geométricas por muestra.
+Anticipación y salida suave · 8989 muestras · mediana 365.925 cm · mínimo 236.725 cm a los 149.217 s, EN local 20.401 2.240 · menores de 64 cm 0 · mayor cambio 3.617 cm a los 0.567 s
+   Mayor desplazamiento espacial 24.452 cm a los 80.767 s. 11.073 previsiones geométricas por muestra.
 Subida y regreso 120 Hz
-Anticipación y salida suave · 17978 muestras · mediana 365.925 cm · mínimo 228.900 cm a los 149.100 s, EN local 20.243 2.309 · menores de 64 cm 0 · mayor cambio 2.858 cm a los 0.567 s
-   Mayor desplazamiento espacial 12.265 cm a los 80.742 s. 11.076 previsiones geométricas por muestra.
+Anticipación y salida suave · 17978 muestras · mediana 365.925 cm · mínimo 210.000 cm a los 149.200 s, EN local 20.368 2.255 · menores de 64 cm 0 · mayor cambio 2.858 cm a los 0.567 s
+   Mayor desplazamiento espacial 12.265 cm a los 80.742 s. 11.071 previsiones geométricas por muestra.
 Porte S2 30 Hz
-Anticipación y salida suave · 2830 muestras · mediana 488.697 cm · mínimo 372.180 cm a los 0.033 s, EN local 8.667 71.774 · menores de 64 cm 0 · mayor cambio 11.433 cm a los 0.667 s
-   Mayor desplazamiento espacial 37.581 cm a los 0.633 s. 10.998 previsiones geométricas por muestra.
+Anticipación y salida suave · 2830 muestras · mediana 488.697 cm · mínimo 372.056 cm a los 0.033 s, EN local 8.667 71.774 · menores de 64 cm 0 · mayor cambio 11.433 cm a los 0.633 s
+   Mayor desplazamiento espacial 33.072 cm a los 0.633 s. 12.014 previsiones geométricas por muestra.
 Porte S2 60 Hz
 Envolvente · 5659 muestras · mediana 488.697 cm · mínimo 368.619 cm a los 0.017 s, EN local 8.666 71.778 · menores de 64 cm 0 · mayor cambio 14.055 cm a los 0.650 s
-Envolvente y estudios · 5659 muestras · mediana 488.697 cm · mínimo 368.619 cm a los 0.017 s, EN local 8.666 71.778 · menores de 64 cm 0 · mayor cambio 14.858 cm a los 0.650 s · acortamientos extra >2 cm 4 [2105 = 4]
-Estudios y hombro adaptado · 5659 muestras · mediana 488.697 cm · mínimo 368.619 cm a los 0.017 s, EN local 8.666 71.778 · menores de 64 cm 0 · mayor cambio 14.858 cm a los 0.650 s
-Anticipación y salida suave · 5659 muestras · mediana 488.697 cm · mínimo 368.619 cm a los 0.017 s, EN local 8.666 71.778 · menores de 64 cm 0 · mayor cambio 5.717 cm a los 0.617 s
-   Mayor desplazamiento espacial 24.230 cm a los 0.617 s. 13.001 previsiones geométricas por muestra.
+Envolvente y estudios · 5659 muestras · mediana 488.697 cm · mínimo 368.619 cm a los 0.017 s, EN local 8.666 71.778 · menores de 64 cm 0 · mayor cambio 14.858 cm a los 0.650 s · acortamientos extra >2 cm 4 [2106 = 4]
+Estudios y hombro adaptado · 5659 muestras · mediana 488.697 cm · mínimo 368.590 cm a los 0.017 s, EN local 8.666 71.778 · menores de 64 cm 0 · mayor cambio 14.096 cm a los 0.650 s
+Anticipación y salida suave · 5659 muestras · mediana 488.697 cm · mínimo 368.590 cm a los 0.017 s, EN local 8.666 71.778 · menores de 64 cm 0 · mayor cambio 5.717 cm a los 0.617 s
+   Mayor desplazamiento espacial 20.134 cm a los 3.750 s. 14.021 previsiones geométricas por muestra.
 Porte S2 60 Hz · sin retardo
-Anticipación y salida suave · 5659 muestras · mediana 488.697 cm · mínimo 368.619 cm a los 0.017 s, EN local 8.666 71.778 · menores de 64 cm 0 · mayor cambio 3.617 cm a los 0.617 s
-   Mayor desplazamiento espacial 23.977 cm a los 0.617 s. 11.000 previsiones geométricas por muestra.
+Anticipación y salida suave · 5659 muestras · mediana 488.697 cm · mínimo 368.590 cm a los 0.017 s, EN local 8.666 71.778 · menores de 64 cm 0 · mayor cambio 3.617 cm a los 0.617 s
+   Mayor desplazamiento espacial 20.134 cm a los 3.750 s. 12.020 previsiones geométricas por muestra.
 Porte S2 120 Hz
-Anticipación y salida suave · 11318 muestras · mediana 488.697 cm · mínimo 366.818 cm a los 0.008 s, EN local 8.665 71.779 · menores de 64 cm 0 · mayor cambio 2.858 cm a los 0.617 s
-   Mayor desplazamiento espacial 11.938 cm a los 0.608 s. 11.001 previsiones geométricas por muestra.
+Anticipación y salida suave · 11318 muestras · mediana 488.697 cm · mínimo 366.811 cm a los 0.008 s, EN local 8.665 71.779 · menores de 64 cm 0 · mayor cambio 2.858 cm a los 0.608 s
+   Mayor desplazamiento espacial 10.076 cm a los 3.742 s. 12.022 previsiones geométricas por muestra.
 Retorno Azogue 30 Hz
 Anticipación y salida suave · 3289 muestras · mediana 488.697 cm · mínimo 325.936 cm a los 7.933 s, EN local -2.590 75.066 · menores de 64 cm 0 · mayor cambio 11.433 cm a los 7.967 s
-   Mayor desplazamiento espacial 20.507 cm a los 19.067 s. 11.073 previsiones geométricas por muestra.
+   Mayor desplazamiento espacial 20.507 cm a los 19.067 s. 11.906 previsiones geométricas por muestra.
    Azogue 161 a 177 m · mínimo 325.936 cm, máximo cambio de brazo 11.433 cm, desplazamiento espacial máximo 11.113 cm.
 Retorno Azogue 60 Hz
 Envolvente · 6577 muestras · mediana 488.697 cm · mínimo 368.619 cm a los 0.017 s, EN local -9.719 84.015 · menores de 64 cm 0 · mayor cambio 3.548 cm a los 0.033 s
-Envolvente y estudios · 6577 muestras · mediana 488.697 cm · mínimo 171.400 cm a los 3.483 s, EN local -6.934 79.918 · menores de 64 cm 0 · mayor cambio 258.354 cm a los 3.483 s · acortamientos extra >2 cm 18 [2105 = 18]
-Estudios y hombro adaptado · 6577 muestras · mediana 488.697 cm · mínimo 368.619 cm a los 0.017 s, EN local -9.719 84.015 · menores de 64 cm 0 · mayor cambio 3.548 cm a los 0.033 s
+Envolvente y estudios · 6577 muestras · mediana 488.697 cm · mínimo 171.400 cm a los 3.483 s, EN local -6.934 79.918 · menores de 64 cm 0 · mayor cambio 258.354 cm a los 3.483 s · acortamientos extra >2 cm 18 [2106 = 18]
+Estudios y hombro adaptado · 6577 muestras · mediana 488.697 cm · mínimo 368.590 cm a los 0.017 s, EN local -9.719 84.015 · menores de 64 cm 0 · mayor cambio 3.465 cm a los 0.033 s
 Anticipación y salida suave · 6577 muestras · mediana 488.697 cm · mínimo 338.887 cm a los 7.883 s, EN local -2.669 75.096 · menores de 64 cm 0 · mayor cambio 5.717 cm a los 7.900 s
-   Mayor desplazamiento espacial 10.256 cm a los 19.033 s. 13.147 previsiones geométricas por muestra.
+   Mayor desplazamiento espacial 10.256 cm a los 19.033 s. 13.980 previsiones geométricas por muestra.
    Azogue 161 a 177 m · mínimo 338.887 cm, máximo cambio de brazo 5.717 cm, desplazamiento espacial máximo 5.624 cm.
 Retorno Azogue 60 Hz · sin retardo
 Anticipación y salida suave · 6577 muestras · mediana 488.697 cm · mínimo 319.708 cm a los 8.000 s, EN local -2.506 75.038 · menores de 64 cm 0 · mayor cambio 3.617 cm a los 8.200 s
-   Mayor desplazamiento espacial 10.256 cm a los 19.033 s. 11.074 previsiones geométricas por muestra.
+   Mayor desplazamiento espacial 10.256 cm a los 19.033 s. 11.907 previsiones geométricas por muestra.
    Azogue 161 a 177 m · mínimo 319.708 cm, máximo cambio de brazo 3.617 cm, desplazamiento espacial máximo 5.058 cm.
 Retorno Azogue 120 Hz
 Anticipación y salida suave · 13153 muestras · mediana 488.697 cm · mínimo 343.440 cm a los 7.858 s, EN local -2.709 75.111 · menores de 64 cm 0 · mayor cambio 2.639 cm a los 7.867 s
-   Mayor desplazamiento espacial 5.128 cm a los 19.025 s. 11.075 previsiones geométricas por muestra.
+   Mayor desplazamiento espacial 5.128 cm a los 19.025 s. 11.907 previsiones geométricas por muestra.
    Azogue 161 a 177 m · mínimo 343.440 cm, máximo cambio de brazo 2.639 cm, desplazamiento espacial máximo 2.827 cm.
-Paso ida carga=0 30 Hz normal n=290 brazo=325.923 variacion=7.123 salto=11.085 altura=208.643/350.928 ojo_mula_xy=127.523 pk=172.102 ojo_mula_z=177.949 pie_grados=4.601 pk=172.102 proxima=1 altura_cerca=218.350 vertical_cerca=29.651 cabeza_cerca=218.716 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso ida carga=0 30 Hz reducido n=290 brazo=285.423 variacion=7.233 salto=9.836 altura=208.643/350.928 ojo_mula_xy=94.594 pk=172.102 ojo_mula_z=177.949 pie_grados=3.700 pk=172.102 proxima=17 altura_cerca=213.898 vertical_cerca=21.264 cabeza_cerca=182.246 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso ida carga=0 60 Hz normal n=579 brazo=335.522 variacion=5.717 salto=5.577 altura=208.941/350.958 ojo_mula_xy=133.797 pk=172.229 ojo_mula_z=178.789 pie_grados=4.663 pk=172.229 proxima=0 altura_cerca=0.000 vertical_cerca=0.000 cabeza_cerca=0.000 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso ida carga=0 60 Hz reducido n=579 brazo=292.763 variacion=3.617 salto=4.949 altura=208.941/350.958 ojo_mula_xy=98.081 pk=172.202 ojo_mula_z=178.789 pie_grados=3.876 pk=172.202 proxima=33 altura_cerca=214.374 vertical_cerca=21.735 cabeza_cerca=185.905 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso ida carga=0 120 Hz normal n=1158 brazo=340.618 variacion=2.858 salto=2.911 altura=209.097/350.945 ojo_mula_xy=137.229 pk=172.292 ojo_mula_z=179.198 pie_grados=4.685 pk=172.292 proxima=0 altura_cerca=0.000 vertical_cerca=0.000 cabeza_cerca=0.000 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso ida carga=0 120 Hz reducido n=1158 brazo=298.779 variacion=1.808 salto=2.911 altura=209.097/350.945 ojo_mula_xy=101.986 pk=172.265 ojo_mula_z=179.198 pie_grados=4.002 pk=172.279 proxima=67 altura_cerca=214.538 vertical_cerca=21.899 cabeza_cerca=190.172 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso ida carga=1 30 Hz normal n=323 brazo=345.381 variacion=11.433 salto=10.684 altura=208.706/350.940 ojo_mula_xy=151.788 pk=172.391 ojo_mula_z=177.492 pie_grados=4.638 pk=172.391 proxima=0 altura_cerca=0.000 vertical_cerca=0.000 cabeza_cerca=0.000 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso ida carga=1 30 Hz reducido n=323 brazo=304.881 variacion=7.233 salto=9.446 altura=208.706/350.940 ojo_mula_xy=117.112 pk=172.341 ojo_mula_z=177.492 pie_grados=4.018 pk=172.391 proxima=13 altura_cerca=212.793 vertical_cerca=20.184 cabeza_cerca=202.225 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso ida carga=1 60 Hz normal n=646 brazo=356.368 variacion=5.717 salto=5.363 altura=208.983/350.942 ojo_mula_xy=155.688 pk=171.839 ojo_mula_z=178.231 pie_grados=5.265 pk=172.530 proxima=0 altura_cerca=0.000 vertical_cerca=0.000 cabeza_cerca=0.000 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso ida carga=1 60 Hz reducido n=646 brazo=313.791 variacion=3.617 salto=4.741 altura=208.983/350.942 ojo_mula_xy=117.341 pk=171.913 ojo_mula_z=178.231 pie_grados=4.072 pk=172.505 proxima=17 altura_cerca=213.095 vertical_cerca=20.477 cabeza_cerca=207.587 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso ida carga=1 120 Hz normal n=1290 brazo=362.028 variacion=2.858 salto=2.822 altura=209.125/350.967 ojo_mula_xy=156.579 pk=171.871 ojo_mula_z=178.603 pie_grados=5.653 pk=176.027 proxima=0 altura_cerca=0.000 vertical_cerca=0.000 cabeza_cerca=0.000 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso ida carga=1 120 Hz reducido n=1290 brazo=316.304 variacion=1.808 salto=2.822 altura=209.125/350.967 ojo_mula_xy=115.954 pk=171.945 ojo_mula_z=178.603 pie_grados=4.098 pk=172.599 proxima=24 altura_cerca=219.171 vertical_cerca=32.111 cabeza_cerca=210.739 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso ida carga=2 30 Hz normal n=323 brazo=345.381 variacion=11.433 salto=10.684 altura=208.706/350.940 ojo_mula_xy=151.788 pk=172.391 ojo_mula_z=177.492 pie_grados=4.638 pk=172.391 proxima=0 altura_cerca=0.000 vertical_cerca=0.000 cabeza_cerca=0.000 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso ida carga=2 30 Hz reducido n=323 brazo=304.881 variacion=7.233 salto=9.446 altura=208.706/350.940 ojo_mula_xy=117.112 pk=172.341 ojo_mula_z=177.492 pie_grados=4.018 pk=172.391 proxima=13 altura_cerca=212.793 vertical_cerca=20.184 cabeza_cerca=202.225 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso ida carga=2 60 Hz normal n=646 brazo=356.368 variacion=5.717 salto=5.363 altura=208.983/350.942 ojo_mula_xy=155.688 pk=171.839 ojo_mula_z=178.231 pie_grados=5.265 pk=172.530 proxima=0 altura_cerca=0.000 vertical_cerca=0.000 cabeza_cerca=0.000 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso ida carga=2 60 Hz reducido n=646 brazo=313.791 variacion=3.617 salto=4.741 altura=208.983/350.942 ojo_mula_xy=117.341 pk=171.913 ojo_mula_z=178.231 pie_grados=4.072 pk=172.505 proxima=17 altura_cerca=213.095 vertical_cerca=20.477 cabeza_cerca=207.587 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso ida carga=2 120 Hz normal n=1290 brazo=362.028 variacion=2.858 salto=2.822 altura=209.125/350.967 ojo_mula_xy=156.579 pk=171.871 ojo_mula_z=178.603 pie_grados=5.653 pk=176.027 proxima=0 altura_cerca=0.000 vertical_cerca=0.000 cabeza_cerca=0.000 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso ida carga=2 120 Hz reducido n=1290 brazo=316.304 variacion=1.808 salto=2.822 altura=209.125/350.967 ojo_mula_xy=115.954 pk=171.945 ojo_mula_z=178.603 pie_grados=4.098 pk=172.599 proxima=24 altura_cerca=219.171 vertical_cerca=32.111 cabeza_cerca=210.739 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso vuelta carga=0 30 Hz normal n=289 brazo=306.382 variacion=11.433 salto=11.475 altura=201.690/320.612 ojo_mula_xy=62.603 pk=169.983 ojo_mula_z=226.751 pie_grados=8.289 pk=176.949 proxima=21 altura_cerca=263.729 vertical_cerca=71.293 cabeza_cerca=182.524 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso vuelta carga=0 30 Hz reducido n=289 brazo=306.657 variacion=7.233 salto=10.483 altura=201.690/320.612 ojo_mula_xy=69.308 pk=169.763 ojo_mula_z=226.751 pie_grados=8.289 pk=176.949 proxima=24 altura_cerca=254.019 vertical_cerca=61.227 cabeza_cerca=178.063 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso vuelta carga=0 60 Hz normal n=579 brazo=308.454 variacion=5.717 salto=5.804 altura=201.076/320.747 ojo_mula_xy=61.846 pk=169.939 ojo_mula_z=225.965 pie_grados=8.250 pk=176.990 proxima=41 altura_cerca=263.997 vertical_cerca=72.954 cabeza_cerca=182.238 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso vuelta carga=0 60 Hz reducido n=579 brazo=316.438 variacion=3.617 salto=5.315 altura=201.076/320.747 ojo_mula_xy=71.880 pk=169.830 ojo_mula_z=225.965 pie_grados=8.250 pk=176.990 proxima=44 altura_cerca=259.992 vertical_cerca=67.301 cabeza_cerca=187.240 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso vuelta carga=0 120 Hz normal n=1158 brazo=309.731 variacion=2.858 salto=2.941 altura=200.766/320.816 ojo_mula_xy=62.497 pk=169.905 ojo_mula_z=225.535 pie_grados=8.244 pk=176.997 proxima=81 altura_cerca=264.131 vertical_cerca=74.421 cabeza_cerca=182.186 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso vuelta carga=0 120 Hz reducido n=1158 brazo=318.968 variacion=1.694 salto=2.693 altura=200.766/320.816 ojo_mula_xy=71.813 pk=169.850 ojo_mula_z=225.535 pie_grados=8.244 pk=176.997 proxima=90 altura_cerca=258.872 vertical_cerca=66.192 cabeza_cerca=189.555 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso vuelta carga=1 30 Hz normal n=323 brazo=325.936 variacion=11.433 salto=11.113 altura=201.389/320.667 ojo_mula_xy=80.350 pk=169.957 ojo_mula_z=226.997 pie_grados=8.246 pk=176.999 proxima=17 altura_cerca=278.079 vertical_cerca=87.912 cabeza_cerca=204.600 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso vuelta carga=1 30 Hz reducido n=323 brazo=316.470 variacion=6.119 salto=9.967 altura=201.389/320.667 ojo_mula_xy=76.793 pk=169.858 ojo_mula_z=226.997 pie_grados=8.246 pk=176.999 proxima=22 altura_cerca=261.890 vertical_cerca=69.165 cabeza_cerca=192.180 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso vuelta carga=1 60 Hz normal n=645 brazo=338.887 variacion=5.717 salto=5.624 altura=200.878/320.777 ojo_mula_xy=85.644 pk=170.017 ojo_mula_z=226.243 pie_grados=8.258 pk=176.986 proxima=32 altura_cerca=286.203 vertical_cerca=94.128 cabeza_cerca=217.642 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso vuelta carga=1 60 Hz reducido n=645 brazo=319.708 variacion=3.617 salto=5.058 altura=200.878/320.777 ojo_mula_xy=77.436 pk=169.844 ojo_mula_z=226.243 pie_grados=8.258 pk=176.986 proxima=42 altura_cerca=261.582 vertical_cerca=68.971 cabeza_cerca=193.319 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso vuelta carga=1 120 Hz normal n=1291 brazo=343.440 variacion=2.639 salto=2.827 altura=200.737/320.830 ojo_mula_xy=86.626 pk=170.047 ojo_mula_z=226.001 pie_grados=8.252 pk=176.992 proxima=63 altura_cerca=285.538 vertical_cerca=93.642 cabeza_cerca=222.956 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso vuelta carga=1 120 Hz reducido n=1291 brazo=320.722 variacion=1.808 salto=2.547 altura=200.737/320.830 ojo_mula_xy=77.347 pk=169.838 ojo_mula_z=226.001 pie_grados=8.252 pk=176.992 proxima=85 altura_cerca=261.495 vertical_cerca=68.849 cabeza_cerca=192.979 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso vuelta carga=2 30 Hz normal n=323 brazo=325.936 variacion=11.433 salto=11.113 altura=201.389/320.667 ojo_mula_xy=80.350 pk=169.957 ojo_mula_z=226.997 pie_grados=8.246 pk=176.999 proxima=17 altura_cerca=278.079 vertical_cerca=87.912 cabeza_cerca=204.600 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso vuelta carga=2 30 Hz reducido n=323 brazo=316.470 variacion=6.119 salto=9.967 altura=201.389/320.667 ojo_mula_xy=76.793 pk=169.858 ojo_mula_z=226.997 pie_grados=8.246 pk=176.999 proxima=22 altura_cerca=261.890 vertical_cerca=69.165 cabeza_cerca=192.180 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso vuelta carga=2 60 Hz normal n=645 brazo=338.887 variacion=5.717 salto=5.624 altura=200.878/320.777 ojo_mula_xy=85.644 pk=170.017 ojo_mula_z=226.243 pie_grados=8.258 pk=176.986 proxima=32 altura_cerca=286.203 vertical_cerca=94.128 cabeza_cerca=217.642 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso vuelta carga=2 60 Hz reducido n=645 brazo=319.708 variacion=3.617 salto=5.058 altura=200.878/320.777 ojo_mula_xy=77.436 pk=169.844 ojo_mula_z=226.243 pie_grados=8.258 pk=176.986 proxima=42 altura_cerca=261.582 vertical_cerca=68.971 cabeza_cerca=193.319 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso vuelta carga=2 120 Hz normal n=1291 brazo=343.440 variacion=2.639 salto=2.827 altura=200.737/320.830 ojo_mula_xy=86.626 pk=170.047 ojo_mula_z=226.001 pie_grados=8.252 pk=176.992 proxima=63 altura_cerca=285.538 vertical_cerca=93.642 cabeza_cerca=222.956 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-Paso vuelta carga=2 120 Hz reducido n=1291 brazo=320.722 variacion=1.808 salto=2.547 altura=200.737/320.830 ojo_mula_xy=77.347 pk=169.838 ojo_mula_z=226.001 pie_grados=8.252 pk=176.992 proxima=85 altura_cerca=261.495 vertical_cerca=68.849 cabeza_cerca=192.979 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
-37255eaff1ece34a569527d0877d3e1a07a2b2e605d2c286b66c42989b4d1da0  Pruebas/UE/Control.csv
+Paso ida carga=0 30 Hz normal n=290 brazo=325.923 variacion=7.123 salto=11.085 altura=208.613/350.928 ojo_mula_xy=127.523 pk=172.102 ojo_mula_z=177.949 pie_grados=4.601 pk=172.102 proxima=1 altura_cerca=218.350 vertical_cerca=29.651 cabeza_cerca=218.716 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso ida carga=0 30 Hz reducido n=290 brazo=285.423 variacion=7.233 salto=9.836 altura=208.613/350.928 ojo_mula_xy=94.594 pk=172.102 ojo_mula_z=177.949 pie_grados=3.700 pk=172.102 proxima=17 altura_cerca=213.898 vertical_cerca=21.264 cabeza_cerca=182.246 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso ida carga=0 60 Hz normal n=579 brazo=335.522 variacion=5.717 salto=5.577 altura=208.924/350.958 ojo_mula_xy=133.797 pk=172.229 ojo_mula_z=178.789 pie_grados=4.663 pk=172.229 proxima=0 altura_cerca=0.000 vertical_cerca=0.000 cabeza_cerca=0.000 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso ida carga=0 60 Hz reducido n=579 brazo=292.763 variacion=3.617 salto=4.949 altura=208.924/350.958 ojo_mula_xy=98.081 pk=172.202 ojo_mula_z=178.789 pie_grados=3.876 pk=172.202 proxima=33 altura_cerca=214.374 vertical_cerca=21.735 cabeza_cerca=185.905 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso ida carga=0 120 Hz normal n=1158 brazo=340.618 variacion=2.858 salto=2.911 altura=209.083/350.945 ojo_mula_xy=137.229 pk=172.292 ojo_mula_z=179.198 pie_grados=4.685 pk=172.292 proxima=0 altura_cerca=0.000 vertical_cerca=0.000 cabeza_cerca=0.000 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso ida carga=0 120 Hz reducido n=1158 brazo=298.779 variacion=1.808 salto=2.911 altura=209.083/350.945 ojo_mula_xy=101.986 pk=172.265 ojo_mula_z=179.198 pie_grados=4.002 pk=172.279 proxima=67 altura_cerca=214.538 vertical_cerca=21.899 cabeza_cerca=190.172 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso ida carga=1 30 Hz normal n=323 brazo=345.381 variacion=11.433 salto=10.684 altura=208.679/350.940 ojo_mula_xy=151.788 pk=172.391 ojo_mula_z=177.492 pie_grados=4.638 pk=172.391 proxima=0 altura_cerca=0.000 vertical_cerca=0.000 cabeza_cerca=0.000 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso ida carga=1 30 Hz reducido n=323 brazo=304.881 variacion=7.233 salto=9.446 altura=208.679/350.940 ojo_mula_xy=117.112 pk=172.341 ojo_mula_z=177.492 pie_grados=4.018 pk=172.391 proxima=13 altura_cerca=212.793 vertical_cerca=20.184 cabeza_cerca=202.225 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso ida carga=1 60 Hz normal n=646 brazo=356.368 variacion=5.717 salto=5.363 altura=208.966/350.942 ojo_mula_xy=155.688 pk=171.839 ojo_mula_z=178.231 pie_grados=5.265 pk=172.530 proxima=0 altura_cerca=0.000 vertical_cerca=0.000 cabeza_cerca=0.000 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso ida carga=1 60 Hz reducido n=646 brazo=313.791 variacion=3.617 salto=4.741 altura=208.966/350.942 ojo_mula_xy=117.341 pk=171.913 ojo_mula_z=178.231 pie_grados=4.072 pk=172.505 proxima=17 altura_cerca=213.095 vertical_cerca=20.477 cabeza_cerca=207.587 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso ida carga=1 120 Hz normal n=1290 brazo=362.028 variacion=2.858 salto=2.822 altura=209.113/350.967 ojo_mula_xy=156.579 pk=171.871 ojo_mula_z=178.603 pie_grados=5.653 pk=176.027 proxima=0 altura_cerca=0.000 vertical_cerca=0.000 cabeza_cerca=0.000 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso ida carga=1 120 Hz reducido n=1290 brazo=316.304 variacion=1.808 salto=2.822 altura=209.113/350.967 ojo_mula_xy=115.954 pk=171.945 ojo_mula_z=178.603 pie_grados=4.098 pk=172.599 proxima=24 altura_cerca=219.171 vertical_cerca=32.111 cabeza_cerca=210.739 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso ida carga=2 30 Hz normal n=323 brazo=345.381 variacion=11.433 salto=10.684 altura=208.679/350.940 ojo_mula_xy=151.788 pk=172.391 ojo_mula_z=177.492 pie_grados=4.638 pk=172.391 proxima=0 altura_cerca=0.000 vertical_cerca=0.000 cabeza_cerca=0.000 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso ida carga=2 30 Hz reducido n=323 brazo=304.881 variacion=7.233 salto=9.446 altura=208.679/350.940 ojo_mula_xy=117.112 pk=172.341 ojo_mula_z=177.492 pie_grados=4.018 pk=172.391 proxima=13 altura_cerca=212.793 vertical_cerca=20.184 cabeza_cerca=202.225 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso ida carga=2 60 Hz normal n=646 brazo=356.368 variacion=5.717 salto=5.363 altura=208.966/350.942 ojo_mula_xy=155.688 pk=171.839 ojo_mula_z=178.231 pie_grados=5.265 pk=172.530 proxima=0 altura_cerca=0.000 vertical_cerca=0.000 cabeza_cerca=0.000 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso ida carga=2 60 Hz reducido n=646 brazo=313.791 variacion=3.617 salto=4.741 altura=208.966/350.942 ojo_mula_xy=117.341 pk=171.913 ojo_mula_z=178.231 pie_grados=4.072 pk=172.505 proxima=17 altura_cerca=213.095 vertical_cerca=20.477 cabeza_cerca=207.587 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso ida carga=2 120 Hz normal n=1290 brazo=362.028 variacion=2.858 salto=2.822 altura=209.113/350.967 ojo_mula_xy=156.579 pk=171.871 ojo_mula_z=178.603 pie_grados=5.653 pk=176.027 proxima=0 altura_cerca=0.000 vertical_cerca=0.000 cabeza_cerca=0.000 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso ida carga=2 120 Hz reducido n=1290 brazo=316.304 variacion=1.808 salto=2.822 altura=209.113/350.967 ojo_mula_xy=115.954 pk=171.945 ojo_mula_z=178.603 pie_grados=4.098 pk=172.599 proxima=24 altura_cerca=219.171 vertical_cerca=32.111 cabeza_cerca=210.739 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso vuelta carga=0 30 Hz normal n=289 brazo=306.382 variacion=11.433 salto=11.475 altura=201.700/320.612 ojo_mula_xy=62.603 pk=169.983 ojo_mula_z=225.444 pie_grados=8.289 pk=176.949 proxima=21 altura_cerca=263.729 vertical_cerca=71.293 cabeza_cerca=182.524 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso vuelta carga=0 30 Hz reducido n=289 brazo=306.657 variacion=7.233 salto=10.483 altura=201.700/320.612 ojo_mula_xy=69.308 pk=169.763 ojo_mula_z=225.444 pie_grados=8.289 pk=176.949 proxima=24 altura_cerca=254.019 vertical_cerca=61.227 cabeza_cerca=178.063 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso vuelta carga=0 60 Hz normal n=579 brazo=308.454 variacion=5.717 salto=5.804 altura=201.141/320.747 ojo_mula_xy=61.846 pk=169.939 ojo_mula_z=224.661 pie_grados=8.250 pk=176.990 proxima=41 altura_cerca=263.997 vertical_cerca=72.954 cabeza_cerca=182.238 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso vuelta carga=0 60 Hz reducido n=579 brazo=316.438 variacion=3.617 salto=5.315 altura=201.141/320.747 ojo_mula_xy=71.880 pk=169.830 ojo_mula_z=224.661 pie_grados=8.250 pk=176.990 proxima=44 altura_cerca=259.992 vertical_cerca=67.301 cabeza_cerca=187.240 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso vuelta carga=0 120 Hz normal n=1158 brazo=309.731 variacion=2.858 salto=2.941 altura=200.856/320.816 ojo_mula_xy=62.497 pk=169.905 ojo_mula_z=224.265 pie_grados=8.244 pk=176.997 proxima=81 altura_cerca=264.131 vertical_cerca=74.421 cabeza_cerca=182.186 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso vuelta carga=0 120 Hz reducido n=1158 brazo=318.968 variacion=1.694 salto=2.693 altura=200.856/320.816 ojo_mula_xy=71.813 pk=169.850 ojo_mula_z=224.265 pie_grados=8.244 pk=176.997 proxima=90 altura_cerca=258.872 vertical_cerca=66.192 cabeza_cerca=189.555 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso vuelta carga=1 30 Hz normal n=323 brazo=325.936 variacion=11.433 salto=11.113 altura=201.567/320.667 ojo_mula_xy=80.350 pk=169.957 ojo_mula_z=225.778 pie_grados=8.246 pk=176.999 proxima=17 altura_cerca=278.079 vertical_cerca=87.912 cabeza_cerca=204.600 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso vuelta carga=1 30 Hz reducido n=323 brazo=316.470 variacion=6.119 salto=9.967 altura=201.567/320.667 ojo_mula_xy=76.793 pk=169.858 ojo_mula_z=225.778 pie_grados=8.246 pk=176.999 proxima=22 altura_cerca=261.890 vertical_cerca=69.165 cabeza_cerca=192.180 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso vuelta carga=1 60 Hz normal n=645 brazo=338.887 variacion=5.717 salto=5.624 altura=201.063/320.777 ojo_mula_xy=85.644 pk=170.017 ojo_mula_z=225.074 pie_grados=8.258 pk=176.986 proxima=32 altura_cerca=286.203 vertical_cerca=94.128 cabeza_cerca=217.642 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso vuelta carga=1 60 Hz reducido n=645 brazo=319.708 variacion=3.617 salto=5.058 altura=201.063/320.777 ojo_mula_xy=77.436 pk=169.844 ojo_mula_z=225.074 pie_grados=8.258 pk=176.986 proxima=42 altura_cerca=261.582 vertical_cerca=68.971 cabeza_cerca=193.319 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso vuelta carga=1 120 Hz normal n=1291 brazo=343.440 variacion=2.639 salto=2.827 altura=200.808/320.830 ojo_mula_xy=86.626 pk=170.047 ojo_mula_z=224.719 pie_grados=8.252 pk=176.992 proxima=63 altura_cerca=285.538 vertical_cerca=93.642 cabeza_cerca=222.956 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso vuelta carga=1 120 Hz reducido n=1291 brazo=320.722 variacion=1.808 salto=2.547 altura=200.808/320.830 ojo_mula_xy=77.347 pk=169.838 ojo_mula_z=224.719 pie_grados=8.252 pk=176.992 proxima=85 altura_cerca=261.495 vertical_cerca=68.849 cabeza_cerca=192.979 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso vuelta carga=2 30 Hz normal n=323 brazo=325.936 variacion=11.433 salto=11.113 altura=201.567/320.667 ojo_mula_xy=80.350 pk=169.957 ojo_mula_z=225.778 pie_grados=8.246 pk=176.999 proxima=17 altura_cerca=278.079 vertical_cerca=87.912 cabeza_cerca=204.600 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso vuelta carga=2 30 Hz reducido n=323 brazo=316.470 variacion=6.119 salto=9.967 altura=201.567/320.667 ojo_mula_xy=76.793 pk=169.858 ojo_mula_z=225.778 pie_grados=8.246 pk=176.999 proxima=22 altura_cerca=261.890 vertical_cerca=69.165 cabeza_cerca=192.180 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso vuelta carga=2 60 Hz normal n=645 brazo=338.887 variacion=5.717 salto=5.624 altura=201.063/320.777 ojo_mula_xy=85.644 pk=170.017 ojo_mula_z=225.074 pie_grados=8.258 pk=176.986 proxima=32 altura_cerca=286.203 vertical_cerca=94.128 cabeza_cerca=217.642 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso vuelta carga=2 60 Hz reducido n=645 brazo=319.708 variacion=3.617 salto=5.058 altura=201.063/320.777 ojo_mula_xy=77.436 pk=169.844 ojo_mula_z=225.074 pie_grados=8.258 pk=176.986 proxima=42 altura_cerca=261.582 vertical_cerca=68.971 cabeza_cerca=193.319 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso vuelta carga=2 120 Hz normal n=1291 brazo=343.440 variacion=2.639 salto=2.827 altura=200.808/320.830 ojo_mula_xy=86.626 pk=170.047 ojo_mula_z=224.719 pie_grados=8.252 pk=176.992 proxima=63 altura_cerca=285.538 vertical_cerca=93.642 cabeza_cerca=222.956 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+Paso vuelta carga=2 120 Hz reducido n=1291 brazo=320.722 variacion=1.808 salto=2.547 altura=200.808/320.830 ojo_mula_xy=77.347 pk=169.838 ojo_mula_z=224.719 pie_grados=8.252 pk=176.992 proxima=85 altura_cerca=261.495 vertical_cerca=68.849 cabeza_cerca=192.979 oculta=0 cortes=0 choques=0 cara=0 pecho=0 cara_fig=0 pecho_fig=0
+ff1a442bf8c6c8974d6060d0e6a9ccbd332488dcd0a5e83949bc9f05178f526f  Pruebas/UE/Control.csv

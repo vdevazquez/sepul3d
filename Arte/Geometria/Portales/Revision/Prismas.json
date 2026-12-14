@@ -1,0 +1,431 @@
+{
+  "criterio": "Comparación estática de cada GLB con su envolvente de movimiento. Se recorta cada cara contra los planos verticales de cada prisma convexo, con tolerancia XY de 0,01 mm, y se mide la Z máxima. La diferencia es malla menos prisma. Los encuentros y la junta de las piedras pueden dejar libres unos milímetros de borde.",
+  "lotes": {
+    "Margen": {
+      "archivos": {
+        "Subida/Margen_ensayo.glb": "dbd8ad3c9767a36fd407bad5d905019dde36e8e0fd06c2999adb1b3dfd3c631b",
+        "Subida/Margen_ensayo.json": "a85919c4df31110f5fee939281235427b6cf8d0db892ade97adbcf6f68f704c3",
+        "Subida/Ladera/prismas_ladera.json": "7830ee861e62fefa1c539bafd7f209ca8eb91390a66209dfc02666fa269d263b"
+      },
+      "material": "Piedra · Margen_ensayo",
+      "triangulos": 13844,
+      "vertices_distintos": 7061,
+      "superficie_en_planta_m2": 6.969035343577493,
+      "prismas": 43,
+      "maximo_fuera_xy_m": 2.1e-06,
+      "diferencia_global_z_m": -0.0016564,
+      "min_max_diferencia_tramos_m": [
+        -0.0016564,
+        -0.0009937
+      ],
+      "error_normal": 1.197505907768459e-07,
+      "area_minima_tri_m2": 6.923847250563193e-05,
+      "extension_uv": [
+        14.9368143,
+        14.9929194
+      ],
+      "cotas": [
+        {
+          "indice": 1,
+          "cota_malla_m": 102.39394625570432,
+          "cota_prisma_m": 102.394946,
+          "diferencia_m": -0.0009997
+        },
+        {
+          "indice": 2,
+          "cota_malla_m": 102.4894084154556,
+          "cota_prisma_m": 102.490411,
+          "diferencia_m": -0.0010026
+        },
+        {
+          "indice": 3,
+          "cota_malla_m": 102.58281182587076,
+          "cota_prisma_m": 102.58381,
+          "diferencia_m": -0.0009982
+        },
+        {
+          "indice": 4,
+          "cota_malla_m": 102.67421929152052,
+          "cota_prisma_m": 102.67522,
+          "diferencia_m": -0.0010007
+        },
+        {
+          "indice": 5,
+          "cota_malla_m": 102.76371977039425,
+          "cota_prisma_m": 102.764719,
+          "diferencia_m": -0.0009992
+        },
+        {
+          "indice": 6,
+          "cota_malla_m": 102.85138920490873,
+          "cota_prisma_m": 102.852384,
+          "diferencia_m": -0.0009948
+        },
+        {
+          "indice": 7,
+          "cota_malla_m": 102.93729611285704,
+          "cota_prisma_m": 102.938293,
+          "diferencia_m": -0.0009969
+        },
+        {
+          "indice": 8,
+          "cota_malla_m": 103.02152458751802,
+          "cota_prisma_m": 103.022523,
+          "diferencia_m": -0.0009984
+        },
+        {
+          "indice": 9,
+          "cota_malla_m": 103.10415061184736,
+          "cota_prisma_m": 103.105152,
+          "diferencia_m": -0.0010014
+        },
+        {
+          "indice": 10,
+          "cota_malla_m": 103.18525917731026,
+          "cota_prisma_m": 103.186259,
+          "diferencia_m": -0.0009998
+        },
+        {
+          "indice": 11,
+          "cota_malla_m": 103.26491753437934,
+          "cota_prisma_m": 103.265919,
+          "diferencia_m": -0.0010015
+        },
+        {
+          "indice": 12,
+          "cota_malla_m": 103.3432106791734,
+          "cota_prisma_m": 103.344211,
+          "diferencia_m": -0.0010003
+        },
+        {
+          "indice": 13,
+          "cota_malla_m": 103.42021438179063,
+          "cota_prisma_m": 103.421213,
+          "diferencia_m": -0.0009986
+        },
+        {
+          "indice": 14,
+          "cota_malla_m": 103.49600465906045,
+          "cota_prisma_m": 103.497002,
+          "diferencia_m": -0.0009973
+        },
+        {
+          "indice": 15,
+          "cota_malla_m": 103.57065890994784,
+          "cota_prisma_m": 103.571656,
+          "diferencia_m": -0.0009971
+        },
+        {
+          "indice": 16,
+          "cota_malla_m": 103.64425221100966,
+          "cota_prisma_m": 103.645252,
+          "diferencia_m": -0.0009998
+        },
+        {
+          "indice": 17,
+          "cota_malla_m": 103.71686796718954,
+          "cota_prisma_m": 103.717868,
+          "diferencia_m": -0.001
+        },
+        {
+          "indice": 18,
+          "cota_malla_m": 103.788584787322,
+          "cota_prisma_m": 103.789581,
+          "diferencia_m": -0.0009962
+        },
+        {
+          "indice": 19,
+          "cota_malla_m": 103.85946951525132,
+          "cota_prisma_m": 103.86047,
+          "diferencia_m": -0.0010005
+        },
+        {
+          "indice": 20,
+          "cota_malla_m": 103.92961359425075,
+          "cota_prisma_m": 103.930612,
+          "diferencia_m": -0.0009984
+        },
+        {
+          "indice": 21,
+          "cota_malla_m": 103.99908631416375,
+          "cota_prisma_m": 104.000084,
+          "diferencia_m": -0.0009977
+        },
+        {
+          "indice": 22,
+          "cota_malla_m": 104.06796444625476,
+          "cota_prisma_m": 104.068964,
+          "diferencia_m": -0.0009996
+        },
+        {
+          "indice": 23,
+          "cota_malla_m": 104.13633141233905,
+          "cota_prisma_m": 104.137329,
+          "diferencia_m": -0.0009976
+        },
+        {
+          "indice": 24,
+          "cota_malla_m": 104.20425631025823,
+          "cota_prisma_m": 104.205258,
+          "diferencia_m": -0.0010017
+        },
+        {
+          "indice": 25,
+          "cota_malla_m": 104.27182924299645,
+          "cota_prisma_m": 104.272827,
+          "diferencia_m": -0.0009978
+        },
+        {
+          "indice": 26,
+          "cota_malla_m": 104.33912052612517,
+          "cota_prisma_m": 104.340116,
+          "diferencia_m": -0.0009955
+        },
+        {
+          "indice": 27,
+          "cota_malla_m": 104.40619892245289,
+          "cota_prisma_m": 104.4072,
+          "diferencia_m": -0.0010011
+        },
+        {
+          "indice": 28,
+          "cota_malla_m": 104.47316180528719,
+          "cota_prisma_m": 104.474157,
+          "diferencia_m": -0.0009952
+        },
+        {
+          "indice": 29,
+          "cota_malla_m": 104.54007186295247,
+          "cota_prisma_m": 104.541066,
+          "diferencia_m": -0.0009941
+        },
+        {
+          "indice": 30,
+          "cota_malla_m": 104.6070044151137,
+          "cota_prisma_m": 104.608004,
+          "diferencia_m": -0.0009996
+        },
+        {
+          "indice": 31,
+          "cota_malla_m": 104.67405157810886,
+          "cota_prisma_m": 104.675049,
+          "diferencia_m": -0.0009974
+        },
+        {
+          "indice": 32,
+          "cota_malla_m": 104.74128230839108,
+          "cota_prisma_m": 104.742277,
+          "diferencia_m": -0.0009947
+        },
+        {
+          "indice": 33,
+          "cota_malla_m": 104.80877170329336,
+          "cota_prisma_m": 104.809767,
+          "diferencia_m": -0.0009953
+        },
+        {
+          "indice": 34,
+          "cota_malla_m": 104.87659667260404,
+          "cota_prisma_m": 104.877597,
+          "diferencia_m": -0.0010003
+        },
+        {
+          "indice": 35,
+          "cota_malla_m": 104.94484176765786,
+          "cota_prisma_m": 104.945843,
+          "diferencia_m": -0.0010012
+        },
+        {
+          "indice": 36,
+          "cota_malla_m": 105.0135824156793,
+          "cota_prisma_m": 105.014584,
+          "diferencia_m": -0.0010016
+        },
+        {
+          "indice": 37,
+          "cota_malla_m": 105.08290326431806,
+          "cota_prisma_m": 105.083897,
+          "diferencia_m": -0.0009937
+        },
+        {
+          "indice": 38,
+          "cota_malla_m": 105.15286502498164,
+          "cota_prisma_m": 105.15386,
+          "diferencia_m": -0.000995
+        },
+        {
+          "indice": 39,
+          "cota_malla_m": 105.22355090519497,
+          "cota_prisma_m": 105.22455,
+          "diferencia_m": -0.0009991
+        },
+        {
+          "indice": 40,
+          "cota_malla_m": 105.29504616940156,
+          "cota_prisma_m": 105.296045,
+          "diferencia_m": -0.0009988
+        },
+        {
+          "indice": 41,
+          "cota_malla_m": 105.36742618475313,
+          "cota_prisma_m": 105.368423,
+          "diferencia_m": -0.0009968
+        },
+        {
+          "indice": 42,
+          "cota_malla_m": 105.44076016705108,
+          "cota_prisma_m": 105.441761,
+          "diferencia_m": -0.0010008
+        },
+        {
+          "indice": 43,
+          "cota_malla_m": 105.51448059082031,
+          "cota_prisma_m": 105.516137,
+          "diferencia_m": -0.0016564
+        }
+      ]
+    },
+    "Curva": {
+      "archivos": {
+        "Referencias/Curva_ensayo.glb": "3abf62f6dcdd7fe06c66753fe55927ccc531150429437fd71b0290a0ba87aeec",
+        "Referencias/Curva_ensayo.json": "78cfb19dac6368b0bb3030f5645484cb7e88a891d96ac0e8fc963a214f665fd9",
+        "Referencias/mobiliario_curva.json": "36fcd45efaa5ce2dacdd96e66c7bd3e1b6638c2fea6d0e05e109ea02a8f1f017"
+      },
+      "material": "Mampostería clara · Curva_ensayo",
+      "triangulos": 296,
+      "vertices_distintos": 150,
+      "superficie_en_planta_m2": 7.74160591653099,
+      "prismas": 14,
+      "maximo_fuera_xy_m": 4e-07,
+      "diferencia_global_z_m": -0.0,
+      "min_max_diferencia_tramos_m": [
+        -0.0,
+        1e-06
+      ],
+      "error_normal": 1.0578219744594719e-07,
+      "area_minima_tri_m2": 0.00044589503976682734,
+      "extension_uv": [
+        11.9101629,
+        3.13
+      ],
+      "cotas": [
+        {
+          "indice": 1,
+          "cota_malla_m": 75.9553769826889,
+          "cota_prisma_m": 75.955377,
+          "diferencia_m": -0.0
+        },
+        {
+          "indice": 2,
+          "cota_malla_m": 75.87549998193873,
+          "cota_prisma_m": 75.875499,
+          "diferencia_m": 1e-06
+        },
+        {
+          "indice": 3,
+          "cota_malla_m": 75.7988909385876,
+          "cota_prisma_m": 75.79889,
+          "diferencia_m": 9e-07
+        },
+        {
+          "indice": 4,
+          "cota_malla_m": 75.72555089357597,
+          "cota_prisma_m": 75.72555,
+          "diferencia_m": 9e-07
+        },
+        {
+          "indice": 5,
+          "cota_malla_m": 75.65547886680302,
+          "cota_prisma_m": 75.655478,
+          "diferencia_m": 9e-07
+        },
+        {
+          "indice": 6,
+          "cota_malla_m": 75.58867679922325,
+          "cota_prisma_m": 75.588676,
+          "diferencia_m": 8e-07
+        },
+        {
+          "indice": 7,
+          "cota_malla_m": 75.5251438110668,
+          "cota_prisma_m": 75.525143,
+          "diferencia_m": 8e-07
+        },
+        {
+          "indice": 8,
+          "cota_malla_m": 75.46487873714935,
+          "cota_prisma_m": 75.464878,
+          "diferencia_m": 7e-07
+        },
+        {
+          "indice": 9,
+          "cota_malla_m": 75.40788368623919,
+          "cota_prisma_m": 75.407883,
+          "diferencia_m": 7e-07
+        },
+        {
+          "indice": 10,
+          "cota_malla_m": 75.35415663533684,
+          "cota_prisma_m": 75.354156,
+          "diferencia_m": 6e-07
+        },
+        {
+          "indice": 11,
+          "cota_malla_m": 75.30369958790932,
+          "cota_prisma_m": 75.303699,
+          "diferencia_m": 6e-07
+        },
+        {
+          "indice": 12,
+          "cota_malla_m": 75.25651054409208,
+          "cota_prisma_m": 75.25651,
+          "diferencia_m": 5e-07
+        },
+        {
+          "indice": 13,
+          "cota_malla_m": 75.21259150461911,
+          "cota_prisma_m": 75.212591,
+          "diferencia_m": 5e-07
+        },
+        {
+          "indice": 14,
+          "cota_malla_m": 75.17194045116939,
+          "cota_prisma_m": 75.17194,
+          "diferencia_m": 5e-07
+        }
+      ]
+    },
+    "Peana": {
+      "archivos": {
+        "Referencias/Peana_ensayo.glb": "2925e84be503866e84ee75cf48868ec6df778b960ee16230d0969749d48e1d3f",
+        "Referencias/Peana_ensayo.json": "5eea82ba971f74207a7004677a8905ea8101e253b8b187151bcfd6b65d1f4d36",
+        "Referencias/mobiliario_peana.json": "285f63fdf5ad67bcb440834321acd127fab678155e52ea52dd426310de5a1e61"
+      },
+      "material": "Piedra · Peana_ensayo",
+      "triangulos": 60,
+      "vertices_distintos": 32,
+      "superficie_en_planta_m2": 2.6413126755165055,
+      "prismas": 1,
+      "maximo_fuera_xy_m": 0.0,
+      "diferencia_global_z_m": 0.0,
+      "min_max_diferencia_tramos_m": [
+        0.0,
+        0.0
+      ],
+      "error_normal": 1.2538111682225406e-07,
+      "area_minima_tri_m2": 0.0030140142193284657,
+      "extension_uv": [
+        2.3717384,
+        3.2339309
+      ],
+      "cotas": [
+        {
+          "indice": 1,
+          "cota_malla_m": 76.3910000026226,
+          "cota_prisma_m": 76.391,
+          "diferencia_m": 0.0
+        }
+      ]
+    }
+  }
+}

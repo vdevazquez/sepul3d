@@ -1,0 +1,438 @@
+{
+ "protocolo": "World.step en el banco del teclado y apoyo sintético contra una normal fija. Misma velocidad admitida tras cada paso. Comparación de velocidad solicitada y conservada, giro de raíz y aceleración. E y N en metros. Sin Unreal Editor.",
+ "fuente": {
+  "Pruebas/UE/viraje.cpp": "e3f33cfa2d8b2e3e6b7e67754267450bab116faf7fbf8fce1a85736421a863e4",
+  "Pruebas/UE/viraje.mjs": "8dc5b138d6177ab1d50fe353b3a0aec5f990ee2469072265969470d494f498e7",
+  "Source/Sepulveda/Nucleo/Viraje.h": "0adddf6ba75955086f23b5c53cb1518f9c335ea5460b1b8fa37510dd11a048e9",
+  "PrototipoWeb/control.json": "7d200b88ce5fa1c72390d9550c545dae02c72cff913a44ab89eb73c00afd906c",
+  "PrototipoWeb/viraje.js": "77ed2673ba98c2ef69312dc0ccd437e50752e28dbce293be281724dc3cb1e405",
+  "PrototipoWeb/motor.js": "554cd66f722f4fb4055112c811ab0cfab02aa1df1fa25406d4c63a660ac36e0e",
+  "PrototipoWeb/geo.js": "0d6d709cbe59a19d85d6e560da3e775c926af5db445c1a7e95c2a2f82224a823"
+ },
+ "pasosJuego": 4524,
+ "pasosBanco": 14769,
+ "casos": 84,
+ "limite": 1e-7,
+ "series": [
+  {
+   "nombre": "andar en reposo 0",
+   "muestras": 107,
+   "roces": 0
+  },
+  {
+   "nombre": "andar en reposo 45",
+   "muestras": 107,
+   "roces": 0
+  },
+  {
+   "nombre": "andar en reposo 90",
+   "muestras": 107,
+   "roces": 0
+  },
+  {
+   "nombre": "andar en reposo 135",
+   "muestras": 107,
+   "roces": 0
+  },
+  {
+   "nombre": "andar en reposo 180",
+   "muestras": 107,
+   "roces": 0
+  },
+  {
+   "nombre": "andar en reposo -135",
+   "muestras": 107,
+   "roces": 0
+  },
+  {
+   "nombre": "andar en reposo -90",
+   "muestras": 107,
+   "roces": 0
+  },
+  {
+   "nombre": "andar en reposo -45",
+   "muestras": 107,
+   "roces": 0
+  },
+  {
+   "nombre": "andar en marcha 45",
+   "muestras": 144,
+   "roces": 0
+  },
+  {
+   "nombre": "andar en marcha 90",
+   "muestras": 144,
+   "roces": 0
+  },
+  {
+   "nombre": "andar en marcha 135",
+   "muestras": 144,
+   "roces": 0
+  },
+  {
+   "nombre": "andar en marcha 180",
+   "muestras": 144,
+   "roces": 0
+  },
+  {
+   "nombre": "andar en marcha -135",
+   "muestras": 144,
+   "roces": 0
+  },
+  {
+   "nombre": "andar en marcha -90",
+   "muestras": 144,
+   "roces": 0
+  },
+  {
+   "nombre": "andar en marcha -45",
+   "muestras": 144,
+   "roces": 0
+  },
+  {
+   "nombre": "correr en reposo 0",
+   "muestras": 147,
+   "roces": 0
+  },
+  {
+   "nombre": "correr en reposo 45",
+   "muestras": 147,
+   "roces": 0
+  },
+  {
+   "nombre": "correr en reposo 90",
+   "muestras": 147,
+   "roces": 0
+  },
+  {
+   "nombre": "correr en reposo 135",
+   "muestras": 147,
+   "roces": 0
+  },
+  {
+   "nombre": "correr en reposo 180",
+   "muestras": 147,
+   "roces": 0
+  },
+  {
+   "nombre": "correr en reposo -135",
+   "muestras": 147,
+   "roces": 0
+  },
+  {
+   "nombre": "correr en reposo -90",
+   "muestras": 147,
+   "roces": 0
+  },
+  {
+   "nombre": "correr en reposo -45",
+   "muestras": 147,
+   "roces": 0
+  },
+  {
+   "nombre": "correr en marcha 45",
+   "muestras": 212,
+   "roces": 0
+  },
+  {
+   "nombre": "correr en marcha 90",
+   "muestras": 212,
+   "roces": 0
+  },
+  {
+   "nombre": "correr en marcha 135",
+   "muestras": 212,
+   "roces": 0
+  },
+  {
+   "nombre": "correr en marcha 180",
+   "muestras": 212,
+   "roces": 0
+  },
+  {
+   "nombre": "correr en marcha -135",
+   "muestras": 212,
+   "roces": 0
+  },
+  {
+   "nombre": "correr en marcha -90",
+   "muestras": 212,
+   "roces": 0
+  },
+  {
+   "nombre": "correr en marcha -45",
+   "muestras": 212,
+   "roces": 0
+  },
+  {
+   "nombre": "roce 24 Hz · -1 px · 0 m/s",
+   "muestras": 85,
+   "roces": 17
+  },
+  {
+   "nombre": "roce 24 Hz · -1 px · 1.65 m/s",
+   "muestras": 85,
+   "roces": 17
+  },
+  {
+   "nombre": "roce 24 Hz · -1 px · 4.2 m/s",
+   "muestras": 85,
+   "roces": 17
+  },
+  {
+   "nombre": "roce 24 Hz · 0 px · 0 m/s",
+   "muestras": 85,
+   "roces": 17
+  },
+  {
+   "nombre": "roce 24 Hz · 0 px · 1.65 m/s",
+   "muestras": 85,
+   "roces": 17
+  },
+  {
+   "nombre": "roce 24 Hz · 0 px · 4.2 m/s",
+   "muestras": 85,
+   "roces": 17
+  },
+  {
+   "nombre": "roce 24 Hz · 1 px · 0 m/s",
+   "muestras": 85,
+   "roces": 17
+  },
+  {
+   "nombre": "roce 24 Hz · 1 px · 1.65 m/s",
+   "muestras": 85,
+   "roces": 17
+  },
+  {
+   "nombre": "roce 24 Hz · 1 px · 4.2 m/s",
+   "muestras": 85,
+   "roces": 17
+  },
+  {
+   "nombre": "roce 30 Hz · -1 px · 0 m/s",
+   "muestras": 105,
+   "roces": 22
+  },
+  {
+   "nombre": "roce 30 Hz · -1 px · 1.65 m/s",
+   "muestras": 105,
+   "roces": 22
+  },
+  {
+   "nombre": "roce 30 Hz · -1 px · 4.2 m/s",
+   "muestras": 105,
+   "roces": 22
+  },
+  {
+   "nombre": "roce 30 Hz · 0 px · 0 m/s",
+   "muestras": 105,
+   "roces": 22
+  },
+  {
+   "nombre": "roce 30 Hz · 0 px · 1.65 m/s",
+   "muestras": 105,
+   "roces": 22
+  },
+  {
+   "nombre": "roce 30 Hz · 0 px · 4.2 m/s",
+   "muestras": 105,
+   "roces": 22
+  },
+  {
+   "nombre": "roce 30 Hz · 1 px · 0 m/s",
+   "muestras": 105,
+   "roces": 22
+  },
+  {
+   "nombre": "roce 30 Hz · 1 px · 1.65 m/s",
+   "muestras": 105,
+   "roces": 22
+  },
+  {
+   "nombre": "roce 30 Hz · 1 px · 4.2 m/s",
+   "muestras": 105,
+   "roces": 22
+  },
+  {
+   "nombre": "roce 60 Hz · -1 px · 0 m/s",
+   "muestras": 211,
+   "roces": 42
+  },
+  {
+   "nombre": "roce 60 Hz · -1 px · 1.65 m/s",
+   "muestras": 211,
+   "roces": 42
+  },
+  {
+   "nombre": "roce 60 Hz · -1 px · 4.2 m/s",
+   "muestras": 211,
+   "roces": 42
+  },
+  {
+   "nombre": "roce 60 Hz · 0 px · 0 m/s",
+   "muestras": 211,
+   "roces": 42
+  },
+  {
+   "nombre": "roce 60 Hz · 0 px · 1.65 m/s",
+   "muestras": 211,
+   "roces": 42
+  },
+  {
+   "nombre": "roce 60 Hz · 0 px · 4.2 m/s",
+   "muestras": 211,
+   "roces": 42
+  },
+  {
+   "nombre": "roce 60 Hz · 1 px · 0 m/s",
+   "muestras": 211,
+   "roces": 42
+  },
+  {
+   "nombre": "roce 60 Hz · 1 px · 1.65 m/s",
+   "muestras": 211,
+   "roces": 42
+  },
+  {
+   "nombre": "roce 60 Hz · 1 px · 4.2 m/s",
+   "muestras": 211,
+   "roces": 42
+  },
+  {
+   "nombre": "roce 90 Hz · -1 px · 0 m/s",
+   "muestras": 315,
+   "roces": 64
+  },
+  {
+   "nombre": "roce 90 Hz · -1 px · 1.65 m/s",
+   "muestras": 315,
+   "roces": 64
+  },
+  {
+   "nombre": "roce 90 Hz · -1 px · 4.2 m/s",
+   "muestras": 315,
+   "roces": 64
+  },
+  {
+   "nombre": "roce 90 Hz · 0 px · 0 m/s",
+   "muestras": 315,
+   "roces": 64
+  },
+  {
+   "nombre": "roce 90 Hz · 0 px · 1.65 m/s",
+   "muestras": 315,
+   "roces": 64
+  },
+  {
+   "nombre": "roce 90 Hz · 0 px · 4.2 m/s",
+   "muestras": 315,
+   "roces": 64
+  },
+  {
+   "nombre": "roce 90 Hz · 1 px · 0 m/s",
+   "muestras": 315,
+   "roces": 64
+  },
+  {
+   "nombre": "roce 90 Hz · 1 px · 1.65 m/s",
+   "muestras": 315,
+   "roces": 64
+  },
+  {
+   "nombre": "roce 90 Hz · 1 px · 4.2 m/s",
+   "muestras": 315,
+   "roces": 64
+  },
+  {
+   "nombre": "roce 120 Hz · -1 px · 0 m/s",
+   "muestras": 421,
+   "roces": 84
+  },
+  {
+   "nombre": "roce 120 Hz · -1 px · 1.65 m/s",
+   "muestras": 421,
+   "roces": 84
+  },
+  {
+   "nombre": "roce 120 Hz · -1 px · 4.2 m/s",
+   "muestras": 421,
+   "roces": 84
+  },
+  {
+   "nombre": "roce 120 Hz · 0 px · 0 m/s",
+   "muestras": 421,
+   "roces": 84
+  },
+  {
+   "nombre": "roce 120 Hz · 0 px · 1.65 m/s",
+   "muestras": 421,
+   "roces": 84
+  },
+  {
+   "nombre": "roce 120 Hz · 0 px · 4.2 m/s",
+   "muestras": 421,
+   "roces": 84
+  },
+  {
+   "nombre": "roce 120 Hz · 1 px · 0 m/s",
+   "muestras": 421,
+   "roces": 84
+  },
+  {
+   "nombre": "roce 120 Hz · 1 px · 1.65 m/s",
+   "muestras": 421,
+   "roces": 84
+  },
+  {
+   "nombre": "roce 120 Hz · 1 px · 4.2 m/s",
+   "muestras": 421,
+   "roces": 84
+  },
+  {
+   "nombre": "roce 144 Hz · -1 px · 0 m/s",
+   "muestras": 504,
+   "roces": 101
+  },
+  {
+   "nombre": "roce 144 Hz · -1 px · 1.65 m/s",
+   "muestras": 504,
+   "roces": 101
+  },
+  {
+   "nombre": "roce 144 Hz · -1 px · 4.2 m/s",
+   "muestras": 504,
+   "roces": 101
+  },
+  {
+   "nombre": "roce 144 Hz · 0 px · 0 m/s",
+   "muestras": 504,
+   "roces": 101
+  },
+  {
+   "nombre": "roce 144 Hz · 0 px · 1.65 m/s",
+   "muestras": 504,
+   "roces": 101
+  },
+  {
+   "nombre": "roce 144 Hz · 0 px · 4.2 m/s",
+   "muestras": 504,
+   "roces": 101
+  },
+  {
+   "nombre": "roce 144 Hz · 1 px · 0 m/s",
+   "muestras": 504,
+   "roces": 101
+  },
+  {
+   "nombre": "roce 144 Hz · 1 px · 1.65 m/s",
+   "muestras": 504,
+   "roces": 101
+  },
+  {
+   "nombre": "roce 144 Hz · 1 px · 4.2 m/s",
+   "muestras": 504,
+   "roces": 101
+  }
+ ]
+}

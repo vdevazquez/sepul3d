@@ -1,0 +1,54 @@
+{
+ "fuentes": {
+  "motor.js": "dcaa75323dd3be388e4143dc6b571317a3817dc04f896135221ff2d66bdc2751",
+  "geo.js": "0d6d709cbe59a19d85d6e560da3e775c926af5db445c1a7e95c2a2f82224a823",
+  "control.json": "7d200b88ce5fa1c72390d9550c545dae02c72cff913a44ab89eb73c00afd906c",
+  "locomocion.js": "bf55c1980e660d952446be15931dab7cb2715322388df3bb55f4a2882e5e1376",
+  "figuras.js": "37175cbb2305e87bc0605f1a12e439873a8ce79a088b0fe7f3c8fa2791d983bb",
+  "pisadas.js": "f5e26a14c642e8c344596d0b53e350a2a5705f8b9da29c59a016fd21a5b04d28",
+  "borde.js": "cae7399bb1c7a28b97399c1d5699c36cf74710da8f651d0ccf934cf0f2bc421b"
+ },
+ "codigo": {
+  "montar_cuerpo.mjs": "05b29d6c367e740a136ff885886121eacbf0decfe94b405dd4f8f825ff609629",
+  "cuerpo.html": "d76a59541a0b94e873c40024473f58402a5eb02a3f58b4e169b590b6504a3dec",
+  "cuerpo.js": "07f711ebd63e3761dff9e716b99fe71de266dbd3427e3141d20eeef762e6dd06",
+  "recta.mjs": "60542926f98190ca7e228fecb910c99dfe29b85decd10163edb76e67bed2cf8b",
+  "pasaje.mjs": "52a4d26e2ea01ae374c1cfb91628eeb54b6c1bed737cd3fbc5826368321e243a",
+  "enlace.mjs": "2ff94729724a790745c9c51b22a2363df146f24ce74549c299b1ce9ca8459157",
+  "paso_cmu.mjs": "854f9daf1f1b0a9d31c03ac901b3e37fc221ca4715a0bd20cab6697e374f26ff",
+  "Recta_10.glb": "ddec2411fb385bdd3183ed1f649581aff28df192af2e520f0cb52815d8ffda00",
+  "Perfil_recta.json": "46f2838089bcd15a2cb642829777370f9fdf1be3caf7b2866ea70734b71fe277",
+  "Taller.json": "2e7e56eb4652bc5440fde1c38dbfc892f3d6a58ff9ab5a3e750491f31c999402"
+ },
+ "montaje": {
+  "motor_anterior": "eac4d56dbac118548a413cae98f1532ad88a7c8d6a14aad2826b8cdec093d331",
+  "fuentes": {
+   "motor.js": "dcaa75323dd3be388e4143dc6b571317a3817dc04f896135221ff2d66bdc2751",
+   "geo.js": "0d6d709cbe59a19d85d6e560da3e775c926af5db445c1a7e95c2a2f82224a823",
+   "borde.js": "cae7399bb1c7a28b97399c1d5699c36cf74710da8f651d0ccf934cf0f2bc421b",
+   "control.json": "7d200b88ce5fa1c72390d9550c545dae02c72cff913a44ab89eb73c00afd906c",
+   "continuidad.js": "d0979c1805db0a4fd175fc1db23c48b7787bcc22f37ccffb47e3885b1ff74cdc",
+   "contornos.json": "3cfc47c94f6b6e33bdd7b9021853ebaa2b8ed393321cb0a9520c83a600d1d42e"
+  },
+  "ensayo": "Solo ajuste de velocidad objetivo y, opcionalmente, de cámara. Sin cambiar geometría, contornos, alturas, marcadores de escalera ni guardados.",
+  "tramo": {
+   "k": 0.12913951,
+   "inferior": 88.198749,
+   "superior": 91.120293,
+   "izquierda": 2.866,
+   "derecha": -2.165
+  },
+  "paso": {
+   "guarda": 0.55
+  },
+  "camara": null,
+  "calculos": {
+   "Perfil_recta.json": "46f2838089bcd15a2cb642829777370f9fdf1be3caf7b2866ea70734b71fe277",
+   "Taller.json": "2e7e56eb4652bc5440fde1c38dbfc892f3d6a58ff9ab5a3e750491f31c999402",
+   "ritmo.mjs": "ff6e08b012ed86155045c428b3fcffaa8db16b26abb591f7b41e0aa949509090",
+   "enfoque.mjs": "01a2e2d3bdb5fae5b880852b5237bbcfecdfbe2f087c38cf421e54456b894c31"
+  }
+ },
+ "html": "8ed52916f4fbee8c7bfc9d1b79b4a41943f1b7c51f88b85556e7e63ce3cb1abe",
+ "bytes": 4330695
+}

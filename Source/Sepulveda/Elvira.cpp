@@ -1,9 +1,13 @@
 #include "Elvira.h"
+#include "MovimientoElvira.h"
 #include "Calle.h"
 #include "Interfaz.h"
 #include "Nucleo/Guardar.h"
 #include "Nucleo/Perfil.h"
 #include "Nucleo/Fueros.h"
+#include "Nucleo/Fernan.h"
+#include "Nucleo/Muretes.h"
+static_assert(SepFueros::Plano==SepMuretes::Revision);
 #include "Nucleo/Subida.h"
 #include "CollisionShape.h"
 #include "CollisionQueryParams.h"
@@ -60,7 +64,8 @@ void ASepulvedaMode::RestartPlayer(AController* NewPlayer)
     RestartPlayerAtTransform(NewPlayer, FTransform(FRotator(0,bSubida ? -65. : 59.59,0), FVector(-4300,1900,9000)));
 }
 
-AElvira::AElvira()
+AElvira::AElvira(const FObjectInitializer& Inicializador)
+    : Super(Inicializador.SetDefaultSubobjectClass<UMovimientoElvira>(ACharacter::CharacterMovementComponentName))
 {
     PrimaryActorTick.bCanEverTick = true;
     Reproductor = CreateDefaultSubobject<UAudioComponent>(TEXT("Mezcla"));
@@ -243,7 +248,7 @@ void AElvira::BeginPlay()
     int32 Recurso=-1,HoraBanco=9;
     FParse::Value(Args,TEXT("Recurso="),Recurso);
     FParse::Value(Args,TEXT("HoraSolar="),HoraBanco);
-    if (Recurso<0 || Recurso>24) Recurso=-1;
+    if (Recurso<0 || Recurso>31) Recurso=-1;
     const bool bRecursos = Recurso>=0 || FParse::Param(Args,TEXT("Recursos")) || Mapa.Contains(TEXT("Recursos"));
     bBancoVacio = FParse::Param(Args,TEXT("Vacio")) || Mapa.Contains(TEXT("Vacio"));
     // Cierre automático reservado al proceso independiente del banco. Nunca en PIE.
@@ -322,6 +327,7 @@ void AElvira::BeginPlay()
         Calle->bSinCaliza=bAcabadoLigero || FParse::Param(Args,TEXT("SinCaliza"));
         Calle->bSinAdoquin=bAcabadoLigero || FParse::Param(Args,TEXT("SinAdoquin"));
         Calle->bSinAtlas=bAcabadoLigero || FParse::Param(Args,TEXT("SinAtlas"));
+        Calle->bAsfalto=FParse::Param(Args,TEXT("Asfalto"));
         Calle->AroCuenta=AroCuentaValidado;
         Calle->AroMolino=AroMolinoValidado;
     }
@@ -333,7 +339,7 @@ void AElvira::BeginPlay()
     }
     bListo = true;
     if (Calle->bBanco) Estado.Minuto=Calle->HoraBanco*60;
-    else if (!bSubida && !bVistas)
+    if (!bVistas)
         OnCharacterMovementUpdated.AddUniqueDynamic(this,&AElvira::TrasMovimiento);
     if (Calle->Recurso>=0) bBancoVacio=true;
     if (!Calle->bBanco && !bVistas && !FParse::Param(Args,TEXT("NoSound")))
@@ -416,6 +422,7 @@ void AElvira::BeginPlay()
     if (bVistas)
     {
         if (IniciarVistas(Args)) return;
+        FinVistas(false);
         bVistas=false;
         Avisar(TEXT("No se pudieron leer las tomas. Revisa Datos/Camaras.spl y las estaciones de inicio y fin."),12);
     }
@@ -427,6 +434,7 @@ void AElvira::BeginPlay()
 void AElvira::Colocar(FVector Donde, FRotator Orientacion)
 {
     ImpulsoGuardado={};
+    if (auto* Pie=Cast<UMovimientoElvira>(GetCharacterMovement())) Pie->ReiniciarPaso();
     GetCharacterMovement()->StopMovementImmediately();
     SetActorLocationAndRotation(Donde+FVector(0,0,88),FRotator(0,Orientacion.Yaw,0),false,nullptr,ETeleportType::TeleportPhysics);
     if (GetController()) GetController()->SetControlRotation(Orientacion);
@@ -460,6 +468,8 @@ FJornadaSep AElvira::ConsultarJornada() const
     J.S2=FName(Lugares[int(Estado.Sacos[1])]);
     J.Pan=Estado.Pan();
     J.Cola=Estado.Cola();
+    J.VocesEscuchadas=MemoriaFila.Largo;
+    J.bOidoEnEstaHornada=MemoriaFila.Oido(Estado);
     J.Abre=Estado.AbreHorno();
     J.Cierra=Estado.CierraHorno();
     return J;
@@ -468,6 +478,7 @@ FJornadaSep AElvira::ConsultarJornada() const
 TArray<FName> AElvira::AccionesDelDialogo() const
 {
     TArray<FName> R;
+    if (DialogoFila>=0 && Respuesta.IsEmpty() && RevisionOferta==Estado.Revision) R.Add(FName(TEXT("escuchar")));
     if (Dialogo!=Sep::Sitio::Total && RevisionOferta==Estado.Revision)
         for (const auto A : Opciones) R.Add(FName(UTF8_TO_TCHAR(Sep::Acciones[int(A)])));
     return R;
@@ -502,25 +513,48 @@ void AElvira::NotificarJornada()
 bool AElvira::PuedeAtribuir() const { return Estado.Atribucion(); }
 int32 AElvira::SacosEntregados() const { return Estado.Cantidad(Sep::Ubicacion::Horno); }
 FVector AElvira::Pies() const { return GetActorLocation()-FVector(0,0,GetCapsuleComponent()->GetScaledCapsuleHalfHeight()); }
-bool AElvira::Menu() const { return bVistas || bDiario || bMapa || bAyuda || Dialogo!=Sep::Sitio::Total; }
+SepLectura::Entorno AElvira::ContextoDiario() const
+{
+    if (!bListo || !Calle || Estado.Escena!=Sep::Espacio::Calle) return {};
+    const FVector Pie=Pies(), Puesto=Calle->Vecino(Sep::Sitio::Ines).Punto;
+    const double AlPuesto=FVector::Dist2D(Pie,Puesto);
+    const bool bOferta=Calle->Accesible(Pie,Sep::Sitio::Ines);
+    const bool bVista=!bOferta && AlPuesto<=1050. && Calle->RamalLibre(Pie,Puesto,8.f);
+    return SepLectura::Situar(AlPuesto,bVista,bOferta,
+        bOferta && Calle->Contexto(Estado,Sep::Sitio::Ines).MulaCerca);
+}
+bool AElvira::Menu() const { return bVistas || bDiario || bMapa || bAyuda || DialogoFila>=0 || Dialogo!=Sep::Sitio::Total; }
 
 void AElvira::TrasMovimiento(float DeltaSegundos,FVector Anterior,FVector VelocidadPrevia)
 {
     (void)VelocidadPrevia;
-    if (!bListo || !Calle || DeltaSegundos<=0. || Estado.Escena!=Sep::Espacio::Calle) return;
+    auto* Pie=Cast<UMovimientoElvira>(GetCharacterMovement());
     const FVector Ahora=GetActorLocation();
     // No se tratan como pasos las reubicaciones explícitas de una partida.
-    if (FVector::Dist2D(Anterior,Ahora)>Calle->Control.Correr*DeltaSegundos+35.) return;
-    const auto Perfil=Calle->PerfilMula(Anterior);
-    if (!Perfil.Presente) return;
-    const double Fraccion=SepGeo::FraccionPaso(Perfil,{Anterior.X,Anterior.Y,Anterior.Z},
-        {Ahora.X,Ahora.Y,Ahora.Z},Calle->Control.Radio);
-    if (Fraccion<1.)
+    if (!bListo || !Calle || DeltaSegundos<=0. || Estado.Escena!=Sep::Espacio::Calle ||
+        FVector::Dist2D(Anterior,Ahora)>Calle->Control.Correr*DeltaSegundos+35.)
     {
-        const FVector Apoyo=FMath::Lerp(Anterior,Ahora,Fraccion);
-        SetActorLocation(Apoyo,true);
-        GetCharacterMovement()->StopMovementImmediately();
+        if (Pie) Pie->ReiniciarPaso();
+        return;
     }
+    if (!bSubida && !Calle->bBanco)
+    {
+        const auto Perfil=Calle->PerfilMula(Anterior);
+        if (Perfil.Presente)
+        {
+            const double Fraccion=SepGeo::FraccionPaso(Perfil,{Anterior.X,Anterior.Y,Anterior.Z},
+                {Ahora.X,Ahora.Y,Ahora.Z},Calle->Control.Radio);
+            if (Fraccion<1.)
+            {
+                const FVector Apoyo=FMath::Lerp(Anterior,Ahora,Fraccion);
+                SetActorLocation(Apoyo,true);
+                GetCharacterMovement()->StopMovementImmediately();
+                if (Pie) Pie->ReiniciarPaso();
+                return;
+            }
+        }
+    }
+    if (Pie) Pie->ConfirmarPaso();
 }
 
 void AElvira::ProponerPaso(FVector Direccion,float Escala)
@@ -592,13 +626,24 @@ void AElvira::Caminar() { bCorrer = false; }
 void AElvira::CalcCamera(float DeltaTime,FMinimalViewInfo& OutResult)
 {
     Super::CalcCamera(DeltaTime,OutResult);
+    if (Maniobra.Activa() && Calle)
+    {
+        const auto& T=Calle->VistaTraslado();
+        OutResult.Location=FVector(T.Ojo.X,T.Ojo.Y,T.Ojo.Z);
+        OutResult.Rotation=(FVector(T.Blanco.X,T.Blanco.Y,T.Blanco.Z)-OutResult.Location).Rotation();
+        int32 Ax=0,Ay=0;
+        if (auto* PC=Cast<APlayerController>(GetController())) PC->GetViewportSize(Ax,Ay);
+        const double Aspecto=Ax>0 && Ay>0?double(Ax)/Ay:16./9.;
+        OutResult.FOV=float(SepVista::Horizontal(Calle->Control.FOV,Aspecto));
+        return;
+    }
     if (bListo && Calle && !bVistas && Estado.Escena==Sep::Espacio::Calle)
         Calle->ProtegerLente(OutResult.Location,Estado);
 }
 
 void AElvira::ActualizarCamara()
 {
-    if (bPrimera) LongitudUtil=-1.;
+    if (bPrimera) {LongitudUtil=-1.;RetomaLateral=0.;}
     Brazo->TargetArmLength = bPrimera ? 0.f : Distancia;
     if (bPrimera)
     {
@@ -676,8 +721,9 @@ void AElvira::AdaptarVista(float Dt)
                 ? double(Impacto.Time) : 1.;
     };
     const double Limite=SepVista::MargenOptico(DistanciaBase,Camara->FieldOfView);
-    const double LateralLibre=Portal.Hombro(SepVista::AnticiparHombro(Seguimiento,bIzquierda,Limite,bPrever,ComprobarBrazo));
-    LadoCamara=FMath::Clamp(SepVista::Amortiguar(LadoCamara,LateralLibre,Dt,10.),-Limite,Limite);
+    const bool bSalidaLibre=SepVista::FueraDelVano(Portal);
+    const double LateralLibre=Portal.Hombro(SepVista::AnticiparHombro(Seguimiento,bIzquierda,Limite,bPrever,ComprobarBrazo,bSalidaLibre));
+    LadoCamara=FMath::Clamp(SepVista::Retomar(LadoCamara,LateralLibre,Dt,RetomaLateral,bSalidaLibre),-Limite,Limite);
     const double LongitudIdeal=FMath::Sqrt(DistanciaBase*DistanciaBase+LadoCamara*LadoCamara);
     const auto Prever=[&](double T){return ComprobarBrazo(LadoCamara,T);};
     if (!bPrever)
@@ -707,21 +753,64 @@ void AElvira::Avisar(FString Texto, float Segundos)
 
 void AElvira::ActualizarFoco(bool bSiguiente)
 {
-    auto Lista = Calle->Cercanos(Pies(),FRotator(0,GetControlRotation().Yaw,0).Vector());
-    if (Estado.Ramal && Lista.Num()>1) Lista.Remove(Sep::Sitio::Mula);
-    VecinosCerca = Lista.Num();
-    if (Lista.IsEmpty()) { Foco = Sep::Sitio::Total; bFocoManual = false; return; }
-    const int32 I = Lista.IndexOfByKey(Foco);
-    if (bSiguiente)
+    auto Lista=Calle->Cercanos(Estado,Pies(),FRotator(0,GetControlRotation().Yaw,0).Vector());
+    if (Estado.Ramal && Lista.Num()>1) Lista.Remove(Sep::Id(Sep::Sitio::Mula));
+    VecinosCerca=Lista.Num();
+    if (Lista.IsEmpty())
     {
-        Foco = Lista[(I+1)%Lista.Num()];
-        bFocoManual = true;
+        Foco=Sep::Sitio::Total;
+        FocoFila=-1;
+        bFocoManual=false;
+        return;
     }
-    else if (I==INDEX_NONE || !bFocoManual)
+    const int32 Anterior=FocoFila>=0 ? Sep::Lugares+FocoFila : Sep::Id(Foco);
+    const int32 I=Lista.IndexOfByKey(Anterior);
+    const int32 Elegido=bSiguiente ? Lista[(I+1)%Lista.Num()] :
+        (I==INDEX_NONE || !bFocoManual ? Lista[0] : Anterior);
+    bFocoManual=bSiguiente || (I!=INDEX_NONE && bFocoManual);
+    FocoFila=Elegido>=Sep::Lugares ? Elegido-Sep::Lugares : -1;
+    Foco=FocoFila>=0 ? Sep::Sitio::Total : Sep::Sitio(Elegido);
+}
+
+void AElvira::AbrirFila(int32 Cliente)
+{
+    if (!Calle || !Calle->AccesibleFila(Estado,Pies(),Cliente)) return;
+    Cerrar();
+    GetCharacterMovement()->StopMovementImmediately();
+    DialogoFila=Cliente;
+    LineaFila=SepVoces::Indice(Estado,Cliente);
+    RevisionOferta=Estado.Revision;
+    Indice=0;
+    if (MemoriaFila.Recuerda(LineaFila)) Respuesta=Calle->ReplicaEn(LineaFila).Respuesta;
+}
+
+void AElvira::EscucharFila()
+{
+    if (!Calle || !Respuesta.IsEmpty()) { Cerrar(); return; }
+    if (!MemoriaFila.Escuchar(Estado,DialogoFila,LineaFila,RevisionOferta,
+                            Calle->AccesibleFila(Estado,Pies(),DialogoFila)))
     {
-        Foco = Lista[0];
-        bFocoManual = false;
+        Cerrar();
+        Avisar(TEXT("La fila ha cambiado. Acércate de nuevo al puesto."));
+        return;
     }
+    Respuesta=Calle->ReplicaEn(LineaFila).Respuesta;
+    const FString Codigo=FString::Printf(TEXT("fila%d"),DialogoFila);
+    AlActuar(FName(*Codigo),FName(TEXT("escuchar")),Estado.Revision);
+    GuardarPartida(false);
+    NotificarJornada();
+}
+
+bool AElvira::RecuerdosFila(TArray<FString>& Dichos) const
+{
+    if (!Calle) return false;
+    for (int32 I=0;I<MemoriaFila.Largo;++I)
+    {
+        const int32 K=MemoriaFila.ClaveEn(I);
+        const auto& Quien=Calle->ClienteEn(SepVoces::Persona(K));
+        Dichos.Add(FString::Printf(TEXT("%s · «%s»"),*Quien.Nombre,*Calle->ReplicaEn(K).Respuesta));
+    }
+    return MemoriaFila.Oido(Estado);
 }
 
 void AElvira::Abrir(Sep::Sitio Id)
@@ -750,9 +839,16 @@ void AElvira::RevisarOpciones()
 
 void AElvira::Cerrar()
 {
+    if (Maniobra.Activa())
+    {
+        Maniobra.Cancelar();
+        if (Calle) Calle->RetirarTraslado();
+    }
+    SinEspacio=Sep::Acto::Total;
     ConsultaHistorica.Cerrar();
     bDiario = bMapa = bAyuda = bConfirmacion = bMapaDesdeDiario = false;
     Dialogo = Sep::Sitio::Total;
+    DialogoFila=LineaFila=-1;
     Respuesta.Empty();
     Opciones.Reset();
 }
@@ -807,6 +903,24 @@ void AElvira::Elegir(Sep::Acto A)
     }
     const S Lugar = Dialogo;
     const auto C = Calle->Contexto(Estado,Lugar);
+    if (!Sep::Permite(Estado,Lugar,A,C)) { RevisarOpciones(); return; }
+    if (SepPorte::Trasladar(A) && SinEspacio!=A && !Calle->bBanco &&
+        !FParse::Param(FCommandLine::Get(),TEXT("SinManiobra")))
+    {
+        int32 Ax=0,Ay=0;
+        if (auto* PC=Cast<APlayerController>(GetController())) PC->GetViewportSize(Ax,Ay);
+        const double Aspecto=Ax>0 && Ay>0?double(Ax)/Ay:16./9.;
+        const double Largo=Calle->IniciarTraslado(Estado,A,Aspecto,bReducir,Pies(),
+                                                     FMath::DegreesToRadians(GetControlRotation().Yaw));
+        if (!Maniobra.Abrir(Estado,Lugar,A,C,Largo))
+        {
+            Calle->RetirarTraslado();
+            SinEspacio=A;
+            Respuesta=TEXT("Falta espacio para el giro. Cambia la posición de la mula o pulsa {Interactuar} de nuevo para trasladar el saco sin animación.");
+        }
+        return;
+    }
+    SinEspacio=T::Total;
     Sep::Estado Nuevo = Estado;
     if (!Sep::Aplicar(Nuevo,Lugar,A,C)) { RevisarOpciones(); return; }
     const bool bSujeta=A==T::PedirAyuda && Reunida();
@@ -815,6 +929,43 @@ void AElvira::Elegir(Sep::Acto A)
         Respuesta = TEXT("No hay sitio seguro aquí. Aléjate de los escalones y vuelve a pedir ayuda.");
         return;
     }
+    CompletarAccion(A,Nuevo,bSujeta);
+}
+
+void AElvira::FinalizarManiobra(bool bCancelar)
+{
+    if (!Maniobra.Activa() || !Calle) return;
+    const auto A=Maniobra.Accion;
+    const auto Lugar=Maniobra.Lugar;
+    FVector Destino=FVector::ZeroVector;
+    bool bMover=false;
+    const bool bPosible=!bCancelar && Calle->ValidarTraslado(Pies(),Destino,bMover);
+    Calle->RetirarTraslado();
+    if (bCancelar)
+    {
+        Maniobra.Cancelar();
+        Respuesta=TEXT("Traslado cancelado. El saco sigue donde estaba.");
+        return;
+    }
+    auto Nuevo=Estado;
+    const bool bAccesible=bPosible && Lugar==Dialogo && Calle->Accesible(Pies(),Lugar);
+    if (!Maniobra.Confirmar(Nuevo,Calle->Contexto(Estado,Lugar),bAccesible))
+    {
+        Cerrar();
+        Avisar(TEXT("La situación ha cambiado. El saco sigue donde estaba."));
+        return;
+    }
+    // La misma confirmación publica el saco y la posición. Hasta aquí
+    // el paso lateral solo ha afectado a las mallas del porte.
+    if (bMover) Calle->ReponerMula(Destino,false);
+    CompletarAccion(A,Nuevo,false);
+}
+
+void AElvira::CompletarAccion(Sep::Acto A,const Sep::Estado& Nuevo,bool bSujeta)
+{
+    using T=Sep::Acto;
+    using S=Sep::Sitio;
+    const S Lugar=Dialogo;
     FString Resultado = Calle->Datos(A).Respuesta;
     if (A==T::Recuperar && Estado.Cantidad(Sep::Ubicacion::Mula)) Resultado = TEXT("Vuelves junto a la mula. La carga sigue con ella.");
     if (A==T::Aceptar)
@@ -883,6 +1034,11 @@ void AElvira::Pulsar(const FInputActionValue& Valor, EPulsoSep Tecla, bool bDelM
     using B = EPulsoSep;
     using S = Sep::Sitio;
     using T = Sep::Acto;
+    if (Maniobra.Activa())
+    {
+        if (Tecla==B::Salir) FinalizarManiobra(true);
+        return;
+    }
     if (bVistas)
     {
         if (Tecla==B::Salir) { DejarVistas(); return; }
@@ -959,6 +1115,18 @@ void AElvira::Pulsar(const FInputActionValue& Valor, EPulsoSep Tecla, bool bDelM
             else if (Tecla==B::FinLibro) LecturaDiario.Fin();
             return;
         }
+        else if (DialogoFila>=0)
+        {
+            if (Tecla==B::Accion) EscucharFila();
+            else if (Tecla==B::Ciclar)
+            {
+                Cerrar();
+                ActualizarFoco(true);
+                if (FocoFila>=0) AbrirFila(FocoFila);
+                else Abrir(Foco);
+            }
+            return;
+        }
         else if (bMapa && Tecla==B::Mapa) Cerrar();
         else if (bAyuda && Tecla==B::Ayuda) Cerrar();
         else if (Tecla==B::Accion)
@@ -975,7 +1143,13 @@ void AElvira::Pulsar(const FInputActionValue& Valor, EPulsoSep Tecla, bool bDelM
     }
     switch (Tecla)
     {
-        case B::Accion: if (!bBancoVacio && !bSubida) Abrir(Foco); break;
+        case B::Accion:
+            if (!bBancoVacio && !bSubida)
+            {
+                if (FocoFila>=0) AbrirFila(FocoFila);
+                else Abrir(Foco);
+            }
+            break;
         case B::Ciclar: if (!bSubida && !bBancoVacio) ActualizarFoco(true); break;
         case B::Diario: LecturaDiario=SepLectura::Indice{}; bDiario = !bSubida && !Calle->bBanco; break;
         case B::Descanso: if (!bBancoVacio && !bSubida) Abrir(S::Descanso); break;
@@ -1010,6 +1184,12 @@ void AElvira::Pulsar(const FInputActionValue& Valor, EPulsoSep Tecla, bool bDelM
             else if (!Calle->bLaboratorio && Calle->AfectaLevante(Pies(),Calle->PuntoMula(),
                        Calle->Vecino(Sep::Sitio::Mula).Raiz->GetComponentRotation().Yaw,Estado.Ramal))
                 Avisar(TEXT("El apoyo oriental del pórtico ocuparía este espacio. Aleja a Elvira y a la mula de los escalones antes de cambiar de plano."),7);
+            else if (!Calle->bLaboratorio && Calle->AfectaMuretes(Pies(),Calle->PuntoMula(),
+                       Calle->Vecino(Sep::Sitio::Mula).Raiz->GetComponentRotation().Yaw,Estado.Ramal))
+                Avisar(TEXT("Un murete o la peana de Alfonso VI ocuparía este paso. Aleja a Elvira, la mula y la rienda antes de cambiar de plano."),7);
+            else if (!Calle->bLaboratorio && Calle->AfectaFernan(Pies(),Calle->PuntoMula(),
+                       Calle->Vecino(Sep::Sitio::Mula).Raiz->GetComponentRotation().Yaw,Estado.Ramal))
+                Avisar(TEXT("El pretil de Fernán González separa las dos calles. Aleja a Elvira y a la mula del borde antes de cambiar de plano."),7);
             else if (!Calle->bLaboratorio && Calle->AfectaPretil(Pies(),Calle->PuntoMula(),Estado.Ramal))
                 Avisar(TEXT("El pretil de Los Fueros ocuparía este espacio. Sitúa a Elvira y a la mula en el mismo lado de la calle."),7);
             else if (!Calle->bLaboratorio && Calle->DentroDelCierre(Pies(),Calle->PuntoMula()))
@@ -1122,6 +1302,7 @@ void AElvira::TerminarGuia(SepGeo::ResultadoRuta Motivo)
     const bool bInforme=FFileHelper::SaveStringToFile(Registro,*Archivo,FFileHelper::EEncodingOptions::ForceUTF8WithoutBOM);
     if (Guia.Porte && !Guia.Cruce && Motivo==R::Meta && bInforme)
     {
+        FocoFila=-1;
         Foco=Sep::Sitio::Ines;
         bFocoManual=true;
         Avisar(TEXT("Porte terminado. Habla con Inés para descargar el segundo saco. Ensayo sin guardar."),10);
@@ -1138,6 +1319,14 @@ void AElvira::Tick(float DeltaSeconds)
     ImpulsoGuardado.Tomar(false);
     if (!bListo) return;
     if (bVistas) { RegistrarVista(); return; }
+    if (Maniobra.Activa())
+    {
+        const bool bFin=Maniobra.Avanzar(DeltaSeconds);
+        Calle->MostrarTraslado(Maniobra.Tiempo);
+        if (bFin) FinalizarManiobra(false);
+        Mezclar();
+        return;
+    }
     AdaptarVista(DeltaSeconds);
     if (Foto>=0 || MedirDurante>0 || CierreMedicion>=0.) RegistrarCuadro();
     Duracion = FMath::Max(0.f,Duracion-DeltaSeconds);
@@ -1191,6 +1380,7 @@ void AElvira::Tick(float DeltaSeconds)
 
 bool AElvira::GuardarPartida(bool bManual)
 {
+    if (Maniobra.Activa()) return false;
     GrabarEn = 20;
     if (!bGuardar || !Calle)
     {
@@ -1200,6 +1390,7 @@ bool AElvira::GuardarPartida(bool bManual)
     auto* D = Cast<USepPartida>(UGameplayStatics::CreateSaveGameObject(USepPartida::StaticClass()));
     if (!D) return false;
     const auto Datos = Sep::Guardar(Estado);
+    if (MemoriaFila.Largo) D->OidoEnElTrigo.Append(MemoriaFila.Datos.data(),MemoriaFila.Largo*3);
     D->Version = 4;
     D->Plano = SepFueros::Plano;
     D->Grano.SetNum(SepTrigo::Capacidad);
@@ -1281,6 +1472,8 @@ bool AElvira::CargarPartida()
             FMath::Abs(V.Rumbo)>3.15) return false;
     Sep::Estado Temporal;
     if (!Sep::Recuperar(D->Registro.GetData(),D->Registro.Num(),Temporal)) return false;
+    SepVoces::Historia Oido;
+    if (!Oido.Leer(D->OidoEnElTrigo.GetData(),D->OidoEnElTrigo.Num(),Temporal)) return false;
     if (!SepPerfil::EnMapa(D->Pies.X,D->Pies.Y) || !SepPerfil::EnMapa(D->Mula.X,D->Mula.Y)) return false;
     if (!FMath::IsFinite(D->Reloj) || D->Reloj<0 || D->Reloj>=1 || !FMath::IsFinite(D->Paseo) ||
         D->Paseo<0 || D->Paseo>(D->Version<3?244.:SepCalle::Vuelta*.01) || D->LadoMula< -1 || D->LadoMula>1 || D->Referencias<0 || D->Referencias>2 || !FMath::IsFinite(D->PasoLlegada)
@@ -1303,8 +1496,10 @@ bool AElvira::CargarPartida()
     const auto ApoyoActual=[&](FVector AntesDe,FVector& Actual)
     {
         if (SepPerfil::Apoyo(AntesDe,Actual,Medir)) return true;
-        return Medir(AntesDe,Actual) && SepFueros::ApoyoAnterior({AntesDe.X,AntesDe.Y,AntesDe.Z},
-            {Actual.X,Actual.Y,Actual.Z},D->Plano,D->bLaboratorio);
+        if (!Medir(AntesDe,Actual)) return false;
+        const SepGeo::Posicion Desde{AntesDe.X,AntesDe.Y,AntesDe.Z},Hasta{Actual.X,Actual.Y,Actual.Z};
+        return SepFueros::ApoyoAnterior(Desde,Hasta,D->Plano,D->bLaboratorio) ||
+               SepFernan::ApoyoAnterior(Desde,Hasta,D->Plano,D->bLaboratorio);
     };
     if (!ApoyoActual(D->Pies,Punto) || !ApoyoActual(D->Mula,Animal) ||
         !Calle->AjustarPuerta(Punto,Calle->Control.Radio,D->Version==1) ||
@@ -1315,22 +1510,24 @@ bool AElvira::CargarPartida()
     double RumboAnimal=D->GiroMula;
     // Una partida antigua puede tener un actor junto a la iglesia y el otro
     // al pie del cierre o del pretil. Cada lugar conserva su propio rescate.
-    bool bSoportal=false,bLevante=false;
-    if (!Calle->AjustarCierre(Punto,Animal,Temporal.Ramal) ||
+    bool bSoportal=false,bLevante=false,bFernan=false,bMuretes=false;
+    if (!Calle->AjustarMuretes(Punto,Animal,RumboAnimal,Temporal.Ramal,D->Plano,bMuretes) ||
+        !Calle->AjustarFernan(Punto,Animal,RumboAnimal,Temporal.Ramal,D->Plano,bFernan) ||
+        !Calle->AjustarCierre(Punto,Animal,Temporal.Ramal) ||
         !Calle->AjustarPretil(Punto,Animal,Temporal.Ramal,D->Plano) ||
         !Calle->AjustarLevante(Punto,Animal,RumboAnimal,Temporal.Ramal,D->Plano,bLevante) ||
         !Calle->AjustarSoportal(Punto,Animal,RumboAnimal,Temporal.Ramal,D->Plano,bSoportal) ||
         !Calle->AjustarMuebles(Punto,Animal,Temporal.Ramal) ||
         (D->bLaboratorio && (Calle->DentroDelCierre(Punto,Animal) ||
         Calle->AfectaPretil(Punto,Animal,Temporal.Ramal)))) return Abortar();
-    const bool bMulaMovida=(bCierre || bLevante) && FVector::Dist2D(Animal,D->Mula)>.01;
+    const bool bMulaMovida=(bCierre || bLevante || bFernan || bMuretes) && FVector::Dist2D(Animal,D->Mula)>.01;
     if (D->bRondaLope)
     {
         const auto& Lope=Calle->Vecino(Sep::Sitio::Lope);
         if (!Temporal.Presente(Sep::Sitio::Lope,Lope.Abre,Lope.Cierra) ||
             !Calle->RondaValida(D->PieLope,D->GiroLope,Punto,Animal)) return Abortar();
     }
-    const bool bAjuste=bLevante || FVector::Dist2D(Punto,D->Pies)>.01 || FVector::Dist2D(Animal,D->Mula)>.01;
+    const bool bAjuste=bMuretes || bLevante || bFernan || FVector::Dist2D(Punto,D->Pies)>.01 || FVector::Dist2D(Animal,D->Mula)>.01;
     const double Separacion=FVector::Dist2D(Punto,Animal);
     if (!SepPerfil::Separados(Separacion,Calle->Control.Radio+Calle->Control.RadioMula,Temporal.Ramal,bAjuste))
         return Abortar();
@@ -1338,12 +1535,16 @@ bool AElvira::CargarPartida()
         return Abortar();
     // Se recupera la capa grabada, incluso al pulsar F9 inmediatamente después de F6.
     Estado = Temporal;
+    MemoriaFila=Oido;
+    FocoFila=-1;
+    Foco=Sep::Sitio::Total;
+    bFocoManual=false;
     JornadaComunicada=-1;
     Cerrar();
     Calle->ReponerMula(Animal,D->bLlegando && !bMulaMovida);
     Calle->PasoLlegada = D->PasoLlegada;
     Calle->ReponerReguero(Reguero);
-    Calle->LadoMula = (bCierre || bPretil || bSoportal || bLevante) && Temporal.Ramal ? 0 : D->LadoMula;
+    Calle->LadoMula = (bCierre || bPretil || bSoportal || bLevante || bFernan || bMuretes) && Temporal.Ramal ? 0 : D->LadoMula;
     Calle->Paseo = D->Paseo;
     Calle->RestaurarRonda(D->bRondaLope,D->PieLope,D->GiroLope);
     for (int32 I=0;I<D->Paseantes.Num();++I)
@@ -1362,7 +1563,7 @@ bool AElvira::CargarPartida()
     const auto VelocidadInicial=Inercia.Tomar(Estado.Escena==Sep::Espacio::Calle,bAjuste);
     ImpulsoGuardado={VelocidadInicial.X,VelocidadInicial.Y};
     if (D->Version>=2) SetActorRotation(FRotator(0,D->GiroElvira,0));
-    if (D->Version>=2 || bLevante || bSoportal)
+    if (D->Version>=2 || bLevante || bSoportal || bFernan || bMuretes)
         Calle->Vecino(Sep::Sitio::Mula).Raiz->SetWorldRotation(FRotator(0,RumboAnimal,0));
     if ((bCierre || bPretil) && Temporal.Ramal)
         Calle->Vecino(Sep::Sitio::Mula).Raiz->SetWorldRotation(FRotator(0,(Punto-Animal).Rotation().Yaw,0));
@@ -1370,6 +1571,7 @@ bool AElvira::CargarPartida()
     bOcultaPorCercania=false;
     Seguimiento=Estado.Ramal ? 1. : 0.;
     LadoCamara=26.+118.*Seguimiento;
+    RetomaLateral=0.;
     bReducir = D->bReducirMovimiento;
     TamTexto = FMath::Clamp(D->Texto,1.f,1.4f);
     Distancia = FMath::Clamp(D->Distancia,110.f,540.f);
@@ -1379,7 +1581,8 @@ bool AElvira::CargarPartida()
     Calle->Actualizar(Estado,0,Pies(),GetActorRotation(),0,bTecnico);
     NotificarJornada();
     if (Estado.Escena!=Sep::Espacio::Calle) Abrir(Sep::Sitio::Escena);
-    if (bLevante && (bCierre || bPretil)) Avisar(TEXT("Partida recuperada. Elvira y la mula vuelven a tener paso libre. Se conservan la carga y las decisiones."),9);
+    if (bMuretes || (bLevante && (bCierre || bPretil)) || (bFernan && (bCierre || bPretil || bLevante || bSoportal))) Avisar(TEXT("Partida recuperada. Elvira y la mula vuelven a tener paso libre. Se conservan la carga y las decisiones."),9);
+    else if (bFernan) Avisar(TEXT("Partida recuperada junto al pretil de Fernán González. La carga, el ramal y las decisiones se conservan."),9);
     else if (bLevante) Avisar(TEXT("Partida recuperada junto al pórtico de El Salvador. Se conservan la carga y el estado del ramal."),9);
     else if (bCierre) Avisar(TEXT("Partida recuperada en un punto libre de la Subida El Salvador junto a la tapia. Se conservan las decisiones y la carga."),9);
     else if (bPretil) Avisar(TEXT("Partida recuperada en Los Fueros junto al pretil. Se conservan las decisiones y la carga."),9);

@@ -8,7 +8,7 @@ from scipy.sparse.csgraph import connected_components
 from collections import Counter
 file=Path(sys.argv[1])if len(sys.argv)>1 else root.parent/'Castillo_ensayo.glb'
 materials=list(glb(file))
-name,P,F,U=next(parts for parts in materials if parts[0]=='Mampostería · Castillo_ensayo')
+name,P,F,U=next(parts for parts in materials if parts[0] in ('Mampostería · Castillo_ensayo','Mampostería · Castillo'))
 xyz,inv=np.unique(P,axis=0,return_inverse=True)
 i,j=F.ravel(),F[:,[1,2,0]].ravel()
 a,b=inv[i],inv[j]

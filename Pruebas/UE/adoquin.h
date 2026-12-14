@@ -13,7 +13,9 @@ struct ControlPlaza
     {
         std::size_t Vertices=0,Riesgos=0;
         double ErrorMM=0.,ErrorRad=0.,MaxDirecto=0.,MaxSeparado=0.;
-    } Plaza,Trigo,Canal,Jardin;
+    } Plaza,Trigo,Canal,Jardin,Carcel,Barbacana,Regidor,Torreones;
+    std::size_t InvertidasBA=0,AuxiliaresBA=0,AuxiliaresFabrica=0;
+    double AreaT02=0.,AreaBA01=0.;
     std::size_t Dominantes=0,TotalCalzadas=0,Curva=0,Altos=0,PlanosAuxiliares=0;
     double ErrorCalzadas=0.,ErrorAlto=0.,ErrorTono=0.;
     std::size_t Grises=0,TonoBorde=0,TonoInterior=0;
@@ -94,8 +96,75 @@ struct ControlPlaza
         assert(SepCaliza::Tangentes(M,Datos.data(),Datos.size(),Revisar));
     }
 
+    void VerificarPano(const SepGeo::Visual& M)
+    {
+        auto& R=M.Carcel()?Carcel:M.Hiladas()?Barbacana:M.Regidor()?Regidor:Torreones;
+        const double Ancho=M.Carcel()?24.:M.Regidor()?9.9381:M.Hiladas()?2.16:4.;
+        const double Fondo=M.Carcel()?12.:M.Regidor()?10.53:Ancho;
+        std::vector<SepCaliza::Derivadas> Datos(M.N);
+        if (!M.Fabrica())
+        {
+            double& Area=M.Carcel()?AreaT02:AreaBA01;
+            for (std::uint32_t I=0;I<M.Tri*3;I+=3)
+            {
+                const auto A=M.Vertice(M.Indice(I)).P,B=M.Vertice(M.Indice(I+1)).P,C=M.Vertice(M.Indice(I+2)).P;
+                const double D=(B.Y-A.Y)*(C.X-A.X)-(C.Y-A.Y)*(B.X-A.X);
+                assert(D>0.);
+                Area+=D/20000.;
+            }
+        }
+        const auto Revisar=[&](std::uint32_t I,SepGeo::Posicion T,bool Invertir,bool Plano)
+        {
+            using namespace SepCaliza;
+            const auto Q=M.Vertice(I);
+            const auto N=Q.Normal;
+            assert(std::abs(Producto(T,N))<1.e-5 && std::abs(Producto(T,T)-1.)<1.e-5);
+            if (M.Carcel())
+            {
+                assert(!Invertir && !Plano);
+                const double X=Q.P.Y*.01,Y=Q.P.X*.01;
+                const double U=.03070946595301519*X+.02816096255442473*Y+.8306456407137063;
+                const double V=1.-(-.05632192510884946*X+.06141893190603038*Y+4.116815557106701);
+                R.ErrorMM=std::max(R.ErrorMM,1000.*std::hypot(Ancho*(Q.U-U),Fondo*(Q.V-V)));
+                const double E=.03070946595301519,L=.02816096255442473;
+                const auto VectorU=Unitario(P{L,E,-(L*N.X+E*N.Y)/N.Z});
+                const auto Cruzado=Cruz(VectorU,T);
+                R.ErrorRad=std::max(R.ErrorRad,std::atan2(std::sqrt(Producto(Cruzado,Cruzado)),Producto(VectorU,T)));
+            }
+            else if (M.Hiladas())
+            {
+                InvertidasBA+=Invertir;
+                AuxiliaresBA+=Plano;
+                SepGeo::Visual Alternativa=M;
+                Alternativa.ReponerAsfalto=true;
+                const auto A=Alternativa.Vertice(I);
+                assert(Alternativa.Asfalto() && !Alternativa.Hiladas());
+                assert(A.P.X==Q.P.X && A.P.Y==Q.P.Y && A.P.Z==Q.P.Z && A.A==Q.A && A.R==Q.R);
+                const double E=Q.P.Y*.01-(A.U+16.)*1.82,L=Q.P.X*.01-(18.-A.V)*1.82;
+                R.ErrorMM=std::max(R.ErrorMM,1000.*std::hypot(E,L));
+            }
+            else AuxiliaresFabrica+=Plano;
+            const double DU=Q.U-Reunir(Q.U,M.UVLimitada()),DV=Q.V-Reunir(Q.V,M.UVLimitada());
+            R.MaxSeparado=std::max(R.MaxSeparado,1000.*std::hypot(DU*Ancho,DV*Fondo));
+            R.MaxDirecto=std::max(R.MaxDirecto,1000.*std::hypot((Q.U-Mitad(Q.U))*Ancho,(Q.V-Mitad(Q.V))*Fondo));
+            ++R.Vertices;
+        };
+        assert(SepCaliza::Tangentes(M,Datos.data(),Datos.size(),Revisar));
+    }
+
     void Leer(const SepGeo::Visual& M)
     {
+        if (M.Carcel() || M.Hiladas() || M.Fabrica())
+        {
+            VerificarPano(M);
+            if (M.Hiladas())
+            {
+                SepGeo::Visual Alternativa=M;
+                Alternativa.ReponerAsfalto=true;
+                Leer(Alternativa);
+            }
+            return;
+        }
         if (M.Calzada() || M.Muro() || M.Tono())
         {
             std::vector<SepCaliza::Derivadas> Datos(M.N);
@@ -190,6 +259,19 @@ struct ControlPlaza
 
     void Resumen() const
     {
+        assert(Carcel.Vertices==1244 && std::abs(AreaT02-138.6159)<.001 && Carcel.ErrorMM<.01);
+        assert(Carcel.ErrorRad<1.e-4 && Carcel.MaxSeparado<.004);
+        assert(Barbacana.Vertices==7918 && std::abs(AreaBA01-368.5)<.002 && Barbacana.ErrorMM<.005);
+        assert(Barbacana.MaxSeparado<.01 && AuxiliaresBA<8 && InvertidasBA>Barbacana.Vertices-8);
+        std::cout<<"145 OK  T02 · "<<AreaT02<<" m², "<<Carcel.Vertices<<" vértices. Desvío UV "
+                 <<Carcel.ErrorMM<<" mm. En BA01, "<<AreaBA01<<" m², "<<InvertidasBA
+                 <<" tangentes según el eje y "<<AuxiliaresBA<<" auxiliares. Alternativa de asfalto con UV a "
+                 <<Barbacana.ErrorMM<<" mm. Misma geometría y opacidad.\n";
+        assert(Regidor.Vertices==11532 && Torreones.Vertices==51100);
+        assert(Regidor.MaxSeparado<.003 && Torreones.MaxSeparado<.012);
+        std::cout<<"146 OK  FP16 · desvío de UV1 + UV2 en mm. Regidor "<<Regidor.MaxSeparado
+                 <<", torreones "<<Torreones.MaxSeparado<<", Cárcel "<<Carcel.MaxSeparado<<", BA01 "
+                 <<Barbacana.MaxSeparado<<". Tangentes auxiliares en paños verticales "<<AuxiliaresFabrica<<".\n";
         assert(TotalCalzadas>12000 && Curva>3000 && Altos>200);
         std::cout<<"98 OK  Teselas métricas · "<<TotalCalzadas<<" vértices, "<<Curva<<" en LF01 y "
                  <<PlanosAuxiliares<<" tangentes auxiliares. Desvío FP16 máximo "<<ErrorCalzadas<<" mm.\n";
@@ -199,7 +281,7 @@ struct ControlPlaza
         std::cout<<"106 OK  Tono de Fueros · "<<Grises<<" puntos intermedios, sin juntas. Desvío FP16 máximo "
                  <<ErrorTono<<" mm.\n";
         assert(ErrorCalzadas<.006 && ErrorAlto<.04 && PlanosAuxiliares<Curva/100);
-        assert(Canal.Vertices>5000 && std::abs(AreaSubida-331.7387)<.002);
+        assert(Canal.Vertices==10511 && std::abs(AreaSubida-341.0773)<.002);
         assert(Canal.ErrorMM<.015 && Canal.MaxSeparado<.006 && Canal.ErrorRad<1.e-4);
         std::cout<<"92 OK  ES01 · "<<AreaSubida<<" m², "<<Canal.Vertices<<" vértices. Desvío UV máximo "
                  <<Canal.ErrorMM<<" mm. Simulación FP16 "<<Canal.MaxDirecto<<" mm directo y "<<Canal.MaxSeparado<<" mm con UV1 + UV2.\n";

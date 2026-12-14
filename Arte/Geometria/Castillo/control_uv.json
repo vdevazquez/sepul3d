@@ -1,6 +1,6 @@
 {
-  "material": "Mampostería · Castillo_ensayo",
-  "primitivas": 9,
+  "material": "Mampostería · Castillo",
+  "primitivas": 10,
   "triangulos_material": 19328,
   "vertices_material": 51100,
   "aristas_con_sentido": 40314,
@@ -41,6 +41,10 @@
       "altura_en_vertices": 32
     }
   ],
-  "sha_glb": "9c926dcf2110e9f785a242827404c812ed8234838b48b14817bbc726d9a1f93a",
-  "version": "U longitudinal. V de glTF igual a 80 menos Z local. Se agrupan los vértices coincidentes y se excluyen las tapas y otras caras sin esa proyección. La rugosidad añade pequeñas variaciones respecto al desarrollo."
+  "sha_glb": "7644ced57e8a5a1f8d5e7c877b3fc03379b26c2bc6f477c97d87454350d8069a",
+  "version": "UV glTF multiplicadas por 4 m para la comprobación. U longitudinal. V de glTF igual a 80 menos Z local. Se agrupan los vértices coincidentes y se excluyen las tapas y otras caras sin esa proyección. La rugosidad añade pequeñas variaciones respecto al desarrollo.",
+  "periodo_m": [
+    4.0,
+    4.0
+  ]
 }

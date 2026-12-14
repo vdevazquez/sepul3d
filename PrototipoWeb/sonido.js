@@ -66,6 +66,13 @@ export class Sound{
   this.noise(.117,.25,.034*k,2280*f,'bandpass',pan)
   if(this.seq%2===0)this.cloth(.029*k)
  }
+ casco(casco,near,pan,n=1){
+  if(!this.enabled||!this.c)return
+  const f=1+.026*(casco-1.5)
+  ++this.cascos
+  this.tone(261*f,.12*near*n,.13,0,pan,.51)
+  this.noise(.012,.14,.118*near*n,1200*f,'bandpass',pan)
+ }
  tick(dt,t,z,v,mv,range,pan,narrow,stairs,flock,apoyos){
   if(!this.enabled||!this.c||this.c.state!=='running')return
   const c=this.c
@@ -77,12 +84,7 @@ export class Sound{
   for(const pie of apoyos.elvira)this.foot(stairs,v>2?1.13:v>.42?1:.6,pie)
   if(apoyos.mula.length&&range<28){
     const near=1/(1+range*.22)
-    for(const casco of apoyos.mula){
-     const n=1/Math.sqrt(apoyos.mula.length),f=1+.026*(casco-1.5)
-     ++this.cascos
-     this.tone(261*f,.12*near*n,.13,0,pan,.51)
-     this.noise(.012,.14,.118*near*n,1200*f,'bandpass',pan)
-    }
+    for(const casco of apoyos.mula)this.casco(casco,near,pan,1/Math.sqrt(apoyos.mula.length))
     if(t-this.lastBell>2.65){this.chime(783,.04*near,pan);this.lastBell=t}
   }
   if(flock<16&&t-this.lastBell>3.1){this.chime(1012,.038/(1+flock*.3));this.lastBell=t}

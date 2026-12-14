@@ -41,9 +41,9 @@ data['trigo5']=load(root/'Techos/control_543.json')
 data['cruce']=load(root/'Techos/control_566.json')
 data['camaras']={}
 for row in table('Camaras'):
-    data['camaras'][row['camara'][:3]]=[row['camara'],*[float(row[a]) for a in ('X','Y','Z','focal_mm')],1.65]
+    data['camaras'][row['camara'].partition(' · ')[0]]=[row['camara'],*[float(row[a]) for a in ('X','Y','Z','focal_mm')],1.65]
 for row in load(root/'control_montaje.json')['composiciones']:
-    data['camaras'][row['camara'][:3]]=[row[a] for a in ('camara','x','y','z','focal_mm','sobre_suelo_m')]
+    data['camaras'][row['camara'].partition(' · ')[0]]=[row[a] for a in ('camara','x','y','z','focal_mm','sobre_suelo_m')]
 data['vistas']={}
 for row in table('Visibilidad'):
     assert row['camara'] in data['camaras']

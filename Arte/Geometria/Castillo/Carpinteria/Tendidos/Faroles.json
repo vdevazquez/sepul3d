@@ -1,0 +1,62 @@
+{
+  "fuentes": {
+    "Tendido.json": "2f2f3ec27b5df9eb1740d08512c29e9feb6deeb26e1ecd1034c66bad9f777b1a",
+    "tendidos.py": "e4646c3a695093605bf6ef597b9a3f4801aecab530e4231feed4f90d81549b09",
+    "faroles.py": "78ad8a2bcf93a2c6a15bb94afaced837a10f1cec0af291d60ab4a60dcc036532",
+    "Esquina25_ensayo.glb": "ab9be798a0c3389b21d52070729c0d01ca685a1fe887bb7093cd8a95d8df30e8",
+    "Norte_ensayo.glb": "dafe5bbdf75511dc49379836ca6e62ea582d8654e941f74336b44b8e1faf6554"
+  },
+  "metodo": "Cabeza de cada farol en las mallas de vidrio y metal. Se encierra en una caja alineada con los ejes locales, excluyendo el brazo horizontal. Se calcula un mínimo sobre el eje del tubo con muestras cada 1 mm o menos. Se descuentan 1 mm de muestreo y el radio del tramo para acotar la distancia entre las superficies. El encuentro proyectado en C72 puede ocultar un espacio real del modelo.",
+  "medidas": {
+    "Trigo": {
+      "centro_cristal_m": [
+        50.919,
+        -25.031,
+        84.869
+      ],
+      "caras": {
+        "Cristal": 12,
+        "Metal": 160
+      },
+      "caja_m": [
+        [
+          50.674053,
+          -25.296492,
+          84.505165
+        ],
+        [
+          51.163219,
+          -24.786261,
+          85.239998
+        ]
+      ],
+      "muestras_eje": 5670,
+      "holgura_inferior_m": 0.4851
+    },
+    "Barbacana": {
+      "centro_cristal_m": [
+        52.751,
+        -8.84,
+        85.12
+      ],
+      "caras": {
+        "Metal": 133,
+        "Cristal": 12
+      },
+      "caja_m": [
+        [
+          52.510628,
+          -9.080453,
+          84.724998
+        ],
+        [
+          52.990547,
+          -8.600536,
+          85.588997
+        ]
+      ],
+      "muestras_eje": 4119,
+      "holgura_inferior_m": 0.366
+    }
+  }
+}

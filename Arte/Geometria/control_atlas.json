@@ -17,12 +17,16 @@
     "0591",
     "fueros",
     "levante",
-    "encaje"
+    "encaje",
+    "0571",
+    "0556",
+    "0762"
   ],
-  "direcciones": 70,
+  "direcciones": 72,
   "azogue": "El eje original y su perfil se conservan. La línea blanca entra 8 cm en la jamba norte de ensayo. La verde atraviesa las dos bocas de la caja provisional de 2,10 m de anchura.",
-  "con_vista": 192,
-  "camaras": 92,
+  "con_vista": 204,
+  "camaras": 113,
+  "galeria": 113,
   "chromium": "156.0.8078.79",
   "errores": []
 }

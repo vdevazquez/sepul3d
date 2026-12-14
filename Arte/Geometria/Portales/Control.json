@@ -1,8 +1,8 @@
 {
-  "direcciones": 70,
+  "direcciones": 72,
   "encuentros": {
     "aproximado": 50,
-    "pendiente": 16,
+    "pendiente": 18,
     "interior o medianera": 3,
     "sin cruce": 1
   },
@@ -13,17 +13,17 @@
   },
   "serie_principal": {
     "aproximado": 47,
-    "pendiente": 11,
+    "pendiente": 13,
     "interior o medianera": 2,
     "sin cruce": 1
   },
   "relacion": {
     "sobre la arista más próxima": 50,
     "sin frente aproximado": 10,
-    "otra arista del inmueble": 10
+    "otra arista del inmueble": 12
   },
   "lectura": {
-    "cifra ensayada": 5,
+    "cifra ensayada": 7,
     "sin cifra modelada": 64,
     "cifra inferida": 1
   },
@@ -56,6 +56,35 @@
       ],
       "archivo": "Referencias/Trigo_ensayo.glb",
       "sha256": "f5887aa4de14fe8668f19bf6c8420a45782a245cb3e4049b4a4eee7f1a227aa6"
+    },
+    {
+      "via": "PZ ESPAÑA",
+      "numero": "1",
+      "interpretacion": "cifra ensayada",
+      "frente_placa": "F0540-00-010",
+      "distancia_XY_DGC_m": 2.7826,
+      "separacion_eje_m": -1.963,
+      "centro_XYZ_plan_m": [
+        48.825285,
+        -16.586007,
+        82.124
+      ],
+      "eje": [
+        0.336081,
+        0.941833
+      ],
+      "vertices_trazo": 66,
+      "vertices_fondo": 24,
+      "salida_trazo_mm": 5.003,
+      "ancho_fondo_m": 0.159,
+      "alto_fondo_m": 0.159,
+      "desv_centro_vs_caja_fondo_mm": [
+        0.001271,
+        -0.00177,
+        0.000549
+      ],
+      "archivo": "Geometria/Castillo_ensayo.glb",
+      "sha256": "7644ced57e8a5a1f8d5e7c877b3fc03379b26c2bc6f477c97d87454350d8069a"
     },
     {
       "via": "CL BARBACANA",
@@ -201,15 +230,44 @@
       ],
       "archivo": "Geometria/Barbacana_ensayo.glb",
       "sha256": "442f6c96e6580afb0bc57031e9cfb101c1d932b25b70d0df167bdd8201a85745"
+    },
+    {
+      "via": "CL ALFONSO VI",
+      "numero": "1",
+      "interpretacion": "cifra ensayada",
+      "frente_placa": "F0556-00-006",
+      "distancia_XY_DGC_m": 14.9858,
+      "separacion_eje_m": -14.8723,
+      "centro_XYZ_plan_m": [
+        10.234795,
+        81.04116,
+        78.069
+      ],
+      "eje": [
+        0.838119,
+        -0.545488
+      ],
+      "vertices_trazo": 24,
+      "vertices_fondo": 24,
+      "salida_trazo_mm": 4.995,
+      "ancho_fondo_m": 0.14404,
+      "alto_fondo_m": 0.14799,
+      "desv_centro_vs_caja_fondo_mm": [
+        0.019646,
+        0.007954,
+        0.000244
+      ],
+      "archivo": "Geometria/Alfonso_ensayo.glb",
+      "sha256": "dfb48e5dcaae46e859780b20003c5aeb79664282cc8e1627adb4df9515c5104a"
     }
   ],
   "fuente": "DGC, INSPIRE Direcciones y Edificios. Información transformada sin carácter oficial. Escena provisional. Coordenadas locales respecto de (437250, 4572050, 900) en EPSG:25830 y Z en metros.",
   "huellas": {
-    "Frentes.csv": "499e424844cbe93f1f4397b01631f39d2dce6762e162c56b7ea1ee5fc7da9741",
-    "Tramos_DGC.csv": "4a3274b243d5068eefc04d35497cc510c07965b460a3eb98dbfccff2b6340385",
-    "Visibilidad.csv": "26ab08efaccc122c5fb01b060d909f1a3d1b8a240e8963aade5f392af3686f53",
-    "Direcciones.csv": "0b272351a3b17f95f3020ce9b3a6c8e98bf3e29c136abebe85d6e6dbc9796838",
+    "Frentes.csv": "e3a373d1fb1896927c1df598de00115f293929bab3934a6890d7a6e2c88b497e",
+    "Tramos_DGC.csv": "9a8f11d21db0344e3f07b2939386564fb751e1ad7499f94d61ba45e8c000cab0",
+    "Visibilidad.csv": "a054d1c14069daf1a3b008498368d558f8d2010ee7f056f858fadf8787d5c0ef",
+    "Direcciones.csv": "1f86b69a84fbb54b898f75730a3bf918ba8b24eecc9ee6a00e73d3ed2bd09462",
     "Enlace_direcciones.csv": "7a254c0113db34e5c6cb7a762179cb9d5ead4ef8155cbf6f0bb866a3f01984f0",
-    "Censo.csv": "691299cb6a816a2024ef7c4ac113b735b8a92bf5da5916036f1e62e75f94ec1c"
+    "Censo.csv": "969f7f833c9973465b7b96872db220cc45acd8abfabe11ec5e7d3dd50abb8d9e"
   }
 }

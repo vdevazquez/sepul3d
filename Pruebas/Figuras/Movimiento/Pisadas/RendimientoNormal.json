@@ -1,0 +1,40 @@
+{
+  "node": "v24.22.3",
+  "three": "170",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "firmas": {
+    "figuras.js?antes": "0b5ea78a0da9df70b027ca3bc926200bf8753b43a1e37cbc98538f690314891c",
+    "figuras.js?despues": "37175cbb2305e87bc0605f1a12e439873a8ce79a088b0fe7f3c8fa2791d983bb",
+    "locomocion.js": "7c127245d5d60b42dd32dcb45205a89b7b4823778974304e93cbd57e9f8d1327"
+  },
+  "unidad": "Milisegundos por animación de Elvira. CPU del bucle incluye colocación de raíz.",
+  "repeticiones": 4,
+  "series": {
+    "antes": {
+      "n": 9264,
+      "cpuBuclePorPaso": 0.05026,
+      "cpuHiloPorPaso": 0.02824,
+      "tiempoReal": {
+        "mediana": 0.01855,
+        "p95": 0.06789,
+        "p99": 0.12725,
+        "max": 38.10679,
+        "largas": 6,
+        "porcentajeLargas": 0.06477
+      }
+    },
+    "despues": {
+      "n": 9264,
+      "cpuBuclePorPaso": 0.13304,
+      "cpuHiloPorPaso": 0.0753,
+      "tiempoReal": {
+        "mediana": 0.05242,
+        "p95": 0.15294,
+        "p99": 0.60468,
+        "max": 73.89882,
+        "largas": 11,
+        "porcentajeLargas": 0.11874
+      }
+    }
+  }
+}

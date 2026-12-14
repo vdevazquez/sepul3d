@@ -1,0 +1,82 @@
+--- a/control.py
++++ b/control.py
+@@ -47,9 +47,6 @@
+         self.base=dict(version=1,ruta=self.via,html=sha(self.juego),partida=self.json.name,sha_partida=sha(self.json),
+             fps_salida=self.fps,Hz_simulacion=60,ancho=op.ancho,alto=op.alto,recarga_intermedia=op.reiniciar,
+             controles={f.name:sha(f) for f in (D/'guion.js',D/'itinerario.py',D/'control.py',BASE/'browser.py')})
+-        if self.via=='pacto':
+-            for f in ('encuentro.py','maniobras.py'):
+-                self.base['controles'][f]=sha(D/f)
+         if getattr(op,'beltran',False):
+             assert op.via=='silencio'
+             self.base['beltran']=True
+@@ -175,7 +172,7 @@
+         f=self.raiz/(nombre+'.jpg')
+         f.write_bytes(jpg)
+         self.d['fotos'][f.name]=sha(f)
+-        if self.base.get('beltran') or self.via=='pacto':
++        if self.base.get('beltran'):
+             self.d.setdefault('proyecciones',{})[nombre]=encuentro.proyectar(self)
+     def jpeg(self):
+         b=self.cdp.send('Page.captureScreenshot',dict(format='jpeg',quality=93,fromSurface=True))
+--- a/itinerario.py
++++ b/itinerario.py
+@@ -179,8 +179,7 @@
+ def pacto(q):
+     inicio=q.marca('01_Antes')
+     assert not inicio['mensaje']
+-    # La conversación empieza a la misma hora que en la lectura amplia.
+-    encuentro.mirar(q,2.64,.24,2.4,1.1)
++    q.tiempo(1.6)
+     q.abrir('sol');q.tiempo(1.7)
+     etiqueta='Firmar · Deber un viaje'
+     q.senalar(etiqueta)
+@@ -193,7 +192,6 @@
+     q.cerrar()
+     q.tecla('j');q.libro('falta');q.marca('04_Cuaderno')
+     q.tiempo(6);q.cerrar()
+-    encuentro.mirar(q,3.10,.22,3.65,1.3)
+     q.andar([[54.5,-18.5],53.8])
+     q.andar(30)
+     q.andar([[30.6,-38]])
+@@ -223,8 +221,6 @@
+             q.andar([21])
+     c=q.marca('09_Alba')
+     assert (c['dia'],c['sacos'],c['estado'],c['pan'],c['cola'])==(2,dict(S1='horno',S2='horno'),'privada',12,2)
+-    # Tras comprobar la hornada en el plano abierto, escuchar a Inés de cerca.
+-    encuentro.cerca(q)
+     q.abrir('ines')
+     assert '12 hogazas · 2 en la fila' in q.marca('10_Ines')['panel']
+     q.tiempo(9);q.cerrar()
+@@ -232,7 +228,7 @@
+     plaza=q.marca('11_En_la_plaza')
+     assert plaza['lugar']=='Plaza del Trigo' and 'Sol' in plaza['panel']
+     q.tiempo(6);q.cerrar()
+-    encuentro.mirar(q,-.45,.22,3.65)
++    girar(q,pitch=.22,zoom=3.65)
+     q.andar([21]);q.andar(53.8);q.andar([[54.5,-18.5],[58.6,-18]])
+     # La posición de Sol al final del itinerario quedaba bajo el diálogo
+     # lateral. Girar la cámara hacia la derecha antes de consultar el diario.
+--- a/encuentro.py
++++ b/encuentro.py
+@@ -72,12 +72,12 @@
+ 
+ def proyectar(q):
+     """Extremos de las proyecciones de vértices, antes de oclusión o lectura del panel."""
+-    return q.js("""pacto=>{
++    return q.js("""()=>{
+             const {stage,w,opt}=game
+             const sheet=document.getElementById('sheet')
+             const rect=sheet.getBoundingClientRect()
+             const cabezas={}
+-            for(const k of ['elvira','ines',...(pacto?['sol']:[]),...Array.from({length:w.state.cola},(_,i)=>'fila'+i)]){
++            for(const k of ['elvira','ines',...Array.from({length:w.state.cola},(_,i)=>'fila'+i)]){
+                 const o=stage.nodes[k]
+                 if(!o?.visible)continue
+                 const h=o.getObjectByName('Cabeza y tocado')
+@@ -94,4 +94,4 @@
+                 cabezas[k]=[x0,x1,y0,y1,prof]
+             }
+             return {cabezas,camara:stage.view,ojo:opt.eye,panel:sheet.hidden?null:[rect.x,rect.right,rect.y,rect.bottom]}
+-        }""",q.via=='pacto')
++        }""")

@@ -14,7 +14,10 @@ for(const path of paths){
  const file=path.replace(/\.glb$/,'.json')
  if(manual.includes(k)){
   if(k==='Salvador'){
-   const piezas=json(join(dirname(file),json(file).mobiliario))
+   const modificado=join(arte,'Subida/Poniente/Salvador_H06.json')
+   const mobiliario=join(dirname(modificado),json(modificado).mobiliario)
+   if(mobiliario!==join(dirname(file),json(file).mobiliario))throw Error('Comprobar la colisión de poniente')
+   const piezas=json(mobiliario)
    for(const p of piezas){
     if(!(p.Zsuperior>p.Zinferior&&p.puntos.length>=3))throw Error('Cotas del pilar de El Salvador')
     collision.push({...p,id:k})

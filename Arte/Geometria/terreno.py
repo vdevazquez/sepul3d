@@ -64,7 +64,8 @@ def terrain(edgefile=None):
                     # celdas que la comparten pertenecen a la misma pieza.
                     limites={'desembarco':(-.027,.056),'pretil':(-.405,1.132),
                              '0551':(-.069,.096),'perfil_2':(-.040,.036),'0583':(-1.32,-.193),'0591':(-1.537,-.035),
-                             'levante':(-.804,-.001)}
+                             'levante':(-.804,-.001),'0571':(-1.135,1.734),'0556':(-.991,-.182),
+                             '0762':(0.,.519)}
                     assert tag in limites and all((i+u,j+w) in cells for u in (-1,0)for w in (-1,0))
                     dz=z-float(high[i,j])
                     assert limites[tag][0]<dz<limites[tag][1],(tag,i,j,dz)

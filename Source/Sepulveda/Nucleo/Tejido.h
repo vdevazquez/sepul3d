@@ -33,10 +33,10 @@ namespace SepTejido
     template<typename F>
     inline bool LeerHilos(const std::uint8_t* P,std::size_t Largo,F Visitar)
     {
-        if (!P || Largo<8 || std::memcmp(P,"HIL1",4) || SepGeo::Escalar<std::uint32_t>(P+4)!=16) return false;
+        if (!P || Largo<8 || std::memcmp(P,"HIL1",4) || SepGeo::Escalar<std::uint32_t>(P+4)!=23) return false;
         Largo-=8;
         P+=8;
-        constexpr std::uint32_t Modelos[]={0,1,2,3,4,5,6,7,11,12,13,15,16,17,20,21};
+        constexpr std::uint32_t Modelos[]={0,1,2,3,4,5,6,7,11,12,13,15,16,17,20,21,25,26,27,28,29,30,31};
         for (auto Modelo:Modelos)
         {
             if (Largo<8 || SepGeo::Escalar<std::uint32_t>(P)!=Modelo) return false;

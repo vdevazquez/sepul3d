@@ -47,27 +47,27 @@
  ],
  "rgb": {
   "archivo": "RGB.png",
-  "sha256": "5f9c79fb36804ac3ff1e4c0c677ba114bb454469d641637f18dfbe73ba74b519",
-  "bytes": 2656973,
+  "sha256": "cbe951606f4eb166fc26d8236366c2fc0220b70921457777a9bebfffcad4d92c",
+  "bytes": 2690233,
   "canales": 3,
   "espacio": "sRGB",
-  "pixeles_sha256": "f4c2f6b605f5d09ae60c88a8f40fb2873b2622217be7c4061e80160fb2c5ed07"
+  "pixeles_sha256": "633a30fd4a00e18d24a4f842dd8ef1c067e1056454abcd47f22ae2f749f7e06e"
  },
  "altura": {
   "archivo": "Altura.png",
-  "sha256": "68b7e5bcfeb24b38d422228656dfee7f4d143b7f082ae74c834ef1f53548806b",
-  "bytes": 993368,
+  "sha256": "5babec7274264df4581f5c586a819bb8d555e544381d1c6332d790b088d45e1e",
+  "bytes": 1008654,
   "canales": 1,
   "espacio": "lineal",
-  "pixeles_sha256": "9067309f24a3b2eb309ed8bbb5c442f8c24df1d1bac487ed0895cd7a56af0773",
+  "pixeles_sha256": "1a121a6904d53ee990b1766d81c199b837bb9ec3c693313b4f7705244ef4afb0",
   "escala_mm": 18
  },
  "filtro_png": "Sub",
  "muestras_por_pixel": 4,
- "pixeles_utiles_con_margen": 1087548,
+ "pixeles_utiles_con_margen": 1114366,
  "shader_sha256": "b891e65ed186fa69bbda434fbd3798dfc1919faa130200cfae7d534ebde976bc",
  "secciones_sha256": "35c98d3bfb142ae52c95a7f69fa720cf9cfcb822a3cd2cce97371591d95fe292",
- "mascara_sha256": "6c18ef45228ad1bbc10a36f4497b0cfe0c96f3391cc0df2cf5fb2a3a2a2b64b7",
+ "mascara_sha256": "1d5e517fac07627b01e87ef8a8a5e463b918084302ae82c7fbc5c655357ca692",
  "limites": "Material procedural. El pigmento base no incluye humedad dinámica, cielo, oclusión o iluminación. El relieve es solo para normal o bump. No desplazar vértices ni usar para colisión. El margen externo no amplía la geometría.",
  "procedencia": "Obra derivada de LiDAR-PNOA-cob3 2022–2025 CC BY 4.0 scne.es. © Junta de Castilla y León · ITACyL · Cartografía disponible gratuitamente en www.jcyl.es. © Colaboradores de OpenStreetMap, ODbL 1.0, vía 292662915. Material provisional según observación de los elementos exteriores, sin calco de fotografías."
 }

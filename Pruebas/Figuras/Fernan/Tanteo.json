@@ -1,0 +1,3739 @@
+{
+  "fuentes": {
+    "geo.js": "2c1817d92007d7286f561330ca397216ddf9edf32c2233493093fc1403fa6221",
+    "motor.js": "81dcde1853d8bca1382733349679b33ce2c510bddf58f06127721777466fd631",
+    "continuidad.js": "3d94da0be3f10b2b9aed5174eabb4c888443399707339d7a4f2aa16c7d249f90",
+    "recuperarFernan.js": "917e2f432f8f000665ef84f42ec13beb67bddfce581f860d40d0cf29c23d378f",
+    "contactoMula.js": "5fbbf0d1f911f212ed9f83362ab15fe536d839683cb41a8eb864100afec9530c",
+    "contornos.json": "b7d488f8ed86f6a84e5de0f32275c9628fecd44a030a6036c7e98dce8ce7c2bb",
+    "../Arte/Referencias/Fernan/Pie0571.json": "9667958fbdbaae01fa870307d8f8780733be831dada871b78c54100c2d9f8485"
+  },
+  "recorridos": [
+    {
+      "id": 292739247,
+      "banda": 0,
+      "inicio": 23,
+      "fin": 38,
+      "hz": 60,
+      "dir": -1,
+      "giro": false,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 1.1558528,
+          "tic": 566,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.196195,
+          "tic": 614,
+          "n": 571
+        },
+        "carga": {
+          "valor": 1,
+          "tic": 0,
+          "n": [
+            null,
+            null
+          ]
+        },
+        "conElvira": {
+          "valor": 0.2425839,
+          "tic": 614
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.7474867,
+          "tic": 614
+        },
+        "tension": {
+          "valor": 0.93,
+          "tic": 0
+        }
+      },
+      "contactos": {},
+      "tics": 614,
+      "grado": {
+        "Elvira": {
+          "ratio": 0.1612339,
+          "tic": 534,
+          "x": [
+            -24.9217233,
+            79.7777314
+          ]
+        },
+        "Mula": {
+          "ratio": 0.1592811,
+          "tic": 195,
+          "x": [
+            -19.7876568,
+            70.5413963
+          ]
+        }
+      },
+      "p": [
+        -25.8589748,
+        81.463874
+      ],
+      "m": [
+        -24.8063198,
+        79.5701171
+      ],
+      "ma": -0.5073276,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.0972099,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0,
+      "inicio": 23,
+      "fin": 38,
+      "hz": 60,
+      "dir": 1,
+      "giro": true,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 1.3291204,
+          "tic": 0,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.0589985,
+          "tic": 24,
+          "n": 571
+        },
+        "carga": {
+          "valor": 1,
+          "tic": 0,
+          "n": [
+            null,
+            null
+          ]
+        },
+        "conElvira": {
+          "valor": 0.0001,
+          "tic": 86
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.2652882,
+          "tic": 42
+        },
+        "tension": {
+          "valor": 0.8639799,
+          "tic": 237
+        }
+      },
+      "contactos": {},
+      "tics": 637,
+      "grado": {
+        "Elvira": {
+          "ratio": 1.109545,
+          "tic": 134,
+          "x": [
+            -23.9748587,
+            79.5081842
+          ]
+        },
+        "Mula": {
+          "ratio": 0.170159,
+          "tic": 241,
+          "x": [
+            -24.3728136,
+            79.0621069
+          ]
+        }
+      },
+      "p": [
+        -18.6647729,
+        68.5212953
+      ],
+      "m": [
+        -19.7157101,
+        70.4152407
+      ],
+      "ma": 2.6350005,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.0951271,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0,
+      "inicio": 23,
+      "fin": 38,
+      "hz": 120,
+      "dir": -1,
+      "giro": false,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 1.155829,
+          "tic": 1133,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.2131299,
+          "tic": 1227,
+          "n": 571
+        },
+        "carga": {
+          "valor": 1,
+          "tic": 0,
+          "n": [
+            null,
+            null
+          ]
+        },
+        "conElvira": {
+          "valor": 0.2665703,
+          "tic": 1227
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.755405,
+          "tic": 1227
+        },
+        "tension": {
+          "valor": 0.93,
+          "tic": 0
+        }
+      },
+      "contactos": {},
+      "tics": 1227,
+      "grado": {
+        "Mula": {
+          "ratio": 0.1592811,
+          "tic": 396,
+          "x": [
+            -19.8146347,
+            70.5899301
+          ]
+        },
+        "Elvira": {
+          "ratio": 0.1612339,
+          "tic": 1061,
+          "x": [
+            -24.8767963,
+            79.6969064
+          ]
+        }
+      },
+      "p": [
+        -25.8561215,
+        81.4587409
+      ],
+      "m": [
+        -24.7924108,
+        79.5450944
+      ],
+      "ma": -0.5073276,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.1030828,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0,
+      "inicio": 23,
+      "fin": 38,
+      "hz": 120,
+      "dir": 1,
+      "giro": true,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 1.3281099,
+          "tic": 0,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.0620661,
+          "tic": 375,
+          "n": 571
+        },
+        "carga": {
+          "valor": 1,
+          "tic": 0,
+          "n": [
+            null,
+            null
+          ]
+        },
+        "conElvira": {
+          "valor": 0.0001,
+          "tic": 168
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.2692054,
+          "tic": 84
+        },
+        "tension": {
+          "valor": 0.8561689,
+          "tic": 473
+        }
+      },
+      "contactos": {},
+      "tics": 1272,
+      "grado": {
+        "Elvira": {
+          "ratio": 1.8247615,
+          "tic": 268,
+          "x": [
+            -23.9722406,
+            79.5060074
+          ]
+        },
+        "Mula": {
+          "ratio": 0.159272,
+          "tic": 1266,
+          "x": [
+            -19.7668956,
+            70.5030782
+          ]
+        }
+      },
+      "p": [
+        -18.6683699,
+        68.5277665
+      ],
+      "m": [
+        -19.7323869,
+        70.4410267
+      ],
+      "ma": 2.6340571,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.1025308,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0,
+      "inicio": 24,
+      "fin": 38,
+      "hz": 60,
+      "dir": -1,
+      "giro": false,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 1.1558528,
+          "tic": 566,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.42,
+          "tic": 0
+        },
+        "carga": {
+          "valor": 1,
+          "tic": 0,
+          "n": [
+            null,
+            null
+          ]
+        },
+        "conElvira": {
+          "valor": 0.2601304,
+          "tic": 573
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.7504553,
+          "tic": 573
+        },
+        "tension": {
+          "valor": 0.93,
+          "tic": 0
+        }
+      },
+      "contactos": {},
+      "tics": 573,
+      "grado": {
+        "Elvira": {
+          "ratio": 0.1612339,
+          "tic": 534,
+          "x": [
+            -24.9217233,
+            79.7777314
+          ]
+        },
+        "Mula": {
+          "ratio": 0.1592811,
+          "tic": 195,
+          "x": [
+            -19.7876568,
+            70.5413963
+          ]
+        }
+      },
+      "p": [
+        -25.3692285,
+        80.5828062
+      ],
+      "m": [
+        -24.3153509,
+        78.6868497
+      ],
+      "ma": -0.5073276,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.1052436,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0,
+      "inicio": 24,
+      "fin": 38,
+      "hz": 60,
+      "dir": 1,
+      "giro": true,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 1.1611179,
+          "tic": 0,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.42,
+          "tic": 0
+        },
+        "carga": {
+          "valor": 1,
+          "tic": 0,
+          "n": [
+            null,
+            null
+          ]
+        },
+        "conElvira": {
+          "valor": 0.0000274,
+          "tic": 86
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.0807895,
+          "tic": 89
+        },
+        "tension": {
+          "valor": 0.8670172,
+          "tic": 235
+        }
+      },
+      "contactos": {},
+      "tics": 596,
+      "grado": {
+        "Elvira": {
+          "ratio": 1.3955301,
+          "tic": 96,
+          "x": [
+            -23.7424921,
+            79.5101627
+          ]
+        },
+        "Mula": {
+          "ratio": 0.1592704,
+          "tic": 591,
+          "x": [
+            -19.7749739,
+            70.5174429
+          ]
+        }
+      },
+      "p": [
+        -18.6649265,
+        68.5215716
+      ],
+      "m": [
+        -19.7177633,
+        70.4145785
+      ],
+      "ma": 2.6340235,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.0954432,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0,
+      "inicio": 24,
+      "fin": 38,
+      "hz": 120,
+      "dir": -1,
+      "giro": false,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 1.155829,
+          "tic": 1133,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.42,
+          "tic": 0
+        },
+        "carga": {
+          "valor": 1,
+          "tic": 0,
+          "n": [
+            null,
+            null
+          ]
+        },
+        "conElvira": {
+          "valor": 0.2806106,
+          "tic": 1146
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.7573739,
+          "tic": 1146
+        },
+        "tension": {
+          "valor": 0.93,
+          "tic": 0
+        }
+      },
+      "contactos": {},
+      "tics": 1146,
+      "grado": {
+        "Mula": {
+          "ratio": 0.1592811,
+          "tic": 396,
+          "x": [
+            -19.8146347,
+            70.5899301
+          ]
+        },
+        "Elvira": {
+          "ratio": 0.1612339,
+          "tic": 1061,
+          "x": [
+            -24.8767963,
+            79.6969064
+          ]
+        }
+      },
+      "p": [
+        -25.3706175,
+        80.585305
+      ],
+      "m": [
+        -24.3070239,
+        78.6718693
+      ],
+      "ma": -0.5073276,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.1023847,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0,
+      "inicio": 24,
+      "fin": 38,
+      "hz": 120,
+      "dir": 1,
+      "giro": true,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 1.1613659,
+          "tic": 0,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.42,
+          "tic": 0
+        },
+        "carga": {
+          "valor": 1,
+          "tic": 0,
+          "n": [
+            null,
+            null
+          ]
+        },
+        "conElvira": {
+          "valor": 0.0000897,
+          "tic": 172
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.0769584,
+          "tic": 178
+        },
+        "tension": {
+          "valor": 0.8562986,
+          "tic": 472
+        }
+      },
+      "contactos": {},
+      "tics": 1190,
+      "grado": {
+        "Elvira": {
+          "ratio": 1.4011357,
+          "tic": 193,
+          "x": [
+            -23.7387197,
+            79.505036
+          ]
+        },
+        "Mula": {
+          "ratio": 0.1592605,
+          "tic": 1185,
+          "x": [
+            -19.7659585,
+            70.5001694
+          ]
+        }
+      },
+      "p": [
+        -18.6715782,
+        68.5335383
+      ],
+      "m": [
+        -19.7371498,
+        70.4483998
+      ],
+      "ma": 2.6337922,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.1091343,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0,
+      "inicio": 25,
+      "fin": 38,
+      "hz": 60,
+      "dir": -1,
+      "giro": false,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 1.3982135,
+          "tic": 532,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.42,
+          "tic": 0
+        },
+        "carga": {
+          "valor": 1,
+          "tic": 0,
+          "n": [
+            null,
+            null
+          ]
+        },
+        "conElvira": {
+          "valor": 0.279376,
+          "tic": 186
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.774145,
+          "tic": 533
+        },
+        "tension": {
+          "valor": 0.93,
+          "tic": 0
+        }
+      },
+      "contactos": {},
+      "tics": 533,
+      "grado": {
+        "Elvira": {
+          "ratio": 0.1612339,
+          "tic": 530,
+          "x": [
+            -24.8700133,
+            79.6847035
+          ]
+        },
+        "Mula": {
+          "ratio": 0.1592811,
+          "tic": 195,
+          "x": [
+            -19.7876568,
+            70.5413963
+          ]
+        }
+      },
+      "p": [
+        -24.8879725,
+        79.7170127
+      ],
+      "m": [
+        -23.835537,
+        77.8236505
+      ],
+      "ma": -0.5073276,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.0958019,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0,
+      "inicio": 25,
+      "fin": 38,
+      "hz": 60,
+      "dir": 1,
+      "giro": true,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 1.3982135,
+          "tic": 0,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.42,
+          "tic": 0
+        },
+        "carga": {
+          "valor": 1,
+          "tic": 0,
+          "n": [
+            null,
+            null
+          ]
+        },
+        "conElvira": {
+          "valor": 0.0001001,
+          "tic": 3
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.2987636,
+          "tic": 93
+        },
+        "tension": {
+          "valor": 0.864182,
+          "tic": 235
+        }
+      },
+      "contactos": {},
+      "tics": 555,
+      "grado": {
+        "Elvira": {
+          "ratio": 1.267544,
+          "tic": 51,
+          "x": [
+            -23.963062,
+            79.4998218
+          ]
+        },
+        "Mula": {
+          "ratio": 0.1592888,
+          "tic": 546,
+          "x": [
+            -19.8305206,
+            70.6193254
+          ]
+        }
+      },
+      "p": [
+        -18.6709389,
+        68.5323881
+      ],
+      "m": [
+        -19.7248845,
+        70.4292064
+      ],
+      "ma": 2.6344306,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.1078184,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0,
+      "inicio": 25,
+      "fin": 38,
+      "hz": 120,
+      "dir": -1,
+      "giro": false,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 1.4012765,
+          "tic": 1064,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.42,
+          "tic": 0
+        },
+        "carga": {
+          "valor": 1,
+          "tic": 0,
+          "n": [
+            null,
+            null
+          ]
+        },
+        "conElvira": {
+          "valor": 0.2916859,
+          "tic": 373
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.7829436,
+          "tic": 1065
+        },
+        "tension": {
+          "valor": 0.93,
+          "tic": 0
+        }
+      },
+      "contactos": {},
+      "tics": 1065,
+      "grado": {
+        "Mula": {
+          "ratio": 0.1592811,
+          "tic": 396,
+          "x": [
+            -19.8146347,
+            70.5899301
+          ]
+        },
+        "Elvira": {
+          "ratio": 0.1612339,
+          "tic": 1064,
+          "x": [
+            -24.8851089,
+            79.711861
+          ]
+        }
+      },
+      "p": [
+        -24.8851089,
+        79.711861
+      ],
+      "m": [
+        -23.8216354,
+        77.7986411
+      ],
+      "ma": -0.5073276,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.1016959,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0,
+      "inicio": 25,
+      "fin": 38,
+      "hz": 120,
+      "dir": 1,
+      "giro": true,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 1.4012765,
+          "tic": 0,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.42,
+          "tic": 0
+        },
+        "carga": {
+          "valor": 1,
+          "tic": 0,
+          "n": [
+            null,
+            null
+          ]
+        },
+        "conElvira": {
+          "valor": 0.0001,
+          "tic": 7
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.2984712,
+          "tic": 186
+        },
+        "tension": {
+          "valor": 0.8539723,
+          "tic": 471
+        }
+      },
+      "contactos": {},
+      "tics": 1109,
+      "grado": {
+        "Elvira": {
+          "ratio": 1.2734729,
+          "tic": 101,
+          "x": [
+            -23.9743886,
+            79.5035138
+          ]
+        },
+        "Mula": {
+          "ratio": 0.1593023,
+          "tic": 1091,
+          "x": [
+            -19.8401537,
+            70.6381024
+          ]
+        }
+      },
+      "p": [
+        -18.6704449,
+        68.5314994
+      ],
+      "m": [
+        -19.7338751,
+        70.4466916
+      ],
+      "ma": 2.6347198,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.1068016,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.2,
+      "inicio": 23,
+      "fin": 38,
+      "hz": 60,
+      "dir": -1,
+      "giro": false,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 0.955857,
+          "tic": 566,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.0384508,
+          "tic": 614,
+          "n": 571
+        },
+        "carga": {
+          "valor": 0.865827,
+          "tic": 607,
+          "n": [
+            571,
+            "cabeza"
+          ]
+        },
+        "conElvira": {
+          "valor": 0.2449098,
+          "tic": 614
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.7536019,
+          "tic": 614
+        },
+        "tension": {
+          "valor": 0.93,
+          "tic": 0
+        }
+      },
+      "contactos": {},
+      "tics": 614,
+      "grado": {
+        "Elvira": {
+          "ratio": 0.151517,
+          "tic": 93,
+          "x": [
+            -19.8115306,
+            70.1726903
+          ]
+        },
+        "Mula": {
+          "ratio": 0.151517,
+          "tic": 176,
+          "x": [
+            -19.7347681,
+            70.0345923
+          ]
+        }
+      },
+      "p": [
+        -26.033784,
+        81.3667054
+      ],
+      "m": [
+        -24.981129,
+        79.4729485
+      ],
+      "ma": -0.5073276,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.0972099,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.2,
+      "inicio": 23,
+      "fin": 38,
+      "hz": 60,
+      "dir": 1,
+      "giro": true,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 1.1321031,
+          "tic": 0,
+          "n": 571
+        },
+        "mula": {
+          "valor": 0.8874093,
+          "tic": 189,
+          "n": 571
+        },
+        "carga": {
+          "valor": 0.865827,
+          "tic": 0,
+          "n": [
+            571,
+            "cabeza"
+          ]
+        },
+        "conElvira": {
+          "valor": 0.0001,
+          "tic": 85
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.359337,
+          "tic": 44
+        },
+        "tension": {
+          "valor": 0.8641979,
+          "tic": 237
+        }
+      },
+      "contactos": {},
+      "tics": 637,
+      "grado": {
+        "Elvira": {
+          "ratio": 0.7128658,
+          "tic": 57,
+          "x": [
+            -25.0137913,
+            81.0427509
+          ]
+        },
+        "Mula": {
+          "ratio": 0.1523154,
+          "tic": 16,
+          "x": [
+            -25.1020545,
+            79.6919903
+          ]
+        }
+      },
+      "p": [
+        -18.8395297,
+        68.4240324
+      ],
+      "m": [
+        -19.8912464,
+        70.3175053
+      ],
+      "ma": 2.63458,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.0950192,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.2,
+      "inicio": 23,
+      "fin": 38,
+      "hz": 120,
+      "dir": -1,
+      "giro": false,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 0.9558293,
+          "tic": 1133,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.0570284,
+          "tic": 1227,
+          "n": 571
+        },
+        "carga": {
+          "valor": 0.865827,
+          "tic": 1210,
+          "n": [
+            571,
+            "cabeza"
+          ]
+        },
+        "conElvira": {
+          "valor": 0.2684586,
+          "tic": 1227
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.7614632,
+          "tic": 1227
+        },
+        "tension": {
+          "valor": 0.93,
+          "tic": 0
+        }
+      },
+      "contactos": {},
+      "tics": 1227,
+      "grado": {
+        "Mula": {
+          "ratio": 0.151517,
+          "tic": 360,
+          "x": [
+            -19.77373,
+            70.104686
+          ]
+        },
+        "Elvira": {
+          "ratio": 0.1552842,
+          "tic": 1053,
+          "x": [
+            -25.003669,
+            79.5134986
+          ]
+        }
+      },
+      "p": [
+        -26.0309307,
+        81.3615722
+      ],
+      "m": [
+        -24.96722,
+        79.4479257
+      ],
+      "ma": -0.5073276,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.1030828,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.2,
+      "inicio": 23,
+      "fin": 38,
+      "hz": 120,
+      "dir": 1,
+      "giro": true,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 0.1527695,
+          "tic": 149,
+          "n": 571
+        },
+        "mula": {
+          "valor": 0.8883038,
+          "tic": 49,
+          "n": 571
+        },
+        "carga": {
+          "valor": 0.8485659,
+          "tic": 49,
+          "n": [
+            571,
+            "cabeza"
+          ]
+        },
+        "conElvira": {
+          "valor": 0.0000964,
+          "tic": 173
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.3585186,
+          "tic": 249
+        },
+        "tension": {
+          "valor": 0.8532184,
+          "tic": 476
+        }
+      },
+      "contactos": {},
+      "tics": 1272,
+      "grado": {
+        "Elvira": {
+          "ratio": 0.151517,
+          "tic": 1116,
+          "x": [
+            -19.7624318,
+            70.0843601
+          ]
+        },
+        "Mula": {
+          "ratio": 0.1418265,
+          "tic": 901,
+          "x": [
+            -22.1266199,
+            74.3412389
+          ]
+        }
+      },
+      "p": [
+        -18.8431535,
+        68.4305517
+      ],
+      "m": [
+        -19.9065658,
+        70.3441264
+      ],
+      "ma": 2.6343683,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.102478,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.2,
+      "inicio": 24,
+      "fin": 38,
+      "hz": 60,
+      "dir": -1,
+      "giro": false,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 0.955857,
+          "tic": 566,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.3306347,
+          "tic": 48,
+          "n": "Fernan12"
+        },
+        "carga": {
+          "valor": 1,
+          "tic": 0,
+          "n": [
+            null,
+            null
+          ]
+        },
+        "conElvira": {
+          "valor": 0.2632625,
+          "tic": 573
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.7513361,
+          "tic": 573
+        },
+        "tension": {
+          "valor": 0.93,
+          "tic": 0
+        }
+      },
+      "contactos": {},
+      "tics": 573,
+      "grado": {
+        "Elvira": {
+          "ratio": 0.151517,
+          "tic": 93,
+          "x": [
+            -19.8115306,
+            70.1726903
+          ]
+        },
+        "Mula": {
+          "ratio": 0.151517,
+          "tic": 176,
+          "x": [
+            -19.7347681,
+            70.0345923
+          ]
+        }
+      },
+      "p": [
+        -25.5440377,
+        80.4856375
+      ],
+      "m": [
+        -24.4901601,
+        78.589681
+      ],
+      "ma": -0.5073276,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.1052436,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.2,
+      "inicio": 24,
+      "fin": 38,
+      "hz": 60,
+      "dir": 1,
+      "giro": true,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 0.9619736,
+          "tic": 0,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.42,
+          "tic": 0
+        },
+        "carga": {
+          "valor": 1,
+          "tic": 0,
+          "n": [
+            null,
+            null
+          ]
+        },
+        "conElvira": {
+          "valor": 0.0000274,
+          "tic": 86
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.3624614,
+          "tic": 91
+        },
+        "tension": {
+          "valor": 0.8651174,
+          "tic": 236
+        }
+      },
+      "contactos": {},
+      "tics": 596,
+      "grado": {
+        "Elvira": {
+          "ratio": 0.6951518,
+          "tic": 92,
+          "x": [
+            -23.9753413,
+            79.4927827
+          ]
+        },
+        "Mula": {
+          "ratio": 0.1417982,
+          "tic": 586,
+          "x": [
+            -20.0092975,
+            70.5282088
+          ]
+        }
+      },
+      "p": [
+        -18.8397357,
+        68.424403
+      ],
+      "m": [
+        -19.8922179,
+        70.3176071
+      ],
+      "ma": 2.6342108,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.0954432,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.2,
+      "inicio": 24,
+      "fin": 38,
+      "hz": 120,
+      "dir": -1,
+      "giro": false,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 0.9558293,
+          "tic": 1133,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.3306175,
+          "tic": 97,
+          "n": "Fernan12"
+        },
+        "carga": {
+          "valor": 1,
+          "tic": 0,
+          "n": [
+            null,
+            null
+          ]
+        },
+        "conElvira": {
+          "valor": 0.2837444,
+          "tic": 1146
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.7582825,
+          "tic": 1146
+        },
+        "tension": {
+          "valor": 0.93,
+          "tic": 0
+        }
+      },
+      "contactos": {},
+      "tics": 1146,
+      "grado": {
+        "Mula": {
+          "ratio": 0.151517,
+          "tic": 360,
+          "x": [
+            -19.77373,
+            70.104686
+          ]
+        },
+        "Elvira": {
+          "ratio": 0.1552842,
+          "tic": 1053,
+          "x": [
+            -25.003669,
+            79.5134986
+          ]
+        }
+      },
+      "p": [
+        -25.5454267,
+        80.4881364
+      ],
+      "m": [
+        -24.4818331,
+        78.5747007
+      ],
+      "ma": -0.5073276,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.1023847,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.2,
+      "inicio": 24,
+      "fin": 38,
+      "hz": 120,
+      "dir": 1,
+      "giro": true,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 0.9622616,
+          "tic": 0,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.42,
+          "tic": 0
+        },
+        "carga": {
+          "valor": 1,
+          "tic": 0,
+          "n": [
+            null,
+            null
+          ]
+        },
+        "conElvira": {
+          "valor": 0.0000897,
+          "tic": 172
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.3659754,
+          "tic": 183
+        },
+        "tension": {
+          "valor": 0.8539228,
+          "tic": 474
+        }
+      },
+      "contactos": {},
+      "tics": 1190,
+      "grado": {
+        "Elvira": {
+          "ratio": 1.0612939,
+          "tic": 184,
+          "x": [
+            -23.9786973,
+            79.4977207
+          ]
+        },
+        "Mula": {
+          "ratio": 0.1436502,
+          "tic": 1176,
+          "x": [
+            -19.9917876,
+            70.5011076
+          ]
+        }
+      },
+      "p": [
+        -18.8463874,
+        68.4363696
+      ],
+      "m": [
+        -19.9094286,
+        70.3526369
+      ],
+      "ma": 2.6351132,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.1091343,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.2,
+      "inicio": 25,
+      "fin": 38,
+      "hz": 60,
+      "dir": -1,
+      "giro": false,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 1.2307598,
+          "tic": 532,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.3306347,
+          "tic": 48,
+          "n": "Fernan12"
+        },
+        "carga": {
+          "valor": 1,
+          "tic": 0,
+          "n": [
+            null,
+            null
+          ]
+        },
+        "conElvira": {
+          "valor": 0.2908299,
+          "tic": 189
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.772295,
+          "tic": 533
+        },
+        "tension": {
+          "valor": 0.93,
+          "tic": 0
+        }
+      },
+      "contactos": {},
+      "tics": 533,
+      "grado": {
+        "Elvira": {
+          "ratio": 0.151517,
+          "tic": 531,
+          "x": [
+            -25.0541527,
+            79.6043201
+          ]
+        },
+        "Mula": {
+          "ratio": 0.151517,
+          "tic": 176,
+          "x": [
+            -19.7347681,
+            70.0345923
+          ]
+        }
+      },
+      "p": [
+        -25.0627817,
+        79.6198441
+      ],
+      "m": [
+        -24.0103462,
+        77.7264818
+      ],
+      "ma": -0.5073276,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.0958019,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.2,
+      "inicio": 25,
+      "fin": 38,
+      "hz": 60,
+      "dir": 1,
+      "giro": true,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 1.2307598,
+          "tic": 0,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.42,
+          "tic": 0
+        },
+        "carga": {
+          "valor": 1,
+          "tic": 0,
+          "n": [
+            null,
+            null
+          ]
+        },
+        "conElvira": {
+          "valor": 0.0001001,
+          "tic": 0
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.3873562,
+          "tic": 95
+        },
+        "tension": {
+          "valor": 0.864201,
+          "tic": 235
+        }
+      },
+      "contactos": {},
+      "tics": 555,
+      "grado": {
+        "Elvira": {
+          "ratio": 0.4428737,
+          "tic": 98,
+          "x": [
+            -23.4046999,
+            78.5038683
+          ]
+        },
+        "Mula": {
+          "ratio": 0.1419316,
+          "tic": 369,
+          "x": [
+            -22.118707,
+            74.3415753
+          ]
+        }
+      },
+      "p": [
+        -18.8454463,
+        68.4346765
+      ],
+      "m": [
+        -19.8986355,
+        70.3316989
+      ],
+      "ma": 2.634781,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.1071972,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.2,
+      "inicio": 25,
+      "fin": 38,
+      "hz": 120,
+      "dir": -1,
+      "giro": false,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 1.2341627,
+          "tic": 1064,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.3306175,
+          "tic": 97,
+          "n": "Fernan12"
+        },
+        "carga": {
+          "valor": 1,
+          "tic": 0,
+          "n": [
+            null,
+            null
+          ]
+        },
+        "conElvira": {
+          "valor": 0.3030678,
+          "tic": 379
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.7810363,
+          "tic": 1065
+        },
+        "tension": {
+          "valor": 0.93,
+          "tic": 0
+        }
+      },
+      "contactos": {},
+      "tics": 1065,
+      "grado": {
+        "Mula": {
+          "ratio": 0.151517,
+          "tic": 360,
+          "x": [
+            -19.77373,
+            70.104686
+          ]
+        },
+        "Elvira": {
+          "ratio": 0.1552842,
+          "tic": 1053,
+          "x": [
+            -25.003669,
+            79.5134986
+          ]
+        }
+      },
+      "p": [
+        -25.0599181,
+        79.6146924
+      ],
+      "m": [
+        -23.9964446,
+        77.7014725
+      ],
+      "ma": -0.5073276,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.1016959,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.2,
+      "inicio": 25,
+      "fin": 38,
+      "hz": 120,
+      "dir": 1,
+      "giro": true,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 1.0067689,
+          "tic": 54,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.42,
+          "tic": 0
+        },
+        "carga": {
+          "valor": 1,
+          "tic": 0,
+          "n": [
+            null,
+            null
+          ]
+        },
+        "conElvira": {
+          "valor": 0.0001,
+          "tic": 7
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.3865933,
+          "tic": 240
+        },
+        "tension": {
+          "valor": 0.8531718,
+          "tic": 472
+        }
+      },
+      "contactos": {},
+      "tics": 1109,
+      "grado": {
+        "Elvira": {
+          "ratio": 0.151517,
+          "tic": 961,
+          "x": [
+            -19.7170107,
+            70.0026463
+          ]
+        },
+        "Mula": {
+          "ratio": 0.1417526,
+          "tic": 1094,
+          "x": [
+            -20.0002831,
+            70.5057143
+          ]
+        }
+      },
+      "p": [
+        -18.8449378,
+        68.4337617
+      ],
+      "m": [
+        -19.9116965,
+        70.3468597
+      ],
+      "ma": -3.6502581,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.1061506,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.4,
+      "inicio": 23,
+      "fin": 38,
+      "hz": 60,
+      "dir": -1,
+      "giro": false,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 0.7558628,
+          "tic": 566,
+          "n": 571
+        },
+        "mula": {
+          "valor": 0.8910898,
+          "tic": 614,
+          "n": 571
+        },
+        "carga": {
+          "valor": 0.665827,
+          "tic": 606,
+          "n": [
+            571,
+            "cabeza"
+          ]
+        },
+        "conElvira": {
+          "valor": 0.2479936,
+          "tic": 614
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.7600533,
+          "tic": 614
+        },
+        "tension": {
+          "valor": 0.93,
+          "tic": 0
+        }
+      },
+      "contactos": {},
+      "tics": 614,
+      "grado": {
+        "Elvira": {
+          "ratio": 0.151517,
+          "tic": 528,
+          "x": [
+            -25.1994369,
+            79.4540353
+          ]
+        },
+        "Mula": {
+          "ratio": 0.151517,
+          "tic": 614,
+          "x": [
+            -25.1559382,
+            79.3757799
+          ]
+        }
+      },
+      "p": [
+        -26.2085932,
+        81.2695367
+      ],
+      "m": [
+        -25.1559382,
+        79.3757799
+      ],
+      "ma": -0.5073276,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.0972099,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.4,
+      "inicio": 23,
+      "fin": 38,
+      "hz": 60,
+      "dir": 1,
+      "giro": true,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 0.9350857,
+          "tic": 0,
+          "n": 571
+        },
+        "mula": {
+          "valor": 0.7233952,
+          "tic": 24,
+          "n": 571
+        },
+        "carga": {
+          "valor": 0.5437517,
+          "tic": 24,
+          "n": [
+            571,
+            "carga"
+          ]
+        },
+        "conElvira": {
+          "valor": 0.0001,
+          "tic": 80
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.3864429,
+          "tic": 127
+        },
+        "tension": {
+          "valor": 0.8642006,
+          "tic": 237
+        }
+      },
+      "contactos": {},
+      "tics": 637,
+      "grado": {
+        "Elvira": {
+          "ratio": 0.7117861,
+          "tic": 54,
+          "x": [
+            -25.2363972,
+            81.0015178
+          ]
+        },
+        "Mula": {
+          "ratio": 0.1523154,
+          "tic": 16,
+          "x": [
+            -25.2766899,
+            79.5944778
+          ]
+        }
+      },
+      "p": [
+        -19.0141933,
+        68.3266019
+      ],
+      "m": [
+        -20.0656918,
+        70.2200852
+      ],
+      "ma": 2.6346704,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.0947196,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.4,
+      "inicio": 23,
+      "fin": 38,
+      "hz": 120,
+      "dir": -1,
+      "giro": false,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 0.7558298,
+          "tic": 1133,
+          "n": 571
+        },
+        "mula": {
+          "valor": 0.9115163,
+          "tic": 1227,
+          "n": 571
+        },
+        "carga": {
+          "valor": 0.665827,
+          "tic": 1211,
+          "n": [
+            571,
+            "cabeza"
+          ]
+        },
+        "conElvira": {
+          "valor": 0.2715456,
+          "tic": 1227
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.7663211,
+          "tic": 1108
+        },
+        "tension": {
+          "valor": 0.93,
+          "tic": 0
+        }
+      },
+      "contactos": {},
+      "tics": 1227,
+      "grado": {
+        "Mula": {
+          "ratio": 0.151517,
+          "tic": 361,
+          "x": [
+            -19.9545313,
+            70.0182972
+          ]
+        },
+        "Elvira": {
+          "ratio": 0.151517,
+          "tic": 1052,
+          "x": [
+            -25.1724861,
+            79.40555
+          ]
+        }
+      },
+      "p": [
+        -26.2057399,
+        81.2644036
+      ],
+      "m": [
+        -25.1420292,
+        79.3507571
+      ],
+      "ma": -0.5073276,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.1030828,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.4,
+      "inicio": 23,
+      "fin": 38,
+      "hz": 120,
+      "dir": 1,
+      "giro": true,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 0.9340752,
+          "tic": 0,
+          "n": 571
+        },
+        "mula": {
+          "valor": 0.727142,
+          "tic": 49,
+          "n": 571
+        },
+        "carga": {
+          "valor": 0.5462571,
+          "tic": 49,
+          "n": [
+            571,
+            "carga"
+          ]
+        },
+        "conElvira": {
+          "valor": 0.0001,
+          "tic": 159
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.3866392,
+          "tic": 255
+        },
+        "tension": {
+          "valor": 0.8565436,
+          "tic": 473
+        }
+      },
+      "contactos": {},
+      "tics": 1272,
+      "grado": {
+        "Elvira": {
+          "ratio": 0.7092174,
+          "tic": 107,
+          "x": [
+            -25.2474417,
+            81.0043545
+          ]
+        },
+        "Mula": {
+          "ratio": 0.1417931,
+          "tic": 1248,
+          "x": [
+            -20.2238654,
+            70.5018675
+          ]
+        }
+      },
+      "p": [
+        -19.0177747,
+        68.3330449
+      ],
+      "m": [
+        -20.081678,
+        70.2461881
+      ],
+      "ma": 2.6340764,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.1020911,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.4,
+      "inicio": 24,
+      "fin": 38,
+      "hz": 60,
+      "dir": -1,
+      "giro": false,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 0.7558628,
+          "tic": 566,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.1306373,
+          "tic": 48,
+          "n": "Fernan12"
+        },
+        "carga": {
+          "valor": 1,
+          "tic": 0,
+          "n": [
+            null,
+            null
+          ]
+        },
+        "conElvira": {
+          "valor": 0.2664061,
+          "tic": 573
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.7548323,
+          "tic": 573
+        },
+        "tension": {
+          "valor": 0.93,
+          "tic": 0
+        }
+      },
+      "contactos": {},
+      "tics": 573,
+      "grado": {
+        "Elvira": {
+          "ratio": 0.151517,
+          "tic": 528,
+          "x": [
+            -25.1994369,
+            79.4540353
+          ]
+        },
+        "Mula": {
+          "ratio": 0.151517,
+          "tic": 180,
+          "x": [
+            -19.9575136,
+            70.0236626
+          ]
+        }
+      },
+      "p": [
+        -25.7188469,
+        80.3884689
+      ],
+      "m": [
+        -24.6649693,
+        78.4925124
+      ],
+      "ma": -0.5073276,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.1052436,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.4,
+      "inicio": 24,
+      "fin": 38,
+      "hz": 60,
+      "dir": 1,
+      "giro": true,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 0.7631585,
+          "tic": 0,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.42,
+          "tic": 0
+        },
+        "carga": {
+          "valor": 0.7881761,
+          "tic": 1,
+          "n": [
+            571,
+            "cabeza"
+          ]
+        },
+        "conElvira": {
+          "valor": 0.0000274,
+          "tic": 86
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.3880889,
+          "tic": 131
+        },
+        "tension": {
+          "valor": 0.8673497,
+          "tic": 235
+        }
+      },
+      "contactos": {},
+      "tics": 596,
+      "grado": {
+        "Elvira": {
+          "ratio": 0.3158159,
+          "tic": 110,
+          "x": [
+            -23.9303051,
+            79.0125171
+          ]
+        },
+        "Mula": {
+          "ratio": 0.141793,
+          "tic": 582,
+          "x": [
+            -20.232344,
+            70.517112
+          ]
+        }
+      },
+      "p": [
+        -19.0145449,
+        68.3272343
+      ],
+      "m": [
+        -20.0672806,
+        70.2202975
+      ],
+      "ma": 2.6340768,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.0954432,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.4,
+      "inicio": 24,
+      "fin": 38,
+      "hz": 120,
+      "dir": -1,
+      "giro": false,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 0.7558298,
+          "tic": 1133,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.130618,
+          "tic": 97,
+          "n": "Fernan12"
+        },
+        "carga": {
+          "valor": 1,
+          "tic": 0,
+          "n": [
+            null,
+            null
+          ]
+        },
+        "conElvira": {
+          "valor": 0.2868899,
+          "tic": 1146
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.7617787,
+          "tic": 1146
+        },
+        "tension": {
+          "valor": 0.93,
+          "tic": 0
+        }
+      },
+      "contactos": {},
+      "tics": 1146,
+      "grado": {
+        "Mula": {
+          "ratio": 0.151517,
+          "tic": 361,
+          "x": [
+            -19.9545313,
+            70.0182972
+          ]
+        },
+        "Elvira": {
+          "ratio": 0.151517,
+          "tic": 1052,
+          "x": [
+            -25.1724861,
+            79.40555
+          ]
+        }
+      },
+      "p": [
+        -25.7202359,
+        80.3909678
+      ],
+      "m": [
+        -24.6566423,
+        78.477532
+      ],
+      "ma": -0.5073276,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.1023847,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.4,
+      "inicio": 24,
+      "fin": 38,
+      "hz": 120,
+      "dir": 1,
+      "giro": true,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 0.7635015,
+          "tic": 0,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.42,
+          "tic": 0
+        },
+        "carga": {
+          "valor": 0.7868998,
+          "tic": 2,
+          "n": [
+            571,
+            "cabeza"
+          ]
+        },
+        "conElvira": {
+          "valor": 0.0000897,
+          "tic": 172
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.388162,
+          "tic": 262
+        },
+        "tension": {
+          "valor": 0.8525163,
+          "tic": 475
+        }
+      },
+      "contactos": {},
+      "tics": 1190,
+      "grado": {
+        "Elvira": {
+          "ratio": 0.3178856,
+          "tic": 221,
+          "x": [
+            -23.9290861,
+            79.0061127
+          ]
+        },
+        "Mula": {
+          "ratio": 0.1421051,
+          "tic": 824,
+          "x": [
+            -22.2592529,
+            74.2075266
+          ]
+        }
+      },
+      "p": [
+        -19.0211966,
+        68.339201
+      ],
+      "m": [
+        -20.0834621,
+        70.2558981
+      ],
+      "ma": 2.6355178,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.1091343,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.4,
+      "inicio": 25,
+      "fin": 38,
+      "hz": 60,
+      "dir": -1,
+      "giro": false,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 1.0722126,
+          "tic": 532,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.1306373,
+          "tic": 48,
+          "n": "Fernan12"
+        },
+        "carga": {
+          "valor": 1,
+          "tic": 0,
+          "n": [
+            null,
+            null
+          ]
+        },
+        "conElvira": {
+          "valor": 0.2902608,
+          "tic": 533
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.7726856,
+          "tic": 533
+        },
+        "tension": {
+          "valor": 0.93,
+          "tic": 0
+        }
+      },
+      "contactos": {},
+      "tics": 533,
+      "grado": {
+        "Elvira": {
+          "ratio": 0.151517,
+          "tic": 531,
+          "x": [
+            -25.2289619,
+            79.5071515
+          ]
+        },
+        "Mula": {
+          "ratio": 0.151517,
+          "tic": 180,
+          "x": [
+            -19.9575136,
+            70.0236626
+          ]
+        }
+      },
+      "p": [
+        -25.2375909,
+        79.5226754
+      ],
+      "m": [
+        -24.1851554,
+        77.6293132
+      ],
+      "ma": -0.5073276,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.0958019,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.4,
+      "inicio": 25,
+      "fin": 38,
+      "hz": 60,
+      "dir": 1,
+      "giro": true,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 1.0722126,
+          "tic": 0,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.42,
+          "tic": 0
+        },
+        "carga": {
+          "valor": 1,
+          "tic": 0,
+          "n": [
+            null,
+            null
+          ]
+        },
+        "conElvira": {
+          "valor": 0.0001001,
+          "tic": 3
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.3974476,
+          "tic": 83
+        },
+        "tension": {
+          "valor": 0.8644881,
+          "tic": 235
+        }
+      },
+      "contactos": {},
+      "tics": 555,
+      "grado": {
+        "Elvira": {
+          "ratio": 0.1671178,
+          "tic": 93,
+          "x": [
+            -23.6522342,
+            78.50599
+          ]
+        },
+        "Mula": {
+          "ratio": 0.1417835,
+          "tic": 542,
+          "x": [
+            -20.2288744,
+            70.5095559
+          ]
+        }
+      },
+      "p": [
+        -19.0201848,
+        68.3373807
+      ],
+      "m": [
+        -20.075175,
+        70.2333514
+      ],
+      "ma": 2.63382,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.1070517,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.4,
+      "inicio": 25,
+      "fin": 38,
+      "hz": 120,
+      "dir": -1,
+      "giro": false,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 1.076015,
+          "tic": 1064,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.130618,
+          "tic": 97,
+          "n": "Fernan12"
+        },
+        "carga": {
+          "valor": 1,
+          "tic": 0,
+          "n": [
+            null,
+            null
+          ]
+        },
+        "conElvira": {
+          "valor": 0.3100197,
+          "tic": 394
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.7814269,
+          "tic": 1065
+        },
+        "tension": {
+          "valor": 0.93,
+          "tic": 0
+        }
+      },
+      "contactos": {},
+      "tics": 1065,
+      "grado": {
+        "Mula": {
+          "ratio": 0.151517,
+          "tic": 361,
+          "x": [
+            -19.9545313,
+            70.0182972
+          ]
+        },
+        "Elvira": {
+          "ratio": 0.151517,
+          "tic": 1061,
+          "x": [
+            -25.2214462,
+            79.4936306
+          ]
+        }
+      },
+      "p": [
+        -25.2347273,
+        79.5175238
+      ],
+      "m": [
+        -24.1712538,
+        77.6043039
+      ],
+      "ma": -0.5073276,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.1016959,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.4,
+      "inicio": 25,
+      "fin": 38,
+      "hz": 120,
+      "dir": 1,
+      "giro": true,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 1.076015,
+          "tic": 0,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.42,
+          "tic": 0
+        },
+        "carga": {
+          "valor": 1,
+          "tic": 0,
+          "n": [
+            null,
+            null
+          ]
+        },
+        "conElvira": {
+          "valor": 0.0000317,
+          "tic": 170
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.3970982,
+          "tic": 166
+        },
+        "tension": {
+          "valor": 0.8557776,
+          "tic": 470
+        }
+      },
+      "contactos": {},
+      "tics": 1109,
+      "grado": {
+        "Elvira": {
+          "ratio": 0.1671592,
+          "tic": 186,
+          "x": [
+            -23.6514707,
+            78.5033523
+          ]
+        },
+        "Mula": {
+          "ratio": 0.1417793,
+          "tic": 1085,
+          "x": [
+            -20.2272798,
+            70.506109
+          ]
+        }
+      },
+      "p": [
+        -19.019618,
+        68.3363611
+      ],
+      "m": [
+        -20.0848427,
+        70.2502153
+      ],
+      "ma": 2.633707,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.1058851,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.6,
+      "inicio": 23,
+      "fin": 38,
+      "hz": 60,
+      "dir": -1,
+      "giro": false,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 0.5558714,
+          "tic": 566,
+          "n": 571
+        },
+        "mula": {
+          "valor": 0.7575739,
+          "tic": 614,
+          "n": 571
+        },
+        "carga": {
+          "valor": 0.465827,
+          "tic": 607,
+          "n": [
+            571,
+            "cabeza"
+          ]
+        },
+        "conElvira": {
+          "valor": 0.2460011,
+          "tic": 614
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.7670456,
+          "tic": 614
+        },
+        "tension": {
+          "valor": 0.93,
+          "tic": 0
+        }
+      },
+      "contactos": {},
+      "tics": 614,
+      "grado": {
+        "Elvira": {
+          "ratio": 0.151517,
+          "tic": 525,
+          "x": [
+            -25.3382937,
+            79.2921873
+          ]
+        },
+        "Mula": {
+          "ratio": 0.151517,
+          "tic": 612,
+          "x": [
+            -25.3087035,
+            79.2389536
+          ]
+        }
+      },
+      "p": [
+        -26.3834024,
+        81.1723681
+      ],
+      "m": [
+        -25.3307474,
+        79.2786112
+      ],
+      "ma": -0.5073276,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.0972099,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.6,
+      "inicio": 23,
+      "fin": 38,
+      "hz": 60,
+      "dir": 1,
+      "giro": true,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 0.7380684,
+          "tic": 0,
+          "n": 571
+        },
+        "mula": {
+          "valor": 0.5693059,
+          "tic": 24,
+          "n": 571
+        },
+        "carga": {
+          "valor": 0.3648096,
+          "tic": 24,
+          "n": [
+            571,
+            "carga"
+          ]
+        },
+        "conElvira": {
+          "valor": 0.0001,
+          "tic": 86
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.3821378,
+          "tic": 128
+        },
+        "tension": {
+          "valor": 0.8646375,
+          "tic": 237
+        }
+      },
+      "contactos": {},
+      "tics": 637,
+      "grado": {
+        "Elvira": {
+          "ratio": 0.1612344,
+          "tic": 103,
+          "x": [
+            -24.6639425,
+            79.9567287
+          ]
+        },
+        "Mula": {
+          "ratio": 0.1523154,
+          "tic": 16,
+          "x": [
+            -25.4521026,
+            79.4984043
+          ]
+        }
+      },
+      "p": [
+        -19.1889375,
+        68.2293162
+      ],
+      "m": [
+        -20.2409171,
+        70.1224827
+      ],
+      "ma": 2.6344052,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.0945857,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.6,
+      "inicio": 23,
+      "fin": 38,
+      "hz": 120,
+      "dir": -1,
+      "giro": false,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 0.5558305,
+          "tic": 1133,
+          "n": 571
+        },
+        "mula": {
+          "valor": 0.7800222,
+          "tic": 1227,
+          "n": 571
+        },
+        "carga": {
+          "valor": 0.465827,
+          "tic": 1211,
+          "n": [
+            571,
+            "cabeza"
+          ]
+        },
+        "conElvira": {
+          "valor": 0.2699676,
+          "tic": 1227
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.7721981,
+          "tic": 1116
+        },
+        "tension": {
+          "valor": 0.93,
+          "tic": 0
+        }
+      },
+      "contactos": {},
+      "tics": 1227,
+      "grado": {
+        "Mula": {
+          "ratio": 0.151517,
+          "tic": 1225,
+          "x": [
+            -25.3056107,
+            79.2333895
+          ]
+        },
+        "Elvira": {
+          "ratio": 0.151517,
+          "tic": 1065,
+          "x": [
+            -25.4251922,
+            79.4485201
+          ]
+        }
+      },
+      "p": [
+        -26.3805491,
+        81.167235
+      ],
+      "m": [
+        -25.3168384,
+        79.2535885
+      ],
+      "ma": -0.5073276,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.1030828,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.6,
+      "inicio": 23,
+      "fin": 38,
+      "hz": 120,
+      "dir": 1,
+      "giro": true,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 0.7370579,
+          "tic": 0,
+          "n": 571
+        },
+        "mula": {
+          "valor": 0.5736116,
+          "tic": 49,
+          "n": 571
+        },
+        "carga": {
+          "valor": 0.3678081,
+          "tic": 376,
+          "n": [
+            571,
+            "carga"
+          ]
+        },
+        "conElvira": {
+          "valor": 0.0001,
+          "tic": 162
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.3821889,
+          "tic": 255
+        },
+        "tension": {
+          "valor": 0.8551962,
+          "tic": 474
+        }
+      },
+      "contactos": {},
+      "tics": 1272,
+      "grado": {
+        "Elvira": {
+          "ratio": 0.1630785,
+          "tic": 285,
+          "x": [
+            -24.4759524,
+            79.0052331
+          ]
+        },
+        "Mula": {
+          "ratio": 0.1418023,
+          "tic": 910,
+          "x": [
+            -22.4233701,
+            74.0484444
+          ]
+        }
+      },
+      "p": [
+        -19.1925233,
+        68.2357673
+      ],
+      "m": [
+        -20.2560275,
+        70.1490812
+      ],
+      "ma": 2.6342737,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.1019664,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.6,
+      "inicio": 24,
+      "fin": 38,
+      "hz": 60,
+      "dir": -1,
+      "giro": false,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 0.5558714,
+          "tic": 566,
+          "n": 571
+        },
+        "mula": {
+          "valor": 0.9306405,
+          "tic": 48,
+          "n": "Fernan12"
+        },
+        "carga": {
+          "valor": 0.7754246,
+          "tic": 573,
+          "n": [
+            571,
+            "cabeza"
+          ]
+        },
+        "conElvira": {
+          "valor": 0.2643749,
+          "tic": 573
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.7583284,
+          "tic": 573
+        },
+        "tension": {
+          "valor": 0.93,
+          "tic": 0
+        }
+      },
+      "contactos": {},
+      "tics": 573,
+      "grado": {
+        "Elvira": {
+          "ratio": 0.151517,
+          "tic": 525,
+          "x": [
+            -25.3382937,
+            79.2921873
+          ]
+        },
+        "Mula": {
+          "ratio": 0.1418002,
+          "tic": 208,
+          "x": [
+            -20.467878,
+            70.5301676
+          ]
+        }
+      },
+      "p": [
+        -25.8936561,
+        80.2913003
+      ],
+      "m": [
+        -24.8397785,
+        78.3953438
+      ],
+      "ma": -0.5073276,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.1052436,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.6,
+      "inicio": 24,
+      "fin": 38,
+      "hz": 60,
+      "dir": 1,
+      "giro": true,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 0.5649061,
+          "tic": 0,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.3831879,
+          "tic": 21,
+          "n": 571
+        },
+        "carga": {
+          "valor": 0.6135098,
+          "tic": 1,
+          "n": [
+            571,
+            "cabeza"
+          ]
+        },
+        "conElvira": {
+          "valor": 0.0001,
+          "tic": 84
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.3827195,
+          "tic": 127
+        },
+        "tension": {
+          "valor": 0.8690378,
+          "tic": 234
+        }
+      },
+      "contactos": {},
+      "tics": 596,
+      "grado": {
+        "Elvira": {
+          "ratio": 0.170473,
+          "tic": 106,
+          "x": [
+            -24.140446,
+            79.0065303
+          ]
+        },
+        "Mula": {
+          "ratio": 0.1417648,
+          "tic": 578,
+          "x": [
+            -20.4563488,
+            70.5045814
+          ]
+        }
+      },
+      "p": [
+        -19.1890857,
+        68.2295828
+      ],
+      "m": [
+        -20.2430657,
+        70.1217491
+      ],
+      "ma": 2.6333736,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.0948907,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.6,
+      "inicio": 24,
+      "fin": 38,
+      "hz": 120,
+      "dir": -1,
+      "giro": false,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 0.5558305,
+          "tic": 1133,
+          "n": 571
+        },
+        "mula": {
+          "valor": 0.9306187,
+          "tic": 97,
+          "n": "Fernan12"
+        },
+        "carga": {
+          "valor": 0.7875687,
+          "tic": 1146,
+          "n": [
+            571,
+            "cabeza"
+          ]
+        },
+        "conElvira": {
+          "valor": 0.2848576,
+          "tic": 1146
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.7652748,
+          "tic": 1146
+        },
+        "tension": {
+          "valor": 0.93,
+          "tic": 0
+        }
+      },
+      "contactos": {},
+      "tics": 1146,
+      "grado": {
+        "Mula": {
+          "ratio": 0.1418002,
+          "tic": 743,
+          "x": [
+            -22.4183088,
+            74.0390494
+          ]
+        },
+        "Elvira": {
+          "ratio": 0.151517,
+          "tic": 1065,
+          "x": [
+            -25.4251922,
+            79.4485201
+          ]
+        }
+      },
+      "p": [
+        -25.8950451,
+        80.2937991
+      ],
+      "m": [
+        -24.8314515,
+        78.3803634
+      ],
+      "ma": -0.5073276,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.1023847,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.6,
+      "inicio": 24,
+      "fin": 38,
+      "hz": 120,
+      "dir": 1,
+      "giro": true,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 0.5653301,
+          "tic": 0,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.380703,
+          "tic": 43,
+          "n": 571
+        },
+        "carga": {
+          "valor": 0.6120061,
+          "tic": 2,
+          "n": [
+            571,
+            "cabeza"
+          ]
+        },
+        "conElvira": {
+          "valor": 0.0000317,
+          "tic": 160
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.3826065,
+          "tic": 253
+        },
+        "tension": {
+          "valor": 0.855384,
+          "tic": 472
+        }
+      },
+      "contactos": {},
+      "tics": 1190,
+      "grado": {
+        "Elvira": {
+          "ratio": 0.1706468,
+          "tic": 213,
+          "x": [
+            -24.1383824,
+            79.000435
+          ]
+        },
+        "Mula": {
+          "ratio": 0.1417959,
+          "tic": 1157,
+          "x": [
+            -20.4568774,
+            70.5097881
+          ]
+        }
+      },
+      "p": [
+        -19.1957324,
+        68.2415406
+      ],
+      "m": [
+        -20.2605193,
+        70.1566321
+      ],
+      "ma": 2.6341562,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.1085716,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.6,
+      "inicio": 25,
+      "fin": 38,
+      "hz": 60,
+      "dir": -1,
+      "giro": false,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 0.926104,
+          "tic": 532,
+          "n": 571
+        },
+        "mula": {
+          "valor": 0.9306405,
+          "tic": 48,
+          "n": "Fernan12"
+        },
+        "carga": {
+          "valor": 1,
+          "tic": 0,
+          "n": [
+            null,
+            null
+          ]
+        },
+        "conElvira": {
+          "valor": 0.2935112,
+          "tic": 533
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.7730762,
+          "tic": 533
+        },
+        "tension": {
+          "valor": 0.93,
+          "tic": 0
+        }
+      },
+      "contactos": {},
+      "tics": 533,
+      "grado": {
+        "Elvira": {
+          "ratio": 0.151517,
+          "tic": 525,
+          "x": [
+            -25.3382937,
+            79.2921873
+          ]
+        },
+        "Mula": {
+          "ratio": 0.1418002,
+          "tic": 208,
+          "x": [
+            -20.467878,
+            70.5301676
+          ]
+        }
+      },
+      "p": [
+        -25.4124001,
+        79.4255068
+      ],
+      "m": [
+        -24.3599646,
+        77.5321446
+      ],
+      "ma": -0.5073276,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.0958019,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.6,
+      "inicio": 25,
+      "fin": 38,
+      "hz": 60,
+      "dir": 1,
+      "giro": true,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 0.926104,
+          "tic": 0,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.42,
+          "tic": 0
+        },
+        "carga": {
+          "valor": 1,
+          "tic": 0,
+          "n": [
+            null,
+            null
+          ]
+        },
+        "conElvira": {
+          "valor": 0.0001001,
+          "tic": 0
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.4069793,
+          "tic": 85
+        },
+        "tension": {
+          "valor": 0.8646979,
+          "tic": 235
+        }
+      },
+      "contactos": {},
+      "tics": 555,
+      "grado": {
+        "Elvira": {
+          "ratio": 0.1656956,
+          "tic": 88,
+          "x": [
+            -23.9028952,
+            78.5059534
+          ]
+        },
+        "Mula": {
+          "ratio": 0.1419507,
+          "tic": 374,
+          "x": [
+            -22.4071213,
+            74.0398018
+          ]
+        }
+      },
+      "p": [
+        -19.1949615,
+        68.2401536
+      ],
+      "m": [
+        -20.2479115,
+        70.1372348
+      ],
+      "ma": 2.6348906,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.1069848,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.6,
+      "inicio": 25,
+      "fin": 38,
+      "hz": 120,
+      "dir": -1,
+      "giro": false,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 0.9303674,
+          "tic": 1064,
+          "n": 571
+        },
+        "mula": {
+          "valor": 0.9306187,
+          "tic": 97,
+          "n": "Fernan12"
+        },
+        "carga": {
+          "valor": 1,
+          "tic": 0,
+          "n": [
+            null,
+            null
+          ]
+        },
+        "conElvira": {
+          "valor": 0.3143514,
+          "tic": 20
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.7818174,
+          "tic": 1065
+        },
+        "tension": {
+          "valor": 0.93,
+          "tic": 0
+        }
+      },
+      "contactos": {},
+      "tics": 1065,
+      "grado": {
+        "Mula": {
+          "ratio": 0.1418002,
+          "tic": 743,
+          "x": [
+            -22.4183088,
+            74.0390494
+          ]
+        },
+        "Elvira": {
+          "ratio": 0.151517,
+          "tic": 1059,
+          "x": [
+            -25.3865421,
+            79.3789875
+          ]
+        }
+      },
+      "p": [
+        -25.4095365,
+        79.4203551
+      ],
+      "m": [
+        -24.346063,
+        77.5071352
+      ],
+      "ma": -0.5073276,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.1016959,
+      "ok": true
+    },
+    {
+      "id": 292739247,
+      "banda": 0.6,
+      "inicio": 25,
+      "fin": 38,
+      "hz": 120,
+      "dir": 1,
+      "giro": true,
+      "referenciaValida": true,
+      "peor": {
+        "pie": {
+          "valor": 0.7865213,
+          "tic": 45,
+          "n": 571
+        },
+        "mula": {
+          "valor": 1.42,
+          "tic": 0
+        },
+        "carga": {
+          "valor": 0.5915192,
+          "tic": 444,
+          "n": [
+            "Fernan12",
+            "cabeza"
+          ]
+        },
+        "conElvira": {
+          "valor": 0.0000316,
+          "tic": 166
+        },
+        "linea": {
+          "valor": 1,
+          "tic": 0
+        },
+        "rasante": {
+          "valor": 0.3835296,
+          "tic": 242
+        },
+        "tension": {
+          "valor": 0.8533133,
+          "tic": 472
+        }
+      },
+      "contactos": {},
+      "tics": 1109,
+      "grado": {
+        "Elvira": {
+          "ratio": 0.1444327,
+          "tic": 84,
+          "x": [
+            -25.7658272,
+            78.7384632
+          ]
+        },
+        "Mula": {
+          "ratio": 0.1417596,
+          "tic": 1076,
+          "x": [
+            -20.457194,
+            70.5053593
+          ]
+        }
+      },
+      "p": [
+        -19.194444,
+        68.2392227
+      ],
+      "m": [
+        -20.2605835,
+        70.1525801
+      ],
+      "ma": -3.6499535,
+      "aviso": "Fin del recorrido.",
+      "faltaM": 0.1059197,
+      "ok": true
+    }
+  ]
+}

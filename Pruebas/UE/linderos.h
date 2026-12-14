@@ -15,7 +15,7 @@ inline void CargarLinderos(SepGeo::Linderos& Paredes)
     std::ifstream G("Pruebas/UE/prismas.txt");
     int N=0;
     G>>N;
-    assert(N>=393);
+    assert(N>=460);
     for (int I=0;I<N;++I)
     {
         int Id=0,Clase=0,M=0;

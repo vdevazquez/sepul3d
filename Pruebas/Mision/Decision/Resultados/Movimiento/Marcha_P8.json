@@ -1,0 +1,115 @@
+{
+ "referencia_html": "b12390f76c1128892853c9e2a1b6fa197dc283cf540e0188d57ea77837f79ca2",
+ "figuras": "37175cbb2305e87bc0605f1a12e439873a8ce79a088b0fe7f3c8fa2791d983bb",
+ "ramal": "280de68b03ccfe20116effcbb2bc08e303137615318106cb51cc4dbac0df9d75",
+ "actuacion": "badbafe079f65cf5dd60dae4196ef9d5d14c5c97a4024da4f5526f4cd5c770aa",
+ "postura": {
+  "PrototipoWeb/locomocion.js": "bf55c1980e660d952446be15931dab7cb2715322388df3bb55f4a2882e5e1376",
+  "PrototipoWeb/vestuario.js": "e9c62623e250ff14c803ebe4432a89767d7ba2b9f27ae13b4c851d3b5b75c5b1",
+  "PrototipoWeb/espera.js": "1f4768ca7223969c70bbdaeeff01c381026b8326d7c2199e729b69816cd11052",
+  "PrototipoWeb/pisadas.js": "f5e26a14c642e8c344596d0b53e350a2a5705f8b9da29c59a016fd21a5b04d28",
+  "PrototipoWeb/viraje.js": "d4ffb2cf1d74f52cf5527539c6a7350192e03bd76b40f0c40a9e6cb40cb71956",
+  "PrototipoWeb/motor.js": "e3962c596550e97ce99e763e5b0b55644f16ad5470c728ed8856904b90eab0cc",
+  "PrototipoWeb/distancia.js": "567a3cc2f23f8c7c0ad89bc1bb4bae95b689c6ac72184fe0b029b6d48f88a136"
+ },
+ "muestras_cotejadas": 214,
+ "diferencias_maximas": {
+  "segundo": 0,
+  "distanciaEje": 0,
+  "desvio": 0,
+  "este": 1.7763568394002505e-15,
+  "norte": 0,
+  "brazo": 0.08450307358247766,
+  "zCamara": 0.1499999999675481,
+  "velocidad": 0,
+  "ramal": 0,
+  "yaw": 4.440892098500626e-16
+ },
+ "ticks_60_Hz": {
+  "primero": 1600,
+  "finExcluido": 3100,
+  "simulaciones": 3000,
+  "ramal": 0,
+  "distanciasGrandes": 1877,
+  "adelantaManoDelMismoLado": 0,
+  "semejanzaManoBota": -0.9932,
+  "semejanzaHombroBota": -0.9886,
+  "mano_mm": [
+   -511.8,
+   520.7
+  ],
+  "bota_mm": [
+   -728.7,
+   717.7
+  ],
+  "hombro_mm": [
+   -62.2,
+   96.7
+  ],
+  "alturaCabeza_mm": [
+   1443.1,
+   1523.5
+  ],
+  "lateralCabeza_mm": [
+   -73.5,
+   35.5
+  ]
+ },
+ "dibujos_30_Hz": {
+  "primero": 1600,
+  "finExcluido": 3100,
+  "simulaciones": 1500,
+  "ramal": 0,
+  "distanciasGrandes": 936,
+  "adelantaManoDelMismoLado": 0,
+  "semejanzaManoBota": -0.9932,
+  "semejanzaHombroBota": -0.9885,
+  "mano_mm": [
+   -511.8,
+   520.7
+  ],
+  "bota_mm": [
+   -720.1,
+   717.7
+  ],
+  "hombro_mm": [
+   -62.2,
+   96.7
+  ],
+  "alturaCabeza_mm": [
+   1422.4,
+   1502.9
+  ],
+  "lateralCabeza_mm": [
+   -73.6,
+   35.6
+  ]
+ },
+ "cabeza_lateral_mm": {
+  "primero": 2025,
+  "fin_exclusivo": 2120,
+  "minimo": -24.1,
+  "maximo": 24.2,
+  "p5": -22.96,
+  "p95": 21.2,
+  "sigma": 15.56
+ },
+ "perfil": [
+  {
+   "cuadro": 2564,
+   "m_s": 1.65,
+   "ramal": 0,
+   "palmas_mm": -213.2,
+   "botas_mm": 197.8,
+   "hombros_mm": -22.7
+  },
+  {
+   "cuadro": 2575,
+   "m_s": 1.6461,
+   "ramal": 0,
+   "palmas_mm": 42.8,
+   "botas_mm": 77.8,
+   "hombros_mm": 23.4
+  }
+ ]
+}

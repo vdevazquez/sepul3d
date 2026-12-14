@@ -1,0 +1,196 @@
+{
+  "licencia": "Patrones originales. Los espesores texturales y colores son aproximaciones sin valor de levantamiento.",
+  "espacio": "RGB lineal multiplicativo. R altura, G rugosidad, B oclusión en el segundo mapa. UV en metros. Valores de color sin irradiación.",
+  "muestras": {
+    "Revoco": {
+      "n": 768,
+      "x": 3.54,
+      "y": 3.54,
+      "distancia": 0.021,
+      "media": 0.855,
+      "color": {
+        "archivo": "Revoco_color.png",
+        "bytes": 968530,
+        "sha256": "c410e2afd6ab498fc3560c8cb6d47d15a4005f36b2e9883bfbb33a3552cc27da",
+        "pixeles_rgba": "756cc7f6d8a1d7bcfac552cc118191543c1d4539ea536e55db242fa54e16f840"
+      },
+      "relieve": {
+        "archivo": "Revoco_relieve.png",
+        "bytes": 919400,
+        "sha256": "0528afd97eee6100a48b4259ee3eae03e042e958edb23d619b33c5cde9e31ec0",
+        "pixeles_rgba": "fb43b70e9521a26a5e490f083d8e462335ab937d43a2fb9530a33cf1a7af5026"
+      }
+    },
+    "Teja": {
+      "n": 768,
+      "x": 2.9259999999999997,
+      "y": 2.696,
+      "distancia": 0.085,
+      "media": 0.782,
+      "color": {
+        "archivo": "Teja_color.png",
+        "bytes": 785920,
+        "sha256": "35137e0a1b2add7922c1d4bddaeafb678ac9c84e1786aaa8dc917870696638be",
+        "pixeles_rgba": "ccbbb843b5ebebb446d6f1b7282e7753d9da2652e4fce7a0e2df88705fa58ae2"
+      },
+      "relieve": {
+        "archivo": "Teja_relieve.png",
+        "bytes": 869390,
+        "sha256": "1aee0c18d84de3ce63e9963a8721c8e3d0eee8444dc3bc6b2d65327e3565faa4",
+        "pixeles_rgba": "5ffcf51e6756424838b82bade07dd1fe4c7fd2b51bb01a50eee3d918d1c8cd52"
+      }
+    },
+    "Firme claro": {
+      "n": 768,
+      "x": 4.35,
+      "y": 4.35,
+      "distancia": 0.016,
+      "media": 0.745,
+      "color": {
+        "archivo": "Firme claro_color.png",
+        "bytes": 815638,
+        "sha256": "73e668acac93f081a1cd9efffc35cb5e2ee9a15ee5e64fa0ae6fc9ed2a556e36",
+        "pixeles_rgba": "3436ff3ce07cbda00ad25890fd56f749326ec0da937eaa110c316a334f451dfa"
+      },
+      "relieve": {
+        "archivo": "Firme claro_relieve.png",
+        "bytes": 780456,
+        "sha256": "22bdd449c29630fc58cfec6e7e230446b13d0739429e9b7d703f558131346750",
+        "pixeles_rgba": "934a37a52b7fb8947aa989877372ee5a8b364e2fe7042ac16ef10fbbf6880d22"
+      }
+    },
+    "Parterre": {
+      "n": 768,
+      "x": 3.713,
+      "y": 3.713,
+      "distancia": 0.038,
+      "media": 0.546,
+      "color": {
+        "archivo": "Parterre_color.png",
+        "bytes": 1573365,
+        "sha256": "528379c01d5e1f506b7feed89d23e82cd67a38ffe65c4ee02a45d9ea30d8d6a9",
+        "pixeles_rgba": "ad91152b0d954fc66efbfde25a1094fa1ec58d784138582eb5d5bcb6628f7262"
+      },
+      "relieve": {
+        "archivo": "Parterre_relieve.png",
+        "bytes": 1228327,
+        "sha256": "07dfef130f083a509fb856464fff198430cd9c2e4edf281bfffce4344ba79762",
+        "pixeles_rgba": "01ff1990c6e9b48a76452b3c620322733df59f1458445aca2c873b2b141c538a"
+      }
+    },
+    "Sillería": {
+      "n": 768,
+      "x": 4.867,
+      "y": 4.354,
+      "distancia": 0.036,
+      "media": 0.819,
+      "color": {
+        "archivo": "Sillería_color.png",
+        "bytes": 1160112,
+        "sha256": "f560691370558c7fc4c509e5b477a579c443011a0c8ceb4fd7fc4f485e9ce873",
+        "pixeles_rgba": "960ffec970e4b93177ba4ee29b5f9a261b61348a99bf39f467ebdd3fc1c4e056"
+      },
+      "relieve": {
+        "archivo": "Sillería_relieve.png",
+        "bytes": 1127271,
+        "sha256": "6fe5d9683b2e564aca4756c33eae9874bd63e6059b9535e302f831a514069bcf",
+        "pixeles_rgba": "c444d6a8eef368eb0445a1eee13ac0009798683db72de5e81616627a1dcf0285"
+      }
+    },
+    "Adoquín de Campo": {
+      "n": 768,
+      "x": 3.402,
+      "y": 3.4559999999999995,
+      "distancia": 0.026,
+      "media": 0.713,
+      "color": {
+        "archivo": "Adoquín de Campo_color.png",
+        "bytes": 1070591,
+        "sha256": "61b58035752329cfce46a24fe945961b124d5b0bcbedbfa5e5b86b7b2f365eb6",
+        "pixeles_rgba": "3d38c529427fd5fc407aad4a8039676bb1ef089602a2e2229b68fd77ef5edf07"
+      },
+      "relieve": {
+        "archivo": "Adoquín de Campo_relieve.png",
+        "bytes": 997008,
+        "sha256": "ba256447d5ab5986b0337d6acc05c58bfc46d83b096850e56b4e592e512eec47",
+        "pixeles_rgba": "4e39a9a5fd8dead1fa250be7fb18a3a097a3aa0c887202ae8025e4d133fc0b5c"
+      }
+    },
+    "Patio del ábside": {
+      "n": 768,
+      "x": 3.54,
+      "y": 3.095,
+      "distancia": 0.043,
+      "media": 0.764,
+      "color": {
+        "archivo": "Patio del ábside_color.png",
+        "bytes": 1029908,
+        "sha256": "971b38b3b7ac81eb94296d1be2af786b206a1f53c4b9b8e1e5a406b6af2c95a6",
+        "pixeles_rgba": "a4e35ae15df8d4ea04433314618074e2011a8a343677b2029c48a8a4da576eef"
+      },
+      "relieve": {
+        "archivo": "Patio del ábside_relieve.png",
+        "bytes": 789357,
+        "sha256": "13ad6c1609de345190609c99ac10cbda1e1af2ac1586d2149dc711f81c97584b",
+        "pixeles_rgba": "cdf7b58b994cc8757def6faa4a7cd0d28a3b46c5b621bc0b8f526c82704c34f4"
+      }
+    },
+    "Mampostería": {
+      "n": 768,
+      "x": 3,
+      "y": 3,
+      "distancia": 0.054,
+      "media": 0.7462686567164178,
+      "color": {
+        "archivo": "Mampostería_color.png",
+        "bytes": 1287276,
+        "sha256": "86384d1cb7de6624f60c7bd1583779abc96a0dd1e4e6012bdd5357c25e2f1744",
+        "pixeles_rgba": "8cae10ce6c99855c75cf9066e552357487d03ae66745583286450b4d05c60a64"
+      },
+      "relieve": {
+        "archivo": "Mampostería_relieve.png",
+        "bytes": 634455,
+        "sha256": "56de2aa845127a4edf199c3cd1c747d71ef1b63e95f7d01d21cc3560d4682f07",
+        "pixeles_rgba": "51d2c03b525c4c03e25f21ab11ca831c0a22d4f7499ee149e683953dcbcefaf7"
+      }
+    },
+    "Mampostería clara": {
+      "n": 768,
+      "x": 3,
+      "y": 3,
+      "distancia": 0.008,
+      "media": 0.8928571428571428,
+      "color": {
+        "archivo": "Mampostería clara_color.png",
+        "bytes": 1066963,
+        "sha256": "7fe0a8eb73199eec9242efbc308e1ab6b9f956de752b973167e03178cdec4342",
+        "pixeles_rgba": "f88ff7195d24c1d45cf25de6d012df8ae5991b954721ddd6f18ebf76f0ea318d"
+      },
+      "relieve": {
+        "archivo": "Mampostería clara_relieve.png",
+        "bytes": 593449,
+        "sha256": "b78ec336f2fda637f48016e80b0e64ef3c2900acd5d6ca1b74051ceadc3090fa",
+        "pixeles_rgba": "77a53b9b2cf9f0fac877c55ee92af7d07aaf19c700fa647791e0ef1ad0e8ea08"
+      }
+    },
+    "Sillería fina": {
+      "n": 768,
+      "x": 3.912379421221865,
+      "y": 3.5,
+      "distancia": 0.036,
+      "media": 0.819,
+      "color": {
+        "archivo": "Sillería_color.png",
+        "bytes": 1160112,
+        "sha256": "f560691370558c7fc4c509e5b477a579c443011a0c8ceb4fd7fc4f485e9ce873",
+        "pixeles_rgba": "960ffec970e4b93177ba4ee29b5f9a261b61348a99bf39f467ebdd3fc1c4e056"
+      },
+      "relieve": {
+        "archivo": "Sillería_relieve.png",
+        "bytes": 1127271,
+        "sha256": "6fe5d9683b2e564aca4756c33eae9874bd63e6059b9535e302f831a514069bcf",
+        "pixeles_rgba": "c444d6a8eef368eb0445a1eee13ac0009798683db72de5e81616627a1dcf0285"
+      }
+    }
+  }
+}

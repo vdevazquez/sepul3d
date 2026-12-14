@@ -54,6 +54,9 @@ for l in lineas:
     assert int(n)>8*int(hz) and 0<bajo<alto and float(xy)>0 and float(pie)>0,clave
     assert 161<=float(pk)<=177 and 161<=float(lugar)<=177
     assert not any(map(int,fallos)),l
+    # Un brazo que se pliega de golpe en la jamba puede dejar libres los dos rayos.
+    # La serie de referencia de Azogue admite 12, 6 o 3 cm por cuadro según la frecuencia.
+    assert float(salto)*int(hz)<=360.,l
     medidas=[round(float(x)*.01,5) for x in (brazo,cambio,salto,bajo,alto,xy)]
     assert all(map(math.isfinite,medidas)) and math.isfinite(float(z))
     extras=[round(float(x)*.01,5) for x in (altura,vertical,cabeza)]

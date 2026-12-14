@@ -75,6 +75,10 @@ Plugins/*/Intermediate/
 *.mp4
 *.webm
 *.wav
+!/Jugar/Visitar.zip
+!/Jugar/Sepulveda.zip
+/PrototipoWeb/Visitar.html
+/Blender/Sepulveda_Villa/
 /PrototipoWeb/Jugar.html
 /Arte/Geometria/Copia.blend
 /Arte/Geometria/Estudio_Sepulveda.blend

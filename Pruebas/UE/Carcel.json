@@ -1,0 +1,42 @@
+{
+  "origen": {
+    "w": 2048,
+    "h": 1024,
+    "ancho_m": 24,
+    "fondo_m": 12,
+    "altura_m": 0.009,
+    "uv_blender_desde_abajo": [
+      [
+        0.03070946595301519,
+        0.02816096255442473,
+        0.8306456407137063
+      ],
+      [
+        -0.05632192510884946,
+        0.06141893190603038,
+        4.116815557106701
+      ]
+    ],
+    "lectura": "T02 · Una sola isla UV para el contorno de la Cárcel. Color RGB8 sRGB. Altura y rugosidad de gris lineal. Multiplicar la matriz de Blender por (E,N,1) local. En glTF y UE usar v=1−v_Blender. Extender los bordes, sin repetición. Relieve visual sin desplazamiento físico.",
+    "semilla": 5422016,
+    "color": "e47076ccb65ad18162c7881f10304b307c1100c67f293e3ee5c02ef4464b9fad",
+    "altura": "f4568d5409712d84caeb022a10cc847b9496da50fff38de71bdddc25f5c1f390",
+    "rugosidad": "a990085df1c68f7309f030f77b5c8f1b3fbf7f6f382218d85c470152a71c8034",
+    "web_rgba8": {
+      "color": "97ae3b8d41dd92270b299fbec4524b5c304e1b475f3c4381ca7440b530216a7e",
+      "relieve": "0dd82e8a26e4a2ba56be009dd7e680641cf7c381f5e7bdf6e0ab400b64d1b87e"
+    }
+  },
+  "color_rgb8": "a98fe24ace32e7a6d0fe7cc6c804fa3874e3f2bd0d3a2a28341cef978ea0054a",
+  "altura_g8": "6e41bf3cd24b50e2a39fbac91347ef4e2f3aa5946f940a0691463d7ea7f269b3",
+  "rugosidad_g8": "9eeb6823e58890637524343b061a9fec8b384b957ead15b254b36aa92c658325",
+  "ejes_sha256": "7135c4ede538cb58ac32f2617325937fc475a23ed93290171c4c402209e9a866",
+  "lectura": "Color sRGB, rugosidad en alfa y normal DirectX en resolución de origen.",
+  "material": "M_Losas_T02",
+  "rgba8": "5fac5b7f430ec9cdafd13344432a395de869b5b21f7e8ee126e8226309855a3f",
+  "normal_rgb8": "96106658aaff77875a2b67b0332998997d23d753ff29291bc7ac5b04f2ac8670",
+  "z_minima": 0.928077,
+  "z_maxima": 1.0,
+  "muestras_xy": 73592,
+  "error_angular_maximo_grados": 0.32457
+}

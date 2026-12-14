@@ -2,11 +2,14 @@ import {dist,closest,wall,invadido,ejePaso,feet,clear,onStairs,height,enCierre} 
 import {salvarGiro} from './rescate.js'
 import {salvarPretil} from './recuperarPretil.js'
 import {salvarLevante} from './recuperarLevante.js'
+import {salvarFernan} from './recuperarFernan.js'
 import {salvarSoportal} from './recuperarSoportal.js'
+import {salvarMuretes} from '../Arte/Subida/Ladera/salvar.js'
 import C from './control.json' with {type:'json'}
 // La versión del relato y la del plano son independientes.
-// El plano 8 incorpora los seis frentes del acceso oriental de El Salvador.
-export const PLANO=8
+// El plano 9 separa el acceso inferior de la calle alta en Fernán González 12.
+// El plano 10 incorpora el murete de la Subida, la curva y la peana junto al corral.
+export const PLANO=10
 function dentro(p,v){
  let dentro=false
  for(let j=v.length-1,i=0;i<v.length;j=i++){
@@ -41,11 +44,26 @@ function ajustar(p,r,mula){
 }
 export function adaptarPlano(d){
  if(d.plano===PLANO)return !!d.lab&&salvarGiro(d,ajustar)
- if(d.plano!==undefined&&![1,2,3,4,5,6,7].includes(d.plano))throw Error('Esta partida necesita otra versión del plano.')
+ if(d.plano!==undefined&&![1,2,3,4,5,6,7,8,9].includes(d.plano))throw Error('Esta partida necesita otra versión del plano.')
  if(!d.lab){d.plano=PLANO;return false}
- if(salvarLevante(d,ajustar)||salvarGiro(d,ajustar)||salvarPretil(d,ajustar)||salvarSoportal(d,ajustar)){d.plano=PLANO;return true}
+ // Comprobar los tres lotes añadidos. Los guardados del plano 9 ya resolvieron las obras previas.
+ const muretes=salvarMuretes(d)
+ if(d.plano===9){d.plano=PLANO;return muretes}
+ // Con la mula suelta pueden coincidir dos incidencias en calles distintas.
+ // Aplazar el ajuste de la raíz distante hasta que se haya probado su propio
+ // acceso conserva el lado del pretil, la orientación y el rastro de grano.
+ const separados=!d.s.ramal&&dist(d.p,d.m)>8
+ const rastro=d.trail
+ const fernan=salvarFernan(d,separados?p=>p:ajustar)
+ if(fernan&&!separados){d.plano=PLANO;return true}
+ if(salvarLevante(d,ajustar)||salvarGiro(d,ajustar)||salvarPretil(d,ajustar)||salvarSoportal(d,ajustar)){
+  if(d.hilo)d.trail=rastro
+  delete d.impulso
+  d.plano=PLANO
+  return true
+ }
  const p=ajustar(d.p,C.radioElvira-.0005,false),m=ajustar(d.m,C.radioMula-.0005,true)
- const cambio=p!==d.p||m!==d.m
+ const cambio=muretes||fernan||p!==d.p||m!==d.m
  if(cambio||d.trail.some(q=>enCierre(q,.1))){d.p=p;d.m=m;if(!d.hilo)d.trail=[];delete d.impulso}
  d.plano=PLANO
  return cambio

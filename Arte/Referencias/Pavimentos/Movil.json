@@ -1,0 +1,38 @@
+[
+ {
+  "ancho": 390,
+  "alto": 844,
+  "autonomo": false,
+  "sha256": "689877125a0be33753e89fd8ccbf0bff0b9f7a18cbdd9df77147fa3e33b325d2",
+  "cambios": 6,
+  "imagenes_externas": 9,
+  "errores": []
+ },
+ {
+  "ancho": 1280,
+  "alto": 920,
+  "autonomo": false,
+  "sha256": "689877125a0be33753e89fd8ccbf0bff0b9f7a18cbdd9df77147fa3e33b325d2",
+  "cambios": 6,
+  "imagenes_externas": 9,
+  "errores": []
+ },
+ {
+  "ancho": 390,
+  "alto": 844,
+  "autonomo": true,
+  "sha256": "a3a30f64fec38f36a428ec5aaef11d34a587f21980f32b7925ad35db1322ab99",
+  "cambios": 6,
+  "imagenes_externas": 0,
+  "errores": []
+ },
+ {
+  "ancho": 1280,
+  "alto": 920,
+  "autonomo": true,
+  "sha256": "a3a30f64fec38f36a428ec5aaef11d34a587f21980f32b7925ad35db1322ab99",
+  "cambios": 6,
+  "imagenes_externas": 0,
+  "errores": []
+ }
+]

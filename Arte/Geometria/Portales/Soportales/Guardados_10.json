@@ -1,0 +1,372 @@
+{
+  "plano": 10,
+  "anadido_al_catalogo": true,
+  "muestra": "amplia",
+  "protocolo": "Se eligen guardados que no invaden la versión sin las cajas y sí invaden la banda propuesta. Comparación al cargar con plano 6, plano 5 y modo de referencia. El campo error en el modo de referencia informa de solape hipotético si se activara el laboratorio, sin que aplique a dicha partida.",
+  "sha256": {
+    "geo.js": "0d6d709cbe59a19d85d6e560da3e775c926af5db445c1a7e95c2a2f82224a823",
+    "continuidad.js": "d0979c1805db0a4fd175fc1db23c48b7787bcc22f37ccffb47e3885b1ff74cdc",
+    "recuperarSoportal.js": "e4d0a83f0697b90ad101002f4a19fc7b1efee9ba9e2b7e90859a95b5fab16b0d",
+    "contornos.json": "3cfc47c94f6b6e33bdd7b9021853ebaa2b8ed393321cb0a9520c83a600d1d42e",
+    "motor.js": "823e0a70c806a2f3f128475ee26ded4ac61b03e82b98c231d7742dc55ecba22f",
+    "viraje.js": "a10a52c767600c8f06b55fcc07d6d61754f7adc52388df0ab05df7e1fddbe631",
+    "distancia.js": "4c3a89ea3157af4c1cb9053eec52dda9eb19887737b7340dd2b01a67d4ff86fc",
+    "contactoMula.js": "5fbbf0d1f911f212ed9f83362ab15fe536d839683cb41a8eb864100afec9530c",
+    "control.json": "7d200b88ce5fa1c72390d9550c545dae02c72cff913a44ab89eb73c00afd906c",
+    "borde.js": "cae7399bb1c7a28b97399c1d5699c36cf74710da8f651d0ccf934cf0f2bc421b",
+    "../Arte/Referencias/Sur18/techo.js": "dab655a092c02dd6f5ef08014aade33b154e2f0e9d2ce5e0f050a2d0c212ca12"
+  },
+  "total": {
+    "analizados": 1188,
+    "r6": {
+      "maximo_m": 0.35,
+      "cambio": 1188
+    },
+    "r5": {
+      "maximo_m": 0.35,
+      "cambio": 1188
+    },
+    "base": {
+      "maximo_m": 0,
+      "error": 1188,
+      "ramal": 15
+    }
+  },
+  "recuento": {
+    "Elvira": {
+      "analizados": 521,
+      "r6": {
+        "maximo_m": 0.35,
+        "cambio": 521
+      },
+      "r5": {
+        "maximo_m": 0.35,
+        "cambio": 521
+      },
+      "base": {
+        "maximo_m": 0,
+        "error": 521
+      }
+    },
+    "mula": {
+      "analizados": 518,
+      "r6": {
+        "maximo_m": 0.35,
+        "cambio": 518
+      },
+      "r5": {
+        "maximo_m": 0.35,
+        "cambio": 518
+      },
+      "base": {
+        "maximo_m": 0,
+        "error": 518
+      }
+    },
+    "ramal": {
+      "analizados": 149,
+      "r6": {
+        "maximo_m": 0.25,
+        "cambio": 149
+      },
+      "r5": {
+        "maximo_m": 0.25,
+        "cambio": 149
+      },
+      "base": {
+        "maximo_m": 0,
+        "error": 149,
+        "ramal": 15
+      }
+    }
+  },
+  "primero": {
+    "Elvira": {
+      "modo": "Elvira",
+      "semilla": [
+        0.2507889285714286,
+        0.4045
+      ],
+      "problema": 1,
+      "r6": {
+        "cambio": true,
+        "error": 0,
+        "cruce": false,
+        "par": false,
+        "ramal": false,
+        "estado": true,
+        "delta": 0.15000000000000074,
+        "origen": [
+          [
+            79.1634864374033,
+            -46.714108299929165
+          ],
+          [
+            8.72,
+            -44.08
+          ]
+        ],
+        "fin": [
+          [
+            79.30206836727999,
+            -46.6567057850744
+          ],
+          [
+            8.72,
+            -44.08
+          ]
+        ]
+      },
+      "r5": {
+        "cambio": true,
+        "error": 0,
+        "cruce": false,
+        "par": false,
+        "ramal": false,
+        "estado": true,
+        "delta": 0.15000000000000074,
+        "origen": [
+          [
+            79.1634864374033,
+            -46.714108299929165
+          ],
+          [
+            8.72,
+            -44.08
+          ]
+        ],
+        "fin": [
+          [
+            79.30206836727999,
+            -46.6567057850744
+          ],
+          [
+            8.72,
+            -44.08
+          ]
+        ]
+      },
+      "base": {
+        "cambio": false,
+        "error": 1,
+        "cruce": false,
+        "par": false,
+        "ramal": false,
+        "estado": true,
+        "delta": 0,
+        "origen": [
+          [
+            79.1634864374033,
+            -46.714108299929165
+          ],
+          [
+            8.72,
+            -44.08
+          ]
+        ],
+        "fin": [
+          [
+            79.1634864374033,
+            -46.714108299929165
+          ],
+          [
+            8.72,
+            -44.08
+          ]
+        ]
+      }
+    },
+    "ramal": {
+      "modo": "ramal",
+      "semilla": [
+        0.2507889285714286,
+        0.4045
+      ],
+      "problema": 1,
+      "r6": {
+        "cambio": true,
+        "error": 0,
+        "cruce": false,
+        "par": false,
+        "ramal": false,
+        "estado": true,
+        "delta": 0.15000000000000074,
+        "origen": [
+          [
+            79.1634864374033,
+            -46.714108299929165
+          ],
+          [
+            78.4523397337684,
+            -45.39336585118709
+          ]
+        ],
+        "fin": [
+          [
+            79.30206836727999,
+            -46.6567057850744
+          ],
+          [
+            78.4523397337684,
+            -45.39336585118709
+          ]
+        ]
+      },
+      "r5": {
+        "cambio": true,
+        "error": 0,
+        "cruce": false,
+        "par": false,
+        "ramal": false,
+        "estado": true,
+        "delta": 0.15000000000000074,
+        "origen": [
+          [
+            79.1634864374033,
+            -46.714108299929165
+          ],
+          [
+            78.4523397337684,
+            -45.39336585118709
+          ]
+        ],
+        "fin": [
+          [
+            79.30206836727999,
+            -46.6567057850744
+          ],
+          [
+            78.4523397337684,
+            -45.39336585118709
+          ]
+        ]
+      },
+      "base": {
+        "cambio": false,
+        "error": 1,
+        "cruce": false,
+        "par": false,
+        "ramal": false,
+        "estado": true,
+        "delta": 0,
+        "origen": [
+          [
+            79.1634864374033,
+            -46.714108299929165
+          ],
+          [
+            78.4523397337684,
+            -45.39336585118709
+          ]
+        ],
+        "fin": [
+          [
+            79.1634864374033,
+            -46.714108299929165
+          ],
+          [
+            78.4523397337684,
+            -45.39336585118709
+          ]
+        ]
+      }
+    },
+    "mula": {
+      "modo": "mula",
+      "semilla": [
+        0.3511045,
+        0.7395
+      ],
+      "problema": 2,
+      "r6": {
+        "cambio": true,
+        "error": 0,
+        "cruce": false,
+        "par": false,
+        "ramal": false,
+        "estado": true,
+        "delta": 0.10000000000000486,
+        "origen": [
+          [
+            19,
+            -43
+          ],
+          [
+            79.25012354056756,
+            -46.375313042839664
+          ]
+        ],
+        "fin": [
+          [
+            19,
+            -43
+          ],
+          [
+            79.34251149381869,
+            -46.337044699603155
+          ]
+        ]
+      },
+      "r5": {
+        "cambio": true,
+        "error": 0,
+        "cruce": false,
+        "par": false,
+        "ramal": false,
+        "estado": true,
+        "delta": 0.10000000000000486,
+        "origen": [
+          [
+            19,
+            -43
+          ],
+          [
+            79.25012354056756,
+            -46.375313042839664
+          ]
+        ],
+        "fin": [
+          [
+            19,
+            -43
+          ],
+          [
+            79.34251149381869,
+            -46.337044699603155
+          ]
+        ]
+      },
+      "base": {
+        "cambio": false,
+        "error": 2,
+        "cruce": false,
+        "par": false,
+        "ramal": false,
+        "estado": true,
+        "delta": 0,
+        "origen": [
+          [
+            19,
+            -43
+          ],
+          [
+            79.25012354056756,
+            -46.375313042839664
+          ]
+        ],
+        "fin": [
+          [
+            19,
+            -43
+          ],
+          [
+            79.25012354056756,
+            -46.375313042839664
+          ]
+        ]
+      }
+    }
+  },
+  "excepciones": [],
+  "problemas": []
+}

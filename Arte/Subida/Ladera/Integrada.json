@@ -1,0 +1,59 @@
+{
+ "version": "v24.22.3",
+ "trazas": [
+  {
+   "clave": "giro",
+   "sha": "5b1a67bf215e1c4bd3851f79aeb00f49066cf149a1ed51ed7317bf5fd1b6a543",
+   "pasos": 35492,
+   "pruebas": 100,
+   "tiempos": {
+    "marcha": {
+     "n": 16592,
+     "tiempo_us": [
+      130.256,
+      381.154,
+      4371.906
+     ],
+     "media_us": 308.347474
+    },
+    "giro": {
+     "n": 18900,
+     "tiempo_us": [
+      116.51599999999999,
+      311.399,
+      3502.946
+     ],
+     "media_us": 233.35079299999998
+    }
+   }
+  },
+  {
+   "clave": "giro_marcha",
+   "sha": "581c219efbc6237e1c0c8362ed1e763b764bc998a888abfe5c30fa3485a58d6e",
+   "pasos": 20750,
+   "pruebas": 28,
+   "tiempos": {
+    "giro": {
+     "n": 20750,
+     "tiempo_us": [
+      133.141,
+      432.792,
+      4595.943
+     ],
+     "media_us": 335.12271899999996
+    }
+   }
+  }
+ ],
+ "pasos": 56242,
+ "sumas": {
+  "camara.js": "c1efa15ed86d87eb65f6177ac2008060ebd15d0088db37aebd0f8bc895e5ffcc",
+  "Techo.json": "b1deec60dd288913bdd7b4566608e948f0ac2edbac5a65f90bb536b60fec0db8",
+  "Alineacion.json": "d4404007ed2c2ead278afd49e17347aaf03f1cfa424ceec990580bf18a407da7",
+  "prismas_ladera.json": "7830ee861e62fefa1c539bafd7f209ca8eb91390a66209dfc02666fa269d263b",
+  "geo.js": "0d6d709cbe59a19d85d6e560da3e775c926af5db445c1a7e95c2a2f82224a823",
+  "motor.js": "5aa7948117a1f72cfa2ed24ca18f0c1197e972f9f38467a6e22e5a84149d38d2",
+  "contornos.json": "3cfc47c94f6b6e33bdd7b9021853ebaa2b8ed393321cb0a9520c83a600d1d42e",
+  "control.json": "9bb9066edb7e771d907c0e7d3481cd4511b637c6e5916940f21a68d1433f6d9f"
+ }
+}

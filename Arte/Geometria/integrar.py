@@ -55,10 +55,10 @@ selected_ids=set(terreno.read(root/'Techos'/'partes.json'))
 special={540,591,586,394,395,396,817,819}
 details=[('Castillo',root),('Azogue',root),('Norte',root),('Carcel',root),('Museo',root.parent/'Referencias'),('Salvador',root.parent/'Referencias')]
 destino={'Merlones':root.parent/'Precision/Paso591/Merlones','Fueros':root.parent/'Precision/Fueros','Cierre':root.parent/'Subida','Eulogio':root.parent/'Subida','Fernan5':root.parent/'Subida','Ala537':root,'Pretil':root.parent/'Subida','Alfonso':root,'Bajada':root,'Conde':root,'Barbacana':root,'Terraza':root,'Remate':root,'Santos':root,'Codo':root.parent/'Subida','Teatro':root.parent/'Subida','Fernan':root.parent/'Subida',
-         'Oeste':root.parent/'Trigo','Sur':root.parent/'Trigo','Levante':root.parent/'Subida'}
+         'Oeste':root.parent/'Trigo','Sur':root.parent/'Trigo','Levante':root.parent/'Subida','Cubierta571':root,'Margen':root.parent/'Subida'}
 for name,i in [('Trigo',551),('Plaza821',821),('Plaza834',834),('Esquina25',750),('Sur19',758),('Sur24',751),
                ('Barbacana',532),('Codo',530),('Teatro',535),('Fernan',508),('Santos',590),('Oeste',543),('Sur',549),('Soportales',829),('Este9',797),('Este11',799),
-               ('Sur13',706),('Sur15',807),('Sur16',806),('Sur17',803),('Sur18',762),('Cruce',566),('Terraza',815),('Remate',585),('Alfonso',556),('Bajada',491),('Conde',373),('Moviles',None),('Pretil',None),('Encuentro',None),('Ala537',537),('Eulogio',506),('Fernan5',527),('Cierre',None),('Merlones',None),('Fueros',None),('Fondo',280),('Ladera',488),('Levante',None)]:
+               ('Sur13',706),('Sur15',807),('Sur16',806),('Sur17',803),('Sur18',762),('Cruce',566),('Terraza',815),('Remate',585),('Alfonso',556),('Bajada',491),('Conde',373),('Moviles',None),('Pretil',None),('Encuentro',None),('Ala537',537),('Eulogio',506),('Fernan5',527),('Cierre',None),('Merlones',None),('Fueros',None),('Fondo',280),('Ladera',488),('Levante',None),('Cubierta571',571),('Fernan12',None),('Curva',None),('Peana',None),('Margen',None)]:
     folder=destino.get(name,root.parent/'Referencias')
     if name in ('Merlones','Fueros'):
         activo=root.parent/'Precision'/(name+'_ensayo.glb')
@@ -101,12 +101,13 @@ for o in study.objects:
     if o.type=='LIGHT':views.objects.link(o)
     if o.type=='MESH' and o.get('clave') and o.get('clave') not in omit:neutral.objects.link(supported(o))
 assert len(neutral.objects)==1123-len(omit)
+import variantes
 report={}
 for name,folder in details:
-    path=folder/(name+'_ensayo')
+    path=variantes.fuente(name,folder)
     info=json.loads(path.with_suffix('.json').read_text(encoding="utf-8"))
     src=path.with_suffix('.blend')
-    prefijos=(name+'_ensayo · ',name+'_estudio · ')
+    prefijos=variantes.prefijos(name)
     with bpy.data.libraries.load(str(src),link=False) as (A,B):
         B.objects=[n for n in A.objects if n.startswith(prefijos)]
     control=B.objects
@@ -127,8 +128,11 @@ for name,folder in details:
         assert len(o.data.uv_layers)>0 and len(o.data.color_attributes)>0
         for c in list(o.users_collection):c.objects.unlink(o)
         pilot.objects.link(o)
-        o.name='Ensayo · '+o.name.split('.')[0].replace(name+'_estudio · ',name+'_ensayo · ')
-        if name in ('Castillo','Carcel','Encuentro','Ala537','Merlones','Remate','Barbacana','Fueros','Ladera') and ' · Mampostería' in o.name:
+        o.name='Ensayo · '+variantes.normalizar(name,o.name)
+        if name=='Castillo' and o.name.endswith((' · Mampostería',' · Sillería')) and info.get('acabado_regidor'):
+            from Castillo.Materiales.paño import aplicar
+            aplicar(o,root/'Castillo'/'Materiales'/('Torreones' if o.name.endswith(' · Mampostería') else 'Regidor'),root)
+        elif name in ('Castillo','Carcel','Encuentro','Ala537','Merlones','Remate','Barbacana','Fueros','Ladera','Fernan12','Alfonso','Curva') and ' · Mampostería' in o.name:
             if name in ('Remate','Merlones'):
                 from Barbacana.Muro.Continuidad.presentacion import asignar
                 asignar(o)
@@ -193,7 +197,7 @@ s.camera.data.type='ORTHO';s.camera.data.ortho_scale=243
 def inspect(label,x,y,tx,ty,tz,lens=21):
     ok,p,_,_=ground.ray_cast(Vector((x,y,180)),Vector((0,0,-1)),distance=220)
     assert ok
-    camera(label,(x,y,p.z+1.65),(tx,ty,tz),lens)
+    return camera(label,(x,y,p.z+1.65),(tx,ty,tz),lens)
 inspect('C18 · Plaza desde el borde',73.9,-27.2,48.8,-14.22,87.6,26)
 inspect('C19 · Azogue de camino a la iglesia',14.03,71.815,-1.22,75.2,80.87,30)
 inspect('C20 · Paso al volver a la plaza',-12.29,83.96,0.276,75.93,81.89,28)
@@ -299,8 +303,54 @@ if terreno.read(root/'Remate_ensayo.json').get('version')=='B9':
 if 'Ladera' in report and 'Levante' in report:
     from Portales.Revision.angulos import agregar
     agregar(inspect)
+if 'Fernan12' in report and 'Cubierta571' in report:
+    from Portales.Revision.angulos import agregar_h06
+    agregar_h06(inspect)
+if 'Alfonso' in report and terreno.read(root/'Alfonso_ensayo.json').get('lateral'):
+    inspect('C99 · Hastial en Alfonso VI',26.53,71.29,19.86,79.48,80.14,19.45)
+if terreno.read(root/'Castillo_ensayo.json').get('variante')=='Reloj_E':
+    datos=terreno.read(root/'Castillo/Mirada/Proyeccion.json')['mediciones']
+    for i,ano in enumerate(('2025','2016','2018'),100):
+        toma=datos[ano]['lecturas']['giro']
+        x,y,h,az,el,bank,f,dx,dy=toma['pose']
+        assert bank==dx==dy==0
+        # En las tres vistas el ojo se fija otra vez sobre la rasante vigente.
+        # Conservar la lente, no el descentrado de las fotos originales.
+        q=inspect(f'C{i} · Reloj desde la plaza · {ano}',x,y,
+           x-30*math.sin(az)*math.cos(el),y+30*math.cos(az)*math.cos(el),h+30*math.sin(el),36*f/toma['ancho'])
+        assert abs(q.location.z-h)<.0001
+        q['formato']='1440 × 810'
+        q['alcance']='Vista de 56° sobre el suelo de ensayo a 1,65 m. El año identifica la imagen de referencia, sin sustituir el terreno de 2025.'
+        q['sha256_optica']=hashlib.sha256((root/'Castillo/Mirada/Proyeccion.json').read_bytes()).hexdigest()
+if 'Curva' in report and 'Peana' in report:
+    inspect('C103 · Camino bajo el hastial',18.7,71.45,25.,74.55,75.2,27.5)
+    inspect('C104 · Peana junto a Alfonso VI',15.8,73.6,10.80,76.4,76.86,23.)
+if 'Margen' in report:
+    for m in terreno.read(root.parent/'Subida/Margen_ensayo.json')['vistas']:
+        x,y,h=m['origen']
+        q=inspect(m['id']+' · '+m['nombre'],x,y,*m['mira'],m['focal'])
+        q['formato']='1440 × 810'
+        q['alcance']='Vista de la Subida a 1,65 m sobre la rasante. Posición de '+m['clave']+'. Luz común del estudio.'
+        assert abs(q.location.z-h)<.0002,(q.name,q.location.z,h)
+if terreno.read(root/'Castillo_ensayo.json').get('detalle_portada'):
+    P=Vector((47.35,-20.64));T=Vector((3.34,9.36)).normalized()
+    N=Vector((T.y,-T.x));A=Vector((39.53,-28.32));t=(P-A).normalized();normal=Vector((t.y,-t.x))
+    inspect('C108 · Puerta de la Casa del Regidor',*(P+T*5.31+N*5.78),*(P+T*5.518),80.936,25.)
+    inspect('C109 · Nombre de la Plaza del Trigo',*(A+t*9.88+normal*3.12),*(A+t*10.629+normal*.148),82.0934,32.)
+for leyenda,x,y,tx,ty,tz in terreno.read(root/'Miradas_calzada.json'):
+    q=inspect(leyenda,x,y,tx,ty,tz,19.042355)
+    q['formato']='1440 × 810'
+    q['alcance']='Vista de la calzada a 1,65 m sobre la rasante. Control de juntas, tinte y pie de fachada.'
+if 'Sur18' in report and '0762' in terreno.steps:
+    # Eje de la fachada DGC en 0762. U sigue el frente y V sale a la plaza.
+    def plaza18(u,v):return (87.34-.89996071*u+.435971*v,-50.84+.435971*u+.89996071*v)
+    q=inspect('C114 · Bajo el soporte de España 18',*plaza18(5.09,1.87),*plaza18(7.595,.54),79.716,20.)
+    q['formato']='1440 × 810'
+    q['alcance']='Vista bajo la galería a 1,65 m de la rasante. Planta baja y encuentro de las dos fachadas.'
+    q['firma_rasante']=hashlib.sha256(terreno.steps['0762'].read_bytes()).hexdigest()
 import ramaje
 ramaje.integrar(s)
+if 'Margen' in report:ramaje.agregar_margen(s)
 for screen in bpy.data.screens:
     for area in screen.areas:
         if area.type=='VIEW_3D':

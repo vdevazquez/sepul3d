@@ -1,0 +1,51 @@
+{
+  "pelicula": "194d711aa7efa10e01f52902a5cc5a1f7b1db3d4fa91e06ae9f301197c16881e",
+  "bytes": 5718447,
+  "datos": {
+    "codec_name": "h264",
+    "width": 1216,
+    "height": 672,
+    "avg_frame_rate": "60/1",
+    "duration": "13.733333",
+    "nb_read_frames": "824"
+  },
+  "iguales": 825,
+  "archivo": "190a5053d7a5c1fe8599c1618d97463f7793001ecf2d5458de0da3871c7006d5",
+  "trayecto": "16fc2953e76ef789ef3e49730c8ae5f4d1a8114d07b80b33980aae5d7dc57f70",
+  "mediciones": {
+    "A": {
+      "pares_al_ras": 895,
+      "max_mm": 0.0,
+      "mas_de_dos_mm": 0,
+      "rodilla_min": 6.8653055,
+      "rodilla_max": 118.2053514
+    },
+    "B": {
+      "pares_al_ras": 889,
+      "max_mm": 0.0,
+      "mas_de_dos_mm": 0,
+      "rodilla_min": 12.1767079,
+      "rodilla_max": 116.9898579
+    }
+  },
+  "firmas": {
+    "A": {
+      "locomocion.js": "7c127245d5d60b42dd32dcb45205a89b7b4823778974304e93cbd57e9f8d1327",
+      "vestuario.js": "9e0822a35e802ad3d7ae33bc58609d64e46d90a08f73dc34289b5f4e7a204ce6",
+      "ramal.js": "280de68b03ccfe20116effcbb2bc08e303137615318106cb51cc4dbac0df9d75",
+      "motor.js": "554cd66f722f4fb4055112c811ab0cfab02aa1df1fa25406d4c63a660ac36e0e",
+      "viraje.js": "77ed2673ba98c2ef69312dc0ccd437e50752e28dbce293be281724dc3cb1e405",
+      "distancia.js": "f79f56db54ae716003ffe19fcde5892cb65afa1a180f62879869b7a123c9ce04",
+      "escena.js": "3b4b987a088d7c39a69104884f859539409590ce4f855b320c30ffcba805ab75"
+    },
+    "B": {
+      "locomocion.js": "07ce98e7d2f03b131426f4a96fe78b37586d8671c5551dd8afd6c41c1b200f90",
+      "vestuario.js": "d82f986605c558ecbb98d0da90ccc006f79d142827537b780e329a2adb30a32e",
+      "ramal.js": "c25d1113438bee3c7fbecd6883411a2cf140482b628645dab9cbb665c0c1520c",
+      "motor.js": "554cd66f722f4fb4055112c811ab0cfab02aa1df1fa25406d4c63a660ac36e0e",
+      "viraje.js": "77ed2673ba98c2ef69312dc0ccd437e50752e28dbce293be281724dc3cb1e405",
+      "distancia.js": "f79f56db54ae716003ffe19fcde5892cb65afa1a180f62879869b7a123c9ce04",
+      "escena.js": "3b4b987a088d7c39a69104884f859539409590ce4f855b320c30ffcba805ab75"
+    }
+  }
+}

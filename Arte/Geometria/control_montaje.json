@@ -813,6 +813,17 @@
         "separacion_max_m": 0,
         "primer_caso_local": null
       }
+    ],
+    "Cubierta571": [
+      {
+        "parte": 571,
+        "muestras": 341,
+        "sin_impacto": 0,
+        "encuentros_sobre_3cm": 0,
+        "sobre_1m": 0,
+        "separacion_max_m": 0,
+        "primer_caso_local": null
+      }
     ]
   },
   "rasante_camaras": [
@@ -887,11 +898,191 @@
     "incidencias": []
   },
   "apoyo_neutro_corregido": {
-    "partes": 37,
-    "muestras": 9772,
+    "partes": 36,
+    "muestras": 9431,
     "incidencias": []
   },
   "composiciones": [
+    {
+      "camara": "C100 · Reloj desde la plaza · 2025",
+      "x": 77.009,
+      "y": -17.508,
+      "z": 80.98,
+      "focal_mm": 19.042354583740234,
+      "sobre_suelo_m": 1.65,
+      "primer_impacto": "Ensayo · Castillo_ensayo · Piedra",
+      "distancia_optica_m": 29.217,
+      "primer_impacto_sin_terreno": "Ensayo · Castillo_ensayo · Piedra",
+      "distancia_sin_terreno_m": 29.217
+    },
+    {
+      "camara": "C101 · Reloj desde la plaza · 2016",
+      "x": 73.727,
+      "y": -25.826,
+      "z": 81.045,
+      "focal_mm": 19.042354583740234,
+      "sobre_suelo_m": 1.65,
+      "primer_impacto": "Ensayo · Castillo_ensayo · Piedra",
+      "distancia_optica_m": 27.773,
+      "primer_impacto_sin_terreno": "Ensayo · Castillo_ensayo · Piedra",
+      "distancia_sin_terreno_m": 27.773
+    },
+    {
+      "camara": "C102 · Reloj desde la plaza · 2018",
+      "x": 73.454,
+      "y": -19.698,
+      "z": 81.017,
+      "focal_mm": 19.042354583740234,
+      "sobre_suelo_m": 1.65,
+      "primer_impacto": "Ensayo · Castillo_ensayo · Piedra",
+      "distancia_optica_m": 25.797,
+      "primer_impacto_sin_terreno": "Ensayo · Castillo_ensayo · Piedra",
+      "distancia_sin_terreno_m": 25.797
+    },
+    {
+      "camara": "C103 · Camino bajo el hastial",
+      "x": 18.7,
+      "y": 71.45,
+      "z": 77.06,
+      "focal_mm": 27.5,
+      "sobre_suelo_m": 1.65,
+      "primer_impacto": "Ensayo · Curva_ensayo · Mampostería clara",
+      "distancia_optica_m": 6.821,
+      "primer_impacto_sin_terreno": "Ensayo · Curva_ensayo · Mampostería clara",
+      "distancia_sin_terreno_m": 6.821
+    },
+    {
+      "camara": "C104 · Peana junto a Alfonso VI",
+      "x": 15.8,
+      "y": 73.6,
+      "z": 77.226,
+      "focal_mm": 23.0,
+      "sobre_suelo_m": 1.65,
+      "primer_impacto": "Rasante de ensayo · 2025 y MDT05",
+      "distancia_optica_m": 8.158,
+      "primer_impacto_sin_terreno": "Ensayo · Santos_ensayo · Piedra",
+      "distancia_sin_terreno_m": 13.647
+    },
+    {
+      "camara": "C105 · Ascenso bajo las copas",
+      "x": -46.336,
+      "y": 33.589,
+      "z": 104.828,
+      "focal_mm": 19.042354583740234,
+      "sobre_suelo_m": 1.65,
+      "primer_impacto": "Apariencia · ES01 · empedrado_irregular",
+      "distancia_optica_m": 7.677,
+      "primer_impacto_sin_terreno": null,
+      "distancia_sin_terreno_m": null
+    },
+    {
+      "camara": "C106 · Camino al desembarco",
+      "x": -49.596,
+      "y": 35.08,
+      "z": 105.644,
+      "focal_mm": 19.042354583740234,
+      "sobre_suelo_m": 1.65,
+      "primer_impacto": "Apariencia · ES01 · empedrado_irregular",
+      "distancia_optica_m": 8.738,
+      "primer_impacto_sin_terreno": "Ensayo · Salvador_ensayo · Piedra",
+      "distancia_sin_terreno_m": 25.616
+    },
+    {
+      "camara": "C107 · Descenso junto al remate",
+      "x": -51.435,
+      "y": 35.921,
+      "z": 106.051,
+      "focal_mm": 19.042354583740234,
+      "sobre_suelo_m": 1.65,
+      "primer_impacto": "Ramaje · Follaje",
+      "distancia_optica_m": 21.991,
+      "primer_impacto_sin_terreno": "Ensayo · Eulogio_ensayo · Piedra",
+      "distancia_sin_terreno_m": 32.928
+    },
+    {
+      "camara": "C108 · Puerta de la Casa del Regidor",
+      "x": 54.578,
+      "y": -17.581,
+      "z": 80.723,
+      "focal_mm": 25.0,
+      "sobre_suelo_m": 1.65,
+      "primer_impacto": "Ensayo · Castillo_ensayo · Madera",
+      "distancia_optica_m": 5.86,
+      "primer_impacto_sin_terreno": "Ensayo · Castillo_ensayo · Madera",
+      "distancia_sin_terreno_m": 5.86
+    },
+    {
+      "camara": "C109 · Nombre de la Plaza del Trigo",
+      "x": 48.765,
+      "y": -23.623,
+      "z": 80.249,
+      "focal_mm": 32.0,
+      "sobre_suelo_m": 1.65,
+      "primer_impacto": "Ensayo · Castillo_ensayo · Metal",
+      "distancia_optica_m": 3.577,
+      "primer_impacto_sin_terreno": "Ensayo · Castillo_ensayo · Metal",
+      "distancia_sin_terreno_m": 3.577
+    },
+    {
+      "camara": "C110 · Losas de la Cárcel",
+      "x": 20.602,
+      "y": -42.942,
+      "z": 78.962,
+      "focal_mm": 19.042354583740234,
+      "sobre_suelo_m": 1.65,
+      "primer_impacto": "Apariencia · T02 · losa_clara",
+      "distancia_optica_m": 6.055,
+      "primer_impacto_sin_terreno": null,
+      "distancia_sin_terreno_m": null
+    },
+    {
+      "camara": "C111 · Entrada de la Barbacana a la altura del 1",
+      "x": 47.92,
+      "y": -0.32,
+      "z": 79.815,
+      "focal_mm": 19.042354583740234,
+      "sobre_suelo_m": 1.65,
+      "primer_impacto": "Apariencia · BA01 · calzada",
+      "distancia_optica_m": 4.871,
+      "primer_impacto_sin_terreno": "Ensayo · Barbacana_ensayo · Piedra",
+      "distancia_sin_terreno_m": 19.172
+    },
+    {
+      "camara": "C112 · Curva de la Barbacana junto al 4",
+      "x": 43.8,
+      "y": 12.76,
+      "z": 78.536,
+      "focal_mm": 19.042354583740234,
+      "sobre_suelo_m": 1.65,
+      "primer_impacto": "Apariencia · BA01 · calzada",
+      "distancia_optica_m": 5.379,
+      "primer_impacto_sin_terreno": null,
+      "distancia_sin_terreno_m": null
+    },
+    {
+      "camara": "C113 · Regreso por la Barbacana junto al 12",
+      "x": 13.58,
+      "y": 55.1,
+      "z": 77.504,
+      "focal_mm": 19.042354583740234,
+      "sobre_suelo_m": 1.65,
+      "primer_impacto": "Apariencia · BA01 · calzada",
+      "distancia_optica_m": 5.631,
+      "primer_impacto_sin_terreno": null,
+      "distancia_sin_terreno_m": null
+    },
+    {
+      "camara": "C114 · Bajo el soporte de España 18",
+      "x": 83.574,
+      "y": -46.938,
+      "z": 79.829,
+      "focal_mm": 20.0,
+      "sobre_suelo_m": 1.65,
+      "primer_impacto": "Ensayo · Sur18_ensayo · Metal",
+      "distancia_optica_m": 3.858,
+      "primer_impacto_sin_terreno": "Ensayo · Sur18_ensayo · Metal",
+      "distancia_sin_terreno_m": 3.858
+    },
     {
       "camara": "C18 · Plaza desde el borde",
       "x": 73.9,
@@ -899,9 +1090,9 @@
       "z": 81.02,
       "focal_mm": 26.0,
       "sobre_suelo_m": 1.65,
-      "primer_impacto": "Ensayo · Castillo_ensayo · Piedra",
+      "primer_impacto": "Ensayo · Castillo_ensayo · Sillería",
       "distancia_optica_m": 28.185,
-      "primer_impacto_sin_terreno": "Ensayo · Castillo_ensayo · Piedra",
+      "primer_impacto_sin_terreno": "Ensayo · Castillo_ensayo · Sillería",
       "distancia_sin_terreno_m": 28.185
     },
     {
@@ -911,9 +1102,9 @@
       "z": 77.504,
       "focal_mm": 30.0,
       "sobre_suelo_m": 1.65,
-      "primer_impacto": "Apoyo · Parte_0571",
+      "primer_impacto": "Ensayo · Cubierta571_ensayo · Piedra",
       "distancia_optica_m": 43.611,
-      "primer_impacto_sin_terreno": "Apoyo · Parte_0571",
+      "primer_impacto_sin_terreno": "Ensayo · Cubierta571_ensayo · Piedra",
       "distancia_sin_terreno_m": 43.611
     },
     {
@@ -1803,18 +1994,93 @@
       "distancia_optica_m": 8.161,
       "primer_impacto_sin_terreno": "Ensayo · Salvador_ensayo · Piedra",
       "distancia_sin_terreno_m": 8.161
+    },
+    {
+      "camara": "C94 · Testero de Fernán González 12",
+      "x": -21.251,
+      "y": 72.256,
+      "z": 87.909,
+      "focal_mm": 18.75,
+      "sobre_suelo_m": 1.65,
+      "primer_impacto": "Ensayo · Fernan12_ensayo · Piedra",
+      "distancia_optica_m": 9.539,
+      "primer_impacto_sin_terreno": "Ensayo · Fernan12_ensayo · Piedra",
+      "distancia_sin_terreno_m": 9.539
+    },
+    {
+      "camara": "C95 · Umbral hacia el Vado",
+      "x": 9.57,
+      "y": 76.26,
+      "z": 77.962,
+      "focal_mm": 23.5,
+      "sobre_suelo_m": 1.65,
+      "primer_impacto": "Ensayo · Alfonso_ensayo · Madera",
+      "distancia_optica_m": 4.808,
+      "primer_impacto_sin_terreno": "Ensayo · Alfonso_ensayo · Madera",
+      "distancia_sin_terreno_m": 4.808
+    },
+    {
+      "camara": "C96 · Portada de poniente de El Salvador",
+      "x": -102.823,
+      "y": 56.082,
+      "z": 113.789,
+      "focal_mm": 30.375,
+      "sobre_suelo_m": 1.65,
+      "primer_impacto": "Ensayo · Salvador_ensayo · Hierro de poniente",
+      "distancia_optica_m": 6.895,
+      "primer_impacto_sin_terreno": "Ensayo · Salvador_ensayo · Hierro de poniente",
+      "distancia_sin_terreno_m": 6.895
+    },
+    {
+      "camara": "C97 · Pretil desde la calle baja",
+      "x": -20.6,
+      "y": 71.35,
+      "z": 88.028,
+      "focal_mm": 17.0,
+      "sobre_suelo_m": 1.65,
+      "primer_impacto": "Ensayo · Fernan12_ensayo · Mampostería",
+      "distancia_optica_m": 5.693,
+      "primer_impacto_sin_terreno": "Ensayo · Fernan12_ensayo · Mampostería",
+      "distancia_sin_terreno_m": 5.693
+    },
+    {
+      "camara": "C98 · Encuentro desde la calle alta",
+      "x": -30.758,
+      "y": 74.075,
+      "z": 90.409,
+      "focal_mm": 22.5,
+      "sobre_suelo_m": 1.65,
+      "primer_impacto": "Rasante de ensayo · 2025 y MDT05",
+      "distancia_optica_m": 6.883,
+      "primer_impacto_sin_terreno": null,
+      "distancia_sin_terreno_m": null
+    },
+    {
+      "camara": "C99 · Hastial en Alfonso VI",
+      "x": 26.53,
+      "y": 71.29,
+      "z": 76.419,
+      "focal_mm": 19.450000762939453,
+      "sobre_suelo_m": 1.65,
+      "primer_impacto": "Ensayo · Alfonso_ensayo · Mampostería clara",
+      "distancia_optica_m": 11.165,
+      "primer_impacto_sin_terreno": "Ensayo · Alfonso_ensayo · Mampostería clara",
+      "distancia_sin_terreno_m": 11.165
     }
   ],
   "acabado_mamposteria": {
     "Ensayo · Castillo_ensayo · Mampostería": {
-      "mapa": "Caliza",
+      "mapa": "Torreones",
       "sha256": [
-        "bfbe4e5e63f3b13098e1f4578c4509038dac9b7aee8786fe1378783ebd13e365",
-        "1fff381ef696a6eb9cc291b3b01a855bba6c6ea661e986726b98430650f0791d"
+        "c231823b0f1ed6a86611cee8499fa4938c943efddf282f96b8b5968e6ebd78fa",
+        "e0848a032b10335c8f5c8618295f013f120f01fbc03d71fc35fef71e9b96e229"
       ],
       "multiplicador": 1.0,
-      "relieve_m": 0.054,
-      "periodo_m": 3
+      "relieve_m": 0.083,
+      "periodo_m": [
+        4,
+        4
+      ]
     },
     "Ensayo · Castillo_ensayo · Mampostería clara": {
       "mapa": "Enrasada",
@@ -1825,6 +2091,19 @@
       "multiplicador": 1.12,
       "relieve_m": 0.008,
       "periodo_m": 3
+    },
+    "Ensayo · Castillo_ensayo · Sillería": {
+      "mapa": "Regidor",
+      "sha256": [
+        "78d10fa1311cc48fcca360d0d76c6fac8b675fae39b845a4512177529fc99bea",
+        "a214a86d617dcd3e9d462bbf3e75b1a06c2fc43afe49dd32f6581100adfcc676"
+      ],
+      "multiplicador": 1.0,
+      "relieve_m": 0.035,
+      "periodo_m": [
+        9.9381,
+        10.53
+      ]
     },
     "Ensayo · Carcel_ensayo · Mampostería clara": {
       "mapa": "Enrasada",
@@ -1858,6 +2137,16 @@
         29.333333333333332,
         14.666666666666666
       ]
+    },
+    "Ensayo · Alfonso_ensayo · Mampostería clara": {
+      "mapa": "Enrasada",
+      "sha256": [
+        "172fda3b7234802562a2568fe8313caafe2fee8d7bc69b21c9ec4beb054fa795",
+        "85bd0f8f6af07be1921d5fa33cdc38d8f22112d22e4f190a82923303692613a8"
+      ],
+      "multiplicador": 1.12,
+      "relieve_m": 0.008,
+      "periodo_m": 3
     },
     "Ensayo · Encuentro_ensayo · Mampostería clara": {
       "mapa": "Enrasada",
@@ -1903,6 +2192,26 @@
       "periodo_m": 3
     },
     "Ensayo · Ladera_ensayo · Mampostería clara": {
+      "mapa": "Enrasada",
+      "sha256": [
+        "172fda3b7234802562a2568fe8313caafe2fee8d7bc69b21c9ec4beb054fa795",
+        "85bd0f8f6af07be1921d5fa33cdc38d8f22112d22e4f190a82923303692613a8"
+      ],
+      "multiplicador": 1.12,
+      "relieve_m": 0.008,
+      "periodo_m": 3
+    },
+    "Ensayo · Fernan12_ensayo · Mampostería": {
+      "mapa": "Caliza",
+      "sha256": [
+        "bfbe4e5e63f3b13098e1f4578c4509038dac9b7aee8786fe1378783ebd13e365",
+        "1fff381ef696a6eb9cc291b3b01a855bba6c6ea661e986726b98430650f0791d"
+      ],
+      "multiplicador": 1.0,
+      "relieve_m": 0.054,
+      "periodo_m": 3
+    },
+    "Ensayo · Curva_ensayo · Mampostería clara": {
       "mapa": "Enrasada",
       "sha256": [
         "172fda3b7234802562a2568fe8313caafe2fee8d7bc69b21c9ec4beb054fa795",
@@ -2030,7 +2339,7 @@
     },
     {
       "objeto": "Apariencia · ES01 · empedrado_irregular",
-      "vertices": 2912,
+      "vertices": 2993,
       "min_m": 0.003983,
       "max_m": 0.004013
     },
@@ -2065,6 +2374,37 @@
       "max_m": 0.004021
     }
   ],
+  "T02": {
+    "archivos": {
+      "Modulo.json": "7135c4ede538cb58ac32f2617325937fc475a23ed93290171c4c402209e9a866",
+      "Texturas.json": "4b6144e6717cad7d5b0a9f6f204f647420c3e8e140515cfe5ac9a6c4e399923d",
+      "Color.png": "e47076ccb65ad18162c7881f10304b307c1100c67f293e3ee5c02ef4464b9fad",
+      "Altura.png": "f4568d5409712d84caeb022a10cc847b9496da50fff38de71bdddc25f5c1f390",
+      "Rugosidad.png": "a990085df1c68f7309f030f77b5c8f1b3fbf7f6f382218d85c470152a71c8034"
+    },
+    "anchura_m": 24.0,
+    "fondo_m": 12.0,
+    "altura_m": 0.009,
+    "vertices": 761,
+    "triangulos": 1313,
+    "bucles_uv": 3939,
+    "error_uv_max_px": 6.79e-05,
+    "uv_min": [
+      0.0404738,
+      0.1164961
+    ],
+    "uv_max": [
+      0.9572323,
+      0.8916667
+    ],
+    "rgb": {
+      "Color": "sRGB",
+      "Rugosidad": "Non-Color",
+      "Altura": "Non-Color"
+    },
+    "malla_xy_m2": 138.615861,
+    "desarrollo_m2": 138.615861
+  },
   "calzadas": {
     "P02": {
       "tipo": "losa_clara",
@@ -2162,17 +2502,6 @@
       "mapas": [
         "34e41ccc8cb2e98c7a83a617e9dd0ad1d21ef0093f3e68fbb177e92b7f4ad723",
         "d31fe39c1cbcbad2044f0ff880e69c8820e5eee580de72896d40c6a1beb00a23"
-      ],
-      "banda": false
-    },
-    "T02": {
-      "tipo": "losa_clara",
-      "periodo_m": 3.25,
-      "error_uv_max_px": 0.0002654,
-      "bucles_uv": 3939,
-      "mapas": [
-        "5db002135eae5bc6c702c5c993ffbba72dec091bc587b599d3eab687eebd1547",
-        "e147987741f34411a1aefae6ab8aee081b6a4d3b5c038231c2462e071e9db58a"
       ],
       "banda": false
     },
@@ -2277,20 +2606,109 @@
     "vertices": 2456,
     "triangulos": 3930,
     "mapas": {
-      "color": "b383727484032ca61353b8d0af5ff1f4b1edd096a8ade5d2af7f0138ec2386aa",
-      "rugosidad": "b532c87fe55d7e1c579475e922ee9a13f256d03c4b0d9299f5a33a09a37ff602",
-      "altura": "87dea5ca1da404bf02903ba748386dc80770926d63f60d8522bc3f72422c629a"
+      "color": "794862d9ef4ca0260b4459844c741239ecbc4dee28096fee644f8a486b5cbe02",
+      "rugosidad": "345d2b91d357696982227020122b0d77538c4dba48c19e925dc82076b1a9561a",
+      "altura": "fc49933344091bd76ddc6dc07f93fc7ec02d05749ca7bef0ec38dbaa4fe633d0"
     },
     "sha256": {
       "BA01.json": "8502fca4fd8db68122dc5c27708b97735f362d201c44d82e616665c5f1a33cdf",
-      "Texturas.json": "80a93c3db0ee29c97b7899db121fdaaab93f57abfa51e0ccec9627a4d1a42956",
+      "Texturas.json": "d375470b2fce1faa463d7db763bd0d30b3e00e90189e125cc1e5eaccb63bfbe7",
       "mezcla.js": "ff6ca860d4a7ab16f30a2d379b9e73a1c488c080fd50a81a7834f357e751cbcb"
     },
-    "error_uv_max_px": 0.0009673,
+    "error_uv_max_px": 0.0019287,
     "error_rgba_max": 2.98e-08,
     "desvanecer_m": 0.58,
     "vertices_mezcla": 382,
-    "altura_m": 0.0036
+    "altura_m": 0.0064,
+    "desarrollo": {
+      "periodo_m": 2.16,
+      "estaciones": 82,
+      "origen_uv": [
+        0.0,
+        0.0
+      ],
+      "limites_sd_m": [
+        [
+          -0.06511236,
+          -4.32817795
+        ],
+        [
+          80.99990936,
+          3.76367088
+        ]
+      ],
+      "vertices": 2456,
+      "triangulos": 3930,
+      "error_inverso_m": [
+        0.0,
+        1e-08,
+        6.5e-07,
+        3.88e-06,
+        4.68e-06
+      ],
+      "error_centro_m": [
+        4.05e-06,
+        0.0001961,
+        0.00274169
+      ],
+      "error_centro_max_m": 0.00371077,
+      "planta_m2": 368.50000581,
+      "desarrollo_m2": 364.65925715,
+      "caras_invertidas": 0,
+      "superficie_invertida_m2": 0.0,
+      "cociente_uv_planta": [
+        0.88505696,
+        0.9971617,
+        1.04934223
+      ],
+      "estiramiento_maximo": [
+        0.99588058,
+        1.00051956,
+        1.04902216
+      ],
+      "estiramiento_minimo": [
+        0.88333022,
+        0.99659076,
+        1.0015917
+      ],
+      "relacion_maxima": [
+        1.00052628,
+        1.00949429,
+        1.13252387
+      ],
+      "por_lado": {
+        "izquierda": {
+          "triangulos": 2084,
+          "planta_m2": 198.3898153,
+          "longitudinal": [
+            0.87763474,
+            0.99319865,
+            1.03403712
+          ],
+          "transversal": [
+            0.99504388,
+            1.00000065,
+            1.00500586
+          ]
+        },
+        "derecha": {
+          "triangulos": 1846,
+          "planta_m2": 170.11019051,
+          "longitudinal": [
+            0.90514851,
+            1.0025893,
+            1.05541259
+          ],
+          "transversal": [
+            0.99530761,
+            1.00000074,
+            1.00479003
+          ]
+        }
+      },
+      "lectura": "El error de vuelta en los vértices muestra mínimo, P01, P50, P99 y máximo. Las demás ternas dan P01, P50 y P99 por área de planta. En el centro se mide el error de volver al plano desde la interpolación lineal de UV de cada cara. Una razón mayor de uno indica más metros gráficos por metro horizontal. Las normales apuntan a la derecha de la progresiva al desarrollar el ancho del paño."
+    },
+    "sha256_hiladas": "23b32cc63214af426b81641eff9208d6c45ffa65e41290148c364c3591c77e41"
   },
   "BA02": {
     "vertices": 385,

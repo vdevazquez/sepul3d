@@ -1,0 +1,223 @@
+{
+ "frecuencia": 30,
+ "muestras": 847,
+ "gestos": [
+  {
+   "viaje": 1,
+   "accion": "cargar",
+   "cuadro_inicial": 0,
+   "fin_exclusivo": 215,
+   "muestras": 215,
+   "tiempos_s": {
+    "toma": 0.53,
+    "salida": 1.36,
+    "llegada": 5.682640293599137,
+    "deja": 6.512640293599137
+   },
+   "toma": {
+    "cuadro": 16,
+    "espalda_grados": 46.5,
+    "pelvis_mm": 705,
+    "saco_mm": 635.4,
+    "codo_derecho_grados": 146.9
+   },
+   "pelvis_minima": {
+    "cuadro": 21,
+    "espalda_grados": 43.3,
+    "pelvis_mm": 689.8,
+    "saco_mm": 711.3,
+    "codo_derecho_grados": 149.6
+   },
+   "saco_mas_alto_al_tomar": {
+    "cuadro": 30,
+    "espalda_grados": 22.5,
+    "pelvis_mm": 754.6,
+    "saco_mm": 906.1,
+    "codo_derecho_grados": 127.8
+   },
+   "alzada_previa_mm": 75.9,
+   "contactos": 17,
+   "contactos_con_avance": 12,
+   "contactos_por_segundo_con_avance": 3.882,
+   "inclinacion_al_caminar_grados": [
+    5.1,
+    5.1
+   ],
+   "partida": "5eea9e37380bea828259e18d82a61c6d43b4413f900ebccccfa8949eb4c88c26",
+   "duracion_s": 7.14264,
+   "alzada_2_mm": {
+    "cuadro": 17,
+    "espalda_grados": 46.3,
+    "pelvis_mm": 703.4,
+    "saco_mm": 639.4,
+    "codo_derecho_grados": 147.4
+   },
+   "pelvis_recuperada_al_alzar_mm": 13.6,
+   "cuadros_entre_pelvis_minima_y_alzada": -4
+  },
+  {
+   "viaje": 1,
+   "accion": "descargar",
+   "cuadro_inicial": 0,
+   "fin_exclusivo": 242,
+   "muestras": 242,
+   "tiempos_s": {
+    "toma": 0.53,
+    "salida": 1.36,
+    "llegada": 6.599593023060902,
+    "deja": 7.429593023060902
+   },
+   "toma": {
+    "cuadro": 16,
+    "espalda_grados": 10,
+    "pelvis_mm": 827,
+    "saco_mm": 972.1,
+    "codo_derecho_grados": 107.9
+   },
+   "pelvis_minima": {
+    "cuadro": 23,
+    "espalda_grados": 10.6,
+    "pelvis_mm": 791.5,
+    "saco_mm": 1063.8,
+    "codo_derecho_grados": 127.6
+   },
+   "saco_mas_alto_al_tomar": {
+    "cuadro": 26,
+    "espalda_grados": 9.5,
+    "pelvis_mm": 796.2,
+    "saco_mm": 1088.9,
+    "codo_derecho_grados": 122.9
+   },
+   "alzada_previa_mm": 91.7,
+   "contactos": 20,
+   "contactos_con_avance": 16,
+   "contactos_por_segundo_con_avance": 3.736,
+   "inclinacion_al_caminar_grados": [
+    5.1,
+    5.1
+   ],
+   "partida": "a934e0ef32c9b329e6845d31fa9cf3dbd014d20315658ca3c9ff7cb3c35362ac",
+   "duracion_s": 8.05959,
+   "alzada_2_mm": {
+    "cuadro": 17,
+    "espalda_grados": 10,
+    "pelvis_mm": 824.7,
+    "saco_mm": 977.8,
+    "codo_derecho_grados": 109.3
+   },
+   "pelvis_recuperada_al_alzar_mm": 33.2,
+   "cuadros_entre_pelvis_minima_y_alzada": -6
+  },
+  {
+   "viaje": 2,
+   "accion": "cargar",
+   "cuadro_inicial": 0,
+   "fin_exclusivo": 162,
+   "muestras": 162,
+   "tiempos_s": {
+    "toma": 0.53,
+    "salida": 1.36,
+    "llegada": 3.9326081457859035,
+    "deja": 4.7626081457859035
+   },
+   "toma": {
+    "cuadro": 16,
+    "espalda_grados": 46.5,
+    "pelvis_mm": 705,
+    "saco_mm": 652.6,
+    "codo_derecho_grados": 149.3
+   },
+   "pelvis_minima": {
+    "cuadro": 21,
+    "espalda_grados": 43.3,
+    "pelvis_mm": 689.8,
+    "saco_mm": 726.6,
+    "codo_derecho_grados": 149.6
+   },
+   "saco_mas_alto_al_tomar": {
+    "cuadro": 30,
+    "espalda_grados": 22.5,
+    "pelvis_mm": 754.6,
+    "saco_mm": 913,
+    "codo_derecho_grados": 128
+   },
+   "alzada_previa_mm": 74.0,
+   "contactos": 10,
+   "contactos_con_avance": 5,
+   "contactos_por_segundo_con_avance": 3.738,
+   "inclinacion_al_caminar_grados": [
+    5.1,
+    5.1
+   ],
+   "partida": "ee268f3f5f2cffdffc1e99c117f6db2758a42be2692ce58f350e257c9495cee3",
+   "duracion_s": 5.39261,
+   "alzada_2_mm": {
+    "cuadro": 17,
+    "espalda_grados": 46.3,
+    "pelvis_mm": 703.4,
+    "saco_mm": 656.5,
+    "codo_derecho_grados": 149.9
+   },
+   "pelvis_recuperada_al_alzar_mm": 13.6,
+   "cuadros_entre_pelvis_minima_y_alzada": -4
+  },
+  {
+   "viaje": 2,
+   "accion": "descargar",
+   "cuadro_inicial": 0,
+   "fin_exclusivo": 228,
+   "muestras": 228,
+   "tiempos_s": {
+    "toma": 0.53,
+    "salida": 1.36,
+    "llegada": 6.125595827918191,
+    "deja": 6.955595827918191
+   },
+   "toma": {
+    "cuadro": 16,
+    "espalda_grados": 10,
+    "pelvis_mm": 827,
+    "saco_mm": 984,
+    "codo_derecho_grados": 99.5
+   },
+   "pelvis_minima": {
+    "cuadro": 23,
+    "espalda_grados": 10.6,
+    "pelvis_mm": 791.5,
+    "saco_mm": 1072.2,
+    "codo_derecho_grados": 118.9
+   },
+   "saco_mas_alto_al_tomar": {
+    "cuadro": 26,
+    "espalda_grados": 9.5,
+    "pelvis_mm": 796.2,
+    "saco_mm": 1095.2,
+    "codo_derecho_grados": 116.6
+   },
+   "alzada_previa_mm": 88.2,
+   "contactos": 20,
+   "contactos_con_avance": 14,
+   "contactos_por_segundo_con_avance": 4.199,
+   "inclinacion_al_caminar_grados": [
+    5.1,
+    5.1
+   ],
+   "partida": "8b1fc50e0e5290cefed212a91e042c92393a749e6177375803fc4a88f7f9baa6",
+   "duracion_s": 7.5856,
+   "alzada_2_mm": {
+    "cuadro": 17,
+    "espalda_grados": 10,
+    "pelvis_mm": 824.7,
+    "saco_mm": 989.4,
+    "codo_derecho_grados": 100.9
+   },
+   "pelvis_recuperada_al_alzar_mm": 33.2,
+   "cuadros_entre_pelvis_minima_y_alzada": -6
+  }
+ ],
+ "origen": "inicio de cada gesto",
+ "fuentes": {
+  "porte": "487874318368cd224d3cd5f769c50e16f7d71037fe7f01d46a1923f9c8fa4dcd",
+  "figuras": "0b5ea78a0da9df70b027ca3bc926200bf8753b43a1e37cbc98538f690314891c"
+ }
+}

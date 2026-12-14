@@ -1,5 +1,7 @@
 # Rendimiento del quinto hito
 
+Las mediciones de la [visita libre](Villa.md) se registran aparte. Esta página conserva las del [quinto hito](https://github.com/vdevazquez/sepul3d/tree/74e47cbfce227f9ff6b97aae701e9efa92e003ba).
+
 **En este servidor la presentación interactiva queda por debajo de 30 fps.** En la prueba web pesan especialmente los píxeles que dibuja el procesador. El controlador de movimiento trabaja a 60 Hz de simulación. En un cuadro lento puede tener que calcular varios pasos y el juego limita a 0,24 s el avance de una iteración de pantalla. En una máquina muy lenta, una marcha de 107,45 s simulados puede durar bastante más.
 
 ## Medición sin capturas

@@ -1,6 +1,7 @@
 // Doble portátil de Canvas y de colecciones. diario.py inserta los dos cuerpos
 // C++ de la interfaz de juego. Las métricas generadas son hipótesis de prueba.
 #include "Nucleo/Lectura.h"
+#include "Nucleo/Voces.h"
 #include <vector>
 #include <cmath>
 #include <algorithm>
@@ -56,6 +57,7 @@ struct FLinearColor
 {
     float R,G,B,A;
 };
+constexpr FLinearColor Alerta{1,0,0,1};
 constexpr FLinearColor Oro{1,0,0,1},Gris{0,1,0,1},Marfil{0,0,1,1},Claro{1,1,1,1};
 struct UFont {};
 struct UMotor
@@ -67,11 +69,37 @@ const auto GEngine=&Motor;
 const std::pair<std::wstring,std::wstring> Controles[]={
 /* TECLAS */
 };
+struct FCliente{FString Nombre,Oficio,Rasgo;};
+struct FReplica{FString Saludo,Pregunta,Respuesta;};
+const FCliente Clientes[]={/* CLIENTES */};
+const FReplica Replicas[]={/* REPLICAS */};
+struct ACalle
+{
+    const FCliente& ClienteEn(int I) const {assert(I>=0 && I<7);return Clientes[I];}
+    const FReplica& ReplicaEn(int I) const {assert(I>=0 && I<21);return Replicas[I];}
+    FString Nombre(int) const {assert(false);return {};}
+    FString Tarea(Sep::Estado,int) const {assert(false);return {};}
+    FString Texto(Sep::Estado,int) const {assert(false);return {};}
+};
 struct AElvira
 {
+    int Dialogo=-1,DialogoFila=-1,LineaFila=-1,VecinosCerca=2,Indice=0;
+    bool bConfirmacion=false;
+    TArray<int> Opciones;
+    FString Respuesta;
+    bool PuedeGuardar() const {return true;}
+    FString TituloAccion(int) const {assert(false);return {};}
     SepLectura::Indice LecturaDiario;
     bool bLecturaConMando=false;
     Sep::Estado Estado;
+    SepLectura::Entorno Zona;
+    bool Oido=false;
+    bool RecuerdosFila(TArray<FString>& Dichos) const
+    {
+        if (Oido) Dichos.Add(L"Beltrán · «Siempre tengo pan que compartir.»");
+        return Oido;
+    }
+    SepLectura::Entorno ContextoDiario() const {return Zona;}
     AElvira* GetPawn(){return this;}
     const Sep::Estado& Caso() const {return Estado;}
     void ResolverTeclas(FString& S) const
@@ -126,6 +154,7 @@ struct AInterfaz
     }
     float Escribir(const FString&,float,float,float,FLinearColor,float=1,bool=true,TArray<FString>* =nullptr);
     void Cuaderno(AElvira&);
+    void Dialogar(const AElvira&,const ACalle&);
     bool MemoriaVisible(const TCHAR* Frase) const
     {
         FString Memoria;
@@ -176,8 +205,125 @@ static int ProbarCursores()
     }
     return Casos;
 }
+static int ProbarConsejos()
+{
+    using namespace SepLectura;
+    AElvira P;
+    auto& E=P.Estado;
+    E.Resolucion=Sep::Final::Silencio;
+    E.Hechos=Sep::Bit(Sep::Hecho::Reparar);
+    E.Sacos={Sep::Ubicacion::Mula,Sep::Ubicacion::Mula};
+    E.Dia=2;E.DeudaElvira=1;E.DeudaMartin=0;
+    int N=0;
+    for (const double Distancia:{1049.999,1050.,1050.001})
+    for (const bool Vista:{true,false})
+    for (const bool EnPuesto:{true,false})
+    for (const bool ConMula:{true,false})
+    for (const int Minuto:{509,510,659,660})
+    for (const bool Oido:{true,false})
+    {
+        P.Oido=Oido;
+        E.Minuto=Minuto;
+        P.Zona=Situar(Distancia,Vista,EnPuesto,ConMula);
+        AInterfaz HUD;
+        HUD.PlayerOwner=&P;
+        HUD.Dibujar();
+        auto& I=P.LecturaDiario;
+        I.Ir(2);HUD.Dibujar();
+        std::wstring Texto;
+        do
+        {
+            for (const auto& X:HUD.Letras) Texto+=std::wstring(X.Texto)+L" ";
+            if (I.Ultimo()==I.Total) break;
+            I.Pagina(1);HUD.Dibujar();
+        } while (true);
+        const bool Frente=EnPuesto || (Vista&&Distancia<=1050.);
+        const bool Abierto=Minuto>=510 && Minuto<660;
+        auto Contiene=[&](const wchar_t* T){return Texto.find(T)!=std::wstring::npos;};
+        assert(Contiene(L"Escuchar a los vecinos del Trigo.")==(!Oido && Abierto && Frente));
+        assert(Contiene(L"Volver a la Plaza del Trigo y escuchar a los vecinos.")==(!Oido && Abierto && !Frente));
+        assert(Contiene(L"El puesto de Inés abre a las 08:30.")==(!Oido && !Abierto));
+        assert(Contiene(L"Llevar la mula al puesto del Trigo y entregar la carga.")==!EnPuesto);
+        assert(Contiene(L"Acercar la mula al puesto para entregar la carga.")==(EnPuesto && !ConMula));
+        assert(Contiene(L"Entregar la carga aquí, en el puesto de Inés.")==(EnPuesto && ConMula));
+        ++N;
+    }
+    return N;
+}
+static int ProbarCostados()
+{
+    using U=Sep::Ubicacion;
+    int N=0;
+    for (const bool Tarde:{false,true})
+    for (const bool Ayuda:{true,false})
+    for (const auto Uno:{U::Corral,U::Mula,U::Horno})
+    for (const auto Dos:{U::Corral,U::Mula,U::Horno})
+    {
+        AElvira P;
+        auto& E=P.Estado;
+        E.Pacto=!Tarde;
+        E.Ayudante=Ayuda;
+        E.Dia=Tarde ? 2 : 1;
+        E.DeudaElvira=1;
+        E.DeudaMartin=0;
+        if (Tarde) { E.Resolucion=Sep::Final::Silencio; E.Hechos=Sep::Bit(Sep::Hecho::Reparar); }
+        else if (Uno==U::Horno && Dos==U::Horno) E.Resolucion=Sep::Final::Privada;
+        E.Sacos={Uno,Dos};
+        AInterfaz HUD;
+        HUD.PlayerOwner=&P;
+        HUD.Dibujar();
+        auto& I=P.LecturaDiario;
+        I.Ir(2);
+        std::wstring Texto;
+        for (;;)
+        {
+            HUD.Dibujar();
+            for (const auto& X:HUD.Letras) Texto+=std::wstring(X.Texto)+L" ";
+            if (I.Ultimo()==I.Total) break;
+            I.Pagina(1);
+        }
+        auto Contiene=[&](const wchar_t* T){return Texto.find(T)!=std::wstring::npos;};
+        assert(Contiene(L"Cargar los sacos en el corral del Azogue.")==(Uno==U::Corral && Dos==U::Corral));
+        assert(Contiene(L"Cargar el saco de la izquierda")==(Uno==U::Corral && Dos!=U::Corral));
+        assert(Contiene(L"Cargar el saco de la derecha")==(Uno!=U::Corral && Dos==U::Corral));
+        assert(Contiene(L"pedir ayuda.")==(!Ayuda && E.Cantidad(U::Horno)<2));
+        ++N;
+    }
+    return N;
+}
+
+static void ProbarCola()
+{
+    ACalle Calle;
+    int Casos=0;
+    for (int I=0;I<21;++I)
+    for (const auto& [W,H]:{std::pair<int,int>{360,800},{320,330},{640,360},{1024,768},{1280,720},{1920,1080},{3440,1440}})
+    for (const float Base:{12.f,16.f,20.f,24.f})
+    for (const float Tam:{1.f,1.2f,1.4f})
+    for (const bool Leida:{true,false})
+    {
+        AElvira P;
+        P.LineaFila=I;
+        P.DialogoFila=SepVoces::Persona(I);
+        if(Leida) P.Respuesta=Calle.ReplicaEn(I).Respuesta;
+        AInterfaz HUD;
+        HUD.PlayerOwner=&P;HUD.W=float(W);HUD.H=float(H);HUD.Base=Base;
+        HUD.U=std::max(.25f,std::min(W/1280.f,H/720.f));
+        HUD.FactorTexto=Tam;
+        HUD.Dialogar(P,Calle);
+        std::wstring Texto;
+        for(const auto& R:HUD.Letras) Texto+=std::wstring(R.Texto)+L" ";
+        const auto& Frases=Calle.ReplicaEn(I);
+        assert(Texto.find(Calle.ClienteEn(P.DialogoFila).Nombre)!=std::wstring::npos);
+        assert(Texto.find(Leida ? Frases.Respuesta : Frases.Saludo)!=std::wstring::npos);
+        if(!Leida) assert(Texto.find(Frases.Pregunta)!=std::wstring::npos);
+        ++Casos;
+    }
+    std::cout<<"134 OK  Fila del pan · "<<Casos<<" paneles de saludo, pregunta o respuesta en el doble de Canvas. Siete formatos y tres tamaños de letra.\n";
+}
 int main()
 {
+    ProbarCola();
     using namespace SepLectura;
     using F=Sep::Final;
     using H=Sep::Hecho;
@@ -241,5 +387,5 @@ int main()
     }
     std::cout<<"115 OK  Diario en doble de Canvas · "<<Casos<<" composiciones, "<<ApartadosProbados
              <<" selecciones de apartado, hasta "<<MaxLineas<<" líneas y "<<ProbarCursores()
-             <<" combinaciones de página. Once estados, sin motor ni fuentes del editor.\n";
+             <<" combinaciones de página y "<<ProbarConsejos()<<" consejos por lugar y hora, "<<ProbarCostados()<<" repartos entre carro, mula y horno. Once estados, sin motor ni fuentes del editor.\n";
 }

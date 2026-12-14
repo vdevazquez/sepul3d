@@ -1,0 +1,58 @@
+{
+  "vuelo": "391f62540a3eba3731b2f685cb028e4a25543feecc43b33e7027baffffaf0512",
+  "datos": "c6bcb3f5307e03c63dae8e3c3545a2487bf84fb575d7f7f2703dc8d8b5025cc4",
+  "modulo": "bc6309c3e30e8d83e3e290b57c6db9f2729926f12083ccd4ed26971d8eff3020",
+  "nombres": [
+    "Estudio · vegetación del cierre",
+    "Ladera · siete sectores de copa"
+  ],
+  "copas": 12,
+  "cambios": [
+    {
+      "vehiculos": true,
+      "vegetacion": false,
+      "copas_2023": false,
+      "ramaje_2025": false
+    },
+    {
+      "vehiculos": false,
+      "vegetacion": true,
+      "copas_2023": true,
+      "ramaje_2025": true
+    },
+    {
+      "vehiculos": true,
+      "vegetacion": true,
+      "copas_2023": true,
+      "ramaje_2025": true
+    },
+    {
+      "vehiculos": false,
+      "vegetacion": false,
+      "copas_2023": false,
+      "ramaje_2025": false
+    }
+  ],
+  "niveles": [
+    {
+      "distancia_m": 0,
+      "ramillas": 5740,
+      "sombra": 1916,
+      "triangulos": 59764
+    },
+    {
+      "distancia_m": 26,
+      "ramillas": 2815,
+      "sombra": 933,
+      "triangulos": 36364
+    },
+    {
+      "distancia_m": 53,
+      "ramillas": 1673,
+      "sombra": 560,
+      "triangulos": 27228
+    }
+  ],
+  "margen": "dbd8ad3c9767a36fd407bad5d905019dde36e8e0fd06c2999adb1b3dfd3c631b",
+  "prismas": 43
+}

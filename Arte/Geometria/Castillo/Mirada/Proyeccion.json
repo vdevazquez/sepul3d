@@ -1,0 +1,2029 @@
+{
+ "archivos": {
+  "glb": "9c926dcf2110e9f785a242827404c812ed8234838b48b14817bbc726d9a1f93a",
+  "camaras": "8cbf8ba7f32d5649f9c6b43c5bc6d12d9e9a60a186d388fcf036339f139e96d2",
+  "ojos": "f69274cdeb06d7a76db1b5095f63c9c8bfbe2b5c48ad3380c19df122ef48bf11"
+ },
+ "metrica": "Píxeles sobre copias de 960 px de ancho. El desplazamiento es modelo menos observación, positivo a la derecha y hacia abajo. Los agregados excluyen el reloj de referencia y el nido cambiante.",
+ "referencias": [
+  "Benjamín Núñez González, 02/07/2016, CC BY-SA 4.0",
+  "Jose Luis Cernadas Iglesias, 01/04/2018, CC BY 2.0",
+  "Jl FilpoC, 18/02/2025, CC BY-SA 4.0"
+ ],
+ "control_xyz_local": {
+  "punta_cruz": [
+   43.00667190551758,
+   -17.851062774658203,
+   103.77100372314453
+  ],
+  "centro_cruz": [
+   43.00666809082031,
+   -17.851062774658203,
+   103.33499908447266
+  ],
+  "arco": [
+   43.29850769042969,
+   -18.02550506591797,
+   100.77899932861328
+  ],
+  "perfil_izquierdo": [
+   42.807228088378906,
+   -18.886390686035156,
+   101.8030014038086
+  ],
+  "campana_alta": [
+   43.00667190551758,
+   -17.851062774658203,
+   99.40499877929688
+  ],
+  "campana_baja": [
+   43.00667190551758,
+   -17.851062774658203,
+   98.13600158691406
+  ],
+  "reloj": [
+   49.18408203125,
+   -15.443643569946289,
+   88.85299682617188
+  ]
+ },
+ "mediciones": {
+  "2016": {
+   "altura_añadida_m": 0.568096170000004,
+   "fijar_reloj_giro_rad": [
+    -0.0006356260224371635,
+    -0.01952741246820433
+   ],
+   "lecturas": {
+    "foto": {
+     "ancho": 960,
+     "alto": 720,
+     "pose": [
+      73.726662595,
+      -25.825662841,
+      80.47643508,
+      1.179415656,
+      0.248824693,
+      0.02997576,
+      675.891733712,
+      22.788855938,
+      15.875113212
+     ],
+     "yaw_visor_rad": -1.179415656,
+     "pitch_visor_rad": -0.248824693,
+     "fov_vertical_centrada_grados": 56.082179467229416,
+     "marcas": {
+      "punta_cruz": {
+       "xy_uv": [
+        408.5557,
+        101.2345
+       ],
+       "observada": [
+        406,
+        111
+       ],
+       "incertidumbre_lectura_px": 2,
+       "desplazamiento": [
+        2.5557,
+        -9.7655
+       ],
+       "distancia": 10.0944
+      },
+      "centro_cruz": {
+       "xy_uv": [
+        408.5202,
+        108.333
+       ],
+       "observada": [
+        406,
+        117
+       ],
+       "incertidumbre_lectura_px": 2,
+       "desplazamiento": [
+        2.5202,
+        -8.667
+       ],
+       "distancia": 9.0259
+      },
+      "arco": {
+       "xy_uv": [
+        406.4688,
+        147.1535
+       ],
+       "observada": [
+        406,
+        165
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        0.4688,
+        -17.8465
+       ],
+       "distancia": 17.8526
+      },
+      "perfil_izquierdo": {
+       "xy_uv": [
+        388.1564,
+        131.7518
+       ],
+       "observada": [
+        391,
+        142
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        -2.8436,
+        -10.2482
+       ],
+       "distancia": 10.6354
+      },
+      "campana_alta": {
+       "xy_uv": [
+        408.1902,
+        174.2761
+       ],
+       "observada": [
+        407,
+        178
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        1.1902,
+        -3.7239
+       ],
+       "distancia": 3.9095
+      },
+      "campana_baja": {
+       "xy_uv": [
+        408.0797,
+        196.3524
+       ],
+       "observada": [
+        407,
+        197
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        1.0797,
+        -0.6476
+       ],
+       "distancia": 1.259
+      },
+      "reloj": {
+       "xy_uv": [
+        502.393,
+        338.082
+       ],
+       "observada": [
+        503,
+        336
+       ],
+       "incertidumbre_lectura_px": 2,
+       "desplazamiento": [
+        -0.607,
+        2.082
+       ],
+       "distancia": 2.1686
+      },
+      "nido": {
+       "xy_uv": [
+        418.927,
+        117.0573
+       ],
+       "observada": [
+        416,
+        127
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        2.927,
+        -9.9427
+       ],
+       "distancia": 10.3646
+      }
+     },
+     "error_agregado_px": [
+      1.259,
+      9.5602,
+      16.0483,
+      17.8526
+     ],
+     "nido_caja_uv": [
+      [
+       404.9581,
+       117.0573
+      ],
+      [
+       435.604,
+       141.6425
+      ]
+     ],
+     "fabrica_caja_uv": [
+      [
+       378.5313,
+       127.4273
+      ],
+      [
+       437.8338,
+       166.5086
+      ]
+     ],
+     "cruz_caja_uv": [
+      [
+       400.9395,
+       100.8744
+      ],
+      [
+       416.1122,
+       133.4191
+      ]
+     ]
+    },
+    "elevar": {
+     "ancho": 960,
+     "alto": 720,
+     "pose": [
+      73.726662595,
+      -25.825662841,
+      81.04453125,
+      1.179415656,
+      0.248824693,
+      0.02997576,
+      675.891733712,
+      22.788855938,
+      15.875113212
+     ],
+     "yaw_visor_rad": -1.179415656,
+     "pitch_visor_rad": -0.248824693,
+     "fov_vertical_centrada_grados": 56.082179467229416,
+     "marcas": {
+      "punta_cruz": {
+       "xy_uv": [
+        408.5094,
+        110.4919
+       ],
+       "observada": [
+        406,
+        111
+       ],
+       "incertidumbre_lectura_px": 2,
+       "desplazamiento": [
+        2.5094,
+        -0.5081
+       ],
+       "distancia": 2.5603
+      },
+      "centro_cruz": {
+       "xy_uv": [
+        408.4735,
+        117.6458
+       ],
+       "observada": [
+        406,
+        117
+       ],
+       "incertidumbre_lectura_px": 2,
+       "desplazamiento": [
+        2.4735,
+        0.6458
+       ],
+       "distancia": 2.5565
+      },
+      "arco": {
+       "xy_uv": [
+        406.4127,
+        156.876
+       ],
+       "observada": [
+        406,
+        165
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        0.4127,
+        -8.124
+       ],
+       "distancia": 8.1345
+      },
+      "perfil_izquierdo": {
+       "xy_uv": [
+        388.0285,
+        141.3124
+       ],
+       "observada": [
+        391,
+        142
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        -2.9715,
+        -0.6876
+       ],
+       "distancia": 3.0501
+      },
+      "campana_alta": {
+       "xy_uv": [
+        408.1409,
+        184.1103
+       ],
+       "observada": [
+        407,
+        178
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        1.1409,
+        6.1103
+       ],
+       "distancia": 6.2159
+      },
+      "campana_baja": {
+       "xy_uv": [
+        408.0296,
+        206.3644
+       ],
+       "observada": [
+        407,
+        197
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        1.0296,
+        9.3644
+       ],
+       "distancia": 9.4209
+      },
+      "reloj": {
+       "xy_uv": [
+        502.8057,
+        351.296
+       ],
+       "observada": [
+        503,
+        336
+       ],
+       "incertidumbre_lectura_px": 2,
+       "desplazamiento": [
+        -0.1943,
+        15.296
+       ],
+       "distancia": 15.2973
+      },
+      "nido": {
+       "xy_uv": [
+        418.9207,
+        126.669
+       ],
+       "observada": [
+        416,
+        127
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        2.9207,
+        -0.331
+       ],
+       "distancia": 2.9394
+      }
+     },
+     "error_agregado_px": [
+      2.5565,
+      4.633,
+      9.0993,
+      9.4209
+     ],
+     "nido_caja_uv": [
+      [
+       404.8971,
+       126.669
+      ],
+      [
+       435.6634,
+       151.169
+      ]
+     ],
+     "fabrica_caja_uv": [
+      [
+       378.3646,
+       137.0436
+      ],
+      [
+       437.9019,
+       176.1481
+      ]
+     ],
+     "cruz_caja_uv": [
+      [
+       400.8634,
+       110.1378
+      ],
+      [
+       416.0951,
+       142.9196
+      ]
+     ]
+    },
+    "ocular": {
+     "ancho": 960,
+     "alto": 720,
+     "pose": [
+      73.726662595,
+      -25.825662841,
+      81.04453125,
+      1.1787800299775628,
+      0.22929728053179568,
+      0.02997576,
+      675.891733712,
+      22.788855938,
+      15.875113212
+     ],
+     "yaw_visor_rad": -1.1787800299775628,
+     "pitch_visor_rad": -0.22929728053179568,
+     "fov_vertical_centrada_grados": 56.082179467229416,
+     "marcas": {
+      "punta_cruz": {
+       "xy_uv": [
+        407.3775,
+        95.1159
+       ],
+       "observada": [
+        406,
+        111
+       ],
+       "incertidumbre_lectura_px": 2,
+       "desplazamiento": [
+        1.3775,
+        -15.8841
+       ],
+       "distancia": 15.9437
+      },
+      "centro_cruz": {
+       "xy_uv": [
+        407.3601,
+        102.3826
+       ],
+       "observada": [
+        406,
+        117
+       ],
+       "incertidumbre_lectura_px": 2,
+       "desplazamiento": [
+        1.3601,
+        -14.6174
+       ],
+       "distancia": 14.6806
+      },
+      "arco": {
+       "xy_uv": [
+        405.388,
+        142.1768
+       ],
+       "observada": [
+        406,
+        165
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        -0.612,
+        -22.8232
+       ],
+       "distancia": 22.8315
+      },
+      "perfil_izquierdo": {
+       "xy_uv": [
+        386.8297,
+        126.3931
+       ],
+       "observada": [
+        391,
+        142
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        -4.1703,
+        -15.6069
+       ],
+       "distancia": 16.1545
+      },
+      "campana_alta": {
+       "xy_uv": [
+        407.1992,
+        169.7504
+       ],
+       "observada": [
+        407,
+        178
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        0.1992,
+        -8.2496
+       ],
+       "distancia": 8.252
+      },
+      "campana_baja": {
+       "xy_uv": [
+        407.1455,
+        192.249
+       ],
+       "observada": [
+        407,
+        197
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        0.1455,
+        -4.751
+       ],
+       "distancia": 4.7532
+      },
+      "reloj": {
+       "xy_uv": [
+        502.393,
+        338.082
+       ],
+       "observada": [
+        503,
+        336
+       ],
+       "incertidumbre_lectura_px": 2,
+       "desplazamiento": [
+        -0.607,
+        2.082
+       ],
+       "distancia": 2.1686
+      },
+      "nido": {
+       "xy_uv": [
+        417.9117,
+        111.5456
+       ],
+       "observada": [
+        416,
+        127
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        1.9117,
+        -15.4544
+       ],
+       "distancia": 15.5722
+      }
+     },
+     "error_agregado_px": [
+      4.7532,
+      15.3122,
+      21.1622,
+      22.8315
+     ],
+     "nido_caja_uv": [
+      [
+       403.8137,
+       111.5456
+      ],
+      [
+       434.81,
+       136.3955
+      ]
+     ],
+     "fabrica_caja_uv": [
+      [
+       377.1341,
+       122.0772
+      ],
+      [
+       437.0845,
+       161.6904
+      ]
+     ],
+     "cruz_caja_uv": [
+      [
+       399.6917,
+       94.7563
+      ],
+      [
+       415.0402,
+       128.0305
+      ]
+     ]
+    },
+    "giro": {
+     "ancho": 960,
+     "alto": 540,
+     "pose": [
+      73.726662595,
+      -25.825662841,
+      81.04453125,
+      1.2354362362461109,
+      0.27104535039445654,
+      0.0,
+      507.79614564350965,
+      0.0,
+      0.0
+     ],
+     "yaw_visor_rad": -1.2354362362461109,
+     "pitch_visor_rad": -0.27104535039445654,
+     "fov_vertical_centrada_grados": 56.0,
+     "marcas": {
+      "punta_cruz": {
+       "xy_uv": [
+        444.17,
+        83.5178
+       ]
+      },
+      "centro_cruz": {
+       "xy_uv": [
+        444.0552,
+        88.7735
+       ]
+      },
+      "arco": {
+       "xy_uv": [
+        442.0517,
+        117.6413
+       ]
+      },
+      "perfil_izquierdo": {
+       "xy_uv": [
+        428.7359,
+        106.2683
+       ]
+      },
+      "campana_alta": {
+       "xy_uv": [
+        442.9866,
+        137.7108
+       ]
+      },
+      "campana_baja": {
+       "xy_uv": [
+        442.6279,
+        154.1402
+       ]
+      },
+      "reloj": {
+       "xy_uv": [
+        511.6359,
+        262.6038
+       ]
+      },
+      "nido": {
+       "xy_uv": [
+        451.6693,
+        95.3797
+       ]
+      }
+     },
+     "nido_caja_uv": [
+      [
+       441.1581,
+       95.3797
+      ],
+      [
+       463.8098,
+       113.416
+      ]
+     ],
+     "fabrica_caja_uv": [
+      [
+       421.5104,
+       102.9563
+      ],
+      [
+       465.3412,
+       131.86
+      ]
+     ],
+     "cruz_caja_uv": [
+      [
+       438.4518,
+       83.2568
+      ],
+      [
+       449.6746,
+       107.3601
+      ]
+     ]
+    }
+   }
+  },
+  "2018": {
+   "altura_añadida_m": 0.44287892274219587,
+   "fijar_reloj_giro_rad": [
+    -0.00010840957152802311,
+    -0.016238486995666546
+   ],
+   "lecturas": {
+    "foto": {
+     "ancho": 960,
+     "alto": 620,
+     "pose": [
+      73.453635096,
+      -19.698022111,
+      80.574110213,
+      1.407218597,
+      0.203846196,
+      0.003438238,
+      673.417115897,
+      120.659333945,
+      15.292198844
+     ],
+     "yaw_visor_rad": -1.407218597,
+     "pitch_visor_rad": -0.203846196,
+     "fov_vertical_centrada_grados": 49.43689580329705,
+     "marcas": {
+      "punta_cruz": {
+       "xy_uv": [
+        537.721,
+        1.104
+       ],
+       "observada": [
+        537,
+        13
+       ],
+       "incertidumbre_lectura_px": 2,
+       "desplazamiento": [
+        0.721,
+        -11.896
+       ],
+       "distancia": 11.9179
+      },
+      "centro_cruz": {
+       "xy_uv": [
+        537.5886,
+        8.6486
+       ],
+       "observada": [
+        537,
+        18
+       ],
+       "incertidumbre_lectura_px": 2,
+       "desplazamiento": [
+        0.5886,
+        -9.3514
+       ],
+       "distancia": 9.3699
+      },
+      "arco": {
+       "xy_uv": [
+        533.7022,
+        49.8772
+       ],
+       "observada": [
+        535,
+        66
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        -1.2978,
+        -16.1228
+       ],
+       "distancia": 16.1749
+      },
+      "perfil_izquierdo": {
+       "xy_uv": [
+        516.314,
+        35.8804
+       ],
+       "observada": [
+        521,
+        46
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        -4.686,
+        -10.1196
+       ],
+       "distancia": 11.1519
+      },
+      "campana_alta": {
+       "xy_uv": [
+        536.3632,
+        78.4456
+       ],
+       "observada": [
+        535,
+        81
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        1.3632,
+        -2.5544
+       ],
+       "distancia": 2.8954
+      },
+      "campana_baja": {
+       "xy_uv": [
+        535.955,
+        101.6961
+       ],
+       "observada": [
+        535,
+        101
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        0.955,
+        0.6961
+       ],
+       "distancia": 1.1818
+      },
+      "reloj": {
+       "xy_uv": [
+        606.3183,
+        243.856
+       ],
+       "observada": [
+        607,
+        242
+       ],
+       "incertidumbre_lectura_px": 2,
+       "desplazamiento": [
+        -0.6817,
+        1.856
+       ],
+       "distancia": 1.9772
+      },
+      "nido": {
+       "xy_uv": [
+        551.0783,
+        15.6694
+       ],
+       "observada": [
+        546,
+        26
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        5.0783,
+        -10.3306
+       ],
+       "distancia": 11.5113
+      }
+     },
+     "error_agregado_px": [
+      1.1818,
+      10.2609,
+      15.1106,
+      16.1749
+     ],
+     "nido_caja_uv": [
+      [
+       532.6866,
+       15.6694
+      ],
+      [
+       564.6379,
+       43.5429
+      ]
+     ],
+     "fabrica_caja_uv": [
+      [
+       506.8595,
+       26.6184
+      ],
+      [
+       567.2922,
+       71.5071
+      ]
+     ],
+     "cruz_caja_uv": [
+      [
+       530.1594,
+       0.6869
+      ],
+      [
+       545.0698,
+       35.2939
+      ]
+     ]
+    },
+    "elevar": {
+     "ancho": 960,
+     "alto": 620,
+     "pose": [
+      73.453635096,
+      -19.698022111,
+      81.0169891357422,
+      1.407218597,
+      0.203846196,
+      0.003438238,
+      673.417115897,
+      120.659333945,
+      15.292198844
+     ],
+     "yaw_visor_rad": -1.407218597,
+     "pitch_visor_rad": -0.203846196,
+     "fov_vertical_centrada_grados": 49.43689580329705,
+     "marcas": {
+      "punta_cruz": {
+       "xy_uv": [
+        537.5865,
+        8.7678
+       ],
+       "observada": [
+        537,
+        13
+       ],
+       "incertidumbre_lectura_px": 2,
+       "desplazamiento": [
+        0.5865,
+        -4.2322
+       ],
+       "distancia": 4.2726
+      },
+      "centro_cruz": {
+       "xy_uv": [
+        537.4533,
+        16.3519
+       ],
+       "observada": [
+        537,
+        18
+       ],
+       "incertidumbre_lectura_px": 2,
+       "desplazamiento": [
+        0.4533,
+        -1.6481
+       ],
+       "distancia": 1.7093
+      },
+      "arco": {
+       "xy_uv": [
+        533.5531,
+        57.882
+       ],
+       "observada": [
+        535,
+        66
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        -1.4469,
+        -8.118
+       ],
+       "distancia": 8.2459
+      },
+      "perfil_izquierdo": {
+       "xy_uv": [
+        516.1214,
+        43.7199
+       ],
+       "observada": [
+        521,
+        46
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        -4.8786,
+        -2.2801
+       ],
+       "distancia": 5.3851
+      },
+      "campana_alta": {
+       "xy_uv": [
+        536.2215,
+        86.5194
+       ],
+       "observada": [
+        535,
+        81
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        1.2215,
+        5.5194
+       ],
+       "distancia": 5.653
+      },
+      "campana_baja": {
+       "xy_uv": [
+        535.8111,
+        109.8953
+       ],
+       "observada": [
+        535,
+        101
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        0.8111,
+        8.8953
+       ],
+       "distancia": 8.9322
+      },
+      "reloj": {
+       "xy_uv": [
+        606.3779,
+        254.93
+       ],
+       "observada": [
+        607,
+        242
+       ],
+       "incertidumbre_lectura_px": 2,
+       "desplazamiento": [
+        -0.6221,
+        12.93
+       ],
+       "distancia": 12.9449
+      },
+      "nido": {
+       "xy_uv": [
+        550.209,
+        23.6499
+       ],
+       "observada": [
+        546,
+        26
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        4.209,
+        -2.3501
+       ],
+       "distancia": 4.8207
+      }
+     },
+     "error_agregado_px": [
+      1.7093,
+      5.519,
+      8.7606,
+      8.9322
+     ],
+     "nido_caja_uv": [
+      [
+       532.5355,
+       23.6499
+      ],
+      [
+       564.5724,
+       51.4021
+      ]
+     ],
+     "fabrica_caja_uv": [
+      [
+       506.642,
+       34.6004
+      ],
+      [
+       567.2337,
+       79.3999
+      ]
+     ],
+     "cruz_caja_uv": [
+      [
+       530.0052,
+       8.3565
+      ],
+      [
+       544.9537,
+       43.1294
+      ]
+     ]
+    },
+    "ocular": {
+     "ancho": 960,
+     "alto": 620,
+     "pose": [
+      73.453635096,
+      -19.698022111,
+      81.0169891357422,
+      1.407110187428472,
+      0.18760770900433346,
+      0.003438238,
+      673.417115897,
+      120.659333945,
+      15.292198844
+     ],
+     "yaw_visor_rad": -1.407110187428472,
+     "pitch_visor_rad": -0.18760770900433346,
+     "fov_vertical_centrada_grados": 49.43689580329705,
+     "marcas": {
+      "punta_cruz": {
+       "xy_uv": [
+        537.0273,
+        -4.6915
+       ],
+       "observada": [
+        537,
+        13
+       ],
+       "incertidumbre_lectura_px": 2,
+       "desplazamiento": [
+        0.0273,
+        -17.6915
+       ],
+       "distancia": 17.6916
+      },
+      "centro_cruz": {
+       "xy_uv": [
+        536.9047,
+        3.0104
+       ],
+       "observada": [
+        537,
+        18
+       ],
+       "incertidumbre_lectura_px": 2,
+       "desplazamiento": [
+        -0.0953,
+        -14.9896
+       ],
+       "distancia": 14.9899
+      },
+      "arco": {
+       "xy_uv": [
+        533.0419,
+        45.1351
+       ],
+       "observada": [
+        535,
+        66
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        -1.9581,
+        -20.8649
+       ],
+       "distancia": 20.9566
+      },
+      "perfil_izquierdo": {
+       "xy_uv": [
+        515.4653,
+        30.7785
+       ],
+       "observada": [
+        521,
+        46
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        -5.5347,
+        -15.2215
+       ],
+       "distancia": 16.1965
+      },
+      "campana_alta": {
+       "xy_uv": [
+        535.7724,
+        74.1334
+       ],
+       "observada": [
+        535,
+        81
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        0.7724,
+        -6.8666
+       ],
+       "distancia": 6.9099
+      },
+      "campana_baja": {
+       "xy_uv": [
+        535.3961,
+        97.7739
+       ],
+       "observada": [
+        535,
+        101
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        0.3961,
+        -3.2261
+       ],
+       "distancia": 3.2504
+      },
+      "reloj": {
+       "xy_uv": [
+        606.3183,
+        243.856
+       ],
+       "observada": [
+        607,
+        242
+       ],
+       "incertidumbre_lectura_px": 2,
+       "desplazamiento": [
+        -0.6817,
+        1.856
+       ],
+       "distancia": 1.9772
+      },
+      "nido": {
+       "xy_uv": [
+        550.5394,
+        10.4202
+       ],
+       "observada": [
+        546,
+        26
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        4.5394,
+        -15.5798
+       ],
+       "distancia": 16.2277
+      }
+     },
+     "error_agregado_px": [
+      3.2504,
+      15.5932,
+      20.1404,
+      20.9566
+     ],
+     "nido_caja_uv": [
+      [
+       531.9753,
+       10.4202
+      ],
+      [
+       564.2519,
+       38.5684
+      ]
+     ],
+     "fabrica_caja_uv": [
+      [
+       505.9482,
+       21.5317
+      ],
+      [
+       566.9404,
+       66.9274
+      ]
+     ],
+     "cruz_caja_uv": [
+      [
+       529.4023,
+       -5.1093
+      ],
+      [
+       544.4603,
+       30.1811
+      ]
+     ]
+    },
+    "giro": {
+     "ancho": 960,
+     "alto": 540,
+     "pose": [
+      73.453635096,
+      -19.698022111,
+      81.0169891357422,
+      1.4468075865694776,
+      0.27778260719821074,
+      0.0,
+      507.79614564350965,
+      0.0,
+      0.0
+     ],
+     "yaw_visor_rad": -1.4468075865694776,
+     "pitch_visor_rad": -0.27778260719821074,
+     "fov_vertical_centrada_grados": 56.0,
+     "marcas": {
+      "punta_cruz": {
+       "xy_uv": [
+        452.3666,
+        76.4875
+       ]
+      },
+      "centro_cruz": {
+       "xy_uv": [
+        452.2732,
+        81.8492
+       ]
+      },
+      "arco": {
+       "xy_uv": [
+        449.4441,
+        111.4079
+       ]
+      },
+      "perfil_izquierdo": {
+       "xy_uv": [
+        436.7487,
+        101.5813
+       ]
+      },
+      "campana_alta": {
+       "xy_uv": [
+        451.4025,
+        131.8641
+       ]
+      },
+      "campana_baja": {
+       "xy_uv": [
+        451.1095,
+        148.6917
+       ]
+      },
+      "reloj": {
+       "xy_uv": [
+        504.0036,
+        254.5164
+       ]
+      },
+      "nido": {
+       "xy_uv": [
+        460.792,
+        86.7601
+       ]
+      }
+     },
+     "nido_caja_uv": [
+      [
+       448.6995,
+       86.7601
+      ],
+      [
+       472.082,
+       106.6707
+      ]
+     ],
+     "fabrica_caja_uv": [
+      [
+       429.8321,
+       94.562
+      ],
+      [
+       474.0573,
+       126.8669
+      ]
+     ],
+     "cruz_caja_uv": [
+      [
+       446.8598,
+       76.1963
+      ],
+      [
+       457.7273,
+       100.8493
+      ]
+     ]
+    }
+   }
+  },
+  "2025": {
+   "altura_añadida_m": 0.011180605054690318,
+   "fijar_reloj_giro_rad": [
+    -4.8184708780762975e-06,
+    -0.00037149614254991525
+   ],
+   "lecturas": {
+    "foto": {
+     "ancho": 960,
+     "alto": 1242,
+     "pose": [
+      77.008644227,
+      -17.507923588,
+      80.968821226,
+      1.541077164,
+      0.027024564,
+      0.00045628,
+      1363.515425101,
+      -9.537142567,
+      235.748559412
+     ],
+     "yaw_visor_rad": -1.541077164,
+     "pitch_visor_rad": -0.027024564,
+     "fov_vertical_centrada_grados": 48.97287287825173,
+     "marcas": {
+      "punta_cruz": {
+       "xy_uv": [
+        416.6898,
+        -5.7927
+       ],
+       "observada": [
+        420,
+        4
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        -3.3102,
+        -9.7927
+       ],
+       "distancia": 10.337
+      },
+      "centro_cruz": {
+       "xy_uv": [
+        416.6793,
+        11.1048
+       ],
+       "observada": [
+        419,
+        20
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        -2.3207,
+        -8.8952
+       ],
+       "distancia": 9.193
+      },
+      "arco": {
+       "xy_uv": [
+        409.5451,
+        103.6016
+       ],
+       "observada": [
+        416,
+        127
+       ],
+       "incertidumbre_lectura_px": 4,
+       "desplazamiento": [
+        -6.4549,
+        -23.3984
+       ],
+       "distancia": 24.2725
+      },
+      "perfil_izquierdo": {
+       "xy_uv": [
+        376.0014,
+        74.5848
+       ],
+       "observada": [
+        390,
+        84
+       ],
+       "incertidumbre_lectura_px": 4,
+       "desplazamiento": [
+        -13.9986,
+        -9.4152
+       ],
+       "distancia": 16.8702
+      },
+      "campana_alta": {
+       "xy_uv": [
+        416.5845,
+        163.9333
+       ],
+       "observada": [
+        415,
+        171
+       ],
+       "incertidumbre_lectura_px": 5,
+       "desplazamiento": [
+        1.5845,
+        -7.0667
+       ],
+       "distancia": 7.2422
+      },
+      "campana_baja": {
+       "xy_uv": [
+        416.5538,
+        213.483
+       ],
+       "observada": [
+        415,
+        201
+       ],
+       "incertidumbre_lectura_px": 4,
+       "desplazamiento": [
+        1.5538,
+        12.483
+       ],
+       "distancia": 12.5793
+      },
+      "reloj": {
+       "xy_uv": [
+        530.3412,
+        510.5492
+       ],
+       "observada": [
+        536,
+        491
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        -5.6588,
+        19.5492
+       ],
+       "distancia": 20.3517
+      },
+      "nido": {
+       "xy_uv": [
+        445.643,
+        27.2806
+       ],
+       "observada": [
+        428,
+        40
+       ],
+       "incertidumbre_lectura_px": 6,
+       "desplazamiento": [
+        17.643,
+        -12.7194
+       ],
+       "distancia": 21.7499
+      }
+     },
+     "error_agregado_px": [
+      7.2422,
+      11.4582,
+      22.4219,
+      24.2725
+     ],
+     "nido_caja_uv": [
+      [
+       406.27,
+       27.2806
+      ],
+      [
+       470.1273,
+       87.305
+      ]
+     ],
+     "fabrica_caja_uv": [
+      [
+       358.5753,
+       51.1087
+      ],
+      [
+       475.9325,
+       148.5243
+      ]
+     ],
+     "cruz_caja_uv": [
+      [
+       402.379,
+       -6.6251
+      ],
+      [
+       431.1242,
+       70.0879
+      ]
+     ]
+    },
+    "elevar": {
+     "ancho": 960,
+     "alto": 1242,
+     "pose": [
+      77.008644227,
+      -17.507923588,
+      80.9800018310547,
+      1.541077164,
+      0.027024564,
+      0.00045628,
+      1363.515425101,
+      -9.537142567,
+      235.748559412
+     ],
+     "yaw_visor_rad": -1.541077164,
+     "pitch_visor_rad": -0.027024564,
+     "fov_vertical_centrada_grados": 48.97287287825173,
+     "marcas": {
+      "punta_cruz": {
+       "xy_uv": [
+        416.6895,
+        -5.3595
+       ],
+       "observada": [
+        420,
+        4
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        -3.3105,
+        -9.3595
+       ],
+       "distancia": 9.9277
+      },
+      "centro_cruz": {
+       "xy_uv": [
+        416.679,
+        11.5382
+       ],
+       "observada": [
+        419,
+        20
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        -2.321,
+        -8.4618
+       ],
+       "distancia": 8.7743
+      },
+      "arco": {
+       "xy_uv": [
+        409.5447,
+        104.0405
+       ],
+       "observada": [
+        416,
+        127
+       ],
+       "incertidumbre_lectura_px": 4,
+       "desplazamiento": [
+        -6.4553,
+        -22.9595
+       ],
+       "distancia": 23.8498
+      },
+      "perfil_izquierdo": {
+       "xy_uv": [
+        376.0008,
+        75.0173
+       ],
+       "observada": [
+        390,
+        84
+       ],
+       "incertidumbre_lectura_px": 4,
+       "desplazamiento": [
+        -13.9992,
+        -8.9827
+       ],
+       "distancia": 16.6333
+      },
+      "campana_alta": {
+       "xy_uv": [
+        416.5843,
+        164.3694
+       ],
+       "observada": [
+        415,
+        171
+       ],
+       "incertidumbre_lectura_px": 5,
+       "desplazamiento": [
+        1.5843,
+        -6.6306
+       ],
+       "distancia": 6.8172
+      },
+      "campana_baja": {
+       "xy_uv": [
+        416.5535,
+        213.92
+       ],
+       "observada": [
+        415,
+        201
+       ],
+       "incertidumbre_lectura_px": 4,
+       "desplazamiento": [
+        1.5535,
+        12.92
+       ],
+       "distancia": 13.0131
+      },
+      "reloj": {
+       "xy_uv": [
+        530.3421,
+        511.0882
+       ],
+       "observada": [
+        536,
+        491
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        -5.6579,
+        20.0882
+       ],
+       "distancia": 20.8698
+      },
+      "nido": {
+       "xy_uv": [
+        445.643,
+        27.7278
+       ],
+       "observada": [
+        428,
+        40
+       ],
+       "incertidumbre_lectura_px": 6,
+       "desplazamiento": [
+        17.643,
+        -12.2722
+       ],
+       "distancia": 21.4914
+      }
+     },
+     "error_agregado_px": [
+      6.8172,
+      11.4704,
+      22.0457,
+      23.8498
+     ],
+     "nido_caja_uv": [
+      [
+       406.2697,
+       27.7278
+      ],
+      [
+       470.1275,
+       87.7388
+      ]
+     ],
+     "fabrica_caja_uv": [
+      [
+       358.5746,
+       51.5533
+      ],
+      [
+       475.9328,
+       148.9525
+      ]
+     ],
+     "cruz_caja_uv": [
+      [
+       402.3786,
+       -6.1916
+      ],
+      [
+       431.1241,
+       70.522
+      ]
+     ]
+    },
+    "ocular": {
+     "ancho": 960,
+     "alto": 1242,
+     "pose": [
+      77.008644227,
+      -17.507923588,
+      80.9800018310547,
+      1.541072345529122,
+      0.026653067857450086,
+      0.00045628,
+      1363.515425101,
+      -9.537142567,
+      235.748559412
+     ],
+     "yaw_visor_rad": -1.541072345529122,
+     "pitch_visor_rad": -0.026653067857450086,
+     "fov_vertical_centrada_grados": 48.97287287825173,
+     "marcas": {
+      "punta_cruz": {
+       "xy_uv": [
+        416.6704,
+        -6.0689
+       ],
+       "observada": [
+        420,
+        4
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        -3.3296,
+        -10.0689
+       ],
+       "distancia": 10.6051
+      },
+      "centro_cruz": {
+       "xy_uv": [
+        416.6602,
+        10.8367
+       ],
+       "observada": [
+        419,
+        20
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        -2.3398,
+        -9.1633
+       ],
+       "distancia": 9.4573
+      },
+      "arco": {
+       "xy_uv": [
+        409.5257,
+        103.3793
+       ],
+       "observada": [
+        416,
+        127
+       ],
+       "incertidumbre_lectura_px": 4,
+       "desplazamiento": [
+        -6.4743,
+        -23.6207
+       ],
+       "distancia": 24.4919
+      },
+      "perfil_izquierdo": {
+       "xy_uv": [
+        375.9742,
+        74.3438
+       ],
+       "observada": [
+        390,
+        84
+       ],
+       "incertidumbre_lectura_px": 4,
+       "desplazamiento": [
+        -14.0258,
+        -9.6562
+       ],
+       "distancia": 17.0284
+      },
+      "campana_alta": {
+       "xy_uv": [
+        416.5676,
+        163.732
+       ],
+       "observada": [
+        415,
+        171
+       ],
+       "incertidumbre_lectura_px": 5,
+       "desplazamiento": [
+        1.5676,
+        -7.268
+       ],
+       "distancia": 7.4351
+      },
+      "campana_baja": {
+       "xy_uv": [
+        416.5376,
+        213.3006
+       ],
+       "observada": [
+        415,
+        201
+       ],
+       "incertidumbre_lectura_px": 4,
+       "desplazamiento": [
+        1.5376,
+        12.3006
+       ],
+       "distancia": 12.3964
+      },
+      "reloj": {
+       "xy_uv": [
+        530.3412,
+        510.5492
+       ],
+       "observada": [
+        536,
+        491
+       ],
+       "incertidumbre_lectura_px": 3,
+       "desplazamiento": [
+        -5.6588,
+        19.5492
+       ],
+       "distancia": 20.3517
+      },
+      "nido": {
+       "xy_uv": [
+        445.6309,
+        27.0337
+       ],
+       "observada": [
+        428,
+        40
+       ],
+       "incertidumbre_lectura_px": 6,
+       "desplazamiento": [
+        17.6309,
+        -12.9663
+       ],
+       "distancia": 21.8854
+      }
+     },
+     "error_agregado_px": [
+      7.4351,
+      11.5008,
+      22.626,
+      24.4919
+     ],
+     "nido_caja_uv": [
+      [
+       406.249,
+       27.0337
+      ],
+      [
+       470.121,
+       87.0708
+      ]
+     ],
+     "fabrica_caja_uv": [
+      [
+       358.5451,
+       50.8698
+      ],
+      [
+       475.9275,
+       148.3092
+      ]
+     ],
+     "cruz_caja_uv": [
+      [
+       402.3566,
+       -6.9013
+      ],
+      [
+       431.1085,
+       69.8467
+      ]
+     ]
+    },
+    "giro": {
+     "ancho": 960,
+     "alto": 540,
+     "pose": [
+      77.008644227,
+      -17.507923588,
+      80.9800018310547,
+      1.5343333353828954,
+      0.25803998121207244,
+      0.0,
+      507.79614564350965,
+      0.0,
+      0.0
+     ],
+     "yaw_visor_rad": -1.5343333353828954,
+     "pitch_visor_rad": -0.25803998121207244,
+     "fov_vertical_centrada_grados": 56.0,
+     "marcas": {
+      "punta_cruz": {
+       "xy_uv": [
+        459.2137,
+        94.3968
+       ]
+      },
+      "centro_cruz": {
+       "xy_uv": [
+        459.1537,
+        99.4435
+       ]
+      },
+      "arco": {
+       "xy_uv": [
+        456.4222,
+        127.5223
+       ]
+      },
+      "perfil_izquierdo": {
+       "xy_uv": [
+        445.2163,
+        118.578
+       ]
+      },
+      "campana_alta": {
+       "xy_uv": [
+        458.5968,
+        146.2822
+       ]
+      },
+      "campana_baja": {
+       "xy_uv": [
+        458.4106,
+        161.9456
+       ]
+      },
+      "reloj": {
+       "xy_uv": [
+        498.3813,
+        261.2803
+       ]
+      },
+      "nido": {
+       "xy_uv": [
+        466.5695,
+        104.3447
+       ]
+      }
+     },
+     "nido_caja_uv": [
+      [
+       455.5313,
+       104.3447
+      ],
+      [
+       476.9718,
+       122.5352
+      ]
+     ],
+     "fabrica_caja_uv": [
+      [
+       439.1548,
+       111.5346
+      ],
+      [
+       478.9155,
+       141.439
+      ]
+     ],
+     "cruz_caja_uv": [
+      [
+       454.3579,
+       94.1489
+      ],
+      [
+       463.9908,
+       117.2627
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

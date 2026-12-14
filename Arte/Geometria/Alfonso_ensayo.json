@@ -1,6 +1,6 @@
 {
   "origen": "UTM 30N ETRS89 trasladado. Metros Blender, glTF (x,z,−y).",
-  "referencia": "DGC INSPIRE Edificios y Direcciones 40227. Vista exterior de 14/04/2015 y contraste de esquina de la misma fecha, sin imagen incluida. Cubierta según LiDAR de 2025. Sin validación en calle.",
+  "referencia": "DGC INSPIRE Edificios y Direcciones 40227. Vista exterior de 14/04/2015 y contraste de esquina de la misma fecha, sin imagen incluida. Cubierta según LiDAR de 2025. Sin validación en calle. DGC INSPIRE BU y AD 40227. Ficha PECH 572. LiDAR de agosto y septiembre de 2018 y septiembre de 2025. Ensayo exterior, sin foto ni interior.",
   "sustituye_visual": [
     556
   ],
@@ -9,20 +9,100 @@
   "tramos": [
     {
       "tramo": "F0556-00-006",
-      "alcance": "Dos portales y reja. Dos plantas altas con dos balconeras y una ventana a la izquierda. Balcón superior compartido, bajantes, cableado y farol."
+      "alcance": "Puerta de madera con número 1 y dos cierres de reja. Dos plantas altas con dos balconeras y una ventana a la izquierda. Balcón superior compartido, bajantes, cableado y farol."
     },
     {
       "tramo": "F0556-00-000",
       "alcance": "Extremo corto del mismo frente, cadena, bajante y encuentro de cornisa."
+    },
+    {
+      "tramo": "F0556-00-005",
+      "alcance": "Hastial con ventana enrejada, dos balconeras por planta superior, vuelos separados arriba y compartido abajo. Respiradero bajo cumbrera."
+    },
+    {
+      "tramo": "F0556-00-004",
+      "alcance": "Extremo de fábrica por encima del tejado de 0554. Sin huecos añadidos."
     }
   ],
   "cubierta": "Techos/control_conexiones.json",
   "frente_quebrado_m": 11.2666,
-  "huecos_en_ensayo": 9,
-  "limites": "Lectura exterior de 2015. El pie del portal izquierdo queda oculto. Se omiten objetos provisionales, coches y aceras sin medida. El dibujo de la piedra y los herrajes es ilustrativo. Las dimensiones de los huecos, vuelos, testeros y encuentros quedan por contrastar.",
+  "huecos_en_ensayo": 15,
+  "limites": "Lectura exterior de 2015. El pie del portal izquierdo queda oculto. El uso del hueco derecho queda por verificar. La placa se aprecia también en 2024, sin medición del tamaño. Se omiten objetos provisionales, coches y aceras sin medida. El dibujo de la piedra y los herrajes es ilustrativo. Las dimensiones de los huecos, vuelos, testeros y encuentros quedan por contrastar.",
+  "variante_reja": "B",
+  "apoyo_reja": "Portales/Corral/Reja.json",
+  "placa": {
+    "u_m": 2.31,
+    "z_m": 78.069,
+    "d_m": 0.125,
+    "numero": 1,
+    "observaciones": "Portales/Corral/LEEME.md"
+  },
+  "suelo_aislado": "Portales/Corral/Pie0556.json",
+  "lateral": {
+    "referencia": "DGC INSPIRE BU y AD 40227. Ficha PECH 572. LiDAR de agosto y septiembre de 2018 y septiembre de 2025. Ensayo exterior, sin foto ni interior.",
+    "aleros_uz_m": [
+      [
+        0.0,
+        84.18495
+      ],
+      [
+        2.20211,
+        85.03067
+      ],
+      [
+        4.40423,
+        85.87638
+      ],
+      [
+        7.27699,
+        84.63366
+      ],
+      [
+        8.50873,
+        84.10079
+      ]
+    ],
+    "anchura_total_m": 8.50873,
+    "balcones": [
+      [
+        1.006,
+        7.039,
+        78.487,
+        0.636
+      ],
+      [
+        1.289,
+        3.598,
+        81.536,
+        0.613
+      ],
+      [
+        4.816,
+        7.108,
+        81.536,
+        0.622
+      ]
+    ],
+    "apoyos_corredor_u_m": [
+      1.27,
+      2.84,
+      6.9
+    ],
+    "refuerzos_en_extremos": 6,
+    "limites_hierro": "Arco de reja y tornapuntas de lectura aproximada. Dos apoyos inferiores parcialmente ocultos. No se asignan marcas ni rótulos.",
+    "huecos_en_ensayo": 6,
+    "limites": "Fecha de captura de la ficha sin confirmar. Hipótesis exterior. Persianas, rejillas, herraje, tamaño de piedra y tonos aproximados. La habitación del fondo, los rótulos y la carpintería no visible se excluyen. Verificar la permanencia de las tres plataformas.",
+    "compartido": "Alfonso_ensayo mantiene el tejado, el farol de esquina y el número 1. El patio de 0554 conserva su propio cuerpo y la abertura queda por contrastar.",
+    "material": {
+      "nombre": "Mampostería clara · Alfonso_ensayo",
+      "base": "dacfc7",
+      "control": "Enrasada, periodo 3 m y 8 mm de relieve de luz. UV métricas continuas.",
+      "entorno": "Ver Caliza/Enrasada.json y LEEME.md."
+    }
+  },
   "malla": {
-    "triangulos": 39772,
-    "primitivas": 5,
-    "bytes": 3471716
+    "triangulos": 42580,
+    "primitivas": 6,
+    "bytes": 3745752
   }
 }

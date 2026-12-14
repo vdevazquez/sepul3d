@@ -104,9 +104,8 @@ def lotes():
         if conjunto:
             path=geom/'Techos'/'Casco_2025.glb';ids=casco
         else:
-            candidatos=list(arte.glob('*/'+nom+'_ensayo.glb'))
-            assert len(candidatos)==1
-            path=candidatos[0]
+            from variantes import fuente as recurso
+            path=recurso(nom,huella=d['sha256_glb']).with_suffix('.glb')
             m=leer(path.with_suffix('.json'))
             ids={'Azogue':[591],'Carcel':[539,541,542],'Terraza':[],'Cierre':[]}.get(nom,m.get('sustituye_visual',[])+m.get('sobre_parte',[]))
         assert sha(path)==d['sha256_glb'],nom+' ha cambiado respecto al control de Blender'

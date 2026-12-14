@@ -97,8 +97,8 @@ namespace SepLevante
     template<typename F>
     Resultado Recuperar(P& Pie,P& Animal,double& Giro,bool Ramal,int Plano,bool Laboratorio,F Cota)
     {
-        if (Plano<1 || Plano>8) return Resultado::Imposible;
-        if (!Laboratorio || Plano==8 || !Estorba(Pie,Animal,Giro,Ramal,Cota)) return Resultado::SinCambio;
+        if (Plano<1 || Plano>9) return Resultado::Imposible;
+        if (!Laboratorio || Plano>=8 || !Estorba(Pie,Animal,Giro,Ramal,Cota)) return Resultado::SinCambio;
         const bool MoverPie=EnReserva(Pie,RadioPie-Margen),MoverAnimal=EnReserva(Animal,RadioMula-Margen);
         Lista Gente,Recua;
         if (MoverPie) Opciones(Gente,Pie,Peatones);

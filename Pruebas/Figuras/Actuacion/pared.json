@@ -1,0 +1,127 @@
+{
+  "firmas": {
+    "figuras.js": "37175cbb2305e87bc0605f1a12e439873a8ce79a088b0fe7f3c8fa2791d983bb",
+    "locomocion.js": "7c127245d5d60b42dd32dcb45205a89b7b4823778974304e93cbd57e9f8d1327",
+    "actuacion.js": "212853cc039ca8e9cc21780e3cf1fecd936b0b4973bef1acae04c76e2462a932",
+    "espera.js": "1f4768ca7223969c70bbdaeeff01c381026b8326d7c2199e729b69816cd11052",
+    "vestuario.js": "9e0822a35e802ad3d7ae33bc58609d64e46d90a08f73dc34289b5f4e7a204ce6",
+    "motor.js": "554cd66f722f4fb4055112c811ab0cfab02aa1df1fa25406d4c63a660ac36e0e",
+    "viraje.js": "77ed2673ba98c2ef69312dc0ccd437e50752e28dbce293be281724dc3cb1e405",
+    "pisadas.js": "f5e26a14c642e8c344596d0b53e350a2a5705f8b9da29c59a016fd21a5b04d28",
+    "geo.js": "0d6d709cbe59a19d85d6e560da3e775c926af5db445c1a7e95c2a2f82224a823",
+    "control.json": "7d200b88ce5fa1c72390d9550c545dae02c72cff913a44ab89eb73c00afd906c",
+    "pared.mjs": "9cdb1dc99a137521e2e7ed6204bc0c2f3024851c63554229b7bd445a99b63ee6",
+    "malla.mjs": "95c7fd01d0f27010a46da9712df04c4e1238176fec8c10ab6cae34827f8765be",
+    "series.mjs": "dfbd0d655621fc65e05b4661abcc82dc97bbb5894cfa13415703559c053ddecd",
+    "medir.mjs": "9efc63b304155b4b7ef8b9eb0c410b3abefa75dfa0affd36a2b49bf3c2eec039",
+    "entrada.js": "dfe22eae138798de6c4776329d9cec9590fa03ad6bdf9a0c8c549af0e3aa6e1d"
+  },
+  "hz": 60,
+  "series": {
+    "paredW": {
+      "n": 1001,
+      "cerca": 341,
+      "roces": {}
+    },
+    "paredS": {
+      "n": 1001,
+      "cerca": 309,
+      "roces": {}
+    },
+    "paredA": {
+      "n": 1001,
+      "cerca": 383,
+      "roces": {}
+    },
+    "paredD": {
+      "n": 1001,
+      "cerca": 0,
+      "roces": {}
+    },
+    "paredSD": {
+      "n": 1001,
+      "cerca": 0,
+      "roces": {}
+    },
+    "paredSA": {
+      "n": 1001,
+      "cerca": 380,
+      "roces": {}
+    },
+    "prisaS": {
+      "n": 591,
+      "cerca": 197,
+      "roces": {}
+    },
+    "paredMira": {
+      "n": 525,
+      "cerca": 14,
+      "roces": {}
+    },
+    "esquina": {
+      "n": 601,
+      "cerca": 0,
+      "roces": {}
+    },
+    "cuarto": {
+      "n": 521,
+      "cerca": 0,
+      "roces": {}
+    },
+    "giroSuave": {
+      "n": 386,
+      "cerca": 225,
+      "roces": {}
+    },
+    "giroRapido": {
+      "n": 435,
+      "cerca": 348,
+      "roces": {}
+    },
+    "deriva": {
+      "n": 716,
+      "cerca": 385,
+      "roces": {}
+    },
+    "doblar": {
+      "n": 361,
+      "cerca": 251,
+      "roces": {}
+    },
+    "balanceo": {
+      "n": 819,
+      "cerca": 380,
+      "roces": {}
+    },
+    "lateral": {
+      "n": 391,
+      "cerca": 0,
+      "roces": {}
+    },
+    "inversa": {
+      "n": 211,
+      "cerca": 0,
+      "roces": {}
+    },
+    "toque": {
+      "n": 109,
+      "cerca": 0,
+      "roces": {}
+    },
+    "avanzarMirando": {
+      "n": 445,
+      "cerca": 289,
+      "roces": {}
+    },
+    "lateralRaton": {
+      "n": 480,
+      "cerca": 0,
+      "roces": {}
+    },
+    "recorrer": {
+      "n": 5352,
+      "cerca": 2686,
+      "roces": {}
+    }
+  }
+}

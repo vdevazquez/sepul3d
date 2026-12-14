@@ -25,7 +25,8 @@ for nombre in sorted(p.name.replace('_ensayo.blend','') for p in root.glob('*_en
     assert meta['malla']['triangulos']==tris
     assert meta['malla']['primitivas']==len(elementos)
     camaras=[o for o in escena.objects if o.type=='CAMERA']
-    assert len(camaras)==3
+    esperadas={'Fernan12':5,'Fondo':1,'Ladera':1,'Curva':4,'Peana':4}
+    assert len(camaras)==esperadas.get(nombre,3),(nombre,len(camaras))
     resultados[nombre]={'triangulos':tris,'materiales':len(elementos),'camaras':len(camaras),'mallas_cerradas':True,'uv':True,'colores_vertice':True,'unidades_m':1}
 resultados['Blender']=bpy.app.version_string
 print(resultados)

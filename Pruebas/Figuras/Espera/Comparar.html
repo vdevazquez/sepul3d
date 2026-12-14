@@ -1,0 +1,28 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>La espera ante Inés · SEPÚLVEDA</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#141819;color:#efe5cf;font:16px/1.45 system-ui,sans-serif}main{margin:auto;max-width:1260px;padding:clamp(12px,3vmin,35px)}header{display:flex;align-items:end;gap:1em;justify-content:space-between;flex-wrap:wrap}small{font-size:.77em;color:#edc782;letter-spacing:.17em;text-transform:uppercase}h1{font:normal clamp(1.9rem,3.1vw,3rem)/1.1 Georgia,serif;margin:.2em 0 0}p{margin:.55em 0 1em;max-width:70em}a{color:#edc782}button,select{font:inherit;background:#242b2b;border:1px solid #7d7766;color:inherit;padding:.45em .7em;border-radius:3px;cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #efc47e;outline-offset:3px}select{max-width:100%}.marco{position:relative;margin:16px 0 10px;isolation:isolate;overflow:hidden;cursor:ew-resize;touch-action:pan-y;--x:45%}.marco img{display:block;width:100%;height:auto;user-select:none;pointer-events:none;background:#373a36}.marco img+img{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--x)) 0 0)}.marco:after{content:'';position:absolute;inset:0 auto 0 var(--x);border-left:2px solid #ffe4a4;box-shadow:0 0 9px #1b1308}.control{display:grid;grid-template-columns:auto 1fr auto;gap:1.1em;align-items:center}.control input{width:100%;min-width:0;cursor:ew-resize;accent-color:#edc782}.leyenda{display:flex;gap:.5em 1em;flex-wrap:wrap;justify-content:space-between;padding:.35em 0;border-bottom:1px solid #5d6056;margin-top:.55em}.leyenda strong{font-weight:600;color:#e6bb70}.nota{color:#b8b7a9;font-size:.88em}@media(max-width:650px){main{padding:.8em}header{gap:.8em}.control{gap:.6em}button,select{font-size:.91em}.leyenda{font-size:.93em}}
+</style></head><body><main>
+<header><div><small>Sepúlveda · El peso del agua</small><h1>La espera ante Inés</h1></div>
+<select id="vista" aria-label="Elegir escena">
+<option value="09">Silencio · plaza</option><option value="09_primera">Silencio · primera persona</option><option value="09_mirada">Silencio · cinco segundos después</option><option value="09_suave">Silencio · cámara suave</option><option value="07">Resolución pública</option><option value="08">Resolución privada</option><option value="10">Reparación</option><option value="mesa">Estudio de siluetas</option>
+</select></header>
+<div class="marco" id="marco"><img id="nuevo" src="CalleH/09.jpg" alt="Reparto de personajes con posturas propias"><img id="viejo" src="CalleH05/09.jpg" alt="Primera prueba con dos modelos alternos repetidos"></div>
+<div class="control"><button id="inicio">Antes</button><input type="range" id="corte" aria-label="Porcentaje de la imagen anterior" min="0" max="100" value="45"><button id="fin">Después</button></div>
+<div class="leyenda" aria-live="polite"><strong id="estado"></strong><span id="detalle"></span></div>
+<p>Arrastra el separador o mueve el control con las flechas. En la fila renovada se distinguen la bolsa, dos cestas vacías, el paño y tres gestos de espera. Las decisiones de Elvira siguen determinando cuántas personas esperan y cuántas hogazas quedan.</p>
+<p class="nota">Capturas WebGL de la prueba anterior y la variante H. El escenario urbano sigue en revisión. La arquitectura y el material del suelo pueden variar entre versiones. El estudio de siluetas aísla el coste de las siete figuras. <a href="LEEME.md">Criterios y resultados</a></p>
+<script>
+const q=id=>document.getElementById(id),vista=q('vista'),marco=q('marco'),corte=q('corte')
+function mover(n){corte.value=n;marco.style.setProperty('--x',corte.value+'%')}
+function elegir(){
+ const k=vista.value,a=k.slice(0,2),f=k==='mesa'
+ q('nuevo').src=f?'MesaH/frente.jpg':'CalleH/'+k+'.jpg'
+ q('viejo').src=f?'MesaH/original.jpg':'CalleH05/'+k+'.jpg'
+ q('estado').textContent=f?'Siete figuras · estudio en plano':({'07':'1 persona · 14 hogazas','08':'2 personas · 12 hogazas','09':'7 personas · 3 hogazas','10':'4 personas · 8 hogazas'})[a]
+ q('detalle').textContent=f?'1.732 triángulos y 4 llamadas adicionales':'Plaza del Trigo · 1280 × 720 · día '+(a==='10'?3:2)
+}
+function arrastrar(e){const r=marco.getBoundingClientRect();mover(100*(e.clientX-r.left)/r.width)}
+marco.onpointerdown=e=>{marco.setPointerCapture(e.pointerId);arrastrar(e)}
+marco.onpointermove=e=>{if(marco.hasPointerCapture(e.pointerId))arrastrar(e)}
+vista.onchange=elegir;corte.oninput=()=>mover(corte.value);q('inicio').onclick=()=>mover(100);q('fin').onclick=()=>mover(0);elegir()
+</script></main></body></html>

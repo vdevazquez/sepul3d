@@ -1,0 +1,198 @@
+{
+  "antecedente": "63aada4352e4eb44cfc180a0fb6f0a6a2592b0f558d3d4c419ba13cfea37a9a6",
+  "puerta": {
+    "antecedente": "63aada4352e4eb44cfc180a0fb6f0a6a2592b0f558d3d4c419ba13cfea37a9a6",
+    "referencia": "Despiece de la puerta de Plaza de España 1. Lectura provisional de dos originales de Jl FilpoC, 18/02/2025, CC BY-SA 4.0.",
+    "cajas_previas": {
+      "-0.139": 1,
+      "-0.098": 64,
+      "-0.083": 64,
+      "-0.067": 64,
+      "-0.062": 1
+    },
+    "centros_u_m": [
+      4.891,
+      5.093999999999999,
+      5.297,
+      5.5,
+      5.824999999999999,
+      6.028,
+      6.231,
+      6.433999999999999
+    ],
+    "centros_z_m": [
+      79.729,
+      79.9858,
+      80.2426,
+      80.4994,
+      80.75619999999999,
+      81.013,
+      81.2698,
+      81.5266
+    ],
+    "alto_m": 2.5109999999999957,
+    "ancho_m": 1.8790000000000004,
+    "perfil": [
+      [
+        0.982,
+        0.978,
+        -0.133,
+        "130e0a"
+      ],
+      [
+        0.982,
+        0.978,
+        -0.103,
+        "1e120c"
+      ],
+      [
+        0.819,
+        0.869,
+        -0.099,
+        "2a1c13"
+      ],
+      [
+        0.682,
+        0.79,
+        -0.118,
+        "100a08"
+      ],
+      [
+        0.551,
+        0.751,
+        -0.117,
+        "170f0b"
+      ],
+      [
+        0.431,
+        0.686,
+        -0.073,
+        "967860"
+      ],
+      [
+        0.376,
+        0.623,
+        -0.067,
+        "83654b"
+      ],
+      [
+        0.264,
+        0.471,
+        -0.084,
+        "322019"
+      ],
+      [
+        0.2,
+        0.389,
+        -0.082,
+        "291a13"
+      ]
+    ],
+    "malla": {
+      "triangulos": 64536,
+      "primitivas": 10,
+      "bytes": 6635120
+    },
+    "sha256_glb": "3f48f6b3f3c1d214b7eb6c2081f7cbc3ecd05aefb5705b9e48fadf020bcfa350"
+  },
+  "referencia": "Juntas de las piezas observadas en los dos lados de la escalinata de Plaza de España 1. Lectura provisional de dos originales de Jl FilpoC, 18/02/2025, CC BY-SA 4.0.",
+  "anteriores": [
+    {
+      "grupo": "zócalo",
+      "caja": [
+        0,
+        4.724,
+        0,
+        0.142,
+        -0.72,
+        0.38
+      ],
+      "juntas": []
+    },
+    {
+      "grupo": "PB",
+      "caja": [
+        0,
+        4.724,
+        0.006,
+        0.173,
+        0.38,
+        0.49
+      ],
+      "juntas": [
+        1.615,
+        3.029
+      ]
+    },
+    {
+      "grupo": "altas",
+      "caja": [
+        0,
+        4.724,
+        0.001,
+        0.12,
+        0.49,
+        0.59
+      ],
+      "juntas": [
+        1.615,
+        3.029
+      ]
+    },
+    {
+      "grupo": "zócalo",
+      "caja": [
+        6.602,
+        9.9381,
+        0,
+        0.142,
+        -0.72,
+        0.38
+      ],
+      "juntas": [
+        8.3
+      ]
+    },
+    {
+      "grupo": "PB",
+      "caja": [
+        6.602,
+        9.9381,
+        0.006,
+        0.173,
+        0.38,
+        0.49
+      ],
+      "juntas": [
+        8.035
+      ]
+    },
+    {
+      "grupo": "altas",
+      "caja": [
+        6.602,
+        9.9381,
+        0.001,
+        0.12,
+        0.49,
+        0.59
+      ],
+      "juntas": [
+        8.035
+      ]
+    }
+  ],
+  "chaflan_estimado_m": 0.0105,
+  "fuentes": {
+    "modelo.py": "083707e461eaea13bc5f497a9466247071307d3160a113b662f2a065cb0f4b47",
+    "puerta.py": "0a4b735e2fd41b14300fa07d164e18884cddecee5f49c6c89ef5c6a42b2a2cd8",
+    "basamento.py": "f3e58df282a8188ffcf35b51ec9626ed959d0d14bb01f24005d333ad7fa36623"
+  },
+  "malla": {
+    "triangulos": 64676,
+    "primitivas": 10,
+    "bytes": 6647228
+  },
+  "sha256_glb": "7644ced57e8a5a1f8d5e7c877b3fc03379b26c2bc6f477c97d87454350d8069a",
+  "sha256_blend": "a661507c1202050fdfe62dc4ea15ebb34bb552a11d65258bac3f7dca8b860073"
+}

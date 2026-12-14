@@ -135,7 +135,7 @@ static void ProbarIndicios(const Planta& Ciudad,const SepGeo::Guia& Eje)
     const auto Datos=Abrir("Content/Datos/Figuras.spl");
     std::vector<SepGeo::Visual> Modelos;
     assert(SepGeo::LeerEnsayo(Datos.data(),Datos.size(),[&](const auto& F){Modelos.push_back(F);},true));
-    assert(Modelos.size()==25 && Ciudad.Grano.X!=0. && Ciudad.Huellas.X!=0.);
+    assert(Modelos.size()==32 && Ciudad.Grano.X!=0. && Ciudad.Huellas.X!=0.);
     double Antes=0.,Despues=0.;
     std::uint32_t N=0,Enterrados=0,Sueltos=0;
     const auto Suelo=[&](P Pie){return Ciudad.Suelo.Leer(Pie).Altura;};
@@ -368,12 +368,16 @@ static void RevisarMuebles(const Planta& Mundo)
 
 static void Reapariciones(const Planta& Mundo)
 {
-    int Casos=0;
-    double DistanciaMaxima=0.;
+    int Casos=0,Turnos=0;
+    double DistanciaMaxima=0.,Hueco=1.e7;
+    const auto Puesto=std::find_if(Mundo.Lista.begin(),Mundo.Lista.end(),[](const auto& O){return O.Nombre=="puesto";});
+    assert(Puesto!=Mundo.Lista.end());
+    const auto Mesa=Puesto->A;
     for (const auto& Sitio:Mundo.Lista)
     {
         if ((Sitio.Tipo!='a' && Sitio.Tipo!='q') ||
             std::abs(Sitio.R-25.7)>.01) continue;
+        const bool Cola=Sitio.Nombre.starts_with("fila_");
         P Nominal=Sitio.A;
         Nominal.Z=Mundo.Suelo.Leer(Nominal).Altura;
         const P Lejos{Nominal.X+4600.,Nominal.Y,Nominal.Z};
@@ -392,16 +396,31 @@ static void Reapariciones(const Planta& Mundo)
                 return Mundo.Cuerda(Nominal,Meta);
             };
             P Salida{},Repetir{};
-            assert(SepGeo::BuscarSitio(Nominal,Nominal,Pie,Animal,Sitio.R,27.5,57.,Libre,Salida));
+            assert(SepGeo::BuscarSitio(Nominal,Nominal,Pie,Animal,Sitio.R,27.5,57.,Libre,Salida,false,Cola,Mesa));
+            if (Cola) assert(!SepGeo::OcupaCabecera(Salida,Mesa));
+            if (!OcupaElvira && Cola)
+            {
+                ++Turnos;
+                Hueco=std::min(Hueco,Dist(Animal,Salida));
+            }
             assert(Dist(Pie,Salida)>27.5+Sitio.R && Dist(Animal,Salida)>57.+Sitio.R &&
                    std::abs(Salida.Z-Nominal.Z)<=31. && Libre(Salida));
-            assert(SepGeo::BuscarSitio(Nominal,Salida,Pie,Animal,Sitio.R,27.5,57.,Libre,Repetir));
+            assert(SepGeo::BuscarSitio(Nominal,Salida,Pie,Animal,Sitio.R,27.5,57.,Libre,Repetir,false,Cola,Mesa));
             assert(Dist(Salida,Repetir)<.01);
             ++Casos;
             DistanciaMaxima=std::max(DistanciaMaxima,Dist(Salida,Nominal));
         }
     }
-    assert(Casos==28);
+    std::cout<<"   Al abrir Inés con la mula sobre cada puesto de la fila · "<<Turnos<<" turnos, hueco mínimo "<<Hueco<<" cm.\n";
+    assert(Casos==28 && Turnos==7 && Hueco>=169.);
+    for (const double Limite:{115.,125.,155.,199.})
+    {
+        const auto Admitir=[&](P Q){return Dist(Q,P{})<=Limite;};
+        P Meta{};
+        const bool Hay=SepGeo::BuscarSitio(P{},P{},P{420.,0.,0.},P{},25.7,27.5,57.,Admitir,Meta,true,true,Mesa);
+        assert(Hay==(Limite>=122.));
+        if (Hay) assert(std::abs(Dist(Meta,P{})-(Limite<130.?122.:Limite<169.?151.:181.))<.001);
+    }
     double Minimo=1000.;
     for (int Hz:{30,60,120})
     for (int LadoProhibido:{-1,1})

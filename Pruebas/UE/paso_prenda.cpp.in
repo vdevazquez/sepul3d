@@ -1,0 +1,85 @@
+#include "Nucleo/Zancada.h"
+#include "Nucleo/Contactos.h"
+#include "malla_simulada.h"
+
+/* PRENDA */
+/* ADAPTADOR */
+namespace SepPruebaRopa
+{
+    using namespace SepPorte;
+    static int Cuadros=0,Restituciones=0;
+    struct Banco
+    {
+        const SepGeo::Visual& Modelo;
+        FMarchaSep Marcha;
+        FPrendaSep Ropa;
+        UProceduralMeshComponent Malla;
+        Piezas Partes;
+        int Veces=0;
+        Banco(const SepEnsayoPatio::Banco& Datos,bool Hilos):Modelo(Datos.FiguraUE[15])
+        {
+            assert(Partes.Preparar(Datos.ClipsUE[15]));
+            Marcha.Malla=&Malla;
+            Malla.Hilos=Hilos;
+            Malla.N=int(Modelo.N+Prenda::Total);
+            Malla.Original=int(Modelo.N);
+            for (unsigned I=0;I<Modelo.N;++I)
+            {
+                const auto V=Modelo.Vertice(I);
+                Marcha.Inicial.Emplace(V.P.X,V.P.Y,V.P.Z);
+                Marcha.NormalInicial.Emplace(V.Normal.X,V.Normal.Y,V.Normal.Z);
+                Marcha.UV.Emplace(V.U,V.V);
+                Marcha.Colores.Emplace(V.R,V.G,V.B,V.A);
+                if (Hilos){Marcha.PatronTela.Emplace(.1,.2);Marcha.TramaTela.Emplace(.3,.4);}
+            }
+            Marcha.Deformada=Marcha.Inicial;
+            Marcha.Normales=Marcha.NormalInicial;
+            SepAdaptarPorte::RestaurarPrenda(Marcha,Ropa);
+            assert(Malla.Bajas==0);
+        }
+        void Probar(const Gesto& G)
+        {
+            const bool Primera=!Ropa.bCreada;
+            SepAdaptarPorte::Posar(Marcha,G,Partes,Modelo,Ropa);
+            assert(Ropa.bCreada && Malla.Puesta && !Malla.Inicial && Malla.Material==Malla.GetMaterial(0));
+            assert(Malla.Altas+Malla.Renovaciones==++Veces);
+            assert(Marcha.Inicial==Marcha.Deformada && Marcha.NormalInicial==Marcha.Normales);
+            assert(Norma(SepAdaptarPorte::Pos(Malla.Marco.Pos)-G.Cuerpo.Pos)<1.e-8);
+            const auto Global=SepAdaptarPorte::ConvertirPorte(G.Saco);
+            assert(Norma(SepAdaptarPorte::Giro(Global.Giro).Rotar(Vertical)-G.Saco.Base.Giro.Rotar(Vertical))<1.e-8);
+            if (Primera)
+            {
+                const auto& T=Ropa.Tri;
+                assert(T.Num()>int(Prenda::Indices));
+                for (int32 I=0;I<T.Num();++I)
+                {
+                    const auto K=unsigned(T[I]);
+                    assert(K<unsigned(Malla.N));
+                    if (I>=T.Num()-int(Prenda::Indices))
+                        assert(K==Modelo.N+Prenda::Triangulos[I-T.Num()+int(Prenda::Indices)]);
+                    else assert(K<Modelo.N && (K>=Partes.Falda || Partes.Indices[K]<2 || Partes.Indices[K]>5));
+                }
+            }
+            Prenda::Posar(G.Grupo,[&](unsigned K,P V){
+                const unsigned I=Modelo.N+K;
+                assert(Norma(SepAdaptarPorte::Pos(Ropa.Pos[I])-V)<1.e-9 && std::abs(Ropa.Norm[I].Largo()-1.)<1.e-6);
+            });
+            for (unsigned I=0;I<Modelo.N;++I)
+            {
+                assert(std::isfinite(Ropa.Pos[I].Largo()) && std::isfinite(Ropa.Norm[I].Largo()));
+                assert(Norma(SepAdaptarPorte::Pos(Ropa.Pos[I])-Partes.Aplicar(G,I,Modelo.Vertice(I).P))<1.e-8);
+            }
+            ++Cuadros;
+        }
+        void Recuperar()
+        {
+            SepAdaptarPorte::RestaurarPrenda(Marcha,Ropa);
+            SepAdaptarPorte::RestaurarPrenda(Marcha,Ropa);
+            assert(!Ropa.bCreada && Ropa.Pos.empty() && Ropa.Tri.empty() && Malla.Inicial && !Malla.Puesta);
+            SepAdaptarPorte::Dibujar(Marcha);
+            assert(Malla.Bajas==Malla.Altas && Malla.Originales==Malla.Bajas);
+            ++Restituciones;
+        }
+        ~Banco(){assert(Malla.Altas==2 && Malla.Bajas==2 && Malla.Renovaciones>0);}
+    };
+}

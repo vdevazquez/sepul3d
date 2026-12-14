@@ -1,0 +1,160 @@
+{
+  "firmas": {
+    "figuras.js?antes": "0b5ea78a0da9df70b027ca3bc926200bf8753b43a1e37cbc98538f690314891c",
+    "figuras.js?despues": "37175cbb2305e87bc0605f1a12e439873a8ce79a088b0fe7f3c8fa2791d983bb",
+    "locomocion.js": "07ce98e7d2f03b131426f4a96fe78b37586d8671c5551dd8afd6c41c1b200f90"
+  },
+  "series": {
+    "paredW": {
+      "n": 1001,
+      "cerca": 341,
+      "vertices": 162316,
+      "cruces": 0,
+      "peor_mm": 0
+    },
+    "paredS": {
+      "n": 1001,
+      "cerca": 309,
+      "vertices": 147084,
+      "cruces": 0,
+      "peor_mm": 0
+    },
+    "paredA": {
+      "n": 1001,
+      "cerca": 383,
+      "vertices": 182308,
+      "cruces": 0,
+      "peor_mm": 0
+    },
+    "paredD": {
+      "n": 1001,
+      "cerca": 0,
+      "vertices": 0,
+      "cruces": 0,
+      "peor_mm": 0
+    },
+    "paredSD": {
+      "n": 1001,
+      "cerca": 0,
+      "vertices": 0,
+      "cruces": 0,
+      "peor_mm": 0
+    },
+    "paredSA": {
+      "n": 1001,
+      "cerca": 380,
+      "vertices": 180880,
+      "cruces": 0,
+      "peor_mm": 0
+    },
+    "prisaS": {
+      "n": 591,
+      "cerca": 197,
+      "vertices": 93772,
+      "cruces": 0,
+      "peor_mm": 0
+    },
+    "paredMira": {
+      "n": 525,
+      "cerca": 14,
+      "vertices": 6664,
+      "cruces": 0,
+      "peor_mm": 0
+    },
+    "esquina": {
+      "n": 601,
+      "cerca": 0,
+      "vertices": 0,
+      "cruces": 0,
+      "peor_mm": 0
+    },
+    "cuarto": {
+      "n": 521,
+      "cerca": 0,
+      "vertices": 0,
+      "cruces": 0,
+      "peor_mm": 0
+    },
+    "giroSuave": {
+      "n": 386,
+      "cerca": 225,
+      "vertices": 107100,
+      "cruces": 0,
+      "peor_mm": 0
+    },
+    "giroRapido": {
+      "n": 435,
+      "cerca": 348,
+      "vertices": 165648,
+      "cruces": 0,
+      "peor_mm": 0
+    },
+    "deriva": {
+      "n": 716,
+      "cerca": 385,
+      "vertices": 183260,
+      "cruces": 0,
+      "peor_mm": 0
+    },
+    "doblar": {
+      "n": 361,
+      "cerca": 251,
+      "vertices": 119476,
+      "cruces": 0,
+      "peor_mm": 0
+    },
+    "balanceo": {
+      "n": 819,
+      "cerca": 380,
+      "vertices": 180880,
+      "cruces": 0,
+      "peor_mm": 0
+    },
+    "lateral": {
+      "n": 391,
+      "cerca": 0,
+      "vertices": 0,
+      "cruces": 0,
+      "peor_mm": 0
+    },
+    "inversa": {
+      "n": 211,
+      "cerca": 0,
+      "vertices": 0,
+      "cruces": 0,
+      "peor_mm": 0
+    },
+    "toque": {
+      "n": 109,
+      "cerca": 0,
+      "vertices": 0,
+      "cruces": 0,
+      "peor_mm": 0
+    },
+    "avanzarMirando": {
+      "n": 445,
+      "cerca": 289,
+      "vertices": 137564,
+      "cruces": 0,
+      "peor_mm": 0
+    },
+    "lateralRaton": {
+      "n": 480,
+      "cerca": 0,
+      "vertices": 0,
+      "cruces": 0,
+      "peor_mm": 0
+    },
+    "recorrer": {
+      "n": 5352,
+      "cerca": 2686,
+      "vertices": 1278536,
+      "cruces": 0,
+      "peor_mm": 0
+    }
+  },
+  "cambioSinAvance": {
+    "n": 492,
+    "maximo_mm": 0
+  }
+}

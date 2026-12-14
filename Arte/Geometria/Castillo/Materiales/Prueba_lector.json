@@ -1,0 +1,78 @@
+{
+  "sha256": {
+    "Comparar.html": "ddd9780b0175697c4feea7943211c3b7052ccc263a3dcb6d7229bf730a5b944e",
+    "comparar.py": "11c25083e8e74a338d6dae636cc91b20f3799468a832e29e37a026f5a93b262e",
+    "comparar.tmpl": "8399844470cbdd96a38ebec3e0231ef9db8a04a5101615efa9211d30c7c9779b",
+    "prueba_lector.py": "6da99f98f8098f2ef90cf2bc4727bfb07f581b749dbde24fa5a7cf84ee117a49",
+    "Vistas.json": "d0216e1bddae8e40168a3255656703ea37473cb550246ba9cc2ceec4173c6e85",
+    "Medidas.json": "ebcbe12e9b9fd867e75146f633bf6fa8b52aab9b58099d588ed04d8280144b07"
+  },
+  "autonomo": {
+    "sha256": "015690d0b5e2ab576627fdabc91965e16dcb31c70cc6521306e6d5138fcff261",
+    "bytes": 10707242
+  },
+  "interfaz": [
+    {
+      "modo": "local",
+      "pantalla": [
+        1380,
+        860
+      ],
+      "pares": [
+        "Baja",
+        "Altas",
+        "Central",
+        "Derecho",
+        "C108",
+        "C100"
+      ]
+    },
+    {
+      "modo": "autonomo",
+      "pantalla": [
+        1380,
+        860
+      ],
+      "pares": [
+        "Baja",
+        "Altas",
+        "Central",
+        "Derecho",
+        "C108",
+        "C100"
+      ]
+    },
+    {
+      "modo": "local",
+      "pantalla": [
+        390,
+        825
+      ],
+      "pares": [
+        "Baja",
+        "Altas",
+        "Central",
+        "Derecho",
+        "C108",
+        "C100"
+      ]
+    },
+    {
+      "modo": "autonomo",
+      "pantalla": [
+        390,
+        825
+      ],
+      "pares": [
+        "Baja",
+        "Altas",
+        "Central",
+        "Derecho",
+        "C108",
+        "C100"
+      ]
+    }
+  ],
+  "fallos": [],
+  "peticiones_externas": []
+}

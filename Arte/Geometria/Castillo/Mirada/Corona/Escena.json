@@ -1,0 +1,364 @@
+{
+ "archivos": {
+  "control_glb.json": "27fa6ff1c41cc3de3f0101ce5a3f0c231d94eb597bf959576e1c04713fc5c00d",
+  "control_terreno.json": "ab7670e1bb855bf68cd8f7bd49f0eea4d18f6927ec8c5f5e9702a5bb3184979a",
+  "Opticas.json": "5c8f186df3978d35f1d1f9d23e0d5d39526d7c7474853f95c88c3b2b625bcbd3",
+  "Castillo_ensayo.glb": "7644ced57e8a5a1f8d5e7c877b3fc03379b26c2bc6f477c97d87454350d8069a",
+  "Castillo/Portal1/Contraste.json": "b0ba2f05f2f8b1267f9d23bea12880a680d3d9c4961244783c00a9342e03a51c",
+  "Castillo/Materiales/Contraste.json": "e6b4055d8d82b0809b00b6f88ccaef6b4de6c4b7a6fd6e89d7243810c8619be0",
+  "Castillo/Carpinteria/Malla.json": "b57217d0a47fb159b3e54fb6b158362042bc4f97191a7f4be76887d50ca32ac1",
+  "Castillo/Mirada/Corona/Contraste.json": "a67ee760749a0e1a90de43225990790e5fe2d58e7f229b8d4daddd619f43c1f8",
+  "Castillo/Mirada/Proyeccion.json": "599a44ebd5a158203878e1f1ff6ed0dd6617657cf8eaff8d62f7088b86cd6cc4",
+  "Castillo/Mirada/Ojos_actuales.json": "4f695565fa33ced7bdc177a791caa27c855bbbf1736a5cf7f5ae4fa9be24066d",
+  "Castillo/Mirada/Ojos.json": "f69274cdeb06d7a76db1b5095f63c9c8bfbe2b5c48ad3380c19df122ef48bf11"
+ },
+ "escena": "03 · Ensayo arquitectónico · piloto",
+ "lectura": "Coordenadas proyectadas en la vista horizontal de 960 × 540. Centro óptico sin descentrar, ángulo vertical de 56°. El control de traslado se realiza contra el cálculo del GLB E. Los 25 rayos se separan medio píxel alrededor del centro. Una cobertura baja puede corresponder a hierro fino o a un punto en la silueta. No mide la posición real de los alzados.",
+ "camaras": {
+  "C100": {
+   "anio": "2025",
+   "xy_y_z_local_m": [
+    77.0086441040039,
+    -17.507923126220703,
+    80.9800033569336
+   ],
+   "distancia_centro_calculado_m": 1.599e-06,
+   "focal_mm": 19.042354583740234,
+   "error_maximo_px": 0.0002909,
+   "marcas": {
+    "punta_cruz": {
+     "uv_px": [
+      459.1843,
+      98.7633
+     ],
+     "error_transferencia_px": 0.0002068,
+     "primer_impacto_y_distancia_m": [
+      "Ensayo · Castillo_ensayo · Metal",
+      40.69353
+     ],
+     "cobertura_25_rayos": {
+      "cielo": 18,
+      "Ensayo · Castillo_ensayo · Metal": 7
+     }
+    },
+    "centro_cruz": {
+     "uv_px": [
+      459.1323,
+      103.1472
+     ],
+     "error_transferencia_px": 0.000254,
+     "primer_impacto_y_distancia_m": [
+      "Ensayo · Castillo_ensayo · Metal",
+      40.46284
+     ],
+     "cobertura_25_rayos": {
+      "cielo": 10,
+      "Ensayo · Castillo_ensayo · Metal": 15
+     }
+    },
+    "arco": {
+     "uv_px": [
+      455.5955,
+      134.4844
+     ],
+     "error_transferencia_px": 0.0002479,
+     "primer_impacto_y_distancia_m": [
+      "Ensayo · Castillo_ensayo · Piedra",
+      38.79008
+     ],
+     "cobertura_25_rayos": {
+      "Ensayo · Castillo_ensayo · Piedra": 25
+     }
+    },
+    "perfil_izquierdo": {
+     "uv_px": [
+      448.033,
+      121.8591
+     ],
+     "error_transferencia_px": 0.00022,
+     "primer_impacto_y_distancia_m": [
+      "Ensayo · Castillo_ensayo · Piedra",
+      39.77298
+     ],
+     "cobertura_25_rayos": {
+      "cielo": 16,
+      "Ensayo · Castillo_ensayo · Piedra": 9
+     }
+    },
+    "campana_alta": {
+     "uv_px": [
+      458.061,
+      148.2449
+     ],
+     "error_transferencia_px": 0.0002909,
+     "primer_impacto_y_distancia_m": [
+      "Ensayo · Castillo_ensayo · Metal",
+      38.55595
+     ],
+     "cobertura_25_rayos": {
+      "Ensayo · Castillo_ensayo · Metal": 25
+     }
+    },
+    "campana_baja": {
+     "uv_px": [
+      457.9203,
+      159.8009
+     ],
+     "error_transferencia_px": 0.0002257,
+     "primer_impacto_y_distancia_m": [
+      "Ensayo · Castillo_ensayo · Metal",
+      38.12276
+     ],
+     "cobertura_25_rayos": {
+      "Ensayo · Castillo_ensayo · Metal": 25
+     }
+    },
+    "reloj": {
+     "uv_px": [
+      498.3814,
+      261.2805
+     ],
+     "error_transferencia_px": 0.0002574,
+     "primer_impacto_y_distancia_m": [
+      "Ensayo · Castillo_ensayo · Metal",
+      28.92156
+     ],
+     "cobertura_25_rayos": {
+      "Ensayo · Castillo_ensayo · Esmalte": 15,
+      "Ensayo · Castillo_ensayo · Metal": 10
+     }
+    }
+   }
+  },
+  "C101": {
+   "anio": "2016",
+   "xy_y_z_local_m": [
+    73.7266616821289,
+    -25.82566261291504,
+    81.0445327758789
+   ],
+   "distancia_centro_calculado_m": 1.793e-06,
+   "focal_mm": 19.042354583740234,
+   "error_maximo_px": 0.0001614,
+   "marcas": {
+    "punta_cruz": {
+     "uv_px": [
+      444.0975,
+      88.069
+     ],
+     "error_transferencia_px": 0.0001102,
+     "primer_impacto_y_distancia_m": [
+      "Ensayo · Castillo_ensayo · Metal",
+      38.78398
+     ],
+     "cobertura_25_rayos": {
+      "cielo": 18,
+      "Ensayo · Castillo_ensayo · Metal": 7
+     }
+    },
+    "centro_cruz": {
+     "uv_px": [
+      443.9978,
+      92.6368
+     ],
+     "error_transferencia_px": 0.0001614,
+     "primer_impacto_y_distancia_m": [
+      "Ensayo · Castillo_ensayo · Metal",
+      38.55011
+     ],
+     "cobertura_25_rayos": {
+      "cielo": 9,
+      "Ensayo · Castillo_ensayo · Metal": 16
+     }
+    },
+    "arco": {
+     "uv_px": [
+      441.2002,
+      124.8058
+     ],
+     "error_transferencia_px": 0.0001059,
+     "primer_impacto_y_distancia_m": [
+      "Ensayo · Castillo_ensayo · Piedra",
+      36.76262
+     ],
+     "cobertura_25_rayos": {
+      "Ensayo · Castillo_ensayo · Piedra": 25
+     }
+    },
+    "perfil_izquierdo": {
+     "uv_px": [
+      432.0809,
+      110.2278
+     ],
+     "error_transferencia_px": 8.61e-05,
+     "primer_impacto_y_distancia_m": [
+      "Ensayo · Castillo_ensayo · Piedra",
+      37.63329
+     ],
+     "cobertura_25_rayos": {
+      "cielo": 18,
+      "Ensayo · Castillo_ensayo · Piedra": 7
+     }
+    },
+    "campana_alta": {
+     "uv_px": [
+      442.3832,
+      139.6853
+     ],
+     "error_transferencia_px": 0.0001125,
+     "primer_impacto_y_distancia_m": [
+      "Ensayo · Castillo_ensayo · Metal",
+      36.53829
+     ],
+     "cobertura_25_rayos": {
+      "Ensayo · Castillo_ensayo · Metal": 25
+     }
+    },
+    "campana_baja": {
+     "uv_px": [
+      442.1144,
+      151.8095
+     ],
+     "error_transferencia_px": 4.85e-05,
+     "primer_impacto_y_distancia_m": [
+      "Ensayo · Castillo_ensayo · Metal",
+      36.08246
+     ],
+     "cobertura_25_rayos": {
+      "Ensayo · Castillo_ensayo · Metal": 25
+     }
+    },
+    "reloj": {
+     "uv_px": [
+      511.6359,
+      262.6038
+     ],
+     "error_transferencia_px": 4.75e-05,
+     "primer_impacto_y_distancia_m": [
+      "Ensayo · Castillo_ensayo · Metal",
+      27.70183
+     ],
+     "cobertura_25_rayos": {
+      "Ensayo · Castillo_ensayo · Esmalte": 15,
+      "Ensayo · Castillo_ensayo · Metal": 10
+     }
+    }
+   }
+  },
+  "C102": {
+   "anio": "2018",
+   "xy_y_z_local_m": [
+    73.4536361694336,
+    -19.698022842407227,
+    81.0169906616211
+   ],
+   "distancia_centro_calculado_m": 2.004e-06,
+   "focal_mm": 19.042354583740234,
+   "error_maximo_px": 8.76e-05,
+   "marcas": {
+    "punta_cruz": {
+     "uv_px": [
+      452.3113,
+      81.1266
+     ],
+     "error_transferencia_px": 3.57e-05,
+     "primer_impacto_y_distancia_m": [
+      "Ensayo · Castillo_ensayo · Metal",
+      37.794
+     ],
+     "cobertura_25_rayos": {
+      "cielo": 19,
+      "Ensayo · Castillo_ensayo · Metal": 6
+     }
+    },
+    "centro_cruz": {
+     "uv_px": [
+      452.2303,
+      85.7879
+     ],
+     "error_transferencia_px": 5.4e-05,
+     "primer_impacto_y_distancia_m": [
+      "Ensayo · Castillo_ensayo · Metal",
+      37.55202
+     ],
+     "cobertura_25_rayos": {
+      "cielo": 6,
+      "Ensayo · Castillo_ensayo · Metal": 19
+     }
+    },
+    "arco": {
+     "uv_px": [
+      448.52,
+      118.8061
+     ],
+     "error_transferencia_px": 3.98e-05,
+     "primer_impacto_y_distancia_m": [
+      "Ensayo · Castillo_ensayo · Piedra",
+      35.75792
+     ],
+     "cobertura_25_rayos": {
+      "Ensayo · Castillo_ensayo · Piedra": 25
+     }
+    },
+    "perfil_izquierdo": {
+     "uv_px": [
+      439.9311,
+      105.1573
+     ],
+     "error_transferencia_px": 8.76e-05,
+     "primer_impacto_y_distancia_m": [
+      "cielo",
+      null
+     ],
+     "cobertura_25_rayos": {
+      "cielo": 19,
+      "Ensayo · Castillo_ensayo · Piedra": 6
+     }
+    },
+    "campana_alta": {
+     "uv_px": [
+      450.7966,
+      133.9489
+     ],
+     "error_transferencia_px": 1.57e-05,
+     "primer_impacto_y_distancia_m": [
+      "Ensayo · Castillo_ensayo · Metal",
+      35.48757
+     ],
+     "cobertura_25_rayos": {
+      "Ensayo · Castillo_ensayo · Metal": 25
+     }
+    },
+    "campana_baja": {
+     "uv_px": [
+      450.5762,
+      146.3644
+     ],
+     "error_transferencia_px": 5.12e-05,
+     "primer_impacto_y_distancia_m": [
+      "Ensayo · Castillo_ensayo · Metal",
+      35.01765
+     ],
+     "cobertura_25_rayos": {
+      "Ensayo · Castillo_ensayo · Metal": 25
+     }
+    },
+    "reloj": {
+     "uv_px": [
+      504.0036,
+      254.5164
+     ],
+     "error_transferencia_px": 4.53e-05,
+     "primer_impacto_y_distancia_m": [
+      "Ensayo · Castillo_ensayo · Metal",
+      25.78751
+     ],
+     "cobertura_25_rayos": {
+      "Ensayo · Castillo_ensayo · Esmalte": 12,
+      "Ensayo · Castillo_ensayo · Metal": 13
+     }
+    }
+   }
+  }
+ }
+}

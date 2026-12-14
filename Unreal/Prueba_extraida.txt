@@ -1,5 +1,5 @@
-Proyecto para UE5, solo fuentes. SHA256 f96288bf81ca8de92ced8a6ef3a24278ae5113750e006fdf332481ad6f93e701
-Cotejados 275 archivos reunidos en un directorio temporal vacío. Prueba en Linux sin Unreal Engine.
+Proyecto para UE5, solo fuentes. SHA256 6b24c8c12fec84e3e010900fd237f18a056b7c3989adbeaadf3ae1e25dbc8730
+Cotejados 355 archivos reunidos en un directorio temporal vacío. Prueba en Linux sin Unreal Engine.
 
 bash Herramientas/portatil.sh
 Paridad · 131 estados en 9 guiones del módulo web. Dos distancias de la mula, 17 sitios, 38 acciones.
@@ -32,20 +32,22 @@ Paridad · 131 estados en 9 guiones del módulo web. Dos distancias de la mula, 
 22 OK  Consulta de los antecedentes de Elvira sin activar un segundo capítulo. Tres mañanas, cobro único, turno de Sol y reparación tardía tras dos noches.
    Azogue · 2002 posiciones actuales preservadas. En 2002 puntos sobre el eje anterior se corrigen 819 apoyos en conflicto. Cambio máximo 113.001 cm.
 8 OK  SPL1 1123 partes, 1 terreno, 1 sección de laboratorio, 205652 triángulos totales. Paso 500 cm, 178802 caras del terreno hacia arriba, rechazo de truncado y firma inválida
-98 OK  Teselas métricas · 17175 vértices, 5455 en LF01 y 0 tangentes auxiliares. Desvío FP16 máximo 0.00438327 mm.
+145 OK  T02 · 138.616 m², 1244 vértices. Desvío UV 0.00308765 mm. En BA01, 368.5 m², 7918 tangentes según el eje y 0 auxiliares. Alternativa de asfalto con UV a 0.00191078 mm. Misma geometría y opacidad.
+146 OK  FP16 · desvío de UV1 + UV2 en mm. Regidor 0.000863027, torreones 0.0053948, Cárcel 0.00159936, BA01 0.00460616. Tangentes auxiliares en paños verticales 0.
+98 OK  Teselas métricas · 15931 vértices, 5455 en LF01 y 0 tangentes auxiliares. Desvío FP16 máximo 0.00438327 mm.
 99 OK  Remate y merlones · 1008 UV métricas a la misma escala del paño inferior. Desvío FP16 máximo 0.0298632 mm.
 106 OK  Tono de Fueros · 3584 puntos intermedios, sin juntas. Desvío FP16 máximo 0.00388111 mm.
-92 OK  ES01 · 331.739 m², 8945 vértices. Desvío UV máximo 0.00506628 mm. Simulación FP16 23.1959 mm directo y 0.00569952 mm con UV1 + UV2.
+92 OK  ES01 · 341.077 m², 10511 vértices. Desvío UV máximo 0.00520935 mm. Simulación FP16 23.2714 mm directo y 0.00569952 mm con UV1 + UV2.
 94 OK  J01 · 211.707 m², 7776 vértices, 804 sobre planos inclinados con UV vertical. Desvío UV máximo 0.00462682 mm.
 69 OK  Simulación de atributos FP16 · 406 vértices superarían los 6 mm con UV directa. Máximos 14.0507 mm en un canal y 0.005179 mm con UV1 + UV2. Sin motor.
 64 OK  Adoquín · P01 y P05 sobre 390.875 m², 2938 vértices. Desvío UV máximo 0.00465887 mm y angular 0.0112965 µrad.
 71 OK  Atlas T01 · 27418 vértices. Desvío UV máximo 0.00302404 mm y angular 0.0371461 µrad. Atributo FP16 4.34735 mm directo y 0.00106624 mm con UV1 + UV2.
-82 OK  Ramaje de la Subida · 51792 triángulos, tres grupos sin colisión. 30 combinaciones de capa y ortofoto.
+82 OK  Ramaje de la Subida · 51792 y 174564 triángulos, seis grupos sin colisión. 36 combinaciones de capa y ortofoto.
 78 OK  UV de piedra · la conversión simulada a FP16 sobre todos los vértices tiene máximos de 24.717 mm en un canal y 0.00852992 mm con UV1 + UV2.
-40 OK  Mampostería · 57260 tangentes unitarias y ortogonales, 42655 orientaciones invertidas y 98 bases auxiliares por UV degeneradas. 6070 vértices enrasados. Periodo de 3 m.
-9 OK  VIS1 290 secciones, 2407809 vértices, 1310208 triángulos. Límites NEU en cm y atributos de los estudios GLB verificados.
-10 OK  FIG1 25 figuras y objetos, 88064 triángulos. Frente local +X.
-32 OK  HIL1 · 46190 muestras textiles, 16 figuras, 96 caras de transición.
+40 OK  Mampostería · 7074 tangentes unitarias y ortogonales, 2366 orientaciones invertidas y 98 bases auxiliares por UV degeneradas. 6720 vértices enrasados. Periodo de 3 m.
+9 OK  VIS1 308 secciones, 2811170 vértices, 1524155 triángulos. Límites NEU en cm y atributos de los estudios GLB verificados.
+10 OK  FIG1 32 figuras y objetos, 127564 triángulos. Frente local +X.
+32 OK  HIL1 · 71329 muestras textiles, 23 figuras, 96 caras de transición.
    ANM1 Lope altura 179.28 cm, 27 cuadros, 55 grupos, error máximo ancla 0.000167902 mm. Suela mínima 0 cm, máxima 12.6492 cm. Apoyo z<7 mm, 285 pares, |dx| medio 0.25132 mm y máximo 5.15933 mm por 1/240 de ciclo en plano.
    ANM1 Mula altura 187.604 cm, 32 cuadros, 18 grupos, error máximo ancla 0.000165475 mm. Suela mínima 0 cm, máxima 14.2561 cm. Apoyo z<7 mm, 577 pares, |dx| medio 0.27772 mm y máximo 5.23592 mm por 1/240 de ciclo en plano.
    ANM1 Elvira altura 167.59 cm, 24 cuadros, 55 grupos, error máximo ancla 0.000177665 mm. Suela mínima 0 cm, máxima 11.7775 cm. Apoyo z<7 mm, 284 pares, |dx| medio 0.276959 mm y máximo 3.29585 mm por 1/240 de ciclo en plano.
@@ -53,8 +55,9 @@ Paridad · 131 estados en 9 guiones del módulo web. Dos distancias de la mula, 
    ANM1 Vecina altura 163.634 cm, 29 cuadros, 55 grupos, error máximo ancla 0.000178219 mm. Suela mínima 0 cm, máxima 11.6707 cm. Apoyo z<7 mm, 287 pares, |dx| medio 0.224627 mm y máximo 4.07855 mm por 1/240 de ciclo en plano.
 28 OK  REC1 · 942 caras conservadas en la colisión, 105 caras exteriores en pantalla, 3.36751 m², error máximo frente al plano fuente 0.0233756 mm.
 87 OK  Barbacana · 324 caras sin desplazamiento y 186 proyecciones. Error UV máximo FP16 0.00263215 mm. Incluido el paso a BOR1, 0.00484443 mm frente a Three.js.
-   BOR1 · 2073 celdas retiradas y 6852 triángulos añadidos (6211/599/42). 746906 caras del ensayo con Barbacana, Los Fueros, pies de 0583, 0584, 0591, 0530, 0551 y 0817, desembarco, lateral y pretil de El Salvador.
-   Firmes · 166695 vértices y centros, diferencia máxima respecto al margen gráfico de 4 o 10 mm: 0.0150765 mm. Sin alterar la colisión.
+   BOR1 · 2533 celdas retiradas y 9340 triángulos añadidos (8608/690/42). 748474 caras del ensayo con Barbacana, Los Fueros, pies de 0583, 0584, 0591, 0530, 0551, 0817, 0571 y 0556, desembarco, lateral y pretil de El Salvador.
+   TAB1 · 10057 apoyos de ES01 y desajuste global 0.00150765 cm.
+   Firmes · 171116 vértices y centros, diferencia máxima respecto al margen gráfico de 0,5, 4 o 10 mm de 0.0150765 mm. Sin alterar la colisión.
 11 OK  LDR1 373321 vértices, 744200 triángulos. Paso 50 cm, caras hacia arriba, parche original 62 × 62 vértices.
 25 OK  FAU1 · 9 tomas PCM16, silencio de interiores, desfase tras cargar, atenuación por distancia, pared y noche.
    Ramal · cede al acercarse, retiene ante escalones, rodea esquinas, gira antes de avanzar. Con y sin carga a 30, 60 y 120 Hz.
@@ -64,30 +67,44 @@ Paridad · 131 estados en 9 guiones del módulo web. Dos distancias de la mula, 
 52 OK  Umbrales de 12 mm y 0,001 mm, pausa de 100 ms, reinicio, cuatro apoyos simultáneos y corte acústico a 28 m.
    Cinco timbres distintos de pisada, motivo de ocho notas y esquila de rebaño.
 12 OK  10 s de síntesis PCM a 24000 Hz, pico 0.518143, RMS 0.0555833, saturaciones 0. No valida escucha, motor ni reproducción en dispositivo.
+132 OK  Hombro · 700 márgenes de esquina, salida limitada a 220 cm/s y 1.000 cm/s², de 24 a 240 Hz.
    Cámara · 56 grados de campo vertical en cinco formatos, límite horizontal, hombro previsto y suavizado a 30, 60 y 120 Hz. Sin render.
 13 OK  percentiles sobre cinco intervalos sintéticos. Rendimiento real UE sin medir.
 
 bash Pruebas/UE/portatil_extendido.sh
-47 OK  Ayuda de teclado · 32 asignaciones, 108 referencias cotejadas en textos. Sin motor.
-115 OK  Diario en doble de Canvas · 2376 composiciones, 11880 selecciones de apartado, hasta 71 líneas y 5520 combinaciones de página. Once estados, sin motor ni fuentes del editor.
+143 OK  Plan de primer ensayo · 8 nombres de prueba, 10 fichas y 2 marchas. Informes sintéticos. Sin ejecutar Unreal.
+47 OK  Ayuda de teclado · 32 asignaciones, 115 referencias cotejadas en textos. Sin motor.
+134 OK  Fila del pan · 3528 paneles de saludo, pregunta o respuesta en el doble de Canvas. Siete formatos y tres tamaños de letra.
+115 OK  Diario en doble de Canvas · 2376 composiciones, 11880 selecciones de apartado, hasta 74 líneas y 5520 combinaciones de página y 192 consejos por lugar y hora, 36 repartos entre carro, mula y horno. Once estados, sin motor ni fuentes del editor.
 112 OK  Auxilio · 168 casos sobre máscaras de paso de Three. 26 sin traslado, 139 reuniones y 3 denegaciones. Margen mínimo 12.3406 cm, desvío XY máximo 1.00823e-10 mm.
 107 OK  Contacto sobre rasante · 1024 propuestas, 704 giros limitados y 256 solapes de partida. Errores máximos de eje 0.0112113 mm, posición 1.15589e-08 mm, rumbo 7.50067e-12 rad y distancia 0.00557505 mm.
 108 OK  Testera · 1284 barridos, con cruces rasantes, movimientos paralelos y salida de un solape.
-114 OK  Giro físico en plano · 3072 propuestas, 872 inversiones, 93 pasos laterales, 289 giros acotados. Desvío máximo de apoyo 0.0234375 mm, rumbo 9.4401e-05 rad y distancia 0.00964107 mm.
-   Portal · distancia mínima 84.52 cm, holgura de testera -0.0205736 cm, desplazamiento máximo 46.0977 cm. Variantes 0, diferencia máxima 1.35206e-11 cm. Problemas 0.
+114 OK  Giro físico en plano · 3072 propuestas, 830 inversiones, 71 pasos laterales, 292 giros acotados. Desvío máximo de apoyo 0.0234375 mm, rumbo 9.4401e-05 rad y distancia 0.00964107 mm.
+   Portal · distancia mínima 84.52 cm, holgura de testera 0.000450964 cm, desplazamiento máximo 46.0977 cm. Variantes 0, diferencia máxima 1.35206e-11 cm. Problemas 0.
 110 OK  España 19 · 9682 parejas, 3612 tangencias y 532 solapes heredados, 531 giros necesarios. Segunda apertura estable.
-118 OK  Capa inactiva · 371248 nodos sin reemplazo, 6852 centros de triángulos y 10240 sondas interiores. 388340 contrastes, error máximo 4.36557e-10 mm.
+118 OK  Capa inactiva · 370788 nodos sin reemplazo, 9340 centros de triángulos y 10240 sondas interiores. 390368 contrastes, error máximo 4.36557e-10 mm.
    Pórtico · diferencias de conmutación respecto a Three.js 0.
 123 OK  Activación en planta · 3365 pares libres y 1678 intersecciones. 191 detectadas solo por la reserva, la cuerda o las cápsulas de la mula. 596 puntos libres rechazados antes por las cajas de 65 cm.
    Levante · distancia mínima 85.7029 cm, holgura de las tres cápsulas -0.0448539 cm, desplazamiento máximo 450.887 cm. Variantes 0, diferencias máximas 6.82121e-12 cm y 9.56923e-12 rad.
 119 OK  Levante · planos 1 a 7, 20651 rescates sobre la rasante real de ensayo. 14888 con ramal, 18939 giros y 96 ajustes dobles. 2924 y 2220 tangencias en ambos extremos. 20651 controles de referencia y segundas lecturas sin desplazamiento.
+   Variantes 0, incompatibles 0, diferencia máxima 0 cm y 4.44089e-15 rad.
+124 OK  Fernán González 12 · planos 1 a 8, 3611 pares de referencia. 2890 recolocados, 1847 con ramal y 0 solo por la cuerda. 721 pares libres intactos. Relectura con el plano 9 sin cambios.
+125 OK  Apoyos de Fernán González · 17 cotas distintas en más de 2 m en el mismo punto, máxima 238.124 cm. 355 partidas cambian más de 2 m entre origen y destino. Error máximo de cota antigua 3.63798e-12 cm. Traslado máximo 403.394 cm.
+128 OK  Rescates suplementarios · 396 conflictos simultáneos en Fernán y Levante, 116 por el ramal con centros y cuerpo del animal libres, sin diferencias al reabrir.
+   Cola · error de ancla 0.000220814 mm, bota 3.97205e-14 mm, ajuste 1.81899e-11 mm, giro 3.83693e-13°, gesto mayor 8.74089 cm, radio exterior 36.4733 cm.
+126 OK  Puesto de Inés · 7 personas diferentes, 25139 vértices, 39500 triángulos. 285 tramos, 840 claves y 840 poses intermedias. 14 botas y 24 rumbos en pendiente.
+127 OK  Reloj de espera · 12 combinaciones de distancia y cadencia. 30, 15 y 6 actualizaciones por segundo, congelación desde 33,5 m y al ocultar la figura.
+129 OK  TAB1 · 5002 centros y 220 pares verticales con apoyo superior, altura máxima 14.4753 cm. Las 898 caras del perfil de control siguen en BOR1.
+   Botas · 1221 poses de raíz, 351648 sondas, 1297 apoyos corregidos. Alza máxima 15.7895 cm. Penetración >1 mm de 880 a 0 botas. Máximos 157.395 y 0 mm.
+130 OK  Subida · dos sentidos, marcha y parada en los cinco cantos. Corrección local de las suelas en cm. Sin mover la raíz ni el ojo.
+133 OK  Fila del pan · 21 respuestas únicas en seis hornadas, 7776 consultas de distancia, hora, lugar y vista. Guardado ordenado y lectura sin duplicados.
 96 OK  Impulso · 280 velocidades de World restauradas en 1120 combinaciones de entrada y ajuste de posición. Máximo 4.2 m/s.
 89 OK  Los Fueros · 12334 pasos en cinco series, 30, 60 y 120 Hz. 474 estados frente a Three.js. Diferencia máxima de posición 7.00754e-08 mm y de depósito 0.00116953 mm. Separación mínima 1.14569 m.
 90 OK  Reguero · 215 reanudaciones con la caída en curso. 48 semillas, 1728 caras. Desfase máximo de vuelo 1.10755 µs. 44 registros anómalos rechazados.
 102 OK  Los Fueros · 3851 partidas, 2795 rescates, 885 con ramal y 149 en plena llegada. 3851 reaperturas sin desplazar de nuevo. Máximo 2.88472 m.
 103 OK  Apoyos del pretil · mayor diferencia XY con el prototipo 1.04351e-11 mm. Desnivel máximo respecto a BOR1 0.00363733 mm. Ajustes distintos 0 y fallos 0.
    7 cotas históricas con una diferencia superior a 2 m comprobadas en el plano de origen.
-29 OK  28 reapariciones ocupadas en 7 puestos y 7 sitios de la cola, desplazamiento máximo 91.000 cm. Seis rodeos guiados, separación mínima 91.040 cm.
+29 OK  28 reapariciones ocupadas en 7 puestos y 7 sitios de la cola, desplazamiento máximo 181.000 cm. Seis rodeos guiados, separación mínima 91.040 cm.
 31 OK  Reubicación desde el centro de 11 muebles de las plazas en planta · 22 salidas, máximo 96.000 cm, 0 sin salida libre. Se preserva el apoyo al bloquear todas las direcciones.
 30 OK  Suelas y saya. Cadencia de referencia por fase a 115, 165 y 420 cm/s en 30, 60 y 120 Hz, sin nuevos apoyos al detenerse.
 53 OK  Contactos por pose de GLB · 24 perfiles a 30, 60 y 120 Hz, 166320 muestras de extremidades. 1105 suelas y 1365 cascos, 153 apoyos al frenar. Sin eventos en el aire ni dobles.
@@ -102,11 +119,11 @@ bash Pruebas/UE/portatil_extendido.sh
 42 OK  Aro sustituible · 384 caras junto a la cuenta y 448 en el molino. Índices separados sin vértices compartidos con el resto.
 43 OK  Soportes de dos mesas y tres presentaciones de carro · 150 contactos, corrección máxima inicial de la base 12.988 cm, residuo 0.000 mm.
 44 OK  Sacos registrados en la mesa y el carro. Tras el desenlace se conserva el inventario y se despeja el puesto. Recuperación tardía comprobada.
-   Vano cargado 154 a 182 m, 60 Hz · 505 posiciones. Disco 38.851, mula 55.670, S1 48.607, S2 39.497, cota de movimiento entre muestras 2.507, margen bajo dintel 16.483 cm.
-   Vano cargado 181,50 a 154 m, 60 Hz · 510 posiciones. Disco 27.642, mula 44.203, S1 28.349, S2 48.672, cota de movimiento entre muestras 2.024, margen bajo dintel 16.259 cm.
+   Vano cargado 154 a 182 m, 60 Hz · 505 posiciones. Disco 38.851, mula 55.670, S1 49.987, S2 40.910, cota de movimiento entre muestras 2.507, margen bajo dintel 16.483 cm.
+   Vano cargado 181,50 a 154 m, 60 Hz · 510 posiciones. Disco 27.642, mula 44.203, S1 29.697, S2 50.095, cota de movimiento entre muestras 2.024, margen bajo dintel 16.259 cm.
 46 OK  Azogue · seis pasos con carga. Siluetas convexas de todas las claves y reposo de la mula, S1 y S2. Vano experimental.
 Trigo al Museo 60 Hz · 107.433 s · 176.907 m · holgura pie 42.696 cm en D817 · inclinación máxima de cara 15.262° · muestras sobre límite 0 · envolvente 34.417 cm · mula 20.837 cm en D817 · 13.895° · ramal 223.895–248.295 cm · retenciones 0 · resultado 1
-Subida y regreso 60 Hz · 149.833 s · 185.252 m · holgura pie 0.909 cm en D10387 · inclinación máxima de cara 46.128° · muestras sobre límite 0 · retenciones 0 · resultado 1
+Subida y regreso 60 Hz · 149.833 s · 185.252 m · holgura pie 0.909 cm en D10454 · inclinación máxima de cara 46.128° · muestras sobre límite 0 · retenciones 0 · resultado 1
 Porte S2 60 Hz · 94.333 s · 139.343 m · holgura pie 42.709 cm en D817 · inclinación máxima de cara 15.262° · muestras sobre límite 0 · envolvente 5.058 cm · mula 18.303 cm en D817 · 13.895° · ramal 101.244–291.803 cm · retenciones 0 · resultado 1
 Retorno Azogue 60 Hz · 109.633 s · 161.988 m · holgura pie 42.705 cm en D817 · inclinación máxima de cara 15.262° · muestras sobre límite 0 · envolvente 4.921 cm · mula 18.310 cm en D817 · 13.895° · ramal 189.832–221.226 cm · retenciones 0 · resultado 1
    0 sacos, Cruce hacia el Museo 60 Hz · 17.033 s · 27.815 m · holgura pie 57.212 cm en D10022 · inclinación máxima de cara 11.529° · muestras sobre límite 0 · envolvente 15.609 cm · mula 30.329 cm en lope · 11.529° · ramal 180.144–228.368 cm · retenciones 0 · resultado 1
@@ -118,7 +135,30 @@ Retorno Azogue 60 Hz · 109.633 s · 161.988 m · holgura pie 42.705 cm en D817 
 48 OK  Dieciocho cruces del Azogue. Ambos sentidos, tres cargas y tres frecuencias. Mismo eje. P5 sin sobrescribir.
 39 OK  Prueba adicional desde el lado del Museo al Trigo con la mula cargada. El punto 5 se conserva.
 24 OK  Ejes y entrega S2 en planta con obstáculos, dos viandantes y Lope. Sin integración física en altura, sin Chaos ni motor.
-38 OK  Prismas de cámara · 393 contornos, 4704 caras, 303 pares de cotas absolutas. 3624 barridos horizontales y 606 verticales en aislamiento.
+135 OK  Ramal · 100 maniobras de 24 a 144 Hz. 10288 poses sujetas y 11544 libres, caída y retoma antes de 0,36 s. Mayor desviación local en tramo suelto 2.9191 cm.
+136 OK  Ramal sobre rasante · 27 secuencias y 80695 poses. Anclajes y finitud. Altura mínima 2.0740 cm, muestras bajo el umbral de 12 mm 0, segmentos a menos de 12 mm de un lindero 0, tramo máximo 63.5662 cm.
+38 OK  Prismas de cámara · 460 contornos, 5524 caras, 370 pares de cotas absolutas. 4440 barridos horizontales y 740 verticales en aislamiento.
    Cuenta, 97,50 s · distancia de Elvira 11.5494 m. Alto y medio · código 5591 a 2.82566 m · código 5591 a 2.82237 m
-81 OK  Dos anclajes · 1317 pares desde la lente, 77 con obstáculo, 0 en un solo rayo. 131 despejados a ≤2,65 m, 27 de Cuenta. 2 transiciones interpoladas con una sola visual libre. Geometría fija del ensayo sin vehículos.
-27 OK  CAM1 · 90 parejas a 1,65 m. 10368000 muestras de profundidad en la geometría del cliente. Frente, derecha y arriba comprobados. Sin motor.
+81 OK  Dos anclajes · 1317 pares desde la lente, 76 con obstáculo, 0 en un solo rayo. 131 despejados a ≤2,65 m, 27 de Cuenta. 2 transiciones interpoladas con una sola visual libre. Geometría fija del ensayo sin vehículos.
+C94 · eje 9.53864 m, muestra vecina 9.52572 m, superficie 7116
+C95 · eje 4.80822 m, muestra vecina 4.76743 m, superficie 7101
+C96 · eje 6.89538 m, muestra vecina 10.3706 m, superficie 5394
+C97 · eje 5.69283 m, muestra vecina 5.71961 m, superficie 37116
+C98 · eje 6.88306 m, muestra vecina 6.81141 m, superficie 17608
+C99 · eje 11.1653 m, muestra vecina 11.1654 m, superficie 32101
+C100 · eje 29.2169 m, muestra vecina 29.166 m, superficie 5540
+C101 · eje 27.7729 m, muestra vecina 27.7495 m, superficie 5540
+C102 · eje 25.7974 m, muestra vecina 25.8336 m, superficie 5540
+C103 · eje 6.82052 m, muestra vecina 6.85194 m, superficie 32111
+C104 · eje 8.15758 m, muestra vecina 7.92641 m, superficie 1
+C105 · eje 7.70616 m, muestra vecina 7.5286 m, superficie 40019
+C106 · eje 8.74437 m, muestra vecina 8.69342 m, superficie 40019
+C107 · eje 32.9283 m, muestra vecina 32.5328 m, superficie 7131
+C108 · eje 5.85966 m, muestra vecina 5.86032 m, superficie 5540
+C109 · eje 3.57722 m, muestra vecina 3.57421 m, superficie 5540
+C110 · eje 6.03446 m, muestra vecina 5.97793 m, superficie 40012
+C111 · eje 4.85485 m, muestra vecina 4.8204 m, superficie 40023
+C112 · eje 5.35818 m, muestra vecina 5.30764 m, superficie 40023
+C113 · eje 5.6111 m, muestra vecina 5.56005 m, superficie 40023
+C114 · eje 3.85804 m, muestra vecina 3.85271 m, superficie 7126
+27 OK  CAM1 · 111 parejas a 1,65 m. 12787200 muestras de profundidad en la geometría del cliente. Frente, derecha y arriba comprobados. Sin motor.

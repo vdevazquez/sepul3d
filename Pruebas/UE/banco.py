@@ -23,7 +23,7 @@ RES=(1920,1080)
 def recursos():
     with Path(__file__).with_name('recursos.csv').open(encoding='utf-8-sig',newline='') as f:
         ids={int(r['id']):r['nombre'] for r in csv.DictReader(f,delimiter=';')}
-    if set(ids)!=set(range(25)): raise ValueError('Revisar recursos.csv')
+    if set(ids)!=set(range(32)): raise ValueError('Revisar recursos.csv')
     return {-1:'vacio',**ids}
 
 
@@ -81,8 +81,8 @@ def validar_ficha(entrada,numero,hora):
 
 def probar():
     tabla=recursos()
-    plan=preparar('editor',list(range(25)),[9,14,17],1300,15)
-    assert len(plan)==156 and len({(e,m) for _,_,e,m,_ in plan})==156
+    plan=preparar('editor',list(range(32)),[9,14,17],1300,15)
+    assert len(plan)==198 and len({(e,m) for _,_,e,m,_ in plan})==198
     for i,_,_,modo,cmd in plan:
         assert i in tabla
         assert ('-Patron' in cmd)==(i>=0 and modo=='imagen')
@@ -95,7 +95,7 @@ def probar():
         try: analizar(io.StringIO('i,ms\n'+cadena+'\n'))
         except ValueError: continue
         raise AssertionError('Se aceptó un registro inválido')
-    print('Banco · 25 piezas y mapa vacío, tres horas, 156 órdenes verificadas sin lanzarlas. Percentiles y rechazo de cinco series inválidas. Sin motor.')
+    print('Banco · 32 piezas y mapa vacío, tres horas, 198 órdenes verificadas sin lanzarlas. Percentiles y rechazo de cinco series inválidas. Sin motor.')
 
 
 def ejecutar(editor,plan,serie,duracion):
@@ -151,9 +151,9 @@ def main():
     modo.add_argument('--prueba',action='store_true')
     opciones=parser.parse_args()
     if opciones.prueba: return probar()
-    numeros=list(range(25)) if opciones.todos else list(dict.fromkeys(opciones.recursos))
+    numeros=list(range(32)) if opciones.todos else list(dict.fromkeys(opciones.recursos))
     horas=list(dict.fromkeys(opciones.horas))
-    if not all(0<=i<=24 for i in numeros): parser.error('Recursos de 0 a 24')
+    if not all(0<=i<=31 for i in numeros): parser.error('Recursos de 0 a 31')
     if not all(0<=i<=23 for i in horas): parser.error('Horas de 0 a 23')
     if not 5<=opciones.duracion<=300: parser.error('Duración de 5 a 300 s')
     serie=secrets.randbelow(900000000)+100000000

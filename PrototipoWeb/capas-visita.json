@@ -1,0 +1,29 @@
+[
+  {
+    "archivo": "MDT05.json",
+    "original": 380381,
+    "comprimido": 18234,
+    "algoritmo": "Zstandard 17",
+    "sha256": "110b3f07ffab7ab5325a7f315df1cddd50736ea1d26d9b5d6b1f6d4fb058d22a",
+    "elementos": 90000,
+    "control": "110b3f07ffab7ab5325a7f315df1cddd50736ea1d26d9b5d6b1f6d4fb058d22a"
+  },
+  {
+    "archivo": "Oclusion.json",
+    "original": 3274511,
+    "comprimido": 990987,
+    "algoritmo": "Zstandard 17",
+    "sha256": "4a54fb342639625ff39093df2b257385b09969d6543c30958339e6d42ce4e676",
+    "elementos": 2449924,
+    "control": "4a54fb342639625ff39093df2b257385b09969d6543c30958339e6d42ce4e676"
+  },
+  {
+    "archivo": "suelo2025.json",
+    "original": 2225595,
+    "comprimido": 197447,
+    "algoritmo": "Zstandard 17",
+    "sha256": "6e27eab72dc4c88cae7b9d4fc13fa7200ec1d586fee14f4e99e6b6c73fb74138",
+    "elementos": 373321,
+    "control": "d08bfdda6136b17e094ac1d37a451013e7874604f24f0ea245b660d731d0d899"
+  }
+]

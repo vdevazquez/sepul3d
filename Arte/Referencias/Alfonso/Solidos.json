@@ -1,0 +1,125 @@
+{
+ "nota": "La proyección cuenta vértices en el campo de la cámara, sin interpretar oclusiones. El perfil biselado no afecta a la huella de contacto en planta. Las cotas del muro se conservan en los extremos aunque la colisión del motor usa un máximo por tramo.",
+ "curva": {
+  "id": "Curva",
+  "sha256_glb": "3abf62f6dcdd7fe06c66753fe55927ccc531150429437fd71b0290a0ba87aeec",
+  "sha256_prismas": "36fcd45efaa5ce2dacdd96e66c7bd3e1b6638c2fea6d0e05e109ea02a8f1f017",
+  "material": "Mampostería clara",
+  "primitivas": 1,
+  "triangulos": 296,
+  "aristas": 444,
+  "vertices": 150,
+  "superficie_m2": 58.168128,
+  "volumen_incluida_base_m3": 13.403313,
+  "area_min_mm2": 445.89504,
+  "area_uv_min_mm2": 445.899567,
+  "coseno_min_normal_cara": 0.999998,
+  "area_en_planta_m2": 7.741606,
+  "diferencia_planta_mm2": 0.76751,
+  "error_max_anclas_mm": 0.000289,
+  "mayor_exceso_Z_por_prisma_m": 0.079878,
+  "altura_corona_sobre_rejilla": {
+   "n": 1400,
+   "min_med_max_m": [
+    0.681796,
+    0.792164,
+    0.923065
+   ]
+  },
+  "base_enterrada": {
+   "n": 1400,
+   "min_med_max_m": [
+    0.602115,
+    0.905377,
+    1.44595
+   ]
+  },
+  "camaras": {
+   "C95": {
+    "distancia_XY_m": 11.552299,
+    "margen_pie_m": 11.277299,
+    "vertices_en_cuadro": 0,
+    "vertices_totales": 150
+   },
+   "C99": {
+    "distancia_XY_m": 2.91427,
+    "margen_pie_m": 2.63927,
+    "vertices_en_cuadro": 34,
+    "vertices_totales": 150
+   },
+   "C103": {
+    "distancia_XY_m": 3.683256,
+    "margen_pie_m": 3.408256,
+    "vertices_en_cuadro": 146,
+    "vertices_totales": 150
+   },
+   "C104": {
+    "distancia_XY_m": 5.318097,
+    "margen_pie_m": 5.043097,
+    "vertices_en_cuadro": 0,
+    "vertices_totales": 150
+   }
+  }
+ },
+ "peana": {
+  "id": "Peana",
+  "sha256_glb": "2925e84be503866e84ee75cf48868ec6df778b960ee16230d0969749d48e1d3f",
+  "sha256_prismas": "285f63fdf5ad67bcb440834321acd127fab678155e52ea52dd426310de5a1e61",
+  "material": "Piedra",
+  "primitivas": 1,
+  "triangulos": 60,
+  "aristas": 90,
+  "vertices": 32,
+  "superficie_m2": 10.174507,
+  "volumen_incluida_base_m3": 2.088126,
+  "area_min_mm2": 3014.014219,
+  "area_uv_min_mm2": 3014.018066,
+  "coseno_min_normal_cara": 1.0,
+  "area_en_planta_m2": 2.641313,
+  "diferencia_planta_mm2": 0.058714,
+  "error_max_anclas_mm": 4.8e-05,
+  "mayor_exceso_Z_por_prisma_m": 0.0,
+  "altura_corona_sobre_rejilla": {
+   "n": 200,
+   "min_med_max_m": [
+    0.357698,
+    0.482283,
+    0.587755
+   ]
+  },
+  "base_enterrada": {
+   "n": 200,
+   "min_med_max_m": [
+    0.203245,
+    0.308717,
+    0.433302
+   ]
+  },
+  "camaras": {
+   "C95": {
+    "distancia_XY_m": 0.601829,
+    "margen_pie_m": 0.326829,
+    "vertices_en_cuadro": 0,
+    "vertices_totales": 32
+   },
+   "C99": {
+    "distancia_XY_m": 15.433222,
+    "margen_pie_m": 15.158222,
+    "vertices_en_cuadro": 32,
+    "vertices_totales": 32
+   },
+   "C103": {
+    "distancia_XY_m": 8.272833,
+    "margen_pie_m": 7.997833,
+    "vertices_en_cuadro": 0,
+    "vertices_totales": 32
+   },
+   "C104": {
+    "distancia_XY_m": 4.667357,
+    "margen_pie_m": 4.392357,
+    "vertices_en_cuadro": 32,
+    "vertices_totales": 32
+   }
+  }
+ }
+}

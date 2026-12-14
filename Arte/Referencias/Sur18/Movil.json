@@ -1,0 +1,74 @@
+[
+ {
+  "ancho": 320,
+  "alto": 640,
+  "tactil": true,
+  "autonomo": false,
+  "sha256": "26173be5fa1a5770cddf6353565c4b6b83a8d049fe0a23e0cf8ef971bcc7c7cd",
+  "cambios": 3,
+  "marcas": 45,
+  "imagenes_externas": 6,
+  "solicitudes_otros_dominios": 0,
+  "errores": []
+ },
+ {
+  "ancho": 390,
+  "alto": 844,
+  "tactil": true,
+  "autonomo": false,
+  "sha256": "26173be5fa1a5770cddf6353565c4b6b83a8d049fe0a23e0cf8ef971bcc7c7cd",
+  "cambios": 3,
+  "marcas": 45,
+  "imagenes_externas": 6,
+  "solicitudes_otros_dominios": 0,
+  "errores": []
+ },
+ {
+  "ancho": 1280,
+  "alto": 920,
+  "tactil": false,
+  "autonomo": false,
+  "sha256": "26173be5fa1a5770cddf6353565c4b6b83a8d049fe0a23e0cf8ef971bcc7c7cd",
+  "cambios": 3,
+  "marcas": 45,
+  "imagenes_externas": 6,
+  "solicitudes_otros_dominios": 0,
+  "errores": []
+ },
+ {
+  "ancho": 320,
+  "alto": 640,
+  "tactil": true,
+  "autonomo": true,
+  "sha256": "623123bb748acd7727612ae0d74c48c9cd3d4c3899557d5787408cbe6a66d46e",
+  "cambios": 3,
+  "marcas": 45,
+  "imagenes_externas": 0,
+  "solicitudes_otros_dominios": 0,
+  "errores": []
+ },
+ {
+  "ancho": 390,
+  "alto": 844,
+  "tactil": true,
+  "autonomo": true,
+  "sha256": "623123bb748acd7727612ae0d74c48c9cd3d4c3899557d5787408cbe6a66d46e",
+  "cambios": 3,
+  "marcas": 45,
+  "imagenes_externas": 0,
+  "solicitudes_otros_dominios": 0,
+  "errores": []
+ },
+ {
+  "ancho": 1280,
+  "alto": 920,
+  "tactil": false,
+  "autonomo": true,
+  "sha256": "623123bb748acd7727612ae0d74c48c9cd3d4c3899557d5787408cbe6a66d46e",
+  "cambios": 3,
+  "marcas": 45,
+  "imagenes_externas": 0,
+  "solicitudes_otros_dominios": 0,
+  "errores": []
+ }
+]

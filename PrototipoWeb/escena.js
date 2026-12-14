@@ -1,3 +1,6 @@
+import {encuadrar} from './retrato.js'
+import {prepararActores} from './actuacion.js'
+import {fundirCuerpo} from './hombro.js'
 import {actualizarRamal} from './ramal.js'
 import {pisadas,situar} from './pisadas.js'
 import {enElAire} from './semillas.js'
@@ -8,7 +11,7 @@ import {visibilidad} from './visibilidad.js'
 import {flight} from './vuelo.js'
 import * as T from 'three'
 import {landscape,world} from './paisaje.js'
-import {persona,mula,objeto,detalleFiguras,sueloVisual} from './figuras.js'
+import {persona,personaFila,rumboFila,mula,objeto,detalleFiguras,sueloVisual} from './figuras.js'
 import {height,places,dist,main,lerp,clear,clamp,wall} from './geo.js'
 import {C,angle,bearing,people,offset} from './motor.js'
 const face={ines:Math.PI,puesto:Math.PI,corral:Math.PI,carro:0,lope:1.55,domingo:2.5,cuenta:2.9,martin:-1.55,yusuf:Math.PI,sol: -.5,sancha:Math.PI,grano:1.2,huellas:.6}
@@ -20,7 +23,7 @@ export class Stage{
   const scene=this.scene=new T.Scene(),camera=this.cam=new T.PerspectiveCamera(C.fovVertical,innerWidth/innerHeight,.052,740)
   const renderer=this.renderer=new T.WebGLRenderer({canvas:id('view'),antialias:!new URLSearchParams(location.search).has('sinMSAA'),alpha:false,powerPreference:'high-performance'})
   this.filtro=visibilidad(renderer,scene,camera)
-  this.light=landscape(scene,renderer);this.flight=flight(scene)
+  this.light=landscape(scene,renderer);this.flight=flight(scene);this.paisaje=new Set(scene.children)
   this.ahorro=materialesLigeros(renderer,scene,camera);this.renderizar=paseUnico(renderer)
   this.room=new T.Scene()
   this.room.background=new T.Color(0x173031)
@@ -49,7 +52,7 @@ export class Stage{
   this.centroCabeza=new T.Vector3()
   this.pisadas=pisadas(this.nodes)
   for(const k of ['carro','corral','cuenta','grano','huellas','puesto','oveja1','oveja2','oveja3'])add(k,objeto(k),['grano','huellas'].includes(k)?0:['carro','puesto','corral'].includes(k)?2.7:1)
-  for(let i=0;i<7;i++)add('fila'+i,persona(i%2?'vecina':'vecino'))
+  for(let i=0;i<7;i++)add('fila'+i,personaFila(i))
   for(let i=0;i<2;i++)add('paso'+i,persona(i?'vecina':'vecino'))
   for(let i=0;i<maxGrupos;i++)add('rastro'+i,objeto('grano'),0)
   this.caida=enElAire(scene)
@@ -74,8 +77,8 @@ export class Stage{
   const view=this.view=w.camera(cameraReady?0:dt,opt.eye,opt.gentle)
   cam.position.set(view.position[0],view.z,-view.position[1]);cam.rotation.set(-view.pitch,-view.yaw,0,'YXZ')
   cam.updateMatrixWorld()
-  this.flight(d.lab&&opt.cars,d.lab&&opt.trees);this.light(p,opt.solar??s.minuto,d.lab,opt.debug,opt.traces,opt.ortho,opt.light&&!opt.eco)
-  const seen=new Set(),tagged=[],current=w.nearby()
+  this.flight(d.lab&&opt.cars,d.lab&&opt.trees);this.flight.vegetacion(d.lab&&opt.trees,cam,opt.eco);this.light(p,opt.solar??s.minuto,d.lab,opt.debug,opt.traces,opt.ortho,opt.light&&!opt.eco)
+  const seen=new Set(),rotulos=[],tagged=[],current=w.nearby()
   const body=(k,pt,yaw,v=0,count=0,held=false)=>{
    const o=this.nodes[k],range=dist(p,pt)
    if(!o||range>43&&k!=='elvira')return
@@ -95,15 +98,15 @@ export class Stage{
    // visible. En pendiente protege también la cabeza después de animarla.
    if(k==='mula'&&cerca<1.28&&(view.z-sueloVisual(pt)<2.12||
      this.cabeza.getWorldPosition(this.centroCabeza).distanceToSquared(cam.position)<.74**2))return
+   if(k==='elvira')this.sueloElvira=ground
    o.visible=true;seen.add(k)
    const sh=this.shadows[k]
    if(sh)apoyar(sh,o,ground)
    if(this.labels[k]&&!(k==="mula"&&dist(view.position,pt)<2.05)&&opt.names&&!menu&&range<15&&(k!=='mula'||!s.ramal)&&clear(p,pt,.08,d.lab)){
     const point=world(pt,(k==='huellas'||k==='grano')?.38:k.startsWith('oveja')?1.18:k==='cuenta'?1.6:2.04)
-    const alto=point.clone(),medio=world(pt,
+    const alto=point,medio=world(pt,
       k==='huellas'||k==='grano'?.06:k.startsWith('oveja')?.55:k==='cuenta'?.87:k==='corral'?.8:1.32)
-    point.project(cam)
-    if(point.z<1&&point.z>0&&Math.abs(point.x)<.92&&Math.abs(point.y)<.86)tagged.push([k,(point.x+1)*innerWidth/2,(1-point.y)*innerHeight/2,range,alto,medio])
+    rotulos.push([k,range,alto,medio])
    }
   }
   body('elvira',p,d.a,w.speed,0,s.ramal)
@@ -131,7 +134,10 @@ export class Stage{
    const k='oveja'+(i+1),done=s.ovejas.includes(k)
    body(k,done?[19-i*.8,1+i*.7]:places[k],i*2.35+Math.sin(t*.6+i)*.22)
   }
-  for(let i=0;i<w.state.cola;i++)body('fila'+i,w.pos['fila'+i],1.18)
+  for(let i=0;i<w.state.cola;i++){
+   const id='fila'+i,pt=w.pos[id],siguiente=w.pos[i?'fila'+(i-1):'ines']
+   body(id,pt,rumboFila(i,pt,siguiente||places.ines))
+  }
   for(const [i,n] of w.vecinos.gente.entries())if(n)body('paso'+i,n.p,n.a,n.v)
   if(!w.state.abierto)this.labels.ines.textContent='Puesto de Inés'
   else this.labels.ines.textContent='Inés'
@@ -140,6 +146,8 @@ export class Stage{
   for(const l of Object.values(this.labels))l.hidden=true
   this.marker.visible=opt.debug;this.marker.position.copy(world(p,.03))
   actualizarRamal(this,w,sueloVisual)
+  const restaurar=prepararActores(this,w,this.actuacion)
+  try{
   if(this.porte){
    this.porte.actualizar(this.pasoPorte)
    for(const k of seen){
@@ -147,8 +155,20 @@ export class Stage{
     detalleFiguras(o,Math.hypot(o.position.x-cam.position.x,o.position.z-cam.position.z)<6)
    }
   }
-  this.ahorro(opt.eco)
-  try{this.renderizar(this.scene,this.cam,opt.eco)}finally{this.ahorro(false)}
+  const restaurarLente=encuadrar(this,menu)
+  const restaurarVista=fundirCuerpo(this.nodes.elvira,this.porte?1:view.presencia)
+  try{
+    // Al dejar una conversación, los nombres se proyectan con la misma
+    // lente que está volviendo al hombro. La cadena no cambia en el mapa.
+    for(const [k,range,alto,medio] of rotulos){
+      const punto=alto.clone().project(cam)
+      if(punto.z<1&&punto.z>0&&Math.abs(punto.x)<.92&&Math.abs(punto.y)<.86)
+       tagged.push([k,(punto.x+1)*innerWidth/2,(1-punto.y)*innerHeight/2,range,alto,medio])
+    }
+    this.ahorro(opt.eco)
+    this.renderizar(this.scene,this.cam,opt.eco)
+  }finally{this.ahorro(false);restaurarVista();restaurarLente()}
+  }finally{restaurar()}
   // Reserva las zonas de brújula, topónimo y mensajes antes de componer los rótulos.
   const right=innerWidth*.967,top=innerHeight*(innerHeight<=550?.02:.04)
   const size=innerHeight<=550?88:clamp(innerWidth*.12,106,174)

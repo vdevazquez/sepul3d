@@ -1,0 +1,32 @@
+{
+ "three": "170",
+ "sha256": {
+  "malla": "279fbe488d0214aeef5b6b7fdebd7abe597aadd03e78cdeb46bf1689ae3349c1",
+  "modulo": "22901d52ed35fde60e8873e65d7d5219ca50bc5316f860b16eb1c3d54b5243c1"
+ },
+ "metodo": "THREE.Ray.intersectTriangle. Rayo vertical desde Z 130 sobre cada cara de la malla en Float32. En cantos se elige la mayor altura. Un segundo interpolador desactivado debe devolver undefined en todos los controles.",
+ "centros": {
+  "n": 5002,
+  "comunes": 5002,
+  "sin_suelo": 0,
+  "error_maximo_m": 1.4210854715202004e-14
+ },
+ "bordes": {
+  "n": 120,
+  "comunes": 120,
+  "sin_suelo": 0,
+  "error_maximo_m": 0
+ },
+ "lados_a_3mm": {
+  "n": 240,
+  "comunes": 240,
+  "sin_suelo": 0,
+  "error_maximo_m": 1.4210854715202004e-14
+ },
+ "entorno": {
+  "n": 1088,
+  "comunes": 231,
+  "sin_suelo": 857,
+  "error_maximo_m": 1.4210854715202004e-14
+ }
+}

@@ -1,0 +1,195 @@
+{
+  "control_e": "cb25a4748c4d515612a0b9087d51355eefce499c6d62cd7104c7d6cb04024e23",
+  "lectura": "17062bd2a91db22c7a2741ad639fd1b84adeb1979810479f03fcffbbf26de935",
+  "esfera": "c7a2d23c9b55a35278727411e880b139b32a1c0afd5b89db742cb34f0b925b92",
+  "placa": {
+    "numero": 1,
+    "u_m": 4.314,
+    "z_m": 82.124,
+    "d_m": 0.027,
+    "ancho_m": 0.159,
+    "alto_m": 0.159,
+    "centro_xyz_m": [
+      48.825283,
+      -16.586006,
+      82.124
+    ],
+    "eje_xy": [
+      0.336081,
+      0.941833
+    ],
+    "normal_xy": [
+      0.941833,
+      -0.336081
+    ],
+    "distancia_xy_DGC_m": 2.782623,
+    "direccion_dgc": "PZ ESPAÑA 1",
+    "direccion_xy_m": [
+      51.3425,
+      -15.4
+    ],
+    "arista": "F0540-00-010"
+  },
+  "inscripciones": [
+    {
+      "rotulo": "Sepúlveda",
+      "paño": "F0540-00-010",
+      "centro_u_z_m": [
+        3.9701475409836067,
+        81.0350396039604
+      ],
+      "ancho_alto_m": [
+        0.33442622950819667,
+        0.06764356435643565
+      ],
+      "fondo_y_frente_m": [
+        0.032,
+        0.035500000000000004
+      ],
+      "vertices": 322
+    },
+    {
+      "rotulo": "Villa del",
+      "paño": "F0540-00-010",
+      "centro_u_z_m": [
+        3.9111311475409836,
+        80.96256435643564
+      ],
+      "ancho_alto_m": [
+        0.2262295081967213,
+        0.04348514851485148
+      ],
+      "fondo_y_frente_m": [
+        0.032,
+        0.035500000000000004
+      ],
+      "vertices": 204
+    },
+    {
+      "rotulo": "CORDERO",
+      "paño": "F0540-00-010",
+      "centro_u_z_m": [
+        3.971622950819672,
+        80.90458415841584
+      ],
+      "ancho_alto_m": [
+        0.33934426229508197,
+        0.053148514851485154
+      ],
+      "fondo_y_frente_m": [
+        0.032,
+        0.035500000000000004
+      ],
+      "vertices": 248
+    },
+    {
+      "rotulo": "ASADO",
+      "paño": "F0540-00-010",
+      "centro_u_z_m": [
+        3.9308032786885247,
+        80.8369405940594
+      ],
+      "ancho_alto_m": [
+        0.25573770491803277,
+        0.04831683168316832
+      ],
+      "fondo_y_frente_m": [
+        0.032,
+        0.035500000000000004
+      ],
+      "vertices": 148
+    },
+    {
+      "rotulo": "PLAZA",
+      "paño": "F0542-00-029",
+      "centro_u_z_m": [
+        10.678022222222221,
+        82.23219213483146
+      ],
+      "ancho_alto_m": [
+        0.08529866666666668,
+        0.033556179775280894
+      ],
+      "fondo_y_frente_m": [
+        0.14700000000000002,
+        0.15050000000000002
+      ],
+      "vertices": 104
+    },
+    {
+      "rotulo": "DEL",
+      "paño": "F0542-00-029",
+      "centro_u_z_m": [
+        10.676551555555555,
+        82.18389157303372
+      ],
+      "ancho_alto_m": [
+        0.05539511111111112,
+        0.02542134831460674
+      ],
+      "fondo_y_frente_m": [
+        0.14700000000000002,
+        0.15050000000000002
+      ],
+      "vertices": 64
+    },
+    {
+      "rotulo": "TRIGO",
+      "paño": "F0542-00-029",
+      "centro_u_z_m": [
+        10.62654888888889,
+        82.11016966292135
+      ],
+      "ancho_alto_m": [
+        0.1715777777777778,
+        0.06253651685393258
+      ],
+      "fondo_y_frente_m": [
+        0.14700000000000002,
+        0.15050000000000002
+      ],
+      "vertices": 148
+    }
+  ],
+  "reloj": {
+    "inscripcion": "IIII",
+    "anterior": "IV",
+    "centro_u_z_m": [
+      5.5105,
+      88.853
+    ],
+    "radio_m": 0.5905,
+    "orientacion_grados_desde_vertical": 120,
+    "espaciado_interiores_m": 0.0258,
+    "espaciado_exteriores_m": 0.032,
+    "anchura_m": 0.014,
+    "rango_radial_m": [
+      0.339,
+      0.483
+    ],
+    "salida_m": -0.0154
+  },
+  "materiales": {
+    "Piedra": {
+      "antes": 12424,
+      "retirados": 0,
+      "agregados": 960,
+      "actual": 13384
+    },
+    "Metal": {
+      "antes": 3870,
+      "retirados": 24,
+      "agregados": 364,
+      "actual": 4210
+    }
+  },
+  "referencia": "Vista frontal y oblicua del 18/02/2025, Jl FilpoC, CC BY-SA 4.0. Cifra, nombres y cuarto numeral en Castillo/Portal1. Inscripción de ensayo con letra neutra.",
+  "cautelas": "Toponimia según placa visible en la misma fecha. Se mantienen los puntos catastrales. Fondo, trazo, tipografía, tonos y separación a la fábrica aproximados. Sin copiar escudos ni distintivos, interpretar el relieve del dintel o completar los textos pequeños.",
+  "malla": {
+    "triangulos": 62368,
+    "primitivas": 9,
+    "bytes": 6427904
+  },
+  "sha256_glb": "5cf27668b41fc224254f3142b5daa06c07104caed0149a251de5e1538761f60d",
+  "sha256_blend": "638ec3f23280e8e35f4d667ae1b83714635449419df1731d5b184111a4da2760"
+}

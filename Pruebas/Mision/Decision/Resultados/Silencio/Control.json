@@ -1,0 +1,60 @@
+[
+  {
+    "ruta": "silencio",
+    "html": "daab28aa9ffaa49fc50d4c9e4e147e4aac95daf23b1385893f057bcbcfca7083",
+    "partida": "e5a447ae45a52fc2c2cba2712fc1532feaedf6a095f072eacf200683a9218b6e",
+    "duracion_s": 118.93333333333334,
+    "metros": 9.258333333333043,
+    "pan": 3,
+    "fila": 7,
+    "sacos": {
+      "S1": "corral",
+      "S2": "corral"
+    },
+    "deuda": {
+      "martin": 1,
+      "elvira": 0,
+      "acreedor": "sol"
+    },
+    "adelanto": "cancelado",
+    "trabajo": null,
+    "recargas": 2,
+    "acciones": [
+      "callar",
+      "escuchar"
+    ],
+    "diario": {
+      "orden_retirada": true
+    },
+    "interrupciones": 0,
+    "encuadres": {
+      "conversaciones": {
+        "03_Ines": {
+          "ancho_cabeza_px": 41.684564427649775,
+          "alto_cabeza_px": 41.17558891725872,
+          "margen_al_panel_px": 202.06463015144067
+        },
+        "08_Menos_pan": {
+          "ancho_cabeza_px": 41.84535646981209,
+          "alto_cabeza_px": 41.86073300628718,
+          "margen_al_panel_px": 205.1667217750811
+        },
+        "08_Beltran": {
+          "ancho_cabeza_px": 83.76722184232074,
+          "alto_cabeza_px": 98.7891188629857,
+          "margen_al_panel_px": 298.6154713029126
+        }
+      },
+      "encuadre_repetido": {
+        "02_Puesto / 07_Amanece": {
+          "desplazamiento_camara_m": 0.003969495167212765,
+          "diferencia_angular_rad": 3.3624913578990414e-05
+        },
+        "03_Ines / 08_Menos_pan": {
+          "desplazamiento_camara_m": 2.0573595432278337e-08,
+          "diferencia_angular_rad": 4.421425717313469e-09
+        }
+      }
+    }
+  }
+]

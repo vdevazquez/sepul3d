@@ -1,0 +1,77 @@
+{
+ "blend": {
+  "sha256": "94b289d65fea310b2764b955dfca99e4ad5fec22d8cd5aebe8800081265b9c79",
+  "bytes": 2626776
+ },
+ "glb": {
+  "sha256": "b818a35d985128a9379db0e7991e6acdc9fc9d5cf487500f0c88a506336930c2",
+  "bytes": 89812
+ },
+ "version": "4.3.2",
+ "seleccion": [
+  "C · Fábrica junto al vano de poniente",
+  "A Poniente · lectura del hierro · Metal",
+  "A Poniente · bandas inferiores · Metal"
+ ],
+ "comprobaciones": {
+  "A Poniente · lectura del hierro · Metal": {
+   "antes": {
+    "nombre": "A Poniente · lectura del hierro · Metal",
+    "vertices": 268,
+    "triangulos": 480,
+    "uv": 1,
+    "color": 1,
+    "normal_mala": 0
+   },
+   "reimportado": {
+    "nombre": "A Poniente · lectura del hierro · Metal",
+    "vertices": 804,
+    "triangulos": 480,
+    "uv": 1,
+    "color": 1,
+    "normal_mala": 0
+   },
+   "maximo_m": 0.0
+  },
+  "A Poniente · bandas inferiores · Metal": {
+   "antes": {
+    "nombre": "A Poniente · bandas inferiores · Metal",
+    "vertices": 24,
+    "triangulos": 36,
+    "uv": 1,
+    "color": 1,
+    "normal_mala": 0
+   },
+   "reimportado": {
+    "nombre": "A Poniente · bandas inferiores · Metal",
+    "vertices": 72,
+    "triangulos": 36,
+    "uv": 1,
+    "color": 1,
+    "normal_mala": 0
+   },
+   "maximo_m": 0.0
+  },
+  "C · Fábrica junto al vano de poniente": {
+   "antes": {
+    "nombre": "C · Fábrica junto al vano de poniente",
+    "vertices": 284,
+    "triangulos": 444,
+    "uv": 1,
+    "color": 1,
+    "normal_mala": 0
+   },
+   "reimportado": {
+    "nombre": "C · Fábrica junto al vano de poniente",
+    "vertices": 870,
+    "triangulos": 444,
+    "uv": 1,
+    "color": 1,
+    "normal_mala": 0
+   },
+   "maximo_m": 0.0
+  }
+ },
+ "primitivas": 3,
+ "texturas": 0
+}

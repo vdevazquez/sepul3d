@@ -1,14 +1,16 @@
 /** Exportación local de la trama de prueba y de las coordenadas del paño.
  * Conserva el orden de vértices de FIG1. Regenerar si se retoca una prenda.
  */
-import {persona,mula,objeto} from '../../PrototipoWeb/figuras.js'
+import {persona,mula,objeto,personaFila} from '../../PrototipoWeb/figuras.js'
+import {situar} from '../../PrototipoWeb/pisadas.js'
 import {createRequire} from 'node:module'
 import {writeFileSync,readFileSync} from 'node:fs'
 import {createHash} from 'node:crypto'
 import assert from 'node:assert/strict'
 const web=createRequire(new URL('../../PrototipoWeb/package.json',import.meta.url))
 const T=web('three')
-const nombres=['ines','domingo','sancha','martin','yusuf','lope','sol','mula',null,null,null,'oveja1','oveja2','oveja3',null,'elvira','vecino','vecina',null,null,'saco1','saco2']
+const nombres=['ines','domingo','sancha','martin','yusuf','lope','sol','mula',null,null,null,'oveja1','oveja2','oveja3',null,'elvira','vecino','vecina',null,null,'saco1','saco2',null,null,null,...Array.from({length:7},(_,i)=>'fila'+i)]
+const fila=JSON.parse(readFileSync(new URL('../Figuras/Espera/GLB/Fila.json',import.meta.url)))
 const huella=d=>createHash('sha256').update(d).digest('hex')
 const entero=n=>{const b=Buffer.alloc(4);b.writeUInt32LE(n);return b}
 const guardar=(ruta,datos)=>{
@@ -21,8 +23,17 @@ const modelos=[]
 let mascara=null,total=0
 for(const [modelo,id] of nombres.entries()){
     if(!id)continue
-    const raiz=id==='mula'?mula():id.startsWith('oveja')||id.startsWith('saco')?objeto(id):persona(id)
-    const glb=readFileSync(new URL('../Figuras/GLB/'+id+'.glb',import.meta.url))
+    const espera=modelo>=25
+    const raiz=espera?personaFila(modelo-25):id==='mula'?mula():id.startsWith('oveja')||id.startsWith('saco')?objeto(id):persona(id)
+    if(espera){
+        const ficha=fila.integrantes[modelo-25]
+        assert.equal(id,ficha.id)
+        const apoyo=situar(raiz,[ficha.este,ficha.norte],ficha.rumbo*Math.PI/180)
+        raiz.userData.animate(fila.tiempo,0,0,false,apoyo)
+        raiz.position.set(0,0,0)
+        raiz.rotation.set(0,0,0)
+    }
+    const glb=readFileSync(new URL('../Figuras/'+(espera?'Espera/':'')+'GLB/'+id+'.glb',import.meta.url))
     const n=glb.readUInt32LE(12),doc=JSON.parse(glb.toString('utf8',20,n+20))
     const primitiva=doc.meshes[0].primitives[0],pos=doc.accessors[primitiva.attributes.POSITION]
     const base=28+n+doc.bufferViews[pos.bufferView].byteOffset
@@ -41,10 +52,13 @@ for(const [modelo,id] of nombres.entries()){
         if(!hilo){
             // La costura abierta lleva pigmento propio, sin trama. La clase
             // cero conserva su color y el orden de la extensión de FIG1.
-            assert.equal(id,'mula')
-            assert.equal(o.name,'Rotura y cabos del remiendo')
-            assert.equal(position.count,118)
-            assert.equal(indice,4479)
+            if(espera)assert.ok(o.name.startsWith('Puesto'),o.name)
+            else{
+                assert.equal(id,'mula')
+                assert.equal(o.name,'Rotura y cabos del remiendo')
+                assert.equal(position.count,118)
+                assert.equal(indice,4479)
+            }
             hilo=new T.BufferAttribute(new Float32Array(4*position.count),4)
         }
         if(mascara===null){

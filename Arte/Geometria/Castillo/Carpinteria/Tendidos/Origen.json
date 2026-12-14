@@ -1,0 +1,59 @@
+{
+  "estado": "Prueba de los dos tendidos previa a la integración de la puerta. A conserva la captura de fábrica de cada encuadre. B importa el modelo de tendidos en la escena de prueba. Ambas son variantes de estudio y ninguna representa la versión activa con la puerta nueva sin cables.",
+  "montaje": {
+    "ruta": "Arte/Geometria/Estudio_Sepulveda.blend",
+    "sha256": "ea13e4e5375879221cd85ad015e2fa395e1cc01c590e54f6ea1ad0d8f4bb5436",
+    "bytes": 129575087
+  },
+  "lotes": {
+    "Castillo": {
+      "sha256_glb": "63aada4352e4eb44cfc180a0fb6f0a6a2592b0f558d3d4c419ba13cfea37a9a6",
+      "primitivas": 10,
+      "vertices_reimportados": 137157,
+      "desviacion_maxima_vertice_m": 0.0,
+      "triangulos": 62368,
+      "partes_sustituidas": [
+        540
+      ]
+    },
+    "Sur18": {
+      "sha256_glb": "9aaa0834e8695b4054d096525b7abef557b55b48df71b4cc1edcc8f71477cfa8",
+      "primitivas": 5,
+      "vertices_reimportados": 73968,
+      "desviacion_maxima_vertice_m": 0.0,
+      "triangulos": 37332,
+      "partes_sustituidas": [
+        762
+      ]
+    }
+  },
+  "control_glb": "d6e36c24c48116d7016b3dca256bff1875bc3d6fe3308775ead86b1163a27a08",
+  "tendido": "6b89dcd6106c97700479cb7f39f082416a88fafe85b74c441f95575ac4906538",
+  "control_opticas": "5c8f186df3978d35f1d1f9d23e0d5d39526d7c7474853f95c88c3b2b625bcbd3",
+  "calle": "b13854f1400f946d87cb3307bdc65bac044f2aa6b3d9c2005a2ed770d4b32b68",
+  "lectura": "d3ea43e2d07437a78f5bc97a45ab844149395cce8eebdaafeeeb542613cceb5a",
+  "capturas": {
+    "C100": {
+      "archivo": "C100_B.png",
+      "sha256": "d5bb5aec345f82b7a3e3aa3d9ad7bb99f240287255227889d86fe66c8a2bc3f0",
+      "base": "d971bda11fd225ec8d488de068f6c23b4bd7b820d14e909d2e289a6d56827de4",
+      "xyz": [
+        77.0086441040039,
+        -17.507923126220703,
+        80.9800033569336
+      ],
+      "focal": 19.042354583740234
+    },
+    "C72": {
+      "archivo": "C72_B.png",
+      "sha256": "c65d69165257e7a6280ae596a0c6a140ffda0bdcbc44e23a5e46904dc0798999",
+      "base": "1b351ca97605694c48e2799134a839abf5813e194e9312e897c5b14100d6ba76",
+      "xyz": [
+        60.13999938964844,
+        -15.859999656677246,
+        80.90280151367188
+      ],
+      "focal": 20.0
+    }
+  }
+}

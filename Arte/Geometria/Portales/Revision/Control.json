@@ -2,9 +2,9 @@
   "sha256": {
     "Previas.json": "0e210a872d72a86c23f898b1b01bf0a1465157fe1409f55510d6467f5fb8e3c3",
     "Alturas_previas.json": "afc79c4f3e8b4071b4e69c74484e6ff7d507757cb5eeb3c4b79df0ea00b9eae8",
-    "Opticas.json": "0d543cc709e3558e1971f57047a953dc733dab74c9fe1b37a7c992d607a4315e",
-    "control_terreno.json": "5e1b2811ec10cc20cab0160d1065313f5916cbdcc6ecb8d27343edf000cdaa15",
-    "control_glb.json": "de16d0b3db1b4090ef886b4e3234b442f2c15b8379ec5ce0b3a23d5f799a1f88"
+    "Opticas.json": "5c8f186df3978d35f1d1f9d23e0d5d39526d7c7474853f95c88c3b2b625bcbd3",
+    "control_terreno.json": "ab7670e1bb855bf68cd8f7bd49f0eea4d18f6927ec8c5f5e9702a5bb3184979a",
+    "control_glb.json": "27fa6ff1c41cc3de3f0101ce5a3f0c231d94eb597bf959576e1c04713fc5c00d"
   },
   "criterio": "221 rayos por posición a esquinas, eje óptico y pasos iguales en pantalla. Ambas poses miran la escena vigente de Blender con el pretil. Se comprueba profundidad axial mayor de 25 cm. El muestreo de cámara no es una verificación de accesibilidad peatonal.",
   "caminables": [
@@ -383,6 +383,90 @@
     {
       "id": "C93",
       "altura_comprobada_m": 1.6500015
+    },
+    {
+      "id": "C94",
+      "altura_comprobada_m": 1.6500015
+    },
+    {
+      "id": "C95",
+      "altura_comprobada_m": 1.6500015
+    },
+    {
+      "id": "C96",
+      "altura_comprobada_m": 1.6500015
+    },
+    {
+      "id": "C97",
+      "altura_comprobada_m": 1.6500015
+    },
+    {
+      "id": "C98",
+      "altura_comprobada_m": 1.6500015
+    },
+    {
+      "id": "C99",
+      "altura_comprobada_m": 1.6500015
+    },
+    {
+      "id": "C100",
+      "altura_comprobada_m": 1.6500015
+    },
+    {
+      "id": "C101",
+      "altura_comprobada_m": 1.6500015
+    },
+    {
+      "id": "C102",
+      "altura_comprobada_m": 1.6500015
+    },
+    {
+      "id": "C103",
+      "altura_comprobada_m": 1.6500015
+    },
+    {
+      "id": "C104",
+      "altura_comprobada_m": 1.6500015
+    },
+    {
+      "id": "C105",
+      "altura_comprobada_m": 1.6500015
+    },
+    {
+      "id": "C106",
+      "altura_comprobada_m": 1.6500015
+    },
+    {
+      "id": "C107",
+      "altura_comprobada_m": 1.6500015
+    },
+    {
+      "id": "C108",
+      "altura_comprobada_m": 1.6500015
+    },
+    {
+      "id": "C109",
+      "altura_comprobada_m": 1.6500015
+    },
+    {
+      "id": "C110",
+      "altura_comprobada_m": 1.6500015
+    },
+    {
+      "id": "C111",
+      "altura_comprobada_m": 1.6500015
+    },
+    {
+      "id": "C112",
+      "altura_comprobada_m": 1.6500015
+    },
+    {
+      "id": "C113",
+      "altura_comprobada_m": 1.6500015
+    },
+    {
+      "id": "C114",
+      "altura_comprobada_m": 1.6500015
     }
   ],
   "calibradas_conservadas": [
@@ -632,7 +716,7 @@
         "altura_al_suelo_m": 1.6500015258789062,
         "centro": {
           "distancia_m": 28.185039810442188,
-          "objeto": "Ensayo · Castillo_ensayo · Piedra",
+          "objeto": "Ensayo · Castillo_ensayo · Sillería",
           "impacto_m": [
             49.51676559448242,
             -14.590667724609375,
@@ -653,10 +737,10 @@
         ],
         "altura_al_suelo_m": 1.6500015258789062,
         "centro": {
-          "distancia_m": 43.61144144266538,
-          "objeto": "Apoyo · Parte_0571",
+          "distancia_m": 43.611437244100244,
+          "objeto": "Ensayo · Cubierta571_ensayo · Piedra",
           "impacto_m": [
-            -27.59018898010254,
+            -27.590187072753906,
             81.05329895019531,
             86.68978881835938
           ]
@@ -862,6 +946,468 @@
         "impactos_antes_de_25cm": 0,
         "profundidad_min_m": 4.0416839718818665,
         "obstaculo_mas_cercano": "Ensayo · Salvador_ensayo · Piedra"
+      }
+    },
+    "C94": {
+      "vigente": {
+        "ojo_m": [
+          -21.251205444335938,
+          72.25604248046875,
+          87.90937042236328
+        ],
+        "altura_al_suelo_m": 1.6500015258789062,
+        "centro": {
+          "distancia_m": 9.538640718250246,
+          "objeto": "Ensayo · Fernan12_ensayo · Piedra",
+          "impacto_m": [
+            -28.480241775512695,
+            77.83319091796875,
+            90.6701889038086
+          ]
+        },
+        "impactos_antes_de_25cm": 0,
+        "profundidad_min_m": 3.661511853337288,
+        "obstaculo_mas_cercano": "Ensayo · Fernan12_ensayo · Mampostería"
+      }
+    },
+    "C95": {
+      "vigente": {
+        "ojo_m": [
+          9.569999694824219,
+          76.26000213623047,
+          77.96240234375
+        ],
+        "altura_al_suelo_m": 1.6500015258789062,
+        "centro": {
+          "distancia_m": 4.808225789622201,
+          "objeto": "Ensayo · Alfonso_ensayo · Madera",
+          "impacto_m": [
+            10.818536758422852,
+            80.72327423095703,
+            76.68201446533203
+          ]
+        },
+        "impactos_antes_de_25cm": 0,
+        "profundidad_min_m": 1.7262581586837769,
+        "obstaculo_mas_cercano": "Rasante de ensayo · 2025 y MDT05"
+      }
+    },
+    "C96": {
+      "vigente": {
+        "ojo_m": [
+          -102.82347106933594,
+          56.08164978027344,
+          113.78914642333984
+        ],
+        "altura_al_suelo_m": 1.6500015258789062,
+        "centro": {
+          "distancia_m": 6.895377637225719,
+          "objeto": "Ensayo · Salvador_ensayo · Hierro de poniente",
+          "impacto_m": [
+            -96.065673828125,
+            54.86552047729492,
+            113.15713500976562
+          ]
+        },
+        "impactos_antes_de_25cm": 0,
+        "profundidad_min_m": 4.085893034934998,
+        "obstaculo_mas_cercano": "Rasante de ensayo · 2025 y MDT05"
+      }
+    },
+    "C97": {
+      "vigente": {
+        "ojo_m": [
+          -20.600000381469727,
+          71.3499984741211,
+          88.02800750732422
+        ],
+        "altura_al_suelo_m": 1.6500015258789062,
+        "centro": {
+          "distancia_m": 5.692831001170007,
+          "objeto": "Ensayo · Fernan12_ensayo · Mampostería",
+          "impacto_m": [
+            -26.278636932373047,
+            71.6247787475586,
+            87.73490905761719
+          ]
+        },
+        "impactos_antes_de_25cm": 0,
+        "profundidad_min_m": 2.095246694982052,
+        "obstaculo_mas_cercano": "Rasante de ensayo · 2025 y MDT05"
+      }
+    },
+    "C98": {
+      "vigente": {
+        "ojo_m": [
+          -30.75843048095703,
+          74.07524108886719,
+          90.40886688232422
+        ],
+        "altura_al_suelo_m": 1.6500015258789062,
+        "centro": {
+          "distancia_m": 6.8830697296259515,
+          "objeto": "Rasante de ensayo · 2025 y MDT05",
+          "impacto_m": [
+            -25.701702117919922,
+            70.05522155761719,
+            88.03282165527344
+          ]
+        },
+        "impactos_antes_de_25cm": 0,
+        "profundidad_min_m": 1.45734304189682,
+        "obstaculo_mas_cercano": "Ensayo · Fernan12_ensayo · Mampostería"
+      }
+    },
+    "C99": {
+      "vigente": {
+        "ojo_m": [
+          26.530000686645508,
+          71.29000091552734,
+          76.41920471191406
+        ],
+        "altura_al_suelo_m": 1.6500015258789062,
+        "centro": {
+          "distancia_m": 11.16533575145087,
+          "objeto": "Ensayo · Alfonso_ensayo · Mampostería clara",
+          "impacto_m": [
+            19.87982940673828,
+            79.45565032958984,
+            80.12893676757812
+          ]
+        },
+        "impactos_antes_de_25cm": 0,
+        "profundidad_min_m": 3.549878180027008,
+        "obstaculo_mas_cercano": "Ensayo · Curva_ensayo · Mampostería clara"
+      }
+    },
+    "C100": {
+      "vigente": {
+        "ojo_m": [
+          77.0086441040039,
+          -17.507923126220703,
+          80.9800033569336
+        ],
+        "altura_al_suelo_m": 1.6500015258789062,
+        "centro": {
+          "distancia_m": 29.216943128071726,
+          "objeto": "Ensayo · Castillo_ensayo · Piedra",
+          "impacto_m": [
+            48.777793884277344,
+            -16.478090286254883,
+            88.43576049804688
+          ]
+        },
+        "impactos_antes_de_25cm": 0,
+        "profundidad_min_m": 5.903954207897186,
+        "obstaculo_mas_cercano": "Ensayo · Plaza834_ensayo · Metal"
+      }
+    },
+    "C101": {
+      "vigente": {
+        "ojo_m": [
+          73.7266616821289,
+          -25.82566261291504,
+          81.0445327758789
+        ],
+        "altura_al_suelo_m": 1.6500015258789062,
+        "centro": {
+          "distancia_m": 27.772893311739658,
+          "objeto": "Ensayo · Castillo_ensayo · Piedra",
+          "impacto_m": [
+            48.458404541015625,
+            -17.0190486907959,
+            88.48041534423828
+          ]
+        },
+        "impactos_antes_de_25cm": 0,
+        "profundidad_min_m": 6.667237848043442,
+        "obstaculo_mas_cercano": "Apariencia · P01 · adoquin_plaza"
+      }
+    },
+    "C102": {
+      "vigente": {
+        "ojo_m": [
+          73.4536361694336,
+          -19.698022842407227,
+          81.0169906616211
+        ],
+        "altura_al_suelo_m": 1.6500015258789062,
+        "centro": {
+          "distancia_m": 25.79738009701751,
+          "objeto": "Ensayo · Castillo_ensayo · Piedra",
+          "impacto_m": [
+            48.83562469482422,
+            -16.629928588867188,
+            88.09124755859375
+          ]
+        },
+        "impactos_antes_de_25cm": 0,
+        "profundidad_min_m": 6.859562531113625,
+        "obstaculo_mas_cercano": "Apariencia · P01 · adoquin_plaza"
+      }
+    },
+    "C103": {
+      "vigente": {
+        "ojo_m": [
+          18.700000762939453,
+          71.44999694824219,
+          77.06000518798828
+        ],
+        "altura_al_suelo_m": 1.6500015258789062,
+        "centro": {
+          "distancia_m": 6.820518778929269,
+          "objeto": "Ensayo · Curva_ensayo · Mampostería clara",
+          "impacto_m": [
+            24.615711212158203,
+            74.36090850830078,
+            75.3134536743164
+          ]
+        },
+        "impactos_antes_de_25cm": 0,
+        "profundidad_min_m": 2.743868440389633,
+        "obstaculo_mas_cercano": "Rasante de ensayo · 2025 y MDT05"
+      }
+    },
+    "C104": {
+      "vigente": {
+        "ojo_m": [
+          15.800000190734863,
+          73.5999984741211,
+          77.22599792480469
+        ],
+        "altura_al_suelo_m": 1.6500015258789062,
+        "centro": {
+          "distancia_m": 8.157557223785965,
+          "objeto": "Rasante de ensayo · 2025 y MDT05",
+          "impacto_m": [
+            8.696954727172852,
+            77.57770538330078,
+            76.70606231689453
+          ]
+        },
+        "impactos_antes_de_25cm": 0,
+        "profundidad_min_m": 2.352227061986923,
+        "obstaculo_mas_cercano": "Rasante de ensayo · 2025 y MDT05"
+      }
+    },
+    "C105": {
+      "vigente": {
+        "ojo_m": [
+          -46.33649444580078,
+          33.589473724365234,
+          104.82827758789062
+        ],
+        "altura_al_suelo_m": 1.6500015258789062,
+        "centro": {
+          "distancia_m": 7.677267071523564,
+          "objeto": "Apariencia · ES01 · empedrado_irregular",
+          "impacto_m": [
+            -53.318321228027344,
+            36.7823600769043,
+            104.82827758789062
+          ]
+        },
+        "impactos_antes_de_25cm": 0,
+        "profundidad_min_m": 1.1743278875587713,
+        "obstaculo_mas_cercano": "Ensayo · Margen_ensayo · Piedra"
+      }
+    },
+    "C106": {
+      "vigente": {
+        "ojo_m": [
+          -49.59599304199219,
+          35.0800895690918,
+          105.6436996459961
+        ],
+        "altura_al_suelo_m": 1.6500015258789062,
+        "centro": {
+          "distancia_m": 8.738346118370751,
+          "objeto": "Apariencia · ES01 · empedrado_irregular",
+          "impacto_m": [
+            -57.49562072753906,
+            38.69269943237305,
+            106.59429168701172
+          ]
+        },
+        "impactos_antes_de_25cm": 0,
+        "profundidad_min_m": 1.4084522053599358,
+        "obstaculo_mas_cercano": "Ensayo · Margen_ensayo · Piedra"
+      }
+    },
+    "C107": {
+      "vigente": {
+        "ojo_m": [
+          -51.435401916503906,
+          35.9212760925293,
+          106.05094146728516
+        ],
+        "altura_al_suelo_m": 1.6500015258789062,
+        "centro": {
+          "distancia_m": 21.991364019503052,
+          "objeto": "Ramaje · Follaje",
+          "impacto_m": [
+            -31.759225845336914,
+            26.923084259033203,
+            102.11384582519531
+          ]
+        },
+        "impactos_antes_de_25cm": 0,
+        "profundidad_min_m": 1.7191477119922638,
+        "obstaculo_mas_cercano": "Ensayo · Margen_ensayo · Piedra"
+      }
+    },
+    "C108": {
+      "vigente": {
+        "ojo_m": [
+          54.57838439941406,
+          -17.581417083740234,
+          80.72308349609375
+        ],
+        "altura_al_suelo_m": 1.6500015258789062,
+        "centro": {
+          "distancia_m": 5.859667405143917,
+          "objeto": "Ensayo · Castillo_ensayo · Madera",
+          "impacto_m": [
+            49.13763427734375,
+            -15.416359901428223,
+            80.93864440917969
+          ]
+        },
+        "impactos_antes_de_25cm": 0,
+        "profundidad_min_m": 4.115615531802177,
+        "obstaculo_mas_cercano": "Apariencia · P02 · losa_clara"
+      }
+    },
+    "C109": {
+      "vigente": {
+        "ojo_m": [
+          48.76518630981445,
+          -23.62317657470703,
+          80.2487564086914
+        ],
+        "altura_al_suelo_m": 1.6500015258789062,
+        "centro": {
+          "distancia_m": 3.5772188196904806,
+          "objeto": "Ensayo · Castillo_ensayo · Metal",
+          "impacto_m": [
+            47.21711349487305,
+            -20.977943420410156,
+            82.09339904785156
+          ]
+        },
+        "impactos_antes_de_25cm": 0,
+        "profundidad_min_m": 2.473609983921051,
+        "obstaculo_mas_cercano": "Ensayo · Castillo_ensayo · Piedra"
+      }
+    },
+    "C110": {
+      "vigente": {
+        "ojo_m": [
+          20.6018009185791,
+          -42.94240188598633,
+          78.9620361328125
+        ],
+        "altura_al_suelo_m": 1.6500015258789062,
+        "centro": {
+          "distancia_m": 6.05493293510864,
+          "objeto": "Apariencia · T02 · losa_clara",
+          "impacto_m": [
+            23.207050323486328,
+            -37.70582962036133,
+            77.39576721191406
+          ]
+        },
+        "impactos_antes_de_25cm": 0,
+        "profundidad_min_m": 2.0910126715898514,
+        "obstaculo_mas_cercano": "Apariencia · T02 · losa_clara"
+      }
+    },
+    "C111": {
+      "vigente": {
+        "ojo_m": [
+          47.91999816894531,
+          -0.3199999928474426,
+          79.81520080566406
+        ],
+        "altura_al_suelo_m": 1.6500015258789062,
+        "centro": {
+          "distancia_m": 4.871445178927322,
+          "objeto": "Apariencia · BA01 · calzada",
+          "impacto_m": [
+            46.76991653442383,
+            3.9432337284088135,
+            77.75774383544922
+          ]
+        },
+        "impactos_antes_de_25cm": 0,
+        "profundidad_min_m": 1.8387969434261322,
+        "obstaculo_mas_cercano": "Apariencia · BA01 · calzada"
+      }
+    },
+    "C112": {
+      "vigente": {
+        "ojo_m": [
+          43.79999923706055,
+          12.760000228881836,
+          78.5363998413086
+        ],
+        "altura_al_suelo_m": 1.6500015258789062,
+        "centro": {
+          "distancia_m": 5.378608135752368,
+          "objeto": "Apariencia · BA01 · calzada",
+          "impacto_m": [
+            40.26361846923828,
+            16.357349395751953,
+            76.67024993896484
+          ]
+        },
+        "impactos_antes_de_25cm": 0,
+        "profundidad_min_m": 1.9554312527179718,
+        "obstaculo_mas_cercano": "Apariencia · BA02 · tono_intermedio"
+      }
+    },
+    "C113": {
+      "vigente": {
+        "ojo_m": [
+          13.579999923706055,
+          55.099998474121094,
+          77.50440216064453
+        ],
+        "altura_al_suelo_m": 1.6500015258789062,
+        "centro": {
+          "distancia_m": 5.630506278831694,
+          "objeto": "Apariencia · BA01 · calzada",
+          "impacto_m": [
+            16.489791870117188,
+            50.57151794433594,
+            75.8525619506836
+          ]
+        },
+        "impactos_antes_de_25cm": 0,
+        "profundidad_min_m": 2.0050934851169586,
+        "obstaculo_mas_cercano": "Apariencia · BA01 · calzada"
+      }
+    },
+    "C114": {
+      "vigente": {
+        "ojo_m": [
+          83.574462890625,
+          -46.93798065185547,
+          79.8290786743164
+        ],
+        "altura_al_suelo_m": 1.6500015258789062,
+        "centro": {
+          "distancia_m": 3.8580378516225147,
+          "objeto": "Ensayo · Sur18_ensayo · Metal",
+          "impacto_m": [
+            79.72212219238281,
+            -47.08047866821289,
+            79.67538452148438
+          ]
+        },
+        "impactos_antes_de_25cm": 0,
+        "profundidad_min_m": 1.413276368752122,
+        "obstaculo_mas_cercano": "Ensayo · Sur18_ensayo · Piedra"
       }
     }
   }

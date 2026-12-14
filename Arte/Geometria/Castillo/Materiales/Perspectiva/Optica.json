@@ -1,0 +1,367 @@
+{
+  "sha256": {
+    "perspectiva.py": "43ab2d17747b59b35543654489f99fe04bba2d0476b985b0ec0d7cae4986ca77",
+    "vistas.py": "0ee40831c43a1e5553a3bf27c0a5118320001e3dc6cef669ab00b37fac9a33b0",
+    "Vistas.json": "d0216e1bddae8e40168a3255656703ea37473cb550246ba9cc2ceec4173c6e85",
+    "Observacion.json": "c138121bc643716035e56944125618986475bc3a1c1a6ebcd577bf8dfaf0f3fc",
+    "../Mirada/Proyeccion.json": "599a44ebd5a158203878e1f1ff6ed0dd6617657cf8eaff8d62f7088b86cd6cc4",
+    "../Portal1/Lectura.json": "17062bd2a91db22c7a2741ad639fd1b84adeb1979810479f03fcffbbf26de935"
+  },
+  "lectura": "Dos recortes ampliados con la cámara ya calibrada para la fotografía del Castillo de febrero de 2025. En ambas direcciones de luz se conservan la intensidad del sol, el fondo, la respuesta tonal, las muestras y el material. La segunda dirección es la hipótesis de las 10 h 36 solares de febrero del ensayo de perfil. Se desconoce la hora de la toma.",
+  "hipotesis_febrero_grados": {
+    "latitud": 41.297,
+    "declinacion": -12.1,
+    "angulo_horario": -21.0
+  },
+  "referencia": {
+    "original": [
+      2386,
+      3086
+    ],
+    "pose": [
+      77.008644227,
+      -17.507923588,
+      80.968821226,
+      1.541077164,
+      0.027024564,
+      0.00045628,
+      1363.515425101,
+      -9.537142567,
+      235.748559412
+    ],
+    "escala": [
+      2.4854166666666666,
+      2.4847020933977455
+    ]
+  },
+  "tomas": {
+    "torreon_central_Octubre_B": {
+      "caja_px": [
+        825,
+        630,
+        1055,
+        1305
+      ],
+      "error_max_px": 0.0010618536501099415,
+      "focal_mm": 530.4371337890625,
+      "descentrado": [
+        -0.9969401359558105,
+        5.050429821014404
+      ],
+      "muestras": [
+        {
+          "rectangulo_px": [
+            855,
+            818,
+            955,
+            1289
+          ],
+          "rayos": 938,
+          "mamposteria": 938,
+          "al_sol": 938,
+          "coseno_medio": 0.78601
+        },
+        {
+          "rectangulo_px": [
+            926,
+            650,
+            1023,
+            842
+          ],
+          "rayos": 378,
+          "mamposteria": 378,
+          "al_sol": 378,
+          "coseno_medio": 0.67787
+        }
+      ],
+      "sol": [
+        0.49321475625038147,
+        -0.6871412992477417,
+        0.5334567427635193
+      ],
+      "energia": 3.6500000953674316,
+      "sha256": "6e91e6fbdde0572e78dd7729549482d95638475f9acb606cbdd0161b2af7d9f5"
+    },
+    "torreon_derecho_Octubre_B": {
+      "caja_px": [
+        1730,
+        807,
+        1949,
+        1241
+      ],
+      "error_max_px": 0.0011203997352353294,
+      "focal_mm": 557.080078125,
+      "descentrado": [
+        3.060291290283203,
+        5.046039581298828
+      ],
+      "muestras": [
+        {
+          "rectangulo_px": [
+            1759,
+            830,
+            1920,
+            1219
+          ],
+          "rayos": 1288,
+          "mamposteria": 1288,
+          "al_sol": 1286,
+          "coseno_medio": 0.81029
+        }
+      ],
+      "sol": [
+        0.49321475625038147,
+        -0.6871412992477417,
+        0.5334567427635193
+      ],
+      "energia": 3.6500000953674316,
+      "sha256": "20375a4a6ebd2bd74f6a6768face198e11babaf8e086012bbb5abd6a0f173423"
+    },
+    "torreon_central_Febrero_B": {
+      "caja_px": [
+        825,
+        630,
+        1055,
+        1305
+      ],
+      "error_max_px": 0.0010618536501099415,
+      "focal_mm": 530.4371337890625,
+      "descentrado": [
+        -0.9969401359558105,
+        5.050429821014404
+      ],
+      "muestras": [
+        {
+          "rectangulo_px": [
+            855,
+            818,
+            955,
+            1289
+          ],
+          "rayos": 938,
+          "mamposteria": 938,
+          "al_sol": 938,
+          "coseno_medio": 0.71398
+        },
+        {
+          "rectangulo_px": [
+            926,
+            650,
+            1023,
+            842
+          ],
+          "rayos": 378,
+          "mamposteria": 378,
+          "al_sol": 378,
+          "coseno_medio": 0.56695
+        }
+      ],
+      "sol": [
+        0.3504061698913574,
+        -0.7599257230758667,
+        0.5474746227264404
+      ],
+      "energia": 3.6500000953674316,
+      "sha256": "b0185e5dda406f10a397c20f2f634c61d0cdd3360b74b5506b554c126bc45a55"
+    },
+    "torreon_derecho_Febrero_B": {
+      "caja_px": [
+        1730,
+        807,
+        1949,
+        1241
+      ],
+      "error_max_px": 0.0011203997352353294,
+      "focal_mm": 557.080078125,
+      "descentrado": [
+        3.060291290283203,
+        5.046039581298828
+      ],
+      "muestras": [
+        {
+          "rectangulo_px": [
+            1759,
+            830,
+            1920,
+            1219
+          ],
+          "rayos": 1288,
+          "mamposteria": 1288,
+          "al_sol": 1286,
+          "coseno_medio": 0.80287
+        }
+      ],
+      "sol": [
+        0.3504061698913574,
+        -0.7599257230758667,
+        0.5474746227264404
+      ],
+      "energia": 3.6500000953674316,
+      "sha256": "a54f87eaf27b8d4b389763a25de4250cc40afd5000c074fd9caf0e8d7470bf1b"
+    },
+    "torreon_central_Octubre_A": {
+      "caja_px": [
+        825,
+        630,
+        1055,
+        1305
+      ],
+      "error_max_px": 0.0010618536501099415,
+      "focal_mm": 530.4371337890625,
+      "descentrado": [
+        -0.9969401359558105,
+        5.050429821014404
+      ],
+      "muestras": [
+        {
+          "rectangulo_px": [
+            855,
+            818,
+            955,
+            1289
+          ],
+          "rayos": 938,
+          "mamposteria": 938,
+          "al_sol": 938,
+          "coseno_medio": 0.78601
+        },
+        {
+          "rectangulo_px": [
+            926,
+            650,
+            1023,
+            842
+          ],
+          "rayos": 378,
+          "mamposteria": 378,
+          "al_sol": 378,
+          "coseno_medio": 0.67787
+        }
+      ],
+      "sol": [
+        0.49321475625038147,
+        -0.6871412992477417,
+        0.5334567427635193
+      ],
+      "energia": 3.6500000953674316,
+      "sha256": "d1933ada05f2d936f4cf46afc7f4db672999b253ad2af8c044897a1780faf29c"
+    },
+    "torreon_derecho_Octubre_A": {
+      "caja_px": [
+        1730,
+        807,
+        1949,
+        1241
+      ],
+      "error_max_px": 0.0011203997352353294,
+      "focal_mm": 557.080078125,
+      "descentrado": [
+        3.060291290283203,
+        5.046039581298828
+      ],
+      "muestras": [
+        {
+          "rectangulo_px": [
+            1759,
+            830,
+            1920,
+            1219
+          ],
+          "rayos": 1288,
+          "mamposteria": 1288,
+          "al_sol": 1286,
+          "coseno_medio": 0.81029
+        }
+      ],
+      "sol": [
+        0.49321475625038147,
+        -0.6871412992477417,
+        0.5334567427635193
+      ],
+      "energia": 3.6500000953674316,
+      "sha256": "923cda8e9d5918ca8c1d75f978890e57a87ac4adb5176308017fd2648b219648"
+    },
+    "torreon_central_Febrero_A": {
+      "caja_px": [
+        825,
+        630,
+        1055,
+        1305
+      ],
+      "error_max_px": 0.0010618536501099415,
+      "focal_mm": 530.4371337890625,
+      "descentrado": [
+        -0.9969401359558105,
+        5.050429821014404
+      ],
+      "muestras": [
+        {
+          "rectangulo_px": [
+            855,
+            818,
+            955,
+            1289
+          ],
+          "rayos": 938,
+          "mamposteria": 938,
+          "al_sol": 938,
+          "coseno_medio": 0.71398
+        },
+        {
+          "rectangulo_px": [
+            926,
+            650,
+            1023,
+            842
+          ],
+          "rayos": 378,
+          "mamposteria": 378,
+          "al_sol": 378,
+          "coseno_medio": 0.56695
+        }
+      ],
+      "sol": [
+        0.3504061698913574,
+        -0.7599257230758667,
+        0.5474746227264404
+      ],
+      "energia": 3.6500000953674316,
+      "sha256": "d63ea1cc3d5ecea66e252f382605dbcae40973a359d02bd330297af23fc46280"
+    },
+    "torreon_derecho_Febrero_A": {
+      "caja_px": [
+        1730,
+        807,
+        1949,
+        1241
+      ],
+      "error_max_px": 0.0011203997352353294,
+      "focal_mm": 557.080078125,
+      "descentrado": [
+        3.060291290283203,
+        5.046039581298828
+      ],
+      "muestras": [
+        {
+          "rectangulo_px": [
+            1759,
+            830,
+            1920,
+            1219
+          ],
+          "rayos": 1288,
+          "mamposteria": 1288,
+          "al_sol": 1286,
+          "coseno_medio": 0.80287
+        }
+      ],
+      "sol": [
+        0.3504061698913574,
+        -0.7599257230758667,
+        0.5474746227264404
+      ],
+      "energia": 3.6500000953674316,
+      "sha256": "2f150b54e723cc36e83d9610521b9df4dfdbcb65cf5d4313910c0c9945a298fc"
+    }
+  }
+}

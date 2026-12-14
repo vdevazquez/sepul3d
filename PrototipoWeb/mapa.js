@@ -1,62 +1,105 @@
-import {parts,roads,main,ejePaso,access,hill,dist,height,places} from './geo.js'
+import {parts,main,ejePaso,access,hill,dist,height,clamp} from './geo.js'
 import {photo} from './paisaje.js'
 import {names} from './escena.js'
-const region=parts.map(([n,r],id)=>({n,r,id,x:Math.min(...r[0].map(p=>p[0])),X:Math.max(...r[0].map(p=>p[0])),y:Math.min(...r[0].map(p=>p[1])),Y:Math.max(...r[0].map(p=>p[1]))}))
-export function chart(canvas,w,large=false,ortho=false){
- const c=canvas.getContext('2d'),size=canvas.width,half=size/2,{p,yaw,m}=w.data
- const origin=large&&dist(p,[3,21])<100?[3,21]:p,span=large?180:48,scale=size/span
- const xy=([x,y])=>[half+(x-origin[0])*scale,half-(y-origin[1])*scale]
- const line=(list,style,width,fill)=>{
-   c.beginPath()
-   for(const a of list)c.lineTo(...xy(a))
-   if(fill){c.closePath();c.fillStyle=fill;c.fill()}
-   if(width){c.strokeStyle=style;c.lineWidth=width;c.stroke()}
- }
- const dot=(q,size,color,stroke='#142d30')=>{
-  c.beginPath();c.arc(...xy(q),size,0,Math.PI*2);c.fillStyle=color;c.fill();c.strokeStyle=stroke;c.lineWidth=2;c.stroke()
- }
- c.save();c.clearRect(0,0,size,size);c.lineJoin='round'
- if(!large){
-  c.beginPath();c.arc(half,half,half-12,0,Math.PI*2);c.clip()
- }
- c.fillStyle=large?'#efe5cf':'#112829df';c.fillRect(0,0,size,size)
- if(ortho&&photo.image)c.drawImage(photo.image,...xy([-225,225]),450*scale,450*scale)
- const [x,y]=origin,h=span/2
- for(const a of region){
-   if(a.x>x+h||a.X<x-h||a.y>y+h||a.Y<y-h)continue
-   for(const poly of a.r)line(poly,ortho?'#f7dd90':'#887c66',large?1.45:1,ortho?null:large?'#c5b798':'#526562')
- }
- if(large)for(const [,type,q,b,t] of roads)if(!b&&!t)line(q,type==='steps'?'#ad4930':'#468786',2)
- for(const [l,col] of [[main,large&&!ortho?'#114844':'#ffe6b4'],[access,large&&!ortho?'#387c77':'#a2dcd5'],[hill,large?'#c04624':'#ef9b63']])line(l.points,col,large?5:3)
- if(w.data.lab)line(ejePaso.points,large&&!ortho?'#ac5125':'#e98c35',large?3:2)
- const refs={ines:[-20,-24],martin:[-18,30],sol:[26,30],yusuf:[-5,-30],lope:[-40,34],domingo:[-31,-26],cuenta:[55,0],sancha:[12,-26],corral:[53,-10],mula:[0,34],grano:[-43,34],huellas:[-56,0]}
- const text=(q,str,delta,color,font)=>{
-   let [x,y]=xy(q);x+=delta[0];y+=delta[1]
-   c.font=font||'bold 19px system-ui';c.textAlign='center';c.textBaseline='middle'
-   c.lineWidth=6;c.strokeStyle=ortho?'#142d30':'#efe5cf';c.strokeText(str,x,y);c.fillStyle=ortho?'white':color;c.fillText(str,x,y)
- }
- if(large){
-  for(const [pos,str] of [[[2,-58],'Plaza del Trigo'],[[60,-37],'Plaza de España'],[[51,25],'Barbacana'],[[-27,46],'Subida El Salvador'],[[-23,69],'Azogue'],[[-40,-15],'Conde de Sepúlveda']])text(pos,str,[0,0],'#61402f','italic 23px Georgia')
-  c.fillStyle=ortho?'#16302eeb':'#143632';c.fillRect(21,size-58,154,40)
-  c.strokeStyle='#ffe5a7';c.lineWidth=3;c.beginPath();c.moveTo(34,size-39);c.lineTo(34+10*scale,size-39);c.stroke()
-  c.font='18px system-ui';c.fillStyle='#ffe5a7';c.textAlign='left';c.fillText('10 m',47+10*scale,size-38)
- }
+import {radar,camaraPlano,dibujarPlano} from './carta.js'
+import {terreno} from './territorio.js'
+const region=parts.map(([n,r],id)=>({n,r,id}))
+function recorridos(c,m,w,mini=false){
+ const radio=mini?2.3:4.7
+ const colores=['#54e2dd','#92cbff','#ff9e7a','#fc488b']
+ const guias=w.data.lab?[main,access,hill,ejePaso]:[main,access,hill]
+ guias.forEach((g,i)=>{
+  c.beginPath()
+  for(const a of g.points)c.lineTo(...m.xy(a))
+  c.strokeStyle='#162230c5';c.lineWidth=mini?3.9:6;c.stroke()
+  c.strokeStyle=colores[i];c.lineWidth=mini?1.7:3.3;c.stroke()
+ })
+ const ocupados=[]
  for(const k of w.active){
-  const pt=w.pos[k],color=k.startsWith('oveja')?'#fff':k==='mula'?'#f3a75d':k in names?'#ffe199':'#fff'
-  dot(pt,large?7:8,color)
-  if(large&&refs[k])text(pt,names[k],refs[k],'#123937')
- }
- c.save();c.translate(...xy(p));c.rotate(yaw)
- c.fillStyle='#e27440';c.strokeStyle='#fff9dc';c.lineWidth=3;c.beginPath();c.moveTo(0,-20);c.lineTo(12,13);c.lineTo(0,8);c.lineTo(-12,13);c.closePath();c.fill();c.stroke();c.restore()
- c.restore()
- if(!large){
-  for(let n of [10,17]){
-   c.beginPath();c.arc(half,half,half-n,0,Math.PI*2);c.strokeStyle=n===10?'#f7d58c':'#aea58d';c.lineWidth=n===10?3:1.5;c.stroke()
+  const [x,y]=m.xy(w.pos[k])
+  if(x<0||y<0||x>m.w||y>m.h)continue
+  const texto=names[k]||'',animal=k.startsWith('oveja')||k==='mula'
+  c.beginPath();c.arc(x,y,radio,0,Math.PI*2);c.fillStyle=animal?'#ffbd68':'#ff699f';c.fill()
+  c.strokeStyle='#1f1933';c.lineWidth=1.6;c.stroke()
+  if(mini||!texto||k.startsWith('oveja'))continue
+  c.font='800 12px Manrope,system-ui';c.textAlign='center';c.textBaseline='middle'
+  const a=c.measureText(texto).width*.5+3
+  for(const dy of [-16,16,-32,32]){
+   const u=clamp(x,a,m.w-a),v=y+dy
+   if(v<9||v>m.h-9||ocupados.some(([f,g,r])=>Math.abs(f-u)<a+r&&Math.abs(g-v)<17))continue
+   ocupados.push([u,v,a]);c.lineWidth=4;c.strokeStyle='#0a0817';c.strokeText(texto,u,v)
+   c.fillStyle=animal?'#ffdfb6':'white';c.fillText(texto,u,v);break
   }
  }
- c.textAlign='center';c.font=large?'bold 24px Georgia':'bold 27px Georgia';c.fillStyle='#122d30';c.beginPath();c.arc(large?size-41:half,large?42:25,22,0,Math.PI*2);c.fill()
- c.fillStyle='#f8e3ae';c.fillText('N',large?size-41:half,large?50:34)
- return (u,v)=>[origin[0]+(u-.5)*span,origin[1]-(v-.5)*span]
+}
+export function chart(canvas,w,large=false,ortho=false){
+ const {p,yaw}=w.data
+ if(!large){radar(canvas,p,yaw,w.marcaMapa,(c,m)=>recorridos(c,m,w,true));return}
+ let origin=dist(p,[3,21])<100?[3,21]:p.slice(),span=207,mano=null,eleccion=null
+ const situar=()=>{origin=origin.map(v=>clamp(v,-742,742))}
+ const plano=()=>{
+  const {width:W,height:H}=canvas.getBoundingClientRect()
+  if(W*H<10)return null
+  return camaraPlano(origin,W,H,Math.min(W,H)/span)
+ }
+ function pintar(){
+  const m=plano()
+  if(!m)return
+  dibujarPlano(canvas,m,{p,rumbo:yaw,servicio:false,etiquetas:false,seleccion:eleccion&&(!w.marcaMapa||dist(eleccion.p,w.marcaMapa.p)>.001)?eleccion:null,destino:w.marcaMapa,foto:ortho?photo.image:null,
+    adicional:(c,m)=>recorridos(c,m,w),cubrir:false})
+  const escala=document.getElementById('jEscala')
+  if(escala){
+    const tramo=[500,250,100,50,25,10,5,2,1].find(a=>a*m.k<Math.min(96,m.w*.28))||1
+    escala.style.width=tramo*m.k+'px';escala.textContent=tramo+' m'
+  }
+ }
+ function ubicar(ev){
+  const r=canvas.getBoundingClientRect()
+  return plano().en(ev.clientX-r.left,ev.clientY-r.top)
+ }
+ function zoom(f,ev){
+  const a=ev&&ubicar(ev)
+  span=clamp(span*f,38,1720)
+  if(a){
+   const b=ubicar(ev)
+   origin=[origin[0]+a[0]-b[0],origin[1]+a[1]-b[1]]
+  }
+  situar();pintar()
+ }
+ function seleccionar(ev){
+  const q=ubicar(ev)
+  if(!terreno(q))return
+  eleccion={p:q,fig:'pin'};pintar()
+  canvas.dispatchEvent(new CustomEvent('lugar',{detail:q}))
+ }
+ canvas.onwheel=ev=>{ev.preventDefault();zoom(Math.exp(clamp(ev.deltaY*(ev.deltaMode?.043:.00145),-.58,.58)),ev)}
+ canvas.oncontextmenu=ev=>ev.preventDefault()
+ canvas.onpointerdown=ev=>{
+  if(mano)return
+  canvas.setPointerCapture(ev.pointerId)
+  mano={id:ev.pointerId,x:ev.clientX,y:ev.clientY,n:0}
+ }
+ canvas.onpointermove=ev=>{
+   if(mano?.id!==ev.pointerId)return
+   const x=ev.clientX,y=ev.clientY,dx=x-mano.x,dy=y-mano.y,m=plano()
+   mano.n+=Math.hypot(dx,dy);mano.x=x;mano.y=y
+   if(mano.n>3){origin=[origin[0]-dx/m.k,origin[1]+dy/m.k];situar();pintar()}
+ }
+ canvas.onpointerup=ev=>{
+  if(mano?.id!==ev.pointerId)return
+  if(mano.n<=3)seleccionar(ev)
+  mano=null
+ }
+ canvas.onlostpointercapture=canvas.onpointercancel=()=>{mano=null}
+ canvas.onclick=ev=>{if(!ev.detail)seleccionar({clientX:canvas.getBoundingClientRect().left+canvas.clientWidth/2,clientY:canvas.getBoundingClientRect().top+canvas.clientHeight/2})}
+ document.getElementById('jMenos').onclick=()=>zoom(1.38)
+ document.getElementById('jMas').onclick=()=>zoom(1/1.38)
+ document.getElementById('jNorte').onclick=()=>{origin=p.slice();span=180;pintar()}
+ document.getElementById('jVilla').onclick=()=>{origin=[0,0];span=1625;pintar()}
+ const observador=new ResizeObserver(pintar)
+ observador.observe(canvas)
+ pintar()
+ return {pintar,liberar:()=>observador.disconnect()}
 }
 export function lookup(pt){
  const inside=poly=>{

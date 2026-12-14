@@ -2,6 +2,7 @@
 Ejecutar al final del ensayo. El NPZ de la cubierta contiene las matrices x, y, z y c en el origen local.
 """
 from pies import *
+import re
 from shapely.affinity import affine_transform
 def generar(camino):
     datos={}
@@ -48,7 +49,9 @@ def generar(camino):
     datos['antes']=leerj('Pasos')['totales']
     datos['ahora']=leerj('Pasos19')['totales']
     datos['larga']=leerj('Largos19')['totales']
-    datos['salvar']=[leerj(s)['totales']for s in ['Extremos_8','Sueltos_8','Testera_8']]
+    plano=re.search(r'export const PLANO=(\d+)',(W/'continuidad.js').read_text(encoding='utf8'))[1]
+    datos['plano']=int(plano)
+    datos['salvar']=[leerj(s+'_'+plano)['totales']for s in ['Extremos','Sueltos','Testera']]
     datos['capturas']=leerj('Encuadres')['tomas']
     assert all(q['sha256']==sha(P/'Vistas'/q['archivo'])for q in datos['capturas'])
     assert len(datos['Norte']['piezas'])+len(datos['Sur']['piezas'])==16

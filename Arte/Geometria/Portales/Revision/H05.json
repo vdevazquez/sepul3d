@@ -1,0 +1,20 @@
+{
+  "criterio": "Testigos del montaje H05. Las dos comprobaciones de rasante y las cuatro vistas del testero corresponden a esa escena anterior. La comparación de H06 usa sus propios controles.",
+  "montaje": {
+    "ruta": "Arte/Geometria/Estudio_Sepulveda.blend",
+    "sha256": "e0d3bbd4aecb204ee17c4d7a5ad5d8e8e7644d502832fe6c964ed4c363509219",
+    "bytes": 111109218
+  },
+  "control_glb": {
+    "ruta": "Arte/Geometria/control_glb.json",
+    "sha256": "de16d0b3db1b4090ef886b4e3234b442f2c15b8379ec5ce0b3a23d5f799a1f88",
+    "bytes": 13607
+  },
+  "entrega_h05": "99d93124ba0e26cdfc8837cbe5b385c33cb797b80ef8cf713ae2bf35859d8912",
+  "archivos": {
+    "../Referencias/Entrada/Segunda/C91P.json": "49e20320a0a346a792423c98e92941a7614267c9018a639c9bc19d96b45282b6",
+    "../Referencias/Entrada/Segunda/C91P_Estrecha.json": "8cde45e80e3219b8723d30d3e02d8c65ef658e1dee729e4f506345164bd1dfb1",
+    "Portales/Testero/Encuadres_A.json": "c22df4aff04d19c030e674a4b8b294e1bb3de4dee18652598258c75b02e18228",
+    "Portales/Testero/Encuadres_B.json": "46f047bdf4c447cc9c03c172a0606eecf4b4e81b77c3f480a90123187bed0278"
+  }
+}

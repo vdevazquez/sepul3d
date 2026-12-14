@@ -80,7 +80,7 @@ g,_=tree([o for o in neutral if str(int(o['clave'][6:])) in sc])
 v=support(g,list(map(int,sc)))
 report['apoyo_neutro_corregido']={'partes':len(v),'muestras':sum(t['muestras'] for t in v),'incidencias':[q for q in v if q['sin_impacto'] or q['encuentros_sobre_3cm']]}
 for o in sorted(s.objects,key=lambda o:o.name):
-    if o.type=='CAMERA' and o.name[0]=='C' and o.name[1:3].isdigit() and int(o.name[1:3])<=16:
+    if o.type=='CAMERA' and o.name[0]=='C' and o.name.partition(' · ')[0][1:].isdigit() and int(o.name.partition(' · ')[0][1:])<=16:
         x,y,z=o.location
         report['rasante_camaras'].append([o.name,round(z-ground(x,y),6)])
 assert len(report['rasante_camaras'])==16 and max(abs(r[1]-1.65) for r in report['rasante_camaras'])<.001
@@ -88,7 +88,7 @@ g,names=tree(neutral+surfaces+studies)
 report['composiciones']=[]
 deps=bpy.context.evaluated_depsgraph_get()
 for o in sorted(s.objects,key=lambda o:o.name):
-    if o.type!='CAMERA' or o.name[0]!='C' or not o.name[1:3].isdigit() or int(o.name[1:3])<=17:continue
+    if o.type!='CAMERA' or o.name[0]!='C' or not o.name.partition(' · ')[0][1:].isdigit() or int(o.name.partition(' · ')[0][1:])<=17:continue
     x,y,z=o.location
     front=o.rotation_euler.to_quaternion()@Vector((0,0,-1))
     # La vista horizontal en subida llega al empedrado antes que a la pared.
@@ -102,6 +102,19 @@ for o in sorted(s.objects,key=lambda o:o.name):
         assert 'ES01' in obj.name and abs(d-7.2643)<.01
     if o.name.startswith('C84'):assert 'Castillo_ensayo' in obj.name
     if o.name.startswith('C85'):assert 'Carcel_ensayo' in obj.name
+    if o.name.startswith('C114 · '):
+        assert 'Sur18_ensayo' in obj.name,(o.name,obj.name)
+        assert abs(z-ground(x,y)-1.65)<.0002
+        assert abs(o.data.lens-20.)<.00001
+    if o.name.startswith('C99 · '):assert 'Alfonso_ensayo' in obj.name,(o.name,obj.name)
+    if o.name.partition(' · ')[0] in ('C100','C101','C102'):
+        assert 'Castillo_ensayo' in obj.name,(o.name,obj.name)
+        assert abs(math.degrees(2*math.atan(36*9/32/o.data.lens))-56)<.0001
+    if o.name.partition(' · ')[0] in ('C110','C111','C112','C113'):
+        zona='T02' if o.name.startswith('C110') else 'BA01'
+        assert obj.name.startswith('Apariencia · '+zona+' · '),(o.name,obj.name)
+        assert abs(math.degrees(2*math.atan(36*9/32/o.data.lens))-56)<.0001
+        assert abs(z-ground(x,y)-1.65)<.0002
     report['composiciones'].append({'camara':o.name,'x':round(x,3),'y':round(y,3),'z':round(z,3),'focal_mm':o.data.lens,
         'sobre_suelo_m':round(z-ground(x,y),3),'primer_impacto':obj.name,'distancia_optica_m':round(d,3),
         'primer_impacto_sin_terreno':names[fa] if pa is not None else None,
@@ -110,12 +123,22 @@ for o in sorted(s.objects,key=lambda o:o.name):
 import hashlib
 acabados={}
 for o in studies:
-    if ' · Mampostería' not in o.name:continue
-    if not any(n+'_ensayo · ' in o.name for n in ('Castillo','Carcel','Encuentro','Ala537','Merlones','Remate','Barbacana','Fueros','Ladera')):continue
+    if ' · Mampostería' not in o.name and ' · Sillería' not in o.name:continue
+    if not any(n+'_ensayo · ' in o.name for n in ('Castillo','Carcel','Encuentro','Ala537','Merlones','Remate','Barbacana','Fueros','Ladera','Fernan12','Alfonso','Curva')):continue
     material=o.data.materials[0]
     claro=' · Mampostería clara' in o.name
     clave='Enrasada' if claro else 'Caliza'
-    if any(n+'_ensayo · ' in o.name for n in ('Merlones','Remate')):
+    if material.name.partition('.')[0] in ('Mampostería · Castillo','Sillería · Regidor'):
+        clave='Regidor' if ' · Sillería' in o.name else 'Torreones'
+        d=read(root/'Castillo/Materiales'/clave/'Mapas.json')
+        assert d['nombre']==material.name.partition('.')[0]
+        fuente=dict(color=d['sha256']['Color.png'],altura=d['sha256']['Altura.png'],relieve_m=d['relieve_m'],periodo_m=[d['ancho_m'],d['fondo_m']])
+        for n in material.node_tree.nodes:
+            if n.type=='TEX_IMAGE':
+                assert n.extension==('REPEAT' if d['repetir']else 'EXTEND')
+                assert list(n.image.size)==d['tamano_px']
+        assert all(n.layer_name==o.data.color_attributes[0].name for n in material.node_tree.nodes if n.type=='VERTEX_COLOR')
+    elif any(n+'_ensayo · ' in o.name for n in ('Merlones','Remate')):
         clave='Muro'
         d=read(root/'Barbacana/Muro/Mapas.json')
         fuente=dict(color=d['sha256']['Color.png'],altura=d['sha256']['Altura.png'],relieve_m=d['relieve_m'],periodo_m=[d['ancho_m'],d['fondo_m']])
@@ -136,7 +159,7 @@ for o in studies:
     factor=material['color_lineal']
     assert abs(factor-fuente.get('multiplicador',1.))<1.e-6
     acabados[o.name]=dict(mapa=clave,sha256=pares,multiplicador=factor,relieve_m=round(r,4),periodo_m=fuente['periodo_m'])
-assert sum(d['mapa']=='Enrasada'for d in acabados.values())==3+sum(('Fueros_ensayo · ' in k or 'Ladera_ensayo · ' in k) for k in acabados)
+assert sum(d['mapa']=='Enrasada'for d in acabados.values())==3+sum(('Fueros_ensayo · ' in k or 'Ladera_ensayo · ' in k or 'Alfonso_ensayo · ' in k or 'Curva_ensayo · ' in k) for k in acabados)
 assert sum(d['mapa']=='Muro'for d in acabados.values())==2
 report['acabado_mamposteria']=acabados
 report['firmes']=[]
@@ -149,6 +172,8 @@ assert len(report['firmes'])==len(read(root/'control_pavimento.json'))
 sys.path.insert(0,str(root))
 from verificar_losas import comprobar_t01,comprobar_plaza,comprobar_subida,comprobar_muro,comprobar_jardin
 comprobar_t01(bpy,s)
+from losas_carcel import comprobar_t02
+report['T02']=comprobar_t02(s)
 comprobar_plaza(bpy,s)
 comprobar_subida(bpy,s)
 from verificar_losas import comprobar_calzadas

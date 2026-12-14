@@ -1,0 +1,699 @@
+{
+ "fuentes": {
+  "motor.js": "dcaa75323dd3be388e4143dc6b571317a3817dc04f896135221ff2d66bdc2751",
+  "figuras.js": "37175cbb2305e87bc0605f1a12e439873a8ce79a088b0fe7f3c8fa2791d983bb",
+  "pisadas.js": "f5e26a14c642e8c344596d0b53e350a2a5705f8b9da29c59a016fd21a5b04d28",
+  "locomocion.js": "bf55c1980e660d952446be15931dab7cb2715322388df3bb55f4a2882e5e1376",
+  "control.json": "7d200b88ce5fa1c72390d9550c545dae02c72cff913a44ab89eb73c00afd906c"
+ },
+ "programa": "817ccf437848f16699315a7ced8f383da437464319315b1384b5251a46448d09",
+ "orden": "Cada máximo se registra como [magnitud, muestra final, índice de pie o −1 para la cabeza, T]. Diferencias finitas a 60 Hz. Centro entre los cambios de pendiente del perfil. Entrada hasta 35 cm antes del primer canto al subir y 51 cm antes del último al bajar.",
+ "extremos": [
+  87.99482638,
+  91.48421541
+ ],
+ "pruebas": [
+  {
+   "pasaje.mjs": "a156c0486374d5d5a62ed0fe6a878251eab8e20e6e954c1e93143d4c1b3aaa3a",
+   "medir_ladera.mjs": "858648b005ef19218b53f1bd0c305ddfe5e0e0c418918039bbcb50182e236490"
+  },
+  {
+   "pasaje.mjs": "52a4d26e2ea01ae374c1cfb91628eeb54b6c1bed737cd3fbc5826368321e243a",
+   "medir_ladera.mjs": "858648b005ef19218b53f1bd0c305ddfe5e0e0c418918039bbcb50182e236490"
+  }
+ ],
+ "comparaciones": [
+  {
+   "dir": 1,
+   "ritmo": "andar",
+   "poses": 818,
+   "misma_raiz_y_ritmo": true,
+   "previo": {
+    "entrada": {
+     "cabeza_mm": [
+      16.2043,
+      22,
+      -1,
+      86.9552127
+     ],
+     "flexion_grados": [
+      16.25187,
+      20,
+      1,
+      86.9168794
+     ],
+     "tobillo_mm": [
+      65.03107,
+      38,
+      1,
+      87.2618794
+     ],
+     "segunda_diferencia_mm": [
+      62.55845,
+      39,
+      1,
+      87.281046
+     ]
+    },
+    "centro": {
+     "cabeza_mm": [
+      10.1807,
+      494,
+      -1,
+      90.1140483
+     ],
+     "flexion_grados": [
+      5.41148,
+      634,
+      1,
+      90.930715
+     ],
+     "tobillo_mm": [
+      36.42228,
+      659,
+      1,
+      91.0765483
+     ],
+     "segunda_diferencia_mm": [
+      6.19087,
+      519,
+      0,
+      90.2598816
+     ]
+    },
+    "completo": {
+     "cabeza_mm": [
+      16.2043,
+      22,
+      -1,
+      86.9552127
+     ],
+     "flexion_grados": [
+      16.25187,
+      20,
+      1,
+      86.9168794
+     ],
+     "tobillo_mm": [
+      65.03107,
+      38,
+      1,
+      87.2618794
+     ],
+     "segunda_diferencia_mm": [
+      62.55845,
+      39,
+      1,
+      87.281046
+     ]
+    }
+   },
+   "propuesta": {
+    "entrada": {
+     "cabeza_mm": [
+      16.2043,
+      22,
+      -1,
+      86.9552127
+     ],
+     "flexion_grados": [
+      16.25187,
+      20,
+      1,
+      86.9168794
+     ],
+     "tobillo_mm": [
+      62.15019,
+      13,
+      0,
+      86.7827127
+     ],
+     "segunda_diferencia_mm": [
+      21.27132,
+      20,
+      1,
+      86.9168794
+     ]
+    },
+    "centro": {
+     "cabeza_mm": [
+      10.1812,
+      444,
+      -1,
+      89.8223816
+     ],
+     "flexion_grados": [
+      5.38813,
+      634,
+      0,
+      90.930715
+     ],
+     "tobillo_mm": [
+      36.45166,
+      659,
+      0,
+      91.0765483
+     ],
+     "segunda_diferencia_mm": [
+      6.19095,
+      519,
+      1,
+      90.2598816
+     ]
+    },
+    "completo": {
+     "cabeza_mm": [
+      16.2043,
+      22,
+      -1,
+      86.9552127
+     ],
+     "flexion_grados": [
+      17.1033,
+      799,
+      0,
+      92.1270495
+     ],
+     "tobillo_mm": [
+      62.15019,
+      13,
+      0,
+      86.7827127
+     ],
+     "segunda_diferencia_mm": [
+      22.25084,
+      799,
+      0,
+      92.1270495
+     ]
+    }
+   },
+   "max_diferencia_flexion_central_grados": 69.84987,
+   "max_diferencia_flexion_sin_lado_grados": 1.94698
+  },
+  {
+   "dir": 1,
+   "ritmo": "correr",
+   "poses": 483,
+   "misma_raiz_y_ritmo": true,
+   "previo": {
+    "entrada": {
+     "cabeza_mm": [
+      16.2043,
+      22,
+      -1,
+      86.9552127
+     ],
+     "flexion_grados": [
+      16.25187,
+      20,
+      1,
+      86.9168794
+     ],
+     "tobillo_mm": [
+      65.03107,
+      38,
+      1,
+      87.2618794
+     ],
+     "segunda_diferencia_mm": [
+      62.55845,
+      39,
+      1,
+      87.281046
+     ]
+    },
+    "centro": {
+     "cabeza_mm": [
+      18.3075,
+      213,
+      -1,
+      89.2720501
+     ],
+     "flexion_grados": [
+      10.07554,
+      366,
+      1,
+      90.9295501
+     ],
+     "tobillo_mm": [
+      67.15193,
+      380,
+      1,
+      91.0812167
+     ],
+     "segunda_diferencia_mm": [
+      18.77181,
+      358,
+      0,
+      90.8428834
+     ]
+    },
+    "completo": {
+     "cabeza_mm": [
+      18.3075,
+      213,
+      -1,
+      89.2720501
+     ],
+     "flexion_grados": [
+      16.25187,
+      20,
+      1,
+      86.9168794
+     ],
+     "tobillo_mm": [
+      67.15193,
+      380,
+      1,
+      91.0812167
+     ],
+     "segunda_diferencia_mm": [
+      62.55845,
+      39,
+      1,
+      87.281046
+     ]
+    }
+   },
+   "propuesta": {
+    "entrada": {
+     "cabeza_mm": [
+      16.2043,
+      22,
+      -1,
+      86.9552127
+     ],
+     "flexion_grados": [
+      16.25187,
+      20,
+      1,
+      86.9168794
+     ],
+     "tobillo_mm": [
+      62.15019,
+      13,
+      0,
+      86.7827127
+     ],
+     "segunda_diferencia_mm": [
+      22.57312,
+      48,
+      0,
+      87.4516831
+     ]
+    },
+    "centro": {
+     "cabeza_mm": [
+      18.3038,
+      213,
+      -1,
+      89.2720501
+     ],
+     "flexion_grados": [
+      10.01776,
+      366,
+      0,
+      90.9295501
+     ],
+     "tobillo_mm": [
+      67.2253,
+      380,
+      0,
+      91.0812167
+     ],
+     "segunda_diferencia_mm": [
+      18.77155,
+      358,
+      1,
+      90.8428834
+     ]
+    },
+    "completo": {
+     "cabeza_mm": [
+      18.3038,
+      213,
+      -1,
+      89.2720501
+     ],
+     "flexion_grados": [
+      16.25187,
+      20,
+      1,
+      86.9168794
+     ],
+     "tobillo_mm": [
+      67.2253,
+      380,
+      0,
+      91.0812167
+     ],
+     "segunda_diferencia_mm": [
+      22.57312,
+      48,
+      0,
+      87.4516831
+     ]
+    }
+   },
+   "max_diferencia_flexion_central_grados": 72.41118,
+   "max_diferencia_flexion_sin_lado_grados": 1.90866
+  },
+  {
+   "dir": -1,
+   "ritmo": "andar",
+   "poses": 811,
+   "misma_raiz_y_ritmo": true,
+   "previo": {
+    "entrada": {
+     "cabeza_mm": [
+      8.3289,
+      14,
+      -1,
+      92.3165807
+     ],
+     "flexion_grados": [
+      48.91997,
+      23,
+      1,
+      92.1139604
+     ],
+     "tobillo_mm": [
+      88.64252,
+      23,
+      1,
+      92.1139604
+     ],
+     "segunda_diferencia_mm": [
+      124.92865,
+      23,
+      1,
+      92.1139604
+     ]
+    },
+    "centro": {
+     "cabeza_mm": [
+      8.8541,
+      608,
+      -1,
+      88.4641983
+     ],
+     "flexion_grados": [
+      4.88693,
+      525,
+      1,
+      88.9483649
+     ],
+     "tobillo_mm": [
+      28.83631,
+      200,
+      1,
+      90.8441983
+     ],
+     "segunda_diferencia_mm": [
+      4.9693,
+      165,
+      0,
+      91.0483649
+     ]
+    },
+    "completo": {
+     "cabeza_mm": [
+      12.5291,
+      810,
+      -1,
+      86.6277866
+     ],
+     "flexion_grados": [
+      48.91997,
+      23,
+      1,
+      92.1139604
+     ],
+     "tobillo_mm": [
+      88.64252,
+      23,
+      1,
+      92.1139604
+     ],
+     "segunda_diferencia_mm": [
+      124.92865,
+      23,
+      1,
+      92.1139604
+     ]
+    }
+   },
+   "propuesta": {
+    "entrada": {
+     "cabeza_mm": [
+      16.7677,
+      33,
+      -1,
+      91.9070166
+     ],
+     "flexion_grados": [
+      9.40159,
+      39,
+      1,
+      91.8210858
+     ],
+     "tobillo_mm": [
+      39.9595,
+      23,
+      0,
+      92.1139604
+     ],
+     "segunda_diferencia_mm": [
+      10.06851,
+      39,
+      1,
+      91.8210858
+     ]
+    },
+    "centro": {
+     "cabeza_mm": [
+      8.8535,
+      257,
+      -1,
+      90.5116983
+     ],
+     "flexion_grados": [
+      4.89296,
+      575,
+      1,
+      88.6566983
+     ],
+     "tobillo_mm": [
+      28.83627,
+      200,
+      0,
+      90.8441983
+     ],
+     "segunda_diferencia_mm": [
+      4.9693,
+      165,
+      1,
+      91.0483649
+     ]
+    },
+    "completo": {
+     "cabeza_mm": [
+      16.7677,
+      33,
+      -1,
+      91.9070166
+     ],
+     "flexion_grados": [
+      9.40159,
+      39,
+      1,
+      91.8210858
+     ],
+     "tobillo_mm": [
+      71.71585,
+      784,
+      0,
+      87.2171199
+     ],
+     "segunda_diferencia_mm": [
+      21.79754,
+      789,
+      0,
+      87.1037866
+     ]
+    }
+   },
+   "max_diferencia_flexion_central_grados": 58.57629,
+   "max_diferencia_flexion_sin_lado_grados": 2.04181
+  },
+  {
+   "dir": -1,
+   "ritmo": "correr",
+   "poses": 474,
+   "misma_raiz_y_ritmo": true,
+   "previo": {
+    "entrada": {
+     "cabeza_mm": [
+      8.3289,
+      14,
+      -1,
+      92.3165807
+     ],
+     "flexion_grados": [
+      48.91997,
+      23,
+      1,
+      92.1139604
+     ],
+     "tobillo_mm": [
+      93.06527,
+      29,
+      1,
+      91.9780531
+     ],
+     "segunda_diferencia_mm": [
+      124.92865,
+      23,
+      1,
+      92.1139604
+     ]
+    },
+    "centro": {
+     "cabeza_mm": [
+      16.5347,
+      211,
+      -1,
+      89.9234883
+     ],
+     "flexion_grados": [
+      9.01322,
+      301,
+      1,
+      88.9484883
+     ],
+     "tobillo_mm": [
+      53.50754,
+      342,
+      1,
+      88.5043216
+     ],
+     "segunda_diferencia_mm": [
+      15.88674,
+      108,
+      0,
+      91.0393216
+     ]
+    },
+    "completo": {
+     "cabeza_mm": [
+      16.5347,
+      211,
+      -1,
+      89.9234883
+     ],
+     "flexion_grados": [
+      48.91997,
+      23,
+      1,
+      92.1139604
+     ],
+     "tobillo_mm": [
+      93.06527,
+      29,
+      1,
+      91.9780531
+     ],
+     "segunda_diferencia_mm": [
+      124.92865,
+      23,
+      1,
+      92.1139604
+     ]
+    }
+   },
+   "propuesta": {
+    "entrada": {
+     "cabeza_mm": [
+      19.1182,
+      36,
+      -1,
+      91.8438567
+     ],
+     "flexion_grados": [
+      12.58947,
+      38,
+      1,
+      91.8130106
+     ],
+     "tobillo_mm": [
+      60.66527,
+      46,
+      1,
+      91.7115979
+     ],
+     "segunda_diferencia_mm": [
+      14.93801,
+      38,
+      1,
+      91.8130106
+     ]
+    },
+    "centro": {
+     "cabeza_mm": [
+      16.5334,
+      184,
+      -1,
+      90.2159883
+     ],
+     "flexion_grados": [
+      9.01956,
+      328,
+      1,
+      88.6559883
+     ],
+     "tobillo_mm": [
+      53.50759,
+      342,
+      0,
+      88.5043216
+     ],
+     "segunda_diferencia_mm": [
+      15.88671,
+      108,
+      1,
+      91.0393216
+     ]
+    },
+    "completo": {
+     "cabeza_mm": [
+      19.1182,
+      36,
+      -1,
+      91.8438567
+     ],
+     "flexion_grados": [
+      12.58947,
+      38,
+      1,
+      91.8130106
+     ],
+     "tobillo_mm": [
+      69.96756,
+      460,
+      0,
+      86.9438154
+     ],
+     "segunda_diferencia_mm": [
+      20.93476,
+      462,
+      0,
+      86.898482
+     ]
+    }
+   },
+   "max_diferencia_flexion_central_grados": 60.01431,
+   "max_diferencia_flexion_sin_lado_grados": 2.08117
+  }
+ ]
+}

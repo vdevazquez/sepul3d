@@ -51,7 +51,10 @@ def procesar(f):
     luz*=.29+.71*k[tri].mean(axis=1)/255
    sumar(pos,tri,luz)
 occlusion=leer(root/'Oclusion.json')
-for f in sorted(root.parent.glob('*/*_ensayo.glb')):procesar(f)
+from sys import path as dirs
+dirs.insert(0,str(root))
+from vigentes import mallas
+for f in mallas():procesar(f)
 procesar(root.parent/'Geometria/Techos/Casco_2025.glb')
 # Partes que conservan las caras verticales originales, siguiendo catalogo.mjs.
 lotes=repo/'PrototipoWeb/lotes.js'

@@ -1,0 +1,476 @@
+{
+ "fuentes": {
+  "continuidad.js": "d0979c1805db0a4fd175fc1db23c48b7787bcc22f37ccffb47e3885b1ff74cdc",
+  "figuras.js": "0b5ea78a0da9df70b027ca3bc926200bf8753b43a1e37cbc98538f690314891c",
+  "geo.js": "0d6d709cbe59a19d85d6e560da3e775c926af5db445c1a7e95c2a2f82224a823",
+  "motor.js": "5aa7948117a1f72cfa2ed24ca18f0c1197e972f9f38467a6e22e5a84149d38d2",
+  "contactoMula.js": "5fbbf0d1f911f212ed9f83362ab15fe536d839683cb41a8eb864100afec9530c",
+  "ramal.js": "280de68b03ccfe20116effcbb2bc08e303137615318106cb51cc4dbac0df9d75",
+  "ramalD.js.txt": "57f73fb009a4cd99267be98d754a94cece8c0d2e764b21eb25a38491785f3f4b",
+  "inicio.mjs": "235a78debaef79a3478495e972122f45685e91e12b35f92d787a0bb800a0d60a",
+  "presion.sh": "6621a0e767a0feeeefcee0d6b08d06622a17404f3a91d5cbf88963057b680176",
+  "cordon.mjs": "84674d0f052f4b703dbe592df64df86beef92a66978dddc1f1b5554ef82af2b5",
+  "poses.mjs": "46a41bf272d6e876924d09380963c11139603d8b2a0e064642975280d6f750d8"
+ },
+ "plano": 10,
+ "fisica_Hz": 60,
+ "dibujo": {
+  "30": {
+   "Poses": {
+    "series": 7,
+    "matricesIguales": 12804,
+    "firmas": [
+     "25a3342cce1fd49c629cdffaa65b0dc61509e1f50ff969923faa4c29d2f41f31",
+     "a5dec29f4efc176346955e9e3288f449c6ecedeb79b8e4a1a06489e58911e67e"
+    ],
+    "maximos_m": {
+     "mano": 2.1316282072803006e-14,
+     "anilla": 2.1316282072803006e-14,
+     "juntas": 4.263256414560601e-14,
+     "pausa": 0
+    }
+   },
+   "Juego": {
+    "series": 11,
+    "firmas": [
+     "8c8c866a5905c7dbc72d61291ffd45558193a4b21695100dfcdf665791796af1",
+     "d4ef937c5da98b397c93c764791e7a6b14c5e23012d324165035babb5e751058"
+    ],
+    "sinApertura": {
+     "cuentas": {
+      "cuadros": 5455,
+      "atada": 4467,
+      "suelta": 431,
+      "ocultos": 557,
+      "atraviesa": 48,
+      "terreno": 0,
+      "paredes": 0,
+      "tocaElvira": 48,
+      "tocaAnimal": 0
+     },
+     "porPieza": {
+      "Elvira/Antebrazo y mano Der": {
+       "atada": 4,
+       "suelta": 0
+      },
+      "Elvira/Palma y dedos Der": {
+       "atada": 2,
+       "suelta": 0
+      },
+      "Elvira/Palma y dedos Izq": {
+       "atada": 2,
+       "suelta": 19
+      },
+      "Elvira/Saya y bajos": {
+       "atada": 23,
+       "suelta": 0
+      }
+     }
+    },
+    "apertura": {
+     "cuentas": {
+      "cuadros": 5455,
+      "atada": 4467,
+      "suelta": 431,
+      "ocultos": 557,
+      "atraviesa": 46,
+      "terreno": 0,
+      "paredes": 0,
+      "tocaElvira": 46,
+      "tocaAnimal": 0
+     },
+     "porPieza": {
+      "Elvira/Antebrazo y mano Der": {
+       "atada": 2,
+       "suelta": 0
+      },
+      "Elvira/Palma y dedos Der": {
+       "atada": 2,
+       "suelta": 0
+      },
+      "Elvira/Palma y dedos Izq": {
+       "atada": 2,
+       "suelta": 19
+      },
+      "Elvira/Saya y bajos": {
+       "atada": 23,
+       "suelta": 0
+      }
+     }
+    },
+    "diferencias": [
+     {
+      "k": -1,
+      "nombre": "camino",
+      "diferencia": {
+       "atraviesa": -2,
+       "tocaElvira": -2
+      }
+     }
+    ]
+   },
+   "Cordon": {
+    "series": 32,
+    "firmas": [
+     "6733fbfbf95dc6d421e5ac60c05b0fc8f1764b4e27562ac8d07bc372e622dcb9",
+     "d32d84d3657e8bf9d85bee6130bd65926ea975cebb672a1894248404f97b9683"
+    ],
+    "sinApertura": {
+     "cuentas": {
+      "cuadros": 6400,
+      "atada": 5425,
+      "suelta": 518,
+      "ocultos": 457,
+      "atraviesa": 1052,
+      "terreno": 2,
+      "paredes": 59,
+      "tocaElvira": 906,
+      "tocaAnimal": 191
+     },
+     "porPieza": {
+      "Elvira/Antebrazo y mano Der": {
+       "atada": 85,
+       "suelta": 0
+      },
+      "Elvira/Antebrazo y mano Izq": {
+       "atada": 35,
+       "suelta": 1
+      },
+      "Elvira/Jubón, manto y cinto": {
+       "atada": 41,
+       "suelta": 0
+      },
+      "Elvira/Manga Der": {
+       "atada": 32,
+       "suelta": 0
+      },
+      "Elvira/Palma y dedos Der": {
+       "atada": 18,
+       "suelta": 0
+      },
+      "Elvira/Palma y dedos Izq": {
+       "atada": 13,
+       "suelta": 5
+      },
+      "Elvira/Pierna y caña Der": {
+       "atada": 6,
+       "suelta": 0
+      },
+      "Elvira/Pierna y caña Izq": {
+       "atada": 27,
+       "suelta": 0
+      },
+      "Elvira/Saya y bajos": {
+       "atada": 807,
+       "suelta": 0
+      },
+      "Mula/Brazuelo": {
+       "atada": 172,
+       "suelta": 0
+      },
+      "Mula/Cola": {
+       "atada": 10,
+       "suelta": 1
+      },
+      "Mula/Testera y cabezada": {
+       "atada": 8,
+       "suelta": 0
+      }
+     }
+    },
+    "apertura": {
+     "cuentas": {
+      "cuadros": 6400,
+      "atada": 5425,
+      "suelta": 518,
+      "ocultos": 457,
+      "atraviesa": 1052,
+      "terreno": 2,
+      "paredes": 59,
+      "tocaElvira": 906,
+      "tocaAnimal": 191
+     },
+     "porPieza": {
+      "Elvira/Antebrazo y mano Der": {
+       "atada": 85,
+       "suelta": 0
+      },
+      "Elvira/Antebrazo y mano Izq": {
+       "atada": 35,
+       "suelta": 1
+      },
+      "Elvira/Jubón, manto y cinto": {
+       "atada": 41,
+       "suelta": 0
+      },
+      "Elvira/Manga Der": {
+       "atada": 32,
+       "suelta": 0
+      },
+      "Elvira/Palma y dedos Der": {
+       "atada": 18,
+       "suelta": 0
+      },
+      "Elvira/Palma y dedos Izq": {
+       "atada": 13,
+       "suelta": 5
+      },
+      "Elvira/Pierna y caña Der": {
+       "atada": 6,
+       "suelta": 0
+      },
+      "Elvira/Pierna y caña Izq": {
+       "atada": 27,
+       "suelta": 0
+      },
+      "Elvira/Saya y bajos": {
+       "atada": 807,
+       "suelta": 0
+      },
+      "Mula/Brazuelo": {
+       "atada": 172,
+       "suelta": 0
+      },
+      "Mula/Cola": {
+       "atada": 10,
+       "suelta": 1
+      },
+      "Mula/Testera y cabezada": {
+       "atada": 8,
+       "suelta": 0
+      }
+     }
+    },
+    "diferencias": []
+   }
+  },
+  "60": {
+   "Poses": {
+    "series": 7,
+    "matricesIguales": 25626,
+    "firmas": [
+     "a322ecac6a86af00d855f6f9744d6cf364bff64457cd7aa8b8acc5b676d1b05c",
+     "56b7a91b28f8a257c8f0b6f160aec2876a1c7613b5827b278d1e16c46c01e732"
+    ],
+    "maximos_m": {
+     "mano": 2.1316282072803006e-14,
+     "anilla": 2.1316282072803006e-14,
+     "juntas": 4.0351070721557915e-14,
+     "pausa": 0
+    }
+   },
+   "Juego": {
+    "series": 11,
+    "firmas": [
+     "f87d515198b9b115709b52e2d4e27524496d89ace03e1920eae088cbe5d8f229",
+     "fee849b5ffd34147ff7d09fa1df593b833602faa890263a0e3a9359e32e837e6"
+    ],
+    "sinApertura": {
+     "cuentas": {
+      "cuadros": 10913,
+      "atada": 8935,
+      "suelta": 863,
+      "ocultos": 1115,
+      "atraviesa": 96,
+      "terreno": 0,
+      "paredes": 0,
+      "tocaElvira": 96,
+      "tocaAnimal": 0
+     },
+     "porPieza": {
+      "Elvira/Antebrazo y mano Der": {
+       "atada": 7,
+       "suelta": 0
+      },
+      "Elvira/Palma y dedos Der": {
+       "atada": 3,
+       "suelta": 0
+      },
+      "Elvira/Palma y dedos Izq": {
+       "atada": 6,
+       "suelta": 39
+      },
+      "Elvira/Saya y bajos": {
+       "atada": 45,
+       "suelta": 0
+      }
+     }
+    },
+    "apertura": {
+     "cuentas": {
+      "cuadros": 10913,
+      "atada": 8935,
+      "suelta": 863,
+      "ocultos": 1115,
+      "atraviesa": 96,
+      "terreno": 0,
+      "paredes": 0,
+      "tocaElvira": 96,
+      "tocaAnimal": 0
+     },
+     "porPieza": {
+      "Elvira/Antebrazo y mano Der": {
+       "atada": 7,
+       "suelta": 0
+      },
+      "Elvira/Palma y dedos Der": {
+       "atada": 3,
+       "suelta": 0
+      },
+      "Elvira/Palma y dedos Izq": {
+       "atada": 6,
+       "suelta": 39
+      },
+      "Elvira/Saya y bajos": {
+       "atada": 45,
+       "suelta": 0
+      }
+     }
+    },
+    "diferencias": []
+   },
+   "Cordon": {
+    "series": 32,
+    "firmas": [
+     "6c7edfba993e155bba04b44e7d1156681b1045a9f92e7b38a3c8f3e742d7166f",
+     "82b149c03099c1cf66545312f0987bc28b287dfb6c52433f8baae2451953fc21"
+    ],
+    "sinApertura": {
+     "cuentas": {
+      "cuadros": 12816,
+      "atada": 10867,
+      "suelta": 1037,
+      "ocultos": 912,
+      "atraviesa": 2153,
+      "terreno": 24,
+      "paredes": 130,
+      "tocaElvira": 1858,
+      "tocaAnimal": 406
+     },
+     "porPieza": {
+      "Elvira/Antebrazo y mano Der": {
+       "atada": 233,
+       "suelta": 0
+      },
+      "Elvira/Antebrazo y mano Izq": {
+       "atada": 64,
+       "suelta": 1
+      },
+      "Elvira/Jubón, manto y cinto": {
+       "atada": 141,
+       "suelta": 0
+      },
+      "Elvira/Manga Der": {
+       "atada": 70,
+       "suelta": 0
+      },
+      "Elvira/Manga Izq": {
+       "atada": 10,
+       "suelta": 3
+      },
+      "Elvira/Palma y dedos Der": {
+       "atada": 64,
+       "suelta": 0
+      },
+      "Elvira/Palma y dedos Izq": {
+       "atada": 31,
+       "suelta": 7
+      },
+      "Elvira/Pierna y caña Der": {
+       "atada": 12,
+       "suelta": 0
+      },
+      "Elvira/Pierna y caña Izq": {
+       "atada": 56,
+       "suelta": 0
+      },
+      "Elvira/Saya y bajos": {
+       "atada": 1590,
+       "suelta": 0
+      },
+      "Mula/Brazuelo": {
+       "atada": 360,
+       "suelta": 17
+      },
+      "Mula/Cola": {
+       "atada": 12,
+       "suelta": 0
+      },
+      "Mula/Testera y cabezada": {
+       "atada": 17,
+       "suelta": 0
+      }
+     }
+    },
+    "apertura": {
+     "cuentas": {
+      "cuadros": 12816,
+      "atada": 10867,
+      "suelta": 1037,
+      "ocultos": 912,
+      "atraviesa": 2153,
+      "terreno": 24,
+      "paredes": 130,
+      "tocaElvira": 1858,
+      "tocaAnimal": 406
+     },
+     "porPieza": {
+      "Elvira/Antebrazo y mano Der": {
+       "atada": 233,
+       "suelta": 0
+      },
+      "Elvira/Antebrazo y mano Izq": {
+       "atada": 64,
+       "suelta": 1
+      },
+      "Elvira/Jubón, manto y cinto": {
+       "atada": 141,
+       "suelta": 0
+      },
+      "Elvira/Manga Der": {
+       "atada": 70,
+       "suelta": 0
+      },
+      "Elvira/Manga Izq": {
+       "atada": 10,
+       "suelta": 3
+      },
+      "Elvira/Palma y dedos Der": {
+       "atada": 64,
+       "suelta": 0
+      },
+      "Elvira/Palma y dedos Izq": {
+       "atada": 31,
+       "suelta": 7
+      },
+      "Elvira/Pierna y caña Der": {
+       "atada": 12,
+       "suelta": 0
+      },
+      "Elvira/Pierna y caña Izq": {
+       "atada": 56,
+       "suelta": 0
+      },
+      "Elvira/Saya y bajos": {
+       "atada": 1590,
+       "suelta": 0
+      },
+      "Mula/Brazuelo": {
+       "atada": 360,
+       "suelta": 17
+      },
+      "Mula/Cola": {
+       "atada": 12,
+       "suelta": 0
+      },
+      "Mula/Testera y cabezada": {
+       "atada": 17,
+       "suelta": 0
+      }
+     }
+    },
+    "diferencias": []
+   }
+  }
+ }
+}

@@ -1,0 +1,259 @@
+{
+  "fuente": "Segunda cobertura LiDAR-PNOA. Catálogo 2017, tesela 436-4574, clase 6 sin withheld a más de 20 cm dentro de la planta conjunta. Los puntos nunca se han usado para ajustar el santuario.",
+  "limites": "La lámina se compara con otro vuelo. Las fechas, densidades, calidad de alineación y visibilidad son diferentes. La distancia espacial se calcula a una envolvente previa a los huecos y las cornisas. Ver también las distancias verticales, incluidas las fachadas.",
+  "sha256": "459f36d26eb48644b53defd12e322a8b109398cff7403ac629ce88ea81122900",
+  "puntos": 2344,
+  "anterior": {
+    "inicial": {
+      "n": 2344,
+      "mediana": 8.0969,
+      "p90": 21.5136,
+      "p95": 21.8936,
+      "p99": 22.3793,
+      "maximo": 22.5336
+    },
+    "capa_villa": {
+      "n": 2344,
+      "mediana": 8.0969,
+      "p90": 21.5136,
+      "p95": 21.8936,
+      "p99": 22.3793,
+      "maximo": 22.5336
+    },
+    "ids_con_capa_previa": [
+      432
+    ]
+  },
+  "vertical_m": {
+    "n": 2344,
+    "mediana": 0.0542,
+    "p90": 0.218,
+    "p95": 3.2492,
+    "p99": 12.0844,
+    "maximo": 23.4664
+  },
+  "espacial_m": {
+    "n": 2344,
+    "mediana": 0.0502,
+    "p90": 0.1613,
+    "p95": 0.2589,
+    "p99": 0.7562,
+    "maximo": 1.1683
+  },
+  "peor_espacial": [
+    -73.93,
+    514.29,
+    92.39
+  ],
+  "partes": [
+    {
+      "superficie": "noroeste",
+      "vertical": {
+        "n": 28,
+        "mediana": 0.0396,
+        "p90": 0.4586,
+        "p95": 2.5598,
+        "p99": 3.2553,
+        "maximo": 3.2594
+      },
+      "espacial": {
+        "n": 28,
+        "mediana": 0.0372,
+        "p90": 0.4312,
+        "p95": 2.4082,
+        "p99": 3.0625,
+        "maximo": 3.0664
+      }
+    },
+    {
+      "superficie": "coro",
+      "vertical": {
+        "n": 75,
+        "mediana": 0.0305,
+        "p90": 0.0762,
+        "p95": 0.4194,
+        "p99": 3.5797,
+        "maximo": 3.7988
+      },
+      "espacial": {
+        "n": 75,
+        "mediana": 0.0283,
+        "p90": 0.0718,
+        "p95": 0.4051,
+        "p99": 3.5397,
+        "maximo": 3.7534
+      }
+    },
+    {
+      "superficie": "nave",
+      "vertical": {
+        "n": 466,
+        "mediana": 0.0384,
+        "p90": 0.1203,
+        "p95": 3.2335,
+        "p99": 7.9765,
+        "maximo": 11.8063
+      },
+      "espacial": {
+        "n": 466,
+        "mediana": 0.0367,
+        "p90": 0.0959,
+        "p95": 0.2248,
+        "p99": 1.0867,
+        "maximo": 11.3911
+      }
+    },
+    {
+      "superficie": "abside",
+      "vertical": {
+        "n": 808,
+        "mediana": 0.0775,
+        "p90": 0.2234,
+        "p95": 0.3183,
+        "p99": 3.9368,
+        "maximo": 7.1341
+      },
+      "espacial": {
+        "n": 808,
+        "mediana": 0.0708,
+        "p90": 0.2011,
+        "p95": 0.279,
+        "p99": 3.4761,
+        "maximo": 4.237
+      }
+    },
+    {
+      "superficie": "torre",
+      "vertical": {
+        "n": 464,
+        "mediana": 0.0529,
+        "p90": 5.6163,
+        "p95": 12.0884,
+        "p99": 20.9248,
+        "maximo": 23.4664
+      },
+      "espacial": {
+        "n": 464,
+        "mediana": 0.0501,
+        "p90": 0.3341,
+        "p95": 0.5682,
+        "p99": 0.8493,
+        "maximo": 0.9602
+      }
+    },
+    {
+      "superficie": "noreste",
+      "vertical": {
+        "n": 132,
+        "mediana": 0.0379,
+        "p90": 0.2234,
+        "p95": 1.9728,
+        "p99": 3.4865,
+        "maximo": 3.9063
+      },
+      "espacial": {
+        "n": 132,
+        "mediana": 0.0343,
+        "p90": 0.1907,
+        "p95": 1.9263,
+        "p99": 3.2278,
+        "maximo": 3.3353
+      }
+    },
+    {
+      "superficie": "este",
+      "vertical": {
+        "n": 159,
+        "mediana": 0.0659,
+        "p90": 0.4002,
+        "p95": 1.0467,
+        "p99": 2.2692,
+        "maximo": 2.9638
+      },
+      "espacial": {
+        "n": 159,
+        "mediana": 0.0567,
+        "p90": 0.1968,
+        "p95": 0.4992,
+        "p99": 0.9416,
+        "maximo": 0.9709
+      }
+    },
+    {
+      "superficie": "arcada",
+      "vertical": {
+        "n": 16,
+        "mediana": 0.0763,
+        "p90": 0.125,
+        "p95": 0.1338,
+        "p99": 0.154,
+        "maximo": 0.159
+      },
+      "espacial": {
+        "n": 16,
+        "mediana": 0.0705,
+        "p90": 0.1154,
+        "p95": 0.1235,
+        "p99": 0.1422,
+        "maximo": 0.1468
+      }
+    },
+    {
+      "superficie": "portal",
+      "vertical": {
+        "n": 24,
+        "mediana": 0.0627,
+        "p90": 0.1028,
+        "p95": 0.1222,
+        "p99": 0.2187,
+        "maximo": 0.2466
+      },
+      "espacial": {
+        "n": 24,
+        "mediana": 0.0592,
+        "p90": 0.0979,
+        "p95": 0.1154,
+        "p99": 0.2062,
+        "maximo": 0.2326
+      }
+    },
+    {
+      "superficie": "arcos",
+      "vertical": {
+        "n": 11,
+        "mediana": 0.0803,
+        "p90": 2.1315,
+        "p95": 4.2921,
+        "p99": 6.0206,
+        "maximo": 6.4528
+      },
+      "espacial": {
+        "n": 11,
+        "mediana": 0.0741,
+        "p90": 1.9677,
+        "p95": 4.2043,
+        "p99": 5.9936,
+        "maximo": 6.4409
+      }
+    },
+    {
+      "superficie": "capilla",
+      "vertical": {
+        "n": 161,
+        "mediana": 0.0622,
+        "p90": 0.1197,
+        "p95": 0.1521,
+        "p99": 5.3107,
+        "maximo": 5.4046
+      },
+      "espacial": {
+        "n": 161,
+        "mediana": 0.057,
+        "p90": 0.1098,
+        "p95": 0.1297,
+        "p99": 4.7996,
+        "maximo": 4.9301
+      }
+    }
+  ]
+}

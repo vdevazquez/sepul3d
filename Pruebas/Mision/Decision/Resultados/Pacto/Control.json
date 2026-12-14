@@ -1,0 +1,39 @@
+[
+  {
+    "ruta": "pacto",
+    "html": "c23a2b7eeaaadce7bcda5b4ac0ed1745a1c356c17a9c048f1daecc225b9484b2",
+    "partida": "214e758187772bbfd58f4e62bfa648d149a79188a4995cdb3976f6e3a9beacf4",
+    "duracion_s": 574.4333333333333,
+    "metros": 632.6113703217685,
+    "pan": 12,
+    "fila": 2,
+    "sacos": {
+      "S1": "horno",
+      "S2": "horno"
+    },
+    "deuda": {
+      "martin": 0,
+      "elvira": 1,
+      "acreedor": "sol"
+    },
+    "adelanto": "porte perdido",
+    "trabajo": "Viaje de Sol confirmado · pendiente",
+    "recargas": 2,
+    "acciones": [
+      "pacto",
+      "tomar",
+      "cargarS1",
+      "descargarS1",
+      "cargarS2",
+      "descargarS2",
+      "aceptar"
+    ],
+    "diario": {
+      "en_el_Trigo": "Confirmar el viaje con Sol.\nEscuchar a los vecinos del Trigo.",
+      "fuera": "Confirmar el viaje con Sol.\nVolver a la Plaza del Trigo y escuchar a los vecinos.",
+      "lugar": "Plaza de España",
+      "distingue": true
+    },
+    "interrupciones": 0
+  }
+]
