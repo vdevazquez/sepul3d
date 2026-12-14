@@ -1,0 +1,398 @@
+{
+  "node": "v24.22.3",
+  "sha256": {
+    "suelo2025.json": "2854263d525eae95228fce7cd4819b48023db3e054a1a74e736ae111c94ab9d7",
+    "Volumenes_Catastro.json": "f43bcfed8adc9ec4446bc8bda77bdafb8c71d5df9b41f6b69d8c591f14a9df01",
+    "Calles_OSM.json": "88e05e3684408baacef68416c66cb259e4b17b65622bea66aaa7f6bf10168d7c",
+    "objetos_pnoa.json": "e8ccf25f204d9c830c57adff6303d805bb3a83ea95797e97dc6f50d7fd958513",
+    "mobiliario_trigo.json": "c70b7aa51e9342e1904dc3cc90c8e7846ec61f803f89dc71120f7ab686a7d380",
+    "control_pie_carcel.json": "5932b5619a57d6cddbb9254569ef1f769e8b5608c54694a5917c96ea265cc2c9",
+    "geo.js": "7a6c3972bbfcfdc2ffebfa6095ed29f2fac031f73fdab153c967dbd95a78d62a",
+    "motor.js": "8283815e5985a7fea8a89afca73fac87a1fb5a4a1d3c9278f8dff597c1396d51",
+    "control.json": "e71b01b925a689911ecfa1f44c44decba7fdbde695955098fa9b475a4146bcf2",
+    "lugares.json": "c79d57b42add4fe0ba094097399e407eda04b785fcfeca9f1c3e4c5672157c16",
+    "borde.js": "316eef20a5d1358d9faa8e935d1c06a0880c7ca523ec62d921161d29c1f8f64f"
+  },
+  "fragmentos": 29,
+  "muestras_frentes": 7047,
+  "muestras_contacto_0530": 527,
+  "cotas_contacto_0530": 2635,
+  "comparaciones_numericas": 4362,
+  "diferencia_max_por_redondeo_m": 0.00004998,
+  "frecuencia_Hz": 60,
+  "radio_capsula_m": 0.275,
+  "ejes": [
+    {
+      "zona": "Subida",
+      "sentido": 1,
+      "ramal": false,
+      "pasos": 4841,
+      "segundos": 80.6833,
+      "fin": "Fin del recorrido.",
+      "s_inicio_m": 0,
+      "s_fin_m": 92.7347,
+      "max_delta_z_por_paso_m": 0.0139,
+      "max_desvio_eje_m": 0.1994,
+      "min_altura_camara_sobre_suelo_m": 1.8078,
+      "min_distancia_al_centro_de_una_laguna_m": 2.5416,
+      "min_distancia_muesca_m": 3.466
+    },
+    {
+      "zona": "Subida",
+      "sentido": -1,
+      "ramal": false,
+      "pasos": 4087,
+      "segundos": 68.1167,
+      "fin": "Fin del recorrido.",
+      "s_inicio_m": 92.53,
+      "s_fin_m": 0.0982,
+      "max_delta_z_por_paso_m": 0.0164,
+      "max_desvio_eje_m": 0.1038,
+      "min_altura_camara_sobre_suelo_m": 0.6011,
+      "min_distancia_al_centro_de_una_laguna_m": 2.5416,
+      "min_distancia_muesca_m": 3.466
+    },
+    {
+      "zona": "Trigo",
+      "sentido": 1,
+      "ramal": true,
+      "pasos": 1098,
+      "segundos": 18.3,
+      "fin": "Fin del recorrido.",
+      "s_inicio_m": 2.16,
+      "s_fin_m": 32.0561,
+      "max_delta_z_por_paso_m": 0.0017,
+      "max_desvio_eje_m": 0.0258,
+      "min_altura_camara_sobre_suelo_m": 2.272,
+      "min_distancia_al_centro_de_una_laguna_m": 3.634
+    },
+    {
+      "zona": "Trigo",
+      "sentido": -1,
+      "ramal": false,
+      "pasos": 1166,
+      "segundos": 19.4333,
+      "fin": "Fin del recorrido.",
+      "s_inicio_m": 31.8604,
+      "s_fin_m": 0.098,
+      "max_delta_z_por_paso_m": 0.0017,
+      "max_desvio_eje_m": 0.0259,
+      "min_altura_camara_sobre_suelo_m": 2.0084,
+      "min_distancia_al_centro_de_una_laguna_m": 3.6348
+    }
+  ],
+  "pruebas_laterales_0530": [
+    {
+      "distancia_m": 0.2751,
+      "modo": "marcha",
+      "sentido": 1,
+      "pasos": 91,
+      "completado": true,
+      "d_final_m": 5.2544,
+      "max_delta_z_aceptado_por_paso_m": 0.0675,
+      "freno": null
+    },
+    {
+      "distancia_m": 0.2751,
+      "modo": "marcha",
+      "sentido": -1,
+      "pasos": 91,
+      "completado": true,
+      "d_final_m": 2.9956,
+      "max_delta_z_aceptado_por_paso_m": 0.0675,
+      "freno": null
+    },
+    {
+      "distancia_m": 0.2751,
+      "modo": "carrera",
+      "sentido": 1,
+      "pasos": 60,
+      "completado": false,
+      "d_final_m": 4.495,
+      "max_delta_z_aceptado_por_paso_m": 0.0877,
+      "freno": {
+        "paso_horizontal_m": 0.07,
+        "delta_z_propuesto_m": 0.1717,
+        "umbral_m": 0.09
+      }
+    },
+    {
+      "distancia_m": 0.2751,
+      "modo": "carrera",
+      "sentido": -1,
+      "pasos": 45,
+      "completado": false,
+      "d_final_m": 4.5783,
+      "max_delta_z_aceptado_por_paso_m": 0.0713,
+      "freno": {
+        "paso_horizontal_m": 0.065,
+        "delta_z_propuesto_m": 0.1594,
+        "umbral_m": 0.09
+      }
+    },
+    {
+      "distancia_m": 0.3,
+      "modo": "marcha",
+      "sentido": 1,
+      "pasos": 91,
+      "completado": true,
+      "d_final_m": 5.2544,
+      "max_delta_z_aceptado_por_paso_m": 0.0675,
+      "freno": null
+    },
+    {
+      "distancia_m": 0.3,
+      "modo": "marcha",
+      "sentido": -1,
+      "pasos": 91,
+      "completado": true,
+      "d_final_m": 2.9956,
+      "max_delta_z_aceptado_por_paso_m": 0.0675,
+      "freno": null
+    },
+    {
+      "distancia_m": 0.3,
+      "modo": "carrera",
+      "sentido": 1,
+      "pasos": 60,
+      "completado": false,
+      "d_final_m": 4.495,
+      "max_delta_z_aceptado_por_paso_m": 0.0541,
+      "freno": {
+        "paso_horizontal_m": 0.07,
+        "delta_z_propuesto_m": 0.1717,
+        "umbral_m": 0.09
+      }
+    },
+    {
+      "distancia_m": 0.3,
+      "modo": "carrera",
+      "sentido": -1,
+      "pasos": 45,
+      "completado": false,
+      "d_final_m": 4.5783,
+      "max_delta_z_aceptado_por_paso_m": 0.0581,
+      "freno": {
+        "paso_horizontal_m": 0.065,
+        "delta_z_propuesto_m": 0.1594,
+        "umbral_m": 0.09
+      }
+    },
+    {
+      "distancia_m": 0.35,
+      "modo": "marcha",
+      "sentido": 1,
+      "pasos": 91,
+      "completado": true,
+      "d_final_m": 5.2544,
+      "max_delta_z_aceptado_por_paso_m": 0.0675,
+      "freno": null
+    },
+    {
+      "distancia_m": 0.35,
+      "modo": "marcha",
+      "sentido": -1,
+      "pasos": 91,
+      "completado": true,
+      "d_final_m": 2.9956,
+      "max_delta_z_aceptado_por_paso_m": 0.0675,
+      "freno": null
+    },
+    {
+      "distancia_m": 0.35,
+      "modo": "carrera",
+      "sentido": 1,
+      "pasos": 60,
+      "completado": false,
+      "d_final_m": 4.495,
+      "max_delta_z_aceptado_por_paso_m": 0.006,
+      "freno": {
+        "paso_horizontal_m": 0.07,
+        "delta_z_propuesto_m": 0.1643,
+        "umbral_m": 0.09
+      }
+    },
+    {
+      "distancia_m": 0.35,
+      "modo": "carrera",
+      "sentido": -1,
+      "pasos": 45,
+      "completado": false,
+      "d_final_m": 4.5783,
+      "max_delta_z_aceptado_por_paso_m": 0.0581,
+      "freno": {
+        "paso_horizontal_m": 0.065,
+        "delta_z_propuesto_m": 0.1594,
+        "umbral_m": 0.09
+      }
+    },
+    {
+      "distancia_m": 0.4,
+      "modo": "marcha",
+      "sentido": 1,
+      "pasos": 91,
+      "completado": true,
+      "d_final_m": 5.2544,
+      "max_delta_z_aceptado_por_paso_m": 0.0675,
+      "freno": null
+    },
+    {
+      "distancia_m": 0.4,
+      "modo": "marcha",
+      "sentido": -1,
+      "pasos": 91,
+      "completado": true,
+      "d_final_m": 2.9956,
+      "max_delta_z_aceptado_por_paso_m": 0.0675,
+      "freno": null
+    },
+    {
+      "distancia_m": 0.4,
+      "modo": "carrera",
+      "sentido": 1,
+      "pasos": 56,
+      "completado": true,
+      "d_final_m": 5.2587,
+      "max_delta_z_aceptado_por_paso_m": 0.0881,
+      "freno": null
+    },
+    {
+      "distancia_m": 0.4,
+      "modo": "carrera",
+      "sentido": -1,
+      "pasos": 45,
+      "completado": false,
+      "d_final_m": 4.5783,
+      "max_delta_z_aceptado_por_paso_m": 0.0601,
+      "freno": {
+        "paso_horizontal_m": 0.065,
+        "delta_z_propuesto_m": 0.1154,
+        "umbral_m": 0.09
+      }
+    },
+    {
+      "distancia_m": 0.45,
+      "modo": "marcha",
+      "sentido": 1,
+      "pasos": 91,
+      "completado": true,
+      "d_final_m": 5.2544,
+      "max_delta_z_aceptado_por_paso_m": 0.0099,
+      "freno": null
+    },
+    {
+      "distancia_m": 0.45,
+      "modo": "marcha",
+      "sentido": -1,
+      "pasos": 91,
+      "completado": true,
+      "d_final_m": 2.9956,
+      "max_delta_z_aceptado_por_paso_m": 0.0152,
+      "freno": null
+    },
+    {
+      "distancia_m": 0.45,
+      "modo": "carrera",
+      "sentido": 1,
+      "pasos": 56,
+      "completado": true,
+      "d_final_m": 5.2587,
+      "max_delta_z_aceptado_por_paso_m": 0.0182,
+      "freno": null
+    },
+    {
+      "distancia_m": 0.45,
+      "modo": "carrera",
+      "sentido": -1,
+      "pasos": 56,
+      "completado": true,
+      "d_final_m": 2.9913,
+      "max_delta_z_aceptado_por_paso_m": 0.0049,
+      "freno": null
+    },
+    {
+      "distancia_m": 0.5,
+      "modo": "marcha",
+      "sentido": 1,
+      "pasos": 91,
+      "completado": true,
+      "d_final_m": 5.2544,
+      "max_delta_z_aceptado_por_paso_m": 0.0046,
+      "freno": null
+    },
+    {
+      "distancia_m": 0.5,
+      "modo": "marcha",
+      "sentido": -1,
+      "pasos": 91,
+      "completado": true,
+      "d_final_m": 2.9956,
+      "max_delta_z_aceptado_por_paso_m": 0.0026,
+      "freno": null
+    },
+    {
+      "distancia_m": 0.5,
+      "modo": "carrera",
+      "sentido": 1,
+      "pasos": 56,
+      "completado": true,
+      "d_final_m": 5.2587,
+      "max_delta_z_aceptado_por_paso_m": 0.0116,
+      "freno": null
+    },
+    {
+      "distancia_m": 0.5,
+      "modo": "carrera",
+      "sentido": -1,
+      "pasos": 56,
+      "completado": true,
+      "d_final_m": 2.9913,
+      "max_delta_z_aceptado_por_paso_m": 0.005,
+      "freno": null
+    },
+    {
+      "distancia_m": 0.75,
+      "modo": "marcha",
+      "sentido": 1,
+      "pasos": 91,
+      "completado": true,
+      "d_final_m": 5.2544,
+      "max_delta_z_aceptado_por_paso_m": 0.0025,
+      "freno": null
+    },
+    {
+      "distancia_m": 0.75,
+      "modo": "marcha",
+      "sentido": -1,
+      "pasos": 91,
+      "completado": true,
+      "d_final_m": 2.9956,
+      "max_delta_z_aceptado_por_paso_m": 0.0024,
+      "freno": null
+    },
+    {
+      "distancia_m": 0.75,
+      "modo": "carrera",
+      "sentido": 1,
+      "pasos": 56,
+      "completado": true,
+      "d_final_m": 5.2587,
+      "max_delta_z_aceptado_por_paso_m": 0.0047,
+      "freno": null
+    },
+    {
+      "distancia_m": 0.75,
+      "modo": "carrera",
+      "sentido": -1,
+      "pasos": 56,
+      "completado": true,
+      "d_final_m": 2.9913,
+      "max_delta_z_aceptado_por_paso_m": 0.0038,
+      "freno": null
+    }
+  ],
+  "bloqueos_0530": {
+    "marcha": 0,
+    "carrera": 7
+  }
+}

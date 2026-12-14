@@ -1,0 +1,14 @@
+{
+  "Inicio": {
+    "n": 727,
+    "mediana_delta_abs_m": 0.087,
+    "p95_delta_abs_m": 0.292,
+    "max_delta_abs_m": 0.406
+  },
+  "Subida": {
+    "n": 369,
+    "mediana_delta_abs_m": 0.412,
+    "p95_delta_abs_m": 0.587,
+    "max_delta_abs_m": 0.732
+  }
+}

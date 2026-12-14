@@ -1,0 +1,286 @@
+{
+  "sha256_suelo_actual": "2854263d525eae95228fce7cd4819b48023db3e054a1a74e736ae111c94ab9d7",
+  "sha256_suelo_referencia": "b2fa9439aa0b335e33f2f327ffdae5ead740c66ecbbd3e997494810a67a1183b",
+  "parte": "Parte_0585",
+  "arista": [
+    [
+      9.32,
+      55.09
+    ],
+    [
+      13.42,
+      47.34
+    ]
+  ],
+  "vertice": [
+    198,
+    324
+  ],
+  "xy_local": [
+    9.5,
+    53.5
+  ],
+  "profundidad_en_huella_m": 0.584,
+  "z_original_local": 83.41,
+  "z_propuesta_local": 75.98,
+  "z_actual_local": 75.98,
+  "vecinos": [
+    [
+      9.5,
+      54.0,
+      76.02
+    ],
+    [
+      10.0,
+      53.5,
+      75.94
+    ]
+  ],
+  "perfiles": [
+    {
+      "separacion_hacia_calle_m": 0,
+      "n": 878,
+      "referencia": {
+        "z_max_local": 76.973,
+        "z_min_local": 75.88,
+        "d_max_m": 1.31,
+        "xy_max_local": [
+          9.9326,
+          53.9321
+        ],
+        "salto_maximo_por_cm_m": 0.1302
+      },
+      "propuesta": {
+        "z_max_local": 76.0274,
+        "z_min_local": 75.88,
+        "d_max_m": 6.49,
+        "xy_max_local": [
+          12.3549,
+          49.3533
+        ],
+        "salto_maximo_por_cm_m": 0.0134
+      },
+      "actual": {
+        "z_max_local": 76.0274,
+        "z_min_local": 75.88,
+        "d_max_m": 6.49,
+        "xy_max_local": [
+          12.3549,
+          49.3533
+        ],
+        "salto_maximo_por_cm_m": 0.0134
+      },
+      "cambio_maximo_propuesto_m": 1.0017
+    },
+    {
+      "separacion_hacia_calle_m": 0.025,
+      "n": 878,
+      "referencia": {
+        "z_max_local": 76.6758,
+        "z_min_local": 75.8801,
+        "d_max_m": 1.3,
+        "xy_max_local": [
+          9.95,
+          53.9526
+        ],
+        "salto_maximo_por_cm_m": 0.1302
+      },
+      "propuesta": {
+        "z_max_local": 76.0141,
+        "z_min_local": 75.8801,
+        "d_max_m": 0.2,
+        "xy_max_local": [
+          9.4356,
+          54.9249
+        ],
+        "salto_maximo_por_cm_m": 0.0134
+      },
+      "actual": {
+        "z_max_local": 76.0141,
+        "z_min_local": 75.8801,
+        "d_max_m": 0.2,
+        "xy_max_local": [
+          9.4356,
+          54.9249
+        ],
+        "salto_maximo_por_cm_m": 0.0134
+      },
+      "cambio_maximo_propuesto_m": 0.7046
+    },
+    {
+      "separacion_hacia_calle_m": 0.05,
+      "n": 878,
+      "referencia": {
+        "z_max_local": 76.3845,
+        "z_min_local": 75.8801,
+        "d_max_m": 1.3,
+        "xy_max_local": [
+          9.9721,
+          53.9643
+        ],
+        "salto_maximo_por_cm_m": 0.1302
+      },
+      "propuesta": {
+        "z_max_local": 76.013,
+        "z_min_local": 75.8801,
+        "d_max_m": 0.19,
+        "xy_max_local": [
+          9.453,
+          54.9454
+        ],
+        "salto_maximo_por_cm_m": 0.0063
+      },
+      "actual": {
+        "z_max_local": 76.013,
+        "z_min_local": 75.8801,
+        "d_max_m": 0.19,
+        "xy_max_local": [
+          9.453,
+          54.9454
+        ],
+        "salto_maximo_por_cm_m": 0.0063
+      },
+      "cambio_maximo_propuesto_m": 0.4144
+    },
+    {
+      "separacion_hacia_calle_m": 0.1,
+      "n": 878,
+      "referencia": {
+        "z_max_local": 76.0108,
+        "z_min_local": 75.8801,
+        "d_max_m": 0.17,
+        "xy_max_local": [
+          9.4879,
+          54.9865
+        ],
+        "salto_maximo_por_cm_m": 0.0063
+      },
+      "propuesta": {
+        "z_max_local": 76.0108,
+        "z_min_local": 75.8801,
+        "d_max_m": 0.17,
+        "xy_max_local": [
+          9.4879,
+          54.9865
+        ],
+        "salto_maximo_por_cm_m": 0.0063
+      },
+      "actual": {
+        "z_max_local": 76.0108,
+        "z_min_local": 75.8801,
+        "d_max_m": 0.17,
+        "xy_max_local": [
+          9.4879,
+          54.9865
+        ],
+        "salto_maximo_por_cm_m": 0.0063
+      },
+      "cambio_maximo_propuesto_m": 0.0
+    },
+    {
+      "separacion_hacia_calle_m": 0.2,
+      "n": 878,
+      "referencia": {
+        "z_max_local": 76.0038,
+        "z_min_local": 75.8801,
+        "d_max_m": 0.14,
+        "xy_max_local": [
+          9.5623,
+          55.0598
+        ],
+        "salto_maximo_por_cm_m": 0.0009
+      },
+      "propuesta": {
+        "z_max_local": 76.0038,
+        "z_min_local": 75.8801,
+        "d_max_m": 0.14,
+        "xy_max_local": [
+          9.5623,
+          55.0598
+        ],
+        "salto_maximo_por_cm_m": 0.0009
+      },
+      "actual": {
+        "z_max_local": 76.0038,
+        "z_min_local": 75.8801,
+        "d_max_m": 0.14,
+        "xy_max_local": [
+          9.5623,
+          55.0598
+        ],
+        "salto_maximo_por_cm_m": 0.0009
+      },
+      "cambio_maximo_propuesto_m": 0.0
+    },
+    {
+      "separacion_hacia_calle_m": 0.3,
+      "n": 878,
+      "referencia": {
+        "z_max_local": 75.9964,
+        "z_min_local": 75.8823,
+        "d_max_m": 0.11,
+        "xy_max_local": [
+          9.6366,
+          55.1331
+        ],
+        "salto_maximo_por_cm_m": 0.0008
+      },
+      "propuesta": {
+        "z_max_local": 75.9964,
+        "z_min_local": 75.8823,
+        "d_max_m": 0.11,
+        "xy_max_local": [
+          9.6366,
+          55.1331
+        ],
+        "salto_maximo_por_cm_m": 0.0008
+      },
+      "actual": {
+        "z_max_local": 75.9964,
+        "z_min_local": 75.8823,
+        "d_max_m": 0.11,
+        "xy_max_local": [
+          9.6366,
+          55.1331
+        ],
+        "salto_maximo_por_cm_m": 0.0008
+      },
+      "cambio_maximo_propuesto_m": 0.0
+    },
+    {
+      "separacion_hacia_calle_m": 0.5,
+      "n": 878,
+      "referencia": {
+        "z_max_local": 75.9816,
+        "z_min_local": 75.8883,
+        "d_max_m": 0.05,
+        "xy_max_local": [
+          9.7853,
+          55.2796
+        ],
+        "salto_maximo_por_cm_m": 0.0008
+      },
+      "propuesta": {
+        "z_max_local": 75.9816,
+        "z_min_local": 75.8883,
+        "d_max_m": 0.05,
+        "xy_max_local": [
+          9.7853,
+          55.2796
+        ],
+        "salto_maximo_por_cm_m": 0.0008
+      },
+      "actual": {
+        "z_max_local": 75.9816,
+        "z_min_local": 75.8883,
+        "d_max_m": 0.05,
+        "xy_max_local": [
+          9.7853,
+          55.2796
+        ],
+        "salto_maximo_por_cm_m": 0.0008
+      },
+      "cambio_maximo_propuesto_m": 0.0
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "lidar-primera-cobertura": {
+    "consulta": "https://centrodedescargas.cnig.es/CentroDescargas/lidar-primera-cobertura?coordenadas=%7B%22type%22%3A%22FeatureCollection%22%2C%22features%22%3A%5B%7B%22type%22%3A%22Feature%22%2C%22geometry%22%3A%7B%22type%22%3A%22Point%22%2C%22coordinates%22%3A%5B-3.7494989324%2C41.2974629401%5D%7D%7D%5D%7D",
+    "resultados": [
+      {
+        "nombre": "PNOA-2010-LOTE7-CYL-MAD-436-4574-ORT-CLA-CIR.LAZ",
+        "formato": "LAZ",
+        "fecha": "2009 - 2010",
+        "resolucion": "0,50 ptos/m2",
+        "MB": "13.45",
+        "ficha": "https://centrodedescargas.cnig.es/CentroDescargas/detalleArchivo?sec=10026279"
+      },
+      {
+        "nombre": "PNOA-2010-LOTE7-CYL-MAD-436-4574-ORT-CLA-COL.LAZ",
+        "formato": "LAZ",
+        "fecha": "2009 - 2010",
+        "resolucion": "0,50 ptos/m2",
+        "MB": "13.23",
+        "ficha": "https://centrodedescargas.cnig.es/CentroDescargas/detalleArchivo?sec=9844527"
+      }
+    ]
+  },
+  "lidar-segunda-cobertura": {
+    "consulta": "https://centrodedescargas.cnig.es/CentroDescargas/lidar-segunda-cobertura?coordenadas=%7B%22type%22%3A%22FeatureCollection%22%2C%22features%22%3A%5B%7B%22type%22%3A%22Feature%22%2C%22geometry%22%3A%7B%22type%22%3A%22Point%22%2C%22coordinates%22%3A%5B-3.7494989324%2C41.2974629401%5D%7D%7D%5D%7D",
+    "resultados": [
+      {
+        "nombre": "PNOA-2017-CYL-SE-436-4574-ORT-CLA-IRC.LAZ",
+        "formato": "LAZ",
+        "fecha": "2017 - 2019",
+        "resolucion": "1 ptos/m2",
+        "MB": "39.29",
+        "ficha": "https://centrodedescargas.cnig.es/CentroDescargas/detalleArchivo?sec=10308119"
+      },
+      {
+        "nombre": "PNOA-2017-CYL-SE-436-4574-ORT-CLA-RGB.LAZ",
+        "formato": "LAZ",
+        "fecha": "2017 - 2019",
+        "resolucion": "1 ptos/m2",
+        "MB": "41.15",
+        "ficha": "https://centrodedescargas.cnig.es/CentroDescargas/detalleArchivo?sec=10302473"
+      }
+    ]
+  },
+  "lidar-tercera-cobertura": {
+    "consulta": "https://centrodedescargas.cnig.es/CentroDescargas/lidar-tercera-cobertura?coordenadas=%7B%22type%22%3A%22FeatureCollection%22%2C%22features%22%3A%5B%7B%22type%22%3A%22Feature%22%2C%22geometry%22%3A%7B%22type%22%3A%22Point%22%2C%22coordinates%22%3A%5B-3.7494989324%2C41.2974629401%5D%7D%7D%5D%7D",
+    "resultados": [
+      {
+        "nombre": "PNOA-2025-CYL-437-4573-H30-NPC01.LAZ",
+        "formato": "LAZ",
+        "fecha": "2025",
+        "resolucion": "5 ptos/m2",
+        "MB": "49.44",
+        "ficha": "https://centrodedescargas.cnig.es/CentroDescargas/detalleArchivo?sec=12911462"
+      }
+    ]
+  },
+  "modelo-digital-terreno-mdt50cm": {
+    "consulta": "https://centrodedescargas.cnig.es/CentroDescargas/modelo-digital-terreno-mdt50cm?coordenadas=%7B%22type%22%3A%22FeatureCollection%22%2C%22features%22%3A%5B%7B%22type%22%3A%22Feature%22%2C%22geometry%22%3A%7B%22type%22%3A%22Point%22%2C%22coordinates%22%3A%5B-3.7494989324%2C41.2974629401%5D%7D%7D%5D%7D",
+    "resultados": []
+  },
+  "modelo-digital-superficies-mds50cm-tercera-cobertura": {
+    "consulta": "https://centrodedescargas.cnig.es/CentroDescargas/modelo-digital-superficies-mds50cm-tercera-cobertura?coordenadas=%7B%22type%22%3A%22FeatureCollection%22%2C%22features%22%3A%5B%7B%22type%22%3A%22Feature%22%2C%22geometry%22%3A%7B%22type%22%3A%22Point%22%2C%22coordinates%22%3A%5B-3.7494989324%2C41.2974629401%5D%7D%7D%5D%7D",
+    "resultados": []
+  },
+  "modelo-digital-terreno-mdt02-segunda-cobertura": {
+    "consulta": "https://centrodedescargas.cnig.es/CentroDescargas/modelo-digital-terreno-mdt02-segunda-cobertura?coordenadas=%7B%22type%22%3A%22FeatureCollection%22%2C%22features%22%3A%5B%7B%22type%22%3A%22Feature%22%2C%22geometry%22%3A%7B%22type%22%3A%22Point%22%2C%22coordinates%22%3A%5B-3.7494989324%2C41.2974629401%5D%7D%7D%5D%7D",
+    "resultados": [
+      {
+        "nombre": "MDT02-ETRS89-HU30-0431-1-COB2.TIF",
+        "formato": "COG",
+        "fecha": "2017",
+        "resolucion": "2 m",
+        "MB": "79.27",
+        "ficha": "https://centrodedescargas.cnig.es/CentroDescargas/detalleArchivo?sec=10410230"
+      },
+      {
+        "nombre": "MDT02-WGS84-0431-1-COB2.TIF",
+        "formato": "COG",
+        "fecha": "2017",
+        "resolucion": "2 m",
+        "MB": "106.20",
+        "ficha": "https://centrodedescargas.cnig.es/CentroDescargas/detalleArchivo?sec=11648995"
+      }
+    ]
+  },
+  "modelo-digital-superficies-edificacion-segunda-cobertura": {
+    "consulta": "https://centrodedescargas.cnig.es/CentroDescargas/modelo-digital-superficies-edificacion-segunda-cobertura?coordenadas=%7B%22type%22%3A%22FeatureCollection%22%2C%22features%22%3A%5B%7B%22type%22%3A%22Feature%22%2C%22geometry%22%3A%7B%22type%22%3A%22Point%22%2C%22coordinates%22%3A%5B-3.7494989324%2C41.2974629401%5D%7D%7D%5D%7D",
+    "resultados": [
+      {
+        "nombre": "NDSM-EDIFICIOS-H30-0431-COB2.TIF",
+        "formato": "COG",
+        "fecha": "2016, 2017",
+        "resolucion": "2,50 m",
+        "MB": "2.71",
+        "ficha": "https://centrodedescargas.cnig.es/CentroDescargas/detalleArchivo?sec=11627413"
+      }
+    ]
+  },
+  "modelo-digital-superficies-vegetacion-segunda-cobertura": {
+    "consulta": "https://centrodedescargas.cnig.es/CentroDescargas/modelo-digital-superficies-vegetacion-segunda-cobertura?coordenadas=%7B%22type%22%3A%22FeatureCollection%22%2C%22features%22%3A%5B%7B%22type%22%3A%22Feature%22%2C%22geometry%22%3A%7B%22type%22%3A%22Point%22%2C%22coordinates%22%3A%5B-3.7494989324%2C41.2974629401%5D%7D%7D%5D%7D",
+    "resultados": [
+      {
+        "nombre": "NDSM-VEGETACION-H30-0431-COB2.TIF",
+        "formato": "COG",
+        "fecha": "2016, 2017",
+        "resolucion": "2,50 m",
+        "MB": "89.93",
+        "ficha": "https://centrodedescargas.cnig.es/CentroDescargas/detalleArchivo?sec=11625867"
+      }
+    ]
+  }
+}

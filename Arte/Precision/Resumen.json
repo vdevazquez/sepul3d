@@ -1,0 +1,66 @@
+{
+  "credito": "Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es. IGN y © Junta de Castilla y León · ITACyL. Cartografía gratuita en www.jcyl.es",
+  "registros": 19049098,
+  "clases": [
+    0,
+    498963,
+    7724245,
+    1498582,
+    1391480,
+    2911866,
+    601049,
+    3213,
+    0,
+    0,
+    0,
+    0,
+    4419700
+  ],
+  "perfiles": {
+    "Inicio": {
+      "longitud_xy_m": 187.021,
+      "muestras": 750,
+      "con_apoyo_local": 727,
+      "distancia_MAX_a_clase_2_m": 3.073,
+      "inicio_fin_medianas_clase_2_m": [
+        977.51,
+        979.708
+      ],
+      "delta_mediano_m": -0.046,
+      "delta_absoluto_mediano_m": 0.402,
+      "delta_absoluto_p95_m": 1.92,
+      "delta_absoluto_max_m": 2.278,
+      "superan_05_m": 306
+    },
+    "Subida": {
+      "longitud_xy_m": 92.83,
+      "muestras": 373,
+      "con_apoyo_local": 369,
+      "distancia_MAX_a_clase_2_m": 0.846,
+      "inicio_fin_medianas_clase_2_m": [
+        null,
+        1007.515
+      ],
+      "delta_mediano_m": -0.345,
+      "delta_absoluto_mediano_m": 0.377,
+      "delta_absoluto_p95_m": 0.876,
+      "delta_absoluto_max_m": 1.057,
+      "superan_05_m": 123
+    }
+  },
+  "edificios": {
+    "partes": 1123,
+    "con_clase_6": 1063,
+    "con_12_o_mas_en_nucleo": 972,
+    "delta_p50_maqueta_mediana_m": 0.69,
+    "absoluta_p50_maqueta_mediana_m": 1.622,
+    "absoluta_p50_maqueta_p95_m": 5.405,
+    "mas_de_3m_en_nucleo": 214
+  },
+  "raster": {
+    "celdas_totales": 9000000,
+    "con_suelo": 5325523,
+    "con_2_o_mas_de_suelo": 1931373,
+    "con_superficie": 7901674
+  }
+}

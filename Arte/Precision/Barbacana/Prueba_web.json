@@ -1,0 +1,38 @@
+{
+  "node": "v24.22.3",
+  "sha256": {
+    "geo.js": "45c1813c65a7295da4cc3e5e4a4d57a9383af6b977e0c548b03452a3343f6563",
+    "borde.js": "316eef20a5d1358d9faa8e935d1c06a0880c7ca523ec62d921161d29c1f8f64f",
+    "Borde.json": "8b9dcba532cb449f09c4b6d4273d18b8520a82aefcd1b30c0b1ae2d17dcc66e7",
+    "suelo2025.json": "2854263d525eae95228fce7cd4819b48023db3e054a1a74e736ae111c94ab9d7"
+  },
+  "malla": {
+    "triangulos": 358,
+    "evaluaciones": 23628,
+    "delta_max_z_m": 0.000003662109378410605,
+    "huecos_interiores": 0
+  },
+  "puntos_interiores_celdas": 34020,
+  "recorridos": [
+    {
+      "nombre": "Elvira",
+      "radio": 0.275,
+      "pruebas_transversales": 902,
+      "cruces_frente": 0,
+      "delta_max_desde_calle_m": 0.6263544768415557,
+      "delta_max_desde_alto_m": 0.11150956500735276,
+      "bloqueos_eje": 0,
+      "muestras_eje": 920
+    },
+    {
+      "nombre": "Mula",
+      "radio": 0.57,
+      "pruebas_transversales": 902,
+      "cruces_frente": 0,
+      "delta_max_desde_calle_m": 0.4185408338846486,
+      "delta_max_desde_alto_m": 0.11150956500735276,
+      "bloqueos_eje": 0,
+      "muestras_eje": 920
+    }
+  ]
+}

@@ -13,3 +13,9 @@
 *.glb filter=lfs diff=lfs merge=lfs -text
 *.fbx filter=lfs diff=lfs merge=lfs -text
 *.spl filter=lfs diff=lfs merge=lfs -text
+
+# Los CSV del instrumental conservan los bytes comprobados por SHA-256.
+*.csv -text
+*.bin binary
+*.mp4 binary
+*.pdf binary

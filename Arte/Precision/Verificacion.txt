@@ -1,0 +1,7 @@
+4 teselas, fecha GPS, clases y recuentos correctos.
+Inicio, 727 de 750 con apoyo. Huecos y discrepancias verificados.
+Subida, 369 de 373 con apoyo. Huecos y discrepancias verificados.
+1123 identificadores consecutivos, 972 con núcleo. Diferencias verificadas.
+Suelo_observado_050.tif verificado. Extensión, EPSG, celdas y vacíos correctos.
+Superficie_observada_050.tif verificado. Extensión, EPSG, celdas y vacíos correctos.
+Ambas láminas se abren correctamente.

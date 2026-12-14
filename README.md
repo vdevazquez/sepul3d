@@ -23,6 +23,19 @@ La versión jugable utiliza Three.js. El relieve central parte del LiDAR de 2025
 
 Se ejecutaron dos recorridos con simulación a 60 Hz en Chromium. También se ensayaron la cancelación, la entrega del segundo saco, el paso al segundo día y la recarga. Los 60 Hz indican el ritmo del cálculo del movimiento. El rendimiento de dibujo se mide aparte. El proyecto de Unreal Engine 5 está en desarrollo y queda pendiente su compilación en el motor.
 
+## Hito 03 · Ver el terreno y contrastar las fechas
+
+**[Descargar los tres visores](Datos/Inspeccion.zip)** · [Ficha imprimible para El Salvador](Arte/Subida/Campo.pdf) · [Prueba del cuaderno](Arte/Subida/prueba_campo.json)
+
+Abre **Nube2025.html** para recorrer la nube de puntos del centro, **Barbacana.html** para inspeccionar el desnivel o **Subida.html** para anotar los peldaños por tramos. La ficha admite dos recuentos independientes y señala discrepancias. Funciona localmente y no envía las fotos.
+
+![Puntos LiDAR de la Plaza del Trigo y su entorno](Docs/Capturas/Puntos_Trigo.jpg)
+
+- [Contraste del visor con la copia en Blender](Arte/Geometria/control_blender.json). Se comprobaron 1.123 partes, 7.809 vértices en planta, 90.000 nodos del terreno y 186 ejes representados. Esta comprobación mide la transferencia entre formatos.
+- [Procedencia de la nube y perfiles de calle](Arte/Precision/LEEME.md). Las dos superficies difieren en más de dos metros en un tramo de Barbacana. Hay zonas sin suelo visible desde el aire.
+- [Cambio detectado en Trigo 5](Arte/Geometria/Techos/control_543.json). En septiembre de 2025 no se observa una cubierta continua en la parte 0543. Al retirar un metro de los bordes, 16 de 58 retornos son de suelo y ninguno es de edificio. El estado actual de la parcela necesita confirmación.
+- [Secciones de Barbacana](Arte/Precision/Barbacana/LEEME.md) y [análisis de las interferencias en El Salvador](Arte/Precision/Interferencias/LEEME.md). Los 46 escalones anotados en OpenStreetMap requieren un recuento actual.
+
 ## Hito 01 · Los dos sacos
 
 La primera entrega contiene las reglas del caso, sus diálogos, pruebas reproducibles y nueve partidas de control. El prototipo se ejecuta en Three.js. El proyecto de destino es Unreal Engine 5. Los resultados del navegador y del núcleo portátil se documentan por separado de las pruebas que requieren el editor.

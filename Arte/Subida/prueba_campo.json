@@ -1,0 +1,41 @@
+{
+  "origen": "URL de bucle local interceptada por Playwright sin servidor externo. Chromium bloquea file:// en este entorno.",
+  "html_sha256": "8fa24ed8af5f2e5b028ba990914c16fc5eb6afc0f25f1fa8fce2ff9dcd807df2",
+  "navegador": "156.0.8078.79",
+  "anchos_sin_desbordamiento_px": {
+    "320": 320,
+    "360": 360,
+    "390": 390,
+    "428": 428,
+    "768": 768,
+    "830": 830,
+    "1366": 1366
+  },
+  "precision_simulada": "Punto azul · radio de precisión indicado por el móvil 7,2 m. Usa los hitos físicos para elegir tramo.",
+  "doble_recuento_sintetico": {
+    "diferencia_detectada": "Subida 12 · Bajada 14. Repite los cortes de DE.",
+    "corregido": "Subida 12 · Bajada 12. Los cinco recuentos coinciden. Verifica los límites con las fotos."
+  },
+  "ZIP": {
+    "crc": true,
+    "nombres": [
+      "Subida.json",
+      "DE_bajada/F001.png"
+    ],
+    "foto_byte_a_byte": true,
+    "foto_sha256": "f79ae74f324292cd49f6f820655183f6499f47e21dab1a80be98b568d0075755",
+    "sin_nombre_original": true
+  },
+  "JSON": {
+    "restaurado": true,
+    "medicion_persistente": true,
+    "fotos_solo_en_memoria": true,
+    "rechazado_negativo": true
+  },
+  "GPS_no_disponible": true,
+  "red_http_ws": [],
+  "errores": [],
+  "paginas_PDF": 2,
+  "PDF_atribuciones": 2,
+  "pdf_sha256": "b975fe0a7eb93d3ea5ab835e3f1a909943b11552087a428f0f9976b0e2531a5c"
+}
