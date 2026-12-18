@@ -218,6 +218,26 @@ html body #esperar:not([hidden]){background:linear-gradient(117deg,#160e30e8,#23
 <section id="esperar"><small>SEGOVIA · VISITA LIBRE</small><h1>Sepúlveda</h1>
 <progress id="avance" max="1" value=".02"></progress><p id="paso" aria-live="polite">Leyendo el relieve y la ortofoto</p>
 <div class="avisoInicial"><b>Los edificios azules de la vista Alcance están en construcción.</b>Usa W A S D en el ordenador o el joystick izquierdo en el móvil.</div>
+<style id="avCargaEstilo">
+#avReponer[hidden],#avReponer [hidden],#esperar[data-problema] #paso,#esperar[data-problema] .avisoInicial{display:none!important}
+#esperar[data-problema]{overflow-y:auto;overscroll-behavior:contain;place-content:safe center;box-sizing:border-box;padding:20px 10px}
+#esperar[data-problema] progress{visibility:hidden;margin-top:0}
+#esperar[data-problema] h1{font-size:clamp(50px,11vw,116px)}
+#avReponer{font-family:inherit;width:min(92vw,460px);margin:0 auto;border:1px solid #ffffff36;background:#121127f5;padding:21px 20px 19px;box-sizing:border-box;border-radius:20px;box-shadow:0 16px 65px #100c2855;color:#fff;text-align:left}
+#avReponer strong{display:block;font-weight:820;line-height:1.18;letter-spacing:-.02em;font-size:clamp(18px,3.7vw,24px)}
+#avReponer #avExplicaCarga{color:#dedbf2;font-weight:550;margin:11px 0 17px;line-height:1.52;font-size:14px}
+#avReponer .avRecAcciones{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+#avReponer button,#avReponer a{font:inherit;font-weight:780;font-size:14px;color:#fff;text-decoration:none;cursor:pointer;display:inline-flex;gap:8px;align-items:center;justify-content:center;touch-action:manipulation;border:0;border-radius:12px;padding:9px 12px;min-height:44px;box-sizing:border-box;background:#353148}
+#avReponer #avReintentar,#avReponer #avLigero{background:#89f4de;color:#10142a;padding-left:18px;padding-right:18px}
+#avReponer button:disabled{opacity:.68}
+#avReponer :focus-visible{outline:3px solid #ffd2ad;outline-offset:3px}
+#avReponer button:hover,#avReponer a:hover{filter:brightness(1.12)}
+@media(max-height:410px){#esperar[data-problema] h1{font-size:40px}#esperar[data-problema] small,#esperar[data-problema] progress{display:none}#avReponer{padding:14px 16px}#avReponer #avExplicaCarga{margin:6px 0 10px;font-size:13px}#esperar[data-problema]{padding:8px}}
+</style>
+<div id="avReponer" hidden>
+ <div role="status" aria-live="polite" aria-atomic="true"><strong id="avTituloCarga"></strong><p id="avExplicaCarga"></p></div>
+ <div class="avRecAcciones"><button id="avReintentar" type="button">Reintentar</button><a id="avLigero" hidden>Probar modo ligero</a><button id="avReabrir" type="button">Recargar</button></div>
+</div>
 <footer>© 2026 Mario Vazquez</footer></section>
 <style id="avEstiloEnlace">
 #aire #avInfo .avCabEnlace {
@@ -477,4 +497,89 @@ html body #esperar:not([hidden]){background:linear-gradient(117deg,#160e30e8,#23
 <script defer src="./villa4-744b5534068c94.js" integrity="sha384-LXCQdskYw7xUV/LlGSzozQ3ohIYND7EYRu40OQbsGEBQEyTsnx0OmQ0gRzom7lzh" crossorigin="anonymous"></script>
 <script defer src="./villa5-5cb1552e785ef5.js" integrity="sha384-h0u+PTaTETowRMIWO8hDw4KZV7s4SVUVIL66kUTCwx4XMPBJIO7H9Rm60lq8ojk6" crossorigin="anonymous"></script>
 <script defer src="./villa6-9c6b18021a59c8.js" integrity="sha384-MyRby97ZJEyI3oeL3pB3ReSrGs1QeOT7q9XD/Sm9lDtUQH6MfHKK/IfXovvqbwiT" crossorigin="anonymous"></script>
-<script defer src="./paseo-424ed9041b290b.js" integrity="sha384-lET/45LcRuhDV31cAMdZgBh9iLK51jGgNqUFQOYHt7BAH7g8F0QgOHfRJye2PC/M" crossorigin="anonymous"></script></body></html>
+<link id="avMotor3D" rel="preload" as="script" href="./paseo-424ed9041b290b.js" integrity="sha384-lET/45LcRuhDV31cAMdZgBh9iLK51jGgNqUFQOYHt7BAH7g8F0QgOHfRJye2PC/M" crossorigin="anonymous">
+<script id="avCargaSegura">
+(()=>{
+ 'use strict'
+ const porId=id=>document.getElementById(id)
+ const visor=porId('avMotor3D'),portada=porId('esperar'),estado=porId('paso')
+ const panel=porId('avReponer'),titulo=porId('avTituloCarga'),explica=porId('avExplicaCarga')
+ const intentar=porId('avReintentar'),ligero=porId('avLigero'),abrir=porId('avReabrir')
+ const fin=[24, 49, 68, 74, 76, 78]
+ const partes=Array.from(document.querySelectorAll('script[defer][src^="./villa"]'))
+ // El primer archivo inicializa la lista. Si la conexión se interrumpe en
+ // ese primer archivo, las demás partes aún pueden guardarse en memoria.
+ globalThis.__piezasVilla=[]
+ let ocupada=false,motor=false
+ function faltan(){
+    const datos=globalThis.__piezasVilla
+    return partes.filter((_,i)=>{
+       for(let n=i?fin[i-1]:0;n<fin[i];n++)if(typeof datos[n]!=='string'||!datos[n].length)return true
+       return false
+    })
+ }
+ function mostrar(t,m,red){
+    portada.dataset.problema=red?'red':'equipo'
+    titulo.textContent=t;explica.textContent=m;panel.hidden=false
+    intentar.hidden=!red;intentar.disabled=false;intentar.textContent='Reintentar'
+    const url=new URL(location.href)
+    ligero.hidden=red||url.searchParams.has('texturasLigeras')&&url.searchParams.get('calidad')==='fluida'&&url.searchParams.has('sinMSAA')
+    if(!ligero.hidden){
+       url.searchParams.set('calidad','fluida')
+       url.searchParams.set('sinMSAA','1')
+       url.searchParams.set('texturasLigeras','1')
+       ligero.href=url.href
+    }
+    if(document.activeElement===document.body||document.activeElement===intentar)(red?intentar:ligero.hidden?abrir:ligero).focus({preventScroll:true})
+ }
+ function pendiente(n){
+    const t=n>1?'Faltan '+n+' archivos del paseo':n?'Falta un archivo del paseo':'Falta el visor 3D'
+    mostrar(t,'Comprueba tu conexión y pulsa Reintentar. Conservamos tu destino y los datos que ya llegaron.',true)
+ }
+ function cargar(o){
+    // Misma dirección e integridad que en el documento. No se evalúa texto.
+    return new Promise(resolve=>{
+       const s=document.createElement('script')
+       s.async=false;s.crossOrigin=o.crossOrigin;s.integrity=o.integrity;s.src=o.src||o.href
+       s.onload=()=>resolve(true)
+       s.onerror=()=>{s.remove();resolve(false)}
+       document.head.appendChild(s)
+    })
+ }
+ async function iniciar(reintento){
+    if(ocupada||motor)return
+    ocupada=true
+    try{
+       const lista=faltan()
+       if(lista.length&&!reintento){pendiente(lista.length);return}
+       if(reintento){
+          intentar.disabled=true;intentar.textContent='Reintentando…'
+          titulo.textContent='Recuperando la visita'
+          explica.textContent='Conservamos tu punto de llegada.'
+          const guardados=globalThis.__piezasVilla
+          await Promise.all(lista.map(cargar))
+          // Al reponer la primera parte se crea una lista nueva. Restituir
+          // solo las posiciones válidas de los archivos anteriores.
+          const ahora=globalThis.__piezasVilla
+          if(guardados!==ahora)guardados.forEach((v,i)=>{if(ahora[i]===undefined)ahora[i]=v})
+       }
+       const n=faltan().length
+       if(n||globalThis.__piezasVilla.length!==fin.at(-1)){pendiente(n||1);return}
+       motor=true
+       panel.hidden=true;delete portada.dataset.problema
+       estado.textContent='Preparando la visita en 3D'
+       if(!await cargar(visor)){motor=false;pendiente(0)}
+    }finally{ocupada=false}
+ }
+ abrir.onclick=()=>location.reload()
+ intentar.onclick=()=>iniciar(true)
+ const cambios=new MutationObserver(()=>{
+    if(portada.hidden){cambios.disconnect();return}
+    if(!motor||!estado.textContent.startsWith('No se pudo iniciar la visita.'))return
+    mostrar('No se ha podido iniciar el 3D','La visita necesita WebGL 2. Cierra otras pestañas y activa la aceleración gráfica del navegador. El modo ligero reduce el uso de memoria gráfica.',false)
+ })
+ cambios.observe(estado,{childList:true,subtree:true,characterData:true})
+ cambios.observe(portada,{attributes:true,attributeFilter:['hidden']})
+ document.addEventListener('DOMContentLoaded',()=>iniciar(false),{once:true})
+})()
+</script></body></html>
