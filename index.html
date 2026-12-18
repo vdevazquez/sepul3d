@@ -219,6 +219,237 @@ html body #esperar:not([hidden]){background:linear-gradient(117deg,#160e30e8,#23
 <progress id="avance" max="1" value=".02"></progress><p id="paso" aria-live="polite">Leyendo el relieve y la ortofoto</p>
 <div class="avisoInicial"><b>Los edificios azules de la vista Alcance están en construcción.</b>Usa W A S D en el ordenador o el joystick izquierdo en el móvil.</div>
 <footer>© 2026 Mario Vazquez</footer></section>
+<style id="avEstiloEnlace">
+#aire #avInfo .avCabEnlace {
+ display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+ padding-right:33px;margin:0 0 12px
+}
+#aire #avInfo .avCabEnlace h2{padding:0;margin:0 auto 0 0}
+#aire #avInfo #avCompartir {
+ min-height:38px;display:inline-flex;gap:6px;align-items:center;
+ padding:7px 12px;border:1px solid #c2c3ff38;border-radius:20px;
+ background:#ccc5ff13;color:#bcfff6;font-weight:760;font-size:13px
+}
+#aire #avInfo #avCompartir:is(:hover,:focus-visible){background:#bcfff627}
+#aire #avInfo #avCompartir[aria-pressed=true]{color:#14102b;background:#91f7e7}
+#aire #avInfo #avInvita {
+ margin:0 0 11px;background:#68f6e516;padding:10px 12px;
+ font:630 13px/1.48 var(--t);color:#dbfefa;border-radius:12px
+}
+#aire #avInfo #avInvita[hidden]{display:none}
+#aire #avInfo #avInvita button{
+ display:flex;gap:7px;min-height:36px;color:#ffcb99;font-size:13px;font-weight:760;
+ justify-content:flex-start;padding:4px 0 0
+}
+#aire #avInfo #avLista.avParaCompartir{grid-template-columns:minmax(0,1fr)}
+#aire #avInfo .avParaCompartir button[data-av-destino]{min-height:45px;gap:10px;padding:8px 4px}
+#aire #avInfo .avParaCompartir button[data-av-destino]::after{
+ content:'';margin-left:auto;flex:0 0 19px;height:19px;
+ background:center / contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238ffeed' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 18 18 6M6 6h12v12'/%3E%3C/svg%3E")
+}
+#aire #avInfo .avParaCompartir button:not([data-av-destino]){display:none}
+#avEnlace {
+ color-scheme:dark;background:linear-gradient(151deg,#292039 3%,#111224 67%,#15152b);
+ box-shadow:0 18px 100px #0c071e99;border:1px solid #e4c8ff40;color:#fff;
+ border-radius:24px;font:560 15px/1.4 Manrope,system-ui,sans-serif;
+ padding:clamp(18px,5vw,27px);width:min(414px,calc(100vw - 30px));
+ margin:auto;max-height:calc(100dvh - 34px);overflow:auto;overscroll-behavior:contain;
+ box-sizing:border-box;touch-action:pan-y;pointer-events:auto;z-index:200
+}
+#avEnlace::backdrop{background:#070617b5;backdrop-filter:blur(5px)}
+#avEnlace *{box-sizing:border-box;font-family:inherit;text-transform:none;letter-spacing:normal}
+#avEnlace .avSello {
+ display:flex;align-items:center;color:#85f9e9;letter-spacing:2px;font-size:11px;
+ font-weight:790;text-transform:uppercase;margin:-5px -6px 0 0
+}
+#avEnlace h2{
+ font:italic 800 clamp(30px,8vw,40px)/1.06 BarlowCondensed,Impact,system-ui,sans-serif;
+ color:white;margin:10px 0 9px;text-wrap:balance;overflow-wrap:anywhere
+}
+#avEnlace #avTipoEnlace{color:#e7d7f9;margin:0 0 21px;font-size:14px}
+#avEnlace button{
+ border:0;border-radius:13px;color:#fff;cursor:pointer;background:#fff1;
+ min-height:46px;padding:10px 16px;display:flex;align-items:center;
+ justify-content:center;gap:8px;font-weight:780;font-size:14px;flex:1;
+ touch-action:manipulation;white-space:normal;pointer-events:auto
+}
+#avEnlace button[hidden]{display:none}
+#avEnlace #avFinEnlace{margin-left:auto;min-height:38px;width:38px;flex:none;padding:0;border-radius:50%}
+#avEnlace #avCopiar{background:linear-gradient(113deg,#ffc37c,#ff867a 49%,#ff6caf);color:#140e26}
+#avEnlace button:hover{filter:brightness(1.1)}
+#avEnlace input{
+ background-color:#101023;color:#fcfcff;font:580 14px/1.4 Manrope,system-ui,sans-serif;
+ text-overflow:ellipsis;padding:13px;border:1px solid #b4b8ff5e;border-radius:12px;
+ width:100%;display:block;user-select:text;-webkit-user-select:text;pointer-events:auto
+}
+#avEnlace .avEnviar{display:flex;gap:9px;margin-top:12px;flex-wrap:wrap}
+#avEnlace #avResultadoEnlace{font-size:13px;color:#a1fff1;min-height:1.5em;margin:13px 0 0}
+#avEnlace :focus-visible,#aire #avInfo #avCompartir:focus-visible,
+#aire #avInfo .avParaCompartir button:focus-visible{outline:2px solid #8ffeed;outline-offset:2px}
+@media(max-width:360px){
+ #aire #avInfo #avCompartir{padding:6px 9px;font-size:12px}
+ #avEnlace .avEnviar{flex-direction:column}
+}
+</style>
+<dialog id="avEnlace" aria-labelledby="avTituloEnlace" aria-describedby="avTipoEnlace">
+ <div class="avSello">Sepúlveda · Invitación
+  <button type="button" id="avFinEnlace" aria-label="Cerrar enlace">
+  <svg width="18" height="18" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 5l14 14M19 5 5 19"/></svg>
+  </button>
+ </div>
+ <h2 id="avTituloEnlace"></h2>
+ <p id="avTipoEnlace"></p>
+ <input id="avUrl" aria-label="Enlace a la visita" type="text" readonly spellcheck="false">
+ <div class="avEnviar">
+  <button type="button" id="avCopiar" autofocus>Copiar enlace</button>
+  <button type="button" id="avEnviar" hidden>Compartir…</button>
+ </div>
+ <p id="avResultadoEnlace" role="status" aria-live="polite"></p>
+</dialog>
+<script id="avInvitaciones">
+(() => {
+ 'use strict'
+ const id=n=>document.getElementById('av'+n)
+ const modal=id('Enlace')
+ if(!/^https?:$/.test(location.protocol)||!modal?.showModal)return
+ const status=id('ResultadoEnlace'),campo=id('Url')
+ const icono='<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4m-6.8 7 6.8 4"/></svg>'
+ const seleccionar=()=>{campo.focus();campo.select();campo.setSelectionRange(0,campo.value.length)}
+ campo.onclick=seleccionar
+ id('FinEnlace').onclick=()=>modal.close()
+ let edicion=0
+ modal.addEventListener('close',()=>{edicion++})
+ modal.addEventListener('click',e=>{
+    if(e.target===modal){
+      const r=modal.getBoundingClientRect()
+      if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close()
+    }
+ })
+ // Mantener los controles del juego en reposo al escribir o usar el diálogo.
+ window.addEventListener('keydown',e=>{
+    if(!modal.open)return
+    e.stopImmediatePropagation()
+    if(e.key==='Escape'){e.preventDefault();modal.close()}
+ },true)
+ function manual(){
+    seleccionar()
+    status.textContent='Enlace seleccionado. Usa la opción Copiar de tu dispositivo.'
+ }
+ id('Copiar').onclick=async()=>{
+    const n=edicion
+    try{
+       await navigator.clipboard.writeText(campo.value)
+       if(n===edicion)status.textContent='Enlace copiado.'
+    }catch{
+       if(n===edicion)manual()
+    }
+ }
+ const compartir=id('Enviar')
+ compartir.hidden=typeof navigator.share!=='function'
+ compartir.onclick=async()=>{
+    const n=edicion
+    try{
+       await navigator.share({title:'Sepúlveda · '+id('TituloEnlace').textContent,url:campo.value})
+    }catch(e){
+       if(e.name!=='AbortError'&&n===edicion)manual()
+    }
+ }
+ function mostrar(titulo,lugar,pie){
+    // Sólo se comparten el modo de entrada y el índice del destino público.
+    const url=new URL(location.pathname,location.origin)
+    const guia=lugar===null
+    url.searchParams.set('vista',guia?'paseo':pie?'elvira':'aire')
+    if(!guia)url.searchParams.set('lugar',String(lugar))
+    campo.value=url.href
+    id('TituloEnlace').textContent=titulo
+    id('TipoEnlace').textContent=guia?'Inicio del recorrido con Elvira':pie?'A pie con Elvira':'Vista desde el aire'
+    status.textContent=''
+    edicion++
+    modal.showModal()
+ }
+ const nombre=b=>b.lastChild?.nodeType===Node.TEXT_NODE?b.lastChild.nodeValue:''
+ function instalar(lista){
+    const titulo=id('Info').querySelector('h2'),buscar=id('Buscar')
+    if(!buscar||!titulo||buscar.value||!lista.childElementCount||id('Compartir'))return
+    // Compatibilidad con el catálogo original. El orden sólo es fiable
+    // al abrir la lista completa. Nunca se numera una búsqueda filtrada.
+    const indice=new Map()
+    Array.from(lista.children,(b,n)=>{
+       const txt=nombre(b)
+       if(txt)indice.set(txt,indice.has(txt)?null:n)
+    })
+    if(!indice.size)return
+    const cab=document.createElement('div')
+    cab.className='avCabEnlace'
+    titulo.before(cab);cab.append(titulo)
+    const boton=document.createElement('button')
+    boton.type='button';boton.id='avCompartir'
+    boton.innerHTML=icono+'Compartir';boton.setAttribute('aria-pressed','false')
+    cab.append(boton)
+    const aviso=document.createElement('div')
+    aviso.id='avInvita';aviso.hidden=true
+    aviso.innerHTML='Elige cómo llegar y toca un lugar para compartir su enlace.<button type="button">'+icono+'Compartir el paseo guiado</button>'
+    titulo.parentNode.after(aviso)
+    aviso.querySelector('button').onclick=()=>mostrar('Paseo guiado',null,true)
+    let activo=false
+    const pista=id('Pista')
+    let original
+    function destinos(){
+       let total=0
+       for(const b of lista.children){
+          const n=b.hasAttribute('data-lugar')?Number(b.dataset.lugar):indice.get(nombre(b))
+          if(Number.isInteger(n)&&n>=0&&n<1000){
+             b.dataset.avDestino=String(n)
+             if(activo)b.setAttribute('aria-label','Compartir '+nombre(b))
+             else b.removeAttribute('aria-label')
+             total++
+          }else if(activo)b.disabled=true
+          else b.disabled=false
+       }
+       if(!pista)return
+       if(!activo){if(original!=null)pista.textContent=original;original=null;return}
+       if(original==null)original=pista.textContent
+       pista.textContent=total?'Los enlaces están disponibles para los lugares del catálogo.':'Sin lugares para compartir. Prueba otro nombre.'
+    }
+    boton.onclick=()=>{
+       activo=!activo
+       boton.setAttribute('aria-pressed',String(activo))
+       boton.innerHTML=icono+(activo?'Volver':'Compartir')
+       aviso.hidden=!activo
+       lista.classList.toggle('avParaCompartir',activo)
+       destinos()
+    }
+    lista.addEventListener('click',e=>{
+       if(!activo)return
+       e.stopImmediatePropagation();e.preventDefault()
+       const b=e.target.closest('button[data-av-destino]')
+       if(b)mostrar(nombre(b),Number(b.dataset.avDestino),id('ViajarPie').getAttribute('aria-pressed')==='true')
+    },true)
+    // La tecla Intro comparte el primer lugar visible, no una calle sin índice.
+    buscar.addEventListener('keydown',e=>{
+       if(activo&&e.key==='Enter'&&!e.isComposing){
+          e.stopImmediatePropagation();e.preventDefault()
+          lista.querySelector('[data-av-destino]')?.click()
+       }
+    },true)
+    const cambios=new MutationObserver(()=>{original=null;destinos()})
+    cambios.observe(lista,{childList:true})
+    destinos()
+ }
+ function colocar(){
+    const panel=id('Info')
+    if(!panel)return false
+    const probar=()=>{const lista=id('Lista');if(lista)instalar(lista)}
+    new MutationObserver(probar).observe(panel,{childList:true})
+    probar()
+    return true
+ }
+ if(!colocar()){
+    const inicio=new MutationObserver(()=>{if(colocar())inicio.disconnect()})
+    inicio.observe(document.body,{childList:true,subtree:true})
+ }
+})()
+</script>
 <script defer src="./villa1-63470a59486caa.js" integrity="sha384-yG8gq6EcSPQUCEbQ8Cm1MXQPd4AyFNFx2rYt3MnmKwVaE5iCef5tNBaIwSON1J/w" crossorigin="anonymous"></script>
 <script defer src="./villa2-48e9f4eb14e94b.js" integrity="sha384-w1kSM3JFpqcaRWznqcMhbc4mDYPtHBuV8kWXr3YtFzq12IdhSpAHdIsCNz4/yPGr" crossorigin="anonymous"></script>
 <script defer src="./villa3-16cd3c30451d06.js" integrity="sha384-5wT3wjOGfwsRga1CuldvSBU6sJVsKvSpj8o/QXj+dEqKRURVDhQ1adzROlukw1xg" crossorigin="anonymous"></script>
