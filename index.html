@@ -327,7 +327,12 @@ html body #esperar:not([hidden]){background:linear-gradient(117deg,#160e30e8,#23
  })
  // Mantener los controles del juego en reposo al escribir o usar el diálogo.
  window.addEventListener('keydown',e=>{
-    if(!modal.open)return
+    // En el panel se usa Mayús + Tab para retroceder entre los controles.
+    // Evitar que el controlador de carrera cierre el panel al pulsar Mayús.
+    if(!modal.open){
+       if(e.key==='Shift'&&id('Info')?.contains(e.target))e.stopImmediatePropagation()
+       return
+    }
     e.stopImmediatePropagation()
     if(e.key==='Escape'){e.preventDefault();modal.close()}
  },true)
@@ -379,6 +384,20 @@ html body #esperar:not([hidden]){background:linear-gradient(117deg,#160e30e8,#23
        if(txt)indice.set(txt,indice.has(txt)?null:n)
     })
     if(!indice.size)return
+    // Los modos de comprobación del terreno omiten los dieciséis puestos
+    // de Ortigales. La invitación siempre se abre en el catálogo completo.
+    const primero=indice.get('Subida a la Picota · Inicio')
+    const reducido=primero===21&&!indice.has('Plaza de Ortigales')
+    if(!reducido&&(primero!==37||indice.get('Plaza de Ortigales')!==21))return
+    const conIndices=!!lista.querySelector('[data-lugar]')
+    function publico(b){
+       // Los nombres de calle y las partes del catastro no son destinos.
+       const txt=nombre(b),n=indice.get(txt)
+       if(!Number.isInteger(n))return
+       if(conIndices&&b.dataset.lugar!==String(n))return
+       if(!conIndices&&n<10&&!b.querySelector('span'))return
+       return reducido&&n>=primero?n+16:n
+    }
     const cab=document.createElement('div')
     cab.className='avCabEnlace'
     titulo.before(cab);cab.append(titulo)
@@ -397,14 +416,16 @@ html body #esperar:not([hidden]){background:linear-gradient(117deg,#160e30e8,#23
     function destinos(){
        let total=0
        for(const b of lista.children){
-          const n=b.hasAttribute('data-lugar')?Number(b.dataset.lugar):indice.get(nombre(b))
+          const n=publico(b)
           if(Number.isInteger(n)&&n>=0&&n<1000){
              b.dataset.avDestino=String(n)
              if(activo)b.setAttribute('aria-label','Compartir '+nombre(b))
              else b.removeAttribute('aria-label')
              total++
-          }else if(activo)b.disabled=true
-          else b.disabled=false
+          }else{
+             delete b.dataset.avDestino
+             b.disabled=activo
+          }
        }
        if(!pista)return
        if(!activo){if(original!=null)pista.textContent=original;original=null;return}
